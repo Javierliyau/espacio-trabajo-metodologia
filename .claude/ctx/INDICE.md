@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-22 17:10. 461 archivos, ~131948.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 10:21. 467 archivos, ~131955.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -183,8 +183,10 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-22 17:10. 461 archivos, ~131
 | 2.4k | 123 | `trabajo/recalibrar_historia.py` | 12. Historia: fichas para llevar a la PE L34; plan-paro L70; método §9 L86; semana del 9 L97; semana del 16 L106 |
 | 2.4k | 69 | `trabajo/econometria-ii-etapa2/informe-salidas/tramos-woebin.csv` |  |
 | 2.3k | 152 | `trabajo/overleaf-etapa1/lo-que-digo-javier.md` | Lo que digo yo (Javier) L1; Lámina 3 · Fuentes de datos L3; Lámina 9 · Descriptivas (solo si sigue e L13; Lámina 10 · Conclusiones L19; Lámina 11 · Cierre L26; Todas las preguntas que podría hacer el  L33; A. Población y N L37; B. Variable de respuesta L63; +4 |
+| 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
+| 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
 | 2.2k | 104 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.tex` |  |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
@@ -290,8 +292,10 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-22 17:10. 461 archivos, ~131
 | 845 | 133 | `trabajo/macro/candidatos-pep-1-final.json` |  |
 | 841 | 31 | `trabajo/revision-ppt-grupo-b.md` | Revisión de la presentación final del Gr L1; Cifras: todas coinciden con la fuente L6; Problemas que corregir antes de presenta L11; Correcciones aún pendientes en el Word e L27 |
 | 839 | 57 | `trabajo/micro/2026-10-21-control-probable-mundaca.tex` |  |
+| 835 | 61 | `trabajo/arreglar-semanas-29-11.py` | -*- coding: utf-8 -*- L1; Semana del 16: se cierra completa (ya pa L29; Semana del 23: se cierra hasta el sabado L32; Cabecera honesta L35; Domingo 29 nuevo L45 |
 | 831 | 72 | `trabajo/practica-pep1/4A-did-slep.tex` |  |
 | 819 | 84 | `trabajo/revision-05/07-base-consenso.R` |  |
+| 808 | 54 | `trabajo/patch2-29-11.py` | -*- coding: utf-8 -*- L1; 1. Aritmetica honesta de los huecos L17; 2. Regla de reordenamiento L27; 3. Lunes 7 y martes 8 (feriados): segund L36; 4. Sabado 12: el colchon pasa a ser segu L49 |
 | 805 | 49 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.md` | Guion de Javier: láminas 3, 9 y 10 L1; Lámina 3 · Fuentes de datos (40 s) L7; Lámina 9 · Descriptivas (25 s) L20; Lámina 10 · Conclusiones (40 s) L30; Si te preguntan L40 |
 | 802 | 90 | `trabajo/revision-05/05-base-final.R` | rutas relativas a la carpeta del proyect L5 |
 | 801 | 25 | `trabajo/espaciado/build_plan.py` |  |
@@ -346,6 +350,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-22 17:10. 461 archivos, ~131
 | 518 | 26 | `trabajo/macro/pb/prio.py` | macros L4; matemáticos L6; definiciones L17 |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |
+| 490 | 27 | `trabajo/evidencia-29-11.py` | -*- coding: utf-8 -*- L1 |
+| 487 | 28 | `trabajo/marcar-planes-viejos.py` | -*- coding: utf-8 -*- L1 |
 | 472 | 37 | `trabajo/etapa2-final/salida2.txt` |  |
 | 466 | 17 | `trabajo/micro/2026-2 Control 1 Mundaca - matematico reconstruido.md` | Control 1 · Microeconomía II · 2026-2 ·  L1; III. Matemático (40 pts) L5; Pauta (resolución propuesta, no oficial) L13 |
 | 464 | 32 | `trabajo/insertar_informe.py` |  |

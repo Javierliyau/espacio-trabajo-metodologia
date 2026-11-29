@@ -1,0 +1,329 @@
+=== clase-respuest p16
+ Problema 4: valor cuestionable del R2
+ Para cualquier x, la variable y vale 0 o 1: todos los puntos quedan sobre dos lineas horizontales.
+ Ninguna recta puede pasar "cerca" de dos lineas paralelas a la vez. Por eso, el R2 calculado de la
+ forma habitual suele ser bajo, aun cuando el modelo sea util.
+ En la mayoria de las aplicaciones practicas, el R2 del MPL se ubica entre 0,2 y 0,6. Solo sera alto
+ (sobre 0,8) si los datos se concentran en dos nubes muy separadas: y = 0 con x bajos e y = 1
+ con x altos.
+Recomendacion
+"Debe evitarse el coeficiente de determinacion como estadistico de resumen en modelos con variable
+dependiente cualitativa" (Aldrich y Nelson, 1984).
+Entonces?
+Mas adelante veremos medidas pensadas para respuesta binaria: el porcentaje correctamente
+predicho, el pseudo R2 y la curva ROC.
+ 16
+
+=== clase-respuest p19
+ Ejemplo 15.1: corrigiendo la heterocedas-
+ ticidad
+ Para aplicar MCP se necesitan ponderaciones w^i = y^i (1 - y^i ) > 0. Las 12 observaciones con y^i
+ fuera de (0, 1) entregan w^i 0 y deben excluirse: quedan n = 28.
+Intercepto MCO MCO, E.E. robustos (HC1) MCP (n = 28)
+Ingreso
+R2 -0,9457 -0,9457 -1,2456
+ (0,1228) (0,1097) (0,1206)
+ 0,1021 0,1021 0,1196
+ (0,0082) (0,0070) (0,0069)
+ 0,8048 0,8048 0,9214
+Con cautela
+MCP reduce los errores estandar, pero a costa de eliminar 12 observaciones. Ademas, como las
+ponderaciones son estimadas, sus pruebas son validas solo en muestras grandes. Los errores robustos
+corrigen la inferencia sin perder datos.
+ 19
+
+=== clase-respuest p26
+Logit con datos individuales: por que no
+MCO?
+ Con datos individuales (como en la tabla 15.1), cada observacion tiene Pi = 1 o Pi = 0. Al
+reemplazar en el logit:
+ ( ) ( )
+Li = ln 1 si yi = 1, Li = ln 0 si yi = 0 (17)
+ 0 1
+ Ninguna de las dos expresiones tiene sentido: no podemos construir la variable dependiente y
+ aplicar MCO.
+La salida
+Se estima por maxima verosimilitud (MV), un procedimiento numerico e iterativo que ya viene
+incorporado en todo software estadistico (glm() en R, logit en Stata). Lo veremos brevemente mas
+adelante.
+ 26
+
+=== clase-respuest p33
+ Logit o probit: cual elegir?
+ En la mayoria de las aplicaciones entregan resultados muy parecidos. La logistica tiene colas un
+ poco mas anchas: la probabilidad se acerca a 0 y a 1 mas lentamente.
+ No hay una razon de peso para preferir uno sobre otro. Muchos eligen el logit por su simplicidad
+ matematica (y la interpretacion en odds).
+ Los coeficientes no se comparan directamente: la logistica estandar tiene varianza 2/3 y la
+ normal estandar, 1. Reglas aproximadas:
+Regla Aproximacio n Predice Observado
+ logit 1,81 probit 1,81(1,6258) = 2,94 2,83
+/ 3 probit 0,625 logit 0,625(2,8261) = 1,77 1,63
+Amemiya MPL 0,25 logit 0,25(2,8261) = 0,71 0,46
+Amemiya
+Moraleja
+Son reglas de bolsillo. Para comparar modelos en serio, se comparan los efectos parciales, que es lo
+que veremos a continuacion.
+ 33
+
+=== clase-respuest p48
+ Propiedades e inferencia del EMV
+ Bajo condiciones muy generales, el EMV es consistente, asintoticamente normal y
+ asintoticamente eficiente.
+ Sus errores estandar son asintoticos. Por eso, muchos programas reportan un estadistico z
+ (normal estandar) en lugar de t.
+ Para probar H0 : j = 0, se forma el estadistico
+ t = ^j (38)
+ ee(^j )
+ y se realiza la prueba en la forma usual, una vez que se ha decidido una alternativa de una o dos
+ colas.
+En el ejemplo de Spector y Mazzeo (logit)
+zPSI = 2,3787/1,0646 = 2,23 (valor p = 0,025): el metodo PSI es significativo al 5 %. En cambio,
+zTUCE = 0,67 (valor p = 0,50).
+ 48
+
+=== clase-respuest p66
+ Medidas de ajuste predictivo
+Segun la curva revisada anteriormente, el mejor punto de corte para pasar desde una probabilidad
+estimada hasta una clase estimada es 0,144.
+Discutamos. . .
+ 66
+
+=== clase-respuest p67
+ Medidas de ajuste predictivo
+Revisemos la matriz de confusion con ese nuevo punto de asignacion de clase.
+ 67
+
+=== clase-metodos- p10
+Tabla de distribucion del score
+Un reporte como el siguiente es comun en el proceso de scoring. Interpretemos la fila destacada:
+Rango score Tasas
+701 a 783 Buenos Marginal % malos Malos acum. Aprobacio n
+601 a 700
+501 a 600 99,1 % 0,9 % 0,9 % 50,5 %
+401 a 500 97,3 % 2,7 % 2,0 % 35,9 %
+301 a 400 90,9 % 9,1 % 3,8 % 30,6 %
+201 a 300 76,1 % 23,9 % 5,3 % 25,4 %
+101 a 200 54,6 % 45,4 % 6,3 % 17,4 %
+86 a 100 41,1 % 58,9 % 6,8 % 8,6 %
+ 27,7 % 72,3 % 6,9 % 2,9 %
+Total 25,0 % 75,0 % 6,9 % 1,8 %
+ 93,1 % 6,9 % 6,9 % 21,6 %
+ 10
+
+=== clase-metodos- p12
+ Estrategias basadas en el score
+ Con base en el cuadro anterior, una compan~ia puede decidir, por ejemplo, no aceptar a ningun
+ postulante con score menor a 300, o aumentar el costo de un producto segun el riesgo.
+ "Malo" se define generalmente con indicadores de desempen~o negativo, como quiebra, fraude,
+ morosidad, fuga, incumplimiento, etc.
+ Esta informacion define estrategias que buscan maximizar las ganancias y minimizar el
+ incumplimiento. Algunas estrategias:
+ Rechazar un credito o tarjeta.
+ Asignar un cupo menor en la tarjeta de credito.
+ Cobrar mayores tasas de interes.
+ Ofrecer celulares de prepago en vez de planes.
+ Incluir en una lista "negra" a los clientes con potencial de cometer fraude.
+ 12
+
+=== clase-metodos- p15
+ Suficiencia y calidad
+Informacion limpia y de calidad
+ Debe existir una cantidad aceptable de "buenos" y "malos", y la informacion debe ser confiable y
+ limpia.
+ Para que el proceso sea mas simple, limpio y eficiente, es preferible que la informacion este en
+ datamarts o data warehouses.
+ La cantidad necesaria varia segun el proyecto, pero se deben cumplir los requerimientos de
+ significancia estadistica y aleatoriedad. En general, se utilizan entre 2 y 5 an~os de historia.
+ 15
+
+=== clase-metodos- p20
+ Segmentacion de las caracteristicas
+En general, se realizan segmentaciones o tramificaciones de las variables explicativas con el fin de ob-
+tener una mejor separacion de los "malos". Para ello, se puede:
+ Usar la experiencia y el conocimiento de la industria, y validar dicha experiencia con analitica.
+ Generar segmentos usando tecnicas estadisticas como clustering o arboles de decision.
+Importante
+En cualquiera de los casos, los grupos deben ser lo suficientemente grandes para permitir un
+muestreo representativo para el desarrollo del scorecard.
+ 20
+
+=== clase-metodos- p22
+ Segmentacion basada en estadistica
+Clustering
+ Tecnicas muy utilizadas para identificar grupos similares entre si respecto de una variable
+ objetivo.
+ Una de ellas es K-means.
+Arboles de decision
+ El arbol de decision aisla la variable de interes (por ejemplo, bueno/malo) segun las
+ caracteristicas.
+ Tiene una interpretacion mucho mas sencilla.
+ Ademas de realizar la clasificacion, identifica los puntos optimos de corte.
+ 22
+
+=== clase-metodos- p36
+ Paso 4: inferencia sobre los rechazos
+ La inferencia sobre los rechazos es una tecnica para mejorar la calidad del score, basada en el
+ uso de la informacion de los prestamos rechazados.
+ Al desarrollar un scorecard, normalmente se utiliza la informacion de individuos que
+ previamente fueron aceptados.
+ Sin embargo, el numero de clientes potenciales es significativamente mayor, y un scorecard
+ correcto debe reflejar el comportamiento esperado de la poblacion completa de clientes
+ potenciales.
+ La manera mas simple consiste en aplicar el scorecard KGB a los rechazados, asignarles la
+ condicion de bueno o malo segun un punto de corte del score y reestimar el modelo con
+ aceptados y rechazados.
+ Este metodo se conoce como Simple Augmentation.
+ Existen otros metodos, como Fuzzy Augmentation (cada rechazado entra como bueno y como
+ malo, ponderado por su probabilidad estimada), Iterative Rec
+=== clase-metodos- p37
+ Paso 5: conjunto All Good Bad
+ La poblacion con los "buenos" y "malos" conocidos, ya ajustada por los rechazos, se conoce
+ como el conjunto de datos All Good Bad (AGB).
+ Con este conjunto de datos se realizara el scorecard final, que luego se pondra en produccion
+ para el negocio.
+ 37
+
+=== clase-metodos- p47
+ Validacion: metodo 1
+ Como mencionamos, el scorecard se desarrollo con una muestra de desarrollo y se reservo una
+ parte de los datos (habitualmente entre 20 % y 30 %) para validacion (muestra de validacion).
+ La validacion se realiza para confirmar que el modelo desarrollado es aplicable a la poblacion y
+ que no tiene problemas de sobreajuste (overfitting).
+ Lo primero es comparar la distribucion de buenos y malos entre ambas muestras.
+ 47
+
+=== clase-metodos- p48
+ Validacion: metodo 1
+Distribucion acumulada de buenos y malos por score, desarrollo (80 %) y validacion (20 %). Fuente: Siddiqi (2006).
+En la figura no se observan diferencias significativas entre las distribuciones de buenos y malos por
+score entre la muestra de desarrollo y la de validacion.
+ 48
+
+=== clase-metodos- p49
+ Validacion: metodo 2
+ Otro metodo importante consiste en comparar algunos estadisticos entre ambas muestras.
+ La idea es comparar ambos conjuntos de estadisticos e identificar si las diferencias son
+ significativas.
+ Si existe dicha diferencia, indica un posible sobreajuste o subajuste, ya que al aplicar el modelo
+ en la muestra de validacion no se obtienen resultados similares.
+ 49
+
+=== clase-metodos- p50
+Validacion: metodo 2
+Estadistico Descripcio n Desarrollo Validacio n
+AIC Akaike's Information Criterion 6.214,0279153 -
+ASE Average Squared Error 0,0301553132 0,0309774947
+AVERR Average Error Function 0,1312675287 0,1355474611
+DFE Degrees of Freedom for Error
+DFM Model Degrees of Freedom 23.609 -
+DFT Total Degrees of Freedom 7 -
+DIV Divisor for ASE -
+ERR Error Function 23.616 45.768
+FPE Final Prediction Error 47.232 6.203,7361993
+MAX Maximum Absolute Error 6.200,0279153 -
+MSE Mean Square Error 0,030173195 0,9959395534
+NOBS Sum of Frequencies 0,9962871546 0,0309774947
+NW Number of Estimate Weights 0,0301642541 22.884
+RASE Root Average Sum of Squares 23.616 -
+RFPE Root Final Prediction Error 0,1760042464
+RMSE Root Mean Squared Error 7 -
+SBC Schwarz's Bayesian Criterion 0,1736528525 0,1760042464
+SSE Sum of Squared Errors 0,1737043324 -
+SUMW Sum of Case Weights Times Freq 0,1736785944 1.417,
+=== clase-evaluaci p6
+ Limitaciones de los experimentos en eco-
+ nomia
+ Para los economistas, los experimentos controlados aleatorios a menudo son dificiles o incluso
+ imposibles de implementar.
+ Por razones eticas, morales y legales, es practicamente imposible que el duen~o de
+ una empresa estime el efecto causal del estres psicologico sobre la productividad
+ de sus trabajadores mediante un experimento en el que los trabajadores se
+ asignan aleatoriamente a un grupo de tratamiento (bajo presion de tiempo) o a un
+ grupo de control (en condiciones regulares), idealmente sin saber que participan
+ en un experimento.
+ 6
+
+=== clase-evaluaci p7
+ Cuasi-experimentos o experimentos na-
+ turales
+ Sin embargo, a veces las circunstancias externas producen lo que se llama un cuasi-experimento
+ o experimento natural.
+ Esta aleatoriedad "como si" permite estimar efectos causales de interes para los economistas,
+ con herramientas muy similares a las validas para experimentos controlados aleatorios ideales.
+ Estas herramientas se basan en gran medida en la teoria de la regresion multiple y tambien en la
+ regresion con variables instrumentales (VI).
+ Revisaremos los aspectos centrales de estos metodos.
+ 7
+
+=== clase-evaluaci p12
+ Propiedades del estimador de diferencias
+ con regresores adicionales
+ La independencia en media condicional (4) reemplaza el primer supuesto de minimos cuadrados
+ y, por lo tanto, asegura que el estimador de 1 (el efecto del tratamiento) sea insesgado.
+ Como no se exige E (ui | Wi ) = 0, los coeficientes de los regresores W no tienen, en general,
+ interpretacion causal: pueden capturar el efecto de variables omitidas correlacionadas con W .
+ El estimador de diferencias con regresores adicionales (3) es mas eficiente que el estimador de
+ diferencias (2) si los regresores adicionales explican parte de la variacion de Yi .
+ 12
+
+=== clase-evaluaci p20
+Resultados por grado
+Cuadro: Estimador de diferencias, proyecto STAR. Variable dependiente: puntaje total
+SmallClass Grado K Grado 1 Grado 2 Grado 3
+RegAide 13,899 29,781 19,394 15,587
+ (2,454) (2,831) (2,712) (2,396)
+Constante 0,314 3,479 -0,291
+ (2,271) 11,959 (2,545) (2,273)
+N (2,652)
+R2 918,043 1.157,807 1.228,506
+F (2, n - 3) robusto (1,633) 1.039,393 (1,815) (1,680)
+^ (1,785)
+ 5.786 6.049 5.967
+ 0,01 6.379 0,01 0,01
+ 20,33 0,02 28,29 29,53
+ 73,49 55,33 83,69 72,91
+ 90,50
+Errores estandar robustos (HC1) entre parentesis. : significativo al 1 %.
+ 20
+
+=== clase-evaluaci p22
+ Incorporacion de regresores adicionales
+ Podemos ampliar el modelo (5) con distintos conjuntos de regresores, por dos razones:
+ 1. Si los regresores adicionales explican parte de la variacion observada en la
+ variable dependiente, obtenemos estimaciones mas eficientes de los coeficientes
+ de interes.
+ 2. Si el tratamiento no se recibe al azar debido a fallas en el cumplimiento del
+ protocolo, las estimaciones pueden estar sesgadas. Incorporar regresores
+ adicionales puede resolver o mitigar este problema.
+Tarea
+Dejaremos esta idea para el estudio individual. Estime el modelo (5) incorporando otros regresores y
+compare sus resultados con los obtenidos en el modelo inicial.
+ 22
+
+=== clase-evaluaci p24
+ Metodos de estimacion en cuasi-
+ experimentos
+ El primer tipo permite estimar el efecto con cualquiera de los modelos anteriores (los
+ presentados en clase y el de la tarea), es decir, con el estimador de diferencias con regresores
+ adicionales o, si hay dudas de que la aleatoriedad "como si" asegure completamente que no
+ existan diferencias sistematicas entre el grupo de control y el de tratamiento, con el estimador
+ de diferencias en diferencias (DID).
+ En el segundo tipo, se puede aplicar un enfoque de variables instrumentales (VI) para estimar un
+ modelo como el de la tarea, usando como instrumento la fuente de aleatoriedad "como si" en la
+ asignacion del tratamiento.
+ 24
+
+=== clase-evaluaci p25
+ Otras tecnicas
+ Algunas tecnicas mas avanzadas, utiles cuando la asignacion del tratamiento esta (parcialmente)
+ determinada por un umbral en una variable de asignacion (running variable), son el disen~o de
+ regresion discontinua nitida (sharp RDD) y el disen~o de regresion discontinua difusa (fuzzy
+ RDD, FRDD).
+ A continuacion revisamos brevemente la tecnica DID y la ilustramos con datos simulados en un
+ ejemplo minimo.
+Tarea RDD
+Investigue sobre las tecnicas RDD y FRDD. Explique su metodologia y las ventajas que se obtienen al
+utilizarlas respecto de otras tecnicas.
+ 25
+

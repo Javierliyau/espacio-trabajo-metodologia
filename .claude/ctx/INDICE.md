@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 14:50. 468 archivos, ~131956.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 18:17. 469 archivos, ~131957.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -211,6 +211,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 14:50. 468 archivos, ~131
 | 1.5k | 105 | `trabajo/espaciado/opt.py` | ---------- datos ---------- L3; tema: (peso P(sale), S hoy [0=nuevo], q  L4; franjas (dias desde vie 10:00), cupo max L10 |
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
 | 1.5k | 74 | `trabajo/econometria-ii-etapa2/etapa2-verificacion.R` | Verificación del instructivo Etapa 2 (Ec L1; Reproduce la base del profesor (clase 5, L2; ---------- Paso 0: leer ---------- L7; ---------- Paso 1: filtros en A -------- L14; ---------- Paso 2: B' y flag_postula --- L24; ---------- Paso 3: C' y left_join; I --- L29; ---------- Paso 4: X candidatas -------- L37; ---------- Etapa 2a: univariado -------- L57; +1 |
+| 1.5k | 29 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 1.5k | 80 | `trabajo/macro/2026-10-25-guia-tecnologia-tipo-control.tex` |  |
 | 1.5k | 84 | `trabajo/macro/pb/final.py` | --- encabezado y nota L10; --- matemáticos sin el 7 L21; --- definiciones: las 4 primeras L25; --- comentes L36; --- fichas L59 |
 | 1.5k | 68 | `trabajo/espaciado/sem09_bak.md` | Semana 9-11 al 15-11-2026 L1 |
@@ -250,7 +251,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 14:50. 468 archivos, ~131
 | 1.1k | 68 | `trabajo/espaciado/plan2.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 67 | `trabajo/espaciado/plan.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L10; sesiones disponibles (inicio, minutos, e L27 |
 | 1.1k | 68 | `trabajo/espaciado/plan6.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
-| 1.1k | 25 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 1.1k | 40 | `trabajo/micro/2026-10-21-simulacro-PAUTA-no-abrir.md` | PAUTA del simulacro del Control 1 (21-10 L1; Comentes L3; Desarrollos L9; Matemático L17; Hitos de corrección del matemático (40) L38 |
 | 1.1k | 50 | `trabajo/econometria-ii-demre/LEEME.md` | Econometría II: trabajo práctico, etapa  L1; Carpetas L7; Archivos en `datos/crudos/` L20; Dos advertencias que salen de los libros L35; Cómo se conectan los archivos L40; Base final (2-10-2026) L45 |
 | 1.1k | 54 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.tex` |  |
@@ -370,6 +370,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 14:50. 468 archivos, ~131
 | 421 | 40 | `trabajo/micro/2026-11-01-descomponer-compuerta.py` | De donde sale el paso de v1.1 sobre v1.0 L1 |
 | 420 | 45 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Control 1 2026-2.md` | Postmortem · Control 1 2026-2 · Microeco L1; Por unidad L17; Señales (acierto direccional: la señal m L25; Sorpresas L29; Causas probables (reglas fijas, sin LLM) L34; Deriva L38; Dominio L43 |
 | 417 | 20 | `trabajo/econometria-ii-etapa2/etapa2-ejemplo-retramificar-y-etapa3.R` | Ejemplo con datos reales: retramificar,  L1; Retramificar EDAD_MESES: 3 tramos no mon L8; X que pasan el filtro IV >= 0,02 (sin IN L12 |
+| 415 | 32 | `trabajo/econometria/2026-11-29-E3.tex` |  |
 | 415 | 17 | `trabajo/etapa2-final/correr-david.R` |  |
 | 412 | 17 | `trabajo/econometria-ii-etapa2/etapa3-prueba.R` |  |
 | 410 | 15 | `trabajo/buzon_moore.py` | 2026-10-31 · Macro II, lectura JV 5.1 pa L6 |

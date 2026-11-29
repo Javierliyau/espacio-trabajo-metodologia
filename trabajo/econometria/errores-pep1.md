@@ -5,8 +5,8 @@ Formato: ítem · qué escribí · **frase correcta** · marcas. Se pregunta tap
 
 | # | Ítem | Qué escribí | Frase correcta | Marcas |
 |---|---|---|---|---|
-| 1 | R · WOE (3A y SM8) | Sin ×100: 0,693 | WOE = ln(% buenos / % malos) × 100 = 69,3 | ✗ 29-11 (−0,5108 sin ×100) |
-| 2 | IV, escala de Siddiqi | IV 0,163 = «alto» | < 0,02 no predictivo · 0,02-0,1 débil · **0,1-0,3 medio** · > 0,3 fuerte. 0,163 es medio | |
+| 1 | R · WOE (3A y SM8) | Sin ×100: 0,693 | WOE = ln(% buenos / % malos) × 100 = 69,3 | ✗ 29-11 (−0,5108 sin ×100) · ✓ 29-11 (E3, con ×100) |
+| 2 | R · IV, escala de Siddiqi | IV 0,163 = «alto» | < 0,02 no predictivo · 0,02-0,1 débil · **0,1-0,3 medio** · > 0,3 fuerte. 0,163 es medio | ✗ 29-11 (E3: IV 0,313 «medio»; es **fuerte**) |
 | 3 | Tramos del WOE | < 10 por ≥ 10, < 5 por ≥ 5 | Copiar el signo del tramo tal como viene en la tabla antes de calcular | |
 | 4 | IV después de fusionar | Faltó el IV total (0,154) y el porqué | Al fusionar tramos se pierde información, así que el IV baja o queda igual (0,163 → 0,154); nunca sube | |
 | 5 | R · Logit, interpretación (P1 a) | «%» | Un cambio de probabilidad se dice en **puntos porcentuales** | ✓ 29-11 |
@@ -27,3 +27,4 @@ Formato: ítem · qué escribí · **frase correcta** · marcas. Se pregunta tap
 | 20 | 🟠 Invertir y en logit (E2′ P1e, 29-11, apuesta 1) | Cambié el signo de ING, UNIV y DESERTO pero **no de la constante** ⇒ z = −3,6, P(mora) = 2,65 % | Cambian de signo **todos**, constante incluida: +1,2; −0,25; −0,4; +1,3 (ee iguales). P(mora) = 1 − 0,7685 = **0,2315**, porque Λ(−z) = 1 − Λ(z) | ✗ 29-11 |
 | 21 | 🔴 R · Exactitud (E2′ P2a y P2b, 29-11, apuesta 3 en b) | Exactitud = 380/2.000 = 0,19; ingenuo = 0/2.000 = 0 | Exactitud = **todos los aciertos / total** = (VP + VN)/n = (380 + 1.170)/2.000 = **0,775**. Ingenuo «nadie en mora» acierta a los 1.500 al día: **0,75**. Con clases desbalanceadas la exactitud engaña (el modelo le gana solo por 2,5 pp): mirar sensibilidad, especificidad, AUC | ✗ 29-11 |
 | 22 | 🟠 F1 omitido (E2′ P2a, 29-11, apuesta 2) | No lo calculé | F1 = 2·Prec·Sens/(Prec + Sens) = 2·0,5352·0,76/1,2952 = **0,628** | ✗ 29-11 |
+| 23 | P3a, lo que no es cálculo (E3, 29-11) | Omití el signo esperado con su porqué y la tasa de malos de la cartera | Antes de la tabla: «más consultas ⇒ **más riesgo** (busca crédito en varias partes: necesita liquidez); el WOE debería **bajar**» + tasa de malos de la cartera = 2.000/10.000 = **20 %** (1,5 pts regalados) | ✗ 29-11 |

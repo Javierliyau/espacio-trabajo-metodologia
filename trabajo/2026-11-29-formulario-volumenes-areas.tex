@@ -1,0 +1,194 @@
+\documentclass[11pt]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,booktabs,array,tikz}
+\usetikzlibrary{arrows.meta}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{M}[1]{>{\centering\arraybackslash}m{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}m{#1}}
+\definecolor{azul}{RGB}{24,95,165}
+\definecolor{relleno}{RGB}{230,241,251}
+\tikzset{s/.style={draw=azul,thick,fill=relleno},o/.style={draw=azul,thick,dashed},m/.style={font=\scriptsize}}
+
+\begin{document}
+
+{\Large\textbf{Formulario: volúmenes y áreas}}\\[2pt]
+{\small Cálculo Diferencial · Optimización (clases 20 a 22) · Taller 47}
+
+\medskip
+En optimización casi siempre aparecen dos fórmulas: \textbf{una que se optimiza} (volumen, área o costo) y \textbf{otra que es la restricción}. De cada figura conviene saber las dos.
+
+%=====================================================
+\section*{1. Sólidos con caras planas}
+
+\begin{tabular}{@{}L{2.6cm}M{3.2cm}L{4.3cm}L{5.2cm}@{}}
+\toprule
+\textbf{Figura} & \textbf{Dibujo} & \textbf{Volumen} & \textbf{Área} \\ \midrule
+
+Cubo\newline (arista $a$) &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) rectangle (2,2);
+\draw[s] (0,2) -- (0.8,2.6) -- (2.8,2.6) -- (2,2) -- cycle;
+\draw[s] (2,0) -- (2.8,0.6) -- (2.8,2.6) -- (2,2) -- cycle;
+\node[m,below] at (1,0) {$a$};
+\end{tikzpicture} &
+$V=a^{3}$ & $A_{\text{total}}=6a^{2}$ \\[4pt]
+
+Caja\newline (paralelepípedo)\newline $\ell\times w\times h$ &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) rectangle (3,1.6);
+\draw[s] (0,1.6) -- (0.8,2.2) -- (3.8,2.2) -- (3,1.6) -- cycle;
+\draw[s] (3,0) -- (3.8,0.6) -- (3.8,2.2) -- (3,1.6) -- cycle;
+\node[m,below] at (1.5,0) {$\ell$};
+\node[m,right] at (3.4,0.2) {$w$};
+\node[m,left] at (0,0.8) {$h$};
+\end{tikzpicture} &
+$V=\ell\,w\,h$ &
+$A_{\text{total}}=2(\ell w+\ell h+wh)$\newline
+$A_{\text{sin tapa}}=\ell w+2\ell h+2wh$ \\[4pt]
+
+Caja de base\newline cuadrada\newline (lado $x$, alto $h$) &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) rectangle (2.2,1.4);
+\draw[s] (0,1.4) -- (0.9,2.0) -- (3.1,2.0) -- (2.2,1.4) -- cycle;
+\draw[s] (2.2,0) -- (3.1,0.6) -- (3.1,2.0) -- (2.2,1.4) -- cycle;
+\node[m,below] at (1.1,0) {$x$};
+\node[m,right] at (2.6,0.2) {$x$};
+\node[m,left] at (0,0.7) {$h$};
+\end{tikzpicture} &
+$V=x^{2}h$ &
+$A_{\text{cerrada}}=2x^{2}+4xh$\newline
+$A_{\text{sin tapa}}=x^{2}+4xh$ \\[4pt]
+
+Prisma\newline (cualquier base) &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) -- (2,0) -- (1,0.7) -- cycle;
+\draw[s] (0,2) -- (2,2) -- (1,2.7) -- cycle;
+\draw[azul,thick] (0,0) -- (0,2) (2,0) -- (2,2);
+\draw[o] (1,0.7) -- (1,2.7);
+\node[m,right] at (2,1) {$h$};
+\end{tikzpicture} &
+$V=A_{\text{base}}\cdot h$ & suma de las caras \\[4pt]
+
+Pirámide\newline (cualquier base) &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) -- (2.4,0) -- (3,0.6) -- (1.5,2.6) -- cycle;
+\draw[azul,thick] (2.4,0) -- (1.5,2.6);
+\draw[o] (0,0) -- (0.6,0.6) -- (3,0.6) (0.6,0.6) -- (1.5,2.6);
+\draw[o] (1.5,0.3) -- (1.5,2.6);
+\node[m] at (1.75,1.2) {$h$};
+\end{tikzpicture} &
+$V=\dfrac{1}{3}\,A_{\text{base}}\cdot h$\newline
+\small base cuadrada: $V=\tfrac13 a^{2}h$ & base $+$ caras triangulares \\
+\bottomrule
+\end{tabular}
+
+%=====================================================
+\section*{2. Cuerpos redondos}
+
+\begin{tabular}{@{}L{2.6cm}M{3.2cm}L{4.3cm}L{5.2cm}@{}}
+\toprule
+\textbf{Figura} & \textbf{Dibujo} & \textbf{Volumen} & \textbf{Área} \\ \midrule
+
+Cilindro\newline (radio $r$, alto $h$) &
+\begin{tikzpicture}[scale=0.55]
+\fill[relleno] (0,0) rectangle (2.4,2.2);
+\draw[azul,thick] (0,0) -- (0,2.2) (2.4,0) -- (2.4,2.2);
+\draw[s] (1.2,2.2) ellipse (1.2 and 0.35);
+\draw[azul,thick] (0,0) arc (180:360:1.2 and 0.35);
+\draw[o] (0,0) arc (180:0:1.2 and 0.35);
+\draw[azul] (1.2,2.2) -- node[m,above] {$r$} (2.4,2.2);
+\node[m,right] at (2.4,1.1) {$h$};
+\end{tikzpicture} &
+$V=\pi r^{2}h$ &
+$A_{\text{lateral}}=2\pi r h$\newline
+$A_{\text{total}}=2\pi r^{2}+2\pi r h$\newline
+$A_{\text{sin tapa}}=\pi r^{2}+2\pi r h$ \\[4pt]
+
+Cono\newline (radio $r$, alto $h$,\newline generatriz $g$) &
+\begin{tikzpicture}[scale=0.55]
+\fill[relleno] (0,0) -- (1.2,2.6) -- (2.4,0) -- cycle;
+\draw[azul,thick] (0,0) -- (1.2,2.6) -- (2.4,0);
+\draw[azul,thick] (0,0) arc (180:360:1.2 and 0.35);
+\draw[o] (0,0) arc (180:0:1.2 and 0.35);
+\draw[o] (1.2,0) -- node[m,left] {$h$} (1.2,2.6);
+\draw[azul] (1.2,0) -- node[m,below] {$r$} (2.4,0);
+\node[m,right] at (1.85,1.4) {$g$};
+\end{tikzpicture} &
+$V=\dfrac{1}{3}\pi r^{2}h$\newline
+$g=\sqrt{r^{2}+h^{2}}$ &
+$A_{\text{lateral}}=\pi r g$\newline
+$A_{\text{total}}=\pi r^{2}+\pi r g$ \\[4pt]
+
+Esfera\newline (radio $r$) &
+\begin{tikzpicture}[scale=0.55]
+\draw[s] (0,0) circle (1.2);
+\draw[azul] (-1.2,0) arc (180:360:1.2 and 0.35);
+\draw[o] (-1.2,0) arc (180:0:1.2 and 0.35);
+\draw[azul] (0,0) -- node[m,above] {$r$} (1.2,0);
+\end{tikzpicture} &
+$V=\dfrac{4}{3}\pi r^{3}$ & $A=4\pi r^{2}$ \\[4pt]
+
+Semiesfera\newline (radio $r$) &
+\begin{tikzpicture}[scale=0.55]
+\fill[relleno] (-1.2,0) arc (180:0:1.2) -- cycle;
+\draw[azul,thick] (-1.2,0) arc (180:0:1.2);
+\draw[s] (0,0) ellipse (1.2 and 0.35);
+\draw[azul] (0,0) -- node[m,below] {$r$} (1.2,0);
+\end{tikzpicture} &
+$V=\dfrac{2}{3}\pi r^{3}$ &
+$A_{\text{curva}}=2\pi r^{2}$\newline
+$A_{\text{total}}=3\pi r^{2}$ \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\small El área lateral del cilindro sale de \emph{desenrollarlo}: queda un rectángulo de $\underbrace{2\pi r}_{\text{perímetro}}\times h$.}
+
+\newpage
+%=====================================================
+\section*{3. Figuras planas (áreas y cercas)}
+
+\begin{tabular}{@{}L{5cm}L{4.5cm}L{5cm}@{}}
+\toprule
+\textbf{Figura} & \textbf{Área} & \textbf{Perímetro} \\ \midrule
+Cuadrado (lado $a$) & $a^{2}$ & $4a$ \\
+Rectángulo ($b\times h$) & $b\,h$ & $2b+2h$ \\
+Triángulo (base $b$, altura $h$) & $\dfrac{b\,h}{2}$ & suma de los lados \\
+Triángulo equilátero (lado $a$) & $\dfrac{\sqrt{3}}{4}\,a^{2}$ & $3a$ \\
+Círculo (radio $r$) & $\pi r^{2}$ & $2\pi r$ \\
+Semicírculo (radio $r$) & $\dfrac{\pi r^{2}}{2}$ & $\pi r$ (solo el arco) \\
+Trapecio (bases $B,b$; altura $h$) & $\dfrac{(B+b)\,h}{2}$ & suma de los lados \\
+\bottomrule
+\end{tabular}
+
+%=====================================================
+\section*{4. Patrones típicos de prueba}
+
+\begin{tabular}{@{}L{5.6cm}L{4.6cm}L{4.6cm}@{}}
+\toprule
+\textbf{Problema} & \textbf{Se optimiza} & \textbf{Restricción} \\ \midrule
+Caja a partir de una hoja $L\times L$, cortando cuadrados de lado $x$ (ej.~3) & $V=x\,(L-2x)^{2}$ & ya incluida;\newline dominio $0<x<\tfrac{L}{2}$ \\
+Caja de base cuadrada con volumen fijo $V_0$ y mínimo material & $A=x^{2}+4xh$ & $x^{2}h=V_0$ \\
+Lata cilíndrica con volumen fijo y mínimo metal & $A=2\pi r^{2}+2\pi r h$ & $\pi r^{2}h=V_0$ \\
+Cerca junto a un edificio (ej.~7) & Costo $=3x+2\cdot 2y$ & $x\,y=\text{área}$ \\
+Rectángulo con perímetro fijo y área máxima & $A=x\,y$ & $2x+2y=P$ \\
+\bottomrule
+\end{tabular}
+
+\bigskip
+\fbox{\parbox{0.96\linewidth}{\textbf{Método general}
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item Dibujar y nombrar las variables (con unidades).
+\item Escribir la fórmula que se optimiza y la restricción.
+\item Despejar una variable de la restricción (casi siempre $h$ o $y$) y reemplazarla: la función queda de \textbf{una sola variable}.
+\item Fijar el dominio con sentido físico (medidas $>0$).
+\item Derivar, igualar a $0$ y descartar los puntos fuera del dominio.
+\item Justificar que es máximo o mínimo: signo de $f'$, signo de $f''$ o evaluación en los extremos del intervalo.
+\item Responder \textbf{todo} lo que se pregunta, con unidades.
+\end{enumerate}}}
+
+\end{document}

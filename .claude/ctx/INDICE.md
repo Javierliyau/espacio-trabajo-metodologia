@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 10:21. 467 archivos, ~131955.9k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 14:50. 468 archivos, ~131956.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -250,6 +250,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 10:21. 467 archivos, ~131
 | 1.1k | 68 | `trabajo/espaciado/plan2.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 67 | `trabajo/espaciado/plan.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L10; sesiones disponibles (inicio, minutos, e L27 |
 | 1.1k | 68 | `trabajo/espaciado/plan6.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
+| 1.1k | 25 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 1.1k | 40 | `trabajo/micro/2026-10-21-simulacro-PAUTA-no-abrir.md` | PAUTA del simulacro del Control 1 (21-10 L1; Comentes L3; Desarrollos L9; Matemático L17; Hitos de corrección del matemático (40) L38 |
 | 1.1k | 50 | `trabajo/econometria-ii-demre/LEEME.md` | Econometría II: trabajo práctico, etapa  L1; Carpetas L7; Archivos en `datos/crudos/` L20; Dos advertencias que salen de los libros L35; Cómo se conectan los archivos L40; Base final (2-10-2026) L45 |
 | 1.1k | 54 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.tex` |  |
@@ -269,7 +270,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 10:21. 467 archivos, ~131
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
 | 994 | 39 | `trabajo/macro/editar_pep1.py` |  |
 | 975 | 26 | `trabajo/espaciado/edit_agenda.py` |  |
-| 971 | 24 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 956 | 76 | `trabajo/p3a-woe-practica/3A-woe-iv.tex` |  |
 | 951 | 56 | `trabajo/overleaf-etapa1/guion-javier-final.md` | Guion final de Javier · láminas 3, 9 y 1 L1; Lámina 3 · Fuentes de datos · 40 s L9; Lámina 9 · Descriptivas · 25 s (solo si  L21; Lámina 10 · Conclusiones · 40 s L29; Lámina 11 · Cierre · 5 s L38; Si te preguntan L44 |
 | 949 | 91 | `trabajo/revision-05/prueba.R` | rutas relativas a la carpeta del proyect L5 |
@@ -312,6 +312,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 10:21. 467 archivos, ~131
 | 734 | 35 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.md` | Control 1 · Microeconomía II · 2026-2 ·  L9; PIII.a · 20 pts · equilibrio de monopoli L15; PIII.b · 20 pts · pérdida irrecuperable  L27 |
 | 726 | 40 | `trabajo/etapa2-final/correr.R` | camino del codigo (automatico) ya corrid L17; camino del grupo: NEM, RANKING, luego IN L19; consistencia L34 |
 | 725 | 145 | `trabajo/micro/2026-11-01-manual-control-1.json` |  |
+| 706 | 39 | `trabajo/econometria/2026-11-29-E2prima.tex` |  |
 | 702 | 59 | `trabajo/nota-r-david/salida2.txt` | A tibble: 2 × 3 L19; A tibble: 2 × 3 L24 |
 | 698 | 78 | `trabajo/econometria-ii-demre/scripts/05-base-david.R` |  |
 | 692 | 27 | `trabajo/seccion_3bis.md` | 3 bis. Calendario reajustado (19-11, Esc L1 |

@@ -34,6 +34,7 @@ Llegar a las PEP del 9 al 20-12 con la mejor nota por minuto, sin pasar de 2 h 2
 Hacer hoy la **base del dom 29**: E2′ (corregir E2 con la pauta, apuesta 1-3 por inciso) y E3 (P3 a-b), cerrando con puntos, nota proyectada y hora anotada (`semanas/2026-11-23.md`, dom 29). Después, escribirle a Ana por Bauman.
 
 ## Pendientes
+- Balance del semestre (29-11): notas oficiales: Micro C1 5,2, Sociología P1 5,5 y Macro C1 2,1 y C2 6,7 (estas dos llegaron el 29-11; el C1 se puede descartar porque cuentan 3 de 5). En la marcha blanca: pedir ver el C1 de Macro corregido y compararlo con la pauta del banco; confirmar cuántos controles de Macro quedan después del paro; reclamar la nota de la Etapa 1 de Econometría; confirmar cuánto pesa cada control de Micro (¿10 %?) y la PEP 1 de Historia (el programa dice 30 %, el plan 35 %).
 - Informe de PE: 7 sesiones fijas (I4-I10, 13,5 h) y 2 extras (X1, X2) en el §8 bis del plan. En I4 (mar 1), ajustar el calendario del propio informe a esas fechas.
 - Crear `semanas/2026-12-14.md` con `AG nueva-semana 2026-12-14`.
   - Llevar ahí lun 14 a mié 16 desde el §6 del plan: los fijos de Micro (+30 y +35) y los comodines C-μ2 y C-μ3.

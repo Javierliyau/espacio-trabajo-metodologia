@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-30 08:30. 475 archivos, ~132024.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-30 19:55. 478 archivos, ~132028.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -227,11 +227,13 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-30 08:30. 475 archivos, ~132
 | 1.4k | 33 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes-PAUTA-no-abrir.md` | PAUTA · M2 con la salida PAES · 24-10 (n L1; Hito 1 · ficha L5; Hito 2 L12; Hito 3 · E7 (ítems 1, 2 y 4; el 3 ya es  L26; Puntaje sugerido (por hito, sobre 5) L32 |
 | 1.4k | 39 | `trabajo/espaciado/sec3v3.md` | 3. Las 10 sesiones · versión 3: PEP de d L1 |
 | 1.4k | 44 | `trabajo/espaciado/sec3.md` | 3. Las 10 sesiones, optimizadas (≈ 5 h 1 L1 |
+| 1.4k | 85 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica-z.tex` |  |
 | 1.4k | 106 | `trabajo/nota-r-david/salida_v7_parche.txt` | A tibble: 2 × 3 L16; A tibble: 2 × 3 L21 |
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
 | 1.4k | 60 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes.md` | Econometría II · M2 con la salida PAES · L1; Caso real · «Las tres notas y el colegio L5; Hito 1 · Ficha de 5 líneas, de memoria ( L19; Hito 2 · Pregunta tipo PEP con la salida L29; Hito 3 · E7, para comentar (criterio) (1 L54 |
 | 1.3k | 98 | `trabajo/revision-05/david.R` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
+| 1.3k | 84 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica.tex` |  |
 | 1.3k | 87 | `trabajo/econometria-ii-logit/agregar_cd.py` | ---------- (c) ---------- L27; ---------- (d) ---------- L61 |
 | 1.3k | 95 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/05_bivariado.csv` |  |
 | 1.3k | 109 | `trabajo/econometria-ii-demre/scripts/02-construir-base.R` | los archivos del DEMRE vienen con ; y co L9; VIA: 1 regular, 2 BEA, 3 PACE, 4 +MC L15; TIPO_MATRICULA: 1 postulacion regular, 2 L17; SITUACION_EGRESO: 1 es promocion del año L21; los de preferencia 0 no vienen de postul L24; postulaciones trae una fila por preferen L27; left_join deja a todos los postulantes,  L34; puntajes repite columnas del colegio que L39; +12 |
@@ -246,6 +248,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-30 08:30. 475 archivos, ~132
 | 1.2k | 105 | `trabajo/macro/ficha-control-2-gemini-original.json` |  |
 | 1.2k | 61 | `trabajo/2026-11-18-sesion-base-1000.tex` |  |
 | 1.2k | 105 | `trabajo/econometria-ii-demre/scripts/09-corregido-local.R` | El 99 es "prefiero no responder": se pas L10; antes de cualquier group_by(RBD) L11; Se sacan los alumnos sin RBD para que no L19; al pegar las variables quedan con NA. L20; Mediana y no promedio: los tramos de ing L21; Y (segun el profesor): 1 si se matriculo L79; 0 si quedo en la 4a o mas abajo L80; Sin RBD no se conoce la rama: queda NA y L84; +1 |
+| 1.1k | 54 | `trabajo/econometria/2026-11-30-E4.tex` |  |
 | 1.1k | 97 | `trabajo/econometria-ii-etapa2/salida-exportar.txt` |  |
 | 1.1k | 78 | `trabajo/macro/M1-comentes-en-frio.md` | M1 · Los 20 comentes en frío · Macro II, L1; Reglas L5; Parte I (del ayudante B. Puntarelli) L13; Hoja de respuestas L45; Corrección (10 min, recién al terminar l L74 |
 | 1.1k | 175 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/campeon.json` |  |

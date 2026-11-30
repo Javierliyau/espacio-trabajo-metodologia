@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage{pifont}
+\newcommand{\si}{\ding{51}}
+\newcommand{\no}{\ding{55}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ok}{\hfill $\square$\,\si\enspace $\square$\,\no}
+\begin{document}
+\begin{center}\Large\textbf{E4 · Econometría II · lun 30-11}\par\smallskip
+\normalsize Calentamiento 5-10 min + P3 c-e: 10 pts · 14 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\end{center}
+
+\subsection*{Calentamiento: errores tapados (de \texttt{errores-pep1.md})}
+Responder de memoria, sin mirar la lista. Después se corrige con la lista y se marca \si{} o \no{} (con 2 \si{} seguidos, el ítem sale).
+\begin{enumerate}[label=\textbf{\#\arabic*},leftmargin=*,itemsep=8pt]
+\item[\textbf{\#1}] Escriba la fórmula del WOE de un tramo, con su escala. Si \%B $=0,30$ y \%M $=0,15$, ¿cuánto vale? \ok
+\item[\textbf{\#13}] Escriba la frase completa para interpretar un $\hat\beta$ de MCO (no olvide ninguna de sus partes). \ok
+\item[\textbf{\#19}] Logit con $y=1$: \emph{paga}. El coeficiente de DESERTO es $-1,3$. ¿Qué mide $e^{-1,3}$ y cómo se interpreta? ¿Por qué está mal decir que desertar «reduce en 130\,\% la probabilidad de pagar»? \ok
+\item[\textbf{\#20}] Si se reestima el mismo logit con $y=1$: \emph{en mora}, ¿qué pasa con cada coeficiente (constante incluida) y con sus errores estándar? ¿Cómo se obtiene la nueva probabilidad a partir de la anterior? \ok
+\item[\textbf{\#21}] Fórmula de la exactitud. ¿Qué exactitud tiene el modelo ingenuo «nadie cae en mora» si hay 1.500 al día de 2.000? ¿Qué enseña eso? \ok
+\item[\textbf{\#22}] Fórmula del F1. \ok
+\item[\textbf{\#23}] En una pregunta de WOE como la P3 a), ¿qué dos cosas hay que escribir \textbf{antes} de la tabla? \ok
+\end{enumerate}
+
+\newpage
+\subsection*{P3 (continuación). Scoring: WOE, IV y escalamiento}
+Un banco tramifica el \textbf{número de consultas} de otras instituciones a la deuda del cliente en los últimos 6 meses, en una muestra de desarrollo de 10.000 créditos ($y=1$: \textbf{malo}). Los resultados de a) y b) (ya hechos en E3) se dan como dato.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrcccc}\toprule
+Consultas & Buenos & Malos & \%B & \%M & WOE & Tasa de malos\\ \midrule
+0 & 3.200 & 500 & 0,400 & 0,250 & 47,0 & 13,5\,\%\\
+1 & 2.000 & 400 & 0,250 & 0,200 & 22,3 & 16,7\,\%\\
+2-3 & 1.600 & 500 & 0,200 & 0,250 & $-22,3$ & 23,8\,\%\\
+4-5 & 600 & 100 & 0,075 & 0,050 & 40,5 & 14,3\,\%\\
+6 o más & 600 & 500 & 0,075 & 0,250 & $-120,4$ & 45,5\,\%\\ \midrule
+Total & 8.000 & 2.000 & 1 & 1 & & 20,0\,\%\\ \bottomrule
+\end{tabular}
+\par\smallskip IV $=0,3136$ (poder predictivo fuerte).
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=14pt,start=3]
+\item ¿El WOE es monótono? Corrija la tramificación, recalcule el WOE del tramo nuevo y el IV. ¿Cambia la clasificación del poder predictivo? ¿Vale la pena el cambio? \pts{4}
+\item Con la tramificación corregida: ¿con qué valor entra en el logit woeizado un cliente con 5 consultas? ¿Cuántos $\beta$ se estiman si la variable entra como factor? ¿Qué signo espera del $\hat\beta$ woeizado? \pts{2}
+\item El banco escala el \emph{score} así: 620 puntos equivalen a odds de 40:1 (buenos:malos) y PDO $=30$. Calcule el Factor y el Offset, el puntaje de las odds 80:1 y 20:1, y la probabilidad máxima de ser malo que acepta una política de aprobar desde 560 puntos. \pts{4}
+\end{enumerate}
+
+\vfill
+\textbf{Al terminar:} corregir con la pauta (\texttt{2026-11-17-pep1-version-final-2-bloques-pauta.pdf}, P3 c-e) · puntaje \underline{\hspace{1.2cm}}/10 · hora \underline{\hspace{1.5cm}} · errores nuevos a \texttt{errores-pep1.md}.
+\end{document}

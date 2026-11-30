@@ -1,0 +1,85 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage{amsmath,lmodern,icomma,pgfplots}
+\pgfplotsset{compat=1.18}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+% Lambda(z) y su pendiente Lambda(z)(1-Lambda(z))
+\pgfmathdeclarefunction{L}{1}{\pgfmathparse{1/(1+exp(-#1))}}
+\pgfmathdeclarefunction{dL}{1}{\pgfmathparse{L(#1)*(1-L(#1))}}
+\begin{document}
+\begin{center}\Large\textbf{Ayudantía 5 · P1 c) · La curva logística con $z$ en el eje}\par\smallskip
+\normalsize $P=\Lambda(z)=\dfrac{e^{z}}{1+e^{z}}$, \quad con $z=-3+1{,}2\,X$ \quad($X$ = horas de estudio, $y=1$: aprueba)\end{center}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=8.6cm,
+  xmin=-5.5, xmax=5.5, ymin=0, ymax=1.05,
+  xlabel={$z$}, ylabel={$P(\text{aprobar})=\Lambda(z)$},
+  xtick={-5,-3,-1.8,0,1.8,3,5}, xticklabels={$-5$,$-3$,{$-1{,}8$},0,{$1{,}8$},3,5},
+  ytick={0,0.142,0.5,0.858,1},
+  yticklabels={0,{0,142},{0,5},{0,858},1},
+  grid=major, grid style={gray!20},
+  axis lines=left, clip=false,
+  title={\textbf{Arriba: la probabilidad.} Centro de la curva en $z=0$, $P=0{,}5$},
+]
+\addplot[very thick, blue!70!black, domain=-5.5:5.5, samples=200] {L(x)};
+\addplot[dashed, gray, domain=-5.5:5.5] {0.5};
+\draw[dashed, gray] (axis cs:0,0) -- (axis cs:0,1.02);
+% tangentes (pendiente respecto de z)
+\addplot[thick, red!75!black, domain=-3.1:-0.5] {0.142+0.1218*(x+1.8)};
+\addplot[thick, red!75!black, domain=0.5:3.1] {0.858+0.1218*(x-1.8)};
+\addplot[thick, orange!90!black, domain=-1.1:1.1] {0.5+0.25*x};
+% guias
+\draw[dotted, thick] (axis cs:-1.8,0) -- (axis cs:-1.8,0.142);
+\draw[dotted, thick] (axis cs:1.8,0) -- (axis cs:1.8,0.858);
+\draw[dotted, thick] (axis cs:-3,0) -- (axis cs:-3,0.047);
+% puntos
+\addplot[only marks, mark=*, mark size=2.6pt, red!75!black] coordinates {(-1.8,0.142) (1.8,0.858)};
+\addplot[only marks, mark=*, mark size=3pt, orange!90!black] coordinates {(0,0.5)};
+\addplot[only marks, mark=o, mark size=2.4pt, black] coordinates {(-3,0.047)};
+% rotulos
+\node[anchor=south east, font=\small, align=right, red!75!black] at (axis cs:1.55,0.9)
+  {$z=1{,}8$ ($X=4$): $P=0{,}858$\\pendiente $=0{,}858\cdot0{,}142=0{,}122$};
+\draw[->, red!75!black] (axis cs:2.05,0.30) -- (axis cs:-1.68,0.142);
+\node[anchor=west, font=\small, align=left, red!75!black] at (axis cs:2,0.30)
+  {$z=-1{,}8$ ($X=1$): $P=0{,}142$\\pendiente $=0{,}142\cdot0{,}858=0{,}122$};
+\draw[->, orange!90!black] (axis cs:2.25,0.58) -- (axis cs:0.12,0.5);
+\node[anchor=south west, font=\small, align=left, orange!90!black] at (axis cs:2.2,0.53)
+  {$z=0$ ($X=2{,}5$): $P=0{,}5$\\punto de inflexión: pendiente máxima\\$=0{,}5\cdot0{,}5=0{,}25$};
+\draw[->] (axis cs:-4,0.2) -- (axis cs:-3.08,0.055);
+\node[anchor=south, font=\footnotesize, inner sep=1pt] at (axis cs:-4,0.2) {$z=-3$ ($X=0$): $P=0{,}047$};
+\end{axis}
+\end{tikzpicture}
+
+\bigskip
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=6.2cm,
+  xmin=-5.5, xmax=5.5, ymin=0, ymax=0.29,
+  xlabel={$z$}, ylabel={$\Lambda(z)\,[1-\Lambda(z)]$},
+  xtick={-5,-3,-1.8,0,1.8,3,5}, xticklabels={$-5$,$-3$,{$-1{,}8$},0,{$1{,}8$},3,5},
+  ytick={0,0.05,0.1,0.122,0.2,0.25}, yticklabels={0,{0,05},{0,10},{0,122},{0,20},{0,25}},
+  grid=major, grid style={gray!20},
+  axis lines=left, clip=false,
+  title={\textbf{Abajo: la pendiente de la curva} en cada $z$ (densidad logística)},
+]
+\addplot[very thick, green!45!black, domain=-5.5:5.5, samples=200] {dL(x)};
+\addplot[dashed, red!75!black, domain=-1.8:1.8] {0.1218};
+\draw[dotted, thick] (axis cs:0,0) -- (axis cs:0,0.25);
+\addplot[only marks, mark=*, mark size=2.6pt, red!75!black] coordinates {(-1.8,0.1218) (1.8,0.1218)};
+\addplot[only marks, mark=*, mark size=3pt, orange!90!black] coordinates {(0,0.25)};
+\node[anchor=south, font=\small, orange!90!black, fill=white, inner sep=1.5pt] at (axis cs:0,0.255) {máximo en $z=0$: $0{,}25$};
+\node[anchor=south, font=\small, red!75!black, fill=white, inner sep=1.5pt] at (axis cs:0,0.128) {iguales en $z=\pm1{,}8$: $0{,}122$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\textbf{Cómo leerlo.} Con $z$ en el eje, la curva no depende de los números del ejercicio: es siempre la misma $\Lambda(z)$, centrada en $z=0$, donde $P=0{,}5$, la curva cambia de curvatura (punto de inflexión) y su pendiente es máxima, $0{,}5\cdot0{,}5=0{,}25$. Es simétrica: $\Lambda(-z)=1-\Lambda(z)$, por eso $z=-1{,}8$ y $z=+1{,}8$ dan $P=0{,}142$ y $0{,}858$, que suman 1, y la misma pendiente, $0{,}122$.
+
+\textbf{Del eje $z$ al eje $X$.} Como $z=-3+1{,}2X$, una hora más sube $z$ en $\beta=1{,}2$; el efecto marginal en $X$ es la pendiente en $z$ multiplicada por $\beta$: en $X=1$ y $X=4$, $1{,}2\cdot0{,}122=\mathbf{0{,}146}$; en el centro, $1{,}2\cdot0{,}25=\mathbf{0{,}30}$ (es decir, $\beta/4$).
+\end{document}

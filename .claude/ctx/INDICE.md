@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 18:53. 474 archivos, ~132022.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-30 08:30. 475 archivos, ~132024.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -191,6 +191,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-11-29 18:53. 474 archivos, ~132
 | 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
+| 2.2k | 194 | `trabajo/2026-11-29-formulario-volumenes-areas.tex` |  |
 | 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
 | 2.2k | 104 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.tex` |  |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |

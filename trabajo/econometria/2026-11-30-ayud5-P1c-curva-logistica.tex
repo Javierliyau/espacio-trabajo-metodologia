@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage{amsmath,lmodern,icomma,pgfplots}
+\pgfplotsset{compat=1.18}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+% P(X) y efecto marginal del logit z = -3 + 1,2 X
+\pgfmathdeclarefunction{P}{1}{\pgfmathparse{1/(1+exp(3-1.2*#1))}}
+\pgfmathdeclarefunction{EM}{1}{\pgfmathparse{1.2*P(#1)*(1-P(#1))}}
+\begin{document}
+\begin{center}\Large\textbf{Ayudantía 5 · P1 c) · La curva logística y el efecto marginal}\par\smallskip
+\normalsize Logit $\hat z=-3+1{,}2\,X$ ($X$ = horas de estudio, $y=1$: aprueba) \quad·\quad efecto marginal $=\beta\,P(1-P)$\end{center}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=8.6cm,
+  xmin=-1, xmax=7, ymin=0, ymax=1.05,
+  xlabel={$X$ (horas de estudio)}, ylabel={$P(\text{aprobar})$},
+  xtick={0,1,2.5,4,5,6,7}, xticklabels={0,1,{2,5},4,5,6,7},
+  ytick={0,0.142,0.25,0.5,0.75,0.858,1},
+  yticklabels={0,{0,142},{0,25},{0,5},{0,75},{0,858},1},
+  grid=major, grid style={gray!20},
+  axis lines=left, clip=false,
+  title={\textbf{Arriba: la probabilidad.} La pendiente de la curva es el efecto marginal},
+]
+% curva
+\addplot[very thick, blue!70!black, domain=-1:7, samples=200] {P(x)};
+% corte 0,5
+\addplot[dashed, gray, domain=-1:7] {0.5};
+% tangentes
+\addplot[thick, red!75!black, domain=0:2] {0.142+0.146*(x-1)};
+\addplot[thick, red!75!black, domain=3:5] {0.858+0.146*(x-4)};
+\addplot[thick, orange!90!black, domain=1.75:3.25] {0.5+0.30*(x-2.5)};
+% guias verticales
+\draw[dotted, thick] (axis cs:1,0) -- (axis cs:1,0.142);
+\draw[dotted, thick] (axis cs:4,0) -- (axis cs:4,0.858);
+\draw[dotted, thick] (axis cs:2.5,0) -- (axis cs:2.5,0.5);
+% puntos
+\addplot[only marks, mark=*, mark size=2.6pt, red!75!black] coordinates {(1,0.142) (4,0.858)};
+\addplot[only marks, mark=*, mark size=2.6pt, orange!90!black] coordinates {(2.5,0.5)};
+\addplot[only marks, mark=o, mark size=2.4pt, black] coordinates {(0,0.0474)};
+% rotulos
+\draw[->, red!75!black] (axis cs:4.35,0.16) -- (axis cs:1.12,0.142);
+\node[anchor=west, font=\small, align=left, red!75!black] at (axis cs:4.3,0.17)
+  {$X=1$: $z=-1{,}8$, $P=0{,}142$\\pendiente $=1{,}2\cdot0{,}142\cdot0{,}858=0{,}146$};
+\node[anchor=south east, font=\small, align=right, red!75!black] at (axis cs:3.95,0.88)
+  {$X=4$: $z=1{,}8$, $P=0{,}858$\\pendiente $=1{,}2\cdot0{,}858\cdot0{,}142=0{,}146$};
+\draw[->, orange!90!black] (axis cs:4.35,0.40) -- (axis cs:2.62,0.49);
+\node[anchor=west, font=\small, align=left, orange!90!black] at (axis cs:4.3,0.39)
+  {$X=2{,}5$: $z=0$, $P=0{,}5$\\pendiente máxima $=\beta/4=0{,}30$};
+\node[anchor=south east, font=\footnotesize, inner sep=1pt] at (axis cs:-0.02,0.055) {$X=0$: $P=0{,}047$};
+\node[anchor=south east, font=\footnotesize, gray] at (axis cs:7,0.5) {corte 0,5};
+\end{axis}
+\end{tikzpicture}
+
+\bigskip
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=6.2cm,
+  xmin=-1, xmax=7, ymin=0, ymax=0.34,
+  xlabel={$X$ (horas de estudio)}, ylabel={$\partial P/\partial X$},
+  xtick={0,1,2.5,4,5,6,7}, xticklabels={0,1,{2,5},4,5,6,7},
+  ytick={0,0.1,0.146,0.2,0.3}, yticklabels={0,{0,10},{0,146},{0,20},{0,30}},
+  grid=major, grid style={gray!20},
+  axis lines=left, clip=false,
+  title={\textbf{Abajo: el efecto marginal} $1{,}2\,P(1-P)$ en cada $X$},
+]
+\addplot[very thick, green!45!black, domain=-1:7, samples=200] {EM(x)};
+\addplot[dashed, red!75!black, domain=1:4] {0.146};
+\draw[dotted, thick] (axis cs:2.5,0) -- (axis cs:2.5,0.30);
+\addplot[only marks, mark=*, mark size=2.6pt, red!75!black] coordinates {(1,0.146) (4,0.146)};
+\addplot[only marks, mark=*, mark size=2.6pt, orange!90!black] coordinates {(2.5,0.30)};
+\node[anchor=south, font=\small, orange!90!black] at (axis cs:2.5,0.305) {máximo: $0{,}30$ = 30 pp por hora};
+\node[anchor=north, font=\small, red!75!black] at (axis cs:2.5,0.14) {iguales: $0{,}146$ = 14,6 pp};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\textbf{Cómo leerlo.} La curva es simétrica respecto de $X=2{,}5$, el punto donde $z=0$ y $P=0{,}5$. Como $X=1$ y $X=4$ quedan a la misma distancia de ese punto ($z=-1{,}8$ y $z=+1{,}8$), $P(1-P)$ vale lo mismo en los dos ($0{,}142\cdot0{,}858=0{,}858\cdot0{,}142$) y las dos tangentes rojas son paralelas: el efecto marginal es $0{,}146$ en ambos. El efecto es mayor en el centro, donde la curva es más empinada: $\beta\cdot0{,}5\cdot0{,}5=1{,}2/4=0{,}30$. Hacia las colas la curva se aplana y el efecto tiende a 0. Por eso, en un logit, $\beta=1{,}2$ no es el efecto sobre la probabilidad (afirmación 4 de la P4).
+\end{document}

@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage[most]{tcolorbox}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{empty}
+\newcommand{\p}[1]{\textbf{[#1]}}
+\newtcolorbox{trampa}{colback=red!5,colframe=red!60!black,boxrule=0.6pt,arc=2pt,left=4pt,right=4pt,top=3pt,bottom=3pt}
+\newtcolorbox{frase}{colback=blue!5,colframe=blue!50!black,boxrule=0.6pt,arc=2pt,left=4pt,right=4pt,top=3pt,bottom=3pt}
+\newtcolorbox{atajo}{colback=green!5,colframe=green!45!black,boxrule=0.6pt,arc=2pt,left=4pt,right=4pt,top=3pt,bottom=3pt}
+\begin{document}
+\begin{center}\Large\textbf{Pauta · P3 c-e · Scoring: WOE, IV y escalamiento}\par\smallskip
+\normalsize Econometría II · PEP 1 versión final (2 bloques) · 10 pts · E4, mar 1-12\end{center}
+
+\textbf{Datos} (de a y b): muestra de 10.000 créditos, $y=1$: \textbf{malo}; tasa de malos de la cartera 20\,\%.
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrccrr}\toprule
+Consultas & Buenos & Malos & \%B & \%M & WOE & Aporte al IV\\ \midrule
+0 & 3.200 & 500 & 0,400 & 0,250 & 47,0 & 0,0705\\
+1 & 2.000 & 400 & 0,250 & 0,200 & 22,3 & 0,0112\\
+2-3 & 1.600 & 500 & 0,200 & 0,250 & $-22,3$ & 0,0112\\
+4-5 & 600 & 100 & 0,075 & 0,050 & \textbf{40,5} & 0,0101\\
+6 o más & 600 & 500 & 0,075 & 0,250 & $-120,4$ & 0,2107\\ \midrule
+Total & 8.000 & 2.000 & 1 & 1 & & \textbf{0,3136}\\ \bottomrule
+\end{tabular}
+\end{center}
+
+%-----------------------------------------------------------
+\subsection*{c) \normalsize(4 pts)}
+No es monótono: el tramo 4-5 tiene un WOE (40,5) \textbf{mayor} que 2-3 ($-22,3$), lo que contradice el signo esperado (más consultas $\Rightarrow$ más riesgo $\Rightarrow$ WOE decreciente). Se explica por pocos casos (700, solo 100 malos). \p{1}
+
+Se fusiona 2-3 con 4-5 en «2-5»: $B=2.200$ (0,275), $M=600$ (0,300);
+\[\text{WOE}=\ln\!\left(\frac{0,275}{0,300}\right)\cdot 100=\mathbf{-8,7}\qquad\p{1}\]
+Su aporte al IV es $(-0,025)(-0,0870)=0,0022$, así que
+\[\text{IV}=0,0705+0,0112+0,0022+0,2107=\mathbf{0,2945}\qquad\p{1}\]
+Ahora la variable es de poder \textbf{medio} (0,1 a 0,3). \textbf{Sí vale la pena}: se pierde un 6\,\% del IV a cambio de un WOE monótono, con sentido económico y más estable fuera de la muestra. \p{1}
+
+\begin{atajo}\textbf{¿Por qué «2-5» y no «4 o más»?} Las dos quedan monótonas; se elige la que \textbf{pierde menos IV}.
+\begin{center}\small
+\begin{tabular}{lccc}\toprule
+Fusión & WOE nuevo & Secuencia & IV\\ \midrule
+2-3 + 4-5 = «2-5» & $-8,7$ & $47,0\to22,3\to-8,7\to-120,4$ & \textbf{0,2945} (pierde 6\,\%)\\
+4-5 + 6+ = «4 o más» & $-69,3$ & $47,0\to22,3\to-22,3\to-69,3$ & 0,1968 (pierde 37\,\%)\\ \bottomrule
+\end{tabular}\end{center}
+«4 o más» diluye el tramo que más discrimina (6+, 45,5\,\% de malos, aporta 0,21 del IV).\\[2pt]
+\textbf{IV rápido:} aporte $=(\%B-\%M)\cdot\text{WOE}/100$, siempre positivo. Al fusionar:
+IV$_{\text{nuevo}}$ = IV$_{\text{viejo}}$ $-$ aportes fusionados $+$ aporte nuevo $=0,3136-0,0112-0,0101+0,0022=0,2945$.
+\end{atajo}
+
+\begin{trampa}\textbf{Trampa (V/F 7 de P7):} fusionar tramos \textbf{nunca} aumenta el IV; a lo más lo mantiene. Si su IV nuevo sube, hay un error de cálculo.\end{trampa}
+
+%-----------------------------------------------------------
+\subsection*{d) \normalsize(2 pts)}
+El cliente con 5 consultas cae en «2-5» y entra con $\mathbf{-8,7}$ (o $-0,087$ si el WOE va sin $\times100$). \p{0,5}
+
+Como factor, la variable tendría 4 tramos y \textbf{3 $\beta$} (uno se omite como base); woeizada, \textbf{1 $\beta$}. \p{0,5}
+
+Con $y=1$ malo y WOE $=\ln(\%B/\%M)$, un WOE alto significa menos riesgo, así que se espera $\hat\beta$ \textbf{negativo}. \p{1}
+
+\begin{trampa}Usar 40,5 (el WOE del tramo viejo 4-5): esa tramificación ya no existe. Si $y=1$ fuera \emph{bueno}, el signo esperado sería positivo.\end{trampa}
+
+%-----------------------------------------------------------
+\subsection*{e) \normalsize(4 pts)}
+\[\text{Score}=\text{Offset}+\text{Factor}\cdot\ln(\text{odds}),\qquad \text{odds}=\text{buenos:malos}\]
+\[\text{Factor}=\frac{\text{PDO}}{\ln 2}=\frac{30}{0,6931}=\mathbf{43,28};\qquad
+\text{Offset}=620-43,28\cdot\ln 40=620-159,66=\mathbf{460,34}\qquad\p{1,5}\]
+Odds 80:1 $\to$ $620+30=\mathbf{650}$; odds 20:1 $\to$ $620-30=\mathbf{590}$ (PDO: duplicar las odds suma 30 puntos). \p{1}
+
+Con 560:
+\[\ln(\text{odds})=\frac{560-460,34}{43,28}=2,3026\ \Rightarrow\ \text{odds}=\mathbf{10}\ \text{(10 buenos por malo)}\]
+\[\Rightarrow\ P(\text{malo})=\frac{1}{1+10}=\mathbf{0,0909}\qquad\p{1}\]
+\begin{frase}Aprobar desde 560 puntos significa aceptar clientes con hasta un 9,09\,\% de probabilidad de ser malos. \p{0,5}\end{frase}
+
+\begin{atajo}\textbf{Atajo PDO:} $560=620-60=$ dos PDO hacia abajo $\Rightarrow$ las odds se dividen por 2 dos veces: $40\to20\to10$. Sin logaritmos.\end{atajo}
+\begin{trampa}Usar $\log_{10}$ en vez de $\ln$ · confundir odds 10:1 con «10\,\%» · calcular $P(\text{malo})=1/10$ en vez de $1/11$.\end{trampa}
+
+\vfill
+\textbf{Total: 10 pts.} Vuelve tapado el jue 3-12 (+2): cada \textbf{[\,]} es un punto que debe salir sin mirar.
+\end{document}

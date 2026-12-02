@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:41. 491 archivos, ~132089.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:43. 492 archivos, ~132090.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -287,6 +287,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:41. 491 archivos, ~132
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
 | 995 | 42 | `trabajo/hist-pred/parche.py` |  |
 | 994 | 39 | `trabajo/macro/editar_pep1.py` |  |
+| 979 | 45 | `trabajo/hist/editar_plan_mazo.py` |  |
 | 975 | 26 | `trabajo/espaciado/edit_agenda.py` |  |
 | 956 | 76 | `trabajo/p3a-woe-practica/3A-woe-iv.tex` |  |
 | 951 | 56 | `trabajo/overleaf-etapa1/guion-javier-final.md` | Guion final de Javier · láminas 3, 9 y 1 L1; Lámina 3 · Fuentes de datos · 40 s L9; Lámina 9 · Descriptivas · 25 s (solo si  L21; Lámina 10 · Conclusiones · 40 s L29; Lámina 11 · Cierre · 5 s L38; Si te preguntan L44 |

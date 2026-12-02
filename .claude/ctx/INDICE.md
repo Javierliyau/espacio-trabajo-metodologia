@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 17:08. 495 archivos, ~132094.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 19:18. 498 archivos, ~132101.1k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -175,6 +175,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 17:08. 495 archivos, ~132
 | 2.8k | 107 | `trabajo/overleaf-etapa1/guion-presentacion.tex` |  |
 | 2.8k | 287 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-esqueleto.tex` | codigo del grupo L284 |
 | 2.8k | 267 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-grupo.log` |  |
+| 2.8k | 100 | `trabajo/politica-economica/2026-12-02-PE1-caso-real-EEUU.md` | PE-1 · Caso real: Estados Unidos, 2008-2 L1; 1. 2008-2012: la crisis rompe el manual  L7; 2. El diagnóstico de fondo · El-Erian (2 L19; 3. Marzo 2025: el caos arancelario · Str L26; 4. Octubre 2025: el trilema de la Fed ·  L32; 5. Noviembre 2025: ¿qué viene en 2026? · L38; 6. Marzo 2026: la guerra con Irán · El-E L44; Preguntas (alternativas) L53 |
 | 2.8k | 164 | `trabajo/micro/2026-10-21-formulario-resumen-control-1.tex` |  |
 | 2.7k | 233 | `trabajo/revR/salida2.txt` |  |
 | 2.7k | 166 | `trabajo/econometria-ii-demre/informe/_editar3.py` | --- 1 Introducción --------------------- L10; --- 3.3 Filtros ------------------------ L22; --- 3.4 Observaciones ------------------ L35; --- 4 Variable de respuesta ------------ L51; --- 5.2 Dummies ------------------------ L77; --- 6 Datos sin información ------------ L85; --- 7 Definición de las variables ------ L99; --- 8 Base final ----------------------- L111; +1 |
@@ -197,6 +198,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 17:08. 495 archivos, ~132
 | 2.2k | 194 | `trabajo/2026-11-29-formulario-volumenes-areas.tex` |  |
 | 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
 | 2.2k | 104 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.tex` |  |
+| 2.1k | 92 | `trabajo/politica-economica/2026-12-02-PE1-caso-tata.md` | PE-1 · «La Fed explicada a la Tata» · ~1 L1; El caso L3; Preguntas L57 |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-macro-0927.md` | Semana 9-11 al 15-11-2026 L1 |
@@ -211,6 +213,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 17:08. 495 archivos, ~132
 | 1.9k | 110 | `trabajo/libro/estilo_libro.py` | Genera versiones "pagina de libro" del s L1; El cuerpo (enunciados, numeros, puntajes L2; la portada del capitulo y la caja de ins L3 |
 | 1.8k | 71 | `trabajo/semana-2026-10-26.bak.md` | Semana 26-10 al 1-11-2026 L1 |
 | 1.8k | 179 | `trabajo/econometria-ii-demre/scripts/04-base-grupo.R` | Base de datos de matriculados, proceso d L2; Fuente: DEMRE, https://demre.cl/portales L3; Integrantes: L4; abrir econometria-ii-demre.Rproj para qu L10; df1: datos del estudiante y de su colegi L20; RBD es el codigo del colegio y SITUACION L21; RAMA_EDUCACIONAL, FECHA_NACIMIENTO, ANYO L22; df2: notas de enseñanza media y puntajes L29; +23 |
+| 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |

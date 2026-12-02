@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 09:30. 480 archivos, ~132032.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132034.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -182,6 +182,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 09:30. 480 archivos, ~132
 | 2.5k | 136 | `trabajo/micro/2026-11-01-datos-control-1.py` | Reemplaza la ficha del Control 1 de Micr L1; Uso: python este.py ficha / dominio / ma L2 |
 | 2.5k | 151 | `trabajo/espaciado/joint_1bloque.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
 | 2.5k | 151 | `trabajo/espaciado/joint_v2econ.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
+| 2.4k | 36 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.4k | 63 | `trabajo/espaciado/bot.md` | 4. Las sesiones, día a día L1; 5. Jueves 12, minuto a minuto L17; 6. Reglas de ajuste L31; 7. Cómo se calculó L40 |
 | 2.4k | 86 | `trabajo/semana-2026-10-26.bak2.md` | Semana 26-10 al 1-11-2026 L1 |
 | 2.4k | 204 | `trabajo/micro/2026-10-21-pauta-matematico-control-2026-1.tex` |  |
@@ -198,7 +199,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 09:30. 480 archivos, ~132
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-macro-0927.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.0k | 161 | `trabajo/etapa2-final/salida.txt` |  |
-| 2.0k | 33 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
+| 2.0k | 33 | `trabajo/econometria/e5-foto/errores-pep1.bak.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.0k | 170 | `trabajo/revR/salida3.txt` |  |
 | 2.0k | 143 | `trabajo/micro/2026-11-01-prueba-parche.py` | Prueba el parche sobre una copia del ban L1; 1. parcial: la ficha de memoria queda ma L42; 2. ficha real L63; 3. dominio: la migracion y el retorno te L72; 4. corregir: original intacta, vigente c L85; 5. dominio de practica L100; 6. manual L107; 7. tablero en la copia L122; +1 |
 | 1.9k | 112 | `trabajo/p3a-woe-practica/3B-pauta.tex` |  |

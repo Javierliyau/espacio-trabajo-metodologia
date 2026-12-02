@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132034.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:09. 489 archivos, ~132087.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -29,6 +29,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | ⚠ 90.8k | 4049 | `trabajo/econometria-ii-demre/trabajo-08.log` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 6 L103; ℹ 317,690 more rows L116; +20 |
 | ⚠ 88.2k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/7-estadisticas-seleccion/ADM2026_INDICADORES_POR_CARRERA_PROMEDIO_OBLIGATORIAS_20260116.csv` |  |
 | ⚠ 86.8k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/6-oferta-academica/OfertaAcadémica_Admisión2026.csv` |  |
+| ⚠ 30.6k | 1742 | `trabajo/hist-pred/L9.txt` |  |
 | ⚠ 28.8k | 2004 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; ---------------------------------------- L68; ---------------------------------------- L114; ---------------------------------------- L234; ---------------------------------------- L398; ---------------------------------------- L519; ---------------------------------------- L573; +31 |
 | ⚠ 25.2k | 1 | `trabajo/macro/datos-africa/NY.GDP.PCAP.KD.json` |  |
 | ⚠ 25.1k | 1 | `trabajo/macro/datos-africa/NE.GDI.TOTL.ZS.json` |  |
@@ -37,6 +38,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | ⚠ 23.4k | 1786 | `trabajo/eco-laminas/2026-10-29-clase-evaluacion-politicas-did-panel.txt` |  |
 | ⚠ 21.3k | 1915 | `trabajo/overleaf-etapa1/main.log` |  |
 | ⚠ 21.0k | 135 | `trabajo/pistas-crudas.txt` |  |
+| ⚠ 17.6k | 1037 | `trabajo/hist-pred/L10.txt` |  |
 | ⚠ 17.5k | 1221 | `trabajo/overleaf-etapa1/log.txt` |  |
 | ⚠ 14.6k | 1367 | `trabajo/overleaf-etapa1/presentacion-grupo.log` |  |
 | ⚠ 14.3k | 1180 | `trabajo/eco-laminas/2026-10-08-clase-respuesta-binaria-roc-v2.txt` |  |
@@ -217,6 +219,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | 1.5k | 42 | `trabajo/sociologia/fallos-pep1.md` | Fallos y apuestas para el repaso del mié L1; Marx (sáb 24-10 · bloque 1: 5/5 · ronda  L6; Weber (dom 25-10 · Ronda Weber: 10/10 ·  L13; Durkheim (dom 25-10 · Ronda Durkheim: 8/ L18; Tocqueville (lun 26-10 · Ronda Tocquevil L23; Repaso de reincidentes (lun 26-10 · 5/5  L31; Simulacro de la Prueba 1 (mar 27-10 · 38 L35 |
 | 1.5k | 93 | `trabajo/p1b-logit/1B-pauta.tex` |  |
 | 1.5k | 105 | `trabajo/espaciado/opt.py` | ---------- datos ---------- L3; tema: (peso P(sale), S hoy [0=nuevo], q  L4; franjas (dias desde vie 10:00), cupo max L10 |
+| 1.5k | 141 | `trabajo/hist-pred/modelo.py` | --- Rúbrica por unidad (puntaje 0-3 en c L15; ej = ejemplo del profesor · clase = tiem L16; lect = páginas de lecturas obligatorias  L17; --- Temas dentro de cada unidad (peso re L32 |
 | 1.5k | 73 | `trabajo/econometria/2026-12-02-E5.tex` |  |
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
 | 1.5k | 84 | `trabajo/econometria/2026-12-01-E4-pauta-P3-c-e.tex` |  |
@@ -233,6 +236,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | 1.4k | 85 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica-z.tex` |  |
 | 1.4k | 106 | `trabajo/nota-r-david/salida_v7_parche.txt` | A tibble: 2 × 3 L16; A tibble: 2 × 3 L21 |
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
+| 1.4k | 57 | `trabajo/hist/2026-12-02-H1-R1-caso-y-tarjetas.md` | H1 · R1 «¿Por qué Gran Bretaña?» · caso  L1; 1. El caso (léelo una vez, 3 min) L5; 2. Las tarjetas (cópialas tal cual) L17 |
 | 1.4k | 60 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes.md` | Econometría II · M2 con la salida PAES · L1; Caso real · «Las tres notas y el colegio L5; Hito 1 · Ficha de 5 líneas, de memoria ( L19; Hito 2 · Pregunta tipo PEP con la salida L29; Hito 3 · E7, para comentar (criterio) (1 L54 |
 | 1.3k | 98 | `trabajo/revision-05/david.R` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
@@ -280,6 +284,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | 1.0k | 31 | `trabajo/espaciado/agenda_sesiones.py` |  |
 | 1.0k | 35 | `trabajo/2026-10-25-simulacro-macro-control-1-PAUTA-no-abrir.md` | PAUTA · Simulacro Control 1 Macro II (do L1; P1 (30) L5; P2 (10) L18; P3 (10) · **Falso** L23; P4 (10) · **Verdadero** (convergencia co L27; Después de corregir L31 |
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
+| 995 | 42 | `trabajo/hist-pred/parche.py` |  |
 | 994 | 39 | `trabajo/macro/editar_pep1.py` |  |
 | 975 | 26 | `trabajo/espaciado/edit_agenda.py` |  |
 | 956 | 76 | `trabajo/p3a-woe-practica/3A-woe-iv.tex` |  |
@@ -384,12 +389,14 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | 417 | 20 | `trabajo/econometria-ii-etapa2/etapa2-ejemplo-retramificar-y-etapa3.R` | Ejemplo con datos reales: retramificar,  L1; Retramificar EDAD_MESES: 3 tramos no mon L8; X que pasan el filtro IV >= 0,02 (sin IN L12 |
 | 415 | 32 | `trabajo/econometria/2026-11-29-E3.tex` |  |
 | 415 | 17 | `trabajo/etapa2-final/correr-david.R` |  |
+| 414 | 25 | `trabajo/hist-pred/final.py` |  |
 | 412 | 17 | `trabajo/econometria-ii-etapa2/etapa3-prueba.R` |  |
 | 410 | 15 | `trabajo/buzon_moore.py` | 2026-10-31 · Macro II, lectura JV 5.1 pa L6 |
 | 406 | 24 | `trabajo/espaciado/opt3.py` | pesos para DOS bloques (prediccion 31-10 L5 |
 | 397 | 31 | `trabajo/macro/2026-11-08-nota-probabilidad-pep1.md` | Nota 8-11 · recalibración de la probabil L1; Escala (60 % de exigencia, 60 pts) L4; Modelo L7; Evidencia nueva desde el 6-11 (no estaba L12; Probabilidad actualizada (antes del simu L17; Traducción simulacro → prueba (media sim L22 |
 | 391 | 16 | `trabajo/macro/pistas-pep1-2026-11-06.md` | Pistas para la PEP 1 · desde el mini rep L1 |
 | 387 | 16 | `trabajo/macro/candidatos-control-2.json` |  |
+| 379 | 28 | `trabajo/hist-pred/sensib.py` |  |
 | 375 | 19 | `trabajo/econometria-ii-etapa2/replica.py` | variante: solo REG_ANTERIOR, INV_ACTUAL, L19 |
 | 374 | 28 | `trabajo/espaciado/opt2.py` |  |
 | 372 | 18 | `trabajo/w23.py` |  |
@@ -450,6 +457,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 11:04. 481 archivos, ~132
 | 132 | 11 | `trabajo/fix_vif.py` |  |
 | 125 | 5 | `trabajo/revision-05/dic.R` |  |
 | 123 | 7 | `trabajo/econometria-ii-m1/inspeccion.R` |  |
+| 123 | 13 | `trabajo/hist-pred/arreglo.py` |  |
 | 122 | 1 | `trabajo/espaciado/v3_420.json` |  |
 | 119 | 3 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06c_edad_bins_19anios_alternativa.csv` |  |
 | 119 | 7 | `trabajo/libro/arreglar.py` |  |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 19:18. 498 archivos, ~132101.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 20:33. 499 archivos, ~132102.1k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -288,6 +288,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 19:18. 498 archivos, ~132
 | 1.0k | 77 | `trabajo/econometria-ii-logit/crear_excel.py` | Parámetros L24 |
 | 1.0k | 37 | `trabajo/micro/2026-11-04-manual-pep-1.json` |  |
 | 1.0k | 31 | `trabajo/espaciado/agenda_sesiones.py` |  |
+| 1.0k | 66 | `trabajo/macro/2026-12-02-recuperacion-y-M4.tex` |  |
 | 1.0k | 35 | `trabajo/2026-10-25-simulacro-macro-control-1-PAUTA-no-abrir.md` | PAUTA · Simulacro Control 1 Macro II (do L1; P1 (30) L5; P2 (10) L18; P3 (10) · **Falso** L23; P4 (10) · **Verdadero** (convergencia co L27; Después de corregir L31 |
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
 | 995 | 42 | `trabajo/hist-pred/parche.py` |  |

@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage{pifont}
+\newcommand{\si}{\ding{51}}
+\newcommand{\no}{\ding{55}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ok}{\hfill $\square$\,\si\enspace $\square$\,\no}
+\begin{document}
+\begin{center}\Large\textbf{E5 · Econometría II · mié 2-12}\par\smallskip
+\normalsize Calentamiento 5 min + P5 a-c: 11 pts · 18 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\par
+Hora de inicio \underline{\hspace{1.5cm}}\quad Hora de término \underline{\hspace{1.5cm}}\end{center}
+
+\subsection*{Calentamiento: errores tapados (de \texttt{errores-pep1.md})}
+Responder de memoria. Después se corrige con la pauta de la última página y se marca \si{} o \no{} (con 2 \si{} seguidos, el ítem sale de la lista).
+\begin{enumerate}[leftmargin=*,itemsep=10pt]
+\item[\textbf{\#13}] Escriba la frase completa para interpretar un $\hat\beta$ de MCO, con todas sus partes. \ok
+\item[\textbf{\#18}] Prueba de significancia de un coeficiente: escriba $H_0$, el estadístico y el valor crítico al 5\,\%. \ok
+\item[\textbf{\#2}] Escala de Siddiqi para el IV: los 4 rangos con su nombre. \ok
+\item[\textbf{\#9}] Al nombrar una amenaza a la validez, ¿con qué tiene que cerrar siempre la respuesta? \ok
+\end{enumerate}
+
+\newpage
+\subsection*{P5. DiD: la gratuidad y el acceso a la educación superior}
+La gratuidad se implementó en 2016 para estudiantes de los hogares más vulnerables (deciles 1 a 6, grupo T). Se compara la tasa de matrícula en educación superior (\%) de los egresados de enseñanza media de T con la de los deciles 7 y 8 (grupo C), que no recibieron el beneficio.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccc}\toprule
+ & 2013 & 2015 (antes) & 2017 (después)\\\midrule
+Deciles 1 a 6 (T) & 38,0 & 40,0 & 46,0\\
+Deciles 7 y 8 (C) & 52,0 & 54,5 & 56,0\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=60pt]
+\item Con 2015 y 2017, calcule el DiD y las dos comparaciones ingenuas. Explique por qué falla cada una. \pts{4}
+\item Entregue el valor y el significado de $\beta_0$, $\beta_1$, $\beta_2$ y $\beta_3$ en $Y=\beta_0+\beta_1T+\beta_2\,\text{POST}+\beta_3\,T\times\text{POST}+u$. ¿Cuánto vale $\alpha_1$ en $\Delta Y=\alpha_0+\alpha_1T+e$? \pts{4}
+\item Con $\text{ee}(\hat\beta_3)=1,8$, ¿es significativo al 5\,\%? Exprese el efecto en relación con lo que habría pasado sin gratuidad (el contrafactual). \pts{3}
+\end{enumerate}
+
+\vfill
+\textbf{Al terminar:} corregir con la pauta de la página siguiente · puntaje \underline{\hspace{1.2cm}}/11 · nota proyectada \underline{\hspace{1.2cm}} · errores nuevos a \texttt{errores-pep1.md}.
+
+\newpage
+\begin{center}\Large\textbf{Pauta · no mirar antes de terminar}\end{center}
+
+\subsection*{Calentamiento}
+\begin{itemize}[leftmargin=*,itemsep=4pt]
+\item[\#13] «Por cada unidad más de $X$, $Y$ cambia en $\hat\beta$ [unidades o pp], \textbf{en promedio, manteniendo lo demás constante}».
+\item[\#18] $\boldsymbol{H_0:\beta=0}$ (la nula es que no hay efecto); $t$ o $z=\hat\beta/\text{ee}$ de su propia fila; se rechaza si $|t|>\mathbf{1,96}$.
+\item[\#2] $<0,02$ no predictivo · $0,02$-$0,1$ débil · $0,1$-$0,3$ medio · $>0,3$ fuerte.
+\item[\#9] Con la \textbf{dirección del sesgo}: «sobrestima» o «subestima» el efecto, y por qué.
+\end{itemize}
+
+\subsection*{P5 a-c (11 pts)}
+\textbf{a)} (4) $\Delta T=46,0-40,0=6,0$; $\Delta C=56,0-54,5=1,5$; \textbf{DiD $=6,0-1,5=4,5$ pp} \textbf{[2]}. Antes-después en T: $+6$; falla porque atribuye a la gratuidad la tendencia común (la matrícula subió 1,5 pp también sin gratuidad) \textbf{[1]}. Diferencia después: $46-56=-10$; falla porque confunde el efecto con la brecha que ya existía entre los grupos ($-14,5$ en 2015) \textbf{[1]}.
+
+\medskip
+\textbf{b)} (4) $\beta_0=\bar Y_{C,\text{antes}}=\mathbf{54,5}$; $\beta_1=40,0-54,5=\mathbf{-14,5}$ (brecha inicial entre grupos); $\beta_2=\mathbf{1,5}$ (cambio en el tiempo del control: la tendencia común); $\beta_3=\mathbf{4,5}$ (efecto de la gratuidad) \textbf{[3]}. $\alpha_1=\Delta\bar Y_T-\Delta\bar Y_C=\mathbf{4,5}$: la regresión en diferencias da el mismo estimador \textbf{[1]}.
+
+\medskip
+\textbf{c)} (3) $t=4,5/1,8=\mathbf{2,5}>1,96$: significativo al 5\,\% \textbf{[1]}. Contrafactual de T sin gratuidad: $40,0+1,5=41,5$. Efecto relativo: $4,5/41,5=$ \textbf{10,8\,\%} \textbf{[1]}. Frase: «La gratuidad aumentó la tasa de matrícula de los deciles 1 a 6 en 4,5 puntos porcentuales, un 10,8\,\% más de lo que habría sido sin ella» \textbf{[1]}.
+
+\medskip
+\textbf{Trampas típicas:} decir «4,5\,\%» en vez de \textbf{pp}; olvidar la frase con el contrafactual en c); en b), dar $\beta_2$ como «efecto del tiempo en T» (es el cambio del \textbf{control}).
+
+\medskip
+\textbf{Nota proyectada} (exigencia 60\,\%, $p=$ puntaje$/11$): si $p\ge0,6$, nota $=4+7,5(p-0,6)$; si no, $1+5p$. \quad 6/11 $\to$ 3,7 · 7/11 $\to$ 4,3 · 8/11 $\to$ 5,0 · 9/11 $\to$ 5,6 · 10/11 $\to$ 6,3 · 11/11 $\to$ 7,0.
+\end{document}

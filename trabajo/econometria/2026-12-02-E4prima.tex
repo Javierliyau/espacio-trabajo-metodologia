@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage{pifont}
+\newcommand{\si}{\ding{51}}
+\newcommand{\no}{\ding{55}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ok}{\hfill $\square$\,\si\enspace $\square$\,\no}
+\begin{document}
+\begin{center}\Large\textbf{E4$'$ · Econometría II · mié 2-12 · comodín C-E1}\par\smallskip
+\normalsize Calentamiento 6 min + P3 c-e: 10 pts · 14 min · \textbf{tapado}: sin apuntes, sin pauta, sin ayuda · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\end{center}
+
+\subsection*{Calentamiento: los \textcolor{red}{rojos} y naranjos de E2$'$-E3}
+De memoria. Se corrige con la lista y se marca \si{} o \no{}.
+\begin{enumerate}[leftmargin=*,itemsep=8pt]
+\item[\textbf{\#19}] Logit con $y=1$: \emph{paga}. El coeficiente de MUJER es $-0,9$. ¿Qué mide $e^{-0,9}$ y cuánto vale? Escriba la frase. ¿Por qué está mal titular que ser mujer «reduce en 90\,\% la probabilidad de pagar»? \ok
+\item[\textbf{\#20}] Se reestima el mismo logit con $y=1$: \emph{no paga}. ¿Qué pasa con cada coeficiente (constante incluida) y con sus errores estándar? Si antes $\hat P(\text{paga})=0,82$, ¿cuánto vale ahora $\hat P(\text{no paga})$ y por qué? \ok
+\item[\textbf{\#21}] Fórmula de la exactitud. De 2.000 clientes, 1.700 están al día. ¿Qué exactitud tiene el modelo ingenuo «nadie cae en mora»? ¿Qué enseña eso? \ok
+\item[\textbf{\#22}] Fórmula del F1. Calcúlelo con precisión $0,60$ y sensibilidad $0,80$. \ok
+\item[\textbf{\#23}] En una pregunta de WOE como la P3 a), ¿qué dos cosas hay que escribir \textbf{antes} de la tabla? \ok
+\end{enumerate}
+
+\newpage
+\subsection*{P3 (variante). Scoring: WOE, IV y escalamiento}
+Un banco tramifica la \textbf{utilización de la tarjeta} (\% del cupo usado, promedio de 6 meses) en una muestra de desarrollo de 10.000 clientes ($y=1$: \textbf{malo}). Los resultados de a) y b) se dan como dato.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrcccc}\toprule
+Utilización & Buenos & Malos & \%B & \%M & WOE & Tasa de malos\\ \midrule
+0-20\,\% & 2.800 & 400 & 0,350 & 0,200 & 56,0 & 12,5\,\%\\
+20-40\,\% & 2.400 & 500 & 0,300 & 0,250 & 18,2 & 17,2\,\%\\
+40-60\,\% & 1.200 & 400 & 0,150 & 0,200 & $-28,8$ & 25,0\,\%\\
+60-80\,\% & 1.000 & 200 & 0,125 & 0,100 & 22,3 & 16,7\,\%\\
+80\,\% o más & 600 & 500 & 0,075 & 0,250 & $-120,4$ & 45,5\,\%\\ \midrule
+Total & 8.000 & 2.000 & 1 & 1 & & 20,0\,\%\\ \bottomrule
+\end{tabular}
+\par\smallskip IV $=0,3237$. Aportes al IV por tramo: $0,0839$ · $0,0091$ · $0,0144$ · $0,0056$ · $0,2107$.
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=14pt,start=3]
+\item ¿El WOE es monótono? Corrija la tramificación (justifique por qué elige esa fusión y no otra), recalcule el WOE del tramo nuevo y el IV. ¿Cambia la clasificación del poder predictivo? ¿Vale la pena el cambio? \pts{4}
+\item Con la tramificación corregida: ¿con qué valor entra en el logit woeizado un cliente que usa el 70\,\% del cupo? ¿Cuántos $\beta$ se estiman si la variable entra como factor, y por qué? ¿Qué signo espera del $\hat\beta$ woeizado? \pts{2}
+\item El banco escala el \emph{score} así: 600 puntos equivalen a odds de 50:1 (buenos:malos) y PDO $=20$. Calcule el Factor y el Offset, el puntaje de las odds 100:1 y 25:1, y la probabilidad máxima de ser malo que acepta una política de aprobar desde 540 puntos. \pts{4}
+\end{enumerate}
+
+\vfill
+\textbf{Al terminar:} mandar foto o tipear las respuestas en el chat · hora de inicio \underline{\hspace{1.5cm}} · hora de término \underline{\hspace{1.5cm}} · puntaje \underline{\hspace{1.2cm}}/10 (lo pone Claude).
+\end{document}

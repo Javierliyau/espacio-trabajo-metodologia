@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:43. 492 archivos, ~132090.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 16:10. 493 archivos, ~132091.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -263,6 +263,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 14:43. 492 archivos, ~132
 | 1.1k | 52 | `trabajo/ayud_numeros.R` | ---- germancredit L30; ---- Fatalities L49 |
 | 1.1k | 114 | `trabajo/md2tex_moore.py` |  |
 | 1.1k | 53 | `trabajo/semana-2026-11-23-antes-del-19-11.md` | Semana 23-11 al 29-11-2026 L1 |
+| 1.1k | 52 | `trabajo/econometria/2026-12-02-E4prima.tex` |  |
 | 1.1k | 74 | `trabajo/tiempo_dia.py` |  |
 | 1.1k | 69 | `trabajo/tiempo_por_ramo.py` |  |
 | 1.1k | 68 | `trabajo/espaciado/plan2.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |

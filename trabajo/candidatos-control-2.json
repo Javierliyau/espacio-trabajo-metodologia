@@ -1,0 +1,127 @@
+{
+ "fecha_declarada": "2026-12-10",
+ "fuente": "C:/Proyecto Metodologia de estudio/datos/material/microeconomia-ii/2026-12-03-prediccion-control-2-mundaca.md",
+ "nota": "Pre-registro el 3-12, tras las clases 7-8 (alcance: liderazgo en precio, Stackelberg, Cournot, Bertrand; cártel fuera).",
+ "candidatos": [
+  {
+   "id": "C-a",
+   "bloque": "comentes",
+   "texto": "Cournot con muchas empresas tiende a P=CMg",
+   "p": 0.65
+  },
+  {
+   "id": "C-b",
+   "bloque": "comentes",
+   "texto": "paradoja de Bertrand: 2 empresas P=CMg",
+   "p": 0.55
+  },
+  {
+   "id": "C-c",
+   "bloque": "comentes",
+   "texto": "Stackelberg: líder produce menos que Cournot (F)",
+   "p": 0.5
+  },
+  {
+   "id": "C-d",
+   "bloque": "comentes",
+   "texto": "liderazgo en precio: precio de monopolio (F)",
+   "p": 0.35
+  },
+  {
+   "id": "C-e",
+   "bloque": "comentes",
+   "texto": "siempre conviene mover primero / ser líder",
+   "p": 0.35
+  },
+  {
+   "id": "C-f",
+   "bloque": "comentes",
+   "texto": "Bertrand costos asimétricos: eficiente cobra bajo CMg rival",
+   "p": 0.3
+  },
+  {
+   "id": "C-g",
+   "bloque": "comentes",
+   "texto": "Cournot = Nash / funciones de reacción",
+   "p": 0.25
+  },
+  {
+   "id": "C-h",
+   "bloque": "comentes",
+   "texto": "Herfindahl / concentración",
+   "p": 0.15
+  },
+  {
+   "id": "A-a",
+   "bloque": "analisis",
+   "texto": "cuota vs poder de mercado en Cournot (1 y n empresas)",
+   "p": 0.6
+  },
+  {
+   "id": "A-b",
+   "bloque": "analisis",
+   "texto": "comparar modelos; precios vs cantidades, simultáneo vs secuencial",
+   "p": 0.55
+  },
+  {
+   "id": "A-c",
+   "bloque": "analisis",
+   "texto": "paradoja de Bertrand y supuestos que la rompen",
+   "p": 0.4
+  },
+  {
+   "id": "A-d",
+   "bloque": "analisis",
+   "texto": "liderazgo en precio: demanda residual",
+   "p": 0.35
+  },
+  {
+   "id": "A-e",
+   "bloque": "analisis",
+   "texto": "cártel no se sostiene",
+   "p": 0.1
+  },
+  {
+   "id": "M-a",
+   "bloque": "matematico",
+   "texto": "Cournot duopolio",
+   "p": 0.8
+  },
+  {
+   "id": "M-b",
+   "bloque": "matematico",
+   "texto": "Bertrand mismos datos",
+   "p": 0.6
+  },
+  {
+   "id": "M-c",
+   "bloque": "matematico",
+   "texto": "Stackelberg mismos datos",
+   "p": 0.6
+  },
+  {
+   "id": "M-d",
+   "bloque": "matematico",
+   "texto": "comparar/graficar equilibrios",
+   "p": 0.45
+  },
+  {
+   "id": "M-e",
+   "bloque": "matematico",
+   "texto": "costos asimétricos",
+   "p": 0.35
+  },
+  {
+   "id": "M-f",
+   "bloque": "matematico",
+   "texto": "liderazgo en precio numérico",
+   "p": 0.2
+  },
+  {
+   "id": "M-g",
+   "bloque": "matematico",
+   "texto": "cártel",
+   "p": 0.1
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 09:56. 500 archivos, ~132103.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 11:24. 500 archivos, ~132104.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -171,6 +171,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 09:56. 500 archivos, ~132
 | 2.9k | 281 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.log` |  |
 | 2.9k | 220 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II v2.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; se cruzan por RBD con datos de 2025, el  L37; antes de cada cruce la tabla tiene que t L38; matricula total del colegio (Resumen de  L40; experiencia docente: anios de servicio p L45; viene una fila por docente, se agrega po L46; IVE-SINAE de media 2025 (JUNAEB): solo e L55; +18 |
 | 2.9k | 188 | `trabajo/control1-ficha-fusionada.bak.json` |  |
+| 2.9k | 39 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.8k | 227 | `trabajo/econometria-ii-etapa2/prueba-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
 | 2.8k | 107 | `trabajo/overleaf-etapa1/guion-presentacion.tex` |  |
 | 2.8k | 287 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-esqueleto.tex` | codigo del grupo L284 |
@@ -185,7 +186,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 09:56. 500 archivos, ~132
 | 2.5k | 136 | `trabajo/micro/2026-11-01-datos-control-1.py` | Reemplaza la ficha del Control 1 de Micr L1; Uso: python este.py ficha / dominio / ma L2 |
 | 2.5k | 151 | `trabajo/espaciado/joint_1bloque.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
 | 2.5k | 151 | `trabajo/espaciado/joint_v2econ.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
-| 2.4k | 36 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.4k | 63 | `trabajo/espaciado/bot.md` | 4. Las sesiones, día a día L1; 5. Jueves 12, minuto a minuto L17; 6. Reglas de ajuste L31; 7. Cómo se calculó L40 |
 | 2.4k | 86 | `trabajo/semana-2026-10-26.bak2.md` | Semana 26-10 al 1-11-2026 L1 |
 | 2.4k | 204 | `trabajo/micro/2026-10-21-pauta-matematico-control-2026-1.tex` |  |

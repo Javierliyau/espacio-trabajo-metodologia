@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage{pifont}
+\newcommand{\si}{\ding{51}}
+\newcommand{\no}{\ding{55}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ok}{\hfill $\square$\,\si\enspace $\square$\,\no}
+\begin{document}
+\begin{center}\Large\textbf{E6 · Econometría II · jue 3-12}\par\smallskip
+\normalsize Calentamiento 5 min + P5 d-f: 7 pts · 12 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\par
+Hora de inicio \underline{\hspace{1.5cm}}\quad Hora de término \underline{\hspace{1.5cm}}\end{center}
+
+\subsection*{Calentamiento: los 3 errores de ayer (E5), tapados}
+Responder de memoria con los datos de la tabla de P5. Después se corrige con la pauta de la última página y se marca \si{} o \no{}.
+\begin{enumerate}[leftmargin=*,itemsep=14pt]
+\item[\textbf{\#27}] En $Y=\beta_0+\beta_1T+\beta_2\,\text{POST}+\beta_3\,T\times\text{POST}+u$ (2015 y 2017): ¿cuánto vale $\beta_3$ y cómo se comprueba con la casilla «T, 2017»? ¿Qué significa $\beta_1$? \ok
+\item[\textbf{\#28}] Las dos comparaciones ingenuas: valor de cada una y qué confunde cada una con el efecto. \ok
+\item[\textbf{\#29}] ¿Cuál es el contrafactual de T en 2017? Escriba el efecto relativo y la frase de interpretación. \ok
+\end{enumerate}
+
+\newpage
+\subsection*{P5 (continuación). DiD: la gratuidad y el acceso a la educación superior}
+La gratuidad se implementó en 2016 para estudiantes de los hogares más vulnerables (deciles 1 a 6, grupo T). Se compara la tasa de matrícula en educación superior (\%) de los egresados de enseñanza media de T con la de los deciles 7 y 8 (grupo C), que no recibieron el beneficio.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccc}\toprule
+ & 2013 & 2015 (antes) & 2017 (después)\\\midrule
+Deciles 1 a 6 (T) & 38,0 & 40,0 & 46,0\\
+Deciles 7 y 8 (C) & 52,0 & 54,5 & 56,0\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=70pt,start=4]
+\item Con 2013 y 2015, haga un DiD placebo. ¿Qué dice sobre el supuesto de identificación? ¿Qué parámetro se estima y para quién? \pts{3}
+\item Se sabe que, al llenarse las vacantes con estudiantes con gratuidad, algunas instituciones aceptaron a menos postulantes de los deciles 7 y 8. ¿Qué problema genera y hacia dónde sesga el DiD? \pts{2}
+\item Con microdatos, ¿por qué conviene agregar controles $W$ (sexo, NEM, dependencia del colegio) y agrupar los errores por colegio? \pts{2}
+\end{enumerate}
+
+\vfill
+\textbf{Al terminar:} corregir con la pauta de la página siguiente · puntaje \underline{\hspace{1.2cm}}/7 · P5 completa (E5 + E6) \underline{\hspace{1.2cm}}/18 · nota proyectada \underline{\hspace{1.2cm}} · errores nuevos a \texttt{errores-pep1.md}.
+
+\newpage
+\begin{center}\Large\textbf{Pauta · no mirar antes de terminar}\end{center}
+
+\subsection*{Calentamiento}
+\begin{itemize}[leftmargin=*,itemsep=4pt]
+\item[\#27] $\boldsymbol{\beta_3=4,5}$ (= DiD = $\alpha_1$). Casilla T-2017: $46=\beta_0+\beta_1+\beta_2+\beta_3=54,5-14,5+1,5+\beta_3\Rightarrow\beta_3=4,5$. $\beta_1=-14,5$: \textbf{brecha inicial} entre grupos ($\beta_2=1,5$: tendencia común).
+\item[\#28] Son \textbf{dos}: (1) antes-después en T $=+6$: le atribuye a la gratuidad la \textbf{tendencia común} (C subió 1,5 sin gratuidad); (2) diferencia después $=46-56=-10$: confunde el efecto con la \textbf{brecha preexistente} ($-14,5$ en 2015). El DiD corrige ambas.
+\item[\#29] Contrafactual: $40+1,5=\mathbf{41,5}$. Efecto relativo $=4,5/41,5=\mathbf{10,8\,\%}$. «La gratuidad aumentó la matrícula de los deciles 1 a 6 en 4,5 pp, un 10,8\,\% más de lo que habría sido sin ella».
+\end{itemize}
+
+\subsection*{P5 d-f (7 pts)}
+\textbf{d)} (3) Placebo 2013-2015: $\Delta T=2,0$; $\Delta C=2,5$; \textbf{DiD placebo $=-0,5$} \textbf{[1]}. Es casi cero: antes de la política ambos grupos evolucionaban en paralelo, así que el supuesto de \textbf{tendencias paralelas} es plausible (no se prueba, porque se refiere al contrafactual después de 2016) \textbf{[1]}. Se estima el \textbf{ATT}: el efecto promedio sobre los tratados (deciles 1 a 6), no sobre toda la población \textbf{[1]}.
+
+\smallskip\textit{Trampa:} decir que un placebo cercano a cero \textbf{demuestra} tendencias paralelas. Solo las hace creíbles.
+
+\medskip
+\textbf{e)} (2) Hay \textbf{efectos de contagio} (falla el SUTVA): la política también afectó al control. Sin gratuidad, C habría subido más que 1,5; el cambio de C subestima la tendencia común, así que el DiD \textbf{sobreestima} el efecto (sesgo hacia arriba) \textbf{[2]}.
+
+\medskip
+\textbf{f)} (2) Controles $W$: reducen la varianza residual (más precisión) y ajustan si cambia la composición de los grupos en el tiempo \textbf{[1]}. Agrupar por colegio: los estudiantes del mismo colegio comparten shocks, sus errores están correlacionados dentro del colegio y los ee convencionales los subestiman \textbf{[1]}.
+
+\end{document}

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 20:33. 499 archivos, ~132102.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 09:56. 500 archivos, ~132103.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -229,6 +229,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-02 20:33. 499 archivos, ~132
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
 | 1.5k | 84 | `trabajo/econometria/2026-12-01-E4-pauta-P3-c-e.tex` |  |
 | 1.5k | 74 | `trabajo/econometria-ii-etapa2/etapa2-verificacion.R` | Verificación del instructivo Etapa 2 (Ec L1; Reproduce la base del profesor (clase 5, L2; ---------- Paso 0: leer ---------- L7; ---------- Paso 1: filtros en A -------- L14; ---------- Paso 2: B' y flag_postula --- L24; ---------- Paso 3: C' y left_join; I --- L29; ---------- Paso 4: X candidatas -------- L37; ---------- Etapa 2a: univariado -------- L57; +1 |
+| 1.5k | 68 | `trabajo/econometria/2026-12-03-E6.tex` |  |
 | 1.5k | 80 | `trabajo/macro/2026-10-25-guia-tecnologia-tipo-control.tex` |  |
 | 1.5k | 84 | `trabajo/macro/pb/final.py` | --- encabezado y nota L10; --- matemáticos sin el 7 L21; --- definiciones: las 4 primeras L25; --- comentes L36; --- fichas L59 |
 | 1.5k | 68 | `trabajo/espaciado/sem09_bak.md` | Semana 9-11 al 15-11-2026 L1 |

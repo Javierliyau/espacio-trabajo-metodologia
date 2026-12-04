@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\usepackage{pifont}
+\newcommand{\si}{\ding{51}}
+\newcommand{\no}{\ding{55}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ok}{\hfill $\square$\,\si\enspace $\square$\,\no}
+\begin{document}
+\begin{center}\Large\textbf{E7 · Econometría II · vie 4-12}\par\smallskip
+\normalsize Calentamiento 5 min + P2 c-e y P6: 13 pts · 20 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\par
+Hora de inicio \underline{\hspace{1.5cm}}\quad Hora de término \underline{\hspace{1.5cm}}\end{center}
+
+\subsection*{Calentamiento: los 3 errores de ayer (E6), tapados}
+Datos de P5: matrícula (\%) de T (deciles 1-6) = 38,0 / 40,0 / 46,0 y de C (deciles 7-8) = 52,0 / 54,5 / 56,0 en 2013 / 2015 / 2017. Gratuidad desde 2016.
+\begin{enumerate}[leftmargin=*,itemsep=14pt]
+\item[\textbf{\#30}] Haga el DiD placebo 2013-2015 (con el número). ¿Por qué no \emph{demuestra} tendencias paralelas? ¿Qué parámetro se estima y para quién? \ok
+\item[\textbf{\#31}] Con microdatos: una razón para agregar controles $W$ y otra, \textbf{distinta}, para agrupar los errores por colegio. ¿Qué pasa con los ee si no se agrupa? \ok
+\item[\textbf{\#32}] Las instituciones aceptaron a menos postulantes de los deciles 7-8. Nombre el problema y explique hacia dónde sesga el DiD, paso a paso. \ok
+\end{enumerate}
+
+\newpage
+\subsection*{P2 (continuación). Clasificación y elección del corte}
+Modelo de riesgo de no pago; muestra de validación de 2.000 deudores (\textbf{500 en mora} y 1.500 al día). Positivo = en mora. Con el corte 0,3 la matriz fue: en mora 380 marcados / 120 no marcados; al día 330 marcados / 1.170 no marcados.
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=60pt,start=3]
+\item El analista evaluó también otros cortes:
+\begin{center}
+\begin{tabular}{ccc}\toprule
+Corte & Sensibilidad & Especificidad\\\midrule
+0,2 & 0,88 & 0,60\\
+0,3 & 0,76 & 0,78\\
+0,4 & 0,60 & 0,88\\\bottomrule
+\end{tabular}
+\end{center}
+¿Qué corte elige el índice de Youden? \pts{2}
+\item Cada persona marcada como riesgosa recibe un plan de cobranza preventiva que cuesta \$20 mil. Cada deudor en mora que \textbf{no} se marca genera una pérdida de \$200 mil. Calcule el costo total de cada corte. ¿Cuál conviene? ¿Por qué no coincide con Youden? \pts{3}
+\item El AUC del modelo es 0,84. Calcule el Gini. ¿Cuánto vale como mínimo el KS? \pts{2}
+\end{enumerate}
+
+\vspace{30pt}
+\subsection*{P6. Experimentos y validez}
+Un programa de tutorías de matemáticas se asignó \textbf{al azar} entre 600 estudiantes de 8.º básico. Al final del año, el puntaje promedio fue de 62 en el grupo tratado y de 58 en el de control (ee de la diferencia: 1,5).
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=80pt]
+\item Defina el efecto causal con resultados potenciales. ¿Por qué aquí basta la diferencia de medias para estimarlo? ¿Es significativa? \pts{3}
+\item Clasifique cada situación como amenaza a la validez \textbf{interna} o \textbf{externa}, nómbrela y, si es interna, diga hacia dónde sesga: (i) el 25\,\% del grupo de control se cambió de colegio y no rindió la prueba final; (ii) los tutores eran estudiantes de pedagogía muy motivados y con sueldo especial; (iii) algunos estudiantes del control asistieron a escondidas a las tutorías; (iv) el piloto se hizo solo en colegios de Santiago. \pts{3}
+\end{enumerate}
+
+\vfill
+\textbf{Al terminar:} corregir con la pauta de la página siguiente · puntaje \underline{\hspace{1.2cm}}/13 · nota proyectada \underline{\hspace{1.2cm}} · errores nuevos a \texttt{errores-pep1.md}.
+
+\newpage
+\begin{center}\Large\textbf{Pauta · no mirar antes de terminar}\end{center}
+
+\subsection*{Calentamiento}
+\begin{itemize}[leftmargin=*,itemsep=4pt]
+\item[\#30] $\Delta T=40-38=2,0$; $\Delta C=54,5-52=2,5$; \textbf{DiD placebo $=-0,5\approx0$} $\Rightarrow$ tendencias paralelas \textbf{creíbles}. No se demuestran porque el supuesto es sobre el contrafactual \textbf{después} (T sin gratuidad en 2017), que nunca se observa. Se estima el \textbf{ATT}: efecto promedio sobre los tratados (deciles 1-6).
+\item[\#31] $W$: \textbf{precisión} (menos varianza residual) y ajuste si cambia la composición de los grupos. Agrupar: alumnos del mismo colegio comparten shocks $\Rightarrow$ errores correlacionados $\Rightarrow$ los ee convencionales salen \textbf{demasiado chicos} ($t$ inflado, falsos significativos). Son dos razones distintas: $W$ mueve la varianza del estimador; agrupar corrige \textbf{cómo se mide} esa varianza.
+\item[\#32] \textbf{Contagio / falla de SUTVA}: el control fue afectado por la política (salió perjudicado) $\Rightarrow$ sin gratuidad C habría subido más que 1,5 $\Rightarrow$ la tendencia común está subestimada $\Rightarrow$ el DiD \textbf{sobrestima} el efecto.
+\end{itemize}
+
+\subsection*{P2 c-e (7 pts)}
+\textbf{c)} (2) $J=\text{sens}+\text{esp}-1$: 0,2 $\to$ 0,48; 0,3 $\to$ \textbf{0,54}; 0,4 $\to$ 0,48. Youden elige \textbf{0,3} \textbf{[2]}.
+
+\smallskip\textit{Trampa:} sumar sens + esp sin restar 1 (da el mismo orden, pero $J$ mal escrito pierde medio punto).
+
+\medskip
+\textbf{d)} (3) Marcados $=\text{sens}\cdot500+(1-\text{esp})\cdot1.500$; omitidos $=(1-\text{sens})\cdot500$.
+\begin{center}\small
+\begin{tabular}{cccccc}\toprule
+Corte & Marcados & Cobranza & Morosos omitidos & Pérdida & \textbf{Total (\$ mil)}\\\midrule
+0,2 & $440+600=1.040$ & 20.800 & 60 & 12.000 & \textbf{32.800}\\
+0,3 & $380+330=710$ & 14.200 & 120 & 24.000 & 38.200\\
+0,4 & $300+180=480$ & 9.600 & 200 & 40.000 & 49.600\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{[2]} Conviene \textbf{0,2}. Youden pesa igual un FN que un FP; aquí omitir un moroso cuesta \textbf{10 veces} más que marcar a alguien de más, así que conviene \textbf{bajar} el corte (más sensible, a costa de más FP) \textbf{[1]}.
+
+\smallskip\textit{Trampa (error \#8):} marcados = solo los morosos marcados. La cobranza se paga también a los \textbf{falsos positivos} (los al día marcados).
+
+\medskip
+\textbf{e)} (2) Gini $=2\cdot\text{AUC}-1=\mathbf{0,68}$ \textbf{[1]}. KS $=\max_c(\text{sens}-(1-\text{esp}))=\max_c J(c)$, así que KS $\ge\mathbf{0,54}$ (puede ser mayor en un corte no evaluado) \textbf{[1]}.
+
+\subsection*{P6 (6 pts)}
+\textbf{a)} (3) Efecto individual: $Y_i(1)-Y_i(0)$; nunca se observan ambos, se estima el promedio $E[Y(1)-Y(0)]$ \textbf{[1]}. Con asignación al azar, el tratamiento es independiente de los resultados potenciales: $E[Y(0)\mid D=1]=E[Y(0)\mid D=0]$, no hay sesgo de selección y la diferencia de medias identifica el efecto \textbf{[1]}. $62-58=4$; $t=4/1,5=\mathbf{2,67}>1,96$: significativo al 5\,\% (H$_0$: efecto $=0$) \textbf{[1]}.
+
+\medskip
+\textbf{b)} (3; 0,75 cada una)
+(i) \textbf{Interna}: atrición diferencial; sesga si los que se van son distintos (error \#10: no es por tener menos datos). (ii) \textbf{Externa}: el efecto depende de los implementadores; al escalar con tutores comunes puede ser menor. (iii) \textbf{Interna}: contaminación o incumplimiento; sesga el efecto \textbf{hacia cero} (subestima). (iv) \textbf{Externa}: la muestra no representa a otras regiones.
+
+\end{document}

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132104.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132116.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -165,6 +165,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 3.0k | 63 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08a_todos_los_bins.csv` |  |
 | 3.0k | 175 | `trabajo/macro/comentes-convergencia-africa.tex` |  |
 | 3.0k | 197 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-grupo.tex` |  |
+| 3.0k | 83 | `trabajo/hist/spec-mazo-definitivo.md` | Especificación · Mazo definitivo PEP 1 H L1; Qué pasó L3; Corrección del profesor (clase 12, 30-10 L6; La guía (texto literal) L14; Diseño: 1 tarjeta por pregunta, concepto L34; Formato del archivo de salida (markdown) L41; Fuentes (todas locales, leer solo lo nec L66 |
 | 3.0k | 155 | `trabajo/overleaf-etapa1/lo-que-digo-javier-oscuro.tex` |  |
 | 2.9k | 153 | `trabajo/overleaf-etapa1/lo-que-digo-javier.tex` |  |
 | 2.9k | 146 | `trabajo/micro/2026-10-21-prediccion-control-1-mundaca.tex` |  |
@@ -183,6 +184,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 2.7k | 159 | `trabajo/macro-control2-prob.py` | id, enunciado, rangos de lineas, ec/fig, L30; iso (parecido al Control 1 segun el luga L31; control de lectura: pesan mas los rasgos L77; formatos: (prob, lugares D, A, C) L81 |
 | 2.7k | 161 | `trabajo/espaciado/joint.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; PEP de DOS bloques (08:15-11:10): pesos  L17; Micro: peso = puntos esperados de 60 (pr L22; ---------- franjas: (id, materia, etique L35; plan actual: econ v2 (opt2) + Micro 8,5  L137 |
 | 2.6k | 225 | `trabajo/econometria-ii-etapa2/etapa2-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
+| 2.6k | 311 | `trabajo/hist/6A_Primera_Globalizacion_773430.txt` |  |
 | 2.5k | 136 | `trabajo/micro/2026-11-01-datos-control-1.py` | Reemplaza la ficha del Control 1 de Micr L1; Uso: python este.py ficha / dominio / ma L2 |
 | 2.5k | 151 | `trabajo/espaciado/joint_1bloque.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
 | 2.5k | 151 | `trabajo/espaciado/joint_v2econ.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
@@ -208,6 +210,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 2.0k | 143 | `trabajo/micro/2026-11-01-prueba-parche.py` | Prueba el parche sobre una copia del ban L1; 1. parcial: la ficha de memoria queda ma L42; 2. ficha real L63; 3. dominio: la migracion y el retorno te L72; 4. corregir: original intacta, vigente c L85; 5. dominio de practica L100; 6. manual L107; 7. tablero en la copia L122; +1 |
 | 1.9k | 112 | `trabajo/p3a-woe-practica/3B-pauta.tex` |  |
 | 1.9k | 1 | `trabajo/macro/datos-chile/crec.json` |  |
+| 1.9k | 95 | `trabajo/hist/9B_Crisis_de_1929_y_AL_786997.txt` |  |
 | 1.9k | 1 | `trabajo/macro/datos-chile/pib_pc.json` |  |
 | 1.9k | 156 | `trabajo/revR/salida.txt` |  |
 | 1.9k | 110 | `trabajo/libro/estilo_libro.py` | Genera versiones "pagina de libro" del s L1; El cuerpo (enunciados, numeros, puntajes L2; la portada del capitulo y la caja de ins L3 |
@@ -244,6 +247,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
 | 1.4k | 57 | `trabajo/hist/2026-12-02-H1-R1-caso-y-tarjetas.md` | H1 · R1 «¿Por qué Gran Bretaña?» · caso  L1; 1. El caso (léelo una vez, 3 min) L5; 2. Las tarjetas (cópialas tal cual) L17 |
 | 1.4k | 60 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes.md` | Econometría II · M2 con la salida PAES · L1; Caso real · «Las tres notas y el colegio L5; Hito 1 · Ficha de 5 líneas, de memoria ( L19; Hito 2 · Pregunta tipo PEP con la salida L29; Hito 3 · E7, para comentar (criterio) (1 L54 |
+| 1.3k | 146 | `trabajo/hist/8_Gran_Depresion_786995.txt` |  |
 | 1.3k | 98 | `trabajo/revision-05/david.R` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
 | 1.3k | 84 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica.tex` |  |
@@ -309,6 +313,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 914 | 66 | `trabajo/overleaf-etapa1/laminas-faltantes.tex` |  |
 | 905 | 29 | `trabajo/reajuste_cal.py` |  |
 | 892 | 34 | `trabajo/cierre_moore.py` | 1. nota en la prediccion L2; 2. indice L12; 3. buzon del informe L22 |
+| 890 | 65 | `trabajo/macro/controles/c2-ficha.txt` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
 | 883 | 90 | `trabajo/econometria-ii-demre/scripts/08-revision-finalfinal.R` |  |
 | 873 | 54 | `trabajo/macro/pb/reordenar.py` | índice 0 = comente 14 del orden anterior L13; macros y nota inicial L46 |
 | 866 | 61 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.json` |  |
@@ -340,6 +345,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 734 | 35 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.md` | Control 1 · Microeconomía II · 2026-2 ·  L9; PIII.a · 20 pts · equilibrio de monopoli L15; PIII.b · 20 pts · pérdida irrecuperable  L27 |
 | 726 | 40 | `trabajo/etapa2-final/correr.R` | camino del codigo (automatico) ya corrid L17; camino del grupo: NEM, RANKING, luego IN L19; consistencia L34 |
 | 725 | 145 | `trabajo/micro/2026-11-01-manual-control-1.json` |  |
+| 715 | 37 | `trabajo/hist/Guia_de_Estudio_Prueba_1_2026_787217.txt` |  |
 | 706 | 39 | `trabajo/econometria/2026-11-29-E2prima.tex` |  |
 | 702 | 59 | `trabajo/nota-r-david/salida2.txt` | A tibble: 2 × 3 L19; A tibble: 2 × 3 L24 |
 | 698 | 78 | `trabajo/econometria-ii-demre/scripts/05-base-david.R` |  |
@@ -372,6 +378,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 569 | 41 | `trabajo/espaciado/joint2_out.txt` |  |
 | 563 | 74 | `trabajo/macro/datos-chile/y.csv` |  |
 | 559 | 36 | `trabajo/guia-filtrada/calc.py` |  |
+| 559 | 76 | `trabajo/hist/7_PGM_y_su_impacto_778920.txt` |  |
 | 557 | 33 | `trabajo/lectura-pep1/verif3.py` | calculator path with rounded means L8; German credit cuenta L13; Siddiqi L18; scorecard lamina 7 L26; DiD CK L28; SLEP invented L30 |
 | 555 | 74 | `trabajo/macro/datos-chile/k.csv` |  |
 | 553 | 57 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-3-did-slep.tex` |  |
@@ -405,6 +412,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 412 | 17 | `trabajo/econometria-ii-etapa2/etapa3-prueba.R` |  |
 | 410 | 15 | `trabajo/buzon_moore.py` | 2026-10-31 · Macro II, lectura JV 5.1 pa L6 |
 | 406 | 24 | `trabajo/espaciado/opt3.py` | pesos para DOS bloques (prediccion 31-10 L5 |
+| 406 | 32 | `trabajo/hist/extraer.py` |  |
 | 397 | 31 | `trabajo/macro/2026-11-08-nota-probabilidad-pep1.md` | Nota 8-11 · recalibración de la probabil L1; Escala (60 % de exigencia, 60 pts) L4; Modelo L7; Evidencia nueva desde el 6-11 (no estaba L12; Probabilidad actualizada (antes del simu L17; Traducción simulacro → prueba (media sim L22 |
 | 391 | 16 | `trabajo/macro/pistas-pep1-2026-11-06.md` | Pistas para la PEP 1 · desde el mini rep L1 |
 | 387 | 16 | `trabajo/macro/candidatos-control-2.json` |  |
@@ -437,6 +445,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/01_inspeccion.csv` |  |
 | 241 | 13 | `trabajo/fix_moore.py` |  |
 | 238 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/13_resumen_X_definitivas.csv` |  |
+| 235 | 15 | `trabajo/hist/shapes.py` |  |
 | 233 | 21 | `trabajo/econometria-ii-demre/informe/texput.log` |  |
 | 229 | 16 | `trabajo/econometria-ii-estudio/run.log` |  |
 | 225 | 15 | `trabajo/econometria-ii-m1/ejercicio-dummy-log-2026-10-19.md` | M1 · β con dummy y con log (19-10) · eje L1 |
@@ -463,6 +472,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-03 17:23. 501 archivos, ~132
 | 158 | 11 | `trabajo/espaciado/j3_b.txt` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
+| 144 | 14 | `trabajo/hist/imgs.py` |  |
 | 139 | 9 | `trabajo/espaciado/j3_a.txt` |  |
 | 138 | 20 | `trabajo/leer_pdf.py` |  |
 | 132 | 8 | `trabajo/espaciado/eval_agenda.py` |  |

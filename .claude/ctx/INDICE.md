@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132116.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:39. 515 archivos, ~132121.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -230,6 +230,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132
 | 1.5k | 141 | `trabajo/hist-pred/modelo.py` | --- Rúbrica por unidad (puntaje 0-3 en c L15; ej = ejemplo del profesor · clase = tiem L16; lect = páginas de lecturas obligatorias  L17; --- Temas dentro de cada unidad (peso re L32 |
 | 1.5k | 73 | `trabajo/econometria/2026-12-02-E5.tex` |  |
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
+| 1.5k | 78 | `trabajo/agenda/calendario_png.py` | legend + footer L71 |
 | 1.5k | 84 | `trabajo/econometria/2026-12-01-E4-pauta-P3-c-e.tex` |  |
 | 1.5k | 74 | `trabajo/econometria-ii-etapa2/etapa2-verificacion.R` | Verificación del instructivo Etapa 2 (Ec L1; Reproduce la base del profesor (clase 5, L2; ---------- Paso 0: leer ---------- L7; ---------- Paso 1: filtros en A -------- L14; ---------- Paso 2: B' y flag_postula --- L24; ---------- Paso 3: C' y left_join; I --- L29; ---------- Paso 4: X candidatas -------- L37; ---------- Etapa 2a: univariado -------- L57; +1 |
 | 1.5k | 68 | `trabajo/econometria/2026-12-03-E6.tex` |  |
@@ -239,6 +240,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132
 | 1.4k | 56 | `trabajo/ajuste_pep_econo.py` | 1) calendario L3; 2) protocolo L15; 3) semana actual L21; 4) semana siguiente L40 |
 | 1.4k | 72 | `trabajo/reajuste_19_11.py` |  |
 | 1.4k | 90 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.tex` |  |
+| 1.4k | 39 | `trabajo/hist/edit_agenda.py` |  |
 | 1.4k | 33 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes-PAUTA-no-abrir.md` | PAUTA · M2 con la salida PAES · 24-10 (n L1; Hito 1 · ficha L5; Hito 2 L12; Hito 3 · E7 (ítems 1, 2 y 4; el 3 ya es  L26; Puntaje sugerido (por hito, sobre 5) L32 |
 | 1.4k | 39 | `trabajo/espaciado/sec3v3.md` | 3. Las 10 sesiones · versión 3: PEP de d L1 |
 | 1.4k | 44 | `trabajo/espaciado/sec3.md` | 3. Las 10 sesiones, optimizadas (≈ 5 h 1 L1 |
@@ -257,6 +259,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132
 | 1.3k | 93 | `trabajo/revision-etapa2/stats.txt` |  |
 | 1.3k | 102 | `trabajo/optimizacion-informe-43.py` |  |
 | 1.3k | 59 | `trabajo/overleaf-etapa1/guion-javier-final.tex` |  |
+| 1.3k | 46 | `trabajo/agenda/editar_4_12.py` | --- semana 30-11 --- L22; --- semana 07-12 --- L30; --- calendario --- L39; --- prediccion micro --- L42 |
 | 1.2k | 103 | `trabajo/econometria-ii-demre/scripts/10-postulantes-local.R` | Y: 1 si se matriculo en una de sus 3 pri L76; 0 si se matriculo en la 4a o mas abajo,  L77 |
 | 1.2k | 87 | `trabajo/macro-control2-prob-pauta.py` | id, lineas, ec/fig, laminas, clase, ayud L11; numero de ejercicios matematicos: 1 larg L40 |
 | 1.2k | 30 | `trabajo/espaciado/micro_v2.py` | Micro v2 (704 min, nota 5,34): reemplaza L1 |
@@ -269,6 +272,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 16:09. 511 archivos, ~132
 | 1.1k | 97 | `trabajo/econometria-ii-etapa2/salida-exportar.txt` |  |
 | 1.1k | 78 | `trabajo/macro/M1-comentes-en-frio.md` | M1 · Los 20 comentes en frío · Macro II, L1; Reglas L5; Parte I (del ayudante B. Puntarelli) L13; Hoja de respuestas L45; Corrección (10 min, recién al terminar l L74 |
 | 1.1k | 175 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/campeon.json` |  |
+| 1.1k | 47 | `trabajo/agenda/editar_8bis.py` |  |
 | 1.1k | 52 | `trabajo/ayud_numeros.R` | ---- germancredit L30; ---- Fatalities L49 |
 | 1.1k | 114 | `trabajo/md2tex_moore.py` |  |
 | 1.1k | 53 | `trabajo/semana-2026-11-23-antes-del-19-11.md` | Semana 23-11 al 29-11-2026 L1 |

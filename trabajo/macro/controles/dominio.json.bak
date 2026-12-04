@@ -1,0 +1,15 @@
+{
+ "U6": {
+  "logrado": 5.8,
+  "posible": 6.0
+ },
+ "_fuentes": [
+  "macroeconomia-ii/2026-2-control-2-droller",
+  "macroeconomia-ii/2026-2-control-1-droller"
+ ],
+ "_escala": "preguntas equivalentes: cada pregunta vale 1 x su fraccion en la unidad, sin importar sus puntos",
+ "U2": {
+  "logrado": 0.9167,
+  "posible": 2.0
+ }
+}

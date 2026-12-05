@@ -1,0 +1,150 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma,xcolor}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\paso}[1]{\medskip\textbf{\color{blue!60!black}Paso #1}\quad}
+\begin{document}
+\begin{center}\Large\textbf{E7 · P2 d) y e) paso a paso · Econometría II · sáb 5-12}\par\smallskip
+\normalsize d) Costo de cada corte y Youden (3 pts) \quad·\quad e) Gini y KS a partir del AUC (2 pts)\end{center}
+
+\section*{d)}
+
+\textbf{Datos.} 2.000 deudores: \textbf{500 en mora} (positivos) y \textbf{1.500 al día} (negativos).
+Marcar a alguien cuesta \textbf{\$20 mil} (cobranza preventiva). Un moroso \textbf{no} marcado cuesta \textbf{\$200 mil}.
+
+\begin{center}
+\begin{tabular}{ccc}\toprule
+Corte & Sensibilidad & Especificidad\\\midrule
+0,2 & 0,88 & 0,60\\
+0,3 & 0,76 & 0,78\\
+0,4 & 0,60 & 0,88\\\bottomrule
+\end{tabular}
+\end{center}
+
+%-------------------------------------------------
+\paso{1 · Traducir sens y esp a personas (las 4 celdas).}
+\[
+\text{sens}=\frac{VP}{\text{morosos}}\;\Rightarrow\;VP=\text{sens}\cdot 500,\qquad FN=(1-\text{sens})\cdot 500
+\]
+\[
+\text{esp}=\frac{VN}{\text{al día}}\;\Rightarrow\;VN=\text{esp}\cdot 1.500,\qquad FP=(1-\text{esp})\cdot 1.500
+\]
+
+\begin{center}
+\begin{tabular}{ccccc}\toprule
+Corte & $VP$ (morosos marcados) & $FN$ (morosos omitidos) & $FP$ (al día marcados) & $VN$\\\midrule
+0,2 & $0,88\cdot500=440$ & $60$ & $0,40\cdot1.500=600$ & 900\\
+0,3 & $0,76\cdot500=380$ & $120$ & $0,22\cdot1.500=330$ & 1.170\\
+0,4 & $0,60\cdot500=300$ & $200$ & $0,12\cdot1.500=180$ & 1.320\\\bottomrule
+\end{tabular}
+\end{center}
+Control: con el corte 0,3 sale la matriz del enunciado (380/120 y 330/1.170). \checkmark
+
+%-------------------------------------------------
+\paso{2 · Quién cuesta qué.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Marcados} $=VP+FP$ $\to$ \$20 mil cada uno. \emph{Ojo: también pagan los falsos positivos.}
+\item \textbf{Morosos omitidos} $=FN$ $\to$ \$200 mil cada uno.
+\item $VN$ $\to$ \$0 (al día y no marcados: no cuestan nada).
+\end{itemize}
+\[
+\boxed{\;C(c)=20\cdot(VP+FP)\;+\;200\cdot FN\quad(\text{en \$ mil})\;}
+\]
+
+%-------------------------------------------------
+\paso{3 · Calcular el costo de cada corte.}
+\begin{center}
+\begin{tabular}{cccccc}\toprule
+Corte & Marcados $VP+FP$ & Cobranza ($\times20$) & $FN$ & Pérdida ($\times200$) & \textbf{Total (\$ mil)}\\\midrule
+0,2 & $440+600=1.040$ & 20.800 & 60 & 12.000 & \textbf{32.800}\\
+0,3 & $380+330=710$ & 14.200 & 120 & 24.000 & 38.200\\
+0,4 & $300+180=480$ & 9.600 & 200 & 40.000 & 49.600\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Conviene el corte 0,2} (costo mínimo: \$32,8 millones). \hfill\textbf{[2 pts]}
+
+%-------------------------------------------------
+\paso{4 · Por qué no coincide con Youden (que elegía 0,3).}
+
+Youden maximiza $J=\text{sens}+\text{esp}-1$: le da \textbf{el mismo peso} a un error con un moroso ($FN$) que a uno con un deudor al día ($FP$), y no mira los costos.
+Aquí los errores \textbf{no} cuestan lo mismo: omitir a un moroso cuesta \$200 mil y marcar a alguien de más cuesta \$20 mil (\textbf{10 veces menos}).
+Por eso conviene \textbf{bajar el corte}: más sensibilidad, a costa de más falsos positivos. \hfill\textbf{[1 pt]}
+
+\medskip
+\textit{El margen de 0,3 a 0,2 (para verlo con números):} se marca a $1.040-710=330$ personas más ($+330\cdot20=+6.600$),
+pero se omite a $120-60=60$ morosos menos ($-60\cdot200=-12.000$). Ahorro neto $=5.400$, que es justo $38.200-32.800$. \checkmark
+
+%-------------------------------------------------
+\paso{5 (para subir nota, opcional) · La regla general.}
+Si reemplazas las celdas del paso 1 en $C(c)$:
+\[
+C=20\big[500\,\text{sens}+1.500(1-\text{esp})\big]+200\cdot500(1-\text{sens})
+=130.000-90.000\,\text{sens}-30.000\,\text{esp}
+\]
+Minimizar el costo equivale a \textbf{maximizar $3\,\text{sens}+\text{esp}$}, mientras que Youden maximiza $1\cdot\text{sens}+1\cdot\text{esp}$.
+\[
+\text{peso}=\underbrace{\frac{200-20}{20}}_{\substack{\text{costo neto de omitir un moroso}\\ \text{vs. marcar a uno al día}}}\times\underbrace{\frac{500}{1.500}}_{\text{prevalencia}}=9\times\tfrac13=3
+\]
+Comprobación: $3(0,88)+0,60=\mathbf{3,24}$; $3(0,76)+0,78=3,06$; $3(0,60)+0,88=2,68$ $\Rightarrow$ gana 0,2. \checkmark\\
+Youden coincide con el criterio de costo solo si ese peso vale 1.
+
+%-------------------------------------------------
+\bigskip
+\hrule\smallskip
+\textbf{Trampas del d)}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Error \#8:} contar como marcados solo los morosos marcados ($VP$). La cobranza se paga a \textbf{todos} los marcados, falsos positivos incluidos.
+\item Usar $(1-\text{esp})\cdot500$ en vez de $\cdot1.500$: la especificidad se calcula sobre los \textbf{al día}, no sobre los morosos.
+\item Contestar «Youden no considera los costos» sin decir \textbf{hacia dónde} mover el corte ni por qué (falta el remate: FN 10 veces más caro $\Rightarrow$ bajar el corte).
+\end{itemize}
+
+%=================================================
+\bigskip
+\section*{e) El AUC del modelo es 0,84. Calcule el Gini. ¿Cuánto vale como mínimo el KS? \hfill(2 pts)}
+
+\paso{1 · Qué es cada cosa (todo sale de la curva ROC).}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Curva ROC:} para cada corte $c$ se grafica $\big(1-\text{esp}(c),\ \text{sens}(c)\big)$ $=$ (tasa de FP, tasa de VP).
+\item \textbf{AUC:} el área bajo esa curva. Un modelo al azar sigue la diagonal (AUC $=0,5$) y uno perfecto llega a 1.
+Se lee así: la probabilidad de que un moroso elegido al azar tenga un puntaje de riesgo \textbf{mayor} que un deudor al día elegido al azar.
+\item \textbf{Gini:} el área entre la curva ROC y la diagonal, normalizada para que el azar valga 0 y el modelo perfecto valga 1.
+\item \textbf{KS:} la mayor distancia \textbf{vertical} entre la curva ROC y la diagonal.
+\end{itemize}
+
+\paso{2 · Gini.}
+El área entre la curva y la diagonal es $\text{AUC}-0,5$. Como el máximo posible es $1-0,5=0,5$:
+\[
+\text{Gini}=\frac{\text{AUC}-0,5}{0,5}=2\cdot\text{AUC}-1=2(0,84)-1=\boxed{0,68}
+\]
+\hfill\textbf{[1 pt]}
+
+\paso{3 · KS = el Youden máximo.}
+En cada corte, la distancia vertical entre la curva y la diagonal es
+\[
+\text{sens}(c)-\big(1-\text{esp}(c)\big)=\text{sens}(c)+\text{esp}(c)-1=J(c)
+\qquad\Rightarrow\qquad
+\text{KS}=\max_{c}\;J(c)
+\]
+Es decir, el KS es el \textbf{Youden del mejor corte posible}, considerando \textbf{todos} los cortes y no solo los tres de la tabla.
+
+\paso{4 · Cota mínima.}
+Con los cortes evaluados en el c): $J(0,2)=0,48$, $J(0,3)=\mathbf{0,54}$ y $J(0,4)=0,48$. El máximo sobre todos los cortes no puede ser menor que el mayor de los que ya vimos:
+\[
+\boxed{\text{KS}\ \ge\ 0,54}
+\]
+Puede ser \textbf{mayor} si algún corte que no se evaluó (por ejemplo 0,27 o 0,33) da un $J$ más alto. \hfill\textbf{[1 pt]}
+
+\bigskip
+\hrule\smallskip
+\textbf{Trampas del e)}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item Escribir Gini $=$ AUC o Gini $=2\cdot$AUC: \textbf{falta restar 1}. Comprobación rápida: con AUC $=0,5$ (azar) tiene que dar Gini $=0$.
+\item Decir «KS $=0,54$» con un igual: es una \textbf{cota mínima} ($\ge$), porque solo conocemos tres cortes.
+\item Calcular el KS con el AUC: no se puede; KS y Gini son medidas distintas (una mira la distancia máxima y la otra el área). Lo que conecta al KS con los datos es Youden.
+\end{itemize}
+
+\end{document}

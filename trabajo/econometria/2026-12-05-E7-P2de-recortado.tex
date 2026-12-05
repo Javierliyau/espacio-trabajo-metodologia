@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma,xcolor}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\large\textbf{E7 · P2 d) y e) recortado · 5 pts · \~{}10 min}\end{center}
+
+\textbf{Enunciado.} 2.000 deudores: \textbf{500 en mora} (positivos) y \textbf{1.500 al día}.
+\begin{center}\small
+\begin{tabular}{ccc}\toprule
+Corte & Sens & Esp\\\midrule
+0,2 & 0,88 & 0,60\\
+0,3 & 0,76 & 0,78\\
+0,4 & 0,60 & 0,88\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*),start=4,leftmargin=*,itemsep=2pt]
+\item Marcar a alguien cuesta \textbf{\$20 mil}; cada moroso \textbf{no} marcado cuesta \textbf{\$200 mil}. Calcule el costo total de cada corte. ¿Cuál conviene? ¿Por qué no coincide con Youden (que elige 0,3)? \hfill(3)
+\item El AUC es 0,84. Calcule el Gini. ¿Cuánto vale como mínimo el KS? \hfill(2)
+\end{enumerate}
+
+\vspace{7cm}
+\hrule\smallskip
+\centerline{\small\textit{--- tapar desde aquí hasta terminar ---}}
+\medskip
+
+\textbf{Pauta d)} \quad $VP=\text{sens}\cdot500$, \ $FN=500-VP$, \ $FP=(1-\text{esp})\cdot1.500$.
+\qquad $\boxed{C=20\,(VP+FP)+200\,FN}$ (en \$ mil)
+\begin{center}\small
+\begin{tabular}{cccccc}\toprule
+Corte & $VP$ & $FP$ & $FN$ & $20(VP+FP)+200\,FN$ & \textbf{Total}\\\midrule
+0,2 & 440 & 600 & 60 & $20\cdot1.040+200\cdot60$ & \textbf{32.800}\\
+0,3 & 380 & 330 & 120 & $20\cdot710+200\cdot120$ & 38.200\\
+0,4 & 300 & 180 & 200 & $20\cdot480+200\cdot200$ & 49.600\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Conviene 0,2} (\$32,8 millones) \textbf{[2]}. Youden pesa igual un FN que un FP; aquí omitir un moroso cuesta 10 veces más que marcar de más $\Rightarrow$ \textbf{bajar el corte}: más sensibilidad a costa de más FP \textbf{[1]}.
+
+\medskip
+\textbf{Pauta e)} \quad $\text{Gini}=2\cdot\text{AUC}-1=2(0,84)-1=\boxed{0,68}$ \textbf{[1]}.
+\quad $\text{KS}=\max_c J(c)$ (Youden del mejor corte); el mejor visto es $J(0,3)=0,54$ $\Rightarrow$ $\boxed{\text{KS}\ge0,54}$ \textbf{[1]}.
+
+\medskip
+\textbf{Trampas:} la cobranza la pagan \textbf{todos} los marcados, FP incluidos (\#8) · FP sobre los \textbf{1.500} al día, no sobre 500 · decir \textbf{hacia dónde} mover el corte · Gini: \textbf{restar 1} (azar $\Rightarrow$ 0) · KS con «$\ge$», no «$=$».
+\end{document}

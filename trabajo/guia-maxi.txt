@@ -1,0 +1,1215 @@
+    Guía de ejercicios
+
+          PEP 1 -- Econometría II
+
+          38 ejercicios sobre las Clases 0, 1, 2, 3 y 6
+
+               Ingeniería Comercial en Economía
+               Universidad de Santiago de Chile
+                 Profesor: Brian Pfeng Ibacache
+
+                           Primavera 2026
+
+           Ejercicios seleccionados de Gujarati (cap. 15 y 16),
+Stock & Watson (cap. 10, 11 y 13) y Wooldridge (cap. 13, 14 y 17),
+
+    más los ejemplos desarrollados en clase, las cinco ayudantías
+ y los ejercicios de scoring construidos con los datos de la Clase 3.
+Cómo usar esta guía
+
+  Cómo leer la guía
+ Cada ejercicio indica su fuente a la derecha del título, para que puedas buscar el contexto
+ completo en el libro si lo necesitas. Las pistas en azul no resuelven el ejercicio: solo señalan
+ qué herramienta usar, para que no te atasques. La pauta completa está en el documento Pauta
+ PEP 1.
+
+Los cuatro bloques, en el orden en que conviene resolverlos:
+
+        Bloque  Tema                                               Clases    Ejercicios
+
+        A       Modelos de respuesta binaria: MPL, logit y probit   1y2         1a8
+        B       Métodos de scoring: WOE, IV y escalamiento             3        9 a 12
+        C       Experimentos, cuasi-experimentos y DID                 6       13 a 18
+        D       Datos de panel: efectos fijos y aleatorios             6       19 a 22
+
+        E       Ejemplos trabajados en clase                       2, 3 y 6    23 a 30
+        F       Ayudantías 1 a 5                                      --       31 a 38
+
+Una advertencia sobre el bloque B. Los contenidos de scoring de la Clase 3 no aparecen
+en ninguno de los tres libros de la bibliografía: son material de industria (Siddiqi, 2006). Los
+cuatro ejercicios de ese bloque están construidos a partir de los datos y ejemplos de la propia
+
+clase.
+
+Índice
+
+Cómo usar esta guía                                                                                1
+
+1. Bloque A -- Modelos de respuesta binaria                                                        2
+
+2. Bloque B -- Métodos de scoring                                                                  5
+
+3. Bloque C -- Experimentos, cuasi-experimentos y DID                                              7
+
+4. Bloque D -- Datos de panel                                                                      9
+
+5. Bloque E -- Ejemplos trabajados en clase                                              10
+
+6. Bloque F -- Ayudantías                                                                15
+
+7. Dónde seguir practicando: ejercicios de la bibliografía                               19
+
+                                   1
+1. Bloque A -- Modelos de respuesta binaria
+
+Ejercicio 1 · Modelo logit                            Ejercicio entregado en clases
+
+Un modelo logit predice la probabilidad de que un cliente compre un producto (P (Buy = 1))
+según el precio del producto (price) y su ingreso mensual (income):
+
+P (Buy = 1 | price, income) = (-3,5 - 0,05 · price + 0,0003 · income) .
+
+(a) ¿Qué método se utiliza para estimar los parámetros en la regresión logística? Explique
+     por qué.
+
+(b) Calcule la probabilidad de comprar el producto para: un individuo con precio 50 e ingreso
+     mensual de 28 mil dólares; y un individuo con precio 80 e ingreso mensual de 28 mil
+     dólares.
+
+(c) Interprete el coeficiente asociado al precio. ¿Qué implica una disminución de 1 dólar en
+     el precio para la probabilidad de compra?
+
+(d) Compare las probabilidades de compra entre dos personas con el mismo precio (price =
+     40) pero con ingresos mensuales de 1.000 y 500 dólares.
+
+Pista
+
+En (c) distinga dos lecturas: el cambio porcentual en las odds, que es 100(e - 1) y no depende
+de nadie, y el efecto sobre la probabilidad, que sí depende de dónde se evalúe. En (d) note que
+las dos personas están en la cola de la curva.
+
+Ejercicio 2 · Logit: probabilidades y tasa de cambio  Gujarati 15.9
+
+De la encuesta de presupuesto familiar de 1980 de la Oficina Central Holandesa de Estadísticas,
+J. S. Cramer obtuvo el siguiente modelo logit sobre 2.820 familias, para explicar la tenencia
+de automóvil (Y = 1 si la familia tiene automóvil) en función del logaritmo del ingreso:
+
+Li = -2,77231 + 0,347582 ln(Ingreso),     2(1 gl) = 16,681 (valor p = 0,0000).
+
+t=(-3,35)  t=(4,05)
+
+(a) Interprete el modelo logit estimado.
+
+(b) A partir del logit estimado, ¿cómo obtendría la expresión para la probabilidad de adquirir
+     un automóvil?
+
+(c) ¿Cuál es la probabilidad de que una familia con ingreso de $20.000 posea un automóvil?
+     ¿Y con $25.000? ¿Cuál es la tasa de cambio de la probabilidad en el nivel de ingreso de
+     $20.000?
+
+(d) Comente sobre la significancia estadística del modelo estimado.
+
+Pista
+
+Como el regresor es ln(Ingreso), la derivada respecto al ingreso lleva un 1/Ingreso por la regla
+de la cadena.
+
+Ejercicio 3 · Logit en odds                           Gujarati 15.7
+
+Con datos de 54 áreas estadísticas metropolitanas, Demaris estimó el siguiente modelo logit
+
+                                       2
+para explicar tasas altas versus bajas de asesinatos:
+
+ln Oi = 1,1387 + 0,0014 Pi + 0,0561 Ci - 0,4050 Ri
+
+                      (0,0009)               (0,0227)            (0,1568)
+
+donde O son las posibilidades (odds) a favor de una tasa alta de asesinatos, P el tamaño de
+la población en 1980 en miles, C la tasa de crecimiento poblacional entre 1970 y 1980, R el
+cociente de lectura, y entre paréntesis los errores estándar asintóticos.
+
+(a) ¿Cómo interpretaría los distintos coeficientes?
+
+(b) ¿Qué coeficientes son individualmente significativos?
+
+(c) ¿Cuál es el efecto de un incremento unitario en el cociente de lectura sobre las odds a
+     favor de una tasa más alta de asesinatos?
+
+(d) ¿Cuál es el efecto de un incremento de un punto porcentual en la tasa de crecimiento
+     poblacional sobre esas mismas odds?
+
+Ejercicio 4 · Modelo de probabilidad lineal                                              Gujarati 15.3
+
+Al estudiar la compra de bienes duraderos Y (Y = 1 si hubo compra, 0 si no) en 762 familias,
+Janet A. Fisher obtuvo los siguientes resultados del MPL:
+
+Variable explicativa                         Coeficiente         Error estándar
+
+Constante                                                0,1411                      --
+                                                         0,0251                 0,0118
+Ingreso disponible 1957, X1                            -0,0004                  0,0004
+(Ingreso disponible)2, X2                              -0,0051                  0,0108
+Cuentas corrientes, X3                                   0,0013                 0,0047
+Cuentas de ahorro, X4                                  -0,0079                  0,0067
+Bonos de ahorro, X5                                    -0,0469                  0,0937
+Vivienda alquilada, X6                                   0,0136                 0,0712
+Vivienda propia, X7                                    -0,7540                  1,0983
+Alquiler mensual, X8                                   -0,9809                  0,5162
+Pagos de hipoteca mensual, X9                          -0,0367                  0,0326
+Deuda personal, X10                                      0,0046                 0,0084
+Edad, X11                                              -0,0001                  0,0001
+Edad al cuadrado, X12                                    0,1760                 0,0501
+Estado civil, X13 (1 = casado)                           0,0398                 0,0358
+Número de hijos, X14                                   -0,0036                  0,0072
+(Número de hijos)2, X15                                  0,1760                 0,0384
+Planes de compra, X16 (1 = planeado)
+
+R2 = 0,1336. Variables financieras en miles de dólares.
+
+(a) Comente en general sobre el ajuste de la ecuación.
+
+(b) ¿Cómo interpreta el coeficiente de -0,0051 de las cuentas corrientes? ¿Cómo explica el
+     signo negativo?
+
+(c) ¿Cuál es el razonamiento para introducir la edad al cuadrado y el número de hijos al
+     cuadrado? ¿Por qué el signo negativo en ambos casos?
+
+(d) Si todas las variables valen cero excepto el ingreso, encuentre la probabilidad condicional
+     de que una familia con ingreso de $20.000 compre un bien duradero.
+
+(e) Estime la probabilidad condicional con X1 = $15.000, X3 = $3.000, X4 = $5.000, X6 = 0,
+     X7 = 1, X8 = $500, X9 = $300, X10 = 0, X11 = 35, X13 = 1, X14 = 2, X16 = 0.
+
+                                3
+Ejercicio 5 · El R2 en modelos de respuesta binaria                        Gujarati 15.4
+
+El valor R2 de una regresión de participación en la fuerza laboral estimada por MPL es 0,175,
+
+relativamente bajo. ¿Puede probar la significancia estadística de ese valor? ¿Qué prueba utiliza
+y por qué? Comente en general sobre el valor del R2 en este tipo de modelos.
+
+Ejercicio 6 · Efecto parcial en logit                                      Wooldridge 17.2
+
+Sea grad una variable binaria que indica si un atleta de una universidad grande se gradúa en
+cinco años. Sean hsGPA y SAT el promedio de calificaciones de bachillerato y el puntaje SAT
+de admisión, y study el número de horas por semana que el estudiante pasa en sala de estudio.
+Con datos de 420 atletas se obtiene:
+
+P (grad = 1 | hsGPA, SAT, study) = (-1,17 + 0,24 hsGPA + 0,00058 SAT + 0,073 study) .
+
+Manteniendo hsGPA en 3,0 y SAT en 1.200, calcule la diferencia estimada en la probabilidad
+de graduación entre alguien que pasa 10 horas semanales en sala de estudio y alguien que pasa
+5 horas.
+
+Ejercicio 7 · Porcentaje correctamente predicho                            Wooldridge 17.1
+
+(i) Para una respuesta binaria y, sea y¯ la proporción de unos en la muestra. Sea q^0 el
+    porcentaje predicho correctamente para el resultado y = 0 y q^1 el correspondiente a
+    y = 1. Si p^ es el porcentaje general predicho correctamente, muestre que
+
+                                       p^ = (1 - y¯) q^0 + y¯ q^1.
+
+(ii) En una muestra de 300, suponga que y¯ = 0,70, de modo que hay 210 resultados con
+     yi = 1 y 90 con yi = 0. Si el porcentaje correctamente predicho cuando y = 0 es 80 y
+     cuando y = 1 es 40, determine el porcentaje general correctamente predicho.
+
+Pista
+
+El inciso (ii) es el punto del curso sobre por qué el porcentaje global puede engañar. Compare
+su resultado con la tasa de acierto que obtendría un modelo que predijera siempre y = 1.
+
+Ejercicio 8 · Matriz de confusión y curva ROC                              Construido con la Clase 1
+
+Un modelo logit para la denegación de crédito hipotecario, estimado sobre 2.380 solicitudes
+de las cuales 285 fueron denegadas, produce con umbral 0,5 la siguiente matriz de confusión:
+
+                                                 Predicción
+
+                                          Denegado Aprobado
+
+Observado  Denegado                              24                 261
+           Aprobado
+                                                 16                 2.079
+
+(a) Calcule exactitud, tasa de error, sensibilidad, especificidad, precisión y F1.
+(b) El porcentaje correctamente predicho es alto. ¿Por qué, pese a eso, el modelo es poco útil
+
+     para el objetivo de detectar denegaciones?
+
+(c) El análisis de la curva ROC indica que el punto de corte óptimo es 0,144 y no 0,5. Explique
+
+                                       4
+     en qué dirección cambiarían las seis medidas anteriores al bajar el umbral, y por qué el
+     umbral de 0,5 no es adecuado en este problema.
+
+(d) El AUC del modelo es 0,77. Clasifíquelo según la regla de Hosmer y Lemeshow e interprete
+     el número en palabras.
+
+2. Bloque B -- Métodos de scoring
+
+Ejercicio 9 · Cálculo de WOE e IV               Construido con la Clase 3 (Siddiqi, 2006)
+
+La tramificación de la variable edad en una muestra de 40.000 solicitantes de crédito, con una
+tasa global de malos de 9,60 %, es la siguiente:
+
+Edad            N  % total         Buenos       % buenos       Malos     % malos
+
+Perdido    1.000         2,50            860             2,38      140          3,65
+18-22      4.000       10,00           3.040             8,41      960         25,00
+23-26      6.000       15,00           4.920            13,61    1.080         28,13
+27-29      9.000       22,50           8.100            22,40      900         23,44
+30-34     10.000       25,00           9.500            26,27      500         13,02
+35-43      7.000       17,50           6.800            18,81      200
+44+        3.000                       2.940             8,13                   5,21
+                         7,50                                        60         1,56
+Total    40.000                     36.160               100
+                         100                                    3.840            100
+
+(a) Calcule el WOE del tramo 23-26 años y el del tramo 44+, usando
+
+                   WOE = ln        distr. buenos               × 100.
+
+                                   distr. malos
+
+Interprete el signo de cada uno.
+
+(b) Calcule la tasa de malos de los tramos 18-22 y 35-43, y verifique que es coherente con el
+     signo del WOE.
+
+(c) El Information Value de la variable es 0,668. Clasifíquelo según la regla de Siddiqi y
+     explique por qué un valor tan alto debe revisarse.
+
+(d) Enumere los cinco criterios que debe cumplir una tramificación y verifique cuáles cumple
+     esta tabla.
+
+Pista
+
+Ojo con la diferencia entre la distribución de malos (columna " % malos", que suma 100 entre
+tramos) y la tasa de malos del tramo (malos dividido por el N del tramo). El WOE usa la
+primera; la monotonía se revisa con la segunda.
+
+Ejercicio 10 · Tabla de distribución del score                           Construido con la Clase 3
+Un reporte de scoring entrega lo siguiente:
+
+                                   5
+Rango de score     % buenos       % malos marginal            Malos acum.         Aprobación
+
+701 a 783                   99,1                         0,9                 0,9              50,5
+601 a 700                   97,3                         2,7                 2,0              35,9
+501 a 600                   90,9                         9,1                 3,8              30,6
+401 a 500                   76,1                       23,9                  5,3              25,4
+301 a 400                   54,6                       45,4                  6,3              17,4
+201 a 300                   41,1                       58,9                  6,8               8,6
+101 a 200                   27,7                       72,3                  6,9               2,9
+86 a 100                    25,0                       75,0                  6,9               1,8
+
+Total                      93,1                         6,9                 6,9              21,6
+
+(a) Interprete las tres cifras de la fila 301-400.
+
+(b) Explique la diferencia entre la columna marginal y la acumulada, y señale cuál de las dos
+     se usa para fijar un punto de corte.
+
+(c) La empresa quiere una tasa de malos de la cartera aprobada no superior al 4 %. ¿Qué
+     punto de corte debería fijar?
+
+(d) Mencione tres estrategias de negocio distintas al rechazo que se pueden tomar con un
+     score bajo.
+
+Ejercicio 11 · Escalamiento del score                                   Construido con la Clase 3
+
+(a) Una entidad fija su escala con un score de referencia de 600 puntos para unas odds de
+     50:1 y un PDO (points to double the odds) de 20. Calcule el Factor y el Offset.
+
+(b) ¿Qué score corresponde a unas odds de 100:1? ¿Y a 200:1?
+
+(c) Otra entidad usa el esquema en que unas odds de 1 corresponden a 500 puntos y unas
+     odds de 999 corresponden a 900. Obtenga C0 y C1, y exprese ese esquema en términos de
+     PDO.
+
+(d) En una regresión logística sobre los WOE con n = 5 características, intercepto 0 =
+     -0,791 y coeficiente de la variable cuenta i = -0,831, calcule el puntaje del atributo
+     cuyo woeij = 1,280, usando la escala de la parte (a).
+
+Pista
+En (d) use Sij = - (woeij i + 0/n) C1 + C0/n, con el WOE sin el factor ×100.
+
+Ejercicio 12 · Validación de un scorecard                               Construido con la Clase 3
+
+Un scorecard desarrollado sobre el 70 % de la muestra se valida en el 30 % restante:
+
+Muestra      KS    AUC    Gini             Tramo              % des.    % val.    Tasa malos
+
+Desarrollo  0,446  0,777    ?              Hasta 485              22,6     20,0              63,3
+Validación  0,432  0,777    ?              486 a 503              18,3     17,7              28,3
+                                           504 a 525              20,1     19,7              25,4
+                                           526 a 551              19,3     20,7              11,3
+                                           552 o más              19,7     21,9               9,1
+
+(a) Calcule el coeficiente de Gini en ambas muestras.
+
+                                           6
+(b) Interprete el estadístico KS. ¿Qué mide exactamente?
+
+(c) Calcule el PSI de la tabla de la derecha y clasifíquelo.
+
+(d) A partir de las tres medidas, ¿concluiría que el scorecard tiene problemas de sobreajuste?
+     Justifique.
+
+3. Bloque C -- Experimentos, cuasi-experimentos y DID
+
+Ejercicio 13 · Diferencias en diferencias con Card y Krueger  Stock & Watson 13.4
+
+Suponga que Card y Krueger recopilaron sus datos en 1991 (antes del cambio del salario
+mínimo de Nueva Jersey) y en 1993 (después). Considere el modelo de regresión DID
+
+Yit = 0 + 1Xit + 2Gi + 3Dt + uit,
+
+donde Gi = 1 si el restaurante está en Nueva Jersey, Dt = 1 si la observación es de 1993 y
+Xit = Gi × Dt.
+
+(a) ¿Cuáles son los valores de Xit, Gi y Dt para: un restaurante de Nueva Jersey en 1991;
+     uno de Nueva Jersey en 1993; uno de Pensilvania en 1991; y uno de Pensilvania en 1993?
+
+(b) En términos de los coeficientes, ¿cuál es el número esperado de empleados en cada uno
+     de los cuatro casos anteriores?
+
+(c) En términos de los coeficientes, ¿cuál es el efecto causal promedio sobre el empleo del
+     aumento del salario mínimo?
+
+(d) Explique por qué utilizaron un estimador de diferencias en diferencias en lugar del esti-
+     mador "Nueva Jersey después menos Nueva Jersey antes" o del estimador "Nueva Jersey
+     1993 menos Pensilvania 1993".
+
+Ejercicio 14 · DID numérico con los datos reales              Construido con la Clase 6
+
+Los promedios de empleo equivalente a jornada completa (FTE) por restaurante fueron:
+
+Antes (feb.-mar. 1992)    PA (control)            NJ (tratamiento)
+Después (nov.-dic. 1992)
+                                23,33                      20,44
+                                21,17                      21,03
+
+(a) Calcule el estimador de diferencias comparando solo el período posterior.
+(b) Calcule el estimador DID.
+(c) Explique por qué ambos difieren y cuál es el sesgo que corrige el DID.
+(d) ¿Qué predecía el modelo competitivo y qué encontraron los autores?
+(e) Enuncie el supuesto de identificación de DID y explique por qué no se puede verificar con
+
+     solo dos períodos.
+
+Ejercicio 15 · El incinerador de North Andover                      Wooldridge 13.2
+
+                          7
+Las siguientes ecuaciones se estimaron con la base KIELMC para 1978 y 1981:
+
+log(price) = 11,49 - 0,547 nearinc + 0,394 y81·nearinc, n = 321, R2 = 0,220
+
+(0,26) (0,058)                  (0,080)
+
+log(price) = 11,18 + 0,563 y81 - 0,403 y81·nearinc, n = 321, R2 = 0,337
+
+(0,27) (0,044)                  (0,067)
+
+La ecuación completa de la clase estimaba el coeficiente de la interacción en -0,063 (en loga-
+ritmos). Compare las estimaciones del término de interacción de las dos ecuaciones anteriores
+con la de la ecuación completa. ¿Por qué son tan diferentes?
+
+Pista
+
+Fíjese qué variable falta en cada especificación. En un DID los tres términos (y81, nearinc y
+su interacción) cumplen papeles distintos y omitir uno cambia lo que mide el coeficiente de la
+interacción.
+
+Ejercicio 16 · Diseño de un DID desde cero  Wooldridge 13.6
+
+En 1985, ni Florida ni Georgia tenían leyes que prohibieran portar recipientes abiertos con
+bebidas alcohólicas en los vehículos. Para 1990, Florida había aprobado esa ley; Georgia no.
+
+ (i) Suponga que puede reunir muestras aleatorias de la población en edad de conducir en
+      ambos estados, para 1985 y 1990. Sea arrest una binaria igual a 1 si la persona fue
+      arrestada por conducir ebria durante el año. Sin controlar por otros factores, formule un
+      modelo de probabilidad lineal que permita determinar si la ley redujo la probabilidad
+      de ser arrestado. ¿Qué coeficiente mide el efecto de la ley?
+
+(ii) ¿Por qué querría controlar por otros factores? ¿Cuáles serían?
+
+(iii) Suponga ahora que solo puede reunir datos a nivel de condado, donde la variable de-
+      pendiente es la fracción de conductores con licencia arrestados durante el año. ¿En qué
+      difiere esta estructura de datos de la del inciso (i)? ¿Qué método econométrico usaría?
+
+Ejercicio 17 · Validez interna              Stock & Watson 13.5
+
+Considere un estudio que evalúa el efecto de las conexiones a Internet en las habitaciones
+sobre las calificaciones de estudiantes universitarios. En un dormitorio grande, la mitad de las
+habitaciones se cablean con conexión de alta velocidad (grupo de tratamiento) y se recopilan
+las notas finales de todos los residentes. De las siguientes situaciones, ¿cuáles amenazan la
+validez interna y por qué?
+
+(a) A mitad de año todos los atletas varones se trasladan a una fraternidad y abandonan el
+     estudio; no se recogen sus calificaciones finales.
+
+(b) Los estudiantes de ingeniería asignados al grupo de control montan una red de área local
+     para compartir un acceso privado a Internet que pagan entre todos.
+
+(c) Los estudiantes de arte del grupo de tratamiento no saben cómo acceder a sus cuentas
+     de Internet.
+
+(d) Los estudiantes de economía del grupo de tratamiento dan acceso a su conexión a los del
+     grupo de control, a cambio de una tarifa.
+
+                                         8
+Ejercicio 18 · Experimento y asignación aleatoria                   Stock & Watson 13.3
+
+En un experimento controlado aleatorio sobre el efecto de un curso de preparación para el
+SAT, se obtienen los siguientes resultados:
+
+Calificación media SAT  Grupo de tratamiento                Grupo de control
+Desviación típica
+Número de hombres                    1.241                           1.201
+Número de mujeres                     93,2                            97,1
+                                       55                              45
+                                       45                              55
+
+(a) Estime el efecto promedio del tratamiento sobre las calificaciones, con su error estándar
+     y su intervalo de confianza al 95 %.
+
+(b) ¿Existe evidencia de asignación no aleatoria? Justifique con un contraste formal.
+
+4. Bloque D -- Datos de panel
+
+Ejercicio 19 · Sesgo por variable omitida y panel           Construido con la Clase 6
+
+Con la base Fatalities (48 estados, 1982-1988) se obtuvieron las siguientes estimaciones de
+la tasa de muertes de tránsito sobre el impuesto real a la cerveza:
+
+Especificación                                     BeerTax  E.E.
+
+Corte transversal, solo 1982                        +0,15   (0,13)
+Corte transversal, solo 1988                        +0,44   (0,13)
+Antes y después (1988 menos 1982)                   -1,04   (0,36)
+Efectos fijos de estado, 1982-1988                  -0,66   (0,29)
+Efectos fijos de estado y de tiempo                 -0,64   (0,35)
+
+(a) Explique por qué el signo de las dos primeras filas es contrario a lo esperado.
+
+(b) Muestre algebraicamente por qué la tercera fila elimina el problema anterior, partiendo
+     del modelo FatalityRateit = 0 + 1BeerTaxit + 2Zi + uit.
+
+(c) ¿Qué ventaja tiene la cuarta fila sobre la tercera?
+
+(d) ¿Qué controla adicionalmente la quinta fila? ¿Qué significa que el coeficiente casi no
+     cambie respecto de la cuarta?
+
+(e) Interprete la magnitud del coeficiente -0,66 sabiendo que la tasa media de muertes es de
+     aproximadamente 2 por cada 10.000 personas.
+
+Ejercicio 20 · Primeras diferencias y variables constantes          Wooldridge 13.5 y 13.3
+
+(a) Suponga que quiere estimar el efecto de varias variables sobre el ahorro anual y dispone
+     de datos de panel sobre personas, recolectados el 31 de enero de 1990 y el 31 de enero de
+     1992. Si incluye una variable binaria para 1992 y estima en primeras diferencias, ¿puede
+     incluir además la edad en el modelo original? Explique.
+
+(b) ¿Por qué no se pueden usar primeras diferencias cuando se tienen cortes transversales
+     independientes en dos años, a diferencia de los datos de panel?
+
+                        9
+Ejercicio 21 · Error compuesto en efectos aleatorios                                               Wooldridge 14.3 y 14.1
+
+(a) En un modelo de efectos aleatorios, defina el error compuesto vit = ai + uit, donde ai
+
+     no   se  correlaciona   con    uit,  y  las  uit  tienen  varianza         constante  2    y  no  están  serialmente
+
+                                                                                             u
+
+     correlacionadas. Demuestre que
+
+                                                                  2             t = s,
+
+                                                                             a
+
+                                          Corr(vit, vis) = 2 2 ,
+                                                              a + u
+
+     y explique por qué esta correlación es siempre positiva.
+
+(b) Suponga que los errores idiosincrásicos no se correlacionan serialmente y tienen varianza
+     constante u2. Demuestre que la correlación entre diferencias contiguas, uit y ui,t+1,
+     es -0,5. ¿Qué implica esto para la elección entre efectos fijos y primeras diferencias?
+
+Ejercicio 22 · Efectos fijos, efectos aleatorios y Hausman                                 Construido con la Clase 6
+Con la misma base Fatalities se estimaron tres modelos:
+
+              BeerTax        MCO combinado             Efectos aleatorios       Efectos fijos
+              
+                                      0,365                    -0,052               -0,656
+                                     (0,119)                   (0,109)              (0,289)
+                                                                0,862
+                                         0                                              1
+
+con  2    =  0,266,  2    =  0,036  y  T  =  7.
+
+       a               u
+
+(a) Verifique el valor de  = 0,862 usando la fórmula del estimador MCG factible.
+
+(b) Explique el papel de  y qué representan los valores 0 y 1.
+
+(c) ¿Qué supuesto adicional exige el modelo de efectos aleatorios respecto del de efectos fijos?
+(d) La prueba de Hausman arroja H = 18,35 con una 21. ¿Cuál es la conclusión y qué
+
+     estimador debe usarse?
+
+(e) Mencione una situación en la que, pese al resultado anterior, no quedaría más remedio
+     que usar efectos aleatorios.
+
+5. Bloque E -- Ejemplos trabajados en clase
+
+  Cómo leer la guía
+ Los ocho ejercicios de este bloque son los ejemplos que el profesor desarrolló en clase,
+ reescritos como enunciados para resolver. Son los más parecidos a lo que puede caer: los datos
+ ya están calculados y verificados en los resúmenes, así que si tu resultado no coincide, el error
+ es tuyo y lo puedes encontrar solo.
+
+Ejercicio 23 · MPL: propiedad de vivienda                                       Clase 2, ej. 15.1 · Gujarati, tabla 15.1
+
+Con 40 familias, yi = 1 si la familia tiene casa propia y xi el ingreso familiar en miles de USD,
+el MPL estimado por MCO es
+
+                          yi = -0,9457 + 0,1021 xi,            R2 = 0,8048, n = 40.
+
+                                    (0,1228) (0,0082)
+                                   t=-7,698 t=12,515
+
+                                                       10
+(a) Interprete el intercepto y la pendiente. ¿Por qué el intercepto no puede leerse como una
+     probabilidad?
+
+(b) Calcule la probabilidad estimada para una familia con ingreso de 12.000 USD.
+
+(c) En la muestra, 12 de las 40 probabilidades estimadas caen fuera de [0, 1]: seis son negativas
+     (ingresos de 6 a 9) y seis superan 1 (ingresos de 20 a 22). Determine algebraicamente los
+     dos valores de ingreso entre los cuales yi sí es una probabilidad válida.
+
+(d) Para corregir la heterocedasticidad por MCP se necesitan ponderaciones wi = yi(1 - yi).
+     Explique por qué esas 12 observaciones deben eliminarse y qué costo tiene hacerlo. Los
+     tres resultados son:
+
+Intercepto   MCO      MCO, E.E. robustos      MCP (n = 28)
+Ingreso
+R2          -0,9457             -0,9457           -1,2456
+            (0,1228)            (0,1097)          (0,1206)
+             0,1021              0,1021             0,1196
+            (0,0082)            (0,0070)          (0,0069)
+             0,8048              0,8048             0,9214
+
+     ¿Cuál de las tres columnas reportaría y por qué?
+
+(e) El problema de fondo del MPL no es ninguno de los anteriores. Enúncielo usando este
+     mismo ejemplo con dos familias concretas.
+
+Pista
+
+En (c) resuelva 0  -0,9457 + 0,1021x  1. En (e) compare el efecto de 1.000 USD adicionales
+para una familia que gana 8.000 y para una que gana 22.000.
+
+Ejercicio 24 · Los tres modelos sobre los mismos datos Clase 2, ej. 15.7 · Gujarati, tabla
+15.7 (Spector y Mazzeo, 1980)
+
+32 estudiantes de microeconomía intermedia. A = 1 si la nota final fue A; GPA es el promedio
+previo; TUCE un puntaje de entrada; PSI = 1 si recibió el método de enseñanza personalizada.
+
+Dependiente: A     MPL (MCO)     Logit (MV)   Probit (MV)
+Constante
+                       -1,4980     -13,0213       -7,4523
+GPA                    (0,5239)     (4,9313)      (2,5715)
+                        0,4639       2,8261        1,6258
+TUCE                   (0,1620)     (1,2629)      (0,6897)
+                        0,0105       0,0952        0,0517
+PSI                    (0,0195)     (0,1416)      (0,0812)
+                        0,3786       2,3787        1,4263
+Log-verosimilitud      (0,1392)     (1,0646)      (0,5870)
+RV (3 gl)
+R2 / pseudo-R2             --       -12,890       -12,819
+                           --         15,40         15,55
+                         0,416        0,374         0,377
+
+(a) ¿Qué variables son individualmente significativas en cada columna? Use el estadístico
+     correcto en cada caso y diga cuál es y por qué.
+
+(b) Un compañero concluye que "en el logit el efecto del GPA es seis veces el del MPL, porque
+     2,8261/0,4639  6". Explique por qué está mal.
+
+                      11
+(c) Aplique las tres reglas de escalamiento al coeficiente de GPA y compare lo que predicen
+     con lo observado en la tabla.
+
+(d) Interprete el coeficiente logit de PSI en las tres escalas: logit, odds y probabilidad.
+
+(e) Calcule la probabilidad estimada de obtener una A para el estudiante 10, con GPA = 3,92,
+     TUCE = 29 y PSI = 0.
+
+(f) Contraste la significancia conjunta de las tres variables en el logit. Indique H0, el esta-
+     dístico, su distribución y la conclusión.
+
+Ejercicio 25 · Efectos parciales: EPeP y EPP  Clase 2, §11 y §12 · Spector y Mazzeo
+Con el logit del ejercicio anterior,
+
+P (A = 1 | x) = (-13,0213 + 2,8261 GPA + 0,0952 TUCE + 2,3787 PSI) ,
+
+tome un estudiante con GPA y TUCE en sus promedios muestrales (3,12 y 21,94).
+
+(a) Calcule P y el factor de escala g(z) = P (1 - P ) para PSI = 0 y para PSI = 1.
+
+(b) Con esos dos factores, calcule el efecto parcial de GPA en cada caso. ¿Por qué el mismo
+      produce efectos tan distintos?
+
+(c) PSI es binaria: su efecto parcial no es una derivada. Calcúlelo correctamente.
+
+(d) Defina EPeP y EPP, señale cuál de los dos acaba de calcular y explique en una línea cuál
+     se prefiere y por qué.
+
+(e) ¿Cuál es el efecto parcial máximo posible de GPA en este modelo? ¿A qué valor del índice
+     lineal corresponde?
+
+Pista
+En (e) use la regla del /4: el factor de escala del logit nunca supera (0) = 0,25.
+
+Ejercicio 26 · MROZ: participación laboral    Clases 1 y 2 · Wooldridge, base MROZ ·
+Ayudantías 1 y 2
+
+753 mujeres casadas; inlf = 1 si participa en la fuerza laboral.
+
+Dependiente: inlf         MPL (MCO)           Logit (EMV)         Probit (EMV)
+nwifeinc
+                              -0,0034              -0,021               -0,012
+educ                          (0,0015)             (0,008)              (0,005)
+                                                    0,221                0,131
+exper                            0,038             (0,043)              (0,025)
+exper 2                        (0,007)              0,206                0,123
+                                 0,039             (0,032)              (0,019)
+age                            (0,006)            -0,0032              -0,0019
+                              -0,00060            (0,0010)             (0,0006)
+kidslt6                       (0,00018)            -0,088               -0,053
+                               -0,016              (0,015)              (0,008)
+kidsge6                        (0,002)             -1,443               -0,868
+                               -0,262              (0,204)              (0,119)
+Constante                      (0,032)              0,060                0,036
+% predicho correctamente         0,013             (0,075)              (0,043)
+Log-verosimilitud              (0,013)              0,425                0,270
+Pseudo-R2                        0,586
+                                                     73,6                 73,4
+                                 73,4             -401,77              -401,30
+                                   --
+                                 0,264              0,220                0,221
+
+                          12
+(a) Aplique la regla del /4 al coeficiente logit de educ e interprete el resultado. ¿Qué significa
+     exactamente ese número y qué no significa?
+
+(b) Calcule el odds ratio de kidslt6 y exprese el resultado como cambio porcentual en las odds.
+
+(c) El factor de escala promedio del logit en esta muestra es 0,179 y el del probit, 0,301.
+     Verifique que los tres modelos entregan prácticamente el mismo efecto parcial de educ.
+
+(d) El efecto parcial de exper no es exper multiplicado por el factor de escala. Escriba la
+     expresión correcta y explique por qué.
+
+(e) Interprete el pseudo-R2 de 0,220. ¿Es un mal ajuste?
+
+(f) El porcentaje correctamente predicho es 73,6 % y en la muestra el 57 % de las mujeres
+     trabaja. ¿Qué tan bueno es realmente ese 73,6 %?
+
+Ejercicio 27 · German Credit: el scorecard completo Clase 3, Parte V · Ayudantías 3 y 4
+
+1.000 créditos de consumo de un banco alemán, tasa global de malos 30 %. Partición aleatoria:
+desarrollo 70 % (n = 700, tasa de malos 31,3 %) y validación 30 % (n = 300, tasa 27,0 %).
+Cinco características tramificadas por juicio experto. En la muestra de desarrollo, la variable
+cuenta (saldo de la cuenta corriente) queda así:
+
+Atributo                         N Tasa de malos  WOE
+
+Saldo < 0                        193      48,7 %  -0,735
+                                          42,5 %  -0,484
+0 a 200 DM                       193      27,7 %
+                                          11,2 %    0,175
+200 DM o más 47                                     1,280
+
+Sin cuenta                       267
+
+Total                            700      31,3 % IV = 0,691
+
+(a) Reconstruya el número de buenos y de malos de cada tramo y verifique el WOE del tramo
+     "Sin cuenta". Use WOE = ln(distr. buenos/distr. malos), sin el factor ×100.
+
+(b) Verifique el IV de 0,691 y clasifíquelo. ¿Qué advertencia corresponde hacer?
+
+(c) La variable historial arroja que los clientes sin créditos previos son los más riesgosos
+     (WOE -1,231) y los de cuenta "crítica / otros créditos" los menos riesgosos (WOE
+     0,752). ¿Aceptaría esa tramificación? Justifique.
+
+(d) El logit sobre los WOE entrega un intercepto de -0,791 y, para cuenta, un coeficiente de
+     -0,831. ¿Por qué se espera que todos los coeficientes sean negativos, y qué haría si uno
+     saliera positivo?
+
+(e) Con la escala de 600 puntos para odds 50:1 y PDO = 20, y con n = 5 características,
+     calcule el puntaje del atributo "Sin cuenta" (woeij = 1,280).
+
+Pista
+
+En (a) note que malos del tramo = N × tasa de malos, y que las distribuciones se calculan
+sobre el total de buenos (481) y el total de malos (219) de la muestra de desarrollo, no sobre
+el N del tramo.
+
+Ejercicio 28 · El Proyecto STAR           Clase 6, §5 · Stock & Watson, tabla 13.2
+
+STAR fue un experimento controlado aleatorio en 80 escuelas de Tennessee: unos 6.400 alumnos
+
+                                      13
+asignados al azar a curso pequeño (13-17), curso regular con ayudante (22-25) o curso regular
+(22-25), que es la categoría base. También los profesores se asignaron al azar. Se estima
+Yi = 0 + 1SmallClassi + 2RegAidei + ui con errores robustos:
+
+Dependiente: puntaje  Grado K      Grado 1    Grado 2    Grado 3
+Smal lClass
+                        13,899       29,781     19,394     15,587
+RegAide                 (2,454)     (2,831)    (2,712)    (2,396)
+                         0,314       11,959     3,479     -0,291
+Constante               (2,271)     (2,652)    (2,545)    (2,273)
+N                      918,043     1.039,393  1.157,807  1.228,506
+R¯2                      5.786       6.379      6.049      5.967
+
+                          0,01        0,02       0,01       0,01
+
+(a) ¿Qué representa el intercepto? ¿Respecto de qué se miden 1 y 2?
+
+(b) Contraste la significancia de SmallClass en el grado K al 1 % y constrúyale un intervalo
+     de confianza al 95 %.
+
+(c) El R¯2 es 0,01. ¿Invalida eso los resultados? Explique por qué no, usando el papel de la
+     aleatorización.
+
+(d) Al agregar regresores de pretratamiento en el grado K, el coeficiente de SmallClass pasa
+     de 13,90 (e.e. 2,45; R¯2 = 0,007) a 15,89 (e.e. 2,16; R¯2 = 0,281). Explique qué se ganó y
+     qué no cambió.
+
+(e) Los coeficientes de "almuerzo gratuito" (-34,70) y "afroamericano" (-25,43) son grandes
+     y significativos. ¿Se pueden leer como efectos causales?
+
+(f) Mencione una amenaza a la validez externa concreta de este experimento.
+
+Ejercicio 29 · Card y Krueger: el cuadro completo Clase 6, §11 · Card y Krueger (1994) ·
+Stock & Watson §13.4
+
+El 1 de abril de 1992 el salario mínimo de Nueva Jersey subió de US$4,25 a US$5,05; el de
+Pensilvania no cambió. Se encuestó a 410 locales de comida rápida (331 en NJ, 79 en el este de
+PA) en febrero-marzo y en noviembre-diciembre de 1992. La variable es el empleo equivalente
+a jornada completa (FTE), y los locales cerrados se registran con empleo cero.
+
+FTE promedio         PA (control)  NJ (tratamiento)      NJ - PA
+Antes (feb.-mar.)                                           -2,89
+Después (nov.-dic.)        23,33            20,44
+                          (1,35)            (0,51)          -0,14
+Cambio                     21,17            21,03
+                          (0,94)            (0,52)
+
+(a) Complete la fila "Cambio" y la celda vacía, y calcule el estimador DID.
+
+(b) Compare el DID con las dos comparaciones ingenuas (solo después; antes-después de NJ).
+     ¿Cuál sesgo corrige el DID en cada caso?
+
+(c) La regresión en primeras diferencias sobre los 384 locales con datos en ambas rondas
+     entrega un coeficiente de NJ de 2,75 (e.e. 1,34) sin controles y 2,78 (e.e. 1,34) con controles
+     de cadena y propiedad del local. ¿Por qué el hecho de que casi no cambie es una buena
+     noticia?
+
+                      14
+(d) ¿Qué predecía el modelo competitivo y qué encontraron los autores?
+
+(e) ¿Por qué los locales cerrados se registran con empleo cero en vez de eliminarse? ¿Qué
+     amenaza a la validez interna evita esa decisión?
+
+Ejercicio 30 · El incinerador: las tres columnas  Clase 6, §12 · Wooldridge, ejemplo 13.3 y
+tabla 13.2 (KIELMC)
+
+Los rumores del incinerador de North Andover empezaron después de 1978 y la construcción
+en 1981. Se observan 321 viviendas vendidas en 1978 (y81 = 0) o 1981 (y81 = 1); nearinc= 1
+si la casa está a menos de 3 millas; el precio está en dólares de 1978.
+
+Dependiente: rprice       (1)         (2)                   (3)
+y81
+nearinc               18.790,29   21.321,04             13.928,48
+y81 ×nearinc         (4.050,06)  (3.443,63)             (2.798,75)
+                     -18.824,37   9.397,94               3.780,34
+Controles            (4.875,32)  (4.812,22)             (4.453,42)
+R2                   -11.863,90  -21.920,27            -14.177,93
+                     (7.456,65)  (6.359,75)             (4.987,27)
+
+                          No     age, agesq       Conjunto completo
+                        0,174       0,414                  0,660
+
+(a) Identifique qué estima cada uno de los tres coeficientes de la columna (1) y verifique que
+     el de la interacción coincide con el DID calculado a partir de las diferencias de medias:
+     las casas cercanas valían US$30.688,27 menos en 1981 y US$18.824,37 menos en 1978.
+
+(b) Contraste la significancia del coeficiente de la interacción en la columna (1) al 5 %.
+
+(c) El coeficiente de nearinc cambia de -18.824,37 a +9.397,94 al agregar la edad de la
+     vivienda. ¿Es eso un problema para la estimación del efecto del incinerador? Justifique.
+
+(d) En Card y Krueger los controles casi no cambiaron la estimación; acá sí. Explique qué
+     implica esa diferencia sobre el supuesto de identificación en cada caso.
+
+(e) Concluya: ¿cuánto redujo el incinerador el precio de las viviendas cercanas?
+
+Pista
+
+En (c) recuerde que en un DID solo el coeficiente de la interacción tiene interpretación causal;
+los otros dos son controles de nivel y de tendencia.
+
+6. Bloque F -- Ayudantías
+
+  Cómo leer la guía
+ Las ayudantías 1 a 4 se entregaron como scripts de R sin enunciado escrito: acá están
+ convertidas en ejercicios de lápiz y papel sobre las mismas bases y los mismos resultados. La
+ ayudantía 5 sí venía con enunciado y pauta, y se reproduce casi textual.
+
+Ejercicio 31 · Del script al papel: MPL, logit y probit en MROZ  Ayudantía 1 (Jorge
+Riquelme) · base MROZ
+
+La ayudantía 1 estima en R los tres modelos de la tabla del ejercicio 26 y después construye
+
+                     15
+la matriz de confusión y la curva ROC. Responda sin computador.
+
+ (a) El script corre summary(mroz$pred_mpl) y comenta "el mínimo y el máximo son impo-
+      sibles". ¿Qué problema del MPL está mostrando y cuál de los cuatro es?
+
+(b) Enumere los otros tres problemas del MPL que el script lista como "problema 3, 4 y 5"
+      e indique cuál de ellos es grave y cuál es solo técnico.
+
+ (c) El script define la clase estimada con ifelse(pred_logit >= 0.5, 1, 0). Escriba la
+      matriz de confusión genérica, ubicando VP, VN, FP y FN según la convención table(Observados,
+      Predichos).
+
+(d) A partir de esa matriz, escriba las fórmulas de las seis medidas derivadas e indique cuál
+      usaría si el objetivo fuera no dejar fuera a ninguna mujer que sí trabaja.
+
+ (e) El script busca el corte óptimo con coords(objeto_roc, "best"), que aplica el criterio
+      de Youden. Escriba ese criterio y explique por qué el 0,5 no tiene por qué ser el mejor
+      umbral.
+
+Ejercicio 32 · EPeP, EPP, odds y escalamiento  Ayudantía 2 · base MROZ · Clase 1,
+diapositivas 32-46
+
+La ayudantía 2 calcula a mano lo que el paquete marginaleffects hace solo. Con los coefi-
+cientes de la tabla del ejercicio 26:
+
+(a) El script calcula el índice lineal en las medias muestrales (nwifeinc = 20,13, educ = 12,3,
+     exper = 10,6, exper2 = 112,36, age = 42,5, kidslt6 = 0,24, kidsge6 = 1,35). Escriba la
+     expresión de z¯ para el logit.
+
+(b) El script calcula g_barra_logit <- exp(z)/(1+exp(z))^2. Demuestre que esa expre-
+     sión es idéntica a (z)[1 - (z)].
+
+(c) Defina EPeP y EPP a partir de las dos líneas del script (g_barra * coef y mean(g_i)
+     * coef) y explique en qué orden se promedia en cada caso.
+
+(d) Para el término cuadrático el script usa g_barra * (b_exper + 2*b_expersq*exper_media).
+     Justifique esa fórmula.
+
+(e) Calcule el odds ratio de educ y el cambio porcentual en las odds.
+
+(f) El script compara los cocientes Logit/Probit con el valor esperado de 1,81. Indique de
+     qué regla sale ese 1,81 y por qué la tabla del formulario también trae un 1,6.
+
+Pista
+
+En (b) multiplique numerador y denominador de (z)[1-(z)] por e2z, o bien escriba 1-(z) =
+1/(1 + ez) y multiplique.
+
+Ejercicio 33 · WOE e IV a mano  Ayudantía 3 · paquete scorecard, base German Credit
+
+La ayudantía 3 calcula el WOE y el IV de la cuenta corriente "a mano" con dplyr y después
+los compara con iv() y woebin(). Use la tabla del ejercicio 27.
+
+(a) Construya la tabla completa: buenos, malos, distribución de buenos, distribución de ma-
+     los, WOE y aporte al IV de cada uno de los cuatro tramos.
+
+(b) El script advierte dos diferencias de convención con el paquete: (i) scorecard usa ln(malos/buenos)
+
+                                16
+     y la clase usa ln(buenos/malos); (ii) scorecard no multiplica por 100. Diga qué le pasa
+     al signo y a la escala de cada WOE de la parte (a) al pasar a la convención del paquete,
+     y qué le pasa al IV.
+
+(c) woebin() fusionó automáticamente dos categorías. ¿Cuáles de los cuatro tramos tienen
+     más sentido fusionar y por qué? ¿Qué criterio de tramificación justifica la fusión?
+
+(d) La regla de decisión del script descarta variables con IV < 0,02. Con los IV de las cinco
+     características del ejercicio 27 (cuenta 0,691; duracion 0,168; historial 0,294; ahorro 0,169;
+     edad 0,104), clasifíquelas y diga cuál descartaría y cuál revisaría.
+
+(e) woebin_ply() reemplaza cada variable por su WOE. Enumere las cuatro razones que
+     justifican usar el WOE como variable explicativa en vez de dummies.
+
+Ejercicio 34 · Scorecard, punto de corte y utilidad  Ayudantía 4 · Clase 3, Parte V
+
+La ayudantía 4 construye el scorecard, lo aplica a la muestra de prueba y busca el corte que
+maximiza la utilidad. Los supuestos de negocio son: cada cliente bueno aprobado deja
+$100 y cada cliente malo aprobado cuesta $500. En la muestra de validación (n = 300)
+el score se distribuye así:
+
+Tramo de score               % de la muestra         Tasa de malos
+
+552 o más                                    22,0 %                9,1 %
+526 a 551                                    20,7 %               11,3 %
+504 a 525                                    19,7 %               25,4 %
+486 a 503                                    17,7 %               28,3 %
+Hasta 485                                    20,0 %               63,3 %
+
+(a) Para cada uno de los cinco cortes posibles (aprobar desde ese tramo hacia arriba), calcule:
+     número de aprobados, tasa de aprobación, malos aprobados y tasa de malos de la cartera
+     aprobada.
+
+(b) Calcule la utilidad esperada de cada corte y determine el corte óptimo.
+
+(c) Si en cambio la política exigiera una tasa de malos de la cartera aprobada no superior al
+     12 %, ¿qué corte elegiría? Compare con el de la parte (b) y explique la diferencia.
+
+(d) El cierre de la ayudantía dice: "un mal scorecard se arregla con modelo; una mala política
+     se arregla con negocio". Explique esa frase usando sus resultados.
+
+(e) ¿Por qué el corte óptimo no es 0,5 ni el score promedio?
+
+Pista
+
+En (a) trabaje con la columna acumulada desde el tramo más alto hacia abajo, porque la
+política aprueba a todos los que superan el corte. Redondee los N de cada tramo al entero más
+cercano; deben sumar 300.
+
+Ejercicio 35 · Logit a mano                          Ayudantía 5, P1 (vie. 30-10) · 15 pts
+
+Un logit estima la probabilidad de aprobar (y = 1) según las horas de estudio X: z = -3+1,2X.
+
+(a) Calcule P (aprobar) para X = 4, X = 1 y X = 0.                        (4 pts)
+
+(b) Con un corte de 0,5, ¿cuál es la clase estimada de los alumnos con X = 4 y X = 1? (2
+
+                             17
+pts)
+
+(c) Calcule el efecto marginal de una hora más de estudio en X = 4 y en X = 1. ¿Por qué
+
+salen iguales? ¿Cuánto vale el efecto máximo?                                              (4 pts)
+
+(d) Calcule e1,2 e interprételo en términos de odds.                                       (2 pts)
+
+(e) ¿Desde cuántas horas el modelo predice "aprueba" con un corte de 0,5? ¿Y con un corte
+
+de 0,4?                                                                                    (3 pts)
+
+Ejercicio 36 · Del corte a la matriz de confusión           Ayudantía 5, P2 · 12 pts
+
+Sobre 100 datos simulados hay 50 unos y 50 ceros observados. Las matrices con dos cortes
+distintos son:
+
+         Corte 0,5   Pred. 0  Pred. 1      Corte 0,4     Pred. 0  Pred. 1
+
+         Obs. 0          42       8        Obs. 0            31       19
+         Obs. 1          11       39       Obs. 1            8        42
+
+(a) Calcule la precisión, la sensibilidad y la especificidad con cada corte.               (6 pts)
+
+(b) Al bajar el corte, ¿se cumple el trade-off que anuncia la teoría? ¿Qué corte elegiría el
+
+criterio de Youden?                                                                        (3 pts)
+
+(c) Ubique los dos puntos en la curva ROC (indique qué va en cada eje). El AUC es 0,865:
+
+interprételo.                                                                              (3 pts)
+
+Ejercicio 37 · Impuesto a la cerveza y muertes de tránsito        Ayudantía 5, P3 · base
+Fatalities (48 estados) · 25 pts
+
+La tasa son las muertes por cada 10.000 habitantes y el impuesto está en US$ reales por caja.
+Errores estándar entre paréntesis.
+
+                                      1988: tasa = 1,859 + 0,439 imp
+
+                                                                         (0,106) (0,165)
+
+                                      1982: tasa = 2,010 + 0,149 imp
+
+                                                                         (0,139) (0,188)
+
+               Primeras diferencias: tasa = -0,072 - 1,041 imp
+
+                                                                          (0,061) (0,417)
+
+(a) Interprete el coeficiente de 1988. ¿Es significativo? ¿Significa que el impuesto aumenta
+
+las muertes?                                                                               (4 pts)
+
+(b) ¿Es significativo el coeficiente de primeras diferencias al 5 %? ¿Y al 1 %? Interprételo.
+
+¿Cuánto cambia la tasa si el impuesto sube 10 centavos?                                    (5 pts)
+
+(c) Escriba el modelo con efecto fijo de cada estado y muestre por qué la diferencia lo elimina.
+
+¿Qué supuesto se necesita?                                                                 (5 pts)
+
+(d) DID desde medias. Ocho estados subieron el impuesto real entre 1982 y 1988 (tratados)
+     y 40 no lo subieron (control):
+
+                                       18
+                                  Tratados (8)  1982   1988
+                                  Control (40)
+                                                2,522  2,186
+                                                2,002  2,046
+
+Calcule el DID y las dos comparaciones ingenuas. Escriba 0, 1, 2 y 3 del modelo
+
+tasa = 0 + 1Trat + 2Post + 3(Trat × Post) + u.                              (8 pts)
+
+(e) Mencione dos amenazas a la validez de este DID.                         (3 pts)
+
+Ejercicio 38 · Verdadero o falso                              Ayudantía 5, P4 · 8 pts
+
+Indique si cada afirmación es verdadera o falsa y justifique en una línea.
+
+1. Como en el corte transversal de 1988 el coeficiente del impuesto es positivo y significativo,
+   subir el impuesto aumenta las muertes.
+
+2. Bajar el corte de 0,5 a 0,4 aumenta la sensibilidad y también la especificidad.
+
+3. En un DID de dos períodos, las diferencias permanentes entre estados sesgan la estimación.
+
+4. En el logit z = -3 + 1,2X, una hora más de estudio aumenta la probabilidad de aprobar
+   en 1,2.
+
+7. Dónde seguir practicando: ejercicios de la bibliografía
+
+  Cómo leer la guía
+ Esta sección no trae ejercicios nuevos: es el índice de lo que hay en los tres libros, para que
+ sepas dónde ir cuando quieras más de un tema en particular. Los ejercicios marcados con 
+ son los que más se parecen al formato de la PEP.
+
+                                  19
+Gujarati y Porter, cap. 15 -- Modelos de regresión de respuesta cualitativa
+
+Ej.          Tema                         Qué pide
+15.1         MPL y MCP
+                                          Recalcular las ponderaciones del ejemplo 15.1
+15.2         Logit, separación            truncando a 0,01 y 0,99
+                                          Comentar un logit con coeficientes absurdos por
+15.3         MPL                          separación perfecta
+15.4         R2                           Ya está en la guía (ejercicio 4)
+15.5         MPL                          Ya está en la guía (ejercicio 5)
+15.6         Probit                       Graficar probabilidades estimadas contra ingreso
+                                          Mostrar que el intercepto es -µx/x y la pendien-
+15.7         Logit en odds                te 1/x
+15.9         Logit                        Ya está en la guía (ejercicio 3)
+15.10        Álgebra                      Ya está en la guía (ejercicio 2)
+15.11        Logit, odds ratio            Deducir la ecuación (15.2.8)
+                                          Tasas de graduación: leer una tabla grande de
+15.12        Probit y heteroced.          odds ratios y 2
+15.13        Bondad de ajuste             Transformar el modelo para homocedasticidad
+15.16        Logit y probit               Prueba 2 alternativa al R2
+                                          Cupones de descuento: ajustar ambos y predecir
+15.17        Probit y efectos marginales  la tasa de canje
+                                          Cuentas bancarias 1977 y 1989: leer pendientes
+15.18        Monte Carlo                  implícitas
+15.19-15.21  Aplicados                    Comparar MPL y probit sobre datos simulados
+                                          Requieren computador y las bases del sitio del li-
+                                          bro
+
+Stock y Watson (2012), cap. 11 -- Regresión con variable dependiente binaria
+
+Ej.          Tema                         Qué pide
+11.1-11.4    Conceptos
+                                          Por qué E(Y ) = 1,3 no tiene sentido; por qué
+11.1-11.5    Probit, logit, MPL           coeficientes muy distintos dan efectos marginales
+                                          parecidos; por qué MV y no MCO
+11.6         Probit                       Examen de conducir: siete columnas con los tres
+11.9         MPL y sesgo                  modelos, con y sin interacción. Pide probabilida-
+11.10        Máxima verosimilitud         des y efectos
+11.11        Otros modelos                HMDA: probabilidad de denegación con ratio
+E11.1-E11.3  Aplicados                    P/I = 0,35 y 0,30, por etnia
+                                          Diferencia de probabilidad entre blanco y negro,
+                                          IC al 95 % y una variable omitida que la sesgue
+                                          Derivar la verosimilitud y el EMV de una multi-
+                                          nomial de tres resultados
+                                          Elegir modelo (conteo, ordenado, multinomial) pa-
+                                          ra cuatro situaciones
+                                          Requieren computador (bases Smoking, seguro de
+                                          salud)
+
+                                          20
+Stock y Watson (2012), cap. 13 -- Experimentos y cuasiexperimentos
+
+Ej.           Tema                     Qué pide
+13.1-13.2     Conceptos
+                                       Diseñar la asignación de un experimento de ferti-
+13.1-13.2     STAR                     lizante; estimar el efecto de un fármaco con cova-
+13.3          Experimento              riables
+13.4          DID                      Intervalos de confianza para diferencias entre tipos
+13.5          Validez interna          de aula con la tabla 13.2
+13.6-13.8     Álgebra del DID          Ya está en la guía (ejercicio 18)
+                                       Ya está en la guía (ejercicio 13)
+13.9-13.10    Efectos heterogéneos     Ya está en la guía (ejercicio 17)
+13.11         Cuasi-experimento        Demostrar que el estimador MCO de la interac-
+E13.1         Discriminación           ción es el DID, y comparar su varianza con la del
+E13.2         Efecto dotación          estimador de diferencias
+                                       Modelo con coeficientes que varían entre indivi-
+                                       duos
+                                       Elasticidad de la demanda de cigarrillos con im-
+                                       puestos como instrumento
+                                       Currículos y tasas de devolución de llamada (Ber-
+                                       trand y Mullainathan)
+                                       Experimento de List con comerciantes de tarjetas
+                                       deportivas
+
+Wooldridge, cap. 17 -- Modelos de variable dependiente limitada
+
+Ej.           Tema                      Qué pide
+17.1          % correctamente predicho
+17.2          Efecto parcial logit      Ya está en la guía (ejercicio 7)
+17.3-17.4     Tobit                     Ya está en la guía (ejercicio 6)
+                                        Efectos parciales con logaritmos y cuadráticas (re-
+17.5          Poisson                   quiere cálculo)
+                                        Patentes: cómo estimar e interpretar un modelo
+17.6          Selección muestral        de conteo
+                                        Función de ahorro con muestras truncadas por
+17.7          Selección muestral        edad, estado civil e ingreso
+                                        Admisión universitaria: ¿está realmente sesgado el
+C17.1-C17.13  Aplicados                 análisis?
+                                        Requieren computador. C17.2 (LOANAPP: pro-
+                                        bit y logit de aprobación de crédito) y C17.8
+                                        (JTRAIN2: experimento de capacitación) son los
+                                        más cercanos al curso
+
+Wooldridge, caps. 13 y 14 -- Cortes transversales combinados y datos de
+panel
+
+Ej.           Tema                     Qué pide
+
+13.2          DID, incinerador         Ya está en la guía (ejercicio 15)
+13.3          Primeras diferencias     Ya está en la guía (ejercicio 20)
+13.5          Panel y variables fijas  Ya está en la guía (ejercicio 20)
+13.6          Diseño DID               Ya está en la guía (ejercicio 16)
+14.1          Correlación serial       Ya está en la guía (ejercicio 21)
+14.3          Error compuesto EA       Ya está en la guía (ejercicio 21)
+
+Dónde no buscar. El scoring de la Clase 3 (WOE, IV, escalamiento, KS, PSI, reject inference)
+no está en ninguno de los tres libros. La referencia es Siddiqi (2006), Credit Risk Scorecards,
+
+                                                              21
+y el material de la propia clase.
+Guía de estudio personal. Econometría II, USACH, Primavera 2026. La pauta resuelta se encuentra en el
+documento Pauta PEP 1.
+
+                                                              22
+

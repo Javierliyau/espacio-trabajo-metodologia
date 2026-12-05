@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 19:05. 516 archivos, ~132124.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132126.1k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -201,6 +201,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-04 19:05. 516 archivos, ~132
 | 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
 | 2.2k | 104 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.tex` |  |
 | 2.1k | 92 | `trabajo/politica-economica/2026-12-02-PE1-caso-tata.md` | PE-1 · «La Fed explicada a la Tata» · ~1 L1; El caso L3; Preguntas L57 |
+| 2.1k | 150 | `trabajo/econometria/2026-12-05-E7-P2d-paso-a-paso.tex` |  |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 95 | `trabajo/econometria/2026-12-04-E7.tex` |  |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:34. 521 archivos, ~132146.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132150.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -207,6 +207,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:34. 521 archivos, ~132
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 95 | `trabajo/econometria/2026-12-04-E7.tex` |  |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-macro-0927.md` | Semana 9-11 al 15-11-2026 L1 |
+| 2.1k | 97 | `trabajo/econometria/2026-12-05-E9.tex` |  |
+| 2.0k | 124 | `trabajo/econometria/2026-12-05-E9-paso-a-paso.tex` |  |
 | 2.0k | 161 | `trabajo/etapa2-final/salida.txt` |  |
 | 2.0k | 33 | `trabajo/econometria/e5-foto/errores-pep1.bak.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.0k | 170 | `trabajo/revR/salida3.txt` |  |

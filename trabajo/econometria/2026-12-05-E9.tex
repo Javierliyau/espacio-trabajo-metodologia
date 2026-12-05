@@ -1,0 +1,97 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\newcommand{\ap}{\hfill Apuesta: $\square$1 $\square$2 $\square$3}
+\begin{document}
+\begin{center}\Large\textbf{E9 · Econometría II · sáb 5-12}\par\smallskip
+\normalsize P4 c-d + P7: 15 pts · 25 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\par
+Cubre el 1c y el 2a-b del simulacro de Riquelme\end{center}
+
+\subsection*{P4 (continuación). MPL, logit y probit}
+Participación laboral de mujeres casadas ($y=1$ si participa), con EDUC y HIJOS6. $n=753$. Errores estándar entre paréntesis.
+\begin{center}
+\begin{tabular}{lccc}\toprule
+ & MPL & Logit & Probit\\\midrule
+Constante & 0,20 (0,08) & $-1,40$ (0,40) & $-0,85$ (0,24)\\
+EDUC & 0,04 (0,008) & 0,18 (0,04) & 0,11 (0,024)\\
+HIJOS6 & $-0,26$ (0,04) & $-1,20$ (0,20) & $-0,72$ (0,12)\\\midrule
+$\ln L$ & — & $-450,0$ & $-450,6$\\
+$\ln L$ solo con constante & & $-514,9$ & $-514,9$\\\bottomrule
+\end{tabular}
+
+\smallskip
+\begin{tabular}{lccc|lccc}\toprule
+Normal (2 colas) & 10\,\% & 5\,\% & 1\,\% & $\chi^2$ al 5\,\% & $q=1$ & $q=2$ & $q=3$\\
+$|z|$ crítico & 1,645 & 1,96 & 2,58 & crítico & 3,84 & 5,99 & 7,81\\\bottomrule
+\end{tabular}
+\end{center}
+Del E8: con el probit, la mujer con 12 años de estudio y 1 hijo pequeño tiene $\hat P=0,4013$ y un efecto marginal de EDUC de $0,0425$.
+
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=130pt,start=3]
+\item Para la misma mujer, el logit da $\hat P=0,3917$ y un efecto marginal de EDUC de 0,0429. Compárelo con el probit. Calcule los cocientes logit/MPL y probit/MPL del coeficiente de EDUC. ¿Qué concluye sobre comparar coeficientes entre modelos? \pts{3}
+\item Pruebe la significancia conjunta del logit con la razón de verosimilitud y calcule el pseudo $R^2$ de McFadden. ¿Qué modelo, logit o probit, ajusta mejor? ¿Importa? \pts{4}
+\end{enumerate}
+
+\vspace{120pt}
+\newpage
+\subsection*{P7. Teoría (8 pts · 15 min)}
+\textbf{Alternativas} (1 pt cada una; marque una).
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=10pt]
+\item En un logit, el efecto parcial de una variable continua $x_j$ sobre $P(y=1|x)$ es: (a) $\beta_j$; (b) $g(x\beta)\,\beta_j$; (c) $e^{\beta_j}$; (d) $\beta_j/4$ en cualquier punto. \ap
+\item El porcentaje correctamente predicho de un modelo binario: (a) es siempre mayor que la proporción de la clase mayoritaria; (b) depende del corte elegido; (c) es el $R^2$ del logit; (d) no depende de los datos de validación. \ap
+\item En un DiD de dos grupos y dos periodos, el coeficiente de la interacción $T\times\text{POST}$ es: (a) la diferencia de medias después; (b) el cambio del grupo de control; (c) la diferencia entre los cambios de ambos grupos; (d) la diferencia de medias antes. \ap
+\item En un experimento con asignación al azar y cumplimiento perfecto, agregar controles $W$: (a) es necesario para que el estimador sea insesgado; (b) puede mejorar la precisión; (c) sesga el estimador; (d) cambia el parámetro que se estima. \ap
+\end{enumerate}
+\textbf{V o F} (1 pt cada una; justifique en una o dos líneas).
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=55pt,start=5]
+\item Los errores del MPL son homocedásticos por construcción. \ap
+\item Una variable con IV de 0,70 es excelente y debe entrar sí o sí al modelo. \ap
+\item Fusionar dos tramos de una variable puede aumentar su IV. \ap
+\item Con $y=1$ malo y el WOE calculado como en R (malos en el numerador), se esperan $\hat\beta$ positivos en el logit woeizado. \ap
+\end{enumerate}
+
+\vfill
+Puntaje propio: c) \underline{\hspace{0.8cm}}/3 \quad d) \underline{\hspace{0.8cm}}/4 \quad P7 \underline{\hspace{0.8cm}}/8 \quad Total \underline{\hspace{0.8cm}}/15 \qquad Inicio \underline{\hspace{1.3cm}} \quad Término \underline{\hspace{1.3cm}}
+
+%=================================================
+\newpage
+\begin{center}\Large\textbf{Pauta E9} \normalsize(no mirar antes de terminar)\end{center}
+
+\textbf{c)} (3)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{[1]} Probit: $\hat P=0,4013$ y EM $=0,0425$; logit: $0,3917$ y $0,0429$. Son \textbf{prácticamente iguales}.
+\item \textbf{[1]} Cocientes del coeficiente de EDUC: logit/MPL $=0,18/0,04=\mathbf{4,5}$ (regla $\approx4$); probit/MPL $=0,11/0,04=\mathbf{2,75}$ (regla $\approx2,5$). Extra: logit/probit $=0,18/0,11=1,64$ (regla $\approx1,6$).
+\item \textbf{[1]} Conclusión: los coeficientes \textbf{no se comparan directamente}, porque cada modelo escala distinto la variable latente (la varianza del error es $\pi^2/3$ en el logit y 1 en el probit). Se comparan los \textbf{efectos marginales}, y esos sí coinciden.
+\end{itemize}
+\textit{Trampa (error \#12):} decir que el logit «tiene un efecto 4,5 veces mayor». El $\beta$ no es el efecto; el efecto es $g(z)\cdot\beta$.
+
+\medskip
+\textbf{d)} (4)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{[2]} $H_0$: $\beta_{\text{EDUC}}=\beta_{\text{HIJOS6}}=0$.\quad $\text{RV}=2(\ln L_{nr}-\ln L_r)=2\big(-450,0-(-514,9)\big)=2\cdot64,9=\mathbf{129,8}\sim\chi^2(2)$.\\
+Crítico al 5\,\% con $q=2$: 5,99. Como $129,8>5,99$, \textbf{se rechaza $H_0$}: las variables son conjuntamente significativas.
+\item \textbf{[1]} McFadden $=1-\dfrac{\ln L_{nr}}{\ln L_r}=1-\dfrac{-450,0}{-514,9}=1-0,874=\mathbf{0,126}$.
+\item \textbf{[1]} El logit tiene un $\ln L$ un poco mayor ($-450,0>-450,6$; la RV del probit es 128,6), así que ajusta apenas mejor. Pero la diferencia es mínima y las conclusiones (signos, significancia, efectos marginales) son las mismas: \textbf{no importa}.
+\end{itemize}
+\textit{Trampas:} $q$ es el número de restricciones (2 variables), no $n$; el orden de la resta (nr $-$ r) tiene que dar un número positivo; leer el pseudo $R^2$ como «explica el 12,6\,\% de la varianza»: no es un $R^2$ de MCO y solo sirve para comparar modelos sobre los mismos datos.
+
+\medskip
+\textbf{P7} (8)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{1. (b)} $\partial P/\partial x_j=g(x\beta)\beta_j$. La (d) solo vale como cota máxima, en $x\beta=0$.
+\item \textbf{2. (b)} Depende del corte. La (a) es falsa: puede ser menor que el modelo ingenuo (error \#21).
+\item \textbf{3. (c)} $\beta_3=(\bar Y_{T1}-\bar Y_{T0})-(\bar Y_{C1}-\bar Y_{C0})$ (error \#27).
+\item \textbf{4. (b)} Con asignación al azar el estimador ya es insesgado; los controles solo reducen la varianza (error \#31).
+\item \textbf{5. F.} $\text{Var}(u|x)=x\beta(1-x\beta)$ depende de $x$: es \textbf{heterocedástico} por construcción.
+\item \textbf{6. F.} Un IV mayor que 0,5 es \textbf{sospechoso}: puede haber fuga de información (la variable se mide después del default) o un error. Hay que revisarlo antes de usarlo.
+\item \textbf{7. F.} Fusionar tramos nunca aumenta el IV; a lo más lo mantiene, si los tramos tenían el mismo WOE.
+\item \textbf{8. V.} Con el WOE de R, $\ln(\%M/\%B)$, un WOE alto significa más riesgo, así que la relación con $y=1$ malo es positiva.
+\end{itemize}
+
+\end{document}

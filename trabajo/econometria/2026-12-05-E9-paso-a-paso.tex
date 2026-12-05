@@ -1,0 +1,124 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma,xcolor}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\paso}[1]{\medskip\textbf{\color{blue!60!black}Paso #1}\quad}
+\newcommand{\frase}[1]{\par\smallskip\fbox{\parbox{0.95\linewidth}{\emph{#1}}}\par\smallskip}
+\begin{document}
+\begin{center}\Large\textbf{E9 · P4 c-d y P7 paso a paso · Econometría II · sáb 5-12}\par\smallskip
+\normalsize c) Comparar modelos (3) \quad·\quad d) RV y McFadden (4) \quad·\quad P7 teoría (8)\end{center}
+
+\begin{center}
+\begin{tabular}{lccc}\toprule
+ & MPL & Logit & Probit\\\midrule
+EDUC & 0,04 & 0,18 & 0,11\\
+$\ln L$ (modelo completo) & — & $-450,0$ & $-450,6$\\
+$\ln L$ solo con constante & & $-514,9$ & $-514,9$\\\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{l}
+Mujer de 12 años de estudio y 1 hijo:\\
+probit: $\hat P=0,4013$, EM $=0,0425$\\
+logit: $\hat P=0,3917$, EM $=0,0429$\\
+$\chi^2_{5\%}$: $q=1$: 3,84 · $q=2$: 5,99
+\end{tabular}
+\end{center}
+
+%=================================================
+\section*{c) ¿Se pueden comparar los coeficientes entre modelos?}
+
+\paso{1 · Comparar lo comparable: probabilidad y efecto marginal.} \hfill\textbf{[1]}
+\begin{center}
+\begin{tabular}{lcc}\toprule
+ & $\hat P$ & EM de EDUC\\\midrule
+Probit & 0,4013 & 0,0425\\
+Logit & 0,3917 & 0,0429\\\bottomrule
+\end{tabular}
+\end{center}
+\frase{Los dos modelos dan casi la misma probabilidad (alrededor de 40 \%) y casi el mismo efecto marginal (alrededor de 4,3 pp por año de estudio): son prácticamente iguales.}
+
+\paso{2 · Los cocientes de los coeficientes de EDUC.} \hfill\textbf{[1]}
+\[
+\frac{\beta^{\text{logit}}}{\beta^{\text{MPL}}}=\frac{0,18}{0,04}=\mathbf{4,5}\ (\text{regla}\approx4)
+\qquad
+\frac{\beta^{\text{probit}}}{\beta^{\text{MPL}}}=\frac{0,11}{0,04}=\mathbf{2,75}\ (\text{regla}\approx2,5)
+\]
+Extra: $\beta^{\text{logit}}/\beta^{\text{probit}}=0,18/0,11=1,64$ (regla $\approx1,6$).\\
+\textit{De dónde salen las reglas:} en el centro ($z=0$), la densidad del logit vale $g(0)=1/4$ y la del probit $\phi(0)\approx0,4$. Para que el efecto marginal $g(0)\cdot\beta$ se parezca al del MPL, el $\beta$ del logit tiene que ser unas 4 veces mayor y el del probit unas 2,5 veces mayor.
+
+\paso{3 · La conclusión.} \hfill\textbf{[1]}
+\frase{Los coeficientes no se comparan directamente: cada modelo escala distinto la variable latente (la varianza del error es $\pi^2/3$ en el logit y 1 en el probit). Lo que se compara son los efectos marginales, y esos coinciden.}
+\textit{Trampa (error \#12):} «el efecto del logit es 4,5 veces el del MPL». Es falso: el $\beta$ no es el efecto, el efecto es $g(z)\cdot\beta$.
+
+%=================================================
+\section*{d) Razón de verosimilitud y McFadden}
+
+\paso{1 · Identificar los dos modelos.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{No restringido} (nr): el modelo completo, con EDUC y HIJOS6 $\Rightarrow$ $\ln L_{nr}=-450,0$.
+\item \textbf{Restringido} (r): lo que queda si $H_0$ es cierta, que es solo la constante $\Rightarrow$ $\ln L_r=-514,9$.
+\end{itemize}
+El completo siempre tiene el $\ln L$ \textbf{mayor} (menos negativo): agregar variables nunca empeora el ajuste.
+
+\paso{2 · Hipótesis.}
+\[
+H_0:\ \beta_{\text{EDUC}}=\beta_{\text{HIJOS6}}=0\qquad H_1:\ \text{al menos uno}\neq0
+\]
+Hay $q=2$ restricciones (dos $\beta$ igualados a 0).
+
+\paso{3 · El estadístico.} \hfill\textbf{[2]} (pasos 2 a 4)
+\[
+\text{RV}=2\,(\ln L_{nr}-\ln L_r)=2\,\big(-450,0-(-514,9)\big)=2\cdot64,9=\mathbf{129,8}\ \sim\ \chi^2(2)
+\]
+\textit{Comprobación:} RV tiene que dar \textbf{positivo}. Si te da negativo, restaste al revés.
+
+\paso{4 · Decisión.}
+\frase{Como $129,8>5,99$ (el crítico de $\chi^2(2)$ al 5 \%), se rechaza $H_0$: EDUC y HIJOS6 son conjuntamente significativas.}
+
+\paso{5 · Pseudo $R^2$ de McFadden.} \hfill\textbf{[1]}
+\[
+R^2_{\text{McF}}=1-\frac{\ln L_{nr}}{\ln L_r}=1-\frac{-450,0}{-514,9}=1-0,874=\mathbf{0,126}
+\]
+Va entre 0 y 1 (con el cociente de dos negativos). \textbf{No} se lee como «explica el 12,6 \% de la varianza»: solo sirve para comparar modelos estimados con los mismos datos.
+
+\paso{6 · ¿Logit o probit? ¿Importa?} \hfill\textbf{[1]}\\
+Logit: $\ln L=-450,0$; probit: $-450,6$ $\Rightarrow$ el logit ajusta \textbf{apenas} mejor (su RV sería 129,8 frente a 128,6).
+\frase{La diferencia es mínima y las conclusiones son las mismas (signos, significancia y efectos marginales, como se vio en c): no importa cuál se use.}
+
+%=================================================
+\section*{P7 · Teoría}
+
+\textbf{Alternativas}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=3pt]
+\item \textbf{(b)} $g(x\beta)\,\beta_j$. El efecto parcial es la densidad en ese punto por el coeficiente. (a) es el MPL; (c) es el odds ratio, no el efecto en la probabilidad; (d) $\beta/4$ es solo la cota máxima, en $x\beta=0$, no «en cualquier punto».
+\item \textbf{(b)} Depende del corte: si mueves el corte, cambia la matriz y cambia el porcentaje. (a) es falsa: el modelo ingenuo «todos son de la clase mayoritaria» puede ganarle (error \#21: exactitud $=(VP+VN)/n$).
+\item \textbf{(c)} $\beta_3=(\bar Y_{T1}-\bar Y_{T0})-(\bar Y_{C1}-\bar Y_{C0})$: la diferencia entre los cambios de los dos grupos, que es el DiD (error \#27).
+\item \textbf{(b)} Con asignación al azar, la diferencia de medias ya es insesgada. Los controles $W$ solo reducen la varianza residual, es decir, mejoran la \textbf{precisión} (error \#31).
+\end{enumerate}
+
+\textbf{V o F} (el V/F vale 0 sin justificación)
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=3pt,start=5]
+\item \textbf{F.} Como $y$ es 0 o 1, $\text{Var}(u\mid x)=p(1-p)=x\beta(1-x\beta)$, que depende de $x$: el MPL es \textbf{heterocedástico} por construcción. Se usan errores robustos.
+\item \textbf{F.} Un IV de 0,70 es \textbf{sospechoso}, no excelente: sobre 0,5 suele indicar fuga de información (la variable se mide después del default) o un error. Hay que revisarla antes de usarla.\\
+\textit{Escala del IV:} $<0,02$ inútil · 0,02-0,1 débil · 0,1-0,3 medio · 0,3-0,5 fuerte · $>0,5$ sospechoso.
+\item \textbf{F.} Fusionar tramos pierde información: el IV \textbf{nunca sube}. A lo más se mantiene, si los dos tramos tenían el mismo WOE. Se fusiona por otras razones: monotonía, o tramos con pocos datos.
+\item \textbf{V.} Con el WOE de R, $\ln(\%M/\%B)$, un WOE alto significa \textbf{más riesgo}. Como $y=1$ es malo, más WOE implica más probabilidad de $y=1$, así que el $\hat\beta$ es positivo.
+\end{enumerate}
+
+\bigskip
+\hrule\smallskip
+\textbf{Resumen para la caja de fórmulas}
+\begin{center}
+\begin{tabular}{ll}\toprule
+RV & $2(\ln L_{nr}-\ln L_r)\sim\chi^2(q)$, con $q=$ número de restricciones\\
+McFadden & $1-\ln L_{nr}/\ln L_r$\\
+Reglas de los coeficientes & logit $\approx4\times$MPL · probit $\approx2,5\times$MPL · logit $\approx1,6\times$probit\\
+Efecto parcial & logit/probit: $g(z)\beta$ · MPL: $\beta$ · cota del logit: $\beta/4$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

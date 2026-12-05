@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma,xcolor}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\paso}[1]{\medskip\textbf{\color{blue!60!black}Paso #1}\quad}
+\newcommand{\frase}[1]{\par\smallskip\fbox{\parbox{0.95\linewidth}{\emph{#1}}}\par\smallskip}
+\begin{document}
+\begin{center}\Large\textbf{E8 · P4 a) y b) paso a paso · Econometría II · sáb 5-12}\par\smallskip
+\normalsize a) MPL (3 pts) \quad·\quad b) Probit: probabilidad, efecto marginal y efecto discreto (4 pts)\end{center}
+
+\textbf{Datos.} Participación laboral de mujeres casadas ($y=1$ si participa). $n=753$.
+\begin{center}
+\begin{tabular}{lccc}\toprule
+ & MPL & Logit & Probit\\\midrule
+Constante & 0,20 & $-1,40$ & $-0,85$\\
+EDUC & 0,04 & 0,18 & 0,11\\
+HIJOS6 & $-0,26$ & $-1,20$ & $-0,72$\\\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{l}
+$\Phi(0,25)=0,5987$\quad $\phi(0,25)=0,3867$\\
+$\Phi(0,47)=0,6808$\quad $\phi(0,47)=0,3572$\\
+$\Phi(-a)=1-\Phi(a)$,\quad $\phi(-a)=\phi(a)$
+\end{tabular}
+\end{center}
+
+%=================================================
+\section*{a) MPL}
+
+\paso{1 · Qué es el MPL.} Es MCO con una $y$ que vale 0 o 1, así que lo que se ajusta es una \textbf{probabilidad}:
+\[
+\hat P(y=1\mid x)=0,20+0,04\,\text{EDUC}-0,26\,\text{HIJOS6}
+\]
+Cada $\beta$ es un cambio en la probabilidad, medido en \textbf{puntos porcentuales} (pp): $0,04=4$ pp.
+
+\paso{2 · Interpretar EDUC.} \hfill\textbf{[1]}
+\frase{Un año más de estudio aumenta la probabilidad de participar en 4 puntos porcentuales, ceteris paribus (con el mismo número de hijos pequeños).}
+Fíjate en dos cosas: son \textbf{pp} (no «4 \%») y va el \textbf{ceteris paribus}.
+
+\paso{3 · Calcular las dos probabilidades.}
+\[
+\text{12 años, 0 hijos:}\quad \hat P=0,20+0,04\cdot12-0,26\cdot0=0,20+0,48=\mathbf{0,68}
+\]
+\[
+\text{6 años, 2 hijos:}\quad \hat P=0,20+0,04\cdot6-0,26\cdot2=0,20+0,24-0,52=\mathbf{-0,08}
+\]
+
+\paso{4 · El problema que aparece.} \hfill\textbf{[1]} (con el paso 3)\\
+$\hat P=-0,08<0$: una \textbf{probabilidad negativa}. El MPL es una recta y no tiene límites, así que puede predecir valores fuera de $[0,1]$.
+
+\paso{5 · Otro problema y cómo se trata.} \hfill\textbf{[1]}\\
+Basta con nombrar uno, siempre que digas cómo se trata:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Heterocedasticidad por construcción:} como $y$ es 0 o 1, $\text{Var}(u\mid x)=p(1-p)$, que cambia con $x$.
+$\Rightarrow$ Se trata con \textbf{errores estándar robustos} (o con mínimos cuadrados ponderados).
+\item \textbf{Efectos marginales constantes:} el año 20 de estudio suma lo mismo (4 pp) que el primero, y eso no es realista cerca de 0 o de 1.
+$\Rightarrow$ Se usa \textbf{logit o probit}, donde el efecto depende del punto en que se evalúa.
+\end{itemize}
+
+%=================================================
+\section*{b) Probit para una mujer con 12 años de estudio y 1 hijo pequeño}
+
+\paso{1 · El índice $z$.} Se reemplaza en la parte lineal \textbf{con los coeficientes del probit}:
+\[
+z=-0,85+0,11\cdot12-0,72\cdot1=-0,85+1,32-0,72=\mathbf{-0,25}
+\]
+
+\paso{2 · La probabilidad: se usa $\Phi$, la acumulada.} \hfill\textbf{[1,5]} (con el paso 1)
+\[
+\hat P=\Phi(z)=\Phi(-0,25)=1-\Phi(0,25)=1-0,5987=\mathbf{0,4013}
+\]
+Como $z$ es negativo, la probabilidad tiene que dar \textbf{menos de 0,5}. Si te da 0,5987, se te olvidó la simetría.
+
+\paso{3 · Efecto marginal de EDUC: se usa $\phi$, la densidad.} \hfill\textbf{[1]}\\
+EDUC es continua, así que su efecto es la derivada:
+\[
+\frac{\partial \hat P}{\partial\,\text{EDUC}}=\phi(z)\cdot\beta_{\text{EDUC}}=\phi(-0,25)\cdot0,11=\phi(0,25)\cdot0,11=0,3867\cdot0,11=\mathbf{0,0425}
+\]
+Un año más de estudio sube la probabilidad en unos \textbf{4,3 pp} para esta mujer. Depende de $z$: en otra mujer daría otro número.
+
+\paso{4 · Efecto del hijo: diferencia de dos probabilidades.} \hfill\textbf{[1]}\\
+Tener un hijo es un salto \textbf{discreto} (de 0 a 1), no un cambio pequeño. Por eso no se deriva: se calculan dos probabilidades y se restan.
+\[
+\text{Sin hijos: } z_0=-0,85+0,11\cdot12-0,72\cdot0=0,47\quad\Rightarrow\quad \hat P_0=\Phi(0,47)=0,6808
+\]
+\[
+\text{Efecto del hijo}=\hat P_1-\hat P_0=0,4013-0,6808=\mathbf{-0,2795}
+\]
+
+\paso{5 · La frase.} \hfill\textbf{[0,5]}
+\frase{Para una mujer con 12 años de estudio, tener un hijo menor de 6 años reduce la probabilidad de participar en unos 28 puntos porcentuales, ceteris paribus.}
+
+%=================================================
+\bigskip
+\hrule\smallskip
+\textbf{Resumen: qué herramienta va en cada caso}
+\begin{center}
+\begin{tabular}{lll}\toprule
+Qué piden & Cómo se calcula & Ojo\\\midrule
+Probabilidad & $\Phi(z)$ & con $z<0$, usar $1-\Phi(|z|)$\\
+Efecto de una variable \textbf{continua} & $\phi(z)\cdot\beta$ & $\phi$ es simétrica: $\phi(-a)=\phi(a)$\\
+Efecto de una variable \textbf{discreta} (0 $\to$ 1) & $\Phi(z_1)-\Phi(z_0)$ & dos $z$, dos $\Phi$, y se restan\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Trampas}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item Usar $\phi$ para la probabilidad: la probabilidad es $\Phi$; $\phi$ solo va en el efecto marginal.
+\item Calcular el efecto del hijo como $\phi(z)\cdot\beta=0,3867\cdot(-0,72)=-0,278$: el número se parece, pero el método está mal y pierde el punto.
+\item Usar los coeficientes del MPL o del logit en el probit: cada modelo tiene los suyos.
+\item Redondear $z$ o $\Phi$ antes de terminar (error \#6): arrastra 4 decimales.
+\end{itemize}
+
+\end{document}

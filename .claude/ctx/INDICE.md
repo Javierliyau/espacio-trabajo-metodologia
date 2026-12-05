@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132126.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:34. 521 archivos, ~132146.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -40,6 +40,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132
 | ⚠ 21.0k | 135 | `trabajo/pistas-crudas.txt` |  |
 | ⚠ 17.6k | 1037 | `trabajo/hist-pred/L10.txt` |  |
 | ⚠ 17.5k | 1221 | `trabajo/overleaf-etapa1/log.txt` |  |
+| ⚠ 17.0k | 1237 | `trabajo/guia-maxi.txt` |  |
 | ⚠ 14.6k | 1367 | `trabajo/overleaf-etapa1/presentacion-grupo.log` |  |
 | ⚠ 14.3k | 1180 | `trabajo/eco-laminas/2026-10-08-clase-respuesta-binaria-roc-v2.txt` |  |
 | ⚠ 14.2k | 1019 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L539; ---------------------------------------- L596; ---------------------------------------- L707; +9 |
@@ -169,10 +170,10 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132
 | 3.0k | 155 | `trabajo/overleaf-etapa1/lo-que-digo-javier-oscuro.tex` |  |
 | 2.9k | 153 | `trabajo/overleaf-etapa1/lo-que-digo-javier.tex` |  |
 | 2.9k | 146 | `trabajo/micro/2026-10-21-prediccion-control-1-mundaca.tex` |  |
+| 2.9k | 39 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.9k | 281 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.log` |  |
 | 2.9k | 220 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II v2.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; se cruzan por RBD con datos de 2025, el  L37; antes de cada cruce la tabla tiene que t L38; matricula total del colegio (Resumen de  L40; experiencia docente: anios de servicio p L45; viene una fila por docente, se agrega po L46; IVE-SINAE de media 2025 (JUNAEB): solo e L55; +18 |
 | 2.9k | 188 | `trabajo/control1-ficha-fusionada.bak.json` |  |
-| 2.9k | 39 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.8k | 227 | `trabajo/econometria-ii-etapa2/prueba-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
 | 2.8k | 107 | `trabajo/overleaf-etapa1/guion-presentacion.tex` |  |
 | 2.8k | 287 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-esqueleto.tex` | codigo del grupo L284 |
@@ -225,6 +226,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132
 | 1.6k | 72 | `trabajo/hist/editar_semanas_mazo.py` |  |
 | 1.6k | 68 | `trabajo/politica-economica/2026-12-02-PE1-caso-EEUU.md` | PE-1 · Caso guiado: EE.UU., de 2008 a la L1; Escena 1 · 2008-2012: la crisis rompe el L7; Escena 2 · Marzo 2025: el caos arancelar L21; Escena 3 · Octubre 2025: el trilema de l L31; Escena 4 · Noviembre 2025: ¿qué viene en L43; Escena 5 · Marzo 2026: guerra con Irán ( L56; Cierre (integra todo) L64 |
 | 1.6k | 160 | `trabajo/macro/temario-antes-2026-11-04.json` |  |
+| 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |
 | 1.5k | 123 | `trabajo/econometria-ii-demre/scripts/03-base-seleccion.R` | los archivos del DEMRE vienen con ; y co L9; lo que elegimos de cada archivo, mas lo  L15; RBD, SITUACION_EGRESO, RAMA_EDUCACIONAL, L16; PREFERENCIA es para la Y, TIPO_MATRICULA L27; SITUACION_EGRESO: 1 es promocion del año L30; TIPO_PREF: la misma carrera se repite si L35; postulaciones trae una fila por preferen L39; left_join deja a todos los postulantes,  L44; +14 |
 | 1.5k | 42 | `trabajo/sociologia/fallos-pep1.md` | Fallos y apuestas para el repaso del mié L1; Marx (sáb 24-10 · bloque 1: 5/5 · ronda  L6; Weber (dom 25-10 · Ronda Weber: 10/10 ·  L13; Durkheim (dom 25-10 · Ronda Durkheim: 8/ L18; Tocqueville (lun 26-10 · Ronda Tocquevil L23; Repaso de reincidentes (lun 26-10 · 5/5  L31; Simulacro de la Prueba 1 (mar 27-10 · 38 L35 |
 | 1.5k | 93 | `trabajo/p1b-logit/1B-pauta.tex` |  |
@@ -251,6 +253,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
 | 1.4k | 57 | `trabajo/hist/2026-12-02-H1-R1-caso-y-tarjetas.md` | H1 · R1 «¿Por qué Gran Bretaña?» · caso  L1; 1. El caso (léelo una vez, 3 min) L5; 2. Las tarjetas (cópialas tal cual) L17 |
 | 1.4k | 60 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes.md` | Econometría II · M2 con la salida PAES · L1; Caso real · «Las tres notas y el colegio L5; Hito 1 · Ficha de 5 líneas, de memoria ( L19; Hito 2 · Pregunta tipo PEP con la salida L29; Hito 3 · E7, para comentar (criterio) (1 L54 |
+| 1.4k | 71 | `trabajo/econometria/2026-12-05-E8.tex` |  |
 | 1.3k | 146 | `trabajo/hist/8_Gran_Depresion_786995.txt` |  |
 | 1.3k | 98 | `trabajo/revision-05/david.R` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
@@ -355,6 +358,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 09:02. 517 archivos, ~132
 | 706 | 39 | `trabajo/econometria/2026-11-29-E2prima.tex` |  |
 | 702 | 59 | `trabajo/nota-r-david/salida2.txt` | A tibble: 2 × 3 L19; A tibble: 2 × 3 L24 |
 | 698 | 78 | `trabajo/econometria-ii-demre/scripts/05-base-david.R` |  |
+| 694 | 49 | `trabajo/econometria/2026-12-05-E7-P2de-recortado.tex` |  |
 | 692 | 27 | `trabajo/seccion_3bis.md` | 3 bis. Calendario reajustado (19-11, Esc L1 |
 | 691 | 53 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01b_frecuencias.csv` |  |
 | 682 | 64 | `trabajo/hist/chequear_bloque.py` |  |

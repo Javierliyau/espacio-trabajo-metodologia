@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,enumitem,amsmath,amssymb,lmodern,icomma}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\pts}[1]{\hfill\textbf{(#1 pts)}\quad Apuesta: $\square$1 $\square$2 $\square$3}
+\begin{document}
+\begin{center}\Large\textbf{E8 · Econometría II · sáb 5-12}\par\smallskip
+\normalsize P4 a-b: 7 pts · 11 min · sin apuntes · apuesta 1-3 en cada inciso (1 = adiviné, 2 = creo, 3 = seguro)\par
+Cubre el 1c y el 1e del simulacro de Riquelme\end{center}
+
+\subsection*{P4. MPL, logit y probit}
+Se estima la probabilidad de que una mujer casada participe en el mercado laboral ($y=1$) con EDUC (años de estudio) y HIJOS6 (número de hijos menores de 6 años). $n=753$. Errores estándar entre paréntesis.
+\begin{center}
+\begin{tabular}{lccc}\toprule
+ & MPL & Logit & Probit\\\midrule
+Constante & 0,20 (0,08) & $-1,40$ (0,40) & $-0,85$ (0,24)\\
+EDUC & 0,04 (0,008) & 0,18 (0,04) & 0,11 (0,024)\\
+HIJOS6 & $-0,26$ (0,04) & $-1,20$ (0,20) & $-0,72$ (0,12)\\\midrule
+$\ln L$ & — & $-450,0$ & $-450,6$\\
+$\ln L$ solo con constante & & $-514,9$ & $-514,9$\\\bottomrule
+\end{tabular}
+
+\smallskip
+\textbf{Tabla:} $\Phi(0,25)=0,5987$\quad $\Phi(0,47)=0,6808$\quad $\phi(0,25)=0,3867$\quad $\phi(0,47)=0,3572$\quad ($\Phi(-a)=1-\Phi(a)$, $\phi(-a)=\phi(a)$)
+\end{center}
+
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=180pt]
+\item Interprete el coeficiente de EDUC del MPL. Calcule la $\hat P$ del MPL para una mujer con 12 años de estudio y sin hijos pequeños, y para una con 6 años y 2 hijos pequeños. ¿Qué problema aparece? Nombre otro problema del MPL y cómo se trata. \pts{3}
+\item Para una mujer con 12 años de estudio y 1 hijo pequeño, calcule con el \textbf{probit} la $\hat P$, el efecto marginal de EDUC y el efecto de tener ese hijo (comparado con no tener hijos pequeños). \pts{4}
+
+\smallskip\small\textit{Error \#6: no redondee antes de tiempo; arrastre 4 decimales hasta el final.}
+\end{enumerate}
+
+\vfill
+Puntaje propio: a) \underline{\hspace{1cm}}/3 \quad b) \underline{\hspace{1cm}}/4 \quad Total \underline{\hspace{1cm}}/7 \qquad Hora de inicio \underline{\hspace{1.5cm}} \quad Hora de término \underline{\hspace{1.5cm}}
+
+%=================================================
+\newpage
+\begin{center}\Large\textbf{Pauta E8} \normalsize(no mirar antes de terminar)\end{center}
+
+\textbf{a)} (3)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{[1]} Frase: \emph{un año más de estudio aumenta la probabilidad de participar en 4 puntos porcentuales, ceteris paribus.}
+\item \textbf{[1]} 12 años y sin hijos: $0,20+0,04\cdot12=\mathbf{0,68}$. \quad 6 años y 2 hijos: $0,20+0,04\cdot6-0,26\cdot2=0,20+0,24-0,52=\mathbf{-0,08}$.\\
+Problema: una probabilidad \textbf{negativa}, fuera de $[0,1]$.
+\item \textbf{[1]} Otro problema: el MPL es \textbf{heterocedástico por construcción}, $\text{Var}(u\mid x)=p(1-p)$ $\Rightarrow$ se usan \textbf{errores robustos} (o MCP). También vale: efectos marginales \textbf{constantes} (el año 20 de estudio suma lo mismo que el primero) $\Rightarrow$ logit o probit.
+\end{itemize}
+\textit{Trampas:} decir «4 \%» en vez de «4 puntos porcentuales»; olvidar el ceteris paribus; nombrar el problema sin decir cómo se trata.
+
+\medskip
+\textbf{b)} (4)
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{[1,5]} $z=-0,85+0,11\cdot12-0,72\cdot1=-0,85+1,32-0,72=\mathbf{-0,25}$;\quad $\hat P=\Phi(-0,25)=1-0,5987=\mathbf{0,4013}$.
+\item \textbf{[1]} EM de EDUC $=\phi(z)\cdot\beta_{\text{EDUC}}=\phi(0,25)\cdot0,11=0,3867\cdot0,11=\mathbf{0,0425}$ $\Rightarrow$ un año más de estudio sube la probabilidad en unos \textbf{4,3 puntos porcentuales}.
+\item \textbf{[1]} Sin hijos: $z=-0,85+1,32=0,47$, $\hat P=\Phi(0,47)=0,6808$.\quad Efecto del hijo $=0,4013-0,6808=\mathbf{-0,2795}$.
+\item \textbf{[0,5]} Frase: \emph{para una mujer con 12 años de estudio, tener un hijo menor de 6 años reduce la probabilidad de participar en unos 28 puntos porcentuales, ceteris paribus.}
+\end{itemize}
+
+\textit{Trampas:}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item Usar $\phi$ (la densidad) para la probabilidad: la probabilidad es $\Phi$ (la acumulada); $\phi$ solo va en el efecto marginal.
+\item El hijo es un salto \textbf{discreto} (de 0 a 1): se calcula como diferencia de dos probabilidades, \textbf{no} como $\phi(z)\cdot\beta$. Con $\phi(0,25)\cdot(-0,72)=-0,278$ el número se parece, pero el método está mal.
+\item Leer $\Phi(-0,25)$ como $0,5987$: con $z$ negativo hay que usar $1-\Phi(0,25)$.
+\item Redondear $z$ o $\Phi$ a 2 decimales antes de terminar (error \#6).
+\end{itemize}
+
+\end{document}

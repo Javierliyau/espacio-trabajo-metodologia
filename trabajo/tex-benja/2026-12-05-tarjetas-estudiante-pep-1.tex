@@ -1,0 +1,371 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.6cm,top=1.8cm,bottom=1.6cm]{geometry}
+\usepackage{amssymb,booktabs,array,enumitem,xcolor,tabularx}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,fontawesome5,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Historia Económica Mundial · PEP 1 · Mis tarjetas}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Colores por unidad
+\definecolor{azul}{RGB}{25,75,160}
+\definecolor{amarillo}{RGB}{185,135,0}
+
+% Atajos
+\newcommand{\ent}{$\rightarrow$\xspace}
+\newcommand{\sube}{$\uparrow$}
+\newcommand{\baja}{$\downarrow$}
+\newcommand{\est}{$\bigstar$}
+\newcommand{\ojo}{\textcolor{orange!85!black}{\faExclamationTriangle}}
+\newcommand{\pq}{\textbf{porque}}
+\newcommand{\Ent}{\textbf{entonces}}
+\newcommand{\f}[1]{\textit{(#1)}}
+\newcommand{\pct}{\,\%}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=1pt,parsep=0pt}
+
+\newtcolorbox{frente}[2]{breakable,enhanced,colback=#1!3,colframe=#1,boxrule=0.8pt,
+  title={\bfseries FRENTE\hfill #2},fonttitle=\normalsize,left=6pt,right=6pt,top=4pt,bottom=4pt,
+  before upper=\small}
+\newtcolorbox{reverso}[2]{breakable,enhanced,colback=white,colframe=#1!70,boxrule=0.8pt,
+  title={\bfseries REVERSO\hfill #2},fonttitle=\normalsize,left=6pt,right=6pt,top=4pt,bottom=4pt,
+  before upper=\small}
+\newtcolorbox{nota}{colback=gray!8,colframe=gray!50,boxrule=0.4pt,left=5pt,right=5pt,top=2pt,bottom=2pt,
+  before upper=\footnotesize\color{black!75}}
+\newtcolorbox{caso}{colback=white,colframe=gray!40,boxrule=0.4pt,left=5pt,right=5pt,top=2pt,bottom=2pt,
+  before upper=\footnotesize\itshape\color{black!70}}
+
+% #1 color, #2 n.º, #3 código, #4 título, #5 unidad
+\newcommand{\cabecera}[5]{%
+  \noindent\colorbox{#1}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{white}\bfseries\large
+  #2/6 \quad #3 · #4\hfill #5}}\par\vspace{4pt}}
+
+\begin{document}
+
+% =====================================================================
+\begin{center}
+{\LARGE\bfseries Historia Económica Mundial · PEP 1}\\[4pt]
+{\large\bfseries Mis 6 tarjetas + la ficha índice, listas para copiar}\\[4pt]
+PEP \textbf{vie 11-12}, 11:25 (hora asumida) · en pareja con Benjamín · entra hasta la Gran Depresión
+\end{center}
+
+\begin{tcolorbox}[colback=blue!3,colframe=blue!45!black,boxrule=0.6pt,title={\bfseries Cómo copiarlas},fonttitle=\small]
+\small
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=1pt]
+\item \textbf{Una ficha bibliográfica por tarjeta.} Código arriba a la derecha (P11, P10…) y pestaña del color de la unidad: U3 \textcolor{azul}{\textbf{azul}} · U4 \textcolor{amarillo}{\textbf{amarillo}}.
+\item Lee el \textbf{caso} una vez (1 min; no se copia). Copia a mano el \textbf{FRENTE} (respuesta de desarrollo) y el \textbf{REVERSO} (conceptos \est{} de la guía y la línea \ojo) \textbf{tal cual}. Lo gris \textbf{no se copia}.
+\item Unos \textbf{15 min por tarjeta}. Después, \textbf{fijación (2 min):} tapa la ficha y di en voz alta la tesis y cada «porque».
+\item La \textbf{P9 ya está hecha}: es la \textbf{R1} (copiada el 2-12). Se lleva tal cual.
+\end{enumerate}
+\end{tcolorbox}
+
+\textbf{Orden de copia (de más a menos peso en la nota).}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}c l Y c c c@{}}
+\toprule
+\# & Tarjeta & \est{} al reverso & Unidad & Min & Hecha \\
+\midrule
+— & \textbf{P9 = R1} · factores de la RI & — & \textcolor{azul}{U3} & 0 & $\checkmark$ \\
+1 & \textbf{P11} · AL en la Primera Globalización & periféricas · primario-exportadoras · Belle Époque · Gath \& Chaves & \textcolor{amarillo}{U4} & 28 & $\square$ \\
+2 & \textbf{P10} · impactos de la RI & Marx \& Engels & \textcolor{azul}{U3} & 19 & $\square$ \\
+3 & \textbf{P7} · Primera Globalización & Primera Globalización · free trade & \textcolor{amarillo}{U4} & 22 (6 si R4) & $\square$ \\
+4 & \textbf{P8} · RI británica vs. seguidores & sistema fabril & \textcolor{azul}{U3} & 19 & $\square$ \\
+5 & \textbf{P6} · transición energética & — (reserva) & \textcolor{azul}{U3} & 16 & $\square$ \\
+6 & \textbf{P1} · niveles de vida & — (reserva) & \textcolor{azul}{U3} & 16 & $\square$ \\
++ & \textbf{Ficha índice} (última página) & — & — & 10 & $\square$ \\
+\midrule
+ & & & & \textbf{130} & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l Y@{}}
+\toprule
+\textbf{sáb 5} & \textbf{P11 + P10} (\textasciitilde47, P11 primero) + \textbf{P7 + P8} (\textasciitilde41; P7 son 6 min si R4 ya está: solo el reverso). \\
+\textbf{dom 6} & \textbf{Ficha índice} (10 min). \\
+\textbf{lun 7} (feriado) & Temprano, \textbf{P6 + P1} (\textasciitilde32). Después, \textbf{fijación}: tapar cada tarjeta propia y decir la tesis y los «porque \ent entonces» (2 min c/u) + los 8 \est{} (\textasciitilde8). \\
+\textbf{mar 8} (feriado) & Antes de las 20:00: recibir las fotos de Benjamín y mandarle las tuyas (5). \\
+\textbf{mié 9}, noche & Leer las 7 de Benjamín y marcar dudas (20) + las 14 tesis en voz alta, sin mirar (15). \\
+\textbf{jue 10} & 10 min juntos (tú explicas P11, él P2) + 1 respuesta escrita con reloj (20 min) a una pregunta reformulada. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{tcolorbox}[colback=orange!5,colframe=orange!60!black,boxrule=0.6pt,title={\bfseries Método del profesor (clase 12, 30-10)},fonttitle=\small]
+\small
+\begin{itemize}
+\item \textbf{Repite la pregunta:} «Los principales… fueron A, B y C». \textbf{Un párrafo por letra}, en orden, cada uno con \textbf{porque} y un dato o autor (sin «porque» vale 0). Cierre breve. Nada de «poner play» ni «párrafo espagueti».
+\item Si la pregunta es \textbf{parecida pero no igual}: tesis nueva que repita la pregunta tal como viene, y reordena los A, B y C para ese ángulo.
+\end{itemize}
+\end{tcolorbox}
+
+{\footnotesize\textbf{Fuentes:} RI d.\# = diapositivas de la RI · Imp d.\# = impactos de la RI · 6A d.\# = Primera Globalización · 9B d.\# = crisis de 1929 y AL · cl.3 / cl.9 / cl.12 = clases del 29-09, 20-10 y 30-10 · L2 y L3 Allen · L5 Clark · L6 O'Rourke · L7 Lindert-Williamson · L9 Eichengreen · L15A Humphries-Schneider · Allen GEH = \textit{Global Economic History}. \textbf{Abreviaturas:} PG = Primera Globalización · RI · GB · AL · FFCC = ferrocarril · IED = inversión extranjera directa.}
+
+\newpage
+% =====================================================================
+% 1. P11
+\cabecera{amarillo}{1}{P11}{El rol de AL en la Primera Globalización}{U4 · amarillo}
+
+\begin{caso}
+Caso: Santiago, 1910. El salitre del norte sale hacia Europa; con los impuestos a esa exportación el Estado construye ferrocarriles y edificios, y la élite compra moda europea en grandes tiendas. Todo funciona mientras Europa y EE.\,UU. sigan comprando: Chile vende casi 9 de cada 10 pesos de sus exportaciones a solo cuatro países. Cuando esos compradores se hunden en 1929, Chile se hunde con ellos, más que nadie.
+\end{caso}
+
+\begin{frente}{amarillo}{P11}
+\textbf{P11 · ¿Cuál \underline{fue el rol} de AL en la PG (c.\,1870-1913) y qué \underline{consecuencias} tuvo para su desarrollo?}
+\begin{itemize}
+\item \textbf{Tesis:} «El rol de AL en la PG fue el de una economía periférica primario-exportadora: (A) proveedora de materias primas y (B) receptora de capital y migrantes; la consecuencia fue (C) un crecimiento rápido pero dependiente y vulnerable».
+\item \textbf{A · Materias primas:} AL se especializó en pocos productos primarios \pq{} tenía ventaja comparativa en recursos naturales y la demanda industrial del centro crecía \ent \Ent{} dominó mercados mundiales: café 91,2\pct, nitrato 100\pct, plata 53\pct, azúcar de caña 48,7\pct{} (c.\,1929). \f{9B d.18}
+\item \textbf{B · Capital y migrantes:} llegó capital, sobre todo británico, \pq{} había FFCC, minas y obras públicas que financiar con préstamos a los gobiernos \ent \Ent{} hubo IED en enclaves (Anaconda, United Fruit) y llegaron migrantes desde mediados de los 1880, encabezados por Argentina y Brasil. \f{6A d.18, d.21; cl.12; L6 p.\,120}
+\item \textbf{C · Crecimiento dependiente:} AL creció («mejor para todos, sobre todo para AL») \pq{} la exportación financiaba al Estado, el ahorro y la tecnología importada (eslabonamientos) \ent \Ent{} quedó concentrada y vulnerable: 70,8\pct{} de las exportaciones iba a 4 mercados (1913; Chile 87,9\pct), y perdió autonomía (embajador británico, «república bananera»). \f{6A d.5; 9B; cl.12}
+\item \textbf{Cierre:} «En conclusión, la PG le dio crecimiento a AL pero la dejó dependiente de pocos productos y pocos mercados; por eso 1929 la golpeó tan fuerte (\ent P14)».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{amarillo}{P11}
+\begin{itemize}
+\item[\est] \textbf{Economías periféricas:} se insertan en la economía mundial como proveedoras de materias primas y receptoras de capital de un centro industrial (GB, EE.\,UU.) · \pq{} dependen de la demanda y del crédito del centro, pierden autonomía · AL: 70,8\pct{} de sus exportaciones a 4 mercados (1913). \f{9B tabla 1913; cl.12; 6A d.33}
+\item[\est] \textbf{Economías primario-exportadoras:} su crecimiento depende de exportar pocos productos primarios (salitre, café, cobre) · \pq{} se especializan según su ventaja comparativa (crecimiento guiado por las exportaciones) · AL: 91,2\pct{} del café y 100\pct{} del nitrato mundiales (c.\,1929). \f{9B d.18 y diapositivas de la estrategia}
+\item[\est] \textbf{Belle Époque:} «época bella» de prosperidad y optimismo en Europa entre c.\,1871 y 1914 · \pq{} coincidió con la PG: paz, patrón oro y auge del comercio · en AL, las élites exportadoras imitaron el consumo y la arquitectura de París.
+\item[\est] \textbf{Casa Gath \& Chaves:} gran tienda por departamentos de lujo, nacida en Buenos Aires y con sucursal en Santiago · \pq{} vendía productos europeos a las élites que se enriquecieron con la exportación · símbolo del consumo de la Belle Époque en AL.
+\item[\ojo] Los \% de 9B d.18 son «al momento de la crisis» (c.\,1929), no de 1913; de 1913 es el dato de los mercados (70,8\pct). La consecuencia está en P14: Chile, exportaciones $-$71,2\pct{} y PIB $-$26,5\pct{} (1929-1938).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Ojo:} Belle Époque y Gath \& Chaves no aparecen en el material del ramo; sus definiciones son de conocimiento general (si el profesor las explicó en una clase no registrada, usa su versión). Anaconda va sin fecha a propósito (cl.12 no deja claro el «1937»).
+\end{nota}
+
+\newpage
+% =====================================================================
+% 2. P10
+\cabecera{azul}{2}{P10}{Impactos económicos y sociales de la RI en GB}{U3 · azul}
+
+\begin{caso}
+Caso: Manchester, 1844. Friedrich Engels, hijo de un industrial alemán, recorre los barrios obreros: casas hacinadas, sin alcantarillado, y niños trabajando en las hilanderías. Al mismo tiempo, el país produce más que nunca. Las dos cosas son ciertas: la RI hizo crecer la economía, aunque menos rápido de lo que se creía, y los costos los pagaron los obreros de las ciudades.
+\end{caso}
+
+\begin{frente}{azul}{P10}
+\textbf{P10 · ¿Cuáles \underline{fueron} los principales impactos económicos y sociales de la RI en GB?}
+\begin{itemize}
+\item \textbf{Tesis:} «Los principales impactos de la RI fueron (A) un crecimiento sostenido pero gradual, (B) la urbanización con una nueva pobreza urbana y (C) más desigualdad y trabajo infantil».
+\item \textbf{A · Crecimiento gradual:} el PIBpc creció, «no tanto como se pensaba», \pq{} la técnica nueva tardó en salir del algodón y el hierro \ent \Ent{} la rapidez fue más aparente que real (Clark), pero el crecimiento se volvió continuo y la agricultura bajó de 50\pct{} a $<$25\pct{} de la fuerza laboral. \f{Imp d.2; L5 p.\,1; RI d.6-8}
+\item \textbf{B · Urbanización:} la gente se fue a las ciudades \pq{} las fábricas concentraban el empleo \ent \Ent{} hubo hacinamiento, insalubridad y alta mortalidad infantil urbana; en Manchester la esperanza de vida era baja (Dickens). \f{Imp d.20-22; cl.9}
+\item \textbf{C · Desigualdad y trabajo infantil:} los beneficios no llegaron parejo \pq{} el salario se estancó mientras subía el producto («pausa de Engels») \ent \Ent{} la desigualdad aumentó hasta 1840, y en 1851 trabajaba el 36\pct{} de los niños de 10 a 14 años. \f{Imp d.11-12, d.27}
+\item \textbf{Cierre:} «En conclusión, la RI hizo crecer la economía con altos costos sociales: mejora marginal antes de 1850 y general después».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{azul}{P10}
+\begin{itemize}
+\item[\est] \textbf{Karl Marx y Friedrich Engels:} críticos del capitalismo industrial (1845-1865) · \pq{} vieron la «nueva pobreza urbana» y la explotación obrera mientras crecía la producción · Engels, \textit{La situación de la clase obrera en Inglaterra} (observada en Manchester en 1842-44, publicada en 1845); la «pausa de Engels» = salario estancado con producto en alza. \f{Imp d.3, d.11-12; cl.9}
+\item[\ojo] Sobre el trabajo infantil hay debate: el abuso fue menor según Nardinelli (1990) y mayor según Tuttle (1999) (L7 p.\,256 n.33). Conecta con P1 (optimistas vs. pesimistas).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Ojo:} cl.9 fecha el libro de Engels en 1844; la fecha de publicación es 1845 (lo escribió tras vivir en Manchester entre 1842 y 1844). Si dudas en la prueba, escribe «1844-45».
+\end{nota}
+
+\newpage
+% =====================================================================
+% 3. P7
+\cabecera{amarillo}{3}{P7}{Procesos distintivos de la Primera Globalización}{U4 · amarillo}
+
+\begin{caso}
+Caso: 1880. Un saco de trigo de Chicago llega a Liverpool más barato que nunca: tren hasta la costa, vapor por el Atlántico y precio cerrado por telégrafo. En esos vapores viajan millones de europeos hacia América, y en sentido contrario fluyen libras para construir ferrocarriles en Argentina o la India. Todo funciona con monedas atadas al oro que siguen a Londres: bienes, capital, personas y un sistema monetario común.
+\end{caso}
+
+\begin{frente}{amarillo}{P7}
+\textbf{P7 · ¿Cuáles \underline{fueron} los procesos distintivos de la Primera Globalización (c.\,1870-1913)?}
+\begin{itemize}
+\item \textbf{Tesis:} «Los procesos distintivos de la PG fueron (A) la revolución de los transportes y las comunicaciones, que integró los mercados de bienes, (B) los flujos de capital, (C) el patrón oro y (D) la migración masiva».
+\item \textbf{A · Transporte \ent bienes:} los precios convergieron \pq{} el vapor y el telégrafo (RU 1837, EE.\,UU. 1844) bajaron el costo del transporte un 60\pct{} (1850-1913) \ent \Ent{} el comercio per cápita se multiplicó por 25 (1800-1913) y la brecha del trigo EE.\,UU.-GB bajó 40\pct{} (1870-1914); \textasciitilde¾ de la convergencia se debió al transporte y \textasciitilde¼ a la liberalización (L7). \f{6A d.6, d.10, d.36-37; L7 p.\,233}
+\item \textbf{B · Capital:} Europa exportó capital \pq{} había instituciones financieras especializadas y el transporte y las comunicaciones redujeron el riesgo \ent \Ent{} se financiaron FFCC en EE.\,UU., India, Canadá, Australia y AL. \f{6A d.17-18, d.21}
+\item \textbf{C · Patrón oro:} se fijaron los tipos de cambio \pq{} los países imitaron al líder para comerciar con él (GB 1717, Alemania 1871, EE.\,UU. 1879) \ent \Ent{} hubo credibilidad y flujos de capital poco especulativos. \f{6A d.23-27, d.30-32; L9 p.\,17}
+\item \textbf{D · Migración:} 50-60 millones de europeos emigraron por decisión libre \pq{} se combinaron factores de expulsión (push) y de atracción (pull) con un transporte más barato \ent \Ent{} el flujo se alimentó solo, con remesas y pasajes prepagados por los familiares. \f{6A d.41-43; L6 pp.\,130-131}
+\item \textbf{Cierre:} «En conclusión, la PG integró los mercados de bienes, capital y trabajo bajo el patrón oro y el liderazgo británico».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{amarillo}{P7}
+\begin{itemize}
+\item[\est] \textbf{Primera Globalización:} integración de los mercados a escala mundial (c.\,1870-1913) · \pq{} el transporte y las comunicaciones movieron gente, capital y bienes \ent convergencia de precios entre mercados distantes · trigo EE.\,UU.-GB: $-$40\pct{} (1870-1914). \f{6A d.5-6}
+\item[\est] \textbf{Free trade / liberalismo:} libre circulación de bienes, capital y trabajo, con poca intervención del Estado · \pq{} GB, la potencia dominante, impuso los términos del comercio \ent hubo menos proteccionismo que en otras épocas · pero la liberalización explica solo \textasciitilde¼ de la convergencia, y después de 1870 hubo una reacción proteccionista (L7 p.\,233). \f{6A d.31-32, d.41}
+\item[\ojo] La causa principal de la convergencia no fue el free trade sino el transporte (\textasciitilde¾ según L7). La periferia está en P11; el fin del patrón oro, en P12 (Benjamín).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R4} (portada + A-09 a A-12): su portada sirve de frente; \textbf{copia solo este REVERSO} (6 min). C-3 y C-5 van como apoyo.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 4. P8
+\cabecera{azul}{4}{P8}{La RI británica vs. las industrializaciones posteriores}{U3 · azul}
+
+\begin{caso}
+Caso: Inglaterra, 1760: la mitad de los trabajadores está en el campo; un siglo después, menos de un cuarto. Nadie lo planificó: no hubo ministerio de industria, sino empresarios que respondían a los precios. Alemania llegó tarde y con apuro: unió su mercado (Zollverein), protegió su industria naciente y tuvo grandes bancos que prestaban a las fábricas. Llegó tarde, pero saltó directo a la técnica británica más nueva.
+\end{caso}
+
+\begin{frente}{azul}{P8}
+\textbf{P8 · ¿Cómo se \underline{define} la RI británica y \underline{por qué} fue distinta de las industrializaciones posteriores?}
+\begin{itemize}
+\item \textbf{Tesis:} «La RI fue el paso de una sociedad agraria a una industrial y comercial, impulsado por el cambio tecnológico (máquinas, carbón, nuevos materiales, mayor escala; agricultura: de 50\pct{} a $<$25\pct{} de la fuerza laboral). Se diferenció de las posteriores en que fue (A) espontánea, (B) sin bancos de inversión y (C) pionera».
+\item \textbf{A · Espontánea:} GB no tuvo una política para industrializarse \pq{} su industria respondió a los precios de mercado \ent \Ent{} los seguidores usaron el «modelo estándar» (List): mercado nacional (Zollverein 1818), arancel a la industria naciente, bancos y educación masiva. \f{Allen GEH pp.\,41-43}
+\item \textbf{B · Bancos:} en el continente los bancos de inversión fueron clave \pq{} los seguidores debían reunir mucho capital de golpe para la técnica más nueva \ent \Ent{} Crédit Mobilier (1852) y bancos alemanes financiaron la expansión de 1880-1914; en GB no tuvieron papel. \f{Allen GEH pp.\,41-43}
+\item \textbf{C · Pionera vs. seguidores:} GB inventó paso a paso; los países de salario bajo adoptaron directo la técnica más reciente \pq{} las mejoras británicas la abarataron \ent \Ent{} hubo un «gran impulso» (Gerschenkron) y la brecha se cerró en 1850-1873; después de 1870 vinieron los metales y los químicos (2.ª RI). \f{L3 p.\,11; L2 p.\,2; 6A d.38}
+\item \textbf{Cierre:} «En conclusión, la RI británica fue espontánea, gradual y pionera; las posteriores fueron tardías, con Estado, aranceles y bancos, y más rápidas».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{azul}{P8}
+\begin{itemize}
+\item[\est] \textbf{Sistema fabril:} producción concentrada en la fábrica, con máquinas, energía no orgánica, mayor escala y disciplina · \pq{} reemplaza al putting-out (trabajo a domicilio con control solo formal) y permite controlar el ritmo y la calidad · Humphries: la fábrica buscó trabajo barato de mujeres y niños, y estos dominaban su fuerza de trabajo. \f{RI d.9; cl.3; L15A p.\,3 n.7 y p.\,28 n.108}
+\item[\ojo] No exageres la rapidez: hierro y algodón eran el 31\pct{} del PIB industrial (1831), solo 1 de cada 10 empleados trabajaba en las industrias estrella y el vapor se masificó lentamente (RI d.6 \ent P10). Tampoco digas que GB tuvo política industrial.
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Ojo:} el material no trae una definición literal de sistema fabril (se arma con RI d.9, cl.3, L15A e Imp d.19). El «porque» de P8-B (reunir mucho capital de golpe) es la lectura clásica de Gerschenkron: el material da los hechos y el nombre, no esa frase.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 5. P6
+\cabecera{azul}{5}{P6}{La transición energética de la RI}{U3 · azul}
+
+\begin{caso}
+Caso: antes de 1750 toda la energía venía de algo vivo o natural: leña, buey, molino de agua o de viento. Más energía exigía más tierra, y la tierra tiene tope. En Inglaterra el carbón estaba a mano y era tan barato que convenía quemarlo en máquinas: Newcomen (1712) lo usó para sacar agua de las minas. Después el vapor movió fábricas y trenes, y la economía dejó de depender de lo que crecía en el suelo.
+\end{caso}
+
+\begin{frente}{azul}{P6}
+\textbf{P6 · ¿En qué \underline{consistió} la transición energética de la RI y \underline{por qué} fue relevante para el crecimiento?}
+\begin{itemize}
+\item \textbf{Tesis:} «La transición energética consistió en pasar de la energía orgánica al carbón y al vapor; fue relevante porque el carbón (A) reemplazó la energía orgánica, (B) abarató la energía y el vapor y (C) hizo más eficientes los procesos».
+\item \textbf{A · Reemplazó lo orgánico:} antes había leña, agua, viento y músculo con un tope biológico \pq{} más energía exigía más tierra \ent \Ent{} el carbón («coal, not charcoal») rompió ese límite; la tecnología orgánica ya estaba en su techo c.\,1800 (Pomeranz). \f{cl.3; RI d.9; L5 p.\,2}
+\item \textbf{B · Energía barata:} el carbón británico era baratísimo \pq{} había grandes yacimientos accesibles; Newcastle tenía la mayor razón salario/energía del mundo \ent \Ent{} convino usar máquinas que gastan carbón y ahorran trabajo, y se pudieron pagar salarios altos (Allen). \f{L3 p.\,4, fig.\,6.2; L2 pp.\,2 y 15}
+\item \textbf{C · Procesos más eficientes:} el vapor transforma calor en movimiento \pq, con carbón abundante, sirve para cualquier proceso (minas \ent fábricas \ent transporte) \ent \Ent{} se produce más con menos: de 45 a 2 lb de carbón por caballo-hora; el FFCC pasa de 157 km (1830) a 10.000 km (1850). \f{RI d.11-12, d.17; L2 p.\,2}
+\item \textbf{Cierre:} «En conclusión, la transición energética fue relevante porque el carbón barato compensó el trabajo caro de GB y volvió continuo el crecimiento».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{azul}{P6 \normalfont(sin \est{} de la guía: reserva)}
+\begin{itemize}
+\item[$\bullet$] \textbf{Economía orgánica:} su energía viene de leña, agua, viento y músculo · \pq{} depende de la tierra, tiene un tope biológico. \f{cl.3}
+\item[$\bullet$] \textbf{Allen:} salarios altos y energía barata en GB; en China, al revés · \pq{} los precios relativos deciden qué máquina conviene. \f{L2 p.\,2; L3 p.\,4}
+\item[$\bullet$] \textbf{Pomeranz:} carbón accesible + Américas \ent GB escapa del límite ecológico que China no rompió. \f{L5 p.\,2 \ent P9}
+\item[\ojo] No repitas P9: aquí piden \textit{qué cambió} en la energía y \textit{qué efecto} tuvo, no \textit{por qué GB}. El carbón es causa en P9 y mecanismo en P6.
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia ·} La tesis es el ejemplo que dio el profesor en la cl.12 (30-10): el carbón abarató el vapor, reemplazó la energía orgánica e hizo más eficientes los procesos.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 6. P1
+\cabecera{azul}{6}{P1}{Indicadores de niveles de vida}{U3 · azul}
+
+\begin{caso}
+Caso: Inglaterra, 1840. Un obrero de Manchester gana más que su abuelo: su salario real subió. Pero cuando su hijo se enrola, mide menos que los soldados de 1760, y en la ciudad se vive menos años que en el campo. ¿Está mejor o peor? El salario dice que sí y la estatura dice que no. Por eso se combinan varios indicadores, y optimistas y pesimistas siguen discutiendo.
+\end{caso}
+
+\begin{frente}{azul}{P1}
+\textbf{P1 · ¿Cuáles \underline{son} los principales indicadores de niveles de vida? \underline{Explique} tres.}
+\begin{itemize}
+\item \textbf{Tesis:} «Los principales indicadores de los niveles de vida son el PIBpc, el salario real, la estatura, la esperanza de vida y la alfabetización (IDH); los tres más usados son (A) el salario real, (B) la estatura y (C) la esperanza de vida».
+\item \textbf{A · Salario real:} mide el poder de compra \pq{} se usa el de los obreros no calificados de la construcción (la mayoría, registrados en obras públicas e iglesias) \ent \Ent{} se ve la evolución del trabajador común: Feinstein, +19-55\pct{} entre 1780 y 1850; «pausa de Engels» (salario estancado). \f{Imp d.10-12; cl.9}
+\item \textbf{B · Estatura:} mide la nutrición \pq{} la talla adulta depende de lo que se comió en la infancia \ent \Ent{} la estatura de los soldados ingleses bajó mientras el salario subía; según Komlos, la población creció y la proteína se reemplazó por carbohidratos. \f{Imp d.15-16; cl.9}
+\item \textbf{C · Esperanza de vida:} es «el mejor indicador» \pq{} resume salud, alimentación y entorno \ent \Ent{} subió, pero menos en GB que fuera de GB (ciudades insalubres). \f{Imp d.17-18}
+\item \textbf{Cierre:} «En conclusión, los indicadores a veces se contradicen (salario \sube, estatura \baja) \ent se combinan: optimistas (Clark, Lindert y Williamson) vs. pesimistas (Feinstein, Allen); mejora marginal antes de 1850 y general después».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{azul}{P1 \normalfont(sin \est{} de la guía: reserva de indicadores)}
+\begin{itemize}
+\item[$\bullet$] \textbf{PIBpc:} «limitado pero útil» · \pq{} es un promedio y oculta la desigualdad · entre 1820 y 1870 el crecimiento se acelera y la brecha aumenta. \f{Imp d.5-7; cl.9}
+\item[$\bullet$] \textbf{Alfabetización (saber firmar):} en el RU pasa de 50\pct{} a 76\pct{} (1820-1870) · pero GB no era la mejor. \f{Imp d.23; cl.9} · \textbf{IDH:} combina ingreso, salud y educación. \f{Imp d.24-25}
+\item[$\bullet$] \textbf{Horas de trabajo:} 65-70 h semanales c.\,1750-1799 · \pq{} si suben las horas, el salario anual sobrestima el bienestar. \f{Imp d.19}
+\item[\ojo] No hagas «poner play» con los seis: nómbralos todos en la tesis y explica solo tres, cada uno con su «porque». El debate entre optimistas y pesimistas sirve también para P10.
+\end{itemize}
+\end{reverso}
+
+\newpage
+% =====================================================================
+% Ficha índice
+\noindent\colorbox{black!75}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{white}\bfseries\large
++ \quad Ficha índice · copiar en una ficha el dom 6 (10 min)\hfill E = yo · B = Benjamín}}\par\vspace{6pt}
+
+\begin{tcolorbox}[colback=white,colframe=black!60,boxrule=0.8pt,left=6pt,right=6pt,title={\bfseries FICHA ÍNDICE · PEP 1 HEM},fonttitle=\normalsize]
+\small
+\begin{minipage}[t]{0.48\linewidth}
+\textbf{DESARROLLO}\\[2pt]
+\begin{tabular}{@{}l l@{}}
+P1 niveles de vida & P1 (E)\\
+P2 trampa malthusiana & P2 (B)\\
+P3 palo de hockey & P3·P4 (B)\\
+P4 propósito disciplina & P3·P4 (B)\\
+P5 Gran Divergencia & P5 (B)\\
+P6 transición energética & P6 (E)\\
+P7 Primera Globalización & P7 (E)\\
+P8 RI GB vs. seguidores & P8 (E)\\
+P9 factores de la RI & R1 (E)\\
+P10 impactos RI & P10 (E)\\
+P11 AL periférica & P11 (E)\\
+P12 impactos PGM & P12 (B)\\
+P13 1929 en EE.\,UU. & P13 (B)\\
+P14 1929 en AL & P14 (B)\\
+P15 liberalismo y Estado & P15 (B)\\
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\textbf{CONCEPTOS} (\est{} en el reverso de…)\\[2pt]
+\begin{tabular}{@{}l l@{}}
+Trampa malthusiana & P2 (B)\\
+Econ. preindustriales & P2 (B)\\
+Revolución Agrícola & P2 (B)\\
+Putting-out system & P2 (B)\\
+Gran Divergencia & P5 (B)\\
+Sistema fabril & P8 (E)\\
+Marx \& Engels & P10 (E)\\
+Primera Globalización & P7 (E)\\
+Free trade/liberalismo & P7 (E)\\
+Econ. periféricas & P11 (E)\\
+Primario-exportadoras & P11 (E)\\
+Belle Époque & P11 (E)\\
+Gath \& Chaves & P11 (E)\\
+Hiperinflación & P12 (B)\\
+ISI & P15 (B)\\
+Proteccionismo & P15 (B)\\
+\end{tabular}
+\end{minipage}
+
+\vspace{6pt}
+\textbf{FUERA DE LA GUÍA \ent tarjeta vecina:} U1 \ent P3·P4 / P5 · U2 \ent P2 · U3 \ent R1 / P10 · U4 \ent P7 / P11 · U5 \ent P14 / P15
+
+\textbf{MÉTODO:} repetir la pregunta \ent «A, B y C» \ent un párrafo por letra con PORQUE \ent cierre
+\end{tcolorbox}
+
+\vspace{4pt}
+\begin{tcolorbox}[colback=gray!8,colframe=gray!50,boxrule=0.4pt,title={\bfseries Protocolo en la prueba (no se copia)},fonttitle=\small,coltitle=black,colbacktitle=gray!25]
+\small
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=1pt]
+\item \textbf{Lectura (3 min, juntos):} anotar el código al lado de cada pregunta. Si hay que elegir, las que tienen tarjeta propia; entre dos, la de dueño distinto.
+\item \textbf{Reparto:} cada dueño escribe su desarrollo con su tarjeta; si las dos son del mismo dueño, el otro escribe una con la tarjeta prestada y el dueño le revisa el «porque». Los conceptos, por dueño del \est.
+\item \textbf{Pregunta parecida pero no igual:} tesis nueva que repita la pregunta tal como viene; reordenar los A, B y C (y los de la vecina). Lo que no responde, fuera.
+\item \textbf{Revisión cruzada (últimos 5 min):} ¿repite la pregunta? · ¿3 argumentos en orden? · ¿«porque» en cada párrafo? · ¿un dato en cada uno? · ¿cada concepto con qué es, porque y dato?
+\end{enumerate}
+\end{tcolorbox}
+
+\end{document}

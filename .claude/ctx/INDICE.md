@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132150.9k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 18:04. 530 archivos, ~132201.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -53,6 +53,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | ⚠ 12.0k | 995 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.log` |  |
 | ⚠ 11.8k | 1086 | `trabajo/overleaf-etapa1/prueba.log` |  |
 | ⚠ 11.5k | 1032 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.log` |  |
+| ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
+| ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
@@ -73,6 +75,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | ⚠ 9.6k | 898 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-PAUTA.log` |  |
 | ⚠ 9.5k | 888 | `trabajo/macro/pb/pauta.log` |  |
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
+| ⚠ 9.5k | 458 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.tex` |  |
 | ⚠ 9.5k | 901 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-mundaca.log` |  |
 | ⚠ 9.5k | 340 | `trabajo/2026-10-24-plan-finde.md` | Plan del fin de semana 24-25 oct y ruta  L1; 0. Lo esencial en 6 líneas L13; 1. Estado de cada ramo L24; 2. Tabla de prioridades L135; 3. Horas disponibles y horas necesarias  L152; 4. Sábado 24 y domingo 25, hora por hora L208; 5. Esbozo del lun 26 al jue 5-11 L283; 6. Pendientes arrastrados sin marcar: qu L308; +1 |
 | ⚠ 9.4k | 853 | `trabajo/tex/2026-11-05-ejercicios-calcados-ayudantias.log` |  |
@@ -87,6 +90,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
 | ⚠ 8.6k | 330 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.tex` |  |
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
+| ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_tal_cual.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
@@ -129,9 +133,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | ⚠ 4.9k | 122 | `trabajo/espaciado/new.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |
 | ⚠ 4.9k | 122 | `trabajo/espaciado/plan_conjunto_v2_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |
 | ⚠ 4.8k | 341 | `trabajo/econometria-ii-etapa2/informe/informe-etapa-2.tex` |  |
+| ⚠ 4.8k | 322 | `trabajo/tex-benja/loge.txt` |  |
 | ⚠ 4.8k | 298 | `trabajo/econometria-ii-demre/informe/_editar2.py` | --- 1 Introducción --------------------- L10; --- 3.1 Variables del colegio ---------- L35; --- 3.3 Filtros ------------------------ L54; --- 3.4 Observaciones ------------------ L73; --- 4 Variable de respuesta ------------ L98; --- 5.1 Variables del establecimiento -- L138; --- 5.2 Dummies ------------------------ L164; --- 6 Datos sin información ------------ L181; +3 |
 | ⚠ 4.8k | 297 | `trabajo/nota-r-david/David_Econometria_Etapa2_Mejorado.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +32 |
 | ⚠ 4.7k | 298 | `trabajo/nota-r-david/parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +32 |
+| ⚠ 4.7k | 320 | `trabajo/tex-benja/log.txt` |  |
 | ⚠ 4.7k | 315 | `trabajo/econometria-ii-estudio/build.log` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
@@ -163,6 +169,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | 3.1k | 278 | `trabajo/nota-r-david/primero.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Modelo logit con WOE. Variable objetivo: L4; (1 = quedó matriculado en una de sus 3 p L5; N_MATRICULADOS no se incluye: se conoce  L26; Base maestra: los que rinden (df2) L39; Postulaciones: solo se marca si postuló; L50; El filtro de vía y tipo se hace en la ma L55; FECHA_NACIMIENTO L82; +33 |
 | 3.1k | 179 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.R` | Salidas de estudio con la base PAES del  L1; Base armada igual que etapa-2-script-dav L2; Deja en salidas-paes-estudio.txt una sal L3; interpretar en las sesiones, y guarda la L4; efecto discreto de TP (0 -> 1) en el pro L129; scorecard: 600 puntos con odds 50:1, PDO L172 |
 | 3.1k | 202 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.tex` |  |
+| 3.0k | 40 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 3.0k | 63 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08a_todos_los_bins.csv` |  |
 | 3.0k | 175 | `trabajo/macro/comentes-convergencia-africa.tex` |  |
 | 3.0k | 197 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-grupo.tex` |  |
@@ -170,7 +177,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | 3.0k | 155 | `trabajo/overleaf-etapa1/lo-que-digo-javier-oscuro.tex` |  |
 | 2.9k | 153 | `trabajo/overleaf-etapa1/lo-que-digo-javier.tex` |  |
 | 2.9k | 146 | `trabajo/micro/2026-10-21-prediccion-control-1-mundaca.tex` |  |
-| 2.9k | 39 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 2.9k | 281 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.log` |  |
 | 2.9k | 220 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II v2.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; se cruzan por RBD con datos de 2025, el  L37; antes de cada cruce la tabla tiene que t L38; matricula total del colegio (Resumen de  L40; experiencia docente: anios de servicio p L45; viene una fila por docente, se agrega po L46; IVE-SINAE de media 2025 (JUNAEB): solo e L55; +18 |
 | 2.9k | 188 | `trabajo/control1-ficha-fusionada.bak.json` |  |
@@ -460,6 +466,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 16:38. 523 archivos, ~132
 | 235 | 15 | `trabajo/hist/shapes.py` |  |
 | 233 | 21 | `trabajo/econometria-ii-demre/informe/texput.log` |  |
 | 229 | 16 | `trabajo/econometria-ii-estudio/run.log` |  |
+| 226 | 18 | `trabajo/modal_hem.py` |  |
 | 225 | 15 | `trabajo/econometria-ii-m1/ejercicio-dummy-log-2026-10-19.md` | M1 · β con dummy y con log (19-10) · eje L1 |
 | 220 | 1 | `trabajo/espaciado/joint4_900.json` |  |
 | 217 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08_ranking_iv.csv` |  |

@@ -1,0 +1,458 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.6cm,top=1.8cm,bottom=1.6cm]{geometry}
+\usepackage{amssymb,booktabs,array,enumitem,xcolor,tabularx}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,fontawesome5}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Historia Económica Mundial · PEP 1 · Tarjetas de Benjamín}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Colores por unidad
+\definecolor{morado}{RGB}{110,50,150}
+\definecolor{verde}{RGB}{30,120,60}
+\definecolor{rojo}{RGB}{175,30,40}
+
+% Atajos
+\usepackage{xspace}
+\newcommand{\ent}{$\rightarrow$\xspace}
+\newcommand{\sube}{$\uparrow$}
+\newcommand{\baja}{$\downarrow$}
+\newcommand{\est}{$\bigstar$}
+\newcommand{\ojo}{\textcolor{orange!85!black}{\faExclamationTriangle}}
+\newcommand{\pq}{\textbf{porque}}
+\newcommand{\Ent}{\textbf{Entonces}}
+\newcommand{\f}[1]{\textit{(#1)}}
+\newcommand{\pct}{\,\%}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=1pt,parsep=0pt}
+\setlist[itemize,2]{leftmargin=1.1em,label=--}
+
+% Caja de frente y de reverso: #1 color, #2 código, #3 rótulo
+\newtcolorbox{frente}[2]{breakable,enhanced,colback=#1!3,colframe=#1,boxrule=0.8pt,
+  title={\bfseries FRENTE\hfill #2},fonttitle=\normalsize,left=6pt,right=6pt,top=4pt,bottom=4pt,
+  before upper=\small}
+\newtcolorbox{reverso}[2]{breakable,enhanced,colback=white,colframe=#1!70,boxrule=0.8pt,
+  title={\bfseries REVERSO\hfill #2},fonttitle=\normalsize,left=6pt,right=6pt,top=4pt,bottom=4pt,
+  before upper=\small}
+\newtcolorbox{nota}{colback=gray!8,colframe=gray!50,boxrule=0.4pt,left=5pt,right=5pt,top=2pt,bottom=2pt,
+  before upper=\footnotesize\color{black!75}}
+
+% Encabezado de cada tarjeta: #1 color, #2 n.º de orden, #3 código, #4 título, #5 unidad
+\newcommand{\cabecera}[5]{%
+  \noindent\colorbox{#1}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{white}\bfseries\large
+  #2/7 \quad #3 · #4\hfill #5}}\par\vspace{4pt}}
+
+\begin{document}
+
+% =====================================================================
+\begin{center}
+{\LARGE\bfseries Historia Económica Mundial · PEP 1}\\[4pt]
+{\large\bfseries Las 7 tarjetas de Benjamín, listas para copiar}\\[4pt]
+PEP \textbf{vie 11-12}, 11:25 (hora asumida) · en pareja · entra hasta la Gran Depresión
+\end{center}
+
+\begin{tcolorbox}[colback=blue!3,colframe=blue!45!black,boxrule=0.6pt,title={\bfseries Cómo copiarlas},fonttitle=\small]
+\small
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=1pt]
+\item \textbf{Una ficha bibliográfica por tarjeta.} Arriba a la derecha va el \textbf{código} (P2, P3·P4…). La pestaña lleva el color de la unidad: U1 \textcolor{morado}{\textbf{morado}} · U2 \textcolor{verde}{\textbf{verde}} · U5 \textcolor{rojo}{\textbf{rojo}}.
+\item Copia a mano el \textbf{FRENTE} (respuesta de desarrollo) y el \textbf{REVERSO} (conceptos de la guía, \est) \textbf{tal cual}, con flechas y abreviaturas. Lo gris de abajo de cada página \textbf{no se copia}.
+\item Son unos \textbf{15 min por tarjeta + 3 por cada \est}: unas \textbf{2 h 15 min} en total.
+\item \textbf{Fijación (2 min por tarjeta):} tapa la ficha y di en voz alta la tesis y el «porque \ent entonces» de cada argumento.
+\end{enumerate}
+\end{tcolorbox}
+
+\textbf{Orden de copia (de más a menos peso en la nota).} Si te falta tiempo, lo último se lleva impreso de este PDF.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}c l Y c c c@{}}
+\toprule
+\# & Tarjeta & \est{} al reverso & Unidad & Min & Hecha \\
+\midrule
+1 & \textbf{P2} · trampa malthusiana & trampa malthusiana · econ. preindustriales · Rev. Agrícola · putting-out & \textcolor{verde}{U2} & 28 & $\square$ \\
+2 & \textbf{P15} · paradigma liberal y Estado & ISI · proteccionismo & \textcolor{rojo}{U5} & 22 & $\square$ \\
+3 & \textbf{P12} · impactos de la PGM & hiperinflación & \textcolor{rojo}{U5} & 19 & $\square$ \\
+4 & \textbf{P3·P4} · palo de hockey + propósito & — (el reverso lleva la P4) & \textcolor{morado}{U1} & 16 & $\square$ \\
+5 & \textbf{P14} · 1929 en AL & — (conceptos de apoyo) & \textcolor{rojo}{U5} & 16 & $\square$ \\
+6 & \textbf{P13} · 1929 en EE.\,UU. & — (conceptos de apoyo) & \textcolor{rojo}{U5} & 16 & $\square$ \\
+7 & \textbf{P5} · Gran Divergencia & Gran Divergencia & \textcolor{morado}{U1} & 19 & $\square$ \\
+\midrule
+ & & & & \textbf{136} & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l Y@{}}
+\toprule
+\textbf{lun 7} (feriado) & Copiar \textbf{P2 + P15 + P12} (\textasciitilde69 min) y P14 si alcanza. \\
+\textbf{mar 8} (feriado) & Copiar el resto: P14 (si quedó) + P3·P4 + P13 + P5 (\textasciitilde67 min). \textbf{Mandar fotos antes de las 20:00} (y recibir las del compañero). \\
+\textbf{mié 9}, noche & Fijación de tus 7 (\textasciitilde22) + leer las 7 del compañero (20) + las 14 tesis en voz alta, sin mirar (15). \\
+\textbf{jue 10} & 10 min juntos: cada uno explica su tarjeta más probable (P2 tú, P11 él) + 1 respuesta escrita con reloj (20 min) a una pregunta reformulada. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{tcolorbox}[colback=orange!5,colframe=orange!60!black,boxrule=0.6pt,title={\bfseries Método del profesor (clase 12, 30-10)},fonttitle=\small]
+\small
+\begin{itemize}
+\item \textbf{Repite la pregunta:} «Los principales… fueron A, B y C».
+\item \textbf{Un párrafo por letra}, en el mismo orden, cada uno con \textbf{porque} y un dato o autor. Un párrafo con solo datos, sin «porque», vale 0.
+\item Cierre breve. Nada de «poner play» (escribir todo lo que sabes) ni «párrafo espagueti».
+\item Si la pregunta de la PEP es \textbf{parecida pero no igual}: tesis nueva que repita la pregunta tal como viene, y reordena los A, B y C para ese ángulo.
+\end{itemize}
+\end{tcolorbox}
+
+{\footnotesize\textbf{Abreviaturas:} RI = Revolución Industrial · GB = Gran Bretaña · AL = América Latina · PGM = Primera Guerra Mundial · PO = patrón oro · PIBpc = PIB per cápita · HE = Historia Económica · M = millones.
+\textbf{Fuentes:} L1 Clark · L2 y L3 Allen · L4 Persson · L5 Clark cap.\,13 · L7 Lindert-Williamson · L8 Feinstein et al. · L10 Kindleberger · D\# = diapositiva (Preindustriales, RI, Impactos; 7PGM, 8GD y 9B son las presentaciones nuevas).}
+
+\newpage
+% =====================================================================
+% 1. P2
+\enlargethispage{4\baselineskip}
+\cabecera{verde}{1}{P2}{¿Cómo superaron la trampa malthusiana?}{U2 · verde}
+
+\begin{frente}{verde}{P2}
+\textbf{P2 · ¿Cómo \underline{pudieron superar} las economías preindustriales la «trampa malthusiana»?}
+\begin{itemize}
+\item \textbf{Trampa:} \sube{} ingreso \ent \sube{} población \ent con la tierra fija, rendimientos decrecientes \ent el ingreso vuelve a la subsistencia \f{Malthus 1798, D17; Clark, L1 pp.\,4-6}.
+\item \textbf{Tesis:} «Las economías preindustriales superaron la trampa malthusiana gracias a (A) la Revolución Agrícola, (B) la protoindustria (putting-out) y el comercio, y (C) la RI, que hizo crecer la producción más rápido que la población».
+\item \textbf{A · Revolución Agrícola:}
+  \begin{itemize}
+  \item El campo produjo más con menos gente \pq{} la rotación de cuatro hojas eliminó el barbecho (el trébol y la alfalfa fijan nitrógeno) y dio forraje y abono.
+  \item \Ent{} se aflojó el límite de la tierra fija y sobró mano de obra. Un agricultor alimentaba a 1,35 personas en 1500 y a 2,86 en 1800 \f{Allen, L2 p.\,18; clase 3}.
+  \end{itemize}
+\item \textbf{B · Putting-out y comercio:}
+  \begin{itemize}
+  \item Esa mano de obra rural hiló y tejió en su casa \pq{} el comerciante le entregaba la materia prima, le pagaba a destajo y así evitaba los gremios.
+  \item \Ent{} hubo ingresos fuera de la tierra, más comercio y más ciudades: Londres creció diez veces entre 1500 y 1700 \f{L2 pp.\,18-19; D12 Preindustriales}.
+  \end{itemize}
+\item \textbf{C · RI:}
+  \begin{itemize}
+  \item El ingreso dejó de volver a la subsistencia \pq{} las máquinas y el carbón subieron la productividad más rápido que la población.
+  \item \Ent{} los salarios reales tienen un alza «almost continual» desde la década de 1820 \f{L1 p.\,13; D21 Preindustriales}.
+  \item La RI nació en GB por sus salarios altos y su energía barata \f{Allen, L2 p.\,22}.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, la trampa se superó cuando la productividad (del campo a la manufactura y luego a la máquina) creció más rápido que la población. Antes, la técnica "produced people, not wealth" \f{Clark, L1 p.\,14}».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{verde}{P2}
+\footnotesize
+\begin{itemize}
+\item[\est] \textbf{Trampa malthusiana:}
+  \begin{itemize}
+  \item \textbf{Qué es:} en la economía preindustrial, toda alza del ingreso per cápita termina en más población, y el ingreso vuelve a la subsistencia (el nivel donde nacimientos = muertes).
+  \item \textbf{Por qué:} \pq{} \sube{} ingreso \ent \baja{} mortalidad y \sube{} natalidad \ent \sube{} población; y con la tierra fija, los rendimientos decrecientes bajan el producto por persona.
+  \item \textbf{Autor/dato:} Malthus (1798): la población crece en razón geométrica y los alimentos en razón aritmética (D17). Clark: «sporadic technological advance produced people, not wealth» (L1 p.\,14). En Inglaterra, la técnica estuvo estancada 450 años, de 1200 a 1650 (L1 p.\,12).
+  \end{itemize}
+\item[\est] \textbf{Economías preindustriales:}
+  \begin{itemize}
+  \item \textbf{Qué es:} las economías anteriores a la RI: mayormente agrarias, con energía humana, animal, del agua y de la leña, y un ingreso cercano a la subsistencia.
+  \item \textbf{Por qué:} \pq{} la tierra era el factor escaso y la técnica avanzaba lento \ent la trampa malthusiana las frenaba.
+  \item \textbf{Dato:} PIBpc mundial de US\$\,467 en el año 1 y 615 en 1700 (D7). Matiz europeo: el matrimonio tardío (Hajnal) bajaba la natalidad, y los ingresos eran algo mayores (L2 pp.\,13-14).
+  \end{itemize}
+\item[\est] \textbf{Revolución Agrícola:}
+  \begin{itemize}
+  \item \textbf{Qué es:} el cambio técnico de la agricultura (sobre todo inglesa) previo a la RI. Se pasó de la rotación trienal a la de cuatro hojas (D9), sin barbecho, con más ganado, segadoras y trilladoras (clase 3).
+  \item \textbf{Por qué:} \pq{} el trébol y la alfalfa fijan nitrógeno, la tierra descansa mientras produce forraje \ent más rendimiento y más abono.
+  \item \textbf{Dato:} un agricultor alimentaba a 1,35 personas en 1500 y a 2,86 en 1800 (L2 p.\,18).
+  \end{itemize}
+\item[\est] \textbf{Putting-out system:}
+  \begin{itemize}
+  \item \textbf{Qué es:} trabajo a domicilio. El comerciante entrega la materia prima a familias rurales, que hilan y tejen en su casa y cobran a destajo; él vende el producto.
+  \item \textbf{Por qué:} \pq{} abarataba los costos: usaba mano de obra campesina fuera de los gremios y energía hidráulica. El comerciante tenía solo un «control formal» del trabajo; en la fábrica el control será directo (\ent P8, sistema fabril).
+  \item \textbf{Dato:} protoindustria de los siglos XVII y XVIII (D12); clase 3 (29-09); L2 p.\,18.
+  \end{itemize}
+\item[\ojo] \textbf{Dos trampas típicas:} (1) No digas que «no había técnica»: la había, pero se convertía en población (L1 p.\,14). (2) No confundas los frenos: la peste es un freno \textbf{positivo} (sube la mortalidad, D18); el matrimonio tardío es \textbf{preventivo} (baja la natalidad, Persson, L4 p.\,11). Lectura del profesor: «no es el aumento de la población, sino el capitalismo» (D13-15).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R2 + C-1:} C-1 sirve como \est{} trampa (agrégale «subsistencia = nacimientos = muertes»); el frente de P2 es nuevo (\textbf{cómo se salió}, no si estuvo atrapada).
+\end{nota}
+
+\newpage
+% =====================================================================
+% 2. P15
+\cabecera{rojo}{2}{P15}{Gran Depresión: paradigma liberal y rol del Estado}{U5 · rojo}
+
+\begin{frente}{rojo}{P15}
+\textbf{P15 · ¿Qué \underline{cambios produjo} la Gran Depresión en el paradigma económico liberal y el rol del Estado, en EE.\,UU. y en AL?}
+\begin{itemize}
+\item \textbf{Tesis:} «Los principales cambios fueron (A) el abandono del PO y de la ortodoxia fiscal, (B) el proteccionismo en lugar del libre comercio y (C) un Estado que dirige la economía: el New Deal en EE.\,UU. y la ISI en AL».
+\item \textbf{A · Fin de la ortodoxia:}
+  \begin{itemize}
+  \item Se dejaron el PO y el presupuesto equilibrado \pq{} eran un «sistema de ideas caduco» \f{9B D5}: el PO transmitía la deflación y dejaba a los países «incapaces de protegerse» \f{8GD D14}.
+  \item \Ent{} GB sale del oro el 21-9-1931 y la siguen 25 países, entre ellos Argentina \f{L10 p.\,380}. El Banco Central de Chile escribe en 1934 que el liberalismo «indudablemente se encuentra en decadencia» \f{9B D24}.
+  \end{itemize}
+\item \textbf{B · Proteccionismo:}
+  \begin{itemize}
+  \item Los países subieron aranceles \pq{} cada uno quiso salvar su producción y su empleo ante la caída de precios, y los demás respondieron igual.
+  \item \Ent{} vinieron la ley Hawley-Smoot en EE.\,UU. (1930, \f{L10 p.\,369}) y la Import Duties Act en GB (1932, \f{L10 pp.\,382-383}). El comercio mundial cayó de US\$\,2.988\,M a 992\,M entre enero de 1929 y enero de 1933 (espiral de Kindleberger, \f{9B}).
+  \end{itemize}
+\item \textbf{C · Estado interventor:}
+  \begin{itemize}
+  \item El Estado pasó a dirigir la economía \pq{} el desempleo era generalizado y duradero (en 1932 triplicaba el de 1929, \f{8GD D17}) y el mercado no se ajustaba solo \f{8GD D18}.
+  \item \Ent, en EE.\,UU., el New Deal, «dirigista, no socialista», creó 4\,M de empleos, y en 1935 se aprobaron las leyes de relaciones laborales y de seguridad social \f{8GD D19; 9B}.
+  \item En AL no había divisas para importar (el poder de compra cayó 53,7\pct), así que se adoptó la \textbf{ISI} con un Estado promotor \f{8GD D16}.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, la Gran Depresión reemplazó el liberalismo (oro, libre comercio, Estado mínimo) por un Estado activo y proteccionista: el New Deal en EE.\,UU. y la ISI en AL. Es la revolución keynesiana \f{8GD D16}».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{rojo}{P15}
+\begin{itemize}
+\item[\est] \textbf{ISI (industrialización por sustitución de importaciones):}
+  \begin{itemize}
+  \item \textbf{Qué es:} la estrategia de AL desde los años 30: producir en el país las manufacturas que antes se importaban, con aranceles y un Estado promotor.
+  \item \textbf{Por qué:} \pq{} la crisis hundió el poder de compra de las exportaciones (AL $-$53,7\pct, Chile $-$84,5\pct) y no había divisas para importar \ent crecer «hacia adentro».
+  \item \textbf{Dato:} 8GD D16, «Adopción de estrategias ISI en el Tercer Mundo». En Chile, la CORFO (1939).
+  \end{itemize}
+\item[\est] \textbf{Proteccionismo:}
+  \begin{itemize}
+  \item \textbf{Qué es:} la política que protege la producción nacional de la competencia extranjera con aranceles o cuotas.
+  \item \textbf{Por qué:} \pq{} en la depresión cada país quiso salvar su empleo, los demás respondieron igual y el comercio se contrajo en espiral.
+  \item \textbf{Dato:} Hawley-Smoot 1930 (L10 p.\,369); Import Duties Act 1932 (L10 pp.\,382-383); comercio mundial de US\$\,2.988\,M a 992\,M (9B); 8GD D16, «Reforzamiento del proteccionismo».
+  \end{itemize}
+\item[\ojo] El \est{} free trade/liberalismo (lo que se abandona) está en \textbf{P7}, la tarjeta de tu compañero. El New Deal es «dirigista, no socialista». La ISI es de AL y del Tercer Mundo, no de EE.\,UU.
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R12 (mazo viejo, puente del patrón oro):} no equivale a P15. Solo sirve en el argumento A, para explicar por qué el oro ataba a los países (credibilidad, cooperación, ancla).
+\end{nota}
+
+\newpage
+% =====================================================================
+% 3. P12
+\cabecera{rojo}{3}{P12}{Impactos de la PGM en la economía internacional}{U5 · rojo}
+
+\begin{frente}{rojo}{P12}
+\textbf{P12 · ¿Cuáles fueron los principales \underline{impactos} de la PGM en la economía internacional?}
+\begin{itemize}
+\item \textbf{Tesis:} «Los principales impactos de la PGM en la economía internacional fueron (A) el desorden monetario (fin del PO e hiperinflación), (B) las deudas y reparaciones, y (C) el paso del centro de GB a EE.\,UU., que abrió la desglobalización».
+\item \textbf{A · Desorden monetario:}
+  \begin{itemize}
+  \item Las monedas se desplomaron \pq{} la guerra se pagó con emisión y deuda, y se suspendió el PO. La guerra costó 5 veces la deuda pública mundial de 1914 \f{L8 pp.\,27-28; 7PGM D7}.
+  \item \Ent{} vino la hiperinflación en Europa central: en Alemania llegó a un máximo de 29.525\pct{} mensual en 1923 \f{7PGM D8}. En 1920 el marco valía el 7\pct{} de su valor de 1914 \f{L8 p.\,36}.
+  \end{itemize}
+\item \textbf{B · Deudas y reparaciones:}
+  \begin{itemize}
+  \item Alemania quedó debilitada (perdió el 13\pct{} del territorio y el 75\pct{} del hierro, 7PGM D5) y además debía pagar, \pq{} Versalles le impuso reparaciones.
+  \item \Ent{} se formó la cadena de pagos Alemania \ent aliados \ent EE.\,UU., sostenida con préstamos de EE.\,UU. \f{7PGM D10; L10 p.\,365}. Hubo disputas durante los años 20, hasta el plan Dawes de 1924 \f{L8 p.\,38}.
+  \item Keynes: «vindictive… insane… unworkable» \f{L8 p.\,37}.
+  \end{itemize}
+\item \textbf{C · Nuevo centro:}
+  \begin{itemize}
+  \item EE.\,UU. emerge, y GB y Londres declinan \f{7PGM D11}. Ocurre \pq{} EE.\,UU. prestó a los aliados, y la producción de EE.\,UU., Canadá, Argentina y Australia creció mientras Europa peleaba \f{L8 pp.\,24-25}.
+  \item \Ent{} termina la «primera época dorada» y empieza la desarticulación de la globalización, 1913-1950 \f{7PGM D3 y D11}. La cooperación cesó «almost overnight» \f{L8 p.\,28}.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, la PGM dejó una economía mundial endeudada, sin ancla monetaria y sin líder: el terreno de la crisis de 1929 (\ent P13)».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{rojo}{P12}
+\begin{itemize}
+\item[\est] \textbf{Hiperinflación:}
+  \begin{itemize}
+  \item \textbf{Qué es:} un alza de precios descontrolada. La tabla del profesor cuenta los meses con más de 50\pct{} mensual.
+  \item \textbf{Por qué:} \pq{} gobiernos con déficit financiaron la guerra y la posguerra emitiendo dinero, sin el freno del PO; en Alemania se sumaron las reparaciones (7PGM D7; L8 pp.\,27 y 36).
+  \item \textbf{Dato:} Alemania, media de 949\pct{} mensual y máximo de 29.525\pct{} (1923), con 11 meses sobre 50\pct. Austria, máximo de 129\pct{} (1922). Hungría, 98\pct{} (1923) (7PGM D8).
+  \end{itemize}
+\item[$\bullet$] \textbf{Apoyo (no es \est): reparaciones.} Son los pagos impuestos a Alemania (Versalles, 1919), que estuvieron en disputa hasta el plan Dawes de 1924 (L8 p.\,38).
+\item[\ojo] La hiperinflación es de 1919-1923, no de 1929. Su causa es fiscal y monetaria (la emisión), no la Gran Depresión.
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R7 + C-12 (mazo viejo):} R7 equivale a P12 y trae los mismos datos; solo cambia el orden: (A) desorden monetario, (B) reparaciones, (C) nuevo centro. La «rigidez» de R7 (L8 p.\,26) puede ir como cuarto argumento si sobra espacio. C-12 sirve como \est{} hiperinflación: agrégale Austria y Hungría.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 4. P3·P4
+\cabecera{morado}{4}{P3·P4}{Palo de hockey y propósito de la HE}{U1 · morado}
+
+\begin{frente}{morado}{P3·P4}
+\textbf{P3 · ¿\underline{Por qué} el palo de hockey es una representación sintética de la HE mundial?}
+\begin{itemize}
+\item \textbf{Tesis:} «El palo de hockey sintetiza la HE mundial porque resume en una curva (A) siglos de estancamiento, (B) el quiebre del crecimiento moderno con la RI y (C) la brecha entre países que abrió ese quiebre».
+\item \textbf{A · Mango = estancamiento:}
+  \begin{itemize}
+  \item El PIBpc casi no se mueve \pq{} hasta \textasciitilde1800 los nacimientos se igualaban a las muertes (trampa malthusiana, P2).
+  \item \Ent{} en 1800, incluso en Inglaterra, el nivel de vida no superaba al de nuestros ancestros de la sabana \f{Clark, L1 pp.\,1 y 20}.
+  \item Dato: PIBpc mundial US\$\,467 en el año 1 y 615 en 1700 \f{D7 Preindustriales}.
+  \end{itemize}
+\item \textbf{B · Paleta = RI:}
+  \begin{itemize}
+  \item Desde \textasciitilde1760-1780 la curva sube \pq{} la productividad crece más rápido que la población.
+  \item \Ent{} nace el crecimiento sostenido: «El crecimiento moderno es eso, desde la RI» \f{clase 2}. Los salarios reales suben casi sin parar desde la década de 1820 \f{L1 p.\,13}.
+  \end{itemize}
+\item \textbf{C · Brecha:}
+  \begin{itemize}
+  \item Las curvas de los países se separan \pq{} la RI no llegó a todos a la vez.
+  \item \Ent{} ya en 1700 GB tenía US\$\,1.250, frente a 600 de China y 550 de India \f{D7 Preindustriales}. Es la Gran Divergencia (\ent P5).
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, la curva resume dos milenios en tres ideas: estancamiento, quiebre y brecha».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{morado}{P3·P4 \normalfont(sin \est: aquí va la P4)}
+\textbf{P4 · ¿Cuál es el \underline{propósito principal} de la HE en tanto disciplina científica?}
+\begin{itemize}
+\item \textbf{Tesis:} «El propósito principal de la HE es (A) explicar la economía actual como producto de la historia, (B) servir de laboratorio a la teoría económica y (C) pensar críticamente el presente para recomendar políticas».
+\item \textbf{A · Explicar el presente:} la economía de hoy es resultado de procesos largos y las crisis se repiten. \Ent{} sin historia no se entiende el presente.
+\item \textbf{B · Laboratorio:} no se puede experimentar con un país, \pq{} las economías reales no se pueden repetir. \Ent{} el pasado sirve para poner a prueba la teoría (por ejemplo, la relación entre tasa de interés e inversión).
+\item \textbf{C · Crítica y políticas:} el pasado muestra qué caminos funcionaron, \pq{} permite comparar casos. Los Estados alemanes se industrializaron tarde con ayuda del Estado; Chile sigue siendo primario-exportador y el litio exige un Estado fuerte (Gabriel Palma). \Ent{} la HE sirve para orientar decisiones.
+\item \textbf{Cierre:} «En conclusión, la HE es una disciplina híbrida, entre la economía y la historia, "con personalidad propia"».
+\item[\ojo] \textbf{Para sumar en P3:} los datos antiguos son reconstruidos («ciencia ficción», interpolación; Clark: un dato interpolado es mejor que nada). Además, la «historia mundial» suele ser Europa occidental + EE.\,UU., una mirada eurocéntrica. Otros propósitos de la clase, si sobra espacio: crecimiento y desigualdad (Galeano) y cambio institucional y técnico (Escandinavia invirtió en educación).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia ·} Tarjeta nueva: el mazo viejo no tenía una equivalente. El dato de L1 p.\,13 (salarios desde la década de 1820) es el mismo del cierre de R2.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 5. P14
+\cabecera{rojo}{5}{P14}{¿Por qué 1929 golpeó tan fuerte a AL?}{U5 · rojo}
+
+\begin{frente}{rojo}{P14}
+\textbf{P14 · ¿\underline{Por qué} la crisis de 1929 tuvo consecuencias tan graves en las economías latinoamericanas?}
+\begin{itemize}
+\item \textbf{Tesis:} «La crisis de 1929 fue tan grave en AL porque (A) dependía de exportar pocos productos primarios a pocos mercados, (B) dependía del crédito y la inversión de EE.\,UU., que se cortaron, y (C) su crecimiento hacia afuera propagó el golpe a toda la economía».
+\item \textbf{A · Pocos productos, pocos mercados:}
+  \begin{itemize}
+  \item En la Primera Globalización AL se especializó en materias primas (91,2\pct{} del café mundial, 25\pct{} del cobre, 100\pct{} del nitrato natural, \f{9B D18}). Las vendía a cuatro mercados: el 70,8\pct{} en 1913, y en Chile el 87,9\pct.
+  \item \textbf{Porque} dependía de eso, cuando se desmoronaron los precios primarios \f{9B D12} cayó todo junto.
+  \item \Ent{} en 1932 (1928 = 100) los precios estaban en 36 y el poder adquisitivo en 43; el de Chile, en 17.
+  \end{itemize}
+\item \textbf{B · Corte del capital de EE.\,UU.:}
+  \begin{itemize}
+  \item Desde 1928 EE.\,UU. dejó de prestar, \pq{} la Fed subió las tasas y salió menos capital \f{9B D4}. Kindleberger lo dice para Argentina, Chile y «Latin America generally» \f{L10 p.\,365}.
+  \item Tras el crac, EE.\,UU. retiró además fondos e importaciones.
+  \item \Ent{} AL perdió a la vez exportaciones y entradas de capital \f{9B D12}, y el crédito externo era su principal fuente para financiar obras públicas \f{clase 12}.
+  \end{itemize}
+\item \textbf{C · Crecimiento hacia afuera:}
+  \begin{itemize}
+  \item El ingreso exportador financiaba al Estado, el ahorro y las importaciones (los eslabonamientos de la estrategia exportadora, \f{9B}).
+  \item \textbf{Porque} todo dependía de ese ingreso, la caída se propagó a toda la economía.
+  \item \Ent, entre 1929 y 1938, el PIB de AL cayó 17,3\pct{} y sus importaciones 64,8\pct. El PIB de Chile cayó 26,5\pct{} y su poder de compra 84,5\pct, el peor caso, frente a una caída de 13,0\pct{} del PIB de los países industrializados.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, AL sufrió más porque su crecimiento dependía de afuera; la salida fue crecer hacia adentro (\ent P15, ISI)».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{rojo}{P14 \normalfont(sin \est{} de la guía: conceptos de apoyo)}
+\begin{itemize}
+\item[$\bullet$] \textbf{Poder adquisitivo de las exportaciones:}
+  \begin{itemize}
+  \item \textbf{Qué es:} cuánto puede importar un país con lo que exporta (el valor exportado dividido por el precio de lo que importa).
+  \item \textbf{Por qué cayó:} \pq{} bajaron a la vez el precio y el volumen exportado, y AL perdió capacidad de importar.
+  \item \textbf{Dato:} AL 43 en 1932 (1928 = 100); Chile 17; Argentina 60; Brasil 56 (CEPAL 1976; Bulmer-Thomas 1987, en 9B).
+  \end{itemize}
+\item[$\bullet$] \textbf{«República bananera»:} gobiernos centroamericanos débiles y cómplices de las empresas de EE.\,UU., como la United Fruit Co. (9B D22). Muestra la dependencia de EE.\,UU.
+\item[\ojo] Los \est{} economías periféricas y primario-exportadoras están en el reverso de \textbf{P11}, la tarjeta de tu compañero. P11 explica el modelo (1870-1913); P14 explica por qué ese modelo se derrumbó en 1929.
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R11 (mazo viejo):} no equivale, porque R11 mira el mundo, no AL. De su A-14 sirve que EE.\,UU. dejó de prestar en 1928 (L10 p.\,365). Si copiaste R9 o C-11 (capital extranjero en la periferia), son contexto para el argumento B.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 6. P13
+\cabecera{rojo}{6}{P13}{Consecuencias inmediatas de 1929 en EE.\,UU.}{U5 · rojo}
+
+\begin{frente}{rojo}{P13}
+\textbf{P13 · ¿Cuáles fueron las \underline{consecuencias económicas inmediatas} de la crisis de 1929 en EE.\,UU.?}
+\begin{itemize}
+\item \textbf{Tesis:} «Las principales consecuencias inmediatas de la crisis de 1929 en EE.\,UU. fueron (A) el derrumbe financiero de la bolsa y los bancos, (B) el desplome de la producción, la inversión y los precios, y (C) el desempleo masivo».
+\item \textbf{A · Derrumbe financiero:}
+  \begin{itemize}
+  \item La bolsa y luego los bancos colapsaron \pq{} estalló la especulación con crédito. La Fed venía subiendo las tasas desde enero de 1928, y las de los préstamos pasaron de 12 a 20\pct{} \f{8GD D4}. Vino el jueves negro (24-10, 13\,M de acciones; el martes 29, 33\,M, \f{9B D10}), y los clientes retiraron depósitos que los bancos no tenían líquidos.
+  \item \Ent{} quebraron 9.100 bancos (37,5\pct{} del total) entre 1930 y 1933 \f{9B D11}.
+  \end{itemize}
+\item \textbf{B · Producción, inversión y precios:}
+  \begin{itemize}
+  \item Se desplomaron \pq{} la banca cortó el crédito a familias y empresas, y cayeron el consumo y la inversión \f{9B D12}.
+  \item \Ent{} el PGB real cayó 29\pct{} entre 1929 y 1933, y la inversión bruta bajó del 15\pct{} a menos del 1\pct{} del PGB \f{8GD D2}. Los precios industriales cayeron más de 30\pct{} y los agrícolas 50\pct; más de 109.371 empresas quebraron \f{9B D12}.
+  \end{itemize}
+\item \textbf{C · Desempleo masivo:}
+  \begin{itemize}
+  \item Creció \pq{} las empresas respondieron con despidos y quiebras.
+  \item \Ent{} la cesantía pasó de 1,5\,M (3,2\pct) en 1929 a 12,6\,M (25,2\pct) en 1933 \f{9B D12; 8GD D2}. En 1931, los afroamericanos urbanos tenían 50\pct{} más desempleo que los blancos \f{8GD D2}.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, el crac fue el síntoma, no la causa \f{8GD D12}: la crisis bancaria llevó el golpe a la economía real, y la caída de precios "spread bankruptcy, first of firms, then of banks" \f{L10 p.\,369}».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{rojo}{P13 \normalfont(sin \est{} de la guía: conceptos de apoyo)}
+\begin{itemize}
+\item[$\bullet$] \textbf{Crac o jueves negro:} el 24-10-1929 se vendieron 13\,M de acciones casi sin compradores, y la cinta de precios se atrasó 1,5\,h (8GD D4). El índice bursátil bajó de 316 a 147 entre septiembre y diciembre de 1929 (base 1926 = 100; L10 p.\,366).
+\item[$\bullet$] \textbf{Crisis bancaria:} ante el retiro masivo de depósitos, los bancos no tuvieron liquidez \pq{} tenían sus pasivos colocados a mediano y corto plazo \ent suspensión de pagos o quiebra. En 1932, sus acciones valían el 15\pct{} de 1928 (9B D11).
+\item[$\bullet$] \textbf{Caída en cadena:} la falta de crédito golpeó la venta de autos, cuya producción cayó 83\pct{} en 9 meses de 1929 (L10 p.\,368).
+\item[\ojo] La pregunta es solo por las consecuencias \textbf{inmediatas} en \textbf{EE.\,UU.} (1929-33). No escribas causas (R11), ni AL (P14), ni el New Deal (P15): eso sería «poner play».
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R11 (mazo viejo):} no equivale, porque R11 trataba las causas y la propagación mundial. Solo sirve el crac de A-14. P13 es nueva.
+\end{nota}
+
+\newpage
+% =====================================================================
+% 7. P5
+\cabecera{morado}{7}{P5}{¿Qué es la Gran Divergencia?}{U1 · morado}
+
+\begin{frente}{morado}{P5}
+\textbf{P5 · ¿\underline{Qué es} la «Gran Divergencia» en la historia económica moderna?}
+\begin{itemize}
+\item \textbf{Tesis:} «La Gran Divergencia fue (A) la brecha de ingreso que se abrió entre Occidente y el resto del mundo, (B) causada por el despegue de GB con la RI y (C) perpetuada porque la industrialización casi no salió del Atlántico Norte».
+\item \textbf{A · Qué es:}
+  \begin{itemize}
+  \item Una brecha de ingreso \textbf{entre naciones}: «the West and the Rest» (Weber, L2 p.\,7). Es entre naciones \pq{} la desigualdad mundial de los últimos dos siglos se explica casi entera por diferencias entre países.
+  \item \Ent{} se habla de una «dramatic income divergence» \f{L7 pp.\,229-230}.
+  \item Dato: en 1700, GB US\$\,1.250 frente a China 600 \f{D7 Preindustriales}.
+  \end{itemize}
+\item \textbf{B · Por qué se abrió:}
+  \begin{itemize}
+  \item GB despegó primero \pq{} tenía salarios altos y energía barata. Newcastle tenía la mayor relación entre costo del trabajo y costo de la energía del mundo; en China era al revés \f{Allen, L3 pp.\,139-140, Fig.\,6.2}.
+  \item \Ent{} las máquinas solo eran rentables en GB y su ventaja creció \f{L3 pp.\,136 y 148-149}.
+  \item Pomeranz: el «carbón y las colonias» levantaron el límite de la tierra \f{L5 p.\,2}.
+  \end{itemize}
+\item \textbf{C · Por qué se mantuvo:}
+  \begin{itemize}
+  \item La RI se difundió poco fuera del Atlántico Norte, y los que llegaron primero lideraron también la 2.ª RI (autos, electricidad, química, petróleo).
+  \item \Ent{} el resto «no se subió al tren» y la divergencia se perpetuó \f{D30-31 Impactos}.
+  \end{itemize}
+\item \textbf{Cierre:} «En conclusión, la Gran Divergencia es la brecha entre Occidente y el resto, que la RI abrió y la 2.ª RI perpetuó. Pero ya venía desde \textasciitilde1600 \f{L7 p.\,230}».
+\end{itemize}
+\end{frente}
+
+\begin{reverso}{morado}{P5}
+\begin{itemize}
+\item[\est] \textbf{Gran Divergencia:}
+  \begin{itemize}
+  \item \textbf{Qué es:} la brecha de ingreso entre Europa occidental (y EE.\,UU.) y el resto del mundo, que se abrió con la RI.
+  \item \textbf{Por qué:} \pq{} la RI nació donde convenía (salarios altos y carbón barato, según Allen) y se difundió poco (D30 Impactos).
+  \item \textbf{Autor:} Pomeranz: en 1800 el delta del Yangtsé era tan rico como Inglaterra; la diferencia la hicieron el carbón y las colonias (L5 p.\,2; D23 RI).
+  \end{itemize}
+\item[\ojo] La brecha no nació en 1800: los salarios reales de Inglaterra y Holanda ya se separaban a fines del siglo XVII (L7 p.\,230). Pomeranz compara regiones (Yangtsé e Inglaterra); D7 compara países. Conecta con P3·P4 (la curva) y con P2 (la trampa).
+\end{itemize}
+\end{reverso}
+
+\begin{nota}
+\textbf{No se copia · Si ya copiaste R8 o C-6 (mazo viejo):} traen los mismos datos. C-6 sirve tal cual como \est{} Gran Divergencia. R8 respondía «por qué la RI produjo la Gran Divergencia»; aquí el orden cambia a qué es \ent por qué se abrió \ent por qué se mantuvo.
+\end{nota}
+
+\end{document}

@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\newcommand{\punto}[1]{\tikz[baseline=-0.6ex]\fill[#1] (0,0) circle (0.75ex);}
+\newcommand{\rojo}{\punto{red!80!black}}
+\newcommand{\verde}{\punto{green!60!black}}
+\newcommand{\naranja}{\punto{orange}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newtcolorbox{caja}[1]{colback=gray!5,colframe=gray!55!black,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt,title=#1,fonttitle=\bfseries}
+\newcommand{\seg}{\hfill\textsf{seg: \_\_\_}}
+\newcommand{\linea}{\par\vspace{9pt}\noindent\rule{\linewidth}{0.3pt}\par}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{center}
+{\Large\bfseries Microeconomía II · C-$\mu$0 · Pretest de oligopolio}\\[3pt]
+Dom 6-12-2026 · 30 min · Inicio: \_\_\_:\_\_\_ \quad Término: \_\_\_:\_\_\_ \quad Caja: \_\_\_\_ / 19 \quad C1: \_\_\_ / 5
+\end{center}
+
+\begin{caja}{Mis \rojo{} (se llenan al final de la Parte 2: son lo primero del O1 del lunes)}
+\vspace{1.1cm}
+\end{caja}
+
+\textbf{Reglas.} Sin apuntes, sin PDF y sin calculadora. Si algo no sale en unos 30 segundos, pon «?» y sigue: es un pretest y fallar también cuenta. En cada casilla anota tu \textbf{seguridad}: 1 = adivinando · 2 = creo que sí · 3 = seguro.
+
+\section*{Parte 1 · Caja en blanco (10 min) \hfill\normalsize 19 casillas = 19 pts}
+Demanda $P = a - bQ$, dos empresas iguales, $CMg = c$.
+
+{\renewcommand{\arraystretch}{2.1}
+\begin{center}
+\begin{tabular}{|>{\bfseries}p{2.6cm}|p{4.3cm}|p{3.6cm}|p{3.6cm}|}
+\hline
+Modelo & $q_i$ (cada empresa) & $Q$ (total) & $P$ (precio) \\ \hline
+Cournot & & & \\ \hline
+Stackelberg & líder: \newline seguidora: & & \\ \hline
+Bertrand & & & \\ \hline
+Monopolio & \centering --- & & \\ \hline
+\end{tabular}
+\end{center}}
+\small Seguridad: anótala en la esquina de cada casilla.\normalsize
+
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=*,itemsep=6pt]
+\item Ordena los 4 modelos de \textbf{menor a mayor $Q$}: \seg\linea
+\item Ordena los 4 modelos de \textbf{menor a mayor $P$}: \seg\linea
+\item \textbf{Condición de Cournot con $n$ empresas} (con la cuota $s_i$): \seg\linea
+\item Los \textbf{4 pasos del liderazgo en precio}: \seg
+  \begin{enumerate}[label=\arabic*.,itemsep=2pt]
+  \item \linea
+  \item \linea
+  \item \linea
+  \item \linea
+  \end{enumerate}
+\end{enumerate}
+
+\textbf{Al terminar:} mándale una foto o el texto a Claude.
+
+\newpage
+
+\section*{Parte 2 · Corrección y teoría breve (8 min)}
+Claude marca cada casilla: \verde{} correcta · \naranja{} casi · \rojo{} incorrecta o «?».
+En cada \rojo{} te explica en 2 o 3 líneas de dónde sale. \textbf{Copia los \rojo{} en el recuadro de arriba de la página 1.}
+
+Notas de la corrección:\linea\linea\linea\linea\linea
+
+\section*{Parte 3 · Comente C1 del simulacro (5 min, tapado) \hfill\normalsize 5 pts}
+Indica si es \textbf{verdadero, falso o incierto} y justifica. Sin justificación no hay puntaje. Usa un gráfico o la fórmula si ayuda.
+
+\begin{caja}{C1}
+En el modelo de Cournot, si el número de empresas aumenta mucho, el precio de equilibrio no cambia, porque cada empresa sigue eligiendo su cantidad tomando como dada la de las demás.
+\end{caja}
+
+Veredicto (V / F / I): \_\_\_\_\_ \hfill seguridad: \_\_\_
+
+Justificación:\linea\linea\linea\linea\linea\linea\linea
+
+\textbf{Al terminar:} mándalo a Claude. Se corrige solo con la parte C1 de la pauta.
+
+\section*{Cierre (13:00)}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Anota la hora de término y los puntajes arriba de la página 1.
+\item Claude anota todo en la agenda. Lo que sigue: \textbf{O1 del lun 7} (tus \rojo{} $\to$ III.a + III.c $\to$ C2 + A1).
+\end{enumerate}
+
+\end{document}

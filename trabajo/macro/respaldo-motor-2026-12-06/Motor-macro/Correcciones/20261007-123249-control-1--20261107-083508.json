@@ -1,0 +1,132 @@
+{
+ "corrige": "20261007-123249-control-1",
+ "evaluacion_id": "macroeconomia-ii/2026-2-control-1-droller",
+ "fecha": "2026-11-07T08:35:08",
+ "motivo": "Ficha reconstruida de memoria reemplazada por el texto oficial de la pauta (7-11)",
+ "corregida": {
+  "id_registro": "20261007-123249-control-1",
+  "evaluacion_id": "macroeconomia-ii/2026-2-control-1-droller",
+  "evaluacion": "Control 1",
+  "periodo": [
+   2026,
+   2
+  ],
+  "resuelta": "2026-10-29T10:12:06",
+  "fecha_real": "2026-10-26",
+  "nota_fecha": "",
+  "emitida": "2026-10-07T12:32:49",
+  "version_modelo": "1.0",
+  "profesor": "Droller",
+  "S": [
+   "U1",
+   "U2",
+   "U3"
+  ],
+  "real": {
+   "U2": 0.9333,
+   "U3": 0.0667
+  },
+  "p": {
+   "U1": 0.6001,
+   "U2": 0.6208,
+   "U3": 0.7514
+  },
+  "sh": {
+   "U1": 0.28935,
+   "U2": 0.301025,
+   "U3": 0.40962499999999996
+  },
+  "metricas": {
+   "brier": 0.18857153666666668,
+   "log": 0.5597014063615869,
+   "cuad": 0.6011576693055556,
+   "top1": 0.06666666666666667,
+   "top2": 1.0
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.25,
+    "cuad": 0.5422222222222223,
+    "top1": 0.3333333333333333
+   },
+   "ultima_prueba": {
+    "brier": 0.25,
+    "cuad": 0.5422222222222223,
+    "top1": 0.3333333333333333
+   },
+   "uniforme": {
+    "brier": 0.24655499999999997,
+    "cuad": 0.5422222222222223,
+    "top1": 0.3333333333333333
+   },
+   "programa": {
+    "brier": 0.23873733333333338,
+    "cuad": 0.5422222222222223,
+    "top1": 0.3333333333333333
+   }
+  },
+  "fuera_alcance": 0,
+  "senales": {
+   "clase": [
+    1,
+    3
+   ],
+   "dijo": [
+    2,
+    3
+   ]
+  },
+  "activas": [
+   "clase",
+   "dijo"
+  ],
+  "sorpresas": [],
+  "sin_mapa": [],
+  "causas": [
+   "profesor: el de la prueba no es el del registro, o no tenia pruebas en el banco",
+   "senal enganosa: clase acerto la direccion en 1 de 3 unidades"
+  ],
+  "deriva": [],
+  "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+ },
+ "original": {
+  "resuelta": "2026-10-29T10:12:06",
+  "fecha_real": "2026-10-26",
+  "real": {
+   "U2": 1.0
+  },
+  "metricas": {
+   "brier": 0.3561715366666666,
+   "log": 0.9283990577160061,
+   "cuad": 0.74008211375,
+   "top1": 0.0,
+   "top2": 1.0
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.25,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   },
+   "ultima_prueba": {
+    "brier": 0.25,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   },
+   "uniforme": {
+    "brier": 0.4398883333333334,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   },
+   "programa": {
+    "brier": 0.4360706666666667,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   }
+  },
+  "deriva": [
+   "profesor nuevo en el ramo (Droller)"
+  ],
+  "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+ }
+}

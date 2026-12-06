@@ -1,0 +1,113 @@
+{
+ "corrige": "20261029-100429-control-2",
+ "evaluacion_id": "macroeconomia-ii/2026-2-control-2-droller",
+ "fecha": "2026-11-04T17:13:59",
+ "motivo": "Gemini asignó temas de Solow (U2) a 4 preguntas de Romer; se corrigieron a mano los temas de la ficha (todas U6).",
+ "corregida": {
+  "id_registro": "20261029-100429-control-2",
+  "evaluacion_id": "macroeconomia-ii/2026-2-control-2-droller",
+  "evaluacion": "Control 2",
+  "periodo": [
+   2026,
+   2
+  ],
+  "resuelta": "2026-11-04T17:12:55",
+  "fecha_real": "2026-11-02",
+  "nota_fecha": "",
+  "emitida": "2026-10-29T10:04:29",
+  "version_modelo": "1.0",
+  "profesor": "Droller",
+  "S": [
+   "U6"
+  ],
+  "real": {
+   "U6": 1.0
+  },
+  "p": {
+   "U6": 1.0
+  },
+  "sh": {
+   "U6": 1.0
+  },
+  "metricas": {
+   "brier": 0.0,
+   "log": 0.01005033585350145,
+   "cuad": 0.0,
+   "top1": 1.0,
+   "top2": 1.0
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.25,
+    "cuad": 0.0,
+    "top1": 1.0
+   },
+   "ultima_prueba": {
+    "brier": 0.25,
+    "cuad": 0.0,
+    "top1": 1.0
+   },
+   "uniforme": {
+    "brier": 0.0,
+    "cuad": 0.0,
+    "top1": 1.0
+   },
+   "programa": {
+    "brier": 0.0,
+    "cuad": 0.0,
+    "top1": 1.0
+   }
+  },
+  "fuera_alcance": 0,
+  "senales": {},
+  "activas": [
+   "dijo"
+  ],
+  "sorpresas": [],
+  "sin_mapa": [],
+  "causas": [
+   "profesor: el de la prueba no es el del registro, o no tenia pruebas en el banco"
+  ],
+  "deriva": [],
+  "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+ },
+ "original": {
+  "resuelta": "2026-11-04T17:12:55",
+  "fecha_real": "2026-11-02",
+  "real": {
+   "U6": 0.6111,
+   "U2": 0.3889
+  },
+  "metricas": {
+   "brier": 0.0,
+   "log": 0.01005033585350145,
+   "cuad": 0.3024691358024691,
+   "top1": 0.6111111111111112,
+   "top2": 0.6111111111111112
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.25,
+    "cuad": 0.3024691358024691,
+    "top1": 0.6111111111111112
+   },
+   "ultima_prueba": {
+    "brier": 0.25,
+    "cuad": 0.3024691358024691,
+    "top1": 0.6111111111111112
+   },
+   "uniforme": {
+    "brier": 0.0,
+    "cuad": 0.3024691358024691,
+    "top1": 0.6111111111111112
+   },
+   "programa": {
+    "brier": 0.0,
+    "cuad": 0.3024691358024691,
+    "top1": 0.6111111111111112
+   }
+  },
+  "deriva": [],
+  "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+ }
+}

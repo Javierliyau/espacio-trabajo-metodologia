@@ -1,0 +1,37 @@
+{
+ "id": "2026-2-control-2",
+ "evaluacion": "Control 2",
+ "periodo": "2026-2",
+ "retroactiva": true,
+ "resuelta": "2026-11-04T17:14:32",
+ "aciertos": [
+  "R1"
+ ],
+ "nota": "Acierto por tema contra el enunciado real (foto). R1 salió en versión discreta con A = 2. 1a y 1b del real (escribir Adot y Adot/A) no cuentan como I1: no piden la SCB.",
+ "total": {
+  "n": 11,
+  "aciertos": 1,
+  "brier": 0.13138181818181818,
+  "plana": 0.08264462809917354
+ },
+ "bloques": {
+  "ideas": {
+   "n": 4,
+   "aciertos": 0,
+   "brier": 0.142125,
+   "plana": 0.0
+  },
+  "romer": {
+   "n": 5,
+   "aciertos": 1,
+   "brier": 0.17434,
+   "plana": 0.16000000000000003
+  },
+  "numericos": {
+   "n": 2,
+   "aciertos": 0,
+   "brier": 0.0025000000000000005,
+   "plana": 0.0
+  }
+ }
+}

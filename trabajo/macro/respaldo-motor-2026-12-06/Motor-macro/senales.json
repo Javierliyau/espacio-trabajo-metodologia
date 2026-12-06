@@ -1,0 +1,29 @@
+{
+ "clases": {
+  "Clase 2 _Macroeconomía II Droller.txt": {
+   "hash": "200734de4139b03be1065dc68641c27671b398e5",
+   "fecha": null,
+   "tiempo": {
+    "U1": 0.67,
+    "U2": 0.18,
+    "U5": 0.15
+   },
+   "claves": {
+    "U1": 1,
+    "U2": 1,
+    "U5": 0
+   },
+   "dichos": [
+    {
+     "texto": "Después lo vamos a usar y va a quedar más práctico cuando les pongamos preguntas.",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": null
+    }
+   ]
+  }
+ },
+ "pistas": null
+}

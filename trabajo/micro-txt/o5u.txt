@@ -1,0 +1,1095 @@
+Oligopolio y liderazgo estrat´egico: el modelo de Stackelberg
+
+final_pag.png
+
+                           Cristian Mundaca C´aceres
+
+                           Microeconom´ia II
+                           2° semestre 2026
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  1 / 58
+Contenido:
+
+ final_pag.png
+1 Oligopolio
+2 Stackelberg
+3 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  2 / 58
+                           Oligopolio
+
+Contenido:
+
+ final_pag.png
+1 Oligopolio
+2 Stackelberg
+3 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  3 / 58
+                                                                                        Oligopolio
+
+De competencia perfecta y monopolio a oligopolio
+
+      Hasta ahora hemos analizado dos estructuras de mercado extremas:
+ final_pag.png
+
+             competencia perfecta: muchos competidores pequen~os;
+             monopolio: una sola gran empresa.
+      Sin embargo, en muchos mercados reales existe una situaci´on intermedia.
+      Hay algunos competidores, pero no tantos como para que cada empresa
+      tenga un efecto despreciable sobre el precio.
+      Cuando esto ocurre, decimos que existe un oligopolio.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                   4 / 58
+                                                                                        Oligopolio
+
+Oligopolio e interaccio´n estrat´egica
+
+      En un oligopolio, las empresas no toman decisiones de forma aislada.
+
+      Cada empresa debe considerar c´omo reaccionar´an las dem´as.
+      Por eso, los modelos de oligopolio ponen atenci´on en:
+ final_plaagi.nptenrgacci´on estrat´egica entre empresas;
+
+             el nu´mero limitado de competidores;
+             las decisiones sobre precios y cantidades.
+
+      Se observan distintas pautas de conducta:
+             algunas empresas compiten en precios;
+             otras compiten en cantidades;
+             algunas se mueven simult´aneamente;
+             otras actu´an como l´ideres o seguidoras.
+
+           Idea central
+
+           En oligopolio, las decisiones de una empresa afectan directamente las
+           decisiones y beneficios de sus rivales.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                   5 / 58
+                                                                                        Oligopolio
+
+Duopolio como caso b´asico
+
+      Para simplificar el an´alisis, comenzaremos con el caso de dos empresas. Este
+      caso se denomina duopolio.
+ final_pag.png
+      El duopolio permite estudiar los rasgos principales de la interdependencia
+      estrat´egica sin introducir demasiadas complicaciones.
+
+      Adem´as, supondremos que las empresas producen un bien id´entico u
+      homog´eneo.
+
+      As´i podremos concentrarnos en la interacci´on estrat´egica, no en la
+      diferenciaci´on del producto.
+
+      Dependiendo de la variable estrat´egica que se escoja, las empresas pueden
+      competir eligiendo precios o eligiendo cantidades.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  6 / 58
+                                                                                        Oligopolio
+
+Clasificaci´on de modelos de oligopolio
+
+        Decisi´on                  Precio                                                                 Cantidad
+final_sipmagu.ltp´anngea   fijaci´on simult´anea                                                    fijaci´on simult´anea
+                           del precio                                                               de la cantidad
+        Decisi´on
+        secuencial         liderazgo en                                                             liderazgo en
+                           precio                                                                   cantidad
+
+Cada tipo de interdependencia genera preguntas estrat´egicas distintas.
+
+La teor´ia de juegos permite ordenar estas situaciones segu´n:
+      qui´en decide primero;
+      qu´e variable se elige;
+      co´mo responde la empresa rival.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                      Microeconom´ia II      7 / 58
+                                                                                        Oligopolio
+
+Colusio´n y juego cooperativo
+
+ finaElx_isptaego.tprangposibilidad: las empresas pueden coludir en lugar de competir.
+      En ese caso, podr´ian llegar a un acuerdo para fijar conjuntamente:
+             los precios
+             las cantidades
+      El objetivo ser´ia maximizar la suma de sus beneficios.
+      Este tipo de colusi´on se interpreta como un juego cooperativo.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                   8 / 58
+                                                                                        Oligopolio
+
+Puente con teor´ia de juegos
+
+      La unidad anterior nos entrega las herramientas para analizar oligopolios.
+      Cuando las empresas deciden simult´aneamente, usaremos la l´ogica de
+      mejores respuestas y Equilibrio de Nash.
+ final_pag.png
+
+           Mejor respuesta
+
+           Una mejor respuesta es la estrategia que maximiza el pago de un
+           jugador, dado lo que hacen los dem´as jugadores.
+
+En t´erminos generales:
+          si  BRi(s-i)  ui(si , s-i)  ui(si, s-i) si  Si.
+
+Cuando una empresa actu´a primero y otra responde, usaremos la l´ogica de
+juegos consecutivos e inducci´on hacia atr´as.
+
+Por eso, el oligopolio puede entenderse como una aplicaci´on directa de la
+teor´ia de juegos a la competencia entre empresas.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                   9 / 58
+                                                                                        Oligopolio
+
+Ejemplo: igualar precios
+
+Es frecuente observar anuncios donde una empresa promete:
+
+final_pag.png              "igualar cualquier precio inferior"
+
+A primera vista, este tipo de oferta puede parecer sen~al de competencia
+intensa.
+
+Sin embargo, tambi´en puede utilizarse estrat´egicamente para limitar la
+competencia.
+
+La pregunta central es:
+
+       ¿qu´e efecto tiene esta promesa sobre los incentivos de los rivales?
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                      Microeconom´ia II  10 / 58
+                           Oligopolio
+
+Situacio´n inicial
+
+     Supongamos que hay dos tiendas de neum´aticos:
+            Neum´aticos Oriente
+            Neum´aticos Poniente
+
+final_pag.png
+     Ambas venden la misma marca de neum´aticos e inicialmente ambas cobran
+     $50.000 por neum´atico.
+
+     Como el producto es el mismo, algunos consumidores podr´ian cambiarse de
+     tienda si encuentran un precio m´as bajo.
+
+     Supongamos que Neum´aticos Oriente baja su precio a $45.000.
+
+     Si Neum´aticos Poniente mantiene su precio en $50.000, algunos clientes
+     podr´ian desplazarse hacia Oriente para ahorrar.
+
+     En ese caso, Oriente vender´ia m´as neum´aticos a un precio menor. Si el
+     aumento en ventas compensa la ca´ida del precio, sus beneficios podr´ian
+     aumentar.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  11 / 58
+                                                                                        Oligopolio
+
+Competencia en precios
+
+     En competencia de precios, una reducci´on de precio puede atraer
+     consumidores. Especialmente cuando los clientes son sensibles al precio.
+
+finaEln_ppraingc.ippniog, cada empresa puede tener incentivos a bajar su precio.
+
+     Ahora supongamos que Neum´aticos Poniente mantiene su precio inicial,
+     pero anuncia que igualar´a cualquier precio inferior.
+
+     ¿Qu´e ocurre si Oriente baja su precio a $45.000?
+
+     Los clientes que prefieren comprar en Poniente pueden mostrar el precio m´as
+     bajo de Oriente. Poniente les iguala el precio, sin necesidad de reducir
+     oficialmente su precio para todos.
+
+     Con la promesa de igualar precios, Oriente ya no atrae muchos nuevos
+     clientes al bajar su precio. As´i, podr´ia terminar vendiendo casi la misma
+     cantidad, pero a un precio menor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                      Microeconom´ia II  12 / 58
+                                                                                        Oligopolio
+
+Moraleja estrat´egica
+
+      La promesa de igualar precios cambia los incentivos del competidor.
+ finaSli _bpaajagr.eplnpgrecio ya no permite atraer muchos clientes, la reducci´on de precio
+
+      se vuelve menos atractiva.
+      Por tanto, una pol´itica que parece agresiva o competitiva puede tener el
+      efecto contrario.
+
+           Idea central
+           Un vendedor que promete igualar cualquier precio inferior reduce la
+           motivaci´on de sus competidores para rebajar precios.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  13 / 58
+                                                                                        Oligopolio
+
+Conexio´n con teor´ia de juegos
+
+ finaLla_ppraogm.epsnagde igualar precios funciona como una estrategia que afecta la
+      decisio´n del rival.
+      La empresa no solo decide su precio actual:
+             tambi´en comunica co´mo reaccionar´a frente a una rebaja del competidor.
+      Esto modifica las mejores respuestas de la otra empresa.
+      Por eso, incluso una regla comercial simple puede entenderse como una
+      herramienta estrat´egica en oligopolio.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                   14 / 58
+                           Stackelberg
+
+Contenido:
+
+ final_pag.png
+1 Oligopolio
+2 Stackelberg
+3 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  15 / 58
+                                                                                      Stackelberg
+
+Liderazgo en la elecci´on de la cantidad
+
+      En el liderazgo en cantidad, una empresa elige su producci´on antes que la
+      otra. La empresa que decide primero se denomina l´ider. La empresa que
+      observa la decisi´on del l´ider y luego responde se denomina seguidora.
+ final_pag.png
+      Este modelo se conoce como modelo de Stackelberg.
+      Este modelo se usa para describir industrias donde existe una empresa
+      dominante o l´ider natural. A la vez, las empresas m´as pequen~as observan la
+      decisio´n de la empresa l´ider y ajustan sus propias decisiones.
+      Stackelberg es una aplicaci´on directa de los juegos consecutivos:
+
+                   l´ider decide primero  seguidor observa y responde.
+
+      La pregunta central es:
+
+                               ¿qu´e cantidad debe elegir el l´ider?
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  16 / 58
+                           Stackelberg
+
+Estructura del modelo
+
+     Supongamos dos empresas que producen un bien homog´eneo.
+     La empresa 1 es la l´ider y elige primero su nivel de producci´on q1.
+finaLla_epmagp.repsnag2 es la seguidora y responde eligiendo q2.
+     La producci´on total de la industria es:
+
+                                              Q = q1 + q2
+
+El precio de mercado depende de la producci´on total:
+                                     p(Q) = p(q1 + q2)
+
+La empresa 1 debe anticipar c´omo responder´a la empresa 2. Por eso, el
+modelo se resuelve usando la l´ogica de inducci´on hacia atr´as.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  17 / 58
+                                                                                      Stackelberg
+
+El problema estrat´egico del l´ider
+
+ finaEll _l´ipdaegr .qpuniegre escoger el nivel de producci´on que maximiza sus beneficios.
+      Pero su beneficio depende de la producci´on total.
+      Por lo tanto, antes de elegir q1, el l´ider debe anticipar c´omo reaccionar´a el
+      seguidor.
+      Para tomar una decisi´on sensata, el l´ider debe analizar primero el problema
+      de maximizaci´on del beneficio del seguidor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  18 / 58
+                                                                                      Stackelberg
+
+Condicio´n de ´optimo del seguidor
+
+      El seguidor desea maximizar sus beneficios. Pero dado que el l´ider ya eligi´o
+      q1, el seguidor toma esa producci´on como dada (para el seguidor es una
+      constante).
+      El problema del seguidor es:
+ final_pag.png
+
+                                      max p(q1 + q2)q2 - c2(q2)
+
+                                                         q2
+
+El seguidor elige el nivel de producci´on donde:
+                                       Img2 = Cmg2
+
+En este caso, el ingreso marginal del seguidor es:
+                                                           p
+
+                              Img2 = p(q1 + q2) + q2 q2
+
+Por tanto, la condici´on de maximizaci´on es:
+                                                p
+
+                              p(q1 + q2) + q2 q2 = Cmg2
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  19 / 58
+                                                                                      Stackelberg
+
+Interpretacio´n del ingreso marginal
+
+      Cuando el seguidor aumenta su producci´on, vende una unidad adicional al
+ finaplre_cpioagd.epmngercado.
+
+      Pero al aumentar la producci´on total de la industria, tambi´en presiona el
+      precio a la baja.
+      Esa ca´ida del precio afecta a todas las unidades que antes vend´ia a un precio
+      m´as alto.
+      Por eso, el ingreso marginal del seguidor tiene dos componentes:
+
+                           efecto cantidad + efecto sobre el precio
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  20 / 58
+                                                                                      Stackelberg
+
+Funcio´n de reaccio´n del seguidor
+
+      La producci´on que maximiza el beneficio del seguidor depende de la
+      producci´on elegida por el l´ider.
+ finaEls_taparegl.apcin´ogn puede escribirse como:
+
+                                               q2 = f2(q1).
+      La funcio´n f2(q1) indica la producci´on ´optima del seguidor para cada posible
+      producci´on del l´ider.
+
+           Funci´on de reacci´on
+           La funci´on de reacci´on muestra c´omo responde el seguidor ante cada
+           elecci´on de producci´on del l´ider.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  21 / 58
+                                                                                      Stackelberg
+
+Demanda lineal y costos cero
+
+Para construir una curva de reacci´on, consideremos una demanda inversa
+
+lineal:
+
+final_pag.png              p(q1 + q2) = a - b(q1 + q2)
+
+Para simplificar, supongamos que los costos son cero.
+Entonces, el beneficio de la empresa 2 es:
+
+                                 2(q1, q2) = p(q1 + q2)q2
+
+Reemplazando la demanda inversa:
+                             2(q1, q2) = [a - b(q1 + q2)] q2
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                     Microeconom´ia II  22 / 58
+                           Stackelberg
+
+Beneficio del seguidor
+
+     A partir de:          2(q1, q2) = [a - b(q1 + q2)] q2
+final_pag.png              2(q1, q2) = aq2 - bq1q2 - bq22
+
+     obtenemos:
+
+Esta expresi´on muestra que el beneficio del seguidor depende de:
+      su propia produccio´n, q2
+      la produccio´n del l´ider, q1
+
+Para cada valor de q1, el seguidor escoger´a el q2 que maximice 2.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  23 / 58
+                           Stackelberg
+
+L´ineas isobeneficio
+
+     Las l´ineas isobeneficio representan combinaciones de q1 y q2 que generan el
+     mismo nivel de beneficio para la empresa 2.
+final_pag.png
+     Formalmente, son todos los puntos (q1, q2) que satisfacen:
+
+                                       aq2 - bq1q2 - bq22 = ¯2
+
+     Para la empresa 2, los beneficios aumentan al desplazarse hacia l´ineas
+     isobeneficio m´as favorables (hacia la izquierda).
+
+     Dado q1, el seguidor busca el valor de q2 que lo ubique en la mejor l´inea
+     isobeneficio posible.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  24 / 58
+                                                                                      Stackelberg
+
+Curva de reaccio´n: intuici´on gr´afica
+
+              q2
+
+final_pag.png                  L´ineas de
+        f2(q1)                 isobeneficio
+                               de la empresa 2
+
+                                                                                                   Curva de reacci´on f2(q1)
+
+                           q1                                                                      q1
+
+Para cada producci´on del l´ider, el seguidor elige el punto que maximiza sus
+beneficios.
+
+Cristian Mundaca C´aceres      Oligopolio y liderazgo estrat´egico                                     Microeconom´ia II      25 / 58
+                                                                                      Stackelberg
+
+Curva de reaccio´n: lectura
+
+      Para cada valor posible de q1, la empresa 2 elige el nivel de producci´on q2
+ finaqlu_eplaegg.epnnegra el mayor beneficio.
+
+      Gr´aficamente, esto corresponde al punto donde se alcanza la mejor l´inea
+      isobeneficio posible.
+      El conjunto de esos puntos describe la curva de reaccio´n:
+
+                                                q2 = f2(q1)
+      Esta curva resume la mejor respuesta del seguidor ante cada producci´on
+      posible del l´ider.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  26 / 58
+                           Stackelberg
+
+Derivacio´n algebraica de la curva de reaccio´n
+
+A partir de:
+
+                           2(q1, q2) = aq2 - bq1q2 - bq22
+
+el ingreso marginal de la empresa 2 es:
+
+final_pag.png              Img2(q1, q2) = a - bq1 - 2bq2
+
+Como estamos suponiendo costos cero, al igualar ingreso marginal y costo
+marginal se tiene:
+
+                                     a - bq1 - 2bq2 = 0
+                                            q2 = a - bq1
+                                                      2b
+
+Esta es la curva de reacci´on de la empresa 2:
+
+                           f2(q1) = a - bq1 .
+                                          2b
+
+Indica cu´anto producir´a el seguidor para cada nivel de producci´on elegido por
+
+el l´ider.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  27 / 58
+                           Stackelberg
+
+El problema del l´ider
+
+     Ya vimos c´omo el seguidor elige su nivel de producci´on dada la elecci´on del
+final_pag.png
+
+     l´ider.
+     Ahora examinamos el problema de maximizaci´on del beneficio del l´ider.
+     El l´ider sabe que su decisi´on influye en la producci´on que elegir´a el seguidor.
+     Por eso, al elegir q1, debe considerar la funci´on de reacci´on del seguidor:
+
+                                              q2 = f2(q1)
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  28 / 58
+                                                                                      Stackelberg
+
+Maximizaci´on del l´ider
+
+      El problema del l´ider consiste en escoger q1 para maximizar su beneficio
+ finasulj_eptoaga.plangreacci´on del seguidor:
+
+                                      max p(q1 + q2)q1 - c1(q1)
+
+                                                         q1
+
+                                            s.a. q2 = f2(q1)
+
+      Sustituyendo la reacci´on del seguidor, el problema queda como:
+                                    max p[q1 + f2(q1)]q1 - c1(q1)
+
+                                                      q1
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  29 / 58
+                           Stackelberg
+
+Intuicio´n estrat´egica
+
+     El l´ider no toma q2 como fijo. Sabe que cuando elige q1 el seguidor
+     responder´a con:
+
+                                              q2 = f2(q1)
+finaPlo_rptaagn.top,ndgesde el punto de vista del l´ider, la producci´on total ser´a:
+
+                                           Q = q1 + f2(q1)
+
+Esta es la diferencia clave con un modelo simult´aneo: el l´ider incorpora la
+respuesta futura del seguidor.
+
+No olvidar que en el caso de demanda lineal y costos marginales iguales a
+cero, se obtuvo la siguiente funci´on de reacci´on del seguidor:
+
+                                  f2(q1) = q2 = a - bq1
+                                                         2b
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II      30 / 58
+                            Stackelberg
+
+Beneficio del l´ider
+
+     Considerando la demanda inversa lineal ya utilizada y costos marginales
+     iguales a cero, el beneficio del l´ider es:
+
+                                      1(q1, q2) = p(q1 + q2)q1
+final_pag.png
+
+     Reemplazando la demanda inversa:
+
+                                  1(q1, q2) = aq1 - bq12 - bq1q2
+
+Sustituyendo la funci´on de reacci´on en el beneficio del l´ider:
+                         1(q1) = aq1 - bq12 - bq1 a - bq1
+                                                               2b
+
+Simplificando:               1(q1) = a q1 - b q12                Microeconom´ia II  31 / 58
+                                         22
+ Cristian Mundaca C´aceres
+                            Oligopolio y liderazgo estrat´egico
+                                                                                      Stackelberg
+
+Eleccio´n o´ptima del l´ider
+
+El ingreso marginal asociado al beneficio del l´ider es:
+
+final_pag.png                         a
+                           Img1 = 2 - bq1
+
+Como suponemos costo marginal igual a cero, igualando ingreso marginal y
+costo marginal se tiene:
+
+                                        a
+                                        2 - bq1 = 0
+
+                                               q1 = a
+                                                      2b
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                     Microeconom´ia II  32 / 58
+                                                                                      Stackelberg
+
+Produccio´n o´ptima del seguidor
+
+Para  hallar  la  produccio´n  del  seguidor,  sustituimos                                         q   en  su  funci´on  de
+
+                                                                                                    1
+
+     reacci´on:                     q2 = a - bq1
+final_pag.png                                 2b
+
+Como:                                    q1 = a
+entonces:                                       2b
+
+                                    q = a - b 2ab
+
+                                     2
+
+                                                2b
+
+Simplificando:                      q2 = a
+                                           4b
+
+Cristian Mundaca C´aceres      Oligopolio y liderazgo estrat´egico                                         Microeconom´ia II  33 / 58
+                                                                                      Stackelberg
+
+Resultado de Stackelberg
+
+El equilibrio de Stackelberg en cantidades es:
+
+                           q1 = a ; q2 = a
+                           2b                                                                      4b
+
+final_pag.png
+
+La producci´on total de la industria es:
+                             Q = q1 + q2 = a + a = 3a
+                                                  2b 4b 4b
+
+Interpretaci´on
+
+El l´ider produce m´as que el seguidor porque anticipa la reacci´on de este
+y elige primero.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                         Microeconom´ia II  34 / 58
+                                                                                      Stackelberg
+
+Stackelberg e induccio´n hacia atr´as
+
+      El modelo de Stackelberg se resuelve como un juego secuencial.
+ finaEll _oprdaegn.pl´onggico es:
+
+         1° Resolver el problema del seguidor.
+         2° Obtener su funci´on de reaccio´n.
+         3° Incorporar esa reacci´on en el problema del l´ider.
+         4° Elegir la produccio´n o´ptima del l´ider.
+
+           Idea central
+           Stackelberg aplica inducci´on hacia atr´as a una situaci´on de competencia
+           en cantidades.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  35 / 58
+                                                                                      Stackelberg
+
+Representacio´n gr´afica del equilibrio de Stackelberg
+
+q2
+
+                           Curva de
+
+final_pag.png              reacci´on
+                           empresa 1
+
+               Curva de    Equilibrio
+               reacci´on   de Cournot
+
+               empresa 2              Equilibrio de
+                                      Stackelberg
+
+                                                                Curvas de
+
+                                                                isobeneficio
+
+                                                                de la empresa 1
+
+                                                                              q1
+
+El l´ider elige el punto de la curva de reacci´on del seguidor que le permite
+alcanzar la curva isobeneficio m´as favorable.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico             Microeconom´ia II       36 / 58
+                                                                                      Stackelberg
+
+Liderazgo en la elecci´on del precio
+
+      En lugar de fijar la cantidad, una empresa l´ider puede fijar el precio.
+
+      Para tomar una decisi´on razonable, el l´ider debe anticipar el comportamiento
+      del seguidor.
+ final_pag.png
+      Por lo tanto, nuevamente debemos comenzar por el problema del seguidor.
+
+           Idea central
+           El liderazgo en precio tambi´en es un juego consecutivo: primero decide
+           el l´ider y luego responde el seguidor.
+
+Supondremos que ambas empresas venden productos id´enticos.Adem´as, en
+equilibrio, el seguidor debe fijar el mismo precio que el l´ider.
+
+      Si las empresas cobraran precios distintos, todos los consumidores preferir´ian
+      comprar a la empresa con menor precio. Por lo tanto, no puede haber
+      equilibrio con producto homog´eneo y preicos diferentes.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  37 / 58
+                           Stackelberg
+
+El problema del seguidor y su oferta
+
+Supongamos que el l´ider ya fij´o el precio p.
+
+El seguidor toma ese precio como dado y elige su nivel de producci´on q2.
+
+     Su problema es:       max pq2 - c2(q2).
+final_pag.png
+                             q2
+
+Esto es an´alogo al comportamiento competitivo: el seguidor considera
+que el precio est´a fuera de su control.
+El seguidor elige el nivel de producci´on donde:
+
+                                       p = Cmg2(q2)
+Esta condici´on determina la curva de oferta del seguidor:
+
+                                          q2 = S(p)
+
+Es decir, dado el precio fijado por el l´ider, el seguidor ofrece la cantidad
+que maximiza sus beneficios.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  38 / 58
+                                                                                      Stackelberg
+
+Demanda residual del l´ider
+
+      El l´ider sabe que, si fija el precio p, el seguidor ofrecer´a:
+                                                    S(p)
+
+ finaLla_dpeamg.apndnag total del mercado es:
+                                                    D(p)
+
+      Por lo tanto, la cantidad que podr´a vender el l´ider ser´a:
+                                          R(p) = D(p) - S(p)
+
+Demanda residual
+
+La demanda residual del l´ider es la parte de la demanda de mercado
+que queda despu´es de descontar la oferta del seguidor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                     Microeconom´ia II  39 / 58
+                                                                                      Stackelberg
+
+Beneficio y maximizacio´n del l´ider
+
+      Supongamos que el l´ider tiene costo marginal constante c. Si fija el precio p,
+      vende:
+
+                                          R(p) = D(p) - S(p)
+      Sus beneficios son:
+ final_pag.png
+
+                    1(p) = (p - c)[D(p) - S(p)]  1(p) = (p - c)R(p)
+
+El l´ider se comporta como un monopolista sobre su demanda residual.
+Para maximizar beneficios, el l´ider elige precio y producci´on de forma que:
+
+                                       Img1 = Cmg1
+Pero el ingreso marginal relevante no se calcula sobre la demanda total del
+mercado. Se calcula sobre la demanda residual.
+
+Por lo tanto, el l´ider maximiza como monopolista, pero en-
+frentando solo la demanda que queda despu´es de la oferta del
+seguidor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  40 / 58
+                                                                                      Stackelberg
+
+Liderazgo en precio: intuicio´n gr´afica
+
+             Precio        Demanda     Oferta del
+final_pag.png              de mercado  seguidor
+
+                  p                    Demanda residual
+                                       del l´ider
+
+                                       Img del l´ider
+                                                          Cmg del l´ider
+
+                           qL qT                                                                   Cantidad
+
+El l´ider iguala ingreso marginal y costo marginal sobre su demanda residual.
+La cantidad total ofrecida en el mercado es qT al precio de equilibrio p.
+
+Cristian Mundaca C´aceres              Oligopolio y liderazgo estrat´egico                         Microeconom´ia II  41 / 58
+                           Stackelberg
+
+Ejemplo algebraico
+
+     Supongamos que la demanda de mercado es:
+
+                                            D(p) = a - bp
+final_pag.png
+
+     El seguidor tiene funci´on de costos:
+
+                                              c q 2(q2) = 22
+                                                           2
+
+     El l´ider tiene funci´on de costos:
+
+                                              c1(q1) = cq1
+
+Siguiendo lo visto, buscaremos primero la oferta del seguidor y luego la
+demanda residual del l´ider.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  42 / 58
+                           Stackelberg
+
+Oferta del seguidor
+
+     Dado el precio p, el seguidor elige el nivel de produccio´n donde:
+                                            p = Cmg2(q2)
+
+final_pag.png
+     Dada la funci´on de costos, el costo marginal est´a dado por:
+                                 c q 2(q2) = 22  Cmg2(q2) = q2
+                                              2
+     Igualando precio y costo marginal:
+                                                  p = q2
+
+Por tanto, la curva de oferta del seguidor es:
+                                        q2 = S(p) = p
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  43 / 58
+                                                                                      Stackelberg
+
+Demanda residual del l´ider
+
+     La demanda residual del l´ider es:
+final_pag.png
+
+                                         R(p) = D(p) - S(p)
+
+Como:                      D(p) = a - bp y S(p) = p
+entonces:                  R(p) = a - bp - p = a - (b + 1)p
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico                                     Microeconom´ia II  44 / 58
+                           Stackelberg
+
+Produccio´n o´ptima del l´ider
+
+A partir de la demanda residual (R(p) = q1, despejamos el precio en funci´on
+de q1. As´i Tenemos:
+
+                                                                a  1
+                           q1 = a - (b + 1)p  p = b + 1 - b + 1 q1
+final_pag.png
+
+Esta es la curva inversa de demanda residual que enfrenta el l´ider.
+
+A partir de la curva anterior, es posible obtener el Img (misma ordenada de
+origen y el doble de pendiente):
+
+                                        a                       2
+                           Img1 = b + 1 - b + 1 q1
+
+El l´ider iguala este ingreso marginal con su costo marginal c para obtener el
+nivel de producci´on que maximiza el beneficio del l´ider:
+
+a - 2 q1 = c  a - 2q1 = c(b + 1)  q1 = a - c(b + 1)
+b+1 b+1                                                               2
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico        Microeconom´ia II  45 / 58
+                           Stackelberg
+
+Equilibrio con demanda lineal
+
+A partir de la condici´on de maximizaci´on del l´ider obtenemos:
+
+                           q1 = a - c(b + 1)
+                                         2
+
+final_pag.png
+     Sustituyendo este valor en la demanda inversa residual:
+
+                                 a      1
+                           p = b + 1 - b + 1 q1,
+
+obtenemos:                 p = a + c(b + 1) .
+                                    2(b + 1)
+
+Como la oferta del seguidor es:
+
+entonces:                       q2 = S(p) = p,
+                           q2 = p = a + c(b + 1) .
+
+                                           2(b + 1)
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  46 / 58
+                           Stackelberg
+
+Lectura del modelo
+
+En liderazgo en precio, el l´ider fija el precio anticipando la oferta del seguidor.
+
+     El seguidor toma el precio como dado y produce donde:
+final_pag.png
+
+                                               p = Cmg2
+     El l´ider enfrenta la demanda residual:
+
+                                         R(p) = D(p) - S(p)
+     Por tanto, el l´ider actu´a como monopolista sobre esa demanda residual.
+
+         Idea central
+         El l´ider no controla toda la demanda del mercado: solo controla la
+         parte que no abastece el seguidor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  47 / 58
+                                                                                      Stackelberg
+
+Cu´ando tiene sentido el liderazgo en cantidad
+
+      Una forma de interpretar la fijaci´on de cantidad es pensar que la empresa
+      elige su capacidad.
+ final_pag.png
+      Al elegir capacidad, la empresa determina cu´anto podr´a ofrecer en el
+      mercado.
+
+      Si una empresa puede invertir primero en capacidad, entonces es natural
+      analizarla como l´ider en cantidad.
+
+           Idea central
+           El liderazgo en cantidad es adecuado cuando la decisi´on estrat´egica
+           clave es cu´anto puede producir la empresa.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  48 / 58
+                                                                                      Stackelberg
+
+Cu´ando tiene sentido el liderazgo en precio
+
+      En otros mercados, la capacidad puede no ser la decisi´on central.
+      Supongamos, por ejemplo, que una empresa distribuye primero un cat´alogo
+ final_pag.png
+      de precios.
+      En ese caso, es natural pensar que esa empresa fija primero el precio.
+      Sus rivales observan ese precio y toman sus propias decisiones de precio y
+      oferta considerando esa informaci´on.
+
+           Idea central
+           El liderazgo en precio es adecuado cuando la decisio´n estrat´egica clave
+           es anunciar o fijar primero el precio.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  49 / 58
+                                                                                      Stackelberg
+
+Ejemplo: modelo l´ider-seguidor de Stackelberg
+
+      Supongamos un duopolio donde la empresa 1 actu´a como l´ider y la empresa
+      2 como seguidora.
+ finaSlu_ppoangg.apmnogs que la demanda inversa es:
+
+                                            p = 120 - q1 - q2
+      y los costos, por simplicidad, son cero.
+      En este ejemplo, la funci´on de reacci´on de la empresa 2 est´a dada por:
+
+                                              q2 = 120 - q1
+                                                          2
+
+Recordemos que esta funci´on indica cu´anto producir´a la empresa 2 para cada
+nivel de producci´on elegido por la empresa 1.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  50 / 58
+                           Stackelberg
+
+La reacci´on del seguidor
+
+A partir de la funci´on de reacci´on:
+
+                           q2 = 120 - q1
+                                      2
+
+finaplo_dpeamgo.spcnaglcular c´omo cambia la producci´on del seguidor cuando cambia la
+     producci´on del l´ider derivando respecto de q1:
+
+                           q2 = - 1
+                           q1           2
+
+Es decir, si la empresa 1 aumenta su producci´on en una unidad, la empresa 2
+reduce su producci´on en media unidad.
+
+    Intuici´on
+
+    El l´ider sabe que producir m´as desplazar´a parcialmente la producci´on
+    del seguidor.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  51 / 58
+                               Stackelberg
+
+C.P.O. del l´ider
+
+     Dados los costos cero, el beneficio de la empresa 1 es:
+                1 = pq1  1 = (120 - q1 - q2)q1 = 120q1 - q12 - q1q2
+
+final_pag.png
+
+La condici´on de primer orden para el l´ider es:
+
+                           1 = 120 - 2q1 - q1 q2 - q2 = 0.
+                           q1               q1
+
+Sustituyendo qq21 = - 12 :
+
+                                       3
+                               120 - 2 q1 - q2 = 0.
+
+Cristian Mundaca C´aceres      Oligopolio y liderazgo estrat´egico  Microeconom´ia II  52 / 58
+                              Stackelberg
+
+Resolviendo el equilibrio de Stackelberg
+
+     Tenemos dos ecuaciones:          3
+final_pag.png                 120 - 2 q1 - q2 = 0
+
+                                 q2 = 120 - q1
+                                             2
+
+Sustituyendo la funci´on de reacci´on en la condici´on del l´ider:
+
+                              120 - 3 q1 - 120 - q1 = 0
+                              2            2
+
+Simplificando:
+
+                                 q1 = 60
+
+Luego:                                120 - 60                     Microeconom´ia II  53 / 58
+                               q2 = 2 = 30
+ Cristian Mundaca C´aceres
+                              Oligopolio y liderazgo estrat´egico
+                                                                                      Stackelberg
+
+Precio y beneficios de equilibrio
+
+El equilibrio de Stackelberg es:
+
+final_pag.png                  q1 = 60 ; q2 = 30
+     La producci´on total es:    Q = q1 + q2 = 90
+     El precio de mercado es:
+
+                           P = 120 - (q1 + q2) = 120 - 90 = 30
+
+Como los costos son cero:
+                                1 = pq1 = 30(60) = 1800
+                                2 = pq2 = 30(30) = 900
+
+Cristian Mundaca C´aceres      Oligopolio y liderazgo estrat´egico                                 Microeconom´ia II  54 / 58
+                                                                                      Stackelberg
+
+Interpretacio´n del resultado
+
+      La empresa 1 produce m´as que la empresa 2:
+                                           q1 = 60 > 30 = q2
+
+ final_pag.png
+      Esto ocurre porque la empresa 1 usa su ventaja estrat´egica de moverse
+      primero.
+      Al producir m´as, el l´ider induce al seguidor a reducir su producci´on.
+      El resultado favorece al l´ider:
+                                         1 = 1800 > 2 = 900
+
+Idea central
+
+En Stackelberg, moverse primero puede ser ventajoso porque permite com-
+prometerse con una producci´on alta y modificar la respuesta del rival.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II                  55 / 58
+                                                                                      Stackelberg
+
+Advertencia: eleccio´n del l´ider
+
+      El modelo de Stackelberg supone que una empresa actu´a como l´ider y la otra
+      como seguidora.
+ finaPle_ropaegs.topnpglantea una pregunta importante:
+
+                         ¿por qu´e una empresa puede actuar como l´ider?
+
+En algunos mercados, el liderazgo puede surgir por:
+      mayor taman~o
+      ventaja tecnolo´gica
+      capacidad instalada
+      posici´on histo´rica en el mercado
+
+Sin una raz´on clara para el liderazgo, el modelo debe interpretarse con
+cuidado.
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  56 / 58
+                                                                                           Lecturas
+
+Lecturas
+
+ final_pag.png
+      Varian, H. (2010). Cap´itulo 27: El oligopolio. En Microeconom´ia Intermedia
+      un enfoque actual (8ª ed., pp. 517 - 542). Antoni Bosch
+      Nicholson, W. (2008). Cap´itulo 14: Modelos tradicionales de competencia
+      imperfecta. En Teor´ia microecon´omica principios b´asicos y ampliaciones (9ª
+      ed., pp. 415-439). Cengage learning
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  57 / 58
+final_pag.png
+
+Cristian Mundaca C´aceres  Oligopolio y liderazgo estrat´egico  Microeconom´ia II  58 / 58
+

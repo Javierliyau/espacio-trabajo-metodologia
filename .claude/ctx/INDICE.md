@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 18:04. 530 archivos, ~132201.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 09:34. 532 archivos, ~132205.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -169,6 +169,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 18:04. 530 archivos, ~132
 | 3.1k | 278 | `trabajo/nota-r-david/primero.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Modelo logit con WOE. Variable objetivo: L4; (1 = quedó matriculado en una de sus 3 p L5; N_MATRICULADOS no se incluye: se conoce  L26; Base maestra: los que rinden (df2) L39; Postulaciones: solo se marca si postuló; L50; El filtro de vía y tipo se hace en la ma L55; FECHA_NACIMIENTO L82; +33 |
 | 3.1k | 179 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.R` | Salidas de estudio con la base PAES del  L1; Base armada igual que etapa-2-script-dav L2; Deja en salidas-paes-estudio.txt una sal L3; interpretar en las sesiones, y guarda la L4; efecto discreto de TP (0 -> 1) en el pro L129; scorecard: 600 puntos con odds 50:1, PDO L172 |
 | 3.1k | 202 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.tex` |  |
+| 3.0k | 85 | `trabajo/semana7-dias.md` |  |
 | 3.0k | 40 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 3.0k | 63 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08a_todos_los_bins.csv` |  |
 | 3.0k | 175 | `trabajo/macro/comentes-convergencia-africa.tex` |  |
@@ -354,6 +355,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-05 18:04. 530 archivos, ~132
 | 781 | 48 | `trabajo/micro/respaldo-motor-2026-11-01/banco/DESEMPENO_MOTOR.md` | Desempeño del motor de predicción L1; Macroeconomía II — predicciones prospect L7; Microeconomía II — predicciones prospect L15; Todos los ramos L23; Calibración de P(entra) (pronósticos pro L27; Walk-forward del campeón (historia sin s L34; Versiones L38 |
 | 779 | 34 | `trabajo/macro/2026-11-09-seleccion-final-matematicos-pep1.md` | Selección final de matemáticos · PEP 1 M L1; Cómo elige Droller (evidencia) L6; Selección L13; Cuántos salen tal cual (Monte Carlo con  L25; Contraste después de la PEP L33 |
 | 770 | 30 | `trabajo/2026-10-25-simulacro-macro-control-1.md` | Simulacro · Control 1 · Macroeconomía II L1; Pregunta 1 (30 puntos) L8; Pregunta 2 (10 puntos) · Gráficos L19; Pregunta 3 (10 puntos) · Verdadero, fals L24; Pregunta 4 (10 puntos) · Verdadero, fals L28 |
+| 758 | 12 | `trabajo/dom6-nuevo.md` |  |
 | 753 | 84 | `trabajo/revision-05/06-base-david-corregido.R` |  |
 | 752 | 35 | `trabajo/macro/2026-2 Control 2 - Droller/01-transcripcion.md` | Control 2 · Macroeconomía II · Droller · L1; Pregunta 1 (10 puntos) L5; Pregunta 2 (10 puntos) · Opción múltiple L15; Pregunta 3 (10 puntos) · Opción múltiple L21; Pregunta 4 (30 puntos) L27 |
 | 745 | 1 | `trabajo/espaciado/joint2_res_420.json` |  |

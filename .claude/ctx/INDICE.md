@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 13:48. 533 archivos, ~132206.4k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132211.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -129,6 +129,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 13:48. 533 archivos, ~132
 | ⚠ 5.0k | 461 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david-entrega.tex` |  |
 | ⚠ 5.0k | 411 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-final.tex` |  |
 | ⚠ 5.0k | 252 | `trabajo/guia-ejercicios-libro/txt/c13.txt` |  |
+| ⚠ 5.0k | 190 | `trabajo/2026-12-06-miniclase-pe-unidad-A.html` |  |
 | ⚠ 5.0k | 327 | `trabajo/build-micro-pep1/resumen/out.txt` |  |
 | ⚠ 4.9k | 122 | `trabajo/espaciado/new.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |
 | ⚠ 4.9k | 122 | `trabajo/espaciado/plan_conjunto_v2_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |

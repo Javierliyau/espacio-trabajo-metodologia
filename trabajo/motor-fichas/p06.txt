@@ -1,0 +1,22 @@
+% P6 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-1.md (P6)
+# frente
+>{rojo|P6 en que {onda|consistio} la transicion energetica de la RI y {onda|por que} fue relevante para el crecimiento}
+
+tesis : <<La transicion energetica consistio en pasar de la energia organica al carbon y al vapor ; fue relevante porque el carbon :
+>A) reemplazo la energia organica
+>B) abarato la energia y el vapor
+>C) hizo mas eficientes los procesos >>
+
+{rojo|·A · reemplazo lo organico} : antes habia leña, agua, viento y musculo con un tope biologico porque mas energia exigia mas tierra -> Entonces el carbon (<<coal, not charcoal>>) rompio ese limite ; la tecnologia organica ya estaba en su techo c.1800 (Pomeranz)
+{rojo|·B · energia barata} : el carbon britanico era baratisimo porque habia grandes yacimientos accesibles ; Newcastle tenia la mayor razon salario/energia del mundo -> Entonces convino usar maquinas que gastan carbon y ahorran trabajo, y se pudieron pagar salarios altos (Allen)
+{rojo|·C · procesos mas eficientes} : el vapor transforma calor en movimiento porque, con carbon abundante, sirve para cualquier proceso (minas -> fabricas -> transporte) -> Entonces se produce mas con menos : de 45 a 2 lb de carbon por caballo-hora ; el FFCC pasa de 157 km (1830) a 10.000 km (1850)
+
+# reverso
+>cierre : <<en conclusion, la transicion energetica fue relevante porque el carbon barato compenso el trabajo caro de GB y volvio continuo el crecimiento>>
+
+·economia organica : su energia viene de leña, agua, viento y musculo . porque depende de la tierra, tiene un tope biologico (cl 3)
+·Allen : salarios altos y energia barata en GB ; en China, al reves . porque los precios relativos deciden que maquina conviene
+·Pomeranz : carbon accesible + Americas -> GB escapa del limite ecologico que China no rompio (-> P9)
+
+{rojo|! no repitas P9} : aqui piden que cambio en la energia y que efecto tuvo, no por que GB ; el carbon es causa en P9 y mecanismo en P6

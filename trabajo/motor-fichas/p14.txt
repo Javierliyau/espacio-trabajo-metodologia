@@ -1,0 +1,21 @@
+% P14 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-2.md (P14)
+# frente
+>{rojo|P14 {onda|por que} la crisis de 1929 tuvo consecuencias tan {onda|graves} en las economias latinoamericanas}
+
+tesis : <<La crisis de 1929 fue tan grave en AL porque :
+>A) dependia de exportar pocos productos primarios a pocos mercados
+>B) dependia del credito y la inversion de EEUU, que se cortaron
+>C) su crecimiento hacia afuera propago el golpe a toda la economia >>
+
+{rojo|·A · pocos productos, pocos mercados} : en la PG AL se especializo en materias primas (91,2% del cafe mundial, 25% del cobre, 100% del nitrato) y las vendia a 4 mercados (70,8% en 1913 ; Chile 87,9%) ; porque dependia de eso, cuando se desmoronaron los precios primarios cayo todo junto -> Entonces en 1932 (1928 = 100) los precios estaban en 36 y el poder adquisitivo en 43 ; Chile 17
+{rojo|·B · corte del capital de EEUU} : desde 1928 EEUU dejo de prestar porque la Fed subio las tasas y salio menos capital (Argentina, Chile y <<Latin America generally>>) ; tras el crac retiro ademas fondos e importaciones -> Entonces AL perdio a la vez exportaciones y entradas de capital, y el credito externo era su principal fuente para financiar obras publicas
+{rojo|·C · crecimiento hacia afuera} : el ingreso exportador financiaba al Estado, el ahorro y las importaciones (eslabonamientos) ; porque todo dependia de ese ingreso, la caida se propago a toda la economia -> Entonces entre 1929 y 1938 el PIB de AL cayo 17,3% y sus importaciones 64,8% ; Chile : PIB -26,5% y poder de compra -84,5% (el peor caso) vs PIB -13,0% de los paises industrializados
+
+# reverso
+>cierre : <<en conclusion, AL sufrio mas porque su crecimiento dependia de afuera ; la salida fue crecer hacia adentro (-> P15, ISI)>>
+
+·poder adquisitivo de las exportaciones : cuanto puede importar un pais con lo que exporta (valor exportado / precio de lo que importa) . cayo porque bajaron a la vez el precio y el volumen exportado, y AL perdio capacidad de importar . AL 43 en 1932 (1928 = 100), Chile 17, Argentina 60, Brasil 56 (CEPAL)
+·<<republica bananera>> : gobiernos centroamericanos debiles y complices de empresas de EEUU como la United Fruit Co. ; muestra la dependencia de EEUU
+
+{rojo|! conceptos en P11} : los * economias perifericas y primario-exportadoras estan en el reverso de P11 (tarjeta de tu compañero) ; P11 explica el modelo (1870-1913) y P14 por que se derrumbo en 1929

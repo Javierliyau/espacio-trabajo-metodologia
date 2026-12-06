@@ -1,0 +1,24 @@
+% P1 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-1.md (P1)
+# frente
+>{rojo|P1 cuales {onda|son} los principales indicadores de niveles de vida ? {onda|explique} tres}
+
+tesis : <<Los principales indicadores de niveles de vida son PIBpc, salario real, estatura, esperanza de vida y alfabetizacion (IDH) ; los tres mas usados son :
+>A) el salario real
+>B) la estatura
+>C) la esperanza de vida >>
+
+{rojo|·A · salario real} : mide el poder de compra porque se usa el de los obreros no calificados de la construccion (la mayoria, registrados en obras publicas e iglesias) -> Entonces se ve la evolucion del trabajador comun : Feinstein +19-55% entre 1780 y 1850 ; <<pausa de Engels>> (salario estancado)
+{rojo|·B · estatura} : mide la nutricion porque la talla adulta depende de lo que se comio en la infancia -> Entonces la estatura de los soldados ingleses bajo mientras el salario subia ; segun Komlos, la poblacion crecio y la proteina se reemplazo por carbohidratos
+{rojo|·C · esperanza de vida} : es <<el mejor indicador>> porque resume salud, alimentacion y entorno -> Entonces subio, pero menos en GB que fuera de GB (ciudades insalubres)
+
+# reverso
+>cierre : <<en conclusion, los indicadores a veces se contradicen (salario sube, estatura baja) -> se combinan : optimistas (Clark, Lindert y Williamson) vs pesimistas (Feinstein, Allen) ; mejora marginal antes de 1850 y general despues>>
+
+{rojo|reserva de indicadores} (por si piden otro) :
+·PIBpc : <<limitado pero util>> porque es un promedio y oculta la desigualdad ; entre 1820 y 1870 el crecimiento se acelera y la brecha aumenta (cl 9)
+·alfabetizacion (saber firmar) : en el RU pasa de 50% a 76% (1820-1870), pero GB no era la mejor
+·IDH : combina ingreso, salud y educacion
+·horas de trabajo : 65-70 h semanales c.1750-1799 porque si suben las horas, el salario anual sobrestima el bienestar
+
+{rojo|! no poner play} : nombra los seis en la tesis y explica solo tres, cada uno con su <<porque>> ; el debate optimistas vs pesimistas sirve tambien para P10

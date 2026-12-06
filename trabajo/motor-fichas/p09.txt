@@ -1,0 +1,22 @@
+% P9 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-02-mazo-pep-1-bloque-1.md (R1 = P9: portada + A-01 a A-04)
+# frente
+>{rojo|P9 que {onda|factores} explican que la RI ocurriera en {onda|GB}}
+
+tesis : <<Los factores que explican que la RI ocurriera en GB fueron tres :
+>A) los precios relativos : salarios altos y energia barata (Allen)
+>B) la Ilustracion industrial (Mokyr)
+>C) el carbon y las colonias (Pomeranz) >>
+
+{rojo|·A · Allen} : en GB convenia inventar maquinas que ahorran trabajo y usan carbon porque el trabajo era caro frente al capital y la energia (carbon barato) desde mediados del s.XVII, y una maquina solo se inventa si es rentable adoptarla -> Entonces la RI fue britanica por la demanda de tecnica, no por genio ; las microinvenciones abarataron las maquinas -> difusion a Francia (alfileres : Warmley vs L'Aigle)
+{rojo|·B · Mokyr (+ Crafts)} : la RI necesito una oferta de conocimiento util porque sin ideas no hay que adoptar, y la Ilustracion conecto a cientificos, ingenieros y artesanos -> Entonces Allen = demanda y Mokyr = oferta : para Crafts son compatibles (Allen : la Ilustracion fue europea, no explica <<por que Inglaterra>>)
+{rojo|·C · Pomeranz} : GB escapo de un limite ecologico que China (delta del Yangtse) no rompio porque tenia carbon cerca (<<accidente geografico>>) y colonias que daban algodon, alimentos y mercados sin usar tierra inglesa -> Entonces hubo suerte geografica e imperial, no solo cultura : origen de la Gran Divergencia
+
+# reverso
+>cierre : <<en conclusion, la mas aceptada es la de Allen, pero es de demanda : necesita la oferta de ideas de Mokyr>>
+
+·Humphries (matiz a Allen) : el trabajo no era tan caro porque el algodon uso mucho trabajo barato de mujeres y niños, y Allen mide solo el salario de hombres adultos -> Entonces la tesis de Allen es la mas aceptada, pero explica menos de lo que dice
+·otras : Landes = organizacion y superioridad tecnologica y cultural ; Clark = mas hijos de los ricos, valores capitalistas
+·orden : Allen -> Mokyr + Crafts -> Pomeranz -> Humphries (matiz) -> cierre
+
+{rojo|! salarios relativos} : no es <<salarios altos>> a secas : son altos relativos al capital y la energia

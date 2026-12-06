@@ -1,0 +1,23 @@
+% P7 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-1.md (P7)
+# frente
+>{rojo|P7 cuales {onda|fueron} los {onda|procesos distintivos} de la PG_{=> primera globalizacion} (c.1870-1913)}
+
+tesis : <<Los procesos distintivos de la PG fueron cuatro :
+>A) la revolucion de transportes y comunicaciones, que integro los mercados de bienes
+>B) los flujos de capital
+>C) el patron oro
+>D) la migracion masiva >>
+
+{rojo|·A · transporte -> bienes} : los precios convergieron porque el vapor y el telegrafo (RU 1837, EEUU 1844) bajaron el costo del transporte un 60% (1850-1913) -> Entonces el comercio per capita se multiplico x25 (1800-1913) y la brecha del trigo EEUU-GB bajo 40% (1870-1914) ; 3/4 de la convergencia fue por el transporte y 1/4 por la liberalizacion
+{rojo|·B · capital} : Europa exporto capital porque habia instituciones financieras especializadas y el transporte y las comunicaciones redujeron el riesgo -> Entonces se financiaron FFCC en EEUU, India, Canada, Australia y AL
+{rojo|·C · patron oro} : se fijaron los tipos de cambio porque los paises imitaron al lider para comerciar con el (GB 1717, Alemania 1871, EEUU 1879) -> Entonces hubo credibilidad y flujos de capital poco especulativos
+{rojo|·D · migracion} : 50-60 millones de europeos emigraron por decision libre porque se combinaron factores de expulsion (push) y de atraccion (pull) con un transporte mas barato -> Entonces el flujo se alimento solo, con remesas y pasajes prepagados por familiares
+
+# reverso
+>cierre : <<en conclusion, la PG integro los mercados de bienes, capital y trabajo bajo el patron oro y el liderazgo britanico>>
+
+*Primera Globalizacion : integracion de los mercados a escala mundial (c.1870-1913) . porque el transporte y las comunicaciones movieron gente, capital y bienes -> convergencia de precios entre mercados distantes . trigo EEUU-GB : -40% (1870-1914)
+*Free trade / liberalismo : libre circulacion de bienes, capital y trabajo, con poca intervencion del Estado . porque GB, la potencia dominante, impuso los terminos del comercio -> hubo menos proteccionismo que en otras epocas . pero la liberalizacion explica solo 1/4 de la convergencia, y despues de 1870 hubo una reaccion proteccionista
+
+{rojo|! causa principal} : la convergencia no se debio al free trade sino al transporte (3/4). La periferia esta en P11 ; el fin del patron oro, en P12 (Benjamin)

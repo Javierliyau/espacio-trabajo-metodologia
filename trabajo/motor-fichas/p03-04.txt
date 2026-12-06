@@ -1,0 +1,30 @@
+% P3·P4 · tarjeta generada con el formato de la P11 (frente = P3, reverso = P4)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-2.md (P3·P4)
+# frente
+>{rojo|P3 {onda|por que} el palo de hockey es una {onda|representacion sintetica} de la HE mundial}
+
+tesis : <<El palo de hockey sintetiza la HE mundial porque resume en una curva :
+>A) siglos de estancamiento
+>B) el quiebre del crecimiento moderno con la RI
+>C) la brecha entre paises que abrio ese quiebre >>
+
+{rojo|·A · mango = estancamiento} : el PIBpc casi no se mueve porque hasta c.1800 los nacimientos se igualaban a las muertes (trampa malthusiana, P2) -> Entonces en 1800, incluso en Inglaterra, el nivel de vida no superaba al de nuestros ancestros de la sabana (Clark) ; PIBpc mundial US$ 467 en el año 1 y 615 en 1700
+{rojo|·B · paleta = RI} : desde 1760-1780 la curva sube porque la productividad crece mas rapido que la poblacion -> Entonces nace el crecimiento sostenido : <<el crecimiento moderno es eso, desde la RI>> (cl 2) ; los salarios reales suben casi sin parar desde 1820
+{rojo|·C · brecha} : las curvas de los paises se separan porque la RI no llego a todos a la vez -> Entonces ya en 1700 GB tenia US$ 1.250, frente a 600 de China y 550 de India : es la Gran Divergencia (-> P5)
+
+>cierre : <<en conclusion, la curva resume dos milenios en tres ideas : estancamiento, quiebre y brecha>>
+
+# reverso
+>{rojo|P4 cual es el {onda|proposito principal} de la HE en tanto disciplina cientifica}
+
+tesis : <<El proposito principal de la HE es :
+>A) explicar la economia actual como producto de la historia
+>B) servir de laboratorio a la teoria economica
+>C) pensar criticamente el presente para recomendar politicas >>
+
+{rojo|·A · explicar el presente} : la economia de hoy es resultado de procesos largos y las crisis se repiten -> Entonces sin historia no se entiende el presente
+{rojo|·B · laboratorio} : no se puede experimentar con un pais porque las economias reales no se pueden repetir -> Entonces el pasado sirve para poner a prueba la teoria (ej. tasa de interes e inversion)
+{rojo|·C · critica y politicas} : el pasado muestra que caminos funcionaron porque permite comparar casos -> Entonces la HE sirve para orientar decisiones : los estados alemanes se industrializaron tarde con ayuda del Estado ; Chile sigue primario-exportador y el litio exige un Estado fuerte (Palma)
+>cierre : <<en conclusion, la HE es una disciplina hibrida, entre la economia y la historia, con personalidad propia>>
+
+{rojo|! sumar en P3} : los datos antiguos son reconstruidos (<<ciencia ficcion>>, interpolacion ; Clark : un dato interpolado es mejor que nada) y la <<historia mundial>> suele ser Europa occidental + EEUU (eurocentrismo). Si sobra espacio : crecimiento y desigualdad (Galeano) ; cambio institucional y tecnico (Escandinavia invirtio en educacion)

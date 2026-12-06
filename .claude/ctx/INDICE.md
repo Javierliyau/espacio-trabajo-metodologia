@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132498.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132507.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -339,6 +339,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 1.0k | 66 | `trabajo/macro/2026-12-02-recuperacion-y-M4.tex` |  |
 | 1.0k | 35 | `trabajo/2026-10-25-simulacro-macro-control-1-PAUTA-no-abrir.md` | PAUTA · Simulacro Control 1 Macro II (do L1; P1 (30) L5; P2 (10) L18; P3 (10) · **Falso** L23; P4 (10) · **Verdadero** (convergencia co L27; Después de corregir L31 |
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
+| 998 | 23 | `trabajo/motor-fichas/p02.txt` | frente L3; reverso L16 |
 | 995 | 42 | `trabajo/hist-pred/parche.py` |  |
 | 994 | 39 | `trabajo/macro/editar_pep1.py` |  |
 | 979 | 45 | `trabajo/hist/editar_plan_mazo.py` |  |
@@ -373,7 +374,9 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 839 | 57 | `trabajo/micro/2026-10-21-control-probable-mundaca.tex` |  |
 | 835 | 61 | `trabajo/arreglar-semanas-29-11.py` | -*- coding: utf-8 -*- L1; Semana del 16: se cierra completa (ya pa L29; Semana del 23: se cierra hasta el sabado L32; Cabecera honesta L35; Domingo 29 nuevo L45 |
 | 831 | 72 | `trabajo/practica-pep1/4A-did-slep.tex` |  |
+| 823 | 21 | `trabajo/motor-fichas/p15.txt` | frente L3; reverso L15 |
 | 819 | 84 | `trabajo/revision-05/07-base-consenso.R` |  |
+| 815 | 30 | `trabajo/motor-fichas/p03-04.txt` | frente L3; reverso L17 |
 | 808 | 54 | `trabajo/patch2-29-11.py` | -*- coding: utf-8 -*- L1; 1. Aritmetica honesta de los huecos L17; 2. Regla de reordenamiento L27; 3. Lunes 7 y martes 8 (feriados): segund L36; 4. Sabado 12: el colchon pasa a ser segu L49 |
 | 805 | 49 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.md` | Guion de Javier: láminas 3, 9 y 10 L1; Lámina 3 · Fuentes de datos (40 s) L7; Lámina 9 · Descriptivas (25 s) L20; Lámina 10 · Conclusiones (40 s) L30; Si te preguntan L40 |
 | 802 | 90 | `trabajo/revision-05/05-base-final.R` | rutas relativas a la carpeta del proyect L5 |
@@ -395,8 +398,10 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 734 | 35 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.md` | Control 1 · Microeconomía II · 2026-2 ·  L9; PIII.a · 20 pts · equilibrio de monopoli L15; PIII.b · 20 pts · pérdida irrecuperable  L27 |
 | 726 | 40 | `trabajo/etapa2-final/correr.R` | camino del codigo (automatico) ya corrid L17; camino del grupo: NEM, RANKING, luego IN L19; consistencia L34 |
 | 725 | 145 | `trabajo/micro/2026-11-01-manual-control-1.json` |  |
+| 718 | 21 | `trabajo/motor-fichas/p14.txt` | frente L3; reverso L15 |
 | 715 | 37 | `trabajo/hist/Guia_de_Estudio_Prueba_1_2026_787217.txt` |  |
 | 706 | 39 | `trabajo/econometria/2026-11-29-E2prima.tex` |  |
+| 703 | 23 | `trabajo/motor-fichas/p07.txt` | frente L3; reverso L17 |
 | 702 | 59 | `trabajo/nota-r-david/salida2.txt` | A tibble: 2 × 3 L19; A tibble: 2 × 3 L24 |
 | 698 | 78 | `trabajo/econometria-ii-demre/scripts/05-base-david.R` |  |
 | 694 | 49 | `trabajo/econometria/2026-12-05-E7-P2de-recortado.tex` |  |
@@ -405,9 +410,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 691 | 35 | `trabajo/motor-fichas/transcripcion.json` |  |
 | 682 | 64 | `trabajo/hist/chequear_bloque.py` |  |
 | 679 | 103 | `trabajo/macro/candidatos-pep-1-cimientos.json` |  |
+| 679 | 22 | `trabajo/motor-fichas/p13.txt` | frente L3; reverso L15 |
 | 678 | 1 | `trabajo/espaciado/joint2_res_360.json` |  |
 | 677 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/20260102_Percentiles_Pruebas_REG2026.csv` |  |
 | 676 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/Percentiles_ADM2026-INV.csv` |  |
+| 675 | 21 | `trabajo/motor-fichas/p12.txt` | frente L3; reverso L15 |
 | 669 | 61 | `trabajo/micro/2026-10-21-ejemplo-2do-grado-paquetes.tex` |  |
 | 662 | 113 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Correcciones/20261029-100429-control-2--20261104-171359.json` |  |
 | 661 | 56 | `trabajo/micro/2026-11-01-recalculo-control-1.py` | Recalcula la resolucion del Control 1 de L1 |
@@ -415,17 +422,22 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 656 | 50 | `trabajo/micro/2026-10-21-gimnasio-1er-grado-dos-partes.tex` |  |
 | 651 | 36 | `trabajo/2026-10-14-plan-dia.md` | Borrador · plan del mié 14-10 (v2, 13:08 L1; Hecho hoy L7; Lo que queda L11; Próximos días L28; Pendiente de confirmar L33 |
 | 647 | 50 | `trabajo/motor-fichas/filtrar.py` |  |
+| 645 | 20 | `trabajo/motor-fichas/p08.txt` | frente L3; reverso L15 |
 | 645 | 68 | `trabajo/p3a-woe-practica/3B-scorecard.tex` |  |
 | 641 | 18 | `trabajo/macro/errores-pep1.md` | Lista de errores · PEP 1 Macro II L1 |
+| 641 | 22 | `trabajo/motor-fichas/p09.txt` | frente L3; reverso L15 |
 | 638 | 1 | `trabajo/espaciado/joint2_res.json` |  |
 | 633 | 31 | `trabajo/opt_reservas.py` | Brechas NO cubiertas por la versión fina L2; Óptimo: mínimo n con todas las obligator L27 |
 | 627 | 27 | `trabajo/revR/runner2.R` |  |
 | 621 | 33 | `trabajo/libro/pauta_p1.py` | Pauta completa de la P1 (formato libro)  L1 |
 | 620 | 68 | `trabajo/2026-11-22-e3-p3-a-b.tex` |  |
+| 613 | 20 | `trabajo/motor-fichas/p05.txt` | frente L3; reverso L15 |
 | 612 | 37 | `trabajo/motor-fichas/curar_final.py` | minúsculas (hojas g1/g2 desde banco_ok): L7; mayúsculas, dígitos y puntuación (hojas  L13; segunda pasada, sobre la hoja ya limpia  L30 |
+| 604 | 24 | `trabajo/motor-fichas/p01.txt` | frente L3; reverso L15 |
 | 603 | 60 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-2-woe-iv.tex` |  |
 | 599 | 33 | `trabajo/espaciado/joint3.py` | Micro hacia 5,2-5,4: franjas extra y top L1 |
 | 589 | 46 | `trabajo/micro/2026-11-01-verificar.py` | Compara campeon.json con el respaldo y r L1 |
+| 585 | 22 | `trabajo/motor-fichas/p06.txt` | frente L3; reverso L15 |
 | 581 | 29 | `trabajo/num_reservas.py` |  |
 | 578 | 39 | `trabajo/tiempo_estudio.py` | tiempo activo: tramos entre mensajes del L24 |
 | 571 | 41 | `trabajo/espaciado/j2_420.txt` |  |
@@ -434,6 +446,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132
 | 563 | 74 | `trabajo/macro/datos-chile/y.csv` |  |
 | 559 | 36 | `trabajo/guia-filtrada/calc.py` |  |
 | 559 | 76 | `trabajo/hist/7_PGM_y_su_impacto_778920.txt` |  |
+| 559 | 21 | `trabajo/motor-fichas/p10.txt` | frente L3; reverso L16 |
 | 557 | 33 | `trabajo/lectura-pep1/verif3.py` | calculator path with rounded means L8; German credit cuenta L13; Siddiqi L18; scorecard lamina 7 L26; DiD CK L28; SLEP invented L30 |
 | 555 | 74 | `trabajo/macro/datos-chile/k.csv` |  |
 | 553 | 57 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-3-did-slep.tex` |  |

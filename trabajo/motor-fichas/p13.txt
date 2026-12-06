@@ -1,0 +1,22 @@
+% P13 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-2.md (P13)
+# frente
+>{rojo|P13 cuales fueron las {onda|consecuencias economicas inmediatas} de la crisis de 1929 en EEUU}
+
+tesis : <<Las principales consecuencias inmediatas de la crisis de 1929 en EEUU fueron tres :
+>A) el derrumbe financiero de la bolsa y los bancos
+>B) el desplome de la produccion, la inversion y los precios
+>C) el desempleo masivo >>
+
+{rojo|·A · derrumbe financiero} : la bolsa y luego los bancos colapsaron porque estallo la especulacion con credito : la Fed subia las tasas desde enero de 1928 (prestamos de 12 a 20%), vino el jueves negro (24-10, 13 M de acciones ; martes 29, 33 M) y los clientes retiraron depositos que los bancos no tenian liquidos -> Entonces quebraron 9.100 bancos (37,5% del total) entre 1930 y 1933
+{rojo|·B · produccion, inversion y precios} : se desplomaron porque la banca corto el credito a familias y empresas, y cayeron el consumo y la inversion -> Entonces el PGB real cayo 29% (1929-1933) y la inversion bruta bajo de 15% a <1% del PGB ; precios industriales -30% y agricolas -50% ; quebraron mas de 109.371 empresas
+{rojo|·C · desempleo masivo} : crecio porque las empresas respondieron con despidos y quiebras -> Entonces la cesantia paso de 1,5 M (3,2%) en 1929 a 12,6 M (25,2%) en 1933 ; en 1931 los afroamericanos urbanos tenian 50% mas desempleo que los blancos
+
+# reverso
+>cierre : <<en conclusion, el crac fue el sintoma, no la causa : la crisis bancaria llevo el golpe a la economia real, y la caida de precios <spread bankruptcy, first of firms, then of banks> (Kindleberger)>>
+
+·crac o jueves negro : el 24-10-1929 se vendieron 13 M de acciones casi sin compradores y la cinta de precios se atraso 1,5 h ; el indice bursatil bajo de 316 a 147 entre septiembre y diciembre de 1929 (1926 = 100)
+·crisis bancaria : ante el retiro masivo de depositos, los bancos no tuvieron liquidez porque tenian sus pasivos colocados a mediano y corto plazo -> suspension de pagos o quiebra ; en 1932 sus acciones valian el 15% de 1928
+·caida en cadena : la falta de credito golpeo la venta de autos, cuya produccion cayo 83% en 9 meses de 1929
+
+{rojo|! solo inmediatas y solo EEUU} (1929-33) : no escribas causas, ni AL (P14), ni el New Deal (P15) : eso seria <<poner play>>

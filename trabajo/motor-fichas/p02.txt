@@ -1,0 +1,23 @@
+% P2 · tarjeta generada con el formato de la P11 (frente y reverso)
+% Fuente: material/historia-economica-mundial/2026-12-04-mazo-definitivo-bloque-2.md (P2)
+# frente
+>{rojo|P2 como {onda|pudieron superar} las economias preindustriales la <<trampa malthusiana>>}
+
+trampa : sube el ingreso -> sube la poblacion -> con la tierra fija, rendimientos decrecientes -> el ingreso vuelve a la subsistencia (Malthus 1798 ; Clark)
+tesis : <<Las economias preindustriales superaron la trampa malthusiana gracias a :
+>A) la Revolucion Agricola
+>B) la protoindustria (putting-out) y el comercio
+>C) la RI, que hizo crecer la produccion mas rapido que la poblacion >>
+
+{rojo|·A · Revolucion Agricola} : el campo produjo mas con menos gente porque la rotacion de cuatro hojas elimino el barbecho (trebol y alfalfa fijan nitrogeno) y dio forraje y abono -> Entonces se aflojo el limite de la tierra fija y sobro mano de obra : un agricultor alimentaba a 1,35 personas en 1500 y a 2,86 en 1800 (Allen)
+{rojo|·B · putting-out y comercio} : esa mano de obra rural hilo y tejio en su casa porque el comerciante le entregaba la materia prima, le pagaba a destajo y asi evitaba los gremios -> Entonces hubo ingresos fuera de la tierra, mas comercio y mas ciudades : Londres crecio diez veces entre 1500 y 1700
+{rojo|·C · RI} : el ingreso dejo de volver a la subsistencia porque las maquinas y el carbon subieron la productividad mas rapido que la poblacion -> Entonces los salarios reales suben <<almost continual>> desde 1820 ; la RI nacio en GB por sus salarios altos y su energia barata (Allen)
+
+# reverso
+>cierre : <<en conclusion, la trampa se supero cuando la productividad (campo -> manufactura -> maquina) crecio mas rapido que la poblacion. Antes la tecnica <produced people, not wealth> (Clark)>>
+
+*Trampa malthusiana : toda alza del ingreso pc termina en mas poblacion y el ingreso vuelve a la subsistencia (nacimientos = muertes) . porque mas ingreso -> menos mortalidad y mas natalidad -> mas poblacion ; con la tierra fija, los rendimientos decrecientes bajan el producto por persona . Malthus (1798) : poblacion en razon geometrica, alimentos en aritmetica ; en Inglaterra la tecnica estuvo estancada 450 años (1200-1650)
+*Economias preindustriales : anteriores a la RI, agrarias, con energia humana, animal, del agua y la leña, e ingreso cercano a la subsistencia . porque la tierra era el factor escaso y la tecnica avanzaba lento -> la trampa las frenaba . PIBpc mundial US$ 467 (año 1) y 615 (1700) ; matiz europeo : matrimonio tardio (Hajnal) bajaba la natalidad
+*Revolucion Agricola : cambio tecnico agricola (sobre todo ingles) previo a la RI : de rotacion trienal a cuatro hojas, sin barbecho, con mas ganado, segadoras y trilladoras . porque trebol y alfalfa fijan nitrogeno -> la tierra descansa mientras da forraje -> mas rendimiento y abono . 1,35 -> 2,86 personas por agricultor (1500-1800)
+*Putting-out system : trabajo a domicilio : el comerciante entrega la materia prima a familias rurales que hilan y tejen en casa a destajo, y el vende . porque abarataba costos : mano de obra campesina sin gremios y energia hidraulica ; control solo <<formal>> (en la fabrica sera directo -> P8) . protoindustria s.XVII-XVIII
+{rojo|! dos trampas} : 1) no digas que <<no habia tecnica>> : la habia, pero se convertia en poblacion. 2) peste = freno positivo (sube mortalidad) ; matrimonio tardio = freno preventivo (baja natalidad). Profe : <<no es el aumento de la poblacion, sino el capitalismo>>

@@ -1,0 +1,3951 @@
+{
+"a": [
+{
+"ch": "a",
+"f": "frente_03_1212",
+"base": 24,
+"w": 20,
+"h": 26,
+"rojo": false,
+"palabra": "una",
+"sim": 0.9999999511022138,
+"score": 0.8345964479885898
+},
+{
+"ch": "a",
+"f": "frente_03_1653",
+"base": 18,
+"w": 24,
+"h": 20,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9999999374914543,
+"score": 0.7729139819012936
+},
+{
+"ch": "a",
+"f": "frente_09_0200",
+"base": 25,
+"w": 28,
+"h": 26,
+"rojo": false,
+"palabra": "tenia",
+"sim": 0.9999999336306433,
+"score": 0.7906259048927898
+},
+{
+"ch": "a",
+"f": "frente_03_0744",
+"base": 27,
+"w": 24,
+"h": 26,
+"rojo": false,
+"palabra": "la",
+"sim": 0.9999993772007798,
+"score": 0.7955349843970284
+},
+{
+"ch": "a",
+"f": "frente_04_0936",
+"base": 25,
+"w": 28,
+"h": 26,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9994534874179403,
+"score": 0.8147152213669441
+},
+{
+"ch": "a",
+"f": "frente_06_1533",
+"base": 26,
+"w": 22,
+"h": 29,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9992201617001085,
+"score": 0.818113248181865
+},
+{
+"ch": "a",
+"f": "frente_04_1118",
+"base": 27,
+"w": 24,
+"h": 29,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.9896811650417217,
+"score": 0.824875077637935
+},
+{
+"ch": "a",
+"f": "reverso_10_1438",
+"base": 24,
+"w": 24,
+"h": 23,
+"rojo": false,
+"palabra": "europa",
+"sim": 0.9631752079815115,
+"score": 0.8142285431048715
+},
+{
+"ch": "a",
+"f": "frente_04_0669",
+"base": 25,
+"w": 24,
+"h": 28,
+"rojo": false,
+"palabra": "proveedora",
+"sim": 0.9610359647017366,
+"score": 0.8380550229139013
+},
+{
+"ch": "a",
+"f": "frente_12_0546",
+"base": 24,
+"w": 28,
+"h": 26,
+"rojo": false,
+"palabra": "publicas",
+"sim": 0.9603740959401321,
+"score": 0.7798067423339695
+},
+{
+"ch": "a",
+"f": "reverso_13_0118",
+"base": 25,
+"w": 28,
+"h": 27,
+"rojo": false,
+"palabra": "Casa",
+"sim": 0.952819691732397,
+"score": 0.7782441312622692
+},
+{
+"ch": "a",
+"f": "frente_08_0954",
+"base": 26,
+"w": 24,
+"h": 27,
+"rojo": false,
+"palabra": "especializo",
+"sim": 0.9524327260597708,
+"score": 0.8059230570255773
+},
+{
+"ch": "a",
+"f": "frente_12_0174",
+"base": 24,
+"w": 24,
+"h": 26,
+"rojo": false,
+"palabra": "minas",
+"sim": 0.9523734704002627,
+"score": 0.8226038896945336
+}
+],
+"b": [
+{
+"ch": "b",
+"f": "frente_18_1264",
+"base": 37,
+"w": 22,
+"h": 38,
+"rojo": false,
+"palabra": "britanico,",
+"sim": 0.9999690604043667,
+"score": 0.8044017131186884
+},
+{
+"ch": "b",
+"f": "frente_06_1555",
+"base": 37,
+"w": 22,
+"h": 39,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9995691430084237,
+"score": 0.8065475894024434
+},
+{
+"ch": "b",
+"f": "frente_17_0886",
+"base": 42,
+"w": 30,
+"h": 43,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9883073446966752,
+"score": 0.7318539230631008
+},
+{
+"ch": "b",
+"f": "frente_12_0480",
+"base": 43,
+"w": 18,
+"h": 45,
+"rojo": false,
+"palabra": "publicas",
+"sim": 0.9563886615809196,
+"score": 0.8036426384876182
+},
+{
+"ch": "b",
+"f": "frente_12_1458",
+"base": 36,
+"w": 24,
+"h": 35,
+"rojo": false,
+"palabra": "gobiernos",
+"sim": 0.9106900655585759,
+"score": 0.7926174988527257
+}
+],
+"c": [
+{
+"ch": "c",
+"f": "frente_06_0671",
+"base": 23,
+"w": 26,
+"h": 24,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9999999356619901,
+"score": 0.7868332272007904
+},
+{
+"ch": "c",
+"f": "frente_03_1637",
+"base": 25,
+"w": 16,
+"h": 26,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9999999010956623,
+"score": 0.7667070804126415
+},
+{
+"ch": "c",
+"f": "frente_16_0431",
+"base": 31,
+"w": 22,
+"h": 32,
+"rojo": false,
+"palabra": "financiaba",
+"sim": 0.9999998434761287,
+"score": 0.7707930396657935
+},
+{
+"ch": "c",
+"f": "frente_05_1512",
+"base": 26,
+"w": 24,
+"h": 26,
+"rojo": false,
+"palabra": "consecuencia",
+"sim": 0.9913789057429641,
+"score": 0.7448648051617476
+},
+{
+"ch": "c",
+"f": "frente_08_1409",
+"base": 27,
+"w": 24,
+"h": 29,
+"rojo": false,
+"palabra": "productos",
+"sim": 0.9890576000009352,
+"score": 0.7829168776202362
+},
+{
+"ch": "c",
+"f": "frente_06_0609",
+"base": 22,
+"w": 22,
+"h": 25,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9878849891789239,
+"score": 0.7440754440674107
+},
+{
+"ch": "c",
+"f": "frente_13_0346",
+"base": 27,
+"w": 24,
+"h": 28,
+"rojo": false,
+"palabra": "enclaves",
+"sim": 0.9877303716563628,
+"score": 0.7309165696973603
+},
+{
+"ch": "c",
+"f": "reverso_14_0407",
+"base": 23,
+"w": 24,
+"h": 25,
+"rojo": false,
+"palabra": "sucursal",
+"sim": 0.9871188334471653,
+"score": 0.7470250460126773
+},
+{
+"ch": "c",
+"f": "frente_17_0488",
+"base": 26,
+"w": 26,
+"h": 27,
+"rojo": false,
+"palabra": "concentrada",
+"sim": 0.9824693966473622,
+"score": 0.772535610563771
+},
+{
+"ch": "c",
+"f": "frente_03_1310",
+"base": 28,
+"w": 18,
+"h": 28,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.9715647065195538,
+"score": 0.7957209669204562
+},
+{
+"ch": "c",
+"f": "frente_14_0157",
+"base": 28,
+"w": 18,
+"h": 28,
+"rojo": false,
+"palabra": "encabezados",
+"sim": 0.966843158447242,
+"score": 0.7864354258760342
+},
+{
+"ch": "c",
+"f": "reverso_03_1614",
+"base": 27,
+"w": 18,
+"h": 28,
+"rojo": false,
+"palabra": "como",
+"sim": 0.9580846821098425,
+"score": 0.7193767733944044
+},
+{
+"ch": "c",
+"f": "frente_12_0516",
+"base": 22,
+"w": 30,
+"h": 23,
+"rojo": false,
+"palabra": "publicas",
+"sim": 0.9569195653781808,
+"score": 0.703896802579144
+},
+{
+"ch": "c",
+"f": "frente_11_0821",
+"base": 22,
+"w": 16,
+"h": 23,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.951374942629575,
+"score": 0.8135435995762782
+},
+{
+"ch": "c",
+"f": "frente_11_0239",
+"base": 32,
+"w": 20,
+"h": 33,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9490296950460488,
+"score": 0.7376256173635571
+},
+{
+"ch": "c",
+"f": "reverso_09_0871",
+"base": 26,
+"w": 16,
+"h": 27,
+"rojo": false,
+"palabra": "cafe",
+"sim": 0.9431860730171275,
+"score": 0.822037189410952
+},
+{
+"ch": "c",
+"f": "frente_17_0186",
+"base": 24,
+"w": 16,
+"h": 27,
+"rojo": false,
+"palabra": "¤Entonces",
+"sim": 0.9401429711529807,
+"score": 0.7851009929494844
+},
+{
+"ch": "c",
+"f": "reverso_10_1623",
+"base": 23,
+"w": 28,
+"h": 26,
+"rojo": false,
+"palabra": "c.1871",
+"sim": 0.9358300714928657,
+"score": 0.7059096697675044
+},
+{
+"ch": "c",
+"f": "frente_12_0938",
+"base": 29,
+"w": 18,
+"h": 30,
+"rojo": false,
+"palabra": "con",
+"sim": 0.9352974402174818,
+"score": 0.7177004775266979
+},
+{
+"ch": "c",
+"f": "reverso_06_0628",
+"base": 24,
+"w": 22,
+"h": 26,
+"rojo": false,
+"palabra": "mercados",
+"sim": 0.9289950891481271,
+"score": 0.7380900237042405
+},
+{
+"ch": "c",
+"f": "frente_18_1388",
+"base": 26,
+"w": 18,
+"h": 22,
+"rojo": false,
+"palabra": "britanico,",
+"sim": 0.922463827239646,
+"score": 0.729187210467727
+},
+{
+"ch": "c",
+"f": "frente_17_0422",
+"base": 25,
+"w": 18,
+"h": 26,
+"rojo": false,
+"palabra": "concentrada",
+"sim": 0.9221749203282457,
+"score": 0.7874078399363162
+},
+{
+"ch": "c",
+"f": "reverso_08_0251",
+"base": 28,
+"w": 16,
+"h": 29,
+"rojo": false,
+"palabra": "cafe",
+"sim": 0.9210895361799294,
+"score": 0.8021792803118258
+}
+],
+"d": [
+{
+"ch": "d",
+"f": "frente_06_1200",
+"base": 40,
+"w": 22,
+"h": 40,
+"rojo": false,
+"palabra": "dependiente",
+"sim": 0.9999999731809331,
+"score": 0.7271405775715667
+},
+{
+"ch": "d",
+"f": "frente_03_0473",
+"base": 48,
+"w": 18,
+"h": 51,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9999999528412111,
+"score": 0.7414886256459755
+},
+{
+"ch": "d",
+"f": "frente_03_1070",
+"base": 48,
+"w": 22,
+"h": 55,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9999999332756844,
+"score": 0.6840816567515005
+},
+{
+"ch": "d",
+"f": "frente_04_0725",
+"base": 41,
+"w": 22,
+"h": 42,
+"rojo": false,
+"palabra": "de",
+"sim": 0.999992168823864,
+"score": 0.7217557356153017
+},
+{
+"ch": "d",
+"f": "reverso_07_1200",
+"base": 41,
+"w": 18,
+"h": 42,
+"rojo": false,
+"palabra": "depende",
+"sim": 0.99965003129655,
+"score": 0.7567184037074021
+},
+{
+"ch": "d",
+"f": "reverso_13_1367",
+"base": 42,
+"w": 20,
+"h": 44,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9995687790498389,
+"score": 0.7343963060698673
+},
+{
+"ch": "d",
+"f": "frente_05_0703",
+"base": 43,
+"w": 24,
+"h": 44,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9381951204999083,
+"score": 0.6736903487195436
+},
+{
+"ch": "d",
+"f": "reverso_03_1844",
+"base": 54,
+"w": 18,
+"h": 57,
+"rojo": false,
+"palabra": "proveedoras",
+"sim": 0.9380919416960862,
+"score": 0.7514614181748978
+},
+{
+"ch": "d",
+"f": "reverso_07_1275",
+"base": 49,
+"w": 16,
+"h": 49,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9378172876940079,
+"score": 0.7645989834176024
+},
+{
+"ch": "d",
+"f": "reverso_03_1497",
+"base": 44,
+"w": 30,
+"h": 43,
+"rojo": false,
+"palabra": "mundial",
+"sim": 0.9282733845431009,
+"score": 0.7000006470712922
+},
+{
+"ch": "d",
+"f": "reverso_10_0849",
+"base": 42,
+"w": 20,
+"h": 43,
+"rojo": false,
+"palabra": "prosperidad",
+"sim": 0.9203687254039805,
+"score": 0.7609813172853673
+},
+{
+"ch": "d",
+"f": "reverso_05_0127",
+"base": 38,
+"w": 20,
+"h": 39,
+"rojo": false,
+"palabra": "dependen",
+"sim": 0.9047383600202472,
+"score": 0.7524361005127557
+},
+{
+"ch": "d",
+"f": "reverso_13_1644",
+"base": 39,
+"w": 20,
+"h": 40,
+"rojo": false,
+"palabra": "nacida",
+"sim": 0.8863680219774133,
+"score": 0.723914017202926
+}
+],
+"e": [
+{
+"ch": "e",
+"f": "frente_04_0141",
+"base": 35,
+"w": 20,
+"h": 35,
+"rojo": false,
+"palabra": "exportadora",
+"sim": 0.9999999599805874,
+"score": 0.7974214957742084
+},
+{
+"ch": "e",
+"f": "frente_03_0491",
+"base": 27,
+"w": 16,
+"h": 31,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9999999282533307,
+"score": 0.8648482865629544
+},
+{
+"ch": "e",
+"f": "frente_03_1092",
+"base": 26,
+"w": 28,
+"h": 31,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9999998904187293,
+"score": 0.7140044594694602
+},
+{
+"ch": "e",
+"f": "frente_04_0747",
+"base": 29,
+"w": 20,
+"h": 28,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9999981471055628,
+"score": 0.8544350820425725
+},
+{
+"ch": "e",
+"f": "frente_05_0727",
+"base": 30,
+"w": 20,
+"h": 32,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9996124273204969,
+"score": 0.8530733353750216
+},
+{
+"ch": "e",
+"f": "frente_05_0571",
+"base": 28,
+"w": 18,
+"h": 29,
+"rojo": false,
+"palabra": "receptora",
+"sim": 0.9994442403216095,
+"score": 0.8674806000762066
+},
+{
+"ch": "e",
+"f": "frente_04_0597",
+"base": 27,
+"w": 24,
+"h": 27,
+"rojo": false,
+"palabra": "proveedora",
+"sim": 0.9881832799401271,
+"score": 0.8443871606391221
+},
+{
+"ch": "e",
+"f": "reverso_03_0655",
+"base": 33,
+"w": 20,
+"h": 34,
+"rojo": false,
+"palabra": "se",
+"sim": 0.9789453381213169,
+"score": 0.8501224250532611
+},
+{
+"ch": "e",
+"f": "reverso_03_1156",
+"base": 29,
+"w": 18,
+"h": 29,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.9781212110793689,
+"score": 0.8539142747485605
+},
+{
+"ch": "e",
+"f": "reverso_10_1336",
+"base": 28,
+"w": 18,
+"h": 30,
+"rojo": false,
+"palabra": "europa",
+"sim": 0.9768750770322562,
+"score": 0.8393380470819365
+},
+{
+"ch": "e",
+"f": "frente_17_1204",
+"base": 27,
+"w": 19,
+"h": 29,
+"rojo": false,
+"palabra": "de",
+"sim": 0.975231498413123,
+"score": 0.8696556772854972
+},
+{
+"ch": "e",
+"f": "reverso_10_0809",
+"base": 29,
+"w": 16,
+"h": 30,
+"rojo": false,
+"palabra": "prosperidad",
+"sim": 0.9739812707393679,
+"score": 0.8463743937805014
+},
+{
+"ch": "e",
+"f": "frente_08_0787",
+"base": 30,
+"w": 19,
+"h": 33,
+"rojo": false,
+"palabra": "se",
+"sim": 0.9734854565451042,
+"score": 0.8675981572119089
+},
+{
+"ch": "e",
+"f": "reverso_07_1348",
+"base": 26,
+"w": 14,
+"h": 28,
+"rojo": false,
+"palabra": "exportar",
+"sim": 0.9729784445701949,
+"score": 0.8562845753046839
+},
+{
+"ch": "e",
+"f": "frente_13_1340",
+"base": 28,
+"w": 20,
+"h": 28,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.9711483162608898,
+"score": 0.8295520314389726
+},
+{
+"ch": "e",
+"f": "reverso_03_0764",
+"base": 28,
+"w": 16,
+"h": 31,
+"rojo": false,
+"palabra": "insertan",
+"sim": 0.9701022655843763,
+"score": 0.843552538232426
+},
+{
+"ch": "e",
+"f": "reverso_07_1291",
+"base": 27,
+"w": 16,
+"h": 28,
+"rojo": false,
+"palabra": "de",
+"sim": 0.9699755285626819,
+"score": 0.8628654504997528
+},
+{
+"ch": "e",
+"f": "frente_03_1290",
+"base": 32,
+"w": 20,
+"h": 36,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.9698430252262619,
+"score": 0.8223647780162822
+},
+{
+"ch": "e",
+"f": "frente_03_0940",
+"base": 30,
+"w": 22,
+"h": 32,
+"rojo": false,
+"palabra": "fue",
+"sim": 0.9696793757250938,
+"score": 0.8421030541598649
+},
+{
+"ch": "e",
+"f": "frente_08_0904",
+"base": 28,
+"w": 16,
+"h": 28,
+"rojo": false,
+"palabra": "especializo",
+"sim": 0.9677480178591251,
+"score": 0.8510415733577954
+}
+],
+"f": [
+{
+"ch": "f",
+"f": "frente_12_0721",
+"base": 42,
+"w": 18,
+"h": 57,
+"rojo": false,
+"palabra": "financiar",
+"sim": 0.9983816573074078
+},
+{
+"ch": "f",
+"f": "reverso_08_0285",
+"base": 37,
+"w": 12,
+"h": 51,
+"rojo": false,
+"palabra": "cafe",
+"sim": 0.9573737607178265
+}
+],
+"g": [
+{
+"ch": "g",
+"f": "frente_13_1242",
+"base": 29,
+"w": 20,
+"h": 52,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.989544134050433,
+"score": 0.8759201244804009
+},
+{
+"ch": "g",
+"f": "frente_12_1418",
+"base": 28,
+"w": 22,
+"h": 54,
+"rojo": false,
+"palabra": "gobiernos",
+"sim": 0.9225927944816873,
+"score": 0.8607658188953223
+}
+],
+"h": [
+{
+"ch": "h",
+"f": "reverso_13_0274",
+"base": 36,
+"w": 23,
+"h": 37,
+"rojo": false,
+"palabra": "Gath",
+"sim": 0.9999984839247933,
+"score": 0.7381273935421482
+},
+{
+"ch": "h",
+"f": "frente_16_0901",
+"base": 36,
+"w": 26,
+"h": 40,
+"rojo": false,
+"palabra": "ahorro",
+"sim": 0.9827887641404206,
+"score": 0.7243311218586493
+}
+],
+"i": [
+{
+"ch": "i",
+"f": "frente_06_0751",
+"base": 24,
+"w": 10,
+"h": 19,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9999999161852857,
+"score": 0.7321394171608855
+},
+{
+"ch": "i",
+"f": "frente_06_1222",
+"base": 23,
+"w": 10,
+"h": 23,
+"rojo": false,
+"palabra": "dependiente",
+"sim": 0.9999999127005671,
+"score": 0.8664190014335008
+},
+{
+"ch": "i",
+"f": "frente_03_1629",
+"base": 24,
+"w": 8,
+"h": 25,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9999995457357457,
+"score": 0.8878273639179355
+},
+{
+"ch": "i",
+"f": "frente_03_1561",
+"base": 30,
+"w": 10,
+"h": 30,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9999991634702967,
+"score": 0.83392501760859
+},
+{
+"ch": "i",
+"f": "frente_06_0697",
+"base": 23,
+"w": 8,
+"h": 20,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.999977639321695,
+"score": 0.8554425556825451
+},
+{
+"ch": "i",
+"f": "frente_12_0739",
+"base": 42,
+"w": 10,
+"h": 43,
+"rojo": false,
+"palabra": "financiar",
+"sim": 0.997880521416634,
+"score": 0.8086002153105869
+},
+{
+"ch": "i",
+"f": "frente_18_1376",
+"base": 24,
+"w": 12,
+"h": 20,
+"rojo": false,
+"palabra": "britanico,",
+"sim": 0.9972151316938209,
+"score": 0.7514880811765984
+},
+{
+"ch": "i",
+"f": "frente_13_1232",
+"base": 27,
+"w": 10,
+"h": 25,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.9912327165617285,
+"score": 0.8594598121742609
+},
+{
+"ch": "i",
+"f": "reverso_07_0915",
+"base": 23,
+"w": 10,
+"h": 19,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9900141001798893,
+"score": 0.762635152610901
+},
+{
+"ch": "i",
+"f": "reverso_12_1079",
+"base": 24,
+"w": 10,
+"h": 25,
+"rojo": false,
+"palabra": "paris",
+"sim": 0.9861181607170714,
+"score": 0.8949633595562931
+},
+{
+"ch": "i",
+"f": "reverso_10_1053",
+"base": 24,
+"w": 14,
+"h": 26,
+"rojo": false,
+"palabra": "optimismo",
+"sim": 0.9859811880063296,
+"score": 0.8700670974218255
+},
+{
+"ch": "i",
+"f": "reverso_10_0841",
+"base": 25,
+"w": 8,
+"h": 22,
+"rojo": false,
+"palabra": "prosperidad",
+"sim": 0.9850490909363399,
+"score": 0.8616549182104796
+},
+{
+"ch": "i",
+"f": "frente_13_0892",
+"base": 25,
+"w": 8,
+"h": 22,
+"rojo": false,
+"palabra": "Fruit)",
+"sim": 0.9839452671906894,
+"score": 0.853286210635117
+},
+{
+"ch": "i",
+"f": "frente_09_0192",
+"base": 22,
+"w": 8,
+"h": 22,
+"rojo": false,
+"palabra": "tenia",
+"sim": 0.9826911306889479,
+"score": 0.8885275512882447
+},
+{
+"ch": "i",
+"f": "reverso_03_1308",
+"base": 24,
+"w": 8,
+"h": 23,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.9824351082401782,
+"score": 0.8484378586819511
+},
+{
+"ch": "i",
+"f": "reverso_11_1734",
+"base": 23,
+"w": 10,
+"h": 24,
+"rojo": false,
+"palabra": "elites",
+"sim": 0.9820956859066876,
+"score": 0.8948278883611491
+},
+{
+"ch": "i",
+"f": "reverso_15_1917",
+"base": 23,
+"w": 10,
+"h": 20,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.9814669924063897,
+"score": 0.8361610271112792
+},
+{
+"ch": "i",
+"f": "reverso_07_0967",
+"base": 20,
+"w": 12,
+"h": 21,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9793814396853214,
+"score": 0.8809124749823929
+},
+{
+"ch": "i",
+"f": "frente_18_0974",
+"base": 27,
+"w": 10,
+"h": 28,
+"rojo": false,
+"palabra": "autonomia",
+"sim": 0.9786036456586007,
+"score": 0.8906404625094994
+},
+{
+"ch": "i",
+"f": "reverso_03_1527",
+"base": 22,
+"w": 10,
+"h": 22,
+"rojo": false,
+"palabra": "mundial",
+"sim": 0.9776301331209293,
+"score": 0.8841509975279794
+},
+{
+"ch": "i",
+"f": "reverso_05_1287",
+"base": 23,
+"w": 8,
+"h": 25,
+"rojo": false,
+"palabra": "autonomia",
+"sim": 0.976852448021775,
+"score": 0.8793244381967783
+},
+{
+"ch": "i",
+"f": "reverso_08_1668",
+"base": 19,
+"w": 8,
+"h": 20,
+"rojo": false,
+"palabra": "comparativa",
+"sim": 0.9767375114856208,
+"score": 0.8810296027751505
+},
+{
+"ch": "i",
+"f": "frente_16_0453",
+"base": 25,
+"w": 10,
+"h": 26,
+"rojo": false,
+"palabra": "financiaba",
+"sim": 0.974690872447286,
+"score": 0.8743215129851469
+},
+{
+"ch": "i",
+"f": "frente_14_0872",
+"base": 29,
+"w": 8,
+"h": 31,
+"rojo": false,
+"palabra": "Argentina",
+"sim": 0.9731963728223653,
+"score": 0.8181254639289683
+}
+],
+"j": [
+{
+"ch": "j",
+"f": "reverso_13_1493",
+"base": 37,
+"w": 12,
+"h": 66,
+"rojo": false,
+"palabra": "lujo",
+"sim": 0.998819831231239
+}
+],
+"l": [
+{
+"ch": "l",
+"f": "reverso_08_0130",
+"base": 39,
+"w": 8,
+"h": 41,
+"rojo": false,
+"palabra": "(Salitre",
+"sim": 0.9999999185157243,
+"score": 0.7910194534270066
+},
+{
+"ch": "l",
+"f": "frente_00_0393",
+"base": 52,
+"w": 12,
+"h": 57,
+"rojo": true,
+"palabra": "Cual",
+"sim": 0.9999999162506645,
+"score": 0.7582170406986091
+},
+{
+"ch": "l",
+"f": "reverso_03_1064",
+"base": 39,
+"w": 10,
+"h": 42,
+"rojo": false,
+"palabra": "la",
+"sim": 0.9999998909084417,
+"score": 0.7937657376895276
+},
+{
+"ch": "l",
+"f": "frente_03_0337",
+"base": 49,
+"w": 9,
+"h": 53,
+"rojo": false,
+"palabra": "<<El",
+"sim": 0.9999998491605101,
+"score": 0.8085661965268961
+},
+{
+"ch": "l",
+"f": "frente_05_0892",
+"base": 50,
+"w": 8,
+"h": 52,
+"rojo": false,
+"palabra": "capital",
+"sim": 0.9999998448862236,
+"score": 0.7433848719093438
+},
+{
+"ch": "l",
+"f": "frente_12_1324",
+"base": 38,
+"w": 6,
+"h": 41,
+"rojo": false,
+"palabra": "los",
+"sim": 0.9999997429053684,
+"score": 0.771213400550478
+},
+{
+"ch": "l",
+"f": "frente_03_0738",
+"base": 47,
+"w": 6,
+"h": 46,
+"rojo": false,
+"palabra": "la",
+"sim": 0.9999993080370111,
+"score": 0.8204623830276182
+},
+{
+"ch": "l",
+"f": "frente_11_0355",
+"base": 47,
+"w": 9,
+"h": 48,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9999975191029448,
+"score": 0.8260172153284281
+},
+{
+"ch": "l",
+"f": "frente_16_0598",
+"base": 45,
+"w": 10,
+"h": 46,
+"rojo": false,
+"palabra": "al",
+"sim": 0.9999948181555278,
+"score": 0.7933330252031385
+},
+{
+"ch": "l",
+"f": "frente_11_0718",
+"base": 47,
+"w": 8,
+"h": 44,
+"rojo": true,
+"palabra": "llego",
+"sim": 0.9999938400910979,
+"score": 0.741560506424523
+},
+{
+"ch": "l",
+"f": "frente_11_0726",
+"base": 45,
+"w": 10,
+"h": 46,
+"rojo": true,
+"palabra": "llego",
+"sim": 0.999988751361917,
+"score": 0.8262608766016704
+},
+{
+"ch": "l",
+"f": "frente_06_1459",
+"base": 41,
+"w": 12,
+"h": 47,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9999747751449929,
+"score": 0.7795071832593087
+},
+{
+"ch": "l",
+"f": "frente_06_1577",
+"base": 41,
+"w": 6,
+"h": 42,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9986925431366209,
+"score": 0.8155417754188119
+},
+{
+"ch": "l",
+"f": "frente_03_0414",
+"base": 51,
+"w": 9,
+"h": 52,
+"rojo": false,
+"palabra": "rol",
+"sim": 0.99159889206253,
+"score": 0.7243156105831444
+},
+{
+"ch": "l",
+"f": "frente_12_0498",
+"base": 38,
+"w": 6,
+"h": 41,
+"rojo": false,
+"palabra": "publicas",
+"sim": 0.9812836937751566,
+"score": 0.7899630827162293
+},
+{
+"ch": "l",
+"f": "frente_13_1041",
+"base": 41,
+"w": 10,
+"h": 44,
+"rojo": false,
+"palabra": "llegaron",
+"sim": 0.9776109054260201,
+"score": 0.7248983041535478
+},
+{
+"ch": "l",
+"f": "frente_08_0978",
+"base": 44,
+"w": 10,
+"h": 46,
+"rojo": false,
+"palabra": "especializo",
+"sim": 0.9768610584270219,
+"score": 0.7607977320174043
+},
+{
+"ch": "l",
+"f": "frente_11_0925",
+"base": 49,
+"w": 7,
+"h": 48,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9762882938843903,
+"score": 0.7871485346795116
+},
+{
+"ch": "l",
+"f": "reverso_13_1465",
+"base": 43,
+"w": 8,
+"h": 45,
+"rojo": false,
+"palabra": "lujo",
+"sim": 0.9756864983931501,
+"score": 0.8137268418028965
+},
+{
+"ch": "l",
+"f": "frente_17_0916",
+"base": 36,
+"w": 8,
+"h": 37,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9751434825121511,
+"score": 0.7846710963801382
+},
+{
+"ch": "l",
+"f": "reverso_11_1728",
+"base": 43,
+"w": 6,
+"h": 39,
+"rojo": false,
+"palabra": "elites",
+"sim": 0.9671347099274121,
+"score": 0.8077541653658676
+},
+{
+"ch": "l",
+"f": "reverso_14_0519",
+"base": 45,
+"w": 9,
+"h": 40,
+"rojo": false,
+"palabra": "sucursal",
+"sim": 0.9640435904449605,
+"score": 0.7756247564344922
+},
+{
+"ch": "l",
+"f": "frente_16_0839",
+"base": 42,
+"w": 8,
+"h": 43,
+"rojo": false,
+"palabra": "el",
+"sim": 0.9559195742393212,
+"score": 0.8204997633549707
+},
+{
+"ch": "l",
+"f": "frente_05_1237",
+"base": 40,
+"w": 6,
+"h": 46,
+"rojo": false,
+"palabra": "la",
+"sim": 0.9524270352219091,
+"score": 0.7311615950572259
+}
+],
+"m": [
+{
+"ch": "m",
+"f": "frente_06_0705",
+"base": 25,
+"w": 46,
+"h": 27,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.999999856009939,
+"score": 0.8330266172725637
+},
+{
+"ch": "m",
+"f": "reverso_04_0231",
+"base": 22,
+"w": 40,
+"h": 31,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9999998204708014,
+"score": 0.798670906004327
+},
+{
+"ch": "m",
+"f": "reverso_03_0269",
+"base": 23,
+"w": 42,
+"h": 27,
+"rojo": false,
+"palabra": "¤Economias",
+"sim": 0.9999998121450926,
+"score": 0.7876471340352768
+},
+{
+"ch": "m",
+"f": "frente_13_1192",
+"base": 34,
+"w": 40,
+"h": 36,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.9999991046307564,
+"score": 0.7045336486718501
+},
+{
+"ch": "m",
+"f": "frente_04_0806",
+"base": 27,
+"w": 40,
+"h": 28,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9995641233867131,
+"score": 0.8155499575681672
+},
+{
+"ch": "m",
+"f": "frente_08_0528",
+"base": 28,
+"w": 40,
+"h": 31,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.999404766469398,
+"score": 0.7869688120736799
+},
+{
+"ch": "m",
+"f": "reverso_06_0552",
+"base": 20,
+"w": 42,
+"h": 29,
+"rojo": false,
+"palabra": "mercados",
+"sim": 0.9923114141513125,
+"score": 0.7360226499247499
+},
+{
+"ch": "m",
+"f": "frente_03_1767",
+"base": 30,
+"w": 42,
+"h": 31,
+"rojo": false,
+"palabra": "primario",
+"sim": 0.9921164624381317,
+"score": 0.802335103383952
+},
+{
+"ch": "m",
+"f": "frente_12_1128",
+"base": 30,
+"w": 34,
+"h": 33,
+"rojo": false,
+"palabra": "prestamos",
+"sim": 0.9919691282685816,
+"score": 0.7696999653319386
+},
+{
+"ch": "m",
+"f": "reverso_03_1652",
+"base": 22,
+"w": 36,
+"h": 24,
+"rojo": false,
+"palabra": "como",
+"sim": 0.9910365390948934,
+"score": 0.7659598751725568
+},
+{
+"ch": "m",
+"f": "frente_12_0086",
+"base": 28,
+"w": 38,
+"h": 30,
+"rojo": false,
+"palabra": "minas",
+"sim": 0.9577584043753855,
+"score": 0.7899530690852125
+},
+{
+"ch": "m",
+"f": "frente_04_1072",
+"base": 26,
+"w": 46,
+"h": 27,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.9564033770089048,
+"score": 0.8217924612810096
+},
+{
+"ch": "m",
+"f": "reverso_10_1067",
+"base": 21,
+"w": 42,
+"h": 24,
+"rojo": false,
+"palabra": "optimismo",
+"sim": 0.9461368048119821,
+"score": 0.7771351804213061
+},
+{
+"ch": "m",
+"f": "reverso_07_0925",
+"base": 24,
+"w": 42,
+"h": 26,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9453386554120263,
+"score": 0.821362125409213
+},
+{
+"ch": "m",
+"f": "reverso_10_1143",
+"base": 23,
+"w": 40,
+"h": 25,
+"rojo": false,
+"palabra": "optimismo",
+"sim": 0.944160406228735,
+"score": 0.8116206752083599
+},
+{
+"ch": "m",
+"f": "frente_03_1390",
+"base": 25,
+"w": 34,
+"h": 29,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.9325760261070646,
+"score": 0.7929498235002
+},
+{
+"ch": "m",
+"f": "frente_11_0451",
+"base": 24,
+"w": 46,
+"h": 28,
+"rojo": true,
+"palabra": "migrantes",
+"sim": 0.9312965084655775,
+"score": 0.8011788355381047
+},
+{
+"ch": "m",
+"f": "frente_08_0271",
+"base": 29,
+"w": 46,
+"h": 33,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9037325016541181,
+"score": 0.7601406434002271
+},
+{
+"ch": "m",
+"f": "frente_18_0938",
+"base": 29,
+"w": 36,
+"h": 30,
+"rojo": false,
+"palabra": "autonomia",
+"sim": 0.8991315531383672,
+"score": 0.7299714131917401
+},
+{
+"ch": "m",
+"f": "reverso_03_1270",
+"base": 27,
+"w": 38,
+"h": 27,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.8982078139582622,
+"score": 0.7851198254563074
+}
+],
+"n": [
+{
+"ch": "n",
+"f": "frente_06_1170",
+"base": 24,
+"w": 30,
+"h": 24,
+"rojo": false,
+"palabra": "dependiente",
+"sim": 0.9999999830605324,
+"score": 0.8434250617801845
+},
+{
+"ch": "n",
+"f": "frente_03_0672",
+"base": 27,
+"w": 26,
+"h": 31,
+"rojo": false,
+"palabra": "en",
+"sim": 0.9999999683425929,
+"score": 0.8368384414255451
+},
+{
+"ch": "n",
+"f": "frente_06_1252",
+"base": 27,
+"w": 24,
+"h": 28,
+"rojo": false,
+"palabra": "dependiente",
+"sim": 0.9999999481258195,
+"score": 0.8493267677614067
+},
+{
+"ch": "n",
+"f": "frente_06_0789",
+"base": 26,
+"w": 24,
+"h": 28,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9999997629659721,
+"score": 0.8368612776160049
+},
+{
+"ch": "n",
+"f": "frente_11_0565",
+"base": 27,
+"w": 30,
+"h": 27,
+"rojo": true,
+"palabra": "migrantes",
+"sim": 0.9999995019433938,
+"score": 0.8088684300219526
+},
+{
+"ch": "n",
+"f": "frente_13_1298",
+"base": 28,
+"w": 26,
+"h": 29,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.9999991727805573,
+"score": 0.835025337979314
+},
+{
+"ch": "n",
+"f": "frente_09_0160",
+"base": 23,
+"w": 32,
+"h": 27,
+"rojo": false,
+"palabra": "tenia",
+"sim": 0.9992833054985251,
+"score": 0.8056040988939259
+},
+{
+"ch": "n",
+"f": "frente_13_0314",
+"base": 26,
+"w": 32,
+"h": 31,
+"rojo": false,
+"palabra": "enclaves",
+"sim": 0.9870399484889618,
+"score": 0.8323838460835227
+},
+{
+"ch": "n",
+"f": "reverso_13_1240",
+"base": 24,
+"w": 30,
+"h": 28,
+"rojo": false,
+"palabra": "departamentos",
+"sim": 0.980839529830273,
+"score": 0.8359088528962594
+},
+{
+"ch": "n",
+"f": "frente_17_0462",
+"base": 28,
+"w": 26,
+"h": 32,
+"rojo": false,
+"palabra": "concentrada",
+"sim": 0.980035583062733,
+"score": 0.8457957887297419
+},
+{
+"ch": "n",
+"f": "frente_13_0741",
+"base": 26,
+"w": 22,
+"h": 27,
+"rojo": false,
+"palabra": "United",
+"sim": 0.9793623098595452,
+"score": 0.8041832298179029
+},
+{
+"ch": "n",
+"f": "reverso_07_1176",
+"base": 25,
+"w": 24,
+"h": 26,
+"rojo": false,
+"palabra": "depende",
+"sim": 0.9783319567398159,
+"score": 0.8543874993753454
+},
+{
+"ch": "n",
+"f": "reverso_03_0983",
+"base": 26,
+"w": 27,
+"h": 28,
+"rojo": false,
+"palabra": "en",
+"sim": 0.9777486180775306,
+"score": 0.8371400822258123
+},
+{
+"ch": "n",
+"f": "frente_18_1350",
+"base": 27,
+"w": 26,
+"h": 29,
+"rojo": false,
+"palabra": "britanico,",
+"sim": 0.9772322662931991,
+"score": 0.8180785526310517
+},
+{
+"ch": "n",
+"f": "reverso_07_1011",
+"base": 23,
+"w": 22,
+"h": 25,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9747192918408648,
+"score": 0.8389401316534282
+},
+{
+"ch": "n",
+"f": "reverso_10_1527",
+"base": 22,
+"w": 28,
+"h": 24,
+"rojo": false,
+"palabra": "entre",
+"sim": 0.9719429685374086,
+"score": 0.8118973716616132
+},
+{
+"ch": "n",
+"f": "frente_13_0235",
+"base": 26,
+"w": 27,
+"h": 27,
+"rojo": false,
+"palabra": "en",
+"sim": 0.9707612813219885,
+"score": 0.8248292540395049
+},
+{
+"ch": "n",
+"f": "reverso_13_1743",
+"base": 25,
+"w": 30,
+"h": 26,
+"rojo": false,
+"palabra": "en",
+"sim": 0.9702440536306476,
+"score": 0.8280263735144976
+},
+{
+"ch": "n",
+"f": "frente_16_0401",
+"base": 26,
+"w": 30,
+"h": 28,
+"rojo": false,
+"palabra": "financiaba",
+"sim": 0.9681936599283896,
+"score": 0.8435741823875957
+},
+{
+"ch": "n",
+"f": "frente_05_1480",
+"base": 27,
+"w": 32,
+"h": 27,
+"rojo": false,
+"palabra": "consecuencia",
+"sim": 0.9658125467234268,
+"score": 0.8134908052221461
+},
+{
+"ch": "n",
+"f": "frente_14_0125",
+"base": 29,
+"w": 32,
+"h": 34,
+"rojo": false,
+"palabra": "encabezados",
+"sim": 0.9631471115584938,
+"score": 0.7940677976551862
+},
+{
+"ch": "n",
+"f": "reverso_03_0872",
+"base": 26,
+"w": 31,
+"h": 32,
+"rojo": false,
+"palabra": "insertan",
+"sim": 0.9602657351736174,
+"score": 0.7799402290261677
+},
+{
+"ch": "n",
+"f": "frente_16_0259",
+"base": 27,
+"w": 23,
+"h": 28,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.9588734932424992,
+"score": 0.8037321037767091
+},
+{
+"ch": "n",
+"f": "reverso_15_1945",
+"base": 25,
+"w": 24,
+"h": 28,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.957596298762437,
+"score": 0.8275742747247756
+}
+],
+"o": [
+{
+"ch": "o",
+"f": "frente_03_1328",
+"base": 25,
+"w": 20,
+"h": 30,
+"rojo": false,
+"palabra": "economia",
+"sim": 0.998656224220049,
+"score": 0.811858731325131
+},
+{
+"ch": "o",
+"f": "frente_05_1326",
+"base": 26,
+"w": 20,
+"h": 31,
+"rojo": false,
+"palabra": "consecuencia",
+"sim": 0.9540614685733613,
+"score": 0.7929494215383875
+},
+{
+"ch": "o",
+"f": "frente_12_1440",
+"base": 36,
+"w": 18,
+"h": 40,
+"rojo": false,
+"palabra": "gobiernos",
+"sim": 0.9527846011685903,
+"score": 0.8291309674699867
+},
+{
+"ch": "o",
+"f": "reverso_15_1927",
+"base": 26,
+"w": 18,
+"h": 29,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.940194120356753,
+"score": 0.820846347740493
+},
+{
+"ch": "o",
+"f": "frente_16_0241",
+"base": 25,
+"w": 18,
+"h": 26,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.9308083707040611,
+"score": 0.8252044922455765
+},
+{
+"ch": "o",
+"f": "frente_17_1511",
+"base": 24,
+"w": 20,
+"h": 26,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9199594900679231,
+"score": 0.7958010843798818
+},
+{
+"ch": "o",
+"f": "frente_08_1686",
+"base": 25,
+"w": 20,
+"h": 34,
+"rojo": false,
+"palabra": "primarios",
+"sim": 0.9100523265658171,
+"score": 0.7748896963786696
+},
+{
+"ch": "o",
+"f": "frente_16_0981",
+"base": 24,
+"w": 22,
+"h": 26,
+"rojo": false,
+"palabra": "ahorro",
+"sim": 0.9011406330444167,
+"score": 0.8515951083398391
+},
+{
+"ch": "o",
+"f": "reverso_03_0211",
+"base": 22,
+"w": 22,
+"h": 25,
+"rojo": false,
+"palabra": "¤Economias",
+"sim": 0.8956855195078555,
+"score": 0.7953465296447856
+},
+{
+"ch": "o",
+"f": "frente_12_0956",
+"base": 24,
+"w": 22,
+"h": 31,
+"rojo": false,
+"palabra": "con",
+"sim": 0.8847397684590829,
+"score": 0.7459306828351787
+},
+{
+"ch": "o",
+"f": "frente_12_1330",
+"base": 26,
+"w": 26,
+"h": 29,
+"rojo": false,
+"palabra": "los",
+"sim": 0.8789189784937219,
+"score": 0.7894227309245949
+},
+{
+"ch": "o",
+"f": "frente_13_1109",
+"base": 29,
+"w": 20,
+"h": 32,
+"rojo": false,
+"palabra": "llegaron",
+"sim": 0.8754089826044696,
+"score": 0.7788675570285624
+},
+{
+"ch": "o",
+"f": "frente_17_1970",
+"base": 23,
+"w": 20,
+"h": 25,
+"rojo": false,
+"palabra": "mercados",
+"sim": 0.8747352243732331,
+"score": 0.8335075327452101
+},
+{
+"ch": "o",
+"f": "reverso_10_1183",
+"base": 25,
+"w": 19,
+"h": 27,
+"rojo": false,
+"palabra": "optimismo",
+"sim": 0.8725817086850485,
+"score": 0.8393560753640175
+},
+{
+"ch": "o",
+"f": "reverso_03_1862",
+"base": 33,
+"w": 22,
+"h": 40,
+"rojo": false,
+"palabra": "proveedoras",
+"sim": 0.8635388022020711,
+"score": 0.7125772103580532
+}
+],
+"p": [
+{
+"ch": "p",
+"f": "frente_03_1725",
+"base": 28,
+"w": 18,
+"h": 44,
+"rojo": false,
+"palabra": "primario",
+"sim": 0.9999999672667501,
+"score": 0.8676955746708052
+},
+{
+"ch": "p",
+"f": "frente_06_0914",
+"base": 24,
+"w": 18,
+"h": 40,
+"rojo": false,
+"palabra": "rapido",
+"sim": 0.9999999627543785,
+"score": 0.8856047322013828
+},
+{
+"ch": "p",
+"f": "reverso_03_0406",
+"base": 28,
+"w": 20,
+"h": 41,
+"rojo": false,
+"palabra": "perifericas",
+"sim": 0.9999998173350446,
+"score": 0.8208272008882375
+},
+{
+"ch": "p",
+"f": "frente_05_0589",
+"base": 29,
+"w": 24,
+"h": 47,
+"rojo": false,
+"palabra": "receptora",
+"sim": 0.9972535644583698,
+"score": 0.8292401090234085
+},
+{
+"ch": "p",
+"f": "frente_08_0480",
+"base": 28,
+"w": 20,
+"h": 45,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.988222359891654,
+"score": 0.8533227062655697
+},
+{
+"ch": "p",
+"f": "frente_03_1503",
+"base": 36,
+"w": 20,
+"h": 50,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9862703576684088,
+"score": 0.7296825834414501
+},
+{
+"ch": "p",
+"f": "frente_04_1026",
+"base": 24,
+"w": 16,
+"h": 40,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.9834237327858196,
+"score": 0.8769315417139323
+},
+{
+"ch": "p",
+"f": "reverso_10_1416",
+"base": 26,
+"w": 22,
+"h": 39,
+"rojo": false,
+"palabra": "europa",
+"sim": 0.9642720312368493,
+"score": 0.8682439873716521
+},
+{
+"ch": "p",
+"f": "frente_04_0505",
+"base": 31,
+"w": 16,
+"h": 46,
+"rojo": false,
+"palabra": "proveedora",
+"sim": 0.9610416492802876,
+"score": 0.8432384557911676
+},
+{
+"ch": "p",
+"f": "frente_08_0882",
+"base": 36,
+"w": 22,
+"h": 52,
+"rojo": false,
+"palabra": "especializo",
+"sim": 0.9548169136394827,
+"score": 0.8699699157898633
+},
+{
+"ch": "p",
+"f": "frente_05_0824",
+"base": 24,
+"w": 24,
+"h": 48,
+"rojo": false,
+"palabra": "capital",
+"sim": 0.9528666985451703,
+"score": 0.8684581079562884
+},
+{
+"ch": "p",
+"f": "frente_12_1034",
+"base": 32,
+"w": 18,
+"h": 50,
+"rojo": false,
+"palabra": "prestamos",
+"sim": 0.9420740862523118,
+"score": 0.798274475951898
+},
+{
+"ch": "p",
+"f": "frente_08_1325",
+"base": 31,
+"w": 16,
+"h": 49,
+"rojo": false,
+"palabra": "productos",
+"sim": 0.9387679516668805,
+"score": 0.8568486801334472
+},
+{
+"ch": "p",
+"f": "frente_17_1407",
+"base": 27,
+"w": 16,
+"h": 40,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9362296973010128,
+"score": 0.851828247987921
+},
+{
+"ch": "p",
+"f": "frente_11_0285",
+"base": 23,
+"w": 20,
+"h": 43,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9354883057099479,
+"score": 0.8326124136122417
+},
+{
+"ch": "p",
+"f": "reverso_03_1742",
+"base": 28,
+"w": 18,
+"h": 44,
+"rojo": false,
+"palabra": "proveedoras",
+"sim": 0.933464085358573,
+"score": 0.8585167926076496
+},
+{
+"ch": "p",
+"f": "reverso_07_1134",
+"base": 25,
+"w": 24,
+"h": 41,
+"rojo": false,
+"palabra": "depende",
+"sim": 0.9287721618403877,
+"score": 0.8374083197811636
+},
+{
+"ch": "p",
+"f": "reverso_13_0930",
+"base": 23,
+"w": 20,
+"h": 40,
+"rojo": false,
+"palabra": "por",
+"sim": 0.9247044281369665,
+"score": 0.8262953276223772
+},
+{
+"ch": "p",
+"f": "reverso_06_0167",
+"base": 29,
+"w": 16,
+"h": 45,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9173693493008259,
+"score": 0.8519112830979398
+},
+{
+"ch": "p",
+"f": "frente_08_1530",
+"base": 33,
+"w": 18,
+"h": 58,
+"rojo": false,
+"palabra": "primarios",
+"sim": 0.9158144898268208,
+"score": 0.8435116050007307
+}
+],
+"q": [
+{
+"ch": "q",
+"f": "frente_08_1827",
+"base": 24,
+"w": 24,
+"h": 63,
+"rojo": false,
+"palabra": "que",
+"sim": 0.989730429056256,
+"score": 0.5969114322696768
+}
+],
+"r": [
+{
+"ch": "r",
+"f": "frente_03_1611",
+"base": 22,
+"w": 18,
+"h": 23,
+"rojo": false,
+"palabra": "periferica",
+"sim": 0.9999997612007855,
+"score": 0.8232015302012045
+},
+{
+"ch": "r",
+"f": "frente_06_0880",
+"base": 23,
+"w": 10,
+"h": 25,
+"rojo": false,
+"palabra": "rapido",
+"sim": 0.9999930969093516,
+"score": 0.8227980125688058
+},
+{
+"ch": "r",
+"f": "frente_03_1743",
+"base": 27,
+"w": 16,
+"h": 28,
+"rojo": false,
+"palabra": "primario",
+"sim": 0.9996391917179273,
+"score": 0.7547394269517462
+},
+{
+"ch": "r",
+"f": "frente_06_0631",
+"base": 25,
+"w": 16,
+"h": 26,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9989301256657575,
+"score": 0.8679907486418851
+},
+{
+"ch": "r",
+"f": "frente_05_0641",
+"base": 27,
+"w": 14,
+"h": 26,
+"rojo": false,
+"palabra": "receptora",
+"sim": 0.9988483327211143,
+"score": 0.8416314062080402
+},
+{
+"ch": "r",
+"f": "frente_09_0907",
+"base": 27,
+"w": 14,
+"h": 28,
+"rojo": false,
+"palabra": "naturales",
+"sim": 0.9893279794416016,
+"score": 0.8627494005537558
+},
+{
+"ch": "r",
+"f": "frente_03_0372",
+"base": 26,
+"w": 12,
+"h": 26,
+"rojo": false,
+"palabra": "rol",
+"sim": 0.9880980321653785,
+"score": 0.8794354646211489
+},
+{
+"ch": "r",
+"f": "reverso_10_1376",
+"base": 26,
+"w": 12,
+"h": 29,
+"rojo": false,
+"palabra": "europa",
+"sim": 0.9880774900572542,
+"score": 0.8474219883144973
+},
+{
+"ch": "r",
+"f": "reverso_07_0855",
+"base": 27,
+"w": 16,
+"h": 27,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9825769898525398,
+"score": 0.8680471300190725
+},
+{
+"ch": "r",
+"f": "frente_14_0806",
+"base": 25,
+"w": 10,
+"h": 26,
+"rojo": false,
+"palabra": "Argentina",
+"sim": 0.9799388492722868,
+"score": 0.8641884590937388
+},
+{
+"ch": "r",
+"f": "reverso_03_0510",
+"base": 24,
+"w": 10,
+"h": 27,
+"rojo": false,
+"palabra": "perifericas",
+"sim": 0.9753746601971875,
+"score": 0.8657301331796121
+},
+{
+"ch": "r",
+"f": "frente_04_0910",
+"base": 26,
+"w": 18,
+"h": 27,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9728062452979807,
+"score": 0.8371930496172562
+},
+{
+"ch": "r",
+"f": "frente_18_1286",
+"base": 21,
+"w": 12,
+"h": 22,
+"rojo": false,
+"palabra": "britanico,",
+"sim": 0.9707857183776736,
+"score": 0.8422752648054539
+},
+{
+"ch": "r",
+"f": "frente_08_0377",
+"base": 26,
+"w": 18,
+"h": 27,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9701080384593814,
+"score": 0.8634195120616203
+}
+],
+"s": [
+{
+"ch": "s",
+"f": "frente_04_1142",
+"base": 31,
+"w": 17,
+"h": 33,
+"rojo": false,
+"palabra": "primas",
+"sim": 0.999999956372061,
+"score": 0.8090313562913727
+},
+{
+"ch": "s",
+"f": "frente_12_1568",
+"base": 30,
+"w": 11,
+"h": 28,
+"rojo": false,
+"palabra": "gobiernos",
+"sim": 0.9999999229034396,
+"score": 0.7767383749956577
+},
+{
+"ch": "s",
+"f": "frente_12_0198",
+"base": 27,
+"w": 17,
+"h": 28,
+"rojo": false,
+"palabra": "minas",
+"sim": 0.9999999173818137,
+"score": 0.8399596597247552
+},
+{
+"ch": "s",
+"f": "frente_12_1786",
+"base": 30,
+"w": 19,
+"h": 31,
+"rojo": false,
+"palabra": "¤Entonces",
+"sim": 0.9999998630860871,
+"score": 0.8329806415318848
+},
+{
+"ch": "s",
+"f": "frente_03_0177",
+"base": 30,
+"w": 16,
+"h": 29,
+"rojo": false,
+"palabra": "tesis",
+"sim": 0.999999763136145,
+"score": 0.8326805767558586
+},
+{
+"ch": "s",
+"f": "frente_08_1473",
+"base": 28,
+"w": 17,
+"h": 31,
+"rojo": false,
+"palabra": "productos",
+"sim": 0.9999989081138231,
+"score": 0.7955878594671814
+},
+{
+"ch": "s",
+"f": "frente_12_1188",
+"base": 28,
+"w": 13,
+"h": 28,
+"rojo": false,
+"palabra": "prestamos",
+"sim": 0.9999975253363836,
+"score": 0.8614894313476523
+},
+{
+"ch": "s",
+"f": "frente_09_0961",
+"base": 28,
+"w": 14,
+"h": 29,
+"rojo": false,
+"palabra": "naturales",
+"sim": 0.9997886789833588,
+"score": 0.8250831791177218
+},
+{
+"ch": "s",
+"f": "frente_08_0427",
+"base": 26,
+"w": 16,
+"h": 27,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9997851021418569,
+"score": 0.8326694394333257
+},
+{
+"ch": "s",
+"f": "frente_04_0964",
+"base": 30,
+"w": 12,
+"h": 26,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9990133300481807,
+"score": 0.7617868869013122
+},
+{
+"ch": "s",
+"f": "frente_12_1356",
+"base": 26,
+"w": 14,
+"h": 29,
+"rojo": false,
+"palabra": "los",
+"sim": 0.9977071258278905,
+"score": 0.8317083388706193
+},
+{
+"ch": "s",
+"f": "frente_11_0629",
+"base": 27,
+"w": 13,
+"h": 29,
+"rojo": true,
+"palabra": "migrantes",
+"sim": 0.9914935446578298,
+"score": 0.8282773590931334
+},
+{
+"ch": "s",
+"f": "frente_08_1284",
+"base": 26,
+"w": 14,
+"h": 26,
+"rojo": false,
+"palabra": "pocos",
+"sim": 0.9894914902136215,
+"score": 0.8646410722443155
+},
+{
+"ch": "s",
+"f": "frente_08_1706",
+"base": 26,
+"w": 13,
+"h": 31,
+"rojo": false,
+"palabra": "primarios",
+"sim": 0.9891967059029807,
+"score": 0.7741939331826043
+},
+{
+"ch": "s",
+"f": "frente_13_1360",
+"base": 27,
+"w": 14,
+"h": 29,
+"rojo": false,
+"palabra": "migrantes",
+"sim": 0.9860327364314003,
+"score": 0.8439342991494402
+},
+{
+"ch": "s",
+"f": "reverso_13_0146",
+"base": 28,
+"w": 14,
+"h": 29,
+"rojo": false,
+"palabra": "Casa",
+"sim": 0.978924284549857,
+"score": 0.8308689315323615
+},
+{
+"ch": "s",
+"f": "reverso_06_0710",
+"base": 25,
+"w": 12,
+"h": 27,
+"rojo": false,
+"palabra": "mercados",
+"sim": 0.9773981115755869,
+"score": 0.8685504043574651
+},
+{
+"ch": "s",
+"f": "frente_17_1571",
+"base": 24,
+"w": 13,
+"h": 24,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9771941910621543,
+"score": 0.8605218182620169
+},
+{
+"ch": "s",
+"f": "frente_03_0153",
+"base": 29,
+"w": 14,
+"h": 28,
+"rojo": false,
+"palabra": "tesis",
+"sim": 0.9741915607479948,
+"score": 0.8441417030670638
+},
+{
+"ch": "s",
+"f": "reverso_03_0558",
+"base": 26,
+"w": 13,
+"h": 26,
+"rojo": false,
+"palabra": "perifericas",
+"sim": 0.9736769708276816,
+"score": 0.8306067454900267
+},
+{
+"ch": "s",
+"f": "reverso_12_1089",
+"base": 29,
+"w": 19,
+"h": 31,
+"rojo": false,
+"palabra": "paris",
+"sim": 0.9657153165381682,
+"score": 0.8558301751275338
+},
+{
+"ch": "s",
+"f": "reverso_06_0367",
+"base": 24,
+"w": 19,
+"h": 25,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9632119032882547,
+"score": 0.8338676472746257
+}
+],
+"t": [
+{
+"ch": "t",
+"f": "frente_17_1447",
+"base": 36,
+"w": 12,
+"h": 31,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.999999749173794,
+"score": 0.7923481173762215
+},
+{
+"ch": "t",
+"f": "reverso_08_0148",
+"base": 41,
+"w": 14,
+"h": 42,
+"rojo": false,
+"palabra": "(Salitre",
+"sim": 0.9999995488356697,
+"score": 0.8664043076019509
+},
+{
+"ch": "t",
+"f": "frente_03_0121",
+"base": 39,
+"w": 12,
+"h": 38,
+"rojo": false,
+"palabra": "tesis",
+"sim": 0.9999951628649861,
+"score": 0.8206876165094774
+},
+{
+"ch": "t",
+"f": "reverso_10_1035",
+"base": 38,
+"w": 18,
+"h": 39,
+"rojo": false,
+"palabra": "optimismo",
+"sim": 0.999991786574889,
+"score": 0.788380496331342
+},
+{
+"ch": "t",
+"f": "frente_09_0112",
+"base": 46,
+"w": 14,
+"h": 50,
+"rojo": false,
+"palabra": "tenia",
+"sim": 0.9988057567351223,
+"score": 0.8306271359586921
+},
+{
+"ch": "t",
+"f": "reverso_13_1270",
+"base": 37,
+"w": 12,
+"h": 39,
+"rojo": false,
+"palabra": "departamentos",
+"sim": 0.9984248406041445,
+"score": 0.8468279394507252
+},
+{
+"ch": "t",
+"f": "frente_06_1276",
+"base": 39,
+"w": 12,
+"h": 40,
+"rojo": false,
+"palabra": "dependiente",
+"sim": 0.9912838359004397,
+"score": 0.8472205282205548
+},
+{
+"ch": "t",
+"f": "frente_11_0313",
+"base": 40,
+"w": 16,
+"h": 40,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9909538902946258,
+"score": 0.8546132086954609
+},
+{
+"ch": "t",
+"f": "frente_04_0229",
+"base": 46,
+"w": 14,
+"h": 48,
+"rojo": false,
+"palabra": "exportadora",
+"sim": 0.987091512078029,
+"score": 0.8583654093789722
+},
+{
+"ch": "t",
+"f": "frente_05_0856",
+"base": 43,
+"w": 14,
+"h": 45,
+"rojo": false,
+"palabra": "capital",
+"sim": 0.986557856468091,
+"score": 0.8416550599434887
+},
+{
+"ch": "t",
+"f": "frente_11_0595",
+"base": 46,
+"w": 14,
+"h": 47,
+"rojo": true,
+"palabra": "migrantes",
+"sim": 0.9848078544725379,
+"score": 0.8678763588141273
+},
+{
+"ch": "t",
+"f": "frente_04_0876",
+"base": 44,
+"w": 12,
+"h": 44,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.984107815204931,
+"score": 0.8212664169511648
+},
+{
+"ch": "t",
+"f": "frente_06_0813",
+"base": 41,
+"w": 10,
+"h": 41,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9837383639467989,
+"score": 0.8421521004368714
+},
+{
+"ch": "t",
+"f": "reverso_07_1033",
+"base": 38,
+"w": 10,
+"h": 34,
+"rojo": false,
+"palabra": "crecimiento",
+"sim": 0.9836984934183394,
+"score": 0.8556125286066463
+},
+{
+"ch": "t",
+"f": "frente_08_0343",
+"base": 53,
+"w": 12,
+"h": 54,
+"rojo": false,
+"palabra": "materias",
+"sim": 0.9815944703448047,
+"score": 0.7959495762819356
+},
+{
+"ch": "t",
+"f": "reverso_13_1128",
+"base": 38,
+"w": 14,
+"h": 39,
+"rojo": false,
+"palabra": "departamentos",
+"sim": 0.9806327049869485,
+"score": 0.7960843720838531
+},
+{
+"ch": "t",
+"f": "frente_11_0885",
+"base": 42,
+"w": 16,
+"h": 42,
+"rojo": true,
+"palabra": "capital",
+"sim": 0.9695843861916326,
+"score": 0.8634049469959963
+},
+{
+"ch": "t",
+"f": "frente_17_0552",
+"base": 36,
+"w": 16,
+"h": 38,
+"rojo": false,
+"palabra": "concentrada",
+"sim": 0.9686801968049799,
+"score": 0.8231662249661552
+},
+{
+"ch": "t",
+"f": "reverso_06_0211",
+"base": 36,
+"w": 12,
+"h": 40,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9665188452640335,
+"score": 0.8228607625551513
+},
+{
+"ch": "t",
+"f": "reverso_04_1238",
+"base": 38,
+"w": 10,
+"h": 38,
+"rojo": false,
+"palabra": "industrial",
+"sim": 0.9643993321417532,
+"score": 0.780079665474404
+},
+{
+"ch": "t",
+"f": "frente_13_0771",
+"base": 39,
+"w": 14,
+"h": 40,
+"rojo": false,
+"palabra": "United",
+"sim": 0.9634203365264732,
+"score": 0.8155330874375499
+},
+{
+"ch": "t",
+"f": "frente_12_1700",
+"base": 40,
+"w": 16,
+"h": 43,
+"rojo": false,
+"palabra": "¤Entonces",
+"sim": 0.9594154934155964,
+"score": 0.8610076073695068
+},
+{
+"ch": "t",
+"f": "frente_18_0866",
+"base": 47,
+"w": 14,
+"h": 41,
+"rojo": false,
+"palabra": "autonomia",
+"sim": 0.95192731041812,
+"score": 0.795281856445295
+},
+{
+"ch": "t",
+"f": "frente_12_1094",
+"base": 47,
+"w": 12,
+"h": 42,
+"rojo": false,
+"palabra": "prestamos",
+"sim": 0.9492004563324681,
+"score": 0.7636466494981335
+}
+],
+"u": [
+{
+"ch": "u",
+"f": "frente_03_1162",
+"base": 30,
+"w": 18,
+"h": 30,
+"rojo": false,
+"palabra": "una",
+"sim": 0.9999979024997198,
+"score": 0.7756978903108834
+},
+{
+"ch": "u",
+"f": "reverso_10_1354",
+"base": 23,
+"w": 22,
+"h": 25,
+"rojo": false,
+"palabra": "europa",
+"sim": 0.998951471114613,
+"score": 0.7912949843640541
+},
+{
+"ch": "u",
+"f": "frente_13_0872",
+"base": 29,
+"w": 20,
+"h": 32,
+"rojo": false,
+"palabra": "Fruit)",
+"sim": 0.9475714640688792,
+"score": 0.7582859413583182
+},
+{
+"ch": "u",
+"f": "frente_05_1442",
+"base": 29,
+"w": 20,
+"h": 29,
+"rojo": false,
+"palabra": "consecuencia",
+"sim": 0.9179789694269387,
+"score": 0.7720949805467948
+},
+{
+"ch": "u",
+"f": "frente_17_0762",
+"base": 24,
+"w": 24,
+"h": 25,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.8989863692971397,
+"score": 0.7537042611892641
+},
+{
+"ch": "u",
+"f": "frente_08_1389",
+"base": 26,
+"w": 20,
+"h": 31,
+"rojo": false,
+"palabra": "productos",
+"sim": 0.8596140733249553,
+"score": 0.7618306061074176
+},
+{
+"ch": "u",
+"f": "frente_06_1437",
+"base": 26,
+"w": 22,
+"h": 32,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.7637151693099318,
+"score": 0.6890349145923097
+}
+],
+"v": [
+{
+"ch": "v",
+"f": "frente_13_0400",
+"base": 26,
+"w": 14,
+"h": 26,
+"rojo": false,
+"palabra": "enclaves",
+"sim": 0.9870326987711378,
+"score": 0.820949720808746
+},
+{
+"ch": "v",
+"f": "reverso_03_1792",
+"base": 29,
+"w": 22,
+"h": 29,
+"rojo": false,
+"palabra": "proveedoras",
+"sim": 0.9853728563675777,
+"score": 0.8055320442008187
+},
+{
+"ch": "v",
+"f": "frente_06_1417",
+"base": 25,
+"w": 20,
+"h": 31,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.9253564897010982,
+"score": 0.822871308900401
+},
+{
+"ch": "v",
+"f": "frente_17_0746",
+"base": 23,
+"w": 16,
+"h": 24,
+"rojo": false,
+"palabra": "vulnerable",
+"sim": 0.8416971233343815,
+"score": 0.8405442019106181
+},
+{
+"ch": "v",
+"f": "frente_09_0278",
+"base": 24,
+"w": 12,
+"h": 27,
+"rojo": false,
+"palabra": "ventaja",
+"sim": 0.8284497725365035,
+"score": 0.82103740793223
+},
+{
+"ch": "v",
+"f": "reverso_13_0476",
+"base": 16,
+"w": 20,
+"h": 22,
+"rojo": false,
+"palabra": "Chaves",
+"sim": 0.656755577620866,
+"score": 0.7037780119139253
+}
+],
+"x": [
+{
+"ch": "x",
+"f": "reverso_11_1839",
+"base": 24,
+"w": 16,
+"h": 25,
+"rojo": false,
+"palabra": "exportadoras",
+"sim": 0.999999824376826,
+"score": 0.9003409980344674
+},
+{
+"ch": "x",
+"f": "frente_16_0123",
+"base": 25,
+"w": 18,
+"h": 26,
+"rojo": false,
+"palabra": "exportacion",
+"sim": 0.9999997309084472,
+"score": 0.9294766745845275
+},
+{
+"ch": "x",
+"f": "reverso_06_0149",
+"base": 22,
+"w": 18,
+"h": 25,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9981952493475394,
+"score": 0.87801815463649
+},
+{
+"ch": "x",
+"f": "reverso_09_0207",
+"base": 28,
+"w": 18,
+"h": 30,
+"rojo": false,
+"palabra": "exportaciones)",
+"sim": 0.9909358824529211,
+"score": 0.9149099387403741
+},
+{
+"ch": "x",
+"f": "reverso_07_1362",
+"base": 28,
+"w": 16,
+"h": 30,
+"rojo": false,
+"palabra": "exportar",
+"sim": 0.9878348435487124,
+"score": 0.9258015315156036
+},
+{
+"ch": "x",
+"f": "frente_17_1385",
+"base": 29,
+"w": 22,
+"h": 32,
+"rojo": false,
+"palabra": "exportaciones",
+"sim": 0.9460213293128374,
+"score": 0.8979737341279639
+}
+],
+"y": [
+{
+"ch": "y",
+"f": "frente_05_0940",
+"base": 27,
+"w": 30,
+"h": 66,
+"rojo": false,
+"palabra": "y",
+"sim": 0.9999999643893716,
+"score": 0.6522874582122855
+},
+{
+"ch": "y",
+"f": "frente_06_1347",
+"base": 26,
+"w": 29,
+"h": 65,
+"rojo": false,
+"palabra": "y",
+"sim": 0.9999999376251046,
+"score": 0.6860189958104227
+},
+{
+"ch": "y",
+"f": "frente_11_0388",
+"base": 26,
+"w": 27,
+"h": 65,
+"rojo": true,
+"palabra": "y",
+"sim": 0.999999846838111,
+"score": 0.7135119530383609
+},
+{
+"ch": "y",
+"f": "frente_13_0970",
+"base": 24,
+"w": 22,
+"h": 53,
+"rojo": false,
+"palabra": "y",
+"sim": 0.9999997814552353,
+"score": 0.6286813133916217
+},
+{
+"ch": "y",
+"f": "reverso_10_0936",
+"base": 25,
+"w": 28,
+"h": 54,
+"rojo": false,
+"palabra": "y",
+"sim": 0.9999997742821107,
+"score": 0.6860937571924772
+},
+{
+"ch": "y",
+"f": "frente_12_0241",
+"base": 19,
+"w": 25,
+"h": 46,
+"rojo": false,
+"palabra": "y",
+"sim": 0.999999732491423,
+"score": 0.6495834741385988
+}
+],
+"A": [
+{
+"ch": "A",
+"f": "reverso_09_0485",
+"base": 33,
+"w": 34,
+"h": 37,
+"rojo": false,
+"palabra": "AL",
+"sim": 0.9999998395952115
+},
+{
+"ch": "A",
+"f": "frente_08_0683",
+"base": 42,
+"w": 34,
+"h": 44,
+"rojo": false,
+"palabra": "AL",
+"sim": 0.9999986674972078
+},
+{
+"ch": "A",
+"f": "frente_03_0537",
+"base": 44,
+"w": 40,
+"h": 51,
+"rojo": false,
+"palabra": "AL",
+"sim": 0.987813975770783
+}
+],
+"B": [
+{
+"ch": "B",
+"f": "frente_05_0426",
+"base": 50,
+"w": 34,
+"h": 56,
+"rojo": false,
+"palabra": "B)",
+"sim": 0.9999999554687737
+}
+],
+"C": [
+{
+"ch": "C",
+"f": "frente_00_0303",
+"base": 34,
+"w": 26,
+"h": 47,
+"rojo": true,
+"palabra": "Cual",
+"sim": 0.9990800910286194
+},
+{
+"ch": "C",
+"f": "reverso_13_0092",
+"base": 31,
+"w": 26,
+"h": 33,
+"rojo": false,
+"palabra": "Casa",
+"sim": 0.9584042845792937
+},
+{
+"ch": "C",
+"f": "reverso_13_0400",
+"base": 27,
+"w": 26,
+"h": 28,
+"rojo": false,
+"palabra": "Chaves",
+"sim": 0.8301146406804207
+}
+],
+"D": [
+{
+"ch": "D",
+"f": "frente_13_0139",
+"base": 38,
+"w": 26,
+"h": 39,
+"rojo": false,
+"palabra": "IED",
+"sim": null
+}
+],
+"E": [
+{
+"ch": "E",
+"f": "frente_13_0111",
+"base": 39,
+"w": 28,
+"h": 40,
+"rojo": false,
+"palabra": "IED",
+"sim": 0.9999364207428422
+},
+{
+"ch": "E",
+"f": "frente_03_0301",
+"base": 43,
+"w": 36,
+"h": 47,
+"rojo": false,
+"palabra": "<<El",
+"sim": 0.9224652811049638
+},
+{
+"ch": "E",
+"f": "reverso_04_1503",
+"base": 31,
+"w": 20,
+"h": 35,
+"rojo": false,
+"palabra": "EEUU)",
+"sim": 0.6176446359236961
+}
+],
+"F": [
+{
+"ch": "F",
+"f": "frente_13_0844",
+"base": 37,
+"w": 16,
+"h": 39,
+"rojo": false,
+"palabra": "Fruit)",
+"sim": null
+}
+],
+"G": [
+{
+"ch": "G",
+"f": "frente_03_0849",
+"base": 46,
+"w": 26,
+"h": 48,
+"rojo": false,
+"palabra": "PG",
+"sim": 0.9999999438144094
+},
+{
+"ch": "G",
+"f": "reverso_13_0212",
+"base": 35,
+"w": 22,
+"h": 36,
+"rojo": false,
+"palabra": "Gath",
+"sim": 0.7065157682330756
+}
+],
+"I": [
+{
+"ch": "I",
+"f": "frente_13_0085",
+"base": 37,
+"w": 26,
+"h": 37,
+"rojo": false,
+"palabra": "IED",
+"sim": null
+}
+],
+"L": [
+{
+"ch": "L",
+"f": "frente_08_0717",
+"base": 38,
+"w": 14,
+"h": 40,
+"rojo": false,
+"palabra": "AL",
+"sim": 0.9999999139482584
+},
+{
+"ch": "L",
+"f": "frente_03_0577",
+"base": 45,
+"w": 23,
+"h": 50,
+"rojo": false,
+"palabra": "AL",
+"sim": 0.569332617400522
+}
+],
+"P": [
+{
+"ch": "P",
+"f": "frente_03_0827",
+"base": 50,
+"w": 22,
+"h": 52,
+"rojo": false,
+"palabra": "PG",
+"sim": 0.9999986504713604
+},
+{
+"ch": "P",
+"f": "frente_00_0184",
+"base": 50,
+"w": 28,
+"h": 56,
+"rojo": true,
+"palabra": "P11",
+"sim": 0.9999981669647093
+}
+],
+"1": [
+{
+"ch": "1",
+"f": "frente_00_0212",
+"base": 42,
+"w": 16,
+"h": 48,
+"rojo": true,
+"palabra": "P11",
+"sim": null
+},
+{
+"ch": "1",
+"f": "frente_00_0228",
+"base": 48,
+"w": 13,
+"h": 53,
+"rojo": true,
+"palabra": "P11",
+"sim": null
+},
+{
+"ch": "1",
+"f": "frente_18_0042",
+"base": 33,
+"w": 22,
+"h": 33,
+"rojo": false,
+"palabra": "(1913",
+"sim": null
+},
+{
+"ch": "1",
+"f": "frente_18_0096",
+"base": 28,
+"w": 18,
+"h": 29,
+"rojo": false,
+"palabra": "(1913",
+"sim": null
+},
+{
+"ch": "1",
+"f": "reverso_06_0766",
+"base": 27,
+"w": 18,
+"h": 46,
+"rojo": false,
+"palabra": "(1913)",
+"sim": null
+},
+{
+"ch": "1",
+"f": "reverso_06_0810",
+"base": 26,
+"w": 16,
+"h": 27,
+"rojo": false,
+"palabra": "(1913)",
+"sim": null
+}
+],
+"2": [
+{
+"ch": "2",
+"f": "reverso_09_0687",
+"base": 30,
+"w": 34,
+"h": 32,
+"rojo": false,
+"palabra": "91,2%",
+"sim": null
+}
+],
+"3": [
+{
+"ch": "3",
+"f": "frente_18_0114",
+"base": 31,
+"w": 26,
+"h": 35,
+"rojo": false,
+"palabra": "(1913",
+"sim": null
+},
+{
+"ch": "3",
+"f": "reverso_06_0826",
+"base": 40,
+"w": 22,
+"h": 40,
+"rojo": false,
+"palabra": "(1913)",
+"sim": null
+}
+],
+"4": [
+{
+"ch": "4",
+"f": "frente_17_1811",
+"base": 38,
+"w": 24,
+"h": 33,
+"rojo": false,
+"palabra": "4",
+"sim": null
+},
+{
+"ch": "4",
+"f": "reverso_06_0500",
+"base": 33,
+"w": 23,
+"h": 41,
+"rojo": false,
+"palabra": "4",
+"sim": null
+}
+],
+"7": [
+{
+"ch": "7",
+"f": "frente_17_0997",
+"base": 34,
+"w": 28,
+"h": 37,
+"rojo": false,
+"palabra": "70,8%",
+"sim": null
+},
+{
+"ch": "7",
+"f": "reverso_10_1695",
+"base": 23,
+"w": 22,
+"h": 26,
+"rojo": false,
+"palabra": "c.1871",
+"sim": null
+}
+],
+"8": [
+{
+"ch": "8",
+"f": "frente_17_1069",
+"base": 34,
+"w": 26,
+"h": 36,
+"rojo": false,
+"palabra": "70,8%",
+"sim": null
+},
+{
+"ch": "8",
+"f": "frente_18_0343",
+"base": 37,
+"w": 18,
+"h": 38,
+"rojo": false,
+"palabra": "87,9%)",
+"sim": null
+},
+{
+"ch": "8",
+"f": "reverso_10_1677",
+"base": 22,
+"w": 18,
+"h": 26,
+"rojo": false,
+"palabra": "c.1871",
+"sim": null
+}
+],
+"9": [
+{
+"ch": "9",
+"f": "frente_18_0064",
+"base": 35,
+"w": 32,
+"h": 36,
+"rojo": false,
+"palabra": "(1913",
+"sim": null
+},
+{
+"ch": "9",
+"f": "reverso_06_0784",
+"base": 36,
+"w": 26,
+"h": 39,
+"rojo": false,
+"palabra": "(1913)",
+"sim": null
+},
+{
+"ch": "9",
+"f": "reverso_09_0619",
+"base": 36,
+"w": 32,
+"h": 39,
+"rojo": false,
+"palabra": "91,2%",
+"sim": null
+}
+],
+"%": [
+{
+"ch": "%",
+"f": "frente_17_1095",
+"base": 29,
+"w": 36,
+"h": 30,
+"rojo": false,
+"palabra": "70,8%",
+"sim": null
+}
+],
+"&": [
+{
+"ch": "&",
+"f": "reverso_13_0332",
+"base": 37,
+"w": 39,
+"h": 43,
+"rojo": false,
+"palabra": "&",
+"sim": null
+}
+],
+"(": [
+{
+"ch": "(",
+"f": "frente_13_0488",
+"base": 35,
+"w": 16,
+"h": 43,
+"rojo": false,
+"palabra": "(Anaconda,",
+"sim": null
+},
+{
+"ch": "(",
+"f": "frente_18_0024",
+"base": 46,
+"w": 18,
+"h": 52,
+"rojo": false,
+"palabra": "(1913",
+"sim": null
+},
+{
+"ch": "(",
+"f": "frente_18_1037",
+"base": 44,
+"w": 22,
+"h": 45,
+"rojo": false,
+"palabra": "(embajador",
+"sim": null
+},
+{
+"ch": "(",
+"f": "reverso_08_0074",
+"base": 45,
+"w": 10,
+"h": 62,
+"rojo": false,
+"palabra": "(Salitre",
+"sim": null
+}
+],
+")": [
+{
+"ch": ")",
+"f": "frente_04_0460",
+"base": 50,
+"w": 17,
+"h": 63,
+"rojo": false,
+"palabra": "A)",
+"sim": null
+},
+{
+"ch": ")",
+"f": "frente_05_0460",
+"base": 47,
+"w": 14,
+"h": 66,
+"rojo": false,
+"palabra": "B)",
+"sim": null
+},
+{
+"ch": ")",
+"f": "frente_06_0456",
+"base": 43,
+"w": 16,
+"h": 57,
+"rojo": false,
+"palabra": "C)",
+"sim": null
+},
+{
+"ch": ")",
+"f": "frente_13_0922",
+"base": 51,
+"w": 15,
+"h": 53,
+"rojo": false,
+"palabra": "Fruit)",
+"sim": null
+},
+{
+"ch": ")",
+"f": "reverso_06_0848",
+"base": 41,
+"w": 17,
+"h": 51,
+"rojo": false,
+"palabra": "(1913)",
+"sim": null
+},
+{
+"ch": ")",
+"f": "reverso_09_0403",
+"base": 37,
+"w": 20,
+"h": 51,
+"rojo": false,
+"palabra": "exportaciones)",
+"sim": null
+}
+],
+",": [
+{
+"ch": ",",
+"f": "reverso_08_0220",
+"base": 4,
+"w": 7,
+"h": 15,
+"rojo": false,
+"palabra": ",",
+"sim": null
+}
+],
+".": [
+{
+"ch": ".",
+"f": "reverso_06_0892",
+"base": 23,
+"w": 7,
+"h": 9,
+"rojo": false,
+"palabra": ".",
+"sim": null
+},
+{
+"ch": ".",
+"f": "reverso_09_0453",
+"base": 15,
+"w": 5,
+"h": 6,
+"rojo": false,
+"palabra": ".",
+"sim": null
+},
+{
+"ch": ".",
+"f": "reverso_10_1651",
+"base": 5,
+"w": 8,
+"h": 3,
+"rojo": false,
+"palabra": "c.1871",
+"sim": null
+}
+],
+":": [
+{
+"ch": ":",
+"f": "frente_08_0656",
+"base": 29,
+"w": 6,
+"h": 21,
+"rojo": false,
+"palabra": ":",
+"sim": null
+},
+{
+"ch": ":",
+"f": "frente_11_0674",
+"base": 30,
+"w": 6,
+"h": 26,
+"rojo": true,
+"palabra": ":",
+"sim": null
+},
+{
+"ch": ":",
+"f": "reverso_03_0601",
+"base": 30,
+"w": 5,
+"h": 23,
+"rojo": false,
+"palabra": ":",
+"sim": null
+},
+{
+"ch": ":",
+"f": "reverso_07_0725",
+"base": 27,
+"w": 7,
+"h": 22,
+"rojo": true,
+"palabra": ":",
+"sim": null
+}
+],
+"<": [
+{
+"ch": "<",
+"f": "frente_03_0263",
+"base": 33,
+"w": 16,
+"h": 28,
+"rojo": false,
+"palabra": "<<El",
+"sim": null
+},
+{
+"ch": "<",
+"f": "frente_03_0279",
+"base": 33,
+"w": 22,
+"h": 32,
+"rojo": false,
+"palabra": "<<El",
+"sim": null
+}
+],
+">": [
+{
+"ch": ">",
+"f": "frente_06_1616",
+"base": 39,
+"w": 20,
+"h": 40,
+"rojo": false,
+"palabra": ">>",
+"sim": null
+},
+{
+"ch": ">",
+"f": "frente_06_1636",
+"base": 39,
+"w": 17,
+"h": 40,
+"rojo": false,
+"palabra": ">>",
+"sim": null
+}
+]
+}

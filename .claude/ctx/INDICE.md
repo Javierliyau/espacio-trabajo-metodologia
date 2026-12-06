@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132211.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 17:40. 583 archivos, ~132498.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -29,7 +29,12 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 90.8k | 4049 | `trabajo/econometria-ii-demre/trabajo-08.log` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 6 L103; ℹ 317,690 more rows L116; +20 |
 | ⚠ 88.2k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/7-estadisticas-seleccion/ADM2026_INDICADORES_POR_CARRERA_PROMEDIO_OBLIGATORIAS_20260116.csv` |  |
 | ⚠ 86.8k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/6-oferta-academica/OfertaAcadémica_Admisión2026.csv` |  |
+| ⚠ 48.3k | 1 | `trabajo/motor-fichas/glifos/banco.json` |  |
+| ⚠ 39.3k | 1 | `trabajo/motor-fichas/glifos/banco_ok.json` |  |
+| ⚠ 32.4k | 2231 | `trabajo/macro/respaldo-motor-2026-12-06/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; ---------------------------------------- L68; ---------------------------------------- L114; ---------------------------------------- L255; ---------------------------------------- L425; ---------------------------------------- L546; ---------------------------------------- L600; +32 |
 | ⚠ 30.6k | 1742 | `trabajo/hist-pred/L9.txt` |  |
+| ⚠ 29.0k | 2779 | `trabajo/micro-txt/o6.txt` |  |
+| ⚠ 29.0k | 2779 | `trabajo/micro-txt/o6u.txt` |  |
 | ⚠ 28.8k | 2004 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; ---------------------------------------- L68; ---------------------------------------- L114; ---------------------------------------- L234; ---------------------------------------- L398; ---------------------------------------- L519; ---------------------------------------- L573; +31 |
 | ⚠ 25.2k | 1 | `trabajo/macro/datos-africa/NY.GDP.PCAP.KD.json` |  |
 | ⚠ 25.1k | 1 | `trabajo/macro/datos-africa/NE.GDI.TOTL.ZS.json` |  |
@@ -41,7 +46,9 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 17.6k | 1037 | `trabajo/hist-pred/L10.txt` |  |
 | ⚠ 17.5k | 1221 | `trabajo/overleaf-etapa1/log.txt` |  |
 | ⚠ 17.0k | 1237 | `trabajo/guia-maxi.txt` |  |
+| ⚠ 15.8k | 3951 | `trabajo/motor-fichas/glifos/banco_final.json` |  |
 | ⚠ 14.6k | 1367 | `trabajo/overleaf-etapa1/presentacion-grupo.log` |  |
+| ⚠ 14.5k | 1027 | `trabajo/macro/respaldo-motor-2026-12-06/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L543; ---------------------------------------- L600; ---------------------------------------- L711; +9 |
 | ⚠ 14.3k | 1180 | `trabajo/eco-laminas/2026-10-08-clase-respuesta-binaria-roc-v2.txt` |  |
 | ⚠ 14.2k | 1019 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L539; ---------------------------------------- L596; ---------------------------------------- L707; +9 |
 | ⚠ 14.1k | 1058 | `trabajo/eco-laminas/2026-10-15-clase-metodos-scoring.txt` |  |
@@ -51,6 +58,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 12.2k | 430 | `trabajo/macro/pb/pb-antes.tex` |  |
 | ⚠ 12.1k | 966 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.log` |  |
 | ⚠ 12.0k | 995 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.log` |  |
+| ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5.txt` |  |
+| ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5u.txt` |  |
 | ⚠ 11.8k | 1086 | `trabajo/overleaf-etapa1/prueba.log` |  |
 | ⚠ 11.5k | 1032 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.log` |  |
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
@@ -91,6 +100,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 8.6k | 330 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.tex` |  |
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
 | ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
+| ⚠ 8.0k | 615 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ======================= trazos sintético L47; ======================= banco de glifos  L129; ======================= lectura del form L274; ======================= composición ==== L339; ======================= papel, renglones L504; ======================= principal ====== L567 |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_tal_cual.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
@@ -111,6 +121,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 6.2k | 213 | `trabajo/sociologia/miniclase-durkheim.html` |  |
 | ⚠ 6.2k | 423 | `trabajo/tp-econometria-i.txt` |  |
 | ⚠ 6.2k | 543 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david-entrega.log` |  |
+| ⚠ 6.2k | 1 | `trabajo/motor-fichas/glifos/plantillas.json` |  |
 | ⚠ 6.1k | 536 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-consenso.log` |  |
 | ⚠ 6.0k | 518 | `trabajo/overleaf-etapa1/abrir-en-overleaf.html` |  |
 | ⚠ 6.0k | 465 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-postulantes.tex` |  |
@@ -139,12 +150,15 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | ⚠ 4.8k | 297 | `trabajo/nota-r-david/David_Econometria_Etapa2_Mejorado.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +32 |
 | ⚠ 4.7k | 298 | `trabajo/nota-r-david/parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +32 |
 | ⚠ 4.7k | 320 | `trabajo/tex-benja/log.txt` |  |
+| ⚠ 4.7k | 600 | `trabajo/macro/respaldo-motor-2026-12-06/indice.json` |  |
 | ⚠ 4.7k | 315 | `trabajo/econometria-ii-estudio/build.log` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
 | ⚠ 4.6k | 344 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.txt` |  |
 | ⚠ 4.5k | 283 | `trabajo/ficha-streaming/log2.txt` |  |
+| ⚠ 4.5k | 181 | `trabajo/macro/respaldo-motor-2026-12-06/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L98; Límites de Gemini L175 |
 | ⚠ 4.4k | 214 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.tex` |  |
+| ⚠ 4.4k | 302 | `trabajo/p.log` |  |
 | ⚠ 4.3k | 570 | `trabajo/micro/respaldo-motor-2026-11-01/banco/indice.json` |  |
 | ⚠ 4.3k | 97 | `trabajo/espaciado/plan_conjunto_v1_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L19; 3. Inventario de Micro L41; 4. Las sesiones, día a día L57; 5. Jueves 12, minuto a minuto L73; 6. Reglas de ajuste L87; 7. Cómo se calculó L95 |
 | ⚠ 4.2k | 329 | `trabajo/eco-laminas/sel.txt` |  |
@@ -204,6 +218,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 2.4k | 69 | `trabajo/econometria-ii-etapa2/informe-salidas/tramos-woebin.csv` |  |
 | 2.3k | 152 | `trabajo/overleaf-etapa1/lo-que-digo-javier.md` | Lo que digo yo (Javier) L1; Lámina 3 · Fuentes de datos L3; Lámina 9 · Descriptivas (solo si sigue e L13; Lámina 10 · Conclusiones L19; Lámina 11 · Cierre L26; Todas las preguntas que podría hacer el  L33; A. Población y N L37; B. Variable de respuesta L63; +4 |
 | 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
+| 2.3k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.json` |  |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
 | 2.2k | 194 | `trabajo/2026-11-29-formulario-volumenes-areas.tex` |  |
@@ -219,6 +234,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 2.0k | 124 | `trabajo/econometria/2026-12-05-E9-paso-a-paso.tex` |  |
 | 2.0k | 161 | `trabajo/etapa2-final/salida.txt` |  |
 | 2.0k | 33 | `trabajo/econometria/e5-foto/errores-pep1.bak.md` | Lista de errores · PEP 1 Econometría II L1 |
+| 2.0k | 84 | `trabajo/scripts/upd_sim.py` | ---------- simulacro ---------- L12; ---------- pauta ---------- L42 |
+| 2.0k | 248 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/items.json` |  |
 | 2.0k | 170 | `trabajo/revR/salida3.txt` |  |
 | 2.0k | 143 | `trabajo/micro/2026-11-01-prueba-parche.py` | Prueba el parche sobre una copia del ban L1; 1. parcial: la ficha de memoria queda ma L42; 2. ficha real L63; 3. dominio: la migracion y el retorno te L72; 4. corregir: original intacta, vigente c L85; 5. dominio de practica L100; 6. manual L107; 7. tablero en la copia L122; +1 |
 | 1.9k | 112 | `trabajo/p3a-woe-practica/3B-pauta.tex` |  |
@@ -227,10 +244,12 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 1.9k | 1 | `trabajo/macro/datos-chile/pib_pc.json` |  |
 | 1.9k | 156 | `trabajo/revR/salida.txt` |  |
 | 1.9k | 110 | `trabajo/libro/estilo_libro.py` | Genera versiones "pagina de libro" del s L1; El cuerpo (enunciados, numeros, puntajes L2; la portada del capitulo y la caja de ins L3 |
+| 1.9k | 76 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.md` | Control 1 · Macroeconomía II · 2026-2 ·  L9; P1 · 12 puntos · Modelo de Solow, Dinámi L13; P2 · 12 puntos · Senda de crecimiento ba L38; P3 · 12 puntos · Destrucción de capital, L48; P4 · 12 puntos · Modelo de Solow, Transi L58; P5 · 12 puntos · Cambio en n, Modelo de  L68 |
 | 1.8k | 71 | `trabajo/semana-2026-10-26.bak.md` | Semana 26-10 al 1-11-2026 L1 |
 | 1.8k | 179 | `trabajo/econometria-ii-demre/scripts/04-base-grupo.R` | Base de datos de matriculados, proceso d L2; Fuente: DEMRE, https://demre.cl/portales L3; Integrantes: L4; abrir econometria-ii-demre.Rproj para qu L10; df1: datos del estudiante y de su colegi L20; RBD es el codigo del colegio y SITUACION L21; RAMA_EDUCACIONAL, FECHA_NACIMIENTO, ANYO L22; df2: notas de enseñanza media y puntajes L29; +23 |
 | 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |
+| 1.7k | 165 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/temario.json` |  |
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |
 | 1.6k | 72 | `trabajo/hist/editar_semanas_mazo.py` |  |
@@ -239,6 +258,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |
 | 1.5k | 123 | `trabajo/econometria-ii-demre/scripts/03-base-seleccion.R` | los archivos del DEMRE vienen con ; y co L9; lo que elegimos de cada archivo, mas lo  L15; RBD, SITUACION_EGRESO, RAMA_EDUCACIONAL, L16; PREFERENCIA es para la Y, TIPO_MATRICULA L27; SITUACION_EGRESO: 1 es promocion del año L30; TIPO_PREF: la misma carrera se repite si L35; postulaciones trae una fila por preferen L39; left_join deja a todos los postulantes,  L44; +14 |
 | 1.5k | 42 | `trabajo/sociologia/fallos-pep1.md` | Fallos y apuestas para el repaso del mié L1; Marx (sáb 24-10 · bloque 1: 5/5 · ronda  L6; Weber (dom 25-10 · Ronda Weber: 10/10 ·  L13; Durkheim (dom 25-10 · Ronda Durkheim: 8/ L18; Tocqueville (lun 26-10 · Ronda Tocquevil L23; Repaso de reincidentes (lun 26-10 · 5/5  L31; Simulacro de la Prueba 1 (mar 27-10 · 38 L35 |
+| 1.5k | 118 | `trabajo/motor-fichas/extraer.py` |  |
 | 1.5k | 93 | `trabajo/p1b-logit/1B-pauta.tex` |  |
 | 1.5k | 105 | `trabajo/espaciado/opt.py` | ---------- datos ---------- L3; tema: (peso P(sale), S hoy [0=nuevo], q  L4; franjas (dias desde vie 10:00), cupo max L10 |
 | 1.5k | 141 | `trabajo/hist-pred/modelo.py` | --- Rúbrica por unidad (puntaje 0-3 en c L15; ej = ejemplo del profesor · clase = tiem L16; lect = páginas de lecturas obligatorias  L17; --- Temas dentro de cada unidad (peso re L32 |
@@ -257,7 +277,9 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 1.4k | 39 | `trabajo/hist/edit_agenda.py` |  |
 | 1.4k | 33 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes-PAUTA-no-abrir.md` | PAUTA · M2 con la salida PAES · 24-10 (n L1; Hito 1 · ficha L5; Hito 2 L12; Hito 3 · E7 (ítems 1, 2 y 4; el 3 ya es  L26; Puntaje sugerido (por hito, sobre 5) L32 |
 | 1.4k | 39 | `trabajo/espaciado/sec3v3.md` | 3. Las 10 sesiones · versión 3: PEP de d L1 |
+| 1.4k | 103 | `trabajo/motor-fichas/extraer2.py` | plantillas L14 |
 | 1.4k | 44 | `trabajo/espaciado/sec3.md` | 3. Las 10 sesiones, optimizadas (≈ 5 h 1 L1 |
+| 1.4k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 2 - Droller.json` |  |
 | 1.4k | 85 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica-z.tex` |  |
 | 1.4k | 106 | `trabajo/nota-r-david/salida_v7_parche.txt` | A tibble: 2 × 3 L16; A tibble: 2 × 3 L21 |
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
@@ -281,6 +303,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 1.2k | 87 | `trabajo/macro-control2-prob-mate.py` | id, lineas, ec/fig, laminas, clase, ayud L11; numero de ejercicios matematicos: 1 larg L40 |
 | 1.2k | 47 | `trabajo/solow_svg.py` |  |
 | 1.2k | 105 | `trabajo/macro/ficha-control-2-gemini-original.json` |  |
+| 1.2k | 279 | `trabajo/motor-fichas/bandas/meta.json` |  |
 | 1.2k | 61 | `trabajo/2026-11-18-sesion-base-1000.tex` |  |
 | 1.2k | 105 | `trabajo/econometria-ii-demre/scripts/09-corregido-local.R` | El 99 es "prefiero no responder": se pas L10; antes de cualquier group_by(RBD) L11; Se sacan los alumnos sin RBD para que no L19; al pegar las variables quedan con NA. L20; Mediana y no promedio: los tramos de ing L21; Y (segun el profesor): 1 si se matriculo L79; 0 si quedo en la 4a o mas abajo L80; Sin RBD no se conoce la rama: queda NA y L84; +1 |
 | 1.1k | 54 | `trabajo/econometria/2026-11-30-E4.tex` |  |
@@ -329,15 +352,19 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 934 | 38 | `trabajo/macro/2026-11-09-seleccion-final-comentes-pep1.md` | Selección final de comentes literales ·  L1; Los 5 principales (orden probable en la  L6; Reserva 1 (pre-registrada) L15; Reserva 2 (nueva, 9-11): cubre las famil L21; Cuántos salen tal cual (Monte Carlo; 5 y L29; Contraste después de la PEP L37 |
 | 923 | 21 | `trabajo/micro/errores-pep1.md` | Lista de errores · PEP 1 Micro II L1 |
 | 922 | 26 | `trabajo/2026-11-17-anclas-casos-comentes-macro.md` | Anclas de casos reales para los 10 comen L1; Datos de Chile que se pueden citar (redo L19; Chile frente a la URSS (una línea) L25 |
+| 922 | 141 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-pep-1.json` |  |
 | 914 | 57 | `trabajo/micro/2026-10-21-simulacro-control-1.tex` |  |
 | 914 | 66 | `trabajo/overleaf-etapa1/laminas-faltantes.tex` |  |
 | 905 | 29 | `trabajo/reajuste_cal.py` |  |
 | 892 | 34 | `trabajo/cierre_moore.py` | 1. nota en la prediccion L2; 2. indice L12; 3. buzon del informe L22 |
 | 890 | 65 | `trabajo/macro/controles/c2-ficha.txt` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
+| 889 | 64 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 2 - Droller.md` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
 | 883 | 90 | `trabajo/econometria-ii-demre/scripts/08-revision-finalfinal.R` |  |
+| 880 | 70 | `trabajo/motor-fichas/renglones.py` |  |
 | 873 | 54 | `trabajo/macro/pb/reordenar.py` | índice 0 = comente 14 del orden anterior L13; macros y nota inicial L46 |
 | 866 | 61 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.json` |  |
 | 850 | 38 | `trabajo/espaciado/top.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11 |
+| 849 | 43 | `CLAUDE.md` | Espacio de trabajo: Metodología de estud L1; Fuente única: `C:/Proyecto Metodologia d L5; Reglas L22; Agenda (fechas, plan del día y bitácora) L28; Proyecto Emprendimiento Chile L38; Informe de Politica Economica (Tema 43) L41 |
 | 849 | 26 | `trabajo/sociologia/ronda-repetidas.md` | Ronda «Lo que más repitió» (lun 26-10) — L1; Clave (no mirar antes) L25 |
 | 848 | 66 | `trabajo/espaciado/joint_out.txt` |  |
 | 845 | 133 | `trabajo/macro/candidatos-pep-1-final.json` |  |
@@ -351,13 +378,15 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 805 | 49 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.md` | Guion de Javier: láminas 3, 9 y 10 L1; Lámina 3 · Fuentes de datos (40 s) L7; Lámina 9 · Descriptivas (25 s) L20; Lámina 10 · Conclusiones (40 s) L30; Si te preguntan L40 |
 | 802 | 90 | `trabajo/revision-05/05-base-final.R` | rutas relativas a la carpeta del proyect L5 |
 | 801 | 25 | `trabajo/espaciado/build_plan.py` |  |
+| 797 | 132 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Correcciones/20261007-123249-control-1--20261107-083508.json` |  |
 | 792 | 54 | `trabajo/micro/grafico_cm_lp.py` |  |
 | 789 | 47 | `trabajo/macro/2025-06-11-control-iii-droller.tex` |  |
-| 787 | 40 | `CLAUDE.md` | Espacio de trabajo: Metodología de estud L1; Fuente única: `C:/Proyecto Metodologia d L5; Reglas L22; Agenda (fechas, plan del día y bitácora) L28; Informe de Politica Economica (Tema 43) L38 |
 | 781 | 48 | `trabajo/micro/respaldo-motor-2026-11-01/banco/DESEMPENO_MOTOR.md` | Desempeño del motor de predicción L1; Macroeconomía II — predicciones prospect L7; Microeconomía II — predicciones prospect L15; Todos los ramos L23; Calibración de P(entra) (pronósticos pro L27; Walk-forward del campeón (historia sin s L34; Versiones L38 |
 | 779 | 34 | `trabajo/macro/2026-11-09-seleccion-final-matematicos-pep1.md` | Selección final de matemáticos · PEP 1 M L1; Cómo elige Droller (evidencia) L6; Selección L13; Cuántos salen tal cual (Monte Carlo con  L25; Contraste después de la PEP L33 |
 | 770 | 30 | `trabajo/2026-10-25-simulacro-macro-control-1.md` | Simulacro · Control 1 · Macroeconomía II L1; Pregunta 1 (30 puntos) L8; Pregunta 2 (10 puntos) · Gráficos L19; Pregunta 3 (10 puntos) · Verdadero, fals L24; Pregunta 4 (10 puntos) · Verdadero, fals L28 |
+| 761 | 111 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-pep-1-cimientos.json` |  |
 | 758 | 12 | `trabajo/dom6-nuevo.md` |  |
+| 758 | 40 | `trabajo/motor-fichas/p11.txt` | frente L2; reverso L23 |
 | 753 | 84 | `trabajo/revision-05/06-base-david-corregido.R` |  |
 | 752 | 35 | `trabajo/macro/2026-2 Control 2 - Droller/01-transcripcion.md` | Control 2 · Macroeconomía II · Droller · L1; Pregunta 1 (10 puntos) L5; Pregunta 2 (10 puntos) · Opción múltiple L15; Pregunta 3 (10 puntos) · Opción múltiple L21; Pregunta 4 (30 puntos) L27 |
 | 745 | 1 | `trabajo/espaciado/joint2_res_420.json` |  |
@@ -373,16 +402,19 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 694 | 49 | `trabajo/econometria/2026-12-05-E7-P2de-recortado.tex` |  |
 | 692 | 27 | `trabajo/seccion_3bis.md` | 3 bis. Calendario reajustado (19-11, Esc L1 |
 | 691 | 53 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01b_frecuencias.csv` |  |
+| 691 | 35 | `trabajo/motor-fichas/transcripcion.json` |  |
 | 682 | 64 | `trabajo/hist/chequear_bloque.py` |  |
 | 679 | 103 | `trabajo/macro/candidatos-pep-1-cimientos.json` |  |
 | 678 | 1 | `trabajo/espaciado/joint2_res_360.json` |  |
 | 677 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/20260102_Percentiles_Pruebas_REG2026.csv` |  |
 | 676 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/Percentiles_ADM2026-INV.csv` |  |
 | 669 | 61 | `trabajo/micro/2026-10-21-ejemplo-2do-grado-paquetes.tex` |  |
+| 662 | 113 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Correcciones/20261029-100429-control-2--20261104-171359.json` |  |
 | 661 | 56 | `trabajo/micro/2026-11-01-recalculo-control-1.py` | Recalcula la resolucion del Control 1 de L1 |
 | 656 | 37 | `trabajo/2026-09-26-macro2-solucionario-sesion-1.md` | Solucionario — sesión 1 Macro II (abrir  L1; 1. Recta y categorías L5; 2. Tasa media L11; 3. Contabilidad del crecimiento L15; 4. Retornos constantes L23; 5. Preguntas de reserva L29; 6. Hipótesis de Chile L36 |
 | 656 | 50 | `trabajo/micro/2026-10-21-gimnasio-1er-grado-dos-partes.tex` |  |
 | 651 | 36 | `trabajo/2026-10-14-plan-dia.md` | Borrador · plan del mié 14-10 (v2, 13:08 L1; Hecho hoy L7; Lo que queda L11; Próximos días L28; Pendiente de confirmar L33 |
+| 647 | 50 | `trabajo/motor-fichas/filtrar.py` |  |
 | 645 | 68 | `trabajo/p3a-woe-practica/3B-scorecard.tex` |  |
 | 641 | 18 | `trabajo/macro/errores-pep1.md` | Lista de errores · PEP 1 Macro II L1 |
 | 638 | 1 | `trabajo/espaciado/joint2_res.json` |  |
@@ -390,6 +422,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 627 | 27 | `trabajo/revR/runner2.R` |  |
 | 621 | 33 | `trabajo/libro/pauta_p1.py` | Pauta completa de la P1 (formato libro)  L1 |
 | 620 | 68 | `trabajo/2026-11-22-e3-p3-a-b.tex` |  |
+| 612 | 37 | `trabajo/motor-fichas/curar_final.py` | minúsculas (hojas g1/g2 desde banco_ok): L7; mayúsculas, dígitos y puntuación (hojas  L13; segunda pasada, sobre la hoja ya limpia  L30 |
 | 603 | 60 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-2-woe-iv.tex` |  |
 | 599 | 33 | `trabajo/espaciado/joint3.py` | Micro hacia 5,2-5,4: franjas extra y top L1 |
 | 589 | 46 | `trabajo/micro/2026-11-01-verificar.py` | Compara campeon.json con el respaldo y r L1 |
@@ -407,6 +440,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 549 | 24 | `trabajo/econometria-ii-estudio/calc-lectura.py` |  |
 | 524 | 24 | `trabajo/econometria-ii-etapa2/cruces.py` | matriculados sin postular? L21; matriculados en C pero otra via, dentro  L23 |
 | 518 | 26 | `trabajo/macro/pb/prio.py` | macros L4; matemáticos L6; definiciones L17 |
+| 516 | 81 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-control-2.json` |  |
+| 516 | 93 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Resueltas/20261007-123249-control-1.json` |  |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |
 | 490 | 27 | `trabajo/evidencia-29-11.py` | -*- coding: utf-8 -*- L1 |
@@ -418,6 +453,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 463 | 22 | `trabajo/macro/2026-10-26 Control 1 - Droller (reconstruido).md` | Control 1 · Macroeconomía II · Droller · L1; Ejercicio 1 (desarrollo) L7; Pregunta 2 (analice) L12; Comente 1 (verdadero o falso) L15; Comente 2 L18; Comente 3 L21 |
 | 459 | 29 | `trabajo/vif_block.tex` |  |
 | 454 | 24 | `trabajo/espaciado/joint4.py` | Micro al maximo, respetando Macro (sab 2 L1; tope Econ+Micro = ~300 min - Macro - His L10 |
+| 450 | 35 | `trabajo/motor-fichas/analizar.py` |  |
+| 449 | 76 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Resueltas/20261029-100429-control-2.json` |  |
 | 440 | 22 | `trabajo/etapa2-final/correr2.R` |  |
 | 440 | 15 | `trabajo/revision-etapa2/chequeo2.R` |  |
 | 433 | 37 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.tex` |  |
@@ -436,6 +473,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 406 | 24 | `trabajo/espaciado/opt3.py` | pesos para DOS bloques (prediccion 31-10 L5 |
 | 406 | 32 | `trabajo/hist/extraer.py` |  |
 | 397 | 31 | `trabajo/macro/2026-11-08-nota-probabilidad-pep1.md` | Nota 8-11 · recalibración de la probabil L1; Escala (60 % de exigencia, 60 pts) L4; Modelo L7; Evidencia nueva desde el 6-11 (no estaba L12; Probabilidad actualizada (antes del simu L17; Traducción simulacro → prueba (media sim L22 |
+| 393 | 27 | `trabajo/motor-fichas/rectificar.py` |  |
 | 391 | 16 | `trabajo/macro/pistas-pep1-2026-11-06.md` | Pistas para la PEP 1 · desde el mini rep L1 |
 | 387 | 16 | `trabajo/macro/candidatos-control-2.json` |  |
 | 379 | 28 | `trabajo/hist-pred/sensib.py` |  |
@@ -448,6 +486,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 343 | 25 | `trabajo/scripts/pptx_txt.py` |  |
 | 342 | 1 | `trabajo/espaciado/opt2_res.json` |  |
 | 332 | 1 | `trabajo/espaciado/opt3_res.json` |  |
+| 331 | 24 | `trabajo/motor-fichas/analizar2.py` |  |
 | 327 | 13 | `trabajo/revision-etapa2/loop2.R` |  |
 | 325 | 27 | `trabajo/nota-r-david/salida.txt` |  |
 | 324 | 15 | `trabajo/ayud5.R` | 2x2: estados que subieron vs no subieron L9 |
@@ -456,12 +495,14 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 316 | 13 | `trabajo/econometria-ii-m1/m1-regresion-postulantes.R` | M1 · MCO simple con la base vigente del  L1; Chequeo: puntajes 0 (¿no rindió?) y regr L10 |
 | 312 | 7 | `trabajo/econometria-ii-m1/pauta-dummy-log-2026-10-19.md` | Pauta (no mostrar antes de que responda) L1 |
 | 310 | 15 | `trabajo/espaciado/nota.py` | peso, S_hoy, calidad_al_recordar (q), q_ L1 |
+| 297 | 19 | `trabajo/motor-fichas/hoja_glifos.py` |  |
 | 291 | 17 | `trabajo/pistas.py` |  |
 | 286 | 22 | `trabajo/espaciado/opt4.py` |  |
 | 281 | 14 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-12.csv` |  |
 | 280 | 21 | `trabajo/econometria-ii-etapa2/informe-salidas/univariado.csv` |  |
 | 278 | 16 | `trabajo/revR/runner.R` |  |
 | 275 | 11 | `trabajo/econometria-ii-etapa2/composicion.R` |  |
+| 271 | 10 | `trabajo/scripts/upd_indice.py` |  |
 | 249 | 12 | `trabajo/econometria-ii-m1/m1-dummy-log.R` | M1 (19-10): beta con dummy (TP_DUMMY) y  L1 |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01_inspeccion.csv` |  |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/01_inspeccion.csv` |  |
@@ -472,9 +513,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 229 | 16 | `trabajo/econometria-ii-estudio/run.log` |  |
 | 226 | 18 | `trabajo/modal_hem.py` |  |
 | 225 | 15 | `trabajo/econometria-ii-m1/ejercicio-dummy-log-2026-10-19.md` | M1 · β con dummy y con log (19-10) · eje L1 |
+| 225 | 16 | `trabajo/motor-fichas/hoja_final.py` |  |
 | 220 | 1 | `trabajo/espaciado/joint4_900.json` |  |
 | 217 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08_ranking_iv.csv` |  |
 | 216 | 9 | `trabajo/econometria-ii-etapa2/vif2.R` |  |
+| 216 | 37 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/Resueltas/2026-2-control-2.json` |  |
 | 209 | 20 | `trabajo/econometria-ii-etapa2/informe-salidas/iv.csv` |  |
 | 203 | 1 | `trabajo/espaciado/joint4_600.json` |  |
 | 199 | 10 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-finales.csv` |  |
@@ -487,15 +530,18 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 177 | 15 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/08_ranking_iv.csv` |  |
 | 174 | 14 | `trabajo/espaciado/j3_c.txt` |  |
 | 174 | 13 | `trabajo/guia-filtrada/calc2.py` |  |
+| 166 | 7 | `trabajo/motor-fichas/curado.json` |  |
 | 166 | 16 | `trabajo/nota-r-david/salida_v7_tal_cual.txt` |  |
 | 164 | 8 | `trabajo/etapa2-final/filtros.R` |  |
 | 162 | 6 | `trabajo/econometria-ii-etapa2/informe-salidas/tramos-retramificados.csv` |  |
 | 159 | 4 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06b_edad_bins_automaticos.csv` |  |
 | 158 | 6 | `trabajo/econometria-ii-etapa2/cod.R` |  |
 | 158 | 11 | `trabajo/espaciado/j3_b.txt` |  |
+| 155 | 11 | `trabajo/scripts/fix_tex.py` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
 | 144 | 14 | `trabajo/hist/imgs.py` |  |
+| 143 | 29 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/senales.json` |  |
 | 139 | 9 | `trabajo/espaciado/j3_a.txt` |  |
 | 138 | 20 | `trabajo/leer_pdf.py` |  |
 | 132 | 8 | `trabajo/espaciado/eval_agenda.py` |  |
@@ -506,6 +552,9 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 16:14. 534 archivos, ~132
 | 122 | 1 | `trabajo/espaciado/v3_420.json` |  |
 | 119 | 3 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06c_edad_bins_19anios_alternativa.csv` |  |
 | 119 | 7 | `trabajo/libro/arreglar.py` |  |
+| 110 | 7 | `trabajo/motor-fichas/anchos.py` |  |
+| 109 | 1 | `trabajo/motor-fichas/glifos/anchos.json` |  |
+| 108 | 19 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/dominio.json` |  |
 | 107 | 1 | `trabajo/espaciado/v3_360.json` |  |
 | 107 | 7 | `trabajo/lectura-pep1/verif2.py` |  |
 | 98 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06_monotonia_inicial.csv` |  |

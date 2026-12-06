@@ -35,6 +35,9 @@ Vive en el PROYECTO: `datos/agenda/` (ver su `README.md`). Al abrir el chat, un 
 - Al terminar cada tarea → `AG anotar "<ramo>" "<qué se hizo, archivo, qué queda>"` y marcar `[x]` en `datos/agenda/semanas/<lunes>.md`.
 - Planificar una semana → `AG nueva-semana <fecha>` y repartir en los días según `horario.md`.
 
+## Proyecto Emprendimiento Chile
+Se trabaja en su propio proyecto: `C:\Proyecto Emprendimiento Chile` (abrir esa carpeta y usar `/retomar emprende`). No se trabaja aquí. Arranca el sáb 26-12-2026, después de las PEP.
+
 ## Informe de Politica Economica (Tema 43)
 Se trabaja en su propio proyecto: `C:\Proyecto Informe PIB Tendencial` (abrir esa carpeta y usar `/retomar informe-43`). No se trabaja aqui.
 - **Aporte automático:** al cerrar una sesión de Macro II (u otro ramo con líneas «para el informe»), anotar esas líneas como entrada fechada en `datos/informe-pe/aportes-desde-ramos.md` del PROYECTO (aporte · sección · rigor V/C · estado `nuevo`; formato de las entradas vecinas) y avisar en una línea. No hace falta que el estudiante lo pida.

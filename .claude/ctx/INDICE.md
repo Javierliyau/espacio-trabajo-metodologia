@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 09:34. 532 archivos, ~132205.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 13:48. 533 archivos, ~132206.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -295,6 +295,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 09:34. 532 archivos, ~132
 | 1.1k | 69 | `trabajo/tiempo_por_ramo.py` |  |
 | 1.1k | 68 | `trabajo/espaciado/plan2.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 67 | `trabajo/espaciado/plan.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L10; sesiones disponibles (inicio, minutos, e L27 |
+| 1.1k | 94 | `trabajo/2026-12-06-c-mu0-hoja.tex` |  |
 | 1.1k | 68 | `trabajo/espaciado/plan6.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 40 | `trabajo/micro/2026-10-21-simulacro-PAUTA-no-abrir.md` | PAUTA del simulacro del Control 1 (21-10 L1; Comentes L3; Desarrollos L9; Matemático L17; Hitos de corrección del matemático (40) L38 |
 | 1.1k | 50 | `trabajo/econometria-ii-demre/LEEME.md` | Econometría II: trabajo práctico, etapa  L1; Carpetas L7; Archivos en `datos/crudos/` L20; Dos advertencias que salen de los libros L35; Cómo se conectan los archivos L40; Base final (2-10-2026) L45 |

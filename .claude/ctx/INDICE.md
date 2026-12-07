@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 10:14. 605 archivos, ~132555.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 11:41. 610 archivos, ~132597.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -75,6 +75,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 10:14. 605 archivos, ~132
 | ⚠ 10.5k | 972 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.log` |  |
 | ⚠ 10.5k | 971 | `trabajo/overleaf-etapa1/lo-que-digo-javier-oscuro.log` |  |
 | ⚠ 10.4k | 971 | `trabajo/overleaf-etapa1/lo-que-digo-javier.log` |  |
+| ⚠ 10.2k | 216 | `research_notes/Tiempo máximo de estudio diario/fatiga_cognitiva_y_descansos.md` | Fatiga cognitiva, descansos, sueño y lím L1; 1. Fatiga mental/cognitiva: ¿qué le pasa L7; 2. Agotamiento del ego (ego depletion):  L47; 3. Duración de sesiones y pausas: ciclos L70; 4. Rendimientos decrecientes específicos L119; 5. Sueño: consolidación, privación, tras L149; 6. Efectos circadianos y hora del día; c L175; 7. ¿Existe una estimación experimental d L195 |
 | ⚠ 10.1k | 937 | `trabajo/overleaf-etapa1/guion-presentacion.log` |  |
 | ⚠ 10.1k | 951 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-pep-1-version-simple.log` |  |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
@@ -95,17 +96,20 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 10:14. 605 archivos, ~132
 | ⚠ 9.4k | 846 | `trabajo/tex/2026-11-05-ayudantia-5-ejercicios-pauta.log` |  |
 | ⚠ 9.3k | 839 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.log` |  |
 | ⚠ 9.3k | 872 | `trabajo/2026-12-07-micro-o1-cournot-bertrand.log` |  |
+| ⚠ 9.2k | 154 | `research_notes/Tiempo máximo de estudio diario/practica_deliberada.md` | Techo diario de práctica deliberada / es L1; 1. ¿Qué encontraron exactamente Ericsson L5; 2. Estudios posteriores en otros dominio L56; 3. Críticas y réplicas: ¿cambian la conc L77; 4. Evidencia histórica/biográfica (Pang, L100; 5. "Deep work" de Cal Newport (~4 h expe L120; 6. ¿Difiere el techo entre novatos y exp L136 |
 | ⚠ 9.1k | 825 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.log` |  |
 | ⚠ 9.1k | 757 | `trabajo/eco-laminas/2026-09-24-clase-1-respuesta-binaria.txt` |  |
 | ⚠ 9.0k | 799 | `trabajo/build-prediccion/2026-11-01-prediccion-final-control-2.log` |  |
 | ⚠ 8.9k | 805 | `trabajo/tex/2026-11-01-simulacro-control-2-droller.log` |  |
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
+| ⚠ 8.6k | 167 | `research_notes/Tiempo máximo de estudio diario/horas_vs_rendimiento.md` | Horas de estudio (y de trabajo) vs rendi L1; 1. Tiempo de estudio vs notas en univers L7; 2. Horas de estudio reales típicas y rec L45; 3. Períodos de examen y regímenes intens L70; 4. Burnout estudiantil (MBI-SS, Salmela- L99; 5. Productividad de las horas de trabajo L121; 6. Estimaciones directas de horas diaria L145 |
 | ⚠ 8.6k | 330 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.tex` |  |
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
 | ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
 | ⚠ 8.0k | 615 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ======================= trazos sintético L47; ======================= banco de glifos  L129; ======================= lectura del form L274; ======================= composición ==== L339; ======================= papel, renglones L504; ======================= principal ====== L567 |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
+| ⚠ 7.5k | 161 | `research_notes/Tiempo máximo de estudio diario/metodologia_propia.md` | Lo que ya dice la metodología propia del L1; 1. ¿Qué techo diario y qué reglas usa ya L5; 2. ¿Qué dice el perfil del estudiante (e L55; 3. ¿Cuántas horas hace realmente el estu L98; 4. ¿Qué fuentes (papers/libros) ya cita  L128 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_tal_cual.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.3k | 472 | `trabajo/micro/2026-11-01-parche-motor.py` | ---- parciales L13; ---- resoluciones con correcciones super L86; ---- dominio L104; ---- evaluar: separar el calculo de la e L141; ---- postmortem L264; ---- hash_global L274; ---- tablero L280; ---- predicciones manuales L298; +4 |
 | ⚠ 7.2k | 566 | `trabajo/etapa2-final/informe-etapa-2-con-mineduc.tex` |  |
@@ -119,6 +123,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 10:14. 605 archivos, ~132
 | ⚠ 6.5k | 338 | `trabajo/guia-ejercicios-libro/txt/c7.txt` |  |
 | ⚠ 6.5k | 222 | `trabajo/sociologia/miniclase-tocqueville.html` |  |
 | ⚠ 6.3k | 570 | `trabajo/nota-r-david/salida_entrega.txt` |  |
+| ⚠ 6.3k | 66 | `reports/Tiempo máximo de estudio diario.md` | Tu tope de tres horas aguanta la evidenc L1; El famoso "máximo de 4 horas" salió de 3 L13; La fatiga no te apaga: te empuja a estud L21; Más horas sí suben la nota, hasta que se L31; Qué está bien respaldado, qué es débil y L41; Lo que esto significa para tu regla de 3 L52; Conclusión L62 |
 | ⚠ 6.2k | 555 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-postulantes.log` |  |
 | ⚠ 6.2k | 555 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-finalfinal.log` |  |
 | ⚠ 6.2k | 213 | `trabajo/sociologia/miniclase-durkheim.html` |  |

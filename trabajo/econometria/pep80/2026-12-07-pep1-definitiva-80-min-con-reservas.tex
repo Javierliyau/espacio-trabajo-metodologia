@@ -1,0 +1,206 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{booktabs,array,enumitem,amsmath,amssymb,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Econometría II · PEP 1 · Versión definitiva (un bloque, 80 min)}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtcolorbox{preg}[2]{breakable,colback=blue!3,colframe=blue!45!black,title={\bfseries #1\hfill #2},fonttitle=\small,boxrule=0.6pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{res}[2]{breakable,colback=orange!4,colframe=orange!60!black,title={\bfseries #1\hfill #2},fonttitle=\small,boxrule=0.6pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\pts}[1]{\hfill\textbf{\small(#1)}}
+\begin{document}
+\renewcommand{\%}{\ifmmode\mbox{\char37}\else\char37\xspace\fi}
+
+\begin{center}
+{\LARGE\bfseries Econometría II · PEP 1}\\[4pt]
+{\large Versión definitiva del simulacro · un bloque}\\[4pt]
+Prof. Brian Pfeng · \textbf{80 minutos · 100 puntos} · Con calculadora, sin apuntes, celular adelante
+\end{center}
+
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=2pt,bottom=2pt]
+\small
+\textbf{Instrucciones.} Responda en hojas aparte. \textbf{Escriba cada fórmula antes de reemplazar}: sin planteamiento no hay puntaje completo. \textbf{Interprete cada número que calcule} (unidad, sentido económico y \emph{ceteris paribus}); un cambio de probabilidad se expresa en puntos porcentuales (pp). Cuando se pida, \textbf{diga el signo esperado antes de calcular}. Redondee probabilidades a 4 decimales y el WOE a 1 decimal. Si se bloquea en un cálculo, siga con el inciso siguiente. Los datos son ilustrativos.\\[3pt]
+\textbf{Tiempo sugerido:} P1 28 min · P2 14 min · P3 14 min · P4 16 min · P5 6 min · revisión 2 min.
+\end{tcolorbox}
+
+\begin{center}\small
+\textbf{Tabla de valores}\\[2pt]
+\begin{tabular}{lccc|lccc}\toprule
+Normal (2 colas) & 10\,\% & 5\,\% & 1\,\% & $\chi^2$ al 5\,\% & $q=1$ & $q=2$ & $q=3$\\
+$|z|$ crítico & 1,645 & 1,96 & 2,58 & crítico & 3,84 & 5,99 & 7,81\\\bottomrule
+\end{tabular}\\[3pt]
+$\Phi(0,01)=0,5040$\quad $\Phi(0,28)=0,6103$\quad $\phi(0,01)=0,3989$\quad $\phi(0,28)=0,3836$\quad ($\Phi(-a)=1-\Phi(a)$, $\phi(-a)=\phi(a)$)\\[2pt]
+Logit: $P=\dfrac{1}{1+e^{-z}}=\dfrac{e^{z}}{1+e^{z}}$
+\end{center}
+
+\begin{preg}{P1. Empleo formal juvenil: logit, probit y MPL}{30 pts · 28 min}
+Con la encuesta CASEN se estudia a jóvenes de 18 a 29 años que trabajan. Se estima un logit donde \textbf{$y=1$ si el empleo es formal} (con contrato y cotizaciones) e $y=0$ si es informal. Variables: EDUC, años de estudio; MUJER, que vale 1 si es mujer; RURAL, que vale 1 si vive en zona rural. Errores estándar entre paréntesis ($n=2.400$).
+\[
+\hat z=\underset{(0,50)}{-2,4}+\underset{(0,04)}{0,20}\,\text{EDUC}\underset{(0,15)}{-\;0,45}\,\text{MUJER}\underset{(0,20)}{-\;0,30}\,\text{RURAL}
+\]
+\vspace{-6pt}
+\begin{center}\small Log-verosimilitud: $\ln L=-1.480$ \quad·\quad solo con constante: $\ln L_0=-1.610$\end{center}
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=2pt]
+\item \textbf{Antes de calcular}, diga qué signo espera para EDUC, MUJER y RURAL y por qué. Calcule el estadístico $z$ de cada variable, escriba la hipótesis nula y diga cuáles son significativas al 5\,\%. \pts{5}
+\item Calcule la probabilidad de tener empleo formal de un hombre urbano con 12 años de estudio y la de una mujer urbana con 12 años de estudio. Calcule e interprete el efecto parcial de MUJER. \pts{6}
+\item Calcule el efecto marginal de EDUC para esas dos personas e interprételo. ¿Por qué es distinto si el $\hat\beta$ de EDUC es el mismo para ambos? \pts{4}
+\item Un medio titula: «Ser mujer reduce en 45\,\% la probabilidad de tener un empleo formal». Calcule $e^{-0,45}$, interprételo correctamente y corrija el titular con lo que obtuvo en b). \pts{4}
+\item El mismo modelo estimado por \textbf{probit} da $\hat z=-1,45+0,12\,\text{EDUC}-0,27\,\text{MUJER}-0,18\,\text{RURAL}$, y por \textbf{MPL} da un coeficiente de EDUC de 0,05. Calcule con el probit la probabilidad de la mujer de b) y compárela con la del logit. ¿Por qué el coeficiente de EDUC es 0,20 en el logit, 0,12 en el probit y 0,05 en el MPL? ¿Qué se debe comparar entre modelos? \pts{5}
+\item Calcule el pseudo $R^2$ de McFadden e interprételo. Pruebe la significancia conjunta del modelo con la razón de verosimilitud. Luego, se estima el modelo \textbf{sin MUJER ni RURAL} y se obtiene $\ln L=-1.488$: ¿son MUJER y RURAL conjuntamente significativas al 5\,\%? \pts{6}
+\end{enumerate}
+\end{preg}
+
+\begin{preg}{P2. Fiscalización del SII: clasificación y corte}{18 pts · 14 min}
+El SII usa un modelo que estima la probabilidad de que un contribuyente evada impuestos. En una muestra de validación de 1.000 contribuyentes (\textbf{200 evasores} y 800 no evasores), se marca para auditoría a quien tenga $\hat P(\text{evade})\ge0,4$. Positivo = evasor.
+\begin{center}\small
+\begin{tabular}{lcc}\toprule
+ & Marcado para auditoría & No marcado\\\midrule
+Evasor (real) & 150 & 50\\
+No evasor (real) & 160 & 640\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=2pt]
+\item Calcule la exactitud, la sensibilidad, la especificidad, la precisión y el F1. Interprete la sensibilidad y la precisión en este contexto. \pts{6}
+\item ¿Qué exactitud tiene el modelo ingenuo «nadie evade»? Compárela con la del modelo. ¿Qué concluye sobre la exactitud como criterio? \pts{2}
+\item El analista evaluó otros cortes. ¿Cuál elige el índice de Youden? \pts{2}
+\begin{center}\small
+\begin{tabular}{ccc}\toprule
+Corte & Sensibilidad & Especificidad\\\midrule
+0,3 & 0,85 & 0,68\\
+0,4 & 0,75 & 0,80\\
+0,5 & 0,60 & 0,90\\\bottomrule
+\end{tabular}
+\end{center}
+\item Auditar a un contribuyente cuesta \$1 millón (sea o no evasor). Cada evasor que \textbf{no} se audita le cuesta al fisco \$8 millones. Calcule el costo total de cada corte (en millones). ¿Cuál conviene? ¿Por qué no coincide con Youden? \pts{5}
+\item El AUC del modelo es 0,82. ¿Qué significa? Calcule el Gini. ¿Cuánto vale como mínimo el estadístico KS, según la tabla de c)? \pts{3}
+\end{enumerate}
+\end{preg}
+
+\begin{preg}{P3. Scoring: WOE e IV de la antigüedad laboral}{18 pts · 14 min}
+Un banco tramifica la \textbf{antigüedad en el empleo actual} (meses) en una muestra de desarrollo de 5.000 créditos de consumo ($y=1$: \textbf{malo}).
+\begin{center}\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrr}\toprule
+Antigüedad & Buenos & Malos\\\midrule
+Menos de 6 meses & 400 & 250\\
+6 a 24 meses & 800 & 150\\
+24 a 60 meses & 1.000 & 300\\
+60 meses o más & 1.800 & 300\\\midrule
+Total & 4.000 & 1.000\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=2pt]
+\item ¿Qué relación espera entre antigüedad y riesgo, y por qué? Calcule la tasa de malos de la cartera y, para cada tramo, \%B, \%M, WOE $=\ln(\%B/\%M)\cdot100$ y tasa de malos. \pts{7}
+\item Calcule el IV y clasifique el poder predictivo. \pts{3}
+\item ¿El WOE es monótono? Proponga la fusión de tramos que lo corrige (justifique por qué esa y no otra), recalcule el WOE del tramo nuevo y el IV. ¿Qué pasó con el IV y por qué? \pts{5}
+\item Con la tramificación corregida: ¿con qué valor entra en el logit woeizado un cliente con 30 meses de antigüedad? Si en cambio la variable entra como factor (dummies), ¿cuántos $\beta$ se estiman? ¿Qué signo espera del $\hat\beta$ de la variable woeizada? \pts{3}
+\end{enumerate}
+\end{preg}
+
+\begin{preg}{P4. DiD: transporte escolar gratuito y asistencia}{22 pts · 16 min}
+En marzo de 2024 la comuna A (grupo T) implementó transporte escolar gratuito. La comuna B (grupo C), vecina y parecida, no lo hizo. Se mide la asistencia escolar promedio (\%) en ambas comunas.
+\begin{center}\small
+\begin{tabular}{lccc}\toprule
+ & 2022 & 2023 (antes) & 2025 (después)\\\midrule
+Comuna A (T) & 84,0 & 85,0 & 91,0\\
+Comuna B (C) & 88,0 & 89,5 & 92,0\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=2pt]
+\item Con 2023 y 2025, calcule el estimador DiD y las \textbf{dos} comparaciones ingenuas. Explique qué confunde cada comparación ingenua. \pts{5}
+\item Entregue el valor y el significado de $\beta_0$, $\beta_1$, $\beta_2$ y $\beta_3$ en $Y=\beta_0+\beta_1T+\beta_2\,\text{POST}+\beta_3\,T\times\text{POST}+u$. ¿Cuánto vale $\alpha_1$ en $\Delta Y=\alpha_0+\alpha_1T+e$? \pts{5}
+\item Con $\text{ee}(\hat\beta_3)=1,4$, ¿es significativo al 5\,\%? ¿Cuál habría sido la asistencia de A en 2025 sin el programa? Exprese el efecto en relación con ese contrafactual. \pts{3}
+\item Con 2022 y 2023, haga un DiD placebo. ¿Qué dice sobre el supuesto de identificación? ¿Qué parámetro estima el DiD y para quién? \pts{4}
+\item En 2025 la comuna B, para no perder alumnos, puso un bus municipal en algunos sectores. ¿Qué problema genera y hacia dónde sesga el DiD? \pts{3}
+\item Con microdatos por alumno, ¿para qué sirve agregar controles $W$ (edad, sexo, nivel socioeconómico)? ¿Y para qué agrupar los errores por colegio? Dé una razón distinta para cada uno. \pts{2}
+\end{enumerate}
+\end{preg}
+
+\begin{preg}{P5. Verdadero o falso (justifique en 1 o 2 líneas)}{12 pts · 6 min}
+3 puntos cada una: 1 por la letra y 2 por la justificación. Sin justificación no hay puntaje.
+\begin{enumerate}[label=\arabic*.,leftmargin=*,itemsep=2pt]
+\item En un experimento aleatorio, la atrición siempre sesga el estimador, porque deja menos observaciones.
+\item Si para la misma variable el MPL da $\hat\beta=0,05$ y el logit $\hat\beta=0,20$, el logit estima un efecto sobre la probabilidad cuatro veces mayor.
+\item Un tramo con WOE negativo tiene una proporción de malos mayor que la de la cartera completa.
+\item En el DiD de P4, $\hat\beta_2$ mide el efecto del programa sobre la comuna A después de 2024.
+\end{enumerate}
+\end{preg}
+
+\begin{center}\small\itshape Fin de la prueba. Revise que cada número tenga su interpretación.\end{center}
+
+% ======================================================================
+\newpage
+\lhead{\small Econometría II · PEP 1 · Reservas}
+\begin{center}
+{\Large\bfseries Reservas}\\[3pt]
+\small Preguntas de recambio para lo que la prueba real puede traer en lugar de lo de arriba
+\end{center}
+
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=2pt,bottom=2pt]
+\small
+\textbf{Cómo usarlas.} No son parte de los 80 minutos. Cada reserva cubre una variante con probabilidad real de aparecer y dice qué inciso de la prueba reemplaza. Úsalas (1) después del ensayo, para rehacer en otra versión lo que salió en rojo; (2) en la pasada del mar 8 como «problema no visto»; (3) la noche del jue 10, solo las que marques como dudosas. Tiempo de cada una entre corchetes. Pauta en el archivo \texttt{…-pauta.pdf}.
+\end{tcolorbox}
+
+\begin{res}{R1. Probit completo con tabla \quad (reemplaza P1 e)}{6 min}
+Con el probit de P1 e): (a) calcule la probabilidad del hombre urbano con 12 años de estudio; (b) el efecto parcial de MUJER según el probit y compárelo con el del logit; (c) el efecto marginal de EDUC para la mujer urbana con 12 años ($\phi(z)\cdot\hat\beta$) y compárelo con el del logit.
+\end{res}
+
+\begin{res}{R2. Modelo de probabilidad lineal \quad (reemplaza P1 e)}{5 min}
+Un MPL de empleo formal estima $\hat P=-0,10+0,06\,\text{EDUC}+0,08\,\text{URBANO}$. (a) Interprete el 0,06. (b) Calcule $\hat P$ para un joven urbano con 18 años de estudio y para uno rural sin estudios. ¿Qué problema aparece? (c) ¿Por qué el MPL es heterocedástico por construcción y cómo se corrige la inferencia? (d) Nombre una ventaja del MPL frente al logit.
+\end{res}
+
+\begin{res}{R3. Salida de \texttt{glm} con \emph{deviance} \quad (reemplaza P1 a y f)}{8 min}
+Logit de la probabilidad de que una pyme exporte ($n=1.000$): lnVENTAS (log de las ventas anuales), AÑOS (años de funcionamiento) e ID (1 si invierte en I+D).
+\begin{center}\small
+\begin{tabular}{lcc}\toprule
+ & Estimate & Std. Error\\\midrule
+(Intercept) & $-4,10$ & 0,60\\
+lnVENTAS & 0,35 & 0,07\\
+AÑOS & 0,02 & 0,012\\
+ID & 0,90 & 0,25\\\midrule
+\multicolumn{3}{l}{Null deviance: 1.250,0 on 999 df \quad Residual deviance: 1.090,0 on 996 df}\\\bottomrule
+\end{tabular}
+\end{center}
+(a) Complete la columna de valores $z$; ¿qué variables son significativas al 5\,\%? ¿Y al 10\,\%? (b) Sabiendo que \emph{deviance} $=-2\ln L$, obtenga $\ln L$ y $\ln L_0$, el pseudo $R^2$ de McFadden y la razón de verosimilitud de significancia conjunta. (c) Para una pyme con lnVENTAS $=10$, AÑOS $=10$ e ID $=1$, calcule $\hat P$ y el efecto parcial de ID.
+\end{res}
+
+\begin{res}{R4. Efecto parcial con término cuadrático \quad (reemplaza P1 c)}{5 min}
+Un logit de empleo formal incluye la edad: $\hat z=-3+0,15\,\text{EDAD}-0,002\,\text{EDAD}^2$ (para un perfil dado). (a) Escriba el efecto marginal de EDAD. (b) Calcúlelo en EDAD $=30$. (c) ¿A qué edad el índice $z$ alcanza su máximo? Interprete.
+\end{res}
+
+\begin{res}{R5. Escalamiento del score (PDO) \quad (reemplaza P3 d)}{6 min}
+Un banco escala su \emph{score} así: 600 puntos equivalen a odds de 50:1 (buenos:malos) y PDO $=20$. (a) Calcule el Factor y el Offset. (b) ¿Qué puntaje tienen las odds 100:1 y 25:1? (c) Si se aprueba desde 560 puntos, ¿cuál es la probabilidad máxima de ser malo que se acepta?
+\end{res}
+
+\begin{res}{R6. Experimentos y amenazas a la validez \quad (reemplaza P4 e--f o P5)}{8 min}
+Un bono de capacitación se asignó \textbf{al azar} entre 1.000 desempleados. A los 12 meses, el 46\,\% de los tratados y el 40\,\% de los controles tenía empleo (ee de la diferencia: 2,5 pp). (a) Defina el efecto causal con resultados potenciales. ¿Por qué aquí basta la diferencia de medias? ¿Es significativa al 5\,\%? (b) Para cada caso diga si es amenaza a la validez interna o externa, nómbrela y, si sesga, diga si sobrestima o subestima el efecto: (i) no se pudo encuestar al 30\,\% de los controles, en su mayoría personas que encontraron trabajo en otra región; (ii) algunos controles pagaron el mismo curso por su cuenta; (iii) el programa solo se hizo en la Región Metropolitana; (iv) los tratados sabían que serían evaluados y buscaron trabajo con más empeño; (v) un analista dice que con 1.000 personas la muestra es chica y por eso el efecto está sesgado.
+\end{res}
+
+\begin{res}{R7. DiD en regresión con controles y errores agrupados \quad (reemplaza P4 c y f)}{6 min}
+Con microdatos de P4 (6.000 alumnos de 40 colegios) se estima $Y=\beta_0+\beta_1T+\beta_2\text{POST}+\beta_3T\times\text{POST}+W'\gamma+u$ y se obtiene $\hat\beta_3=3,3$ con ee robusto 1,1 y ee agrupado por colegio 1,6. (a) Interprete $\hat\beta_3$. ¿Es significativo con cada ee? ¿Cuál debe usarse y por qué el agrupado es mayor? (b) Sin controles, $\hat\beta_3$ era 3,5. ¿Qué indica que cambie poco? ¿Qué sospecharía si hubiera cambiado mucho?
+\end{res}
+
+\begin{res}{R8. Invertir la variable dependiente \quad (reemplaza P1 d)}{4 min}
+Otro analista estimó el logit de P1 con $y=1$ si el empleo es \textbf{informal}. (a) ¿Qué coeficientes obtiene (incluida la constante)? (b) ¿Qué probabilidad de informalidad obtiene para la mujer urbana con 12 años de estudio? (c) ¿Cómo cambia la razón de odds de MUJER?
+\end{res}
+
+\begin{res}{R9. Matriz de confusión con pocas observaciones \quad (reemplaza P2 a--c)}{5 min}
+Un modelo predice si un cliente abandona una compañía de telefonía ($y=1$).
+\begin{center}\small
+\begin{tabular}{lcccccc}\toprule
+Cliente & A & B & C & D & E & F\\\midrule
+Real & 1 & 0 & 1 & 0 & 1 & 0\\
+$\hat P$ & 0,72 & 0,55 & 0,45 & 0,30 & 0,35 & 0,10\\\bottomrule
+\end{tabular}
+\end{center}
+(a) Con corte 0,5, arme la matriz de confusión (VP, FP, FN, VN) y calcule sensibilidad, especificidad y exactitud. (b) Repita con corte 0,3. (c) Ubique ambos puntos en el espacio ROC (FPR, TPR). Si retener a un cliente que se iba vale mucho más que una llamada de retención innecesaria, ¿qué corte elige?
+\end{res}
+
+\end{document}

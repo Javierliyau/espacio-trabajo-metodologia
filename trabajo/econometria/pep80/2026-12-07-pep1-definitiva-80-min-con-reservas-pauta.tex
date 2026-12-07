@@ -1,0 +1,153 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.7cm]{geometry}
+\usepackage{booktabs,array,enumitem,amsmath,amssymb,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Econometría II · PEP 1 definitiva (80 min) · PAUTA}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtcolorbox{trampa}{colback=red!4,colframe=red!50!black,boxrule=0.4pt,left=4pt,right=4pt,top=1pt,bottom=1pt,fontupper=\small}
+\newcommand{\pt}[1]{\textbf{[#1]}}
+\newcommand{\err}[1]{\textcolor{red!60!black}{\small(error #1)}}
+\begin{document}
+\renewcommand{\%}{\ifmmode\mbox{\char37}\else\char37\xspace\fi}
+
+\begin{center}
+{\LARGE\bfseries PAUTA · PEP 1 definitiva (80 min)}\\[3pt]
+\small No abrir antes de terminar el ensayo con reloj. Pauta hecha por Claude (no oficial); las cuentas están verificadas en Python.\\
+Los números en rojo remiten a las filas de \texttt{trabajo/econometria/errores-pep1.md}.
+\end{center}
+
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=2pt,bottom=2pt]
+\small
+\textbf{Nota (supuesto: exigencia del 60\,\%).} $p<60$: nota $=1+3p/60$ \quad·\quad $p\ge60$: nota $=4+3(p-60)/40$.\quad
+40 pts $\to$ 3,0 · 50 $\to$ 3,5 · 60 $\to$ 4,0 · 68 $\to$ 4,6 · 70 $\to$ 4,75 · 75 $\to$ 5,1 · 80 $\to$ 5,5 · 85 $\to$ 5,9 · 90 $\to$ 6,25.\\
+\textbf{Regla de corrección.} Número correcto sin interpretación $=$ mitad del puntaje del ítem. Fórmula escrita y cuenta mal $=$ al menos la mitad. Arrastre de error: si usas bien un número malo de un inciso anterior, no se descuenta dos veces.
+\end{tcolorbox}
+
+\section*{P1. Empleo formal juvenil (30 pts)}
+
+\textbf{a) \pt{5}} Signos esperados: EDUC $(+)$, por más capital humano y acceso a empleos con contrato; MUJER $(-)$, por la carga de cuidados, la jornada parcial, la discriminación y los sectores más informales; RURAL $(-)$, por el trabajo agrícola temporal y la menor oferta de empleo formal. Los tres signos calzan. \pt{2}\\
+$z=\hat\beta/\text{ee}$ \textbf{de su propia fila} \err{14}: constante $-4,80$; EDUC $5,00$; MUJER $-3,00$; RURAL $-1,50$. $H_0:\beta_j=0$ (no hay efecto) \err{18}; se rechaza si $|z|>1,96$. Significativas al 5\,\%: EDUC y MUJER. RURAL no (ni al 10\,\%: $1,5<1,645$). \pt{3}
+
+\textbf{b) \pt{6}} Hombre urbano, 12 años: $z=-2,4+0,20\cdot12=0 \Rightarrow P=1/(1+e^{0})=\mathbf{0,5000}$. \pt{2}\\
+Mujer urbana, 12 años: $z=-0,45\Rightarrow P=1/(1+e^{0,45})=1/2,5683=\mathbf{0,3894}$. \pt{2}\\
+Efecto parcial de MUJER $=P(\text{M}=1)-P(\text{M}=0)=0,3894-0,5000=\mathbf{-0,1106}$ \err{15}: entre jóvenes urbanos con 12 años de estudio, ser mujer \textbf{reduce en 11,06 pp} la probabilidad de tener empleo formal, \emph{ceteris paribus}. \pt{2} \err{5}
+
+\textbf{c) \pt{4}} $\text{EM}=\hat\beta\,P(1-P)$. Hombre: $0,20\cdot0,5\cdot0,5=\mathbf{0,0500}$, es decir, un año más de estudio sube la probabilidad de empleo formal en \textbf{5,00 pp}. Mujer: $0,20\cdot0,3894\cdot0,6106=\mathbf{0,0476}$, es decir, \textbf{4,76 pp}, \emph{ceteris paribus}. \pt{2} \err{17}\\
+Son distintos porque el efecto marginal del logit depende del punto: $P(1-P)$ es máximo (0,25) en $P=0,5$. El hombre está justo en el máximo; la mujer, más lejos. El $\hat\beta$ mueve el log-odds lo mismo, pero ese movimiento se traduce en más probabilidad cerca de 0,5. \pt{2} \err{16}
+
+\textbf{d) \pt{4}} $e^{-0,45}=\mathbf{0,6376}$: ser mujer \textbf{multiplica los odds} $P/(1-P)$ de empleo formal por 0,6376, es decir, \textbf{los reduce en 36,2\,\%} ($100(e^{\beta}-1)$), \emph{ceteris paribus}. Los odds del hombre son 1 (1:1) y los de la mujer 0,64. \pt{2}\\
+El titular confunde el coeficiente (efecto sobre el log-odds) con un efecto porcentual sobre la probabilidad. Corrección: «Entre jóvenes urbanos con 12 años de estudio, ser mujer reduce la probabilidad de empleo formal en \textbf{11 pp} (de 50\,\% a 39\,\%)», es decir, un 22\,\% relativo ($0,1106/0,5$). \pt{2} \err{19}
+
+\textbf{e) \pt{5}} Probit, mujer urbana: $z=-1,45+1,44-0,27=-0,28\Rightarrow P=\Phi(-0,28)=1-0,6103=\mathbf{0,3897}$, casi igual al logit (0,3894). \pt{2}\\
+Los coeficientes difieren porque cada modelo usa una escala distinta: la logística tiene desviación estándar $\pi/\sqrt3\approx1,8$ y la normal estándar 1, así que $\beta_{\text{logit}}\approx1,6\,\beta_{\text{probit}}$ ($0,20/0,12=1,67$). El MPL está directamente en probabilidad: $\beta_{\text{logit}}/4\approx\beta_{\text{MPL}}$ ($0,20/4=0,05$) y $0,4\,\beta_{\text{probit}}\approx\beta_{\text{MPL}}$ ($0,048$). \pt{2}\\
+Entre modelos se comparan \textbf{efectos marginales o parciales y probabilidades predichas}, no coeficientes. \pt{1} \err{12}
+
+\textbf{f) \pt{6}} McFadden $=1-\ln L/\ln L_0=1-(-1.480)/(-1.610)=\mathbf{0,0807}$: el modelo mejora la log-verosimilitud un 8,1\,\% respecto al de solo constante. \textbf{No} es el «\% de la varianza explicada»; en corte transversal es común que sea bajo. \pt{2}\\
+$\text{RV}=2(\ln L_{nr}-\ln L_r)=2(-1.480+1.610)=\mathbf{260}>\chi^2_{3}=7,81$: se rechaza $H_0:\beta_{\text{EDUC}}=\beta_{\text{MUJER}}=\beta_{\text{RURAL}}=0$; el modelo es conjuntamente significativo. \pt{2}\\
+Sin MUJER ni RURAL: $\text{RV}=2(-1.480+1.488)=\mathbf{16}>\chi^2_{2}=5,99$: son \textbf{conjuntamente significativas}, aunque RURAL sola no lo sea. Grados de libertad $=$ número de restricciones (2). \pt{2}
+
+\begin{trampa}Trampas: usar el ee de la constante para otra variable; escribir «$H_0:\beta\neq0$»; decir «probabilidad 0,45» o «reduce 45\,\%»; olvidar que en la RV el orden es (no restringido $-$ restringido), lo que da un número negativo.\end{trampa}
+
+\section*{P2. Fiscalización del SII (18 pts)}
+
+\textbf{a) \pt{6}} Exactitud $=(\text{VP}+\text{VN})/n=(150+640)/1.000=\mathbf{0,79}$ \err{21}. Sensibilidad $=\text{VP}/(\text{VP}+\text{FN})=150/200=\mathbf{0,75}$. Especificidad $=\text{VN}/(\text{VN}+\text{FP})=640/800=\mathbf{0,80}$. Precisión $=\text{VP}/(\text{VP}+\text{FP})=150/310=\mathbf{0,4839}$. $F1=2\cdot\text{Prec}\cdot\text{Sens}/(\text{Prec}+\text{Sens})=2\cdot0,4839\cdot0,75/1,2339=\mathbf{0,5882}$ \err{22}. \pt{4}\\
+Sensibilidad: el modelo detecta al \textbf{75\,\% de los evasores reales}; se le escapa 1 de cada 4 \err{7}. Precisión: de los contribuyentes auditados, \textbf{solo el 48,4\,\% evade}, así que más de la mitad de las auditorías recae en no evasores. \pt{2}
+
+\textbf{b) \pt{2}} «Nadie evade» acierta a todos los no evasores: $800/1.000=\mathbf{0,80}$, \textbf{más que el modelo} (0,79), con sensibilidad 0. Con clases desbalanceadas la exactitud engaña; hay que mirar sensibilidad, especificidad, AUC o costos. \err{21}
+
+\textbf{c) \pt{2}} $J=\text{Sens}+\text{Esp}-1$: 0,3 $\to$ 0,53; 0,4 $\to$ \textbf{0,55}; 0,5 $\to$ 0,50. Youden elige \textbf{0,4}.
+
+\textbf{d) \pt{5}} Costo $=(\text{VP}+\text{FP})\cdot1+\text{FN}\cdot8$, con VP $=\text{Sens}\cdot200$ y FP $=(1-\text{Esp})\cdot800$.
+\begin{center}\small
+\begin{tabular}{cccccc}\toprule
+Corte & VP & FN & FP & Auditorías & Costo (MM\$)\\\midrule
+0,3 & 170 & 30 & 256 & 426 & $426+240=\mathbf{666}$\\
+0,4 & 150 & 50 & 160 & 310 & $310+400=710$\\
+0,5 & 120 & 80 & 80 & 200 & $200+640=840$\\\bottomrule
+\end{tabular}
+\end{center}
+Conviene \textbf{0,3}. Youden pesa igual un punto de sensibilidad y uno de especificidad; aquí un FN cuesta 8 veces una auditoría, así que conviene \textbf{bajar el corte} y aceptar más FP para tener menos FN. \err{8}
+
+\textbf{e) \pt{3}} AUC $=0,82$: si se elige al azar un evasor y un no evasor, en el 82\,\% de los casos el modelo le asigna mayor $\hat P$ al evasor. Gini $=2\,\text{AUC}-1=\mathbf{0,64}$. KS $=\max(\text{TPR}-\text{FPR})=\max J\ \Rightarrow$ KS $\ge\mathbf{0,55}$.
+
+\section*{P3. WOE e IV (18 pts)}
+
+\textbf{a) \pt{7}} Se espera que \textbf{más antigüedad implique menos riesgo} (ingresos estables, menor probabilidad de despido, señal de estabilidad): el WOE debería subir y la tasa de malos bajar con la antigüedad \err{23}. Tasa de malos de la cartera $=1.000/5.000=\mathbf{20,0\,\%}$. \pt{2}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Tramo & \%B & \%M & WOE & Tasa de malos & $(\%B-\%M)\ln(\%B/\%M)$\\\midrule
+$<6$ & 10,0 & 25,0 & $-91,6$ & 38,5\,\% & 0,1374\\
+6--24 & 20,0 & 15,0 & 28,8 & 15,8\,\% & 0,0144\\
+24--60 & 25,0 & 30,0 & $-18,2$ & 23,1\,\% & 0,0091\\
+$\ge60$ & 45,0 & 30,0 & 40,5 & 14,3\,\% & 0,0608\\\midrule
+ & & & & \textbf{IV} & \textbf{0,2218}\\\bottomrule
+\end{tabular}
+\end{center}
+\pt{5} (WOE con $\times100$ \err{1}.)
+
+\textbf{b) \pt{3}} IV $=\sum(\%B-\%M)\ln(\%B/\%M)=\mathbf{0,2218}$: poder \textbf{medio} (0,1--0,3) \err{2}.
+
+\textbf{c) \pt{5}} No es monótono: 24--60 ($-18,2$) cae entre 28,8 y 40,5. \pt{1}\\
+Se fusiona \textbf{6--24 con 24--60}: B $=1.800$, M $=450$ $\Rightarrow$ \%B $=$ \%M $=45\,\%$ $\Rightarrow$ WOE $=\mathbf{0,0}$. La secuencia $-91,6\to0,0\to40,5$ queda monótona. La otra opción (24--60 con $\ge60$: B $=2.800$, M $=600$, WOE $=15,4$) deja $28,8\to15,4$, que sigue rompiendo, así que se descarta. \pt{2} \err{24}\\
+IV nuevo $=0,1374+0+0,0608=\mathbf{0,1983}$, sigue \textbf{medio}. El IV \textbf{baja} (0,2218 $\to$ 0,1983) porque fusionar tramos pierde información; nunca sube. Se acepta porque gana coherencia de negocio y estabilidad. \pt{2} \err{4} \err{33}
+
+\textbf{d) \pt{3}} 30 meses $\to$ tramo 6--60 $\to$ entra con \textbf{WOE $=0,0$}. Como factor: 3 tramos $\to$ \textbf{2 $\beta$} ($k-1$ dummies, más la constante). Signo del $\hat\beta$ woeizado: \textbf{negativo}, porque un WOE alto significa más buenos y la $y=1$ es malo. \err{25}
+
+\section*{P4. DiD: transporte escolar (22 pts)}
+
+\textbf{a) \pt{5}} $\Delta T=91,0-85,0=6,0$; $\Delta C=92,0-89,5=2,5$; $\text{DiD}=6,0-2,5=\mathbf{3,5}$ pp. \pt{2}\\
+Ingenua 1, antes y después en A: $6,0$ pp. Confunde el efecto con la \textbf{tendencia común} (lo que habría subido igual, 2,5). Ingenua 2, A contra B después: $91-92=-1,0$ pp. Confunde el efecto con la \textbf{diferencia permanente de nivel} entre comunas ($-4,5$ antes) y hasta sugiere un efecto negativo. Lo que falla son las ingenuas, no el DiD. \pt{3} \err{28}
+
+\textbf{b) \pt{5}} $\beta_0=\mathbf{89,5}$: media de C antes. $\beta_1=85,0-89,5=\mathbf{-4,5}$: diferencia de nivel T $-$ C antes. $\beta_2=\mathbf{2,5}$: cambio de C (tendencia común). $\beta_3=\mathbf{3,5}$: \textbf{el DiD, efecto del programa}. Control: $89,5-4,5+2,5+3,5=91,0$. $\alpha_1=\Delta T-\Delta C=\mathbf{3,5}=\beta_3$ (y $\alpha_0=2,5$). \err{27}
+
+\textbf{c) \pt{3}} $t=3,5/1,4=\mathbf{2,5}>1,96$: significativo al 5\,\%. Contrafactual: $85,0+2,5=\mathbf{87,5}$\,\%. Efecto relativo: $3,5/87,5=\mathbf{4,0\,\%}$; la asistencia es 4\,\% mayor de lo que habría sido sin el programa. \err{29}
+
+\textbf{d) \pt{4}} Placebo 2022--2023: $\Delta T=1,0$; $\Delta C=1,5$; placebo $=\mathbf{-0,5}\approx0$. Antes del programa ambas comunas tenían tendencias paralelas: esto \textbf{apoya} (no prueba) el supuesto de que, sin programa, A habría seguido la tendencia de B. Se estima el \textbf{ATT}: el efecto promedio sobre los tratados, los alumnos de la comuna A. \err{30}
+
+\textbf{e) \pt{3}} El control queda parcialmente tratado (contaminación o contagio; falla el SUTVA): $\Delta C$ se infla por el bus, el contrafactual de A queda sobrestimado y el DiD \textbf{subestima} el efecto (el verdadero es mayor que 3,5). \err{9} \err{32}
+
+\textbf{f) \pt{2}} Controles $W$: reducen la varianza residual, lo que da \textbf{más precisión}, y absorben cambios de composición. No hacen falta para la insesgadez si se cumplen las tendencias paralelas. Agrupar por colegio: los alumnos de un mismo colegio comparten shocks, así que los errores están \textbf{correlacionados dentro del colegio}. Sin agrupar, el ee se subestima y se rechaza de más. Agrupar no da más eficiencia: da \textbf{ee correctos}. \err{31}
+
+\section*{P5. Verdadero o falso (12 pts)}
+\begin{enumerate}[label=\arabic*.,leftmargin=*,itemsep=1pt]
+\item \textbf{F.} La atrición sesga solo si \textbf{no es aleatoria} (los que salen difieren entre T y C). Tener menos observaciones da imprecisión, no sesgo. \err{10} \err{11}
+\item \textbf{F.} Están en escalas distintas: el MPL en probabilidad y el logit en log-odds. El efecto marginal del logit es a lo más $\beta/4=0,05$: el mismo efecto. \err{12}
+\item \textbf{V.} WOE $<0\iff\%B<\%M\iff m/b>M/B$, es decir, la tasa de malos del tramo es mayor que la de la cartera. \err{33}
+\item \textbf{F.} $\hat\beta_2=2,5$ es el cambio del grupo de control (tendencia común). El efecto es $\hat\beta_3=3,5$. \err{27}
+\end{enumerate}
+
+\newpage
+\section*{Pauta de las reservas}
+
+\textbf{R1.} (a) Hombre: $z=-0,01\Rightarrow\Phi(-0,01)=1-0,5040=\mathbf{0,4960}$ (logit 0,5000). (b) EP de MUJER $=0,3897-0,4960=\mathbf{-0,1063}$ ($-10,63$ pp), contra $-11,06$ pp del logit: casi igual. (c) EM de EDUC $=\phi(-0,28)\cdot0,12=0,3836\cdot0,12=\mathbf{0,0460}$ (4,60 pp), contra 4,76 pp del logit.
+
+\textbf{R2.} (a) Un año más de estudio sube la probabilidad de empleo formal en \textbf{6 pp}, \emph{ceteris paribus}, igual para cualquier nivel de estudios. (b) Urbano con 18 años: $-0,10+1,08+0,08=\mathbf{1,06}>1$. Rural sin estudios: $\mathbf{-0,10}<0$. Son probabilidades fuera de $[0,1]$. (c) $\text{Var}(u\mid x)=p(x)[1-p(x)]$ depende de $x$; se usan \textbf{errores robustos} (White). (d) Los coeficientes son directamente efectos marginales en pp; se estima por MCO; aproxima bien cerca de la media.
+
+\textbf{R3.} (a) $z$: $-6,83$; $5,00$; $1,67$; $3,60$. Al 5\,\%: lnVENTAS e ID. Al 10\,\% se suma AÑOS ($1,67>1,645$). (b) $\ln L_0=-1.250/2=\mathbf{-625}$; $\ln L=\mathbf{-545}$; McFadden $=1-545/625=\mathbf{0,128}$; RV $=1.250-1.090=\mathbf{160}>7,81$: el modelo es conjuntamente significativo. (c) $z=-4,10+3,50+0,20+0,90=0,5\Rightarrow\hat P=\mathbf{0,6225}$. Sin I+D, $z=-0,4\Rightarrow0,4013$. EP de ID $=\mathbf{+0,2211}$ (22,1 pp).
+
+\textbf{R4.} (a) $\partial P/\partial\text{EDAD}=(0,15-2\cdot0,002\,\text{EDAD})\,P(1-P)$. (b) EDAD $=30$: $z=-3+4,5-1,8=-0,3\Rightarrow P=0,4256$; $\partial z/\partial\text{EDAD}=0,15-0,12=0,03$; EM $=0,03\cdot0,4256\cdot0,5744=\mathbf{0,0073}$ (0,73 pp por año). (c) Máximo en $0,15/(2\cdot0,002)=\mathbf{37,5}$ años: la probabilidad sube con la edad hasta los 37,5 y después baja (ciclo de vida). Con una muestra de 18 a 29 años, ese máximo es una extrapolación.
+
+\textbf{R5.} (a) Factor $=\text{PDO}/\ln2=20/0,6931=\mathbf{28,85}$; Offset $=600-28,85\cdot\ln50=600-112,88=\mathbf{487,12}$ \err{26}. (b) 100:1 $\to$ \textbf{620} (duplicar las odds suma un PDO); 25:1 $\to$ \textbf{580}. (c) 560 $=600-2\,\text{PDO}$ $\Rightarrow$ odds $=50/4=12,5$:1 $\Rightarrow P(\text{malo})\le1/13,5=\mathbf{0,0741}$ (7,4\,\%).
+
+\textbf{R6.} (a) Efecto individual $Y_{1i}-Y_{0i}$; ATE $=E[Y_1-Y_0]$. Con asignación al azar, $(Y_0,Y_1)$ es independiente de $D$, así que el grupo de control es un contrafactual válido y la diferencia de medias es insesgada. $t=6/2,5=\mathbf{2,4}>1,96$: significativo. (b) (i) Interna: atrición \textbf{no aleatoria}. Los controles perdidos eran los que encontraron trabajo, así que el empleo del control queda subestimado y el efecto \textbf{se sobrestima}. (ii) Interna: contaminación o no cumplimiento (el control recibe tratamiento), lo que \textbf{subestima}. (iii) \textbf{Externa}: no se puede generalizar a otras regiones; no sesga el efecto en la RM. (iv) Interna: efecto Hawthorne, que \textbf{sobrestima}. (v) No es sesgo: una muestra chica da \textbf{imprecisión} (ee más grandes), y el estimador sigue insesgado. \err{9} \err{10} \err{11}
+
+\textbf{R7.} (a) El programa sube la asistencia en \textbf{3,3 pp} en promedio, controlando por $W$. $t_{\text{robusto}}=3,0$ y $t_{\text{agrupado}}=2,06$: ambos significativos al 5\,\% (el agrupado, apenas). Se usa el \textbf{agrupado}, porque los alumnos de un colegio comparten shocks y no son observaciones independientes; el robusto subestima el ee. Ojo: con solo dos comunas, la inferencia es frágil. (b) Si cambia poco, $W$ no está correlacionado con $T\times$POST: la composición es estable, lo que apoya la identificación. Si hubiera cambiado mucho, se sospecharía un cambio de composición (selección de alumnos), y el DiD sin controles estaría confundido. \err{31}
+
+\textbf{R8.} (a) Cambian de signo \textbf{todos}, también la constante: $\hat z=2,4-0,20\,\text{EDUC}+0,45\,\text{MUJER}+0,30\,\text{RURAL}$ \err{20}. (b) $z=0,45\Rightarrow P=\mathbf{0,6106}=1-0,3894$. (c) OR $=e^{0,45}=\mathbf{1,5683}=1/0,6376$: ser mujer multiplica los odds de informalidad por 1,57 (+56,8\,\%).
+
+\textbf{R9.} (a) Corte 0,5: se predice 1 para A y B. VP $=1$ (A), FP $=1$ (B), FN $=2$ (C, E), VN $=2$ (D, F). Sens $=1/3=\mathbf{0,3333}$; Esp $=2/3=\mathbf{0,6667}$; exactitud $=3/6=\mathbf{0,50}$. (b) Corte 0,3: se predice 1 para A, B, C, D (0,30 $\ge$ 0,3) y E. VP $=3$, FP $=2$ (B, D), FN $=0$, VN $=1$ (F). Sens $=\mathbf{1}$; Esp $=\mathbf{0,3333}$; exactitud $=4/6=\mathbf{0,6667}$. (c) ROC: corte 0,5 $\to(0,33;\,0,33)$, sobre la diagonal (no mejor que el azar); corte 0,3 $\to(0,67;\,1)$. Si el FN es caro, conviene el \textbf{0,3} (bajar el corte). \err{8}
+
+\vspace{4pt}
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=2pt,bottom=2pt]
+\small\textbf{Después de corregir.} Anota en \texttt{errores-pep1.md} cada inciso perdido con su número de fila; si es una fila que ya existía, es un error repetido y va primero en la próxima pasada. Para rehacer un inciso perdido, usa la reserva que lo reemplaza (dice cuál en su título), no el mismo inciso.
+\end{tcolorbox}
+
+\end{document}

@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newtcolorbox{paso}[1]{colback=blue!3,colframe=blue!45!black,boxrule=0.6pt,arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,title={#1},fonttitle=\bfseries}
+\newtcolorbox{comodin}[1]{colback=gray!6,colframe=gray!55!black,boxrule=0.6pt,arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,title={#1},fonttitle=\bfseries}
+\newcommand{\espacio}[1]{\par\vspace{#1}}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries Microeconomía II --- Sesión O1: Cournot + Bertrand}\\[4pt]
+Lunes 07-12-2026 · Preparación del Control 2 (jue 10-12, Mundaca) · 35 min
+\end{center}
+\hrule
+\medskip
+
+\textbf{Reglas.} Material cerrado, en blanco y con reloj. La pauta
+(\texttt{2026-12-05-simulacro-control-2-PAUTA.pdf}) se abre \emph{solo} en la parte
+recién hecha. Trabaja con fracciones y reporta siempre $q_i$, $Q$, $P$ y $\pi_i$.
+
+\begin{center}
+\begin{tabular}{llr}
+\textbf{Paso} & \textbf{Qué} & \textbf{Min} \\ \hline
+0 & Derivación de la condición de Cournot (el 	extcolor{red}{	extbullet} del C-$\mu$0) & 3 \\
+1 & III.a Cournot + III.c Bertrand, con reloj & 14 \\
+2 & Comente C2, tapado & 10 \\
+3 & Pauta de esas 3 partes + puntos y hora & 8 \\ \hline
+  & \textbf{Total} & \textbf{35}
+\end{tabular}
+\end{center}
+
+\begin{paso}{Paso 0 · Derivación en blanco (3 min)}
+Parte de la condición de primer orden de la empresa $i$ en Cournot:
+\[
+P + q_i\,\frac{dP}{dQ} = CMg_i
+\]
+y llega a
+\[
+P\left(1 - \frac{s_i}{|\varepsilon|}\right) = CMg_i,
+\qquad s_i = \frac{q_i}{Q},\qquad
+|\varepsilon| = -\frac{dQ}{dP}\cdot\frac{P}{Q}.
+\]
+\begin{enumerate}[label=\alph*),itemsep=2pt]
+\item Escribe cada paso: qué sacas como factor común, qué multiplicas y divides por qué, y dónde aparecen $s_i$ y $|\varepsilon|$.
+\item En una línea: ¿qué pasa si $s_i = 1$? ¿Y si $s_i \to 0$?
+\end{enumerate}
+\end{paso}
+\espacio{6cm}
+
+\begin{paso}{Paso 1 · Matemático III.a + III.c (14 min, con reloj)}
+La demanda de mercado de un bien homogéneo es $Q = 240 - 2P$, con $Q = q_1 + q_2$.
+Hay dos empresas con la misma función de costos, $C_i(q_i) = 20\,q_i$, para $i = 1, 2$.
+\begin{enumerate}[label=\alph*),itemsep=4pt]
+\item (7 pts) Obtenga las funciones de reacción y calcule el equilibrio de Cournot.
+\item[c)] (3 pts) Calcule el equilibrio de Bertrand.
+\end{enumerate}
+\textit{Hora de inicio: \underline{\hspace{2cm}} \quad Hora de término: \underline{\hspace{2cm}}}
+\end{paso}
+\newpage
+
+\textbf{Desarrollo III.a (Cournot)}
+\espacio{9cm}
+
+\textbf{Desarrollo III.c (Bertrand)}
+\espacio{6cm}
+
+\textbf{Tabla de resultados}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Modelo} & $q_1$ & $q_2$ & $Q$ & $P$ & $\pi_1$ & $\pi_2$ \\ \hline
+Cournot  & & & & & & \\ \hline
+Bertrand & & & & & & \\ \hline
+\end{tabular}
+\end{center}
+\newpage
+
+\begin{paso}{Paso 2 · Comente C2, tapado (10 min)}
+Indique si la afirmación es verdadera, falsa o incierta y \textbf{justifique} (sin justificación no hay puntaje).
+
+\textbf{C2.} En el modelo de Bertrand con bien homogéneo y dos empresas con el mismo
+costo marginal constante, las empresas tienen poder de mercado porque son pocas.
+
+\textit{Chequeos antes de escribir:} ¿cuál es el sujeto de la afirmación? ¿Qué parte es
+falsa: el hecho o la razón? Cierra comparando con otro modelo.
+\end{paso}
+\espacio{8cm}
+
+\begin{paso}{Paso 3 · Corrección (8 min)}
+\begin{enumerate}[itemsep=2pt]
+\item Abre la pauta \emph{solo} en III.a, III.c y C2. Puntaje: III.a \underline{\hspace{1cm}}/7 · III.c \underline{\hspace{1cm}}/3 · C2 \underline{\hspace{1cm}}/5.
+\item Minutos reales vs. presupuestados: \underline{\hspace{1cm}} / 14 y \underline{\hspace{1cm}} / 10.
+\item Revisa los 4 errores recurrentes:
+  \texttt{orden-por-numero} · \texttt{sujeto-enunciado} · \texttt{cierre-ausente} · \texttt{reuso-cifra}.
+\item Marca con 	extcolor{red}{	extbullet} lo que hay que rehacer en blanco otro día.
+\end{enumerate}
+\end{paso}
+
+\vspace{6pt}
+\begin{comodin}{Comodín (+25 min, solo si la energía es $\geq 6/10$) · Control 2 al estilo real}
+\textbf{a) Esqueleto (6 min):} V/F/I + la idea en 2 líneas.
+\begin{itemize}[itemsep=2pt]
+\item \textbf{RA1.} Explique por qué en el modelo de Bertrand con dos empresas el precio de
+equilibrio es igual al costo marginal. ¿Qué supuestos del modelo, si se relajan, permiten
+que las empresas cobren sobre el costo marginal? Mencione al menos dos.
+\item \textbf{RC2.} En el modelo de Bertrand con bien homogéneo, si la empresa 1 tiene un
+costo marginal de 5 y la empresa 2 uno de 10, en equilibrio la empresa 1 cobra un precio
+igual a su costo marginal.
+\end{itemize}
+
+\textbf{b) Matemático a) del C2 de Mundaca 2026-1 (15 min, con reloj).}
+Suponga que la demanda de un bien está dada por $Q = 200 - 2P$ y que el mercado está
+compuesto por dos empresas cuyos costos son $C_1 = 8q_1$ y $C_2 = 6q_2^2$.
+Calcule el equilibrio en el modelo de Cournot.
+
+\textbf{c) Pauta (4 min):} \texttt{2026-12-03-pautas-o1-o2-control-2.md}.
+\end{comodin}
+
+\end{document}

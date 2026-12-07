@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132507.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 08:50. 602 archivos, ~132552.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -64,6 +64,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132
 | ⚠ 11.5k | 1032 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.log` |  |
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
+| ⚠ 11.2k | 1023 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.log` |  |
+| ⚠ 11.1k | 1016 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
@@ -92,6 +94,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132
 | ⚠ 9.4k | 879 | `trabajo/macro/pb/final-enun.log` |  |
 | ⚠ 9.4k | 846 | `trabajo/tex/2026-11-05-ayudantia-5-ejercicios-pauta.log` |  |
 | ⚠ 9.3k | 839 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.log` |  |
+| ⚠ 9.3k | 872 | `trabajo/2026-12-07-micro-o1-cournot-bertrand.log` |  |
 | ⚠ 9.1k | 825 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.log` |  |
 | ⚠ 9.1k | 757 | `trabajo/eco-laminas/2026-09-24-clase-1-respuesta-binaria.txt` |  |
 | ⚠ 9.0k | 799 | `trabajo/build-prediccion/2026-11-01-prediccion-final-control-2.log` |  |
@@ -129,6 +132,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132
 | ⚠ 5.9k | 209 | `trabajo/sociologia/miniclase-preambulo.html` |  |
 | ⚠ 5.9k | 503 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-corregido.tex` |  |
 | ⚠ 5.8k | 501 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david.tex` |  |
+| ⚠ 5.8k | 167 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.tex` |  |
+| ⚠ 5.8k | 247 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.tex` |  |
 | ⚠ 5.7k | 219 | `trabajo/sociologia/miniclase-marx.html` |  |
 | ⚠ 5.7k | 510 | `trabajo/overleaf-etapa1/main.tex` |  |
 | ⚠ 5.7k | 443 | `trabajo/overleaf-etapa1/presentacion-grupo.tex` |  |
@@ -266,6 +271,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-06 20:25. 596 archivos, ~132
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
 | 1.5k | 78 | `trabajo/agenda/calendario_png.py` | legend + footer L71 |
 | 1.5k | 84 | `trabajo/econometria/2026-12-01-E4-pauta-P3-c-e.tex` |  |
+| 1.5k | 130 | `trabajo/2026-12-07-micro-o1-cournot-bertrand.tex` |  |
 | 1.5k | 74 | `trabajo/econometria-ii-etapa2/etapa2-verificacion.R` | Verificación del instructivo Etapa 2 (Ec L1; Reproduce la base del profesor (clase 5, L2; ---------- Paso 0: leer ---------- L7; ---------- Paso 1: filtros en A -------- L14; ---------- Paso 2: B' y flag_postula --- L24; ---------- Paso 3: C' y left_join; I --- L29; ---------- Paso 4: X candidatas -------- L37; ---------- Etapa 2a: univariado -------- L57; +1 |
 | 1.5k | 68 | `trabajo/econometria/2026-12-03-E6.tex` |  |
 | 1.5k | 80 | `trabajo/macro/2026-10-25-guia-tecnologia-tipo-control.tex` |  |

@@ -203,4 +203,45 @@ $\hat P$ & 0,72 & 0,55 & 0,45 & 0,30 & 0,35 & 0,10\\\bottomrule
 (a) Con corte 0,5, arme la matriz de confusión (VP, FP, FN, VN) y calcule sensibilidad, especificidad y exactitud. (b) Repita con corte 0,3. (c) Ubique ambos puntos en el espacio ROC (FPR, TPR). Si retener a un cliente que se iba vale mucho más que una llamada de retención innecesaria, ¿qué corte elige?
 \end{res}
 
+\subsection*{Reservas teóricas}
+\small Si la prueba real trae más teoría que la de arriba (alternativas, pareo o desarrollo), estas la cubren. Juntas toman 28 min.\normalsize
+
+\begin{res}{R10. Alternativas (marque una) \quad (reemplaza P5)}{8 min}
+\begin{enumerate}[label=\arabic*.,leftmargin=*,itemsep=1pt]
+\item En el modelo de variable latente $y^*=x\beta+e$, con $y=1$ si $y^*>0$, el logit supone que $e$ sigue una distribución: (a) normal estándar; (b) logística estándar; (c) uniforme; (d) $t$ de Student.
+\item Los parámetros del logit se estiman por máxima verosimilitud porque: (a) MCO no se puede calcular con $y$ binaria; (b) MV entrega un $R^2$ mayor; (c) MV no necesita supuestos sobre la distribución del error; (d) el modelo es no lineal en los parámetros y MV es consistente y asintóticamente eficiente.
+\item El efecto parcial promedio (APE) de $x_j$ se calcula: (a) promediando $g(x_i\hat\beta)\hat\beta_j$ sobre todas las observaciones; (b) evaluando $g(\bar x\hat\beta)\hat\beta_j$ en las medias; (c) como $\hat\beta_j/4$; (d) como $e^{\hat\beta_j}$.
+\item Si el AUC de un modelo es 0,5: (a) clasifica perfecto; (b) su Gini es 1; (c) no discrimina mejor que el azar; (d) su sensibilidad es 0,5 en cualquier corte.
+\item Una variable de \emph{scoring} con IV $=0,65$: (a) es ideal: mientras más IV, mejor; (b) es sospechosa: puede haber fuga de información o sobreajuste; (c) no es predictiva; (d) garantiza un WOE monótono.
+\item El supuesto de tendencias paralelas exige que: (a) T y C tengan el mismo nivel antes del tratamiento; (b) el DiD placebo sea exactamente cero; (c) se agreguen controles $W$; (d) sin tratamiento, T habría cambiado lo mismo que C.
+\item La validez externa se refiere a: (a) si el resultado se puede generalizar a otras poblaciones, lugares o momentos; (b) si el estimador es insesgado en la muestra; (c) si hubo atrición; (d) si la asignación fue aleatoria.
+\item Al subir el corte de clasificación: (a) sube la sensibilidad y baja la especificidad; (b) suben ambas; (c) baja la sensibilidad y sube la especificidad; (d) no cambia la matriz de confusión.
+\end{enumerate}
+\end{res}
+
+\begin{res}{R11. Pareo de conceptos \quad (reemplaza P5)}{5 min}
+Una definición a cada concepto.\\[2pt]
+\begin{tabular}{@{}p{0.27\linewidth}p{0.68\linewidth}@{}}
+1. SUTVA & A. Máxima distancia entre las distribuciones acumuladas de buenos y malos (máx. TPR $-$ FPR)\\
+2. Efecto Hawthorne & B. Proporción de negativos reales que el modelo clasifica como negativos\\
+3. Atrición diferencial & C. Cambio multiplicativo de $P/(1-P)$ ante un aumento unitario de $x$\\
+4. ATT & D. El resultado de una unidad no depende del tratamiento que reciben otras (no hay contagio)\\
+5. Razón de odds & E. $\ln(\%B/\%M)\cdot100$ de un tramo\\
+6. Especificidad & F. Los participantes cambian su conducta por saberse observados\\
+7. Estadístico KS & G. Efecto promedio del tratamiento sobre quienes lo recibieron\\
+8. WOE & H. Salida de la muestra que difiere entre tratados y controles\\
+\end{tabular}
+\end{res}
+
+\begin{res}{R12. Desarrollo corto (4 a 6 líneas cada una) \quad (reemplaza P4 d--f o P5)}{15 min}
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=1pt]
+\item Parta de $y^*=x\beta+e$, con $y=1$ si $y^*>0$, y muestre que $P(y=1\mid x)=G(x\beta)$ cuando $e$ tiene una distribución simétrica $G$. ¿Por qué el logit garantiza probabilidades entre 0 y 1 y el MPL no?
+\item Escriba la log-verosimilitud del logit para una muestra de $n$ observaciones y explique en palabras qué hace la máxima verosimilitud.
+\item Efecto parcial promedio contra efecto parcial en el promedio: ¿en qué se diferencian y cuál prefiere? Dé un ejemplo con una variable binaria.
+\item ¿Por qué el supuesto de tendencias paralelas no se puede probar? ¿Qué evidencia lo apoya? Si falla, ¿qué estima el DiD?
+\item ¿Por qué se exige que el WOE sea monótono? ¿Qué revisaría si una variable sale con IV mayor que 0,5?
+\item Defina validez interna y validez externa y dé un ejemplo de amenaza a cada una en un experimento.
+\end{enumerate}
+\end{res}
+
 \end{document}

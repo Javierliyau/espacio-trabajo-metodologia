@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 09:22. 603 archivos, ~132554.2k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 10:14. 605 archivos, ~132555.1k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -381,6 +381,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 09:22. 603 archivos, ~132
 | 839 | 57 | `trabajo/micro/2026-10-21-control-probable-mundaca.tex` |  |
 | 835 | 61 | `trabajo/arreglar-semanas-29-11.py` | -*- coding: utf-8 -*- L1; Semana del 16: se cierra completa (ya pa L29; Semana del 23: se cierra hasta el sabado L32; Cabecera honesta L35; Domingo 29 nuevo L45 |
 | 831 | 72 | `trabajo/practica-pep1/4A-did-slep.tex` |  |
+| 827 | 51 | `trabajo/macro/agendar_v4.py` | mar 8: M-A + V4-a L25; mié 9: M4 -> V4-b L30; sáb 12: M-C = V4-c, M-B con comentes de  L35; dom 13: D-1 con reservas no vistas, M5 - L41 |
 | 823 | 21 | `trabajo/motor-fichas/p15.txt` | frente L3; reverso L15 |
 | 819 | 84 | `trabajo/revision-05/07-base-consenso.R` |  |
 | 815 | 30 | `trabajo/motor-fichas/p03-04.txt` | frente L3; reverso L17 |
@@ -572,6 +573,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 09:22. 603 archivos, ~132
 | 122 | 1 | `trabajo/espaciado/v3_420.json` |  |
 | 119 | 3 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06c_edad_bins_19anios_alternativa.csv` |  |
 | 119 | 7 | `trabajo/libro/arreglar.py` |  |
+| 118 | 9 | `trabajo/macro/fixpct.py` |  |
 | 110 | 7 | `trabajo/motor-fichas/anchos.py` |  |
 | 109 | 1 | `trabajo/motor-fichas/glifos/anchos.json` |  |
 | 108 | 19 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/dominio.json` |  |

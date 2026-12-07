@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 08:50. 602 archivos, ~132552.4k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 09:22. 603 archivos, ~132554.2k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -254,6 +254,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-07 08:50. 602 archivos, ~132
 | 1.8k | 179 | `trabajo/econometria-ii-demre/scripts/04-base-grupo.R` | Base de datos de matriculados, proceso d L2; Fuente: DEMRE, https://demre.cl/portales L3; Integrantes: L4; abrir econometria-ii-demre.Rproj para qu L10; df1: datos del estudiante y de su colegi L20; RBD es el codigo del colegio y SITUACION L21; RAMA_EDUCACIONAL, FECHA_NACIMIENTO, ANYO L22; df2: notas de enseñanza media y puntajes L29; +23 |
 | 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |
+| 1.7k | 60 | `trabajo/macro/candidatos-pep1-v4.json` |  |
 | 1.7k | 165 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/temario.json` |  |
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |

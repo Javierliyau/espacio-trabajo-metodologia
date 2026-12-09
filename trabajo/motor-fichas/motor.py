@@ -1,4 +1,4 @@
-"""Motor de tarjetas bibliográficas con la letra del estudiante.
+﻿"""Motor de tarjetas bibliográficas con la letra del estudiante.
 
 Uso:
     python motor.py entrada.txt salida            -> salida.pdf + salida_frente.png (+ _reverso.png)
@@ -49,32 +49,41 @@ JUSTIF = 0.65                    # cuánto se estiran los renglones hacia el mar
 
 
 # ---------------- modo hoja GoodNotes: A4 vertical cuadriculado ----------------
-G = 72.0                          # lado del cuadro (0,74 cm, medido en la foto: ~28 cuadros de ancho)
-F_HOJA = 0.8                      # escala de la letra en la hoja (la letra de GoodNotes es más chica)
-GRILLA = np.array([200, 202, 206], float)
+# Medido en los PDF reales de GoodNotes del estudiante (medir_goodnotes.py, Micro clase 1 y Macro clase 8):
+# página 455 x 588 pt, cuadro de 16 pt, cuadrícula gris (0.82, 0.83, 0.83); tintas negro (0,0,0),
+# azul (0,.48,1), rojo (.82,0,0); el borde inferior de los trazos cae a +0,03 cuadros de la línea
+# (la letra se apoya SOBRE la línea); la x mide ~2,4-2,7 pt (0,16 del cuadro); letras muy separadas.
+PT = 4.5                          # px por punto
+G = 16*PT                         # lado del cuadro = 72 px
+F_HOJA = 0.5                      # x de 25 px del banco -> 12,5 px = 0,17 cuadro
+GRILLA = np.array([209, 211, 212], float)
+GROSOR = 0.0                      # engrosado del trazo tras achicar la letra (0 = no)
+SUB = 1.0                         # escala del subrayado (alto, onda y grosor)
+SINT_PRIMERO = set()              # caracteres que se dibujan sintéticos aunque haya glifo real
 
 
 def modo_hoja():
-    global W, H, TX0, TX1, TX_MAX, CARAS, TINTA, POR_DEFECTO, PLANO, ESPACIO, ESP_LETRA, OX, OY, JUSTIF
-    JUSTIF = 0.12
-    W, H = round(21.0*PX_CM), round(29.7*PX_CM)
-    OX = (W % G)/2; OY = (H % G)/2
-    filas = int((H - OY)//G)
-    CARAS = {'hoja': dict(line0=OY + 2*G - 9, n=filas - 3, pitch=G)}
-    TX0 = OX + G + 8; TX1 = W - OX - G - 10; TX_MAX = W - OX - 0.5*G
+    global W, H, TX0, TX1, TX_MAX, CARAS, TINTA, POR_DEFECTO, PLANO, ESPACIO, ESP_LETRA, OX, OY, JUSTIF, GROSOR, SUB
+    W, H = round(455*PT), round(588*PT)
+    OX = OY = 0.0                                    # en GoodNotes las líneas caen en múltiplos de 16 pt
+    filas = int(H//G)
+    CARAS = {'hoja': dict(line0=2*G + 2, n=filas - 3, pitch=G)}   # base 2 px bajo la línea, como en lo medido
+    TX0 = 2*G; TX1 = W - 1.5*G; TX_MAX = W - G
     TINTA = {k: (np.array(c, float),)*2 for k, c in
-             {'negro': (28, 28, 32), 'azul': (32, 104, 232), 'rojo': (226, 38, 44), 'verde': (64, 172, 58)}.items()}
-    POR_DEFECTO = 'negro'; PLANO = True
-    ESPACIO = 0.62*PITCH; ESP_LETRA = 2.5
+             {'negro': (0, 0, 0), 'azul': (0, 122, 255), 'rojo': (209, 0, 0), 'verde': (0, 153, 64)}.items()}
+    POR_DEFECTO = 'negro'; PLANO = True; JUSTIF = 0.0; GROSOR = 0.55; SUB = 0.55
+    ESPACIO = 0.6*G/F_HOJA                           # ~0,6 cuadro entre palabras
+    ESP_LETRA = 0.09*G/F_HOJA                        # ~6 px de aire entre letras
+    SINT_PRIMERO.update('.•')
 
 
 def papel_hoja():
     img = np.ones((H, W, 3))*255.0
     a = np.zeros((H, W))
     for x in np.arange(OX, W, G):
-        xi = int(x); a[:, xi] = 1; a[:, min(W - 1, xi + 1)] = np.maximum(a[:, min(W - 1, xi + 1)], 0.45)
+        a[:, int(x)] = 1; a[:, min(W - 1, int(x) + 1)] = np.maximum(a[:, min(W - 1, int(x) + 1)], 0.5)
     for y in np.arange(OY, H, G):
-        yi = int(y); a[yi, :] = 1; a[min(H - 1, yi + 1), :] = np.maximum(a[min(H - 1, yi + 1), :], 0.45)
+        a[int(y), :] = 1; a[min(H - 1, int(y) + 1), :] = np.maximum(a[min(H - 1, int(y) + 1), :], 0.5)
     img[:] = img*(1 - a[..., None]) + GRILLA*a[..., None]
     return img
 
@@ -126,6 +135,8 @@ def sintetico(ch, rng):
         '=': dict(paths=[[(1, X*.35), (14, X*.35)], [(1, X*.7), (14, X*.7)]]),
         '+': dict(paths=[[(1, X*.5), (15, X*.5)], [(8, X*.15), (8, X*.85)]]),
         '·': dict(paths=[], puntos=[(3, X*.45, 3.0)]),
+        '•': dict(paths=[], puntos=[(6, X*.45, 6.5)]),
+        '.': dict(paths=[], puntos=[(3, 2.5, 3.0)]),
         ';': dict(paths=[[(4, 2), (2, -6)]], puntos=[(4, 2, 2.6), (4, X*.8, 2.4)]),
         '!': dict(paths=[[(3, C), (3, 10)]], puntos=[(3, 1, 2.5)]),
         '¡': dict(paths=[[(3, X), (3, -14)]], puntos=[(3, X+8, 2.5)]),
@@ -274,6 +285,10 @@ class Banco:
 
     def glifo(self, ch):
         r = self.rng
+        if ch in SINT_PRIMERO:
+            s = sintetico(ch, r)
+            if s is not None:
+                return s
         g = self._real(ch)
         if g is not None:
             return g
@@ -413,6 +428,8 @@ def transformar(g, rng, f=1.0):
     im = im.resize((max(1, round((w+2*pad)*s)), max(1, round((h+2*pad)*s))), Image.LANCZOS)
     im = im.rotate(rot, resample=Image.BICUBIC, expand=False)
     b = np.array(im).astype(float)/255
+    if GROSOR:      # al achicar la letra el trazo queda muy fino: se engrosa como la pluma de GoodNotes
+        b = np.clip(np.maximum(b, GROSOR*ndimage.maximum_filter(b, 2)), 0, 1)
     base2 = (base + pad)*s
     cols = np.where(b.max(0) > 0.06)[0]
     if len(cols):
@@ -546,12 +563,12 @@ def dibujar_subrayados(lz, tramos, rng):
     for tipo, xa, xb, yb, col in uni:
         xa -= 4; xb += 4
         if tipo == 'onda':
-            per = rng.uniform(24, 30); amp = rng.uniform(3.0, 4.2); fase = rng.uniform(0, 6.3)
+            per = rng.uniform(24, 30)*SUB**0.5; amp = rng.uniform(3.0, 4.2)*SUB; fase = rng.uniform(0, 6.3)
             xs = np.arange(xa, xb, 2.0)
-            pts = [(x, yb + 10 + amp*math.sin(2*math.pi*(x - xa)/per + fase) + 0.6*math.sin(x/53)) for x in xs]
+            pts = [(x, yb + 10*SUB + amp*math.sin(2*math.pi*(x - xa)/per + fase) + 0.6*math.sin(x/53)) for x in xs]
         else:
-            pts = [(xa, yb + 7 + rng.normal(0, 1)), (xb, yb + 7 + rng.normal(0, 1))]
-        lz.linea(pts, col, SW*0.85)
+            pts = [(xa, yb + 7*SUB + rng.normal(0, 1)), (xb, yb + 7*SUB + rng.normal(0, 1))]
+        lz.linea(pts, col, SW*0.85*max(SUB, 0.6))
 
 
 # ======================= papel, renglones, logo =======================
@@ -680,8 +697,8 @@ def hoja(entrada, salida, rng, banco):
             im.save(f'{salida}_p{i:02d}.png')
         paginas.append(im)
         print(f'pág. {i} lista', flush=True)
-    paginas[0].save(f'{salida}.pdf', save_all=True, append_images=paginas[1:], resolution=PX_CM*2.54)
-    print(f'PDF -> {salida}.pdf ({len(paginas)} pág., A4 vertical cuadriculado)')
+    paginas[0].save(f'{salida}.pdf', save_all=True, append_images=paginas[1:], resolution=72*PT)
+    print(f'PDF -> {salida}.pdf ({len(paginas)} pág., 455 x 588 pt cuadriculado como GoodNotes)')
 
 
 if __name__ == '__main__':

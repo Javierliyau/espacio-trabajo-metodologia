@@ -1,84 +1,74 @@
 % generado por md_a_hoja.py
 !{rojo,onda|Clase 3 - Historia Economica Mundial, Robles, martes 29-09-2026}
 
-
 !{rojo,sub|Resumen}
 
 Esta clase aborda la dinamica de las economias agrarias preindustriales, caracterizadas por su baja productividad, el uso de fuentes de energia exclusivamente organicas y un crecimiento economico casi nulo a largo plazo. En este contexto de excedentes minimos, las sociedades se encontraban atrapadas en la «trampa malthusiana», donde cualquier incremento de la produccion era neutralizado por el crecimiento demografico y las crisis de subsistencia. Posteriormente, el profesor analiza las innovaciones tecnicas de la revolucion agricola -como la eliminacion del barbecho mediante leguminosas forrajeras (trebol y alfalfa) y la mecanizacion- que permitieron elevar los rendimientos del suelo y diversificar la produccion. Por ultimo, se examinan los origenes rurales de la manufactura moderna a traves de la protoindustrializacion y el sistema putting-out, impulsados por el capital mercantil y la difusion del trabajo asalariado antes de la llegada de la fabrica a vapor.
 
-
 !{rojo,sub|Apuntes por tema}
 
-
 !{azul,sub|Caracteristicas de la economia preindustrial y limites energeticos}
-- ¦{azul|Predominio agrario:} Desde la revolucion neolitica (hace aproximadamente 8.000 años) hasta la Revolucion Industrial, las economias mundiales fueron fundamentalmente agricolas y ganaderas.
-- ¦{azul|Estabilidad del ingreso per capita:} Al analizar series historicas de largo plazo (desde el año 1 d. C. hasta las visperas de la industrializacion), el ingreso por habitante muestra variaciones de corto plazo, pero un estancamiento estructural generalizado.
-- ¦{azul|Fuentes de energia organicas:} La capacidad productiva dependia de la leña, el agua, el viento y la fuerza muscular (humana y de animales de tiro como bueyes, yaks o dromedarios).
-- ¦{azul|Limitacion biologica:} El trabajo animal y humano tiene un tope natural de agotamiento fisico que frena el aumento rapido y sostenido de la produccion.
-- ¦{azul|Atraso tecnico y miradas externas:} Se expone el caso del geografo estadounidense George McBride, quien en 1936 describio la agricultura chilena como arcaica y de nivel biblico para justificar reformas agrarias, contrastando con censos agropecuarios que ya registraban el uso extensivo de cientos de miles de arados de hierro.
-
+• ¦{azul|Predominio agrario:} Desde la revolucion neolitica (hace aproximadamente 8.000 años) hasta la Revolucion Industrial, las economias mundiales fueron fundamentalmente agricolas y ganaderas.
+• ¦{azul|Estabilidad del ingreso per capita:} Al analizar series historicas de largo plazo (desde el año 1 d. C. hasta las visperas de la industrializacion), el ingreso por habitante muestra variaciones de corto plazo, pero un estancamiento estructural generalizado.
+• ¦{azul|Fuentes de energia organicas:} La capacidad productiva dependia de la leña, el agua, el viento y la fuerza muscular (humana y de animales de tiro como bueyes, yaks o dromedarios).
+• ¦{azul|Limitacion biologica:} El trabajo animal y humano tiene un tope natural de agotamiento fisico que frena el aumento rapido y sostenido de la produccion.
+• ¦{azul|Atraso tecnico y miradas externas:} Se expone el caso del geografo estadounidense George McBride, quien en 1936 describio la agricultura chilena como arcaica y de nivel biblico para justificar reformas agrarias, contrastando con censos agropecuarios que ya registraban el uso extensivo de cientos de miles de arados de hierro.
 
 !{azul,sub|Excedentes, crisis de subsistencia y rigidez laboral}
-- ¦{azul|Escasez de excedentes:} Las unidades agricolas generaban un margen alimentario minimo por encima de la mera subsistencia.
-- ¦{azul|Vulnerabilidad a los ciclos climaticos:} Sequias prolongadas o lluvias excesivas destruian cosechas completas, provocando hambrunas catastroficas recurrentes.
-- ¦{azul|Ejemplo de la hambruna irlandesa (decada de 1840):} Irlanda dependia casi exclusivamente de la papa (cultivo importado de America, barato y calorico). La llegada de una plaga (tizon tardio) arruino las cosechas, causando mortandad masiva por inanicion y epidemias.
-- ¦{azul|Inmovilidad de la fuerza de trabajo:} Al tener baja productividad, la agricultura absorbia casi toda la mano de obra disponible, impidiendo liberar trabajadores hacia actividades manufactureras y encareciendo el factor trabajo en otros sectores.
-
+• ¦{azul|Escasez de excedentes:} Las unidades agricolas generaban un margen alimentario minimo por encima de la mera subsistencia.
+• ¦{azul|Vulnerabilidad a los ciclos climaticos:} Sequias prolongadas o lluvias excesivas destruian cosechas completas, provocando hambrunas catastroficas recurrentes.
+• ¦{azul|Ejemplo de la hambruna irlandesa (decada de 1840):} Irlanda dependia casi exclusivamente de la papa (cultivo importado de America, barato y calorico). La llegada de una plaga (tizon tardio) arruino las cosechas, causando mortandad masiva por inanicion y epidemias.
+• ¦{azul|Inmovilidad de la fuerza de trabajo:} Al tener baja productividad, la agricultura absorbia casi toda la mano de obra disponible, impidiendo liberar trabajadores hacia actividades manufactureras y encareciendo el factor trabajo en otros sectores.
 
 !{azul,sub|La Revolucion Agricola: supresion del barbecho y forrajes}
-- ¦{azul|El agotamiento del suelo y el barbecho:} Cultivos cerealeros basicos (trigo, arroz) devoran los nutrientes de la tierra. Tradicionalmente se recurria a la rotacion trienal, obligando a dejar un tercio de la tierra en descanso (barbecho) sin cultivar.
-- ¦{azul|Innovacion en rotacion continua (sistema cuatrienal):} En zonas de Inglaterra y los Paises Bajos se descubrio empiricamente que plantas como el trebol y la alfalfa no agotaban el terreno, sino que fijaban nitrogeno en el suelo mediante bacterias radiculares.
-- ¦{azul|Eliminacion del barbecho:} El uso de trebol y alfalfa permitio mantener el 100% de la superficie cultivada de forma ininterrumpida, aumentando de forma inmediata la productividad por hectarea.
-- ¦{azul|Alimentacion ganadera y subproductos:} Trebol y alfalfa sirvieron como forrajes de alto valor nutritivo para el ganado. Esto impulso la cria selectiva de animales especializados (carne o leche) y favorecio la agroindustria derivada (mantequilla, queso).
-
+• ¦{azul|El agotamiento del suelo y el barbecho:} Cultivos cerealeros basicos (trigo, arroz) devoran los nutrientes de la tierra. Tradicionalmente se recurria a la rotacion trienal, obligando a dejar un tercio de la tierra en descanso (barbecho) sin cultivar.
+• ¦{azul|Innovacion en rotacion continua (sistema cuatrienal):} En zonas de Inglaterra y los Paises Bajos se descubrio empiricamente que plantas como el trebol y la alfalfa no agotaban el terreno, sino que fijaban nitrogeno en el suelo mediante bacterias radiculares.
+• ¦{azul|Eliminacion del barbecho:} El uso de trebol y alfalfa permitio mantener el 100% de la superficie cultivada de forma ininterrumpida, aumentando de forma inmediata la productividad por hectarea.
+• ¦{azul|Alimentacion ganadera y subproductos:} Trebol y alfalfa sirvieron como forrajes de alto valor nutritivo para el ganado. Esto impulso la cria selectiva de animales especializados (carne o leche) y favorecio la agroindustria derivada (mantequilla, queso).
 
 !{azul,sub|Mecanizacion y el debate sobre la Revolucion Agricola}
-- ¦{azul|Debate historiografico:} Los historiadores economicos debaten si la revolucion agricola precedio a la industrial (creando las condiciones de oferta de alimentos e insumos baratos) o si ambos procesos fueron paralelos y complementarios entre 1760 y 1850.
-- ¦{azul|Factores del cambio agrario:}
->- ¦Introduccion de nuevos cultivos foraneos (especialmente la papa americana).
->- ¦Seleccion artificial del ganado mediante cruces controlados.
->- ¦Mejoras tecnicas: arados mas eficientes para voltear la tierra a mayor profundidad y canales de irrigacion sistematica.
-- ¦{azul|Mecanizacion temprana:} Entre fines del siglo XVIII e inicios del XIX surgen las primeras maquinarias agricolas de gran impacto, como la segadora y, en particular, la trilladora mecanica (accionada posteriormente por energia de vapor), orientadas a los cultivos comerciales mas rentables como el trigo.
-
+• ¦{azul|Debate historiografico:} Los historiadores economicos debaten si la revolucion agricola precedio a la industrial (creando las condiciones de oferta de alimentos e insumos baratos) o si ambos procesos fueron paralelos y complementarios entre 1760 y 1850.
+• ¦{azul|Factores del cambio agrario:}
+>-> ¦Introduccion de nuevos cultivos foraneos (especialmente la papa americana).
+>-> ¦Seleccion artificial del ganado mediante cruces controlados.
+>-> ¦Mejoras tecnicas: arados mas eficientes para voltear la tierra a mayor profundidad y canales de irrigacion sistematica.
+• ¦{azul|Mecanizacion temprana:} Entre fines del siglo XVIII e inicios del XIX surgen las primeras maquinarias agricolas de gran impacto, como la segadora y, en particular, la trilladora mecanica (accionada posteriormente por energia de vapor), orientadas a los cultivos comerciales mas rentables como el trigo.
 
 !{azul,sub|La trampa malthusiana}
-- ¦{azul|Concepto de Thomas Malthus:} Plantea que los recursos y alimentos aumentan de forma limitada, mientras que la poblacion tiende a crecer cuando hay abundancia.
-- ¦{azul|Dinamica ciclica preindustrial:}
+• ¦{azul|Concepto de Thomas Malthus:} Plantea que los recursos y alimentos aumentan de forma limitada, mientras que la poblacion tiende a crecer cuando hay abundancia.
+• ¦{azul|Dinamica ciclica preindustrial:}
 >1. ¦Un excedente agricola temporal reduce la mortalidad (sobre todo infantil) y permite un incremento de la poblacion.
 >2. ¦Al haber mas habitantes, la demanda de alimentos supera la capacidad productiva.
 >3. ¦El excedente desaparece, los precios suben, caen los salarios reales y regresan las hambrunas, enfermedades y controles demograficos.
 >4. ¦La sociedad vuelve a su nivel de subsistencia original sin experimentar crecimiento per capita de largo plazo.
 
-
 !{azul,sub|Protoindustrializacion y el sistema putting-out}
-- ¦{azul|Limitaciones del taller artesanal urbano:} Regulado por gremios estrictos que fijaban precios, tecnicas y calidades, frenando la innovacion tecnologica y la expansion de la escala.
-- ¦{azul|Ascenso del capital mercantil:} Comerciantes con capital acumulado buscaron eludir los monopolios gremiales organizando la produccion de manufacturas para abastecer mercados lejanos.
-- ¦{azul|Ubicacion rural:} La protoindustrializacion se instalo en el campo y no en la ciudad por dos razones:
->- ¦Disponibilidad de energia hidraulica cerca de cursos de agua para mover ruedas y maquinaria simple.
->- ¦Acceso a mano de obra campesina barata que complementaba sus ingresos durante los periodos de inactividad invernal.
-- ¦{azul|El sistema putting-out (trabajo a domicilio):}
->- ¦Sistema descentralizado donde el comerciante-capitalista entregaba materia prima a campesinos que hilaban o cosian en sus hogares.
->- ¦El capitalista ejercia un «control formal» sobre la produccion y comercializaba el producto final.
->- ¦{azul|Relaciones salariales:} Se generalizo el pago en dinero por pieza o destajo (piece-wage), sentando las bases del trabajo asalariado antes de la concentracion fabril de la Revolucion Industrial.
-
+• ¦{azul|Limitaciones del taller artesanal urbano:} Regulado por gremios estrictos que fijaban precios, tecnicas y calidades, frenando la innovacion tecnologica y la expansion de la escala.
+• ¦{azul|Ascenso del capital mercantil:} Comerciantes con capital acumulado buscaron eludir los monopolios gremiales organizando la produccion de manufacturas para abastecer mercados lejanos.
+• ¦{azul|Ubicacion rural:} La protoindustrializacion se instalo en el campo y no en la ciudad por dos razones:
+>-> ¦Disponibilidad de energia hidraulica cerca de cursos de agua para mover ruedas y maquinaria simple.
+>-> ¦Acceso a mano de obra campesina barata que complementaba sus ingresos durante los periodos de inactividad invernal.
+• ¦{azul|El sistema putting-out (trabajo a domicilio):}
+>-> ¦Sistema descentralizado donde el comerciante-capitalista entregaba materia prima a campesinos que hilaban o cosian en sus hogares.
+>-> ¦El capitalista ejercia un «control formal» sobre la produccion y comercializaba el producto final.
+>-> ¦{azul|Relaciones salariales:} Se generalizo el pago en dinero por pieza o destajo (piece-wage), sentando las bases del trabajo asalariado antes de la concentracion fabril de la Revolucion Industrial.
 
 !{rojo,sub|Conceptos y autores}
 
-- ¦{azul|Angus Maddison:} Historiador economico reconocido por reconstruir cuantitativamente series de PIB per capita y poblacion a escala mundial a lo largo de los siglos.
-- ¦{azul|Barbecho:} Practica agricola tradicional que consiste en dejar descansar una fraccion de la tierra cultivable para que recupere fertilidad de manera natural.
-- ¦{azul|Division del trabajo:} Fragmentacion de un proceso productivo en tareas especializadas asignadas a distintos trabajadores para aumentar la eficiencia y escala.
-- ¦{azul|Energia organica:} Fuentes energeticas basadas en la fuerza humana, traccion animal, madera, agua y viento, previas a la explotacion del carbon mineral y los combustibles fosiles.
-- ¦{azul|George McCutchen McBride:} Geografo estadounidense autor del libro Chile: Land and Society (1936), citado como ejemplo de interpretaciones sobre el atraso tecnologico en haciendas.
-- ¦{azul|Gremios artesanales:} Corporaciones urbanas tradicionales que regulaban de forma estricta los oficios, la produccion, los precios y el ingreso de nuevos artesanos, bloqueando la competencia.
-- ¦{azul|Gregory Clark:} Historiador economico contemporaneo, autor del texto asignado sobre las economias agrarias preindustriales y la trampa malthusiana.
-- ¦{azul|Protoindustrializacion:} Fase historica previa a la fabrica moderna caracterizada por la produccion manufacturera rural a gran escala coordinada por capitalistas mercantiles.
-- ¦{azul|Salario a destajo (salario por pieza):} Remuneracion economica fijada no por tiempo trabajado, sino por cada unidad de producto elaborada.
-- ¦{azul|Sistema putting-out:} Modalidad descentralizada de produccion rural donde los campesinos trabajaban en sus hogares con materias primas proporcionadas por un comerciante.
-- ¦{azul|Thomas Robert Malthus:} Clerigo y economista britanico, autor del Ensayo sobre el principio de la poblacion (1798), formulador de los limites demograficos al bienestar.
-- ¦{azul|Trampa malthusiana:} Ciclo socioeconomico preindustrial en el cual las ganancias de productividad son absorbidas por el aumento demografico, impidiendo el alza del ingreso por habitante.
-
+• ¦{azul|Angus Maddison:} Historiador economico reconocido por reconstruir cuantitativamente series de PIB per capita y poblacion a escala mundial a lo largo de los siglos.
+• ¦{azul|Barbecho:} Practica agricola tradicional que consiste en dejar descansar una fraccion de la tierra cultivable para que recupere fertilidad de manera natural.
+• ¦{azul|Division del trabajo:} Fragmentacion de un proceso productivo en tareas especializadas asignadas a distintos trabajadores para aumentar la eficiencia y escala.
+• ¦{azul|Energia organica:} Fuentes energeticas basadas en la fuerza humana, traccion animal, madera, agua y viento, previas a la explotacion del carbon mineral y los combustibles fosiles.
+• ¦{azul|George McCutchen McBride:} Geografo estadounidense autor del libro Chile: Land and Society (1936), citado como ejemplo de interpretaciones sobre el atraso tecnologico en haciendas.
+• ¦{azul|Gremios artesanales:} Corporaciones urbanas tradicionales que regulaban de forma estricta los oficios, la produccion, los precios y el ingreso de nuevos artesanos, bloqueando la competencia.
+• ¦{azul|Gregory Clark:} Historiador economico contemporaneo, autor del texto asignado sobre las economias agrarias preindustriales y la trampa malthusiana.
+• ¦{azul|Protoindustrializacion:} Fase historica previa a la fabrica moderna caracterizada por la produccion manufacturera rural a gran escala coordinada por capitalistas mercantiles.
+• ¦{azul|Salario a destajo (salario por pieza):} Remuneracion economica fijada no por tiempo trabajado, sino por cada unidad de producto elaborada.
+• ¦{azul|Sistema putting-out:} Modalidad descentralizada de produccion rural donde los campesinos trabajaban en sus hogares con materias primas proporcionadas por un comerciante.
+• ¦{azul|Thomas Robert Malthus:} Clerigo y economista britanico, autor del Ensayo sobre el principio de la poblacion (1798), formulador de los limites demograficos al bienestar.
+• ¦{azul|Trampa malthusiana:} Ciclo socioeconomico preindustrial en el cual las ganancias de productividad son absorbidas por el aumento demografico, impidiendo el alza del ingreso por habitante.
 
 !{rojo,sub|Administrativo}
 
-- ¦{azul|Lectura obligatoria:} Texto/capitulo de Gregory Clark relativo a la trampa malthusiana y el debate sobre la revolucion agricola como condicion o antecedente de la industrializacion [00:35:16, 00:48:05, 00:50:44].
+• ¦{azul|Lectura obligatoria:} Texto/capitulo de Gregory Clark relativo a la trampa malthusiana y el debate sobre la revolucion agricola como condicion o antecedente de la industrializacion [00:35:16, 00:48:05, 00:50:44].
 

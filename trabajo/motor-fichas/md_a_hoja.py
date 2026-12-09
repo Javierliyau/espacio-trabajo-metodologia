@@ -66,7 +66,8 @@ def convertir(md):
         sang = (len(ln) - len(ln.lstrip(' ')))//2
         m = re.match(r'^[*\-+]\s+(.*)', t)
         if m:
-            out.append('>'*sang + '- ¦' + limpiar(m.group(1))); continue
+            # como en el iPad: • para la idea, flecha para la sub-idea
+            out.append('>'*sang + ('• ¦' if sang == 0 else '-> ¦') + limpiar(m.group(1))); continue
         m = re.match(r'^(\d+)[.)]\s+(.*)', t)
         if m:
             out.append('>'*sang + m.group(1) + '. ¦' + limpiar(m.group(2))); continue
@@ -74,8 +75,9 @@ def convertir(md):
     # sin renglones en blanco entre viñetas seguidas
     res = []
     for i, x in enumerate(out):
-        if x == '' and res and i + 1 < len(out) and res[-1].lstrip('>').startswith(('- ', '1', '2', '3')) \
-                and out[i+1].lstrip('>').startswith('- '):
+        viñeta = ('• ', '-> ', '1', '2', '3', '4', '5', '6', '7', '8', '9')
+        if x == '' and res and i + 1 < len(out) and res[-1].lstrip('>').startswith(viñeta) \
+                and out[i+1].lstrip('>').startswith(viñeta[:2]):
             continue
         if x == '' and res and res[-1] == '':
             continue

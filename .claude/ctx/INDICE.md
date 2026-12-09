@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132614.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:42. 623 archivos, ~132760.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -25,6 +25,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | ⚠ 906.9k | 52889 | `trabajo/guia-ejercicios-libro/txt/wool.txt` |  |
 | ⚠ 727.9k | 36080 | `trabajo/guia-ejercicios-libro/txt/s.txt` | 0,05 ! 4 # 0,02 % 0,56. El número espera L2752 |
 | ⚠ 727.9k | 36080 | `trabajo/guia-ejercicios-libro/txt/sw.txt` | 0,05 ! 4 # 0,02 % 0,56. El n�mero espera L2752 |
+| ⚠ 130.7k | 38636 | `trabajo/motor-fichas/banco_ipad.json` |  |
 | ⚠ 120.2k | 5373 | `trabajo/revision-05/salida.txt` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 14 L100; ℹ 317,690 more rows L113; +27 |
 | ⚠ 90.8k | 4049 | `trabajo/econometria-ii-demre/trabajo-08.log` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 6 L103; ℹ 317,690 more rows L116; +20 |
 | ⚠ 88.2k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/7-estadisticas-seleccion/ADM2026_INDICADORES_POR_CARRERA_PROMEDIO_OBLIGATORIAS_20260116.csv` |  |
@@ -65,9 +66,9 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
 | ⚠ 11.2k | 1023 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.log` |  |
-| ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 11.1k | 1016 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
+| ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
 | ⚠ 10.6k | 1015 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-completo-pep-1.log` |  |
@@ -79,6 +80,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | ⚠ 10.2k | 216 | `research_notes/Tiempo máximo de estudio diario/fatiga_cognitiva_y_descansos.md` | Fatiga cognitiva, descansos, sueño y lím L1; 1. Fatiga mental/cognitiva: ¿qué le pasa L7; 2. Agotamiento del ego (ego depletion):  L47; 3. Duración de sesiones y pausas: ciclos L70; 4. Rendimientos decrecientes específicos L119; 5. Sueño: consolidación, privación, tras L149; 6. Efectos circadianos y hora del día; c L175; 7. ¿Existe una estimación experimental d L195 |
 | ⚠ 10.1k | 937 | `trabajo/overleaf-etapa1/guion-presentacion.log` |  |
 | ⚠ 10.1k | 951 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-pep-1-version-simple.log` |  |
+| ⚠ 10.1k | 745 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
 | ⚠ 9.7k | 681 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.tex` |  |
 | ⚠ 9.7k | 681 | `trabajo/respaldo-lectura-pep1/2026-11-02-lectura-pep1-casos-reales.tex` |  |
@@ -94,7 +96,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | ⚠ 9.4k | 853 | `trabajo/tex/2026-11-05-ejercicios-calcados-ayudantias.log` |  |
 | ⚠ 9.4k | 883 | `trabajo/macro/pb/enun.log` |  |
 | ⚠ 9.4k | 879 | `trabajo/macro/pb/final-enun.log` |  |
-| ⚠ 9.4k | 705 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; ======================= trazos sintético L91; +5 |
+| ⚠ 9.4k | 705 | `trabajo/motor-fichas/motor_antes_ipad.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; ======================= trazos sintético L91; +5 |
 | ⚠ 9.4k | 846 | `trabajo/tex/2026-11-05-ayudantia-5-ejercicios-pauta.log` |  |
 | ⚠ 9.3k | 839 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.log` |  |
 | ⚠ 9.3k | 872 | `trabajo/2026-12-07-micro-o1-cournot-bertrand.log` |  |
@@ -180,6 +182,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 4.0k | 163 | `trabajo/micro/respaldo-motor-2026-11-01/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L96; Límites de Gemini L157 |
 | 4.0k | 250 | `trabajo/overleaf-etapa1/ficha.tex` |  |
 | 3.9k | 327 | `trabajo/nota-r-david/entrega_prueba.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo basta cambiar `ruta` (carp L9; read.csv2: separador ";" y decimales con L21; 99 = "prefiero no responder" -> NA L29; +58 |
+| 3.6k | 279 | `trabajo/motor-fichas/extraer_ipad.py` |  |
 | 3.6k | 232 | `trabajo/tex/log.txt` |  |
 | 3.6k | 103 | `trabajo/macro/ficha-viaje-solow.html` |  |
 | 3.6k | 52 | `trabajo/calendario.bak.md` | Calendario del semestre (fuente única de L1; Sin fecha todavía L43 |
@@ -333,8 +336,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 1.1k | 69 | `trabajo/tiempo_por_ramo.py` |  |
 | 1.1k | 68 | `trabajo/espaciado/plan2.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 67 | `trabajo/espaciado/plan.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L10; sesiones disponibles (inicio, minutos, e L27 |
-| 1.1k | 102 | `trabajo/motor-fichas/md_a_hoja.py` |  |
 | 1.1k | 94 | `trabajo/2026-12-06-c-mu0-hoja.tex` |  |
+| 1.1k | 102 | `trabajo/motor-fichas/md_a_hoja.py` |  |
 | 1.1k | 68 | `trabajo/espaciado/plan6.py` | Calendario de repasos con el modelo FSRS L1; id: (nombre, S días, D 1-10, último repa L11; sesiones disponibles (inicio, minutos, e L28 |
 | 1.1k | 40 | `trabajo/micro/2026-10-21-simulacro-PAUTA-no-abrir.md` | PAUTA del simulacro del Control 1 (21-10 L1; Comentes L3; Desarrollos L9; Matemático L17; Hitos de corrección del matemático (40) L38 |
 | 1.1k | 50 | `trabajo/econometria-ii-demre/LEEME.md` | Econometría II: trabajo práctico, etapa  L1; Carpetas L7; Archivos en `datos/crudos/` L20; Dos advertencias que salen de los libros L35; Cómo se conectan los archivos L40; Base final (2-10-2026) L45 |
@@ -360,6 +363,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 979 | 45 | `trabajo/hist/editar_plan_mazo.py` |  |
 | 975 | 26 | `trabajo/espaciado/edit_agenda.py` |  |
 | 956 | 76 | `trabajo/p3a-woe-practica/3A-woe-iv.tex` |  |
+| 955 | 32 | `trabajo/motor-fichas/_prueba_ipad.txt` |  |
 | 951 | 56 | `trabajo/overleaf-etapa1/guion-javier-final.md` | Guion final de Javier · láminas 3, 9 y 1 L1; Lámina 3 · Fuentes de datos · 40 s L9; Lámina 9 · Descriptivas · 25 s (solo si  L21; Lámina 10 · Conclusiones · 40 s L29; Lámina 11 · Cierre · 5 s L38; Si te preguntan L44 |
 | 949 | 91 | `trabajo/revision-05/prueba.R` | rutas relativas a la carpeta del proyect L5 |
 | 945 | 60 | `trabajo/revision-05/catalogo.R` |  |
@@ -510,6 +514,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 375 | 19 | `trabajo/econometria-ii-etapa2/replica.py` | variante: solo REG_ANTERIOR, INV_ACTUAL, L19 |
 | 374 | 28 | `trabajo/espaciado/opt2.py` |  |
 | 372 | 18 | `trabajo/w23.py` |  |
+| 357 | 57 | `trabajo/motor-fichas/medidas_ipad.json` |  |
 | 356 | 15 | `trabajo/revision-etapa2/chequeo.R` |  |
 | 349 | 1 | `trabajo/espaciado/joint_res.json` |  |
 | 349 | 1 | `trabajo/espaciado/opt_res.json` |  |
@@ -552,6 +557,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 209 | 20 | `trabajo/econometria-ii-etapa2/informe-salidas/iv.csv` |  |
 | 203 | 1 | `trabajo/espaciado/joint4_600.json` |  |
 | 199 | 10 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-finales.csv` |  |
+| 197 | 15 | `trabajo/motor-fichas/hoja_contactos.py` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/02_descriptivos.csv` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/02_descriptivos.csv` |  |
 | 189 | 16 | `trabajo/espaciado/j4_900.txt` |  |
@@ -569,6 +575,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 18:24. 616 archivos, ~132
 | 158 | 6 | `trabajo/econometria-ii-etapa2/cod.R` |  |
 | 158 | 11 | `trabajo/espaciado/j3_b.txt` |  |
 | 155 | 11 | `trabajo/scripts/fix_tex.py` |  |
+| 152 | 11 | `trabajo/motor-fichas/grilla_char.py` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
 | 144 | 14 | `trabajo/hist/imgs.py` |  |

@@ -51,11 +51,11 @@ def convertir(md):
                 continue
             tit = limpiar(tit, negrita=False)
             if nivel == 1:
-                out += ['!{rojo,onda|' + tit + '}', '']
+                out += ['!{rojo|' + tit + '}', '']
             elif nivel == 2:
-                out += ['', '!{rojo,sub|' + tit + '}']
+                out += ['', '!{rojo|' + tit + '}']
             else:
-                out += ['', '!{azul,sub|' + tit + '}']
+                out += ['', '!{azul|' + tit + '}']
             continue
         if saltar or t in ('---', '***'):
             continue

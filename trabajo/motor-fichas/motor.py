@@ -60,10 +60,17 @@ GRILLA = np.array([209, 211, 212], float)
 GROSOR = 0.0                      # engrosado del trazo tras achicar la letra (0 = no)
 SUB = 1.0                         # escala del subrayado (alto, onda y grosor)
 SINT_PRIMERO = set()              # caracteres que se dibujan sintéticos aunque haya glifo real
+IPAD = False                      # usar el banco de la letra real del iPad (extraer_ipad.py)
+IPAD_MIN = 2                      # glifos mínimos de un carácter para preferir el banco iPad
+# medido en 11 PDF de GoodNotes sobre la tinta misma: x 2,5 pt; aire entre letras ~0,3 pt (muchas se
+# tocan); entre palabras 3,6 pt de mediana (p25 2,4, p75 4,9). No aprieta renglones: si no cabe, baja. El banco iPad deja la x en 25 px,
+# o sea 10 px por punto real.
+IPAD_X_PT = 2.5
 
 
 def modo_hoja():
     global W, H, TX0, TX1, TX_MAX, CARAS, TINTA, POR_DEFECTO, PLANO, ESPACIO, ESP_LETRA, OX, OY, JUSTIF, GROSOR, SUB
+    global F_HOJA, IPAD
     W, H = round(455*PT), round(588*PT)
     OX = OY = 0.0                                    # en GoodNotes las líneas caen en múltiplos de 16 pt
     filas = int(H//G)
@@ -75,6 +82,13 @@ def modo_hoja():
     ESPACIO = 0.6*G/F_HOJA                           # ~0,6 cuadro entre palabras
     ESP_LETRA = 0.09*G/F_HOJA                        # ~6 px de aire entre letras
     SINT_PRIMERO.update('.•')
+    if (AQUI/'banco_ipad.json').exists():           # letra real del iPad: tamaño, trazo y aire medidos
+        IPAD = True
+        F_HOJA = IPAD_X_PT*PT/XH                     # x de 2,5 pt = 11 px = 0,16 cuadro
+        GROSOR = 0.0                                 # el trazo ya es el de la pluma de GoodNotes
+        ESPACIO = 36.0                               # 3,6 pt entre palabras (unidades del banco)
+        TX1 = TX_MAX                                 # borde derecho libre, sin justificar ni apretar
+        ESP_LETRA = 0.0                              # el aire entre letras va en render_palabra
 
 
 def papel_hoja():
@@ -241,7 +255,11 @@ class Banco:
     def __init__(self, rng):
         self.rng = rng
         self.real = {}
+        if IPAD:
+            self._cargar_ipad()
         for ch, xs in json.load(open(AQUI/'glifos/banco_final.json', encoding='utf-8')).items():
+            if ch in self.real:                 # ya está con la letra del iPad
+                continue
             gs = []
             for b in xs:
                 a = np.array(Image.open(AQUI/'glifos'/(b['f'] + '.png'))).astype(float)/255
@@ -257,6 +275,21 @@ class Banco:
             self.fuente = ImageFont.truetype('C:/Windows/Fonts/Inkfree.ttf', 44)
         except OSError:
             self.fuente = ImageFont.load_default()
+
+    def _cargar_ipad(self):
+        """Glifos de la letra real del iPad: trazo vectorial limpio, sin cuadrícula ni vecinos.
+        No se les agrega punto a la i: el estudiante casi nunca la puntea."""
+        for ch, xs in json.load(open(AQUI/'banco_ipad.json', encoding='utf-8')).items():
+            if len(xs) < IPAD_MIN:
+                continue
+            gs = []
+            for b in xs:
+                a = np.array(Image.open(AQUI/'glifos_ipad'/(b['f'] + '.png'))).astype(float)/255
+                cols = np.where(a.max(0) > 0.08)[0]; rows = np.where(a.max(1) > 0.08)[0]
+                if len(cols):
+                    gs.append((a[rows.min():rows.max()+1, cols.min():cols.max()+1], b['base'] - rows.min()))
+            if gs:
+                self.real[ch] = gs
 
     def _punto(self, g):
         a, base = g
@@ -452,7 +485,11 @@ def render_palabra(p, rng, banco, f):
         if c in '→↳★':
             ff = max(ff, 0.85*f)
         g = transformar(banco.glifo(c), rng, ff)
-        if prev is not None:
+        if prev is not None and IPAD:          # aire real entre letras: 0,18 pt de mediana, a veces se tocan
+            x += np.clip(rng.normal(2.8, 2.6), -2.5, 9) * ff
+            if c in ',.:;·' or prev in '(«' or c in ')»':
+                x += 1.5*ff
+        elif prev is not None:
             x += (np.clip(rng.normal(1.0, 1.0), -1.5, 4) + ESP_LETRA) * ff
             if c in ',.:;·' or prev in '(«' or c in ')»':
                 x += 1.5*ff
@@ -496,7 +533,7 @@ def componer(texto_cara, cara, rng, banco, f=1.0, paginar=False):
         for p, (gl, ancho) in zip(ps, rend):
             if p['salto'] and filas[-1]:
                 filas.append([]); x = marg; esps = 0.0
-            esp = ESPACIO * f * (0.62 if all('chico' in e for _, e in p['chars']) else 1) * rng.uniform(0.8, 1.25)
+            esp = ESPACIO * f * (0.62 if all('chico' in e for _, e in p['chars']) else 1) * (rng.uniform(0.62, 1.4) if IPAD else rng.uniform(0.8, 1.25))
             if p['sangria']:
                 if filas[-1]:
                     x += esp; esps += esp
@@ -506,7 +543,7 @@ def componer(texto_cara, cara, rng, banco, f=1.0, paginar=False):
             elif filas[-1]:
                 x += esp; esps += esp
             # cabe si apretando los espacios hasta un 45 % menos alcanza
-            if x + ancho > TX_MAX + 0.45*esps and filas[-1]:
+            if x + ancho > TX_MAX + (0 if IPAD else 0.45)*esps and filas[-1]:
                 filas.append([]); x = marg; esps = 0.0
             filas[-1].append([p, gl, ancho, x])
             x += ancho
@@ -660,6 +697,8 @@ def main():
     pos = [a for i, a in enumerate(args) if not a.startswith('--') and (i == 0 or args[i-1] != '--semilla')]
     entrada, salida = pos[0], pos[1]
     rng = np.random.default_rng(sem)
+    if '--hoja' in args:
+        modo_hoja()
     banco = Banco(rng)
     if '--hoja' in args:
         hoja(entrada, salida, rng, banco)
@@ -688,6 +727,7 @@ def hoja(entrada, salida, rng, banco):
     """Hojas A4 verticales cuadriculadas tipo GoodNotes, varias páginas, un solo PDF."""
     modo_hoja()
     txt = '\n'.join(leer(entrada).values())
+    print(f'letra: {"banco iPad (trazo real)" if IPAD else "banco Halley"}, escala {F_HOJA:.3f}', flush=True)
     hojas, _ = componer(txt, 'hoja', rng, banco, F_HOJA, paginar=True)
     paginas = []
     for i, lz in enumerate(hojas, 1):

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132597.4k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 16:19. 615 archivos, ~132613.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -65,6 +65,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
 | ⚠ 11.2k | 1023 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.log` |  |
+| ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 11.1k | 1016 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
@@ -99,6 +100,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132
 | ⚠ 9.2k | 154 | `research_notes/Tiempo máximo de estudio diario/practica_deliberada.md` | Techo diario de práctica deliberada / es L1; 1. ¿Qué encontraron exactamente Ericsson L5; 2. Estudios posteriores en otros dominio L56; 3. Críticas y réplicas: ¿cambian la conc L77; 4. Evidencia histórica/biográfica (Pang, L100; 5. "Deep work" de Cal Newport (~4 h expe L120; 6. ¿Difiere el techo entre novatos y exp L136 |
 | ⚠ 9.1k | 825 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.log` |  |
 | ⚠ 9.1k | 757 | `trabajo/eco-laminas/2026-09-24-clase-1-respuesta-binaria.txt` |  |
+| ⚠ 9.0k | 688 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; ======================= trazos sintético L82; ======================= banco de glifos  L164; ======================= lectura del form L309; ======================= composición ==== L375; ======================= papel, renglones L557; +1 |
 | ⚠ 9.0k | 799 | `trabajo/build-prediccion/2026-11-01-prediccion-final-control-2.log` |  |
 | ⚠ 8.9k | 805 | `trabajo/tex/2026-11-01-simulacro-control-2-droller.log` |  |
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
@@ -106,7 +108,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132
 | ⚠ 8.6k | 330 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.tex` |  |
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
 | ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
-| ⚠ 8.0k | 615 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ======================= trazos sintético L47; ======================= banco de glifos  L129; ======================= lectura del form L274; ======================= composición ==== L339; ======================= papel, renglones L504; ======================= principal ====== L567 |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.5k | 161 | `research_notes/Tiempo máximo de estudio diario/metodologia_propia.md` | Lo que ya dice la metodología propia del L1; 1. ¿Qué techo diario y qué reglas usa ya L5; 2. ¿Qué dice el perfil del estudiante (e L55; 3. ¿Cuántas horas hace realmente el estu L98; 4. ¿Qué fuentes (papers/libros) ya cita  L128 |
@@ -211,6 +212,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132
 | 2.8k | 287 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-esqueleto.tex` | codigo del grupo L284 |
 | 2.8k | 267 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-grupo.log` |  |
 | 2.8k | 100 | `trabajo/politica-economica/2026-12-02-PE1-caso-real-EEUU.md` | PE-1 · Caso real: Estados Unidos, 2008-2 L1; 1. 2008-2012: la crisis rompe el manual  L7; 2. El diagnóstico de fondo · El-Erian (2 L19; 3. Marzo 2025: el caos arancelario · Str L26; 4. Octubre 2025: el trilema de la Fed ·  L32; 5. Noviembre 2025: ¿qué viene en 2026? · L38; 6. Marzo 2026: la guerra con Irán · El-E L44; Preguntas (alternativas) L53 |
+| 2.8k | 84 | `trabajo/motor-fichas/salida/hoja/prueba.txt` |  |
 | 2.8k | 164 | `trabajo/micro/2026-10-21-formulario-resumen-control-1.tex` |  |
 | 2.7k | 233 | `trabajo/revR/salida2.txt` |  |
 | 2.7k | 166 | `trabajo/econometria-ii-demre/informe/_editar3.py` | --- 1 Introducción --------------------- L10; --- 3.3 Filtros ------------------------ L22; --- 3.4 Observaciones ------------------ L35; --- 4 Variable de respuesta ------------ L51; --- 5.2 Dummies ------------------------ L77; --- 6 Datos sin información ------------ L85; --- 7 Definición de las variables ------ L99; --- 8 Base final ----------------------- L111; +1 |
@@ -342,6 +344,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132
 | 1.1k | 80 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/05_bivariado.csv` |  |
 | 1.1k | 57 | `trabajo/macro/2026-10-25-solow-chile-terremoto.py` | -*- coding: utf-8 -*- L1; Diagrama de Solow L22; Zoom L34; ln y contra t L42 |
 | 1.1k | 68 | `trabajo/t_pep.py` |  |
+| 1.1k | 100 | `trabajo/motor-fichas/md_a_hoja.py` |  |
 | 1.1k | 27 | `trabajo/revision-etapa2/stats.R` | orden VIF, restringido a VIF>2 L16 |
 | 1.1k | 37 | `trabajo/reajuste_sem2.py` | --- lunes L10; --- martes L24; --- miércoles L30 |
 | 1.0k | 76 | `trabajo/econometria-ii-etapa2/exportar-informe.R` | Corre prueba-david.R y exporta tablas (C L1; Uso: Rscript exportar-informe.R L2; Embudo de filtros L8; Composición de I L14; Univariado L23; IV y monotonía L44; Tramos de todas las variables (para anex L52; VIF L59; +1 |

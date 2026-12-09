@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-08 11:40. 611 archivos, ~132597.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-09 11:28. 612 archivos, ~132597.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -569,6 +569,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-08 11:40. 611 archivos, ~132
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
 | 144 | 14 | `trabajo/hist/imgs.py` |  |
 | 143 | 29 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/senales.json` |  |
+| 140 | 10 | `trabajo/motor-fichas/_prueba.txt` |  |
 | 139 | 9 | `trabajo/espaciado/j3_a.txt` |  |
 | 138 | 20 | `trabajo/leer_pdf.py` |  |
 | 132 | 8 | `trabajo/espaciado/eval_agenda.py` |  |

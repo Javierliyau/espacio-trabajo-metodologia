@@ -42,6 +42,41 @@ RENGLON = np.array([150, 186, 230], float)
 TINTA = {'azul': (np.array([62, 98, 182], float), np.array([30, 58, 140], float)),
          'rojo': (np.array([214, 70, 96], float), np.array([176, 30, 58], float))}
 LOGO = np.array([92, 162, 214], float)
+POR_DEFECTO = 'azul'             # color sin marca (en la hoja GoodNotes: negro)
+PLANO = False                    # tinta digital plana (GoodNotes) en vez de lápiz pasta
+ESP_LETRA = 0.0                  # aire extra entre letras (px)
+JUSTIF = 0.65                    # cuánto se estiran los renglones hacia el margen derecho (0 = borde libre)
+
+
+# ---------------- modo hoja GoodNotes: A4 vertical cuadriculado ----------------
+G = 72.0                          # lado del cuadro (0,74 cm, medido en la foto: ~28 cuadros de ancho)
+F_HOJA = 0.8                      # escala de la letra en la hoja (la letra de GoodNotes es más chica)
+GRILLA = np.array([200, 202, 206], float)
+
+
+def modo_hoja():
+    global W, H, TX0, TX1, TX_MAX, CARAS, TINTA, POR_DEFECTO, PLANO, ESPACIO, ESP_LETRA, OX, OY, JUSTIF
+    JUSTIF = 0.12
+    W, H = round(21.0*PX_CM), round(29.7*PX_CM)
+    OX = (W % G)/2; OY = (H % G)/2
+    filas = int((H - OY)//G)
+    CARAS = {'hoja': dict(line0=OY + 2*G - 9, n=filas - 3, pitch=G)}
+    TX0 = OX + G + 8; TX1 = W - OX - G - 10; TX_MAX = W - OX - 0.5*G
+    TINTA = {k: (np.array(c, float),)*2 for k, c in
+             {'negro': (28, 28, 32), 'azul': (32, 104, 232), 'rojo': (226, 38, 44), 'verde': (64, 172, 58)}.items()}
+    POR_DEFECTO = 'negro'; PLANO = True
+    ESPACIO = 0.62*PITCH; ESP_LETRA = 2.5
+
+
+def papel_hoja():
+    img = np.ones((H, W, 3))*255.0
+    a = np.zeros((H, W))
+    for x in np.arange(OX, W, G):
+        xi = int(x); a[:, xi] = 1; a[:, min(W - 1, xi + 1)] = np.maximum(a[:, min(W - 1, xi + 1)], 0.45)
+    for y in np.arange(OY, H, G):
+        yi = int(y); a[yi, :] = 1; a[min(H - 1, yi + 1), :] = np.maximum(a[min(H - 1, yi + 1), :], 0.45)
+    img[:] = img*(1 - a[..., None]) + GRILLA*a[..., None]
+    return img
 
 
 # ======================= trazos sintéticos =======================
@@ -287,7 +322,8 @@ def parsear(texto, estilo=frozenset()):
         if c == '{' and '|' in texto[i:cierre(texto, i)]:
             j = cierre(texto, i); bar = texto.index('|', i)
             nuevos = {s.strip() for s in texto[i+1:bar].split(',')}
-            base = estilo - {'rojo'} if 'azul' in nuevos else estilo
+            colores = {'rojo', 'azul', 'verde', 'negro'}
+            base = estilo - colores if nuevos & colores else estilo
             out += parsear(texto[bar+1:j], frozenset(base | nuevos))
             i = j + 1; continue
         if c == '¦':
@@ -385,7 +421,10 @@ def transformar(g, rng, f=1.0):
 
 
 def color_de(est):
-    return 'rojo' if 'rojo' in est else 'azul'
+    for c in ('rojo', 'verde', 'azul', 'negro'):
+        if c in est and c in TINTA:
+            return c
+    return POR_DEFECTO
 
 
 def render_palabra(p, rng, banco, f):
@@ -397,7 +436,7 @@ def render_palabra(p, rng, banco, f):
             ff = max(ff, 0.85*f)
         g = transformar(banco.glifo(c), rng, ff)
         if prev is not None:
-            x += np.clip(rng.normal(1.0, 1.0), -1.5, 4) * ff
+            x += (np.clip(rng.normal(1.0, 1.0), -1.5, 4) + ESP_LETRA) * ff
             if c in ',.:;·' or prev in '(«' or c in ')»':
                 x += 1.5*ff
         dy = rng.normal(0, 0.9)
@@ -407,12 +446,24 @@ def render_palabra(p, rng, banco, f):
     return out, x
 
 
-def componer(texto_cara, cara, rng, banco, f=1.0):
+def componer(texto_cara, cara, rng, banco, f=1.0, paginar=False):
+    """paginar=True (hoja): al llenarse la página sigue en una nueva y devuelve la lista de lienzos.
+    En ese modo, '@pagina' fuerza página nueva y '!' al inicio pide no dejar el párrafo (título)
+    en los dos últimos renglones."""
     cfg = CARAS[cara]
-    lin_y = lambda k: cfg['line0'] + k*PITCH
-    lz = Lienzo()
+    lin_y = lambda k: cfg['line0'] + k*cfg.get('pitch', PITCH)
+    lz = Lienzo(); hojas = [lz]
     k = 0; sangria_x = None; avisos = []
     for parr in texto_cara.split('\n'):
+        if paginar:
+            if parr.strip() == '@pagina' or (parr.startswith('!') and k > cfg['n'] - 3):
+                if k > 0:
+                    lz = Lienzo(); hojas.append(lz); k = 0
+                if parr.strip() == '@pagina':
+                    continue
+            parr = parr[1:] if parr.startswith('!') else parr
+            if not parr.strip() and k == 0:
+                continue
         if not parr.strip():
             k += 1; continue
         ind = 0
@@ -445,14 +496,16 @@ def componer(texto_cara, cara, rng, banco, f=1.0):
         # --- justificar a medias (o apretar) y dibujar ---
         for fi, fila in enumerate(filas):
             if k >= cfg['n']:
-                avisos.append(parr[:40]); break
+                if not paginar:
+                    avisos.append(parr[:40]); break
+                lz = Lienzo(); hojas.append(lz); k = 0
             if len(fila) > 1:
                 holgura = TX1 - (fila[-1][3] + fila[-1][2])
                 if holgura < 0:
                     esp_fila = sum(fila[q+1][3] - fila[q][3] - fila[q][2] for q in range(len(fila) - 1))
                     extra = max(holgura, -0.45*esp_fila) / (len(fila) - 1)
                 elif fi < len(filas) - 1:
-                    extra = 0.65 * holgura / (len(fila) - 1)
+                    extra = JUSTIF * holgura / (len(fila) - 1)
                 else:
                     extra = 0.0
                 for q, it in enumerate(fila):
@@ -478,7 +531,7 @@ def componer(texto_cara, cara, rng, banco, f=1.0):
                         ax += aw + ESPACIO*0.62*f
             dibujar_subrayados(lz, tramos, rng)
             k += 1
-    return lz, avisos
+    return (hojas if paginar else lz), avisos
 
 
 def dibujar_subrayados(lz, tramos, rng):
@@ -556,7 +609,7 @@ def logo(img):
 
 
 def entintar(img, lz, rng):
-    tex = 1 - 0.10*np.clip(ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 1.2)*2.2, -1, 1)
+    tex = 1.0 if PLANO else 1 - 0.10*np.clip(ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 1.2)*2.2, -1, 1)
     for col, (borde, nucleo) in TINTA.items():
         a = np.clip(lz.capas[col]*tex, 0, 1)
         tinta = borde[None, None, :]*(1 - a[..., None]) + nucleo[None, None, :]*a[..., None]
@@ -591,6 +644,9 @@ def main():
     entrada, salida = pos[0], pos[1]
     rng = np.random.default_rng(sem)
     banco = Banco(rng)
+    if '--hoja' in args:
+        hoja(entrada, salida, rng, banco)
+        return
     paginas = []
     for cara, txt in leer(entrada).items():
         for f in (1.0, 0.95, 0.9, 0.85, 0.8, 0.75):     # achica la letra si no cabe
@@ -609,6 +665,23 @@ def main():
         print(f'[{cara}] listo -> {salida}_{cara}.png')
     paginas[0].save(f'{salida}.pdf', save_all=True, append_images=paginas[1:], resolution=300)
     print(f'PDF -> {salida}.pdf ({len(paginas)} pág., 20 x 12,5 cm)')
+
+
+def hoja(entrada, salida, rng, banco):
+    """Hojas A4 verticales cuadriculadas tipo GoodNotes, varias páginas, un solo PDF."""
+    modo_hoja()
+    txt = '\n'.join(leer(entrada).values())
+    hojas, _ = componer(txt, 'hoja', rng, banco, F_HOJA, paginar=True)
+    paginas = []
+    for i, lz in enumerate(hojas, 1):
+        img = entintar(papel_hoja(), lz, rng)
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8))
+        if i <= 3 or '--png' in sys.argv:
+            im.save(f'{salida}_p{i:02d}.png')
+        paginas.append(im)
+        print(f'pág. {i} lista', flush=True)
+    paginas[0].save(f'{salida}.pdf', save_all=True, append_images=paginas[1:], resolution=PX_CM*2.54)
+    print(f'PDF -> {salida}.pdf ({len(paginas)} pág., A4 vertical cuadriculado)')
 
 
 if __name__ == '__main__':

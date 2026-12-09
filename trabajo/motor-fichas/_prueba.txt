@@ -1,0 +1,10 @@
+{rojo,onda|1. Oligopolio : idea general}
+! q_i = [[a − c // 3b]]   Q = [[2(a − c) // 3b]]   P = [[a + 2c // 3]]   π_i = [[(a − c)^2 // 9b]]
+oligopolio = pocas empresas con {res|interaccion estrategica} ⇒ lo que le conviene a una depende de la otra
+=P(1 − [[s_i // |ε|]]) = CMg_i  ⇔  [[P − CMg_i // P]] = [[s_i // |ε|]]   Σ s_i^2  n → ∞  ≤ ≥ ≈ ∂
+@cols 0 30 55 75
+Modelo & q_i & Q & P
+Cournot & [[a−c // 3b]] & [[2(a−c) // 3b]] & [[a+2c // 3]]
+@cols
+@graf cournot 11
+texto despues del grafico

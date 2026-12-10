@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 10:29. 630 archivos, ~132787.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132787.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -67,11 +67,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 10:29. 630 archivos, ~132
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
 | ⚠ 11.2k | 1023 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.log` |  |
+| ⚠ 11.1k | 808 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
 | ⚠ 11.1k | 1016 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/tarjetas/apuntes-historia.txt` |  |
-| ⚠ 11.1k | 805 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
 | ⚠ 10.6k | 1015 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-completo-pep-1.log` |  |

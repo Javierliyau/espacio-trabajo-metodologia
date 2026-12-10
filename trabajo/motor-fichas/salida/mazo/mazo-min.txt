@@ -1,0 +1,275 @@
+% generado por tex_a_hoja.py
+!{rojo|Ficha indice · PEP 1 HEM (E = yo · B = Benjamin)}
+
+!{azul|Desarrollo: pregunta → tarjeta}
+• ¦P1 niveles de vida → P1 (E) · P2 trampa malthusiana → P2 (B)
+• ¦P3 palo de hockey y P4 proposito de la disciplina → P3·P4 (B)
+• ¦P5 Gran Divergencia → P5 (B) · P6 transicion energetica → P6 (E)
+• ¦P7 Primera Globalizacion → P7 (E) · P8 RI GB vs. seguidores → P8 (E)
+• ¦P9 factores de la RI → R1 (E) · P10 impactos RI → P10 (E)
+• ¦P11 AL periferica → P11 (E) · P12 impactos PGM → P12 (B)
+• ¦P13 1929 en EE. UU. → P13 (B) · P14 1929 en AL → P14 (B)
+• ¦P15 liberalismo y Estado → P15 (B)
+
+!{azul|Conceptos ★ → reverso de}
+• ¦Trampa malthusiana, econ. preindustriales, Revolucion Agricola, putting-out system → P2 (B)
+• ¦Gran Divergencia → P5 (B) · Sistema fabril → P8 (E) · Marx y Engels → P10 (E)
+• ¦Primera Globalizacion, free trade/liberalismo → P7 (E)
+• ¦Econ. perifericas, primario-exportadoras, Belle Epoque, Gath y Chaves → P11 (E)
+• ¦Hiperinflacion → P12 (B) · ISI, proteccionismo → P15 (B)
+
+!{azul|Fuera de la guia → tarjeta vecina}
+U1 → P3·P4 / P5 · U2 → P2 · U3 → R1 / P10 · U4 → P7 / P11 · U5 → P14 / P15
+
+!{azul|Metodo}
+Repetir la pregunta → «A, B y C» → un parrafo por letra con PORQUE → cierre.
+@pagina
+!{rojo|Indicadores de niveles de vida (P1 · U3)}
+
+{azul|P1 · ¿Cuales son los principales indicadores de niveles de vida? Explique tres.}
+• ¦{azul|Tesis:} «Los principales indicadores de los niveles de vida son el PIBpc, el salario real, la estatura, la esperanza de vida y la alfabetizacion (IDH); los tres mas usados son (A) el salario real, (B) la estatura y (C) la esperanza de vida».
+• ¦{azul|A · Salario real:} mide el poder de compra {azul|porque} se usa el de los obreros no calificados de la construccion (la mayoria, registrados en obras publicas e iglesias) -> {azul|entonces} se ve la evolucion del trabajador comun: Feinstein, +19-55% entre 1780 y 1850; «pausa de Engels» (salario estancado).
+• ¦{azul|B · Estatura:} mide la nutricion {azul|porque} la talla adulta depende de lo que se comio en la infancia -> {azul|entonces} la estatura de los soldados ingleses bajo mientras el salario subia; segun Komlos, la poblacion crecio y la proteina se reemplazo por carbohidratos.
+• ¦{azul|C · Esperanza de vida:} es «el mejor indicador» {azul|porque} resume salud, alimentacion y entorno -> {azul|entonces} subio, pero menos en GB que fuera de GB (ciudades insalubres).
+@pagina
+!{rojo|¿Como superaron la trampa malthusiana? (P2 · U2)}
+
+{azul|P2 · ¿Como pudieron superar las economias preindustriales la «trampa malthusiana»?}
+• ¦{azul|Trampa:} sube ingreso -> sube poblacion -> con la tierra fija, rendimientos decrecientes -> el ingreso vuelve a la subsistencia (Malthus 1798, Clark).
+• ¦{azul|Tesis:} «Las economias preindustriales superaron la trampa malthusiana gracias a (A) la Revolucion Agricola, (B) la protoindustria (putting-out) y el comercio, y (C) la RI, que hizo crecer la produccion mas rapido que la poblacion».
+• ¦{azul|A · Revolucion Agricola:}
+>-> ¦El campo produjo mas con menos gente {azul|porque} la rotacion de cuatro hojas elimino el barbecho (el trebol y la alfalfa fijan nitrogeno) y dio forraje y abono.
+>-> ¦{azul|entonces} se aflojo el limite de la tierra fija y sobro mano de obra. Un agricultor alimentaba a 1,35 personas en 1500 y a 2,86 en 1800 (Allen).
+• ¦{azul|B · Putting-out y comercio:}
+>-> ¦Esa mano de obra rural hilo y tejio en su casa {azul|porque} el comerciante le entregaba la materia prima, le pagaba a destajo y asi evitaba los gremios.
+>-> ¦{azul|entonces} hubo ingresos fuera de la tierra, mas comercio y mas ciudades: Londres crecio diez veces entre 1500 y 1700.
+• ¦{azul|C · RI:}
+>-> ¦El ingreso dejo de volver a la subsistencia {azul|porque} las maquinas y el carbon subieron la productividad mas rapido que la poblacion.
+>-> ¦{azul|entonces} los salarios reales tienen un alza «almost continual» desde la decada de 1820.
+>-> ¦La RI nacio en GB por sus salarios altos y su energia barata (Allen).
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Trampa malthusiana:}
+>-> ¦{azul|Que es:} en la economia preindustrial, toda alza del ingreso per capita termina en mas poblacion, y el ingreso vuelve a la subsistencia (el nivel donde nacimientos = muertes).
+• ¦★ {azul|Economias preindustriales:}
+>-> ¦{azul|Que es:} las economias anteriores a la RI: mayormente agrarias, con energia humana, animal, del agua y de la leña, y un ingreso cercano a la subsistencia.
+• ¦★ {azul|Revolucion Agricola:}
+>-> ¦{azul|Que es:} el cambio tecnico de la agricultura (sobre todo inglesa) previo a la RI. Se paso de la rotacion trienal a la de cuatro hojas, sin barbecho, con mas ganado, segadoras y trilladoras.
+• ¦★ {azul|Putting-out system:}
+>-> ¦{azul|Que es:} trabajo a domicilio. El comerciante entrega la materia prima a familias rurales, que hilan y tejen en su casa y cobran a destajo; el vende el producto.
+@pagina
+!{rojo|Palo de hockey y proposito de la HE (P3·P4 · U1)}
+
+{azul|P3 · ¿Por que el palo de hockey es una representacion sintetica de la HE mundial?}
+• ¦{azul|Tesis:} «El palo de hockey sintetiza la HE mundial porque resume en una curva (A) siglos de estancamiento, (B) el quiebre del crecimiento moderno con la RI y (C) la brecha entre paises que abrio ese quiebre».
+• ¦{azul|A · Mango = estancamiento:}
+>-> ¦El PIBpc casi no se mueve {azul|porque} hasta 1800 los nacimientos se igualaban a las muertes (trampa malthusiana, P2).
+>-> ¦{azul|entonces} en 1800, incluso en Inglaterra, el nivel de vida no superaba al de nuestros ancestros de la sabana (Clark).
+>-> ¦Dato: PIBpc mundial US$ 467 en el año 1 y 615 en 1700.
+• ¦{azul|B · Paleta = RI:}
+>-> ¦Desde 1760-1780 la curva sube {azul|porque} la productividad crece mas rapido que la poblacion.
+>-> ¦{azul|entonces} nace el crecimiento sostenido: «El crecimiento moderno es eso, desde la RI». Los salarios reales suben casi sin parar desde la decada de 1820.
+• ¦{azul|C · Brecha:}
+>-> ¦Las curvas de los paises se separan {azul|porque} la RI no llego a todos a la vez.
+>-> ¦{azul|entonces} ya en 1700 GB tenia US$ 1.250, frente a 600 de China y 550 de India. Es la Gran Divergencia (-> P5).
+
+!{azul|P4}
+
+{azul|P4 · ¿Cual es el proposito principal de la HE en tanto disciplina cientifica?}
+• ¦{azul|Tesis:} «El proposito principal de la HE es (A) explicar la economia actual como producto de la historia, (B) servir de laboratorio a la teoria economica y (C) pensar criticamente el presente para recomendar politicas».
+• ¦{azul|A · Explicar el presente:} la economia de hoy es resultado de procesos largos y las crisis se repiten. {azul|entonces} sin historia no se entiende el presente.
+• ¦{azul|B · Laboratorio:} no se puede experimentar con un pais, {azul|porque} las economias reales no se pueden repetir. {azul|entonces} el pasado sirve para poner a prueba la teoria (por ejemplo, la relacion entre tasa de interes e inversion).
+• ¦{azul|C · Critica y politicas:} el pasado muestra que caminos funcionaron, {azul|porque} permite comparar casos. Los Estados alemanes se industrializaron tarde con ayuda del Estado; Chile sigue siendo primario-exportador y el litio exige un Estado fuerte (Gabriel Palma). {azul|entonces} la HE sirve para orientar decisiones.
+@pagina
+!{rojo|¿Que es la Gran Divergencia? (P5 · U1)}
+
+{azul|P5 · ¿Que es la «Gran Divergencia» en la historia economica moderna?}
+• ¦{azul|Tesis:} «La Gran Divergencia fue (A) la brecha de ingreso que se abrio entre Occidente y el resto del mundo, (B) causada por el despegue de GB con la RI y (C) perpetuada porque la industrializacion casi no salio del Atlantico Norte».
+• ¦{azul|A · Que es:}
+>-> ¦Una brecha de ingreso {azul|entre naciones}: «the West and the Rest» (Weber). Es entre naciones {azul|porque} la desigualdad mundial de los ultimos dos siglos se explica casi entera por diferencias entre paises.
+>-> ¦{azul|entonces} se habla de una «dramatic income divergence».
+>-> ¦Dato: en 1700, GB US$ 1.250 frente a China 600.
+• ¦{azul|B · Por que se abrio:}
+>-> ¦GB despego primero {azul|porque} tenia salarios altos y energia barata. Newcastle tenia la mayor relacion entre costo del trabajo y costo de la energia del mundo; en China era al reves (Allen, Fig. 6.2).
+>-> ¦{azul|entonces} las maquinas solo eran rentables en GB y su ventaja crecio.
+>-> ¦Pomeranz: el «carbon y las colonias» levantaron el limite de la tierra.
+• ¦{azul|C · Por que se mantuvo:}
+>-> ¦La RI se difundio poco fuera del Atlantico Norte, y los que llegaron primero lideraron tambien la 2.ª RI (autos, electricidad, quimica, petroleo).
+>-> ¦{azul|entonces} el resto «no se subio al tren» y la divergencia se perpetuo.
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Gran Divergencia:}
+>-> ¦{azul|Que es:} la brecha de ingreso entre Europa occidental (y EE. UU.) y el resto del mundo, que se abrio con la RI.
+@pagina
+!{rojo|La transicion energetica de la RI (P6 · U3)}
+
+{azul|P6 · ¿En que consistio la transicion energetica de la RI y por que fue relevante para el crecimiento?}
+• ¦{azul|Tesis:} «La transicion energetica consistio en pasar de la energia organica al carbon y al vapor; fue relevante porque el carbon (A) reemplazo la energia organica, (B) abarato la energia y el vapor y (C) hizo mas eficientes los procesos».
+• ¦{azul|A · Reemplazo lo organico:} antes habia leña, agua, viento y musculo con un tope biologico {azul|porque} mas energia exigia mas tierra -> {azul|entonces} el carbon («coal, not charcoal») rompio ese limite; la tecnologia organica ya estaba en su techo c. 1800 (Pomeranz). (RI d.9)
+• ¦{azul|B · Energia barata:} el carbon britanico era baratisimo {azul|porque} habia grandes yacimientos accesibles; Newcastle tenia la mayor razon salario/energia del mundo -> {azul|entonces} convino usar maquinas que gastan carbon y ahorran trabajo, y se pudieron pagar salarios altos (Allen).
+• ¦{azul|C · Procesos mas eficientes:} el vapor transforma calor en movimiento {azul|porque}, con carbon abundante, sirve para cualquier proceso (minas -> fabricas -> transporte) -> {azul|entonces} se produce mas con menos: de 45 a 2 lb de carbon por caballo-hora; el FFCC pasa de 157 km (1830) a 10.000 km (1850). (RI d.11-12)
+@pagina
+!{rojo|Procesos distintivos de la Primera Globalizacion (P7 · U4)}
+
+{azul|P7 · ¿Cuales fueron los procesos distintivos de la Primera Globalizacion (c. 1870-1913)?}
+• ¦{azul|Tesis:} «Los procesos distintivos de la PG fueron (A) la revolucion de los transportes y las comunicaciones, que integro los mercados de bienes, (B) los flujos de capital, (C) el patron oro y (D) la migracion masiva».
+• ¦{azul|A · Transporte -> bienes:} los precios convergieron {azul|porque} el vapor y el telegrafo (RU 1837, EE. UU. 1844) bajaron el costo del transporte un 60% (1850-1913) -> {azul|entonces} el comercio per capita se multiplico por 25 (1800-1913) y la brecha del trigo EE. UU.-GB bajo 40% (1870-1914); ¾ de la convergencia se debio al transporte y ¼ a la liberalizacion.
+• ¦{azul|B · Capital:} Europa exporto capital {azul|porque} habia instituciones financieras especializadas y el transporte y las comunicaciones redujeron el riesgo -> {azul|entonces} se financiaron FFCC en EE. UU., India, Canada, Australia y AL.
+• ¦{azul|C · Patron oro:} se fijaron los tipos de cambio {azul|porque} los paises imitaron al lider para comerciar con el (GB 1717, Alemania 1871, EE. UU. 1879) -> {azul|entonces} hubo credibilidad y flujos de capital poco especulativos.
+• ¦{azul|D · Migracion:} 50-60 millones de europeos emigraron por decision libre {azul|porque} se combinaron factores de expulsion (push) y de atraccion (pull) con un transporte mas barato -> {azul|entonces} el flujo se alimento solo, con remesas y pasajes prepagados por los familiares.
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Primera Globalizacion:} integracion de los mercados a escala mundial (c. 1870-1913) · {azul|porque} el transporte y las comunicaciones movieron gente, capital y bienes -> convergencia de precios entre mercados distantes · trigo EE. UU.-GB: -40% (1870-1914).
+• ¦★ {azul|Free trade / liberalismo:} libre circulacion de bienes, capital y trabajo, con poca intervencion del Estado · {azul|porque} GB, la potencia dominante, impuso los terminos del comercio -> hubo menos proteccionismo que en otras epocas · pero la liberalizacion explica solo ¼ de la convergencia, y despues de 1870 hubo una reaccion proteccionista.
+@pagina
+!{rojo|La RI britanica vs. las industrializaciones posteriores (P8 · U3)}
+
+{azul|P8 · ¿Como se define la RI britanica y por que fue distinta de las industrializaciones posteriores?}
+• ¦{azul|Tesis:} «La RI fue el paso de una sociedad agraria a una industrial y comercial, impulsado por el cambio tecnologico (maquinas, carbon, nuevos materiales, mayor escala, agricultura: de 50% a <25% de la fuerza laboral). Se diferencio de las posteriores en que fue (A) espontanea, (B) sin bancos de inversion y (C) pionera».
+• ¦{azul|A · Espontanea:} GB no tuvo una politica para industrializarse {azul|porque} su industria respondio a los precios de mercado -> {azul|entonces} los seguidores usaron el «modelo estandar» (List): mercado nacional (Zollverein 1818), arancel a la industria naciente, bancos y educacion masiva. (Allen GEH pp. 41-43)
+• ¦{azul|B · Bancos:} en el continente los bancos de inversion fueron clave {azul|porque} los seguidores debian reunir mucho capital de golpe para la tecnica mas nueva -> {azul|entonces} Credit Mobilier (1852) y bancos alemanes financiaron la expansion de 1880-1914; en GB no tuvieron papel. (Allen GEH pp. 41-43)
+• ¦{azul|C · Pionera vs. seguidores:} GB invento paso a paso; los paises de salario bajo adoptaron directo la tecnica mas reciente {azul|porque} las mejoras britanicas la abarataron -> {azul|entonces} hubo un «gran impulso» (Gerschenkron) y la brecha se cerro en 1850-1873; despues de 1870 vinieron los metales y los quimicos (2.ª RI).
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Sistema fabril:} produccion concentrada en la fabrica, con maquinas, energia no organica, mayor escala y disciplina · {azul|porque} reemplaza al putting-out (trabajo a domicilio con control solo formal) y permite controlar el ritmo y la calidad · Humphries: la fabrica busco trabajo barato de mujeres y niños, y estos dominaban su fuerza de trabajo. (RI d.9)
+@pagina
+!{rojo|P9 · ¿Por que la RI ocurrio en Gran Bretaña? (R1 · U3)}
+
+{azul|¿Que factores explican que la RI ocurriera en Gran Bretaña?}
+• ¦{azul|Tesis:} los factores principales fueron (1) los {azul|precios relativos}: salarios altos y energia barata (Allen); (2) la {azul|Ilustracion industrial} (Mokyr); y (3) el {azul|carbon y las colonias} (Pomeranz). Allen y Mokyr son compatibles (Crafts), y Humphries matiza a Allen.
+
+!{azul|A-01 · Allen: salarios altos + energia barata}
+• ¦En GB convenia inventar maquinas que ahorran trabajo y usan carbon.
+• ¦{azul|Porque} el trabajo era CARO frente al capital y la energia (carbon barato), desde mediados del s. XVII.
+• ¦{azul|Porque} una maquina solo se inventa si es rentable adoptarla → la I+D responde a los precios.
+• ¦{azul|Entonces} la RI fue britanica por la {azul|DEMANDA} de tecnica, no por genio. Las microinvenciones abarataron las maquinas → difusion a Francia.
+• ¦{azul|Dato:} fig. 6.1-6.2 L3 · alfileres de Warmley (GB) frente a L'Aigle (Fr.), L3 pp. 6-8.
+
+!{azul|A-02 · Mokyr: Ilustracion industrial (+ Crafts)}
+• ¦La RI necesito una {azul|OFERTA} de conocimiento util.
+• ¦{azul|Porque} la Ilustracion conecto a cientificos, ingenieros y artesanos, y difundio el saber practico.
+• ¦{azul|Porque} sin ideas no hay que adoptar, por rentable que sea.
+• ¦{azul|Entonces} Allen = demanda y Mokyr = oferta → para {azul|Crafts son compatibles}.
+• ¦{azul|Critica de Allen:} la Ilustracion fue europea → no explica «por que Inglaterra». Ademas, el argumento cultural es circular.
+
+!{azul|A-03 · Pomeranz: carbon y colonias}
+• ¦GB escapo de un {azul|limite ecologico} que China (delta del Yangtse) no pudo romper.
+• ¦{azul|Porque} tenia {azul|carbon} cerca y accesible («accidente geografico») → reemplazo la leña y la tierra como energia.
+• ¦{azul|Porque} las {azul|colonias} daban algodon, alimentos y mercados sin usar tierra inglesa.
+• ¦{azul|Entonces} hubo suerte geografica e imperial, no solo cultura → «Oriente importa tanto como Occidente» → {azul|Gran Divergencia}.
+
+!{azul|A-04 · Humphries: matiz a Allen}
+• ¦El trabajo {azul|no era tan caro} como supone Allen.
+• ¦{azul|Porque} el algodon uso mucho trabajo barato de {azul|mujeres y niños}.
+• ¦{azul|Porque} Allen mide solo el salario de {azul|hombres adultos}.
+• ¦{azul|Entonces} la tesis de Allen explica menos de lo que dice: es la mas aceptada, pero tiene limites.
+@pagina
+!{rojo|Impactos economicos y sociales de la RI en GB (P10 · U3)}
+
+{azul|P10 · ¿Cuales fueron los principales impactos economicos y sociales de la RI en GB?}
+• ¦{azul|Tesis:} «Los principales impactos de la RI fueron (A) un crecimiento sostenido pero gradual, (B) la urbanizacion con una nueva pobreza urbana y (C) mas desigualdad y trabajo infantil».
+• ¦{azul|A · Crecimiento gradual:} el PIBpc crecio, «no tanto como se pensaba», {azul|porque} la tecnica nueva tardo en salir del algodon y el hierro -> {azul|entonces} la rapidez fue mas aparente que real (Clark), pero el crecimiento se volvio continuo y la agricultura bajo de 50% a <25% de la fuerza laboral. (RI d.6-8)
+• ¦{azul|B · Urbanizacion:} la gente se fue a las ciudades {azul|porque} las fabricas concentraban el empleo -> {azul|entonces} hubo hacinamiento, insalubridad y alta mortalidad infantil urbana; en Manchester la esperanza de vida era baja (Dickens).
+• ¦{azul|C · Desigualdad y trabajo infantil:} los beneficios no llegaron parejo {azul|porque} el salario se estanco mientras subia el producto («pausa de Engels») -> {azul|entonces} la desigualdad aumento hasta 1840, y en 1851 trabajaba el 36% de los niños de 10 a 14 años.
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Karl Marx y Friedrich Engels:} criticos del capitalismo industrial (1845-1865) · {azul|porque} vieron la «nueva pobreza urbana» y la explotacion obrera mientras crecia la produccion · Engels, La situacion de la clase obrera en Inglaterra (observada en Manchester en 1842-44, publicada en 1845); la «pausa de Engels» = salario estancado con producto en alza.
+@pagina
+!{rojo|El rol de AL en la Primera Globalizacion (P11 · U4)}
+
+{azul|P11 · ¿Cual fue el rol de AL en la PG (c. 1870-1913) y que consecuencias tuvo para su desarrollo?}
+• ¦{azul|Tesis:} «El rol de AL en la PG fue el de una economia periferica primario-exportadora: (A) proveedora de materias primas y (B) receptora de capital y migrantes; la consecuencia fue (C) un crecimiento rapido pero dependiente y vulnerable».
+• ¦{azul|A · Materias primas:} AL se especializo en pocos productos primarios {azul|porque} tenia ventaja comparativa en recursos naturales y la demanda industrial del centro crecia -> {azul|entonces} domino mercados mundiales: cafe 91,2%, nitrato 100%, plata 53%, azucar de caña 48,7% (c. 1929).
+• ¦{azul|B · Capital y migrantes:} llego capital, sobre todo britanico, {azul|porque} habia FFCC, minas y obras publicas que financiar con prestamos a los gobiernos -> {azul|entonces} hubo IED en enclaves (Anaconda, United Fruit) y llegaron migrantes desde mediados de los 1880, encabezados por Argentina y Brasil.
+• ¦{azul|C · Crecimiento dependiente:} AL crecio («mejor para todos, sobre todo para AL») {azul|porque} la exportacion financiaba al Estado, el ahorro y la tecnologia importada (eslabonamientos) -> {azul|entonces} quedo concentrada y vulnerable: 70,8% de las exportaciones iba a 4 mercados (1913, Chile 87, 9%), y perdio autonomia (embajador britanico, «republica bananera»).
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Economias perifericas:} se insertan en la economia mundial como proveedoras de materias primas y receptoras de capital de un centro industrial (GB, EE. UU.) · {azul|porque} dependen de la demanda y del credito del centro, pierden autonomia · AL: 70,8% de sus exportaciones a 4 mercados (1913).
+• ¦★ {azul|Economias primario-exportadoras:} su crecimiento depende de exportar pocos productos primarios (salitre, cafe, cobre) · {azul|porque} se especializan segun su ventaja comparativa (crecimiento guiado por las exportaciones) · AL: 91,2% del cafe y 100% del nitrato mundiales (c. 1929).
+• ¦★ {azul|Belle Epoque:} «epoca bella» de prosperidad y optimismo en Europa entre c. 1871 y 1914 · {azul|porque} coincidio con la PG: paz, patron oro y auge del comercio · en AL, las elites exportadoras imitaron el consumo y la arquitectura de Paris.
+• ¦★ {azul|Casa Gath y Chaves:} gran tienda por departamentos de lujo, nacida en Buenos Aires y con sucursal en Santiago · {azul|porque} vendia productos europeos a las elites que se enriquecieron con la exportacion · simbolo del consumo de la Belle Epoque en AL.
+@pagina
+!{rojo|Impactos de la PGM en la economia internacional (P12 · U5)}
+
+{azul|P12 · ¿Cuales fueron los principales impactos de la PGM en la economia internacional?}
+• ¦{azul|Tesis:} «Los principales impactos de la PGM en la economia internacional fueron (A) el desorden monetario (fin del PO e hiperinflacion), (B) las deudas y reparaciones, y (C) el paso del centro de GB a EE. UU., que abrio la desglobalizacion».
+• ¦{azul|A · Desorden monetario:}
+>-> ¦Las monedas se desplomaron {azul|porque} la guerra se pago con emision y deuda, y se suspendio el PO. La guerra costo 5 veces la deuda publica mundial de 1914.
+>-> ¦{azul|entonces} vino la hiperinflacion en Europa central: en Alemania llego a un maximo de 29.525% mensual en 1923. En 1920 el marco valia el 7% de su valor de 1914.
+• ¦{azul|B · Deudas y reparaciones:}
+>-> ¦Alemania quedo debilitada (perdio el 13% del territorio y el 75% del hierro) y ademas debia pagar, {azul|porque} Versalles le impuso reparaciones.
+>-> ¦{azul|entonces} se formo la cadena de pagos Alemania -> aliados -> EE. UU., sostenida con prestamos de EE. UU.. Hubo disputas durante los años 20, hasta el plan Dawes de 1924.
+>-> ¦Keynes: «vindictive... insane... unworkable».
+• ¦{azul|C · Nuevo centro:}
+>-> ¦EE. UU. emerge, y GB y Londres declinan. Ocurre {azul|porque} EE. UU. presto a los aliados, y la produccion de EE. UU., Canada, Argentina y Australia crecio mientras Europa peleaba.
+>-> ¦{azul|entonces} termina la «primera epoca dorada» y empieza la desarticulacion de la globalizacion, 1913-1950. La cooperacion ceso «almost overnight».
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|Hiperinflacion:}
+>-> ¦{azul|Que es:} un alza de precios descontrolada. La tabla del profesor cuenta los meses con mas de 50% mensual.
+• ¦{azul|Apoyo (no es ★): reparaciones.} Son los pagos impuestos a Alemania (Versalles, 1919), que estuvieron en disputa hasta el plan Dawes de 1924.
+@pagina
+!{rojo|Consecuencias inmediatas de 1929 en EE. UU. (P13 · U5)}
+
+{azul|P13 · ¿Cuales fueron las consecuencias economicas inmediatas de la crisis de 1929 en EE. UU.?}
+• ¦{azul|Tesis:} «Las principales consecuencias inmediatas de la crisis de 1929 en EE. UU. fueron (A) el derrumbe financiero de la bolsa y los bancos, (B) el desplome de la produccion, la inversion y los precios, y (C) el desempleo masivo».
+• ¦{azul|A · Derrumbe financiero:}
+>-> ¦La bolsa y luego los bancos colapsaron {azul|porque} estallo la especulacion con credito. La Fed venia subiendo las tasas desde enero de 1928, y las de los prestamos pasaron de 12 a 20%. Vino el jueves negro (24-10, 13 M de acciones, el martes 29, 33 M), y los clientes retiraron depositos que los bancos no tenian liquidos.
+>-> ¦{azul|entonces} quebraron 9.100 bancos (37, 5% del total) entre 1930 y 1933.
+• ¦{azul|B · Produccion, inversion y precios:}
+>-> ¦Se desplomaron {azul|porque} la banca corto el credito a familias y empresas, y cayeron el consumo y la inversion.
+>-> ¦{azul|entonces} el PGB real cayo 29% entre 1929 y 1933, y la inversion bruta bajo del 15% a menos del 1% del PGB. Los precios industriales cayeron mas de 30% y los agricolas 50%; mas de 109.371 empresas quebraron.
+• ¦{azul|C · Desempleo masivo:}
+>-> ¦Crecio {azul|porque} las empresas respondieron con despidos y quiebras.
+>-> ¦{azul|entonces} la cesantia paso de 1,5 M (3, 2%) en 1929 a 12,6 M (25, 2%) en 1933. En 1931, los afroamericanos urbanos tenian 50% mas desempleo que los blancos.
+@pagina
+!{rojo|¿Por que 1929 golpeo tan fuerte a AL? (P14 · U5)}
+
+{azul|P14 · ¿Por que la crisis de 1929 tuvo consecuencias tan graves en las economias latinoamericanas?}
+• ¦{azul|Tesis:} «La crisis de 1929 fue tan grave en AL porque (A) dependia de exportar pocos productos primarios a pocos mercados, (B) dependia del credito y la inversion de EE. UU., que se cortaron, y (C) su crecimiento hacia afuera propago el golpe a toda la economia».
+• ¦{azul|A · Pocos productos, pocos mercados:}
+>-> ¦En la Primera Globalizacion AL se especializo en materias primas (91, 2% del cafe mundial, 25% del cobre, 100% del nitrato natural). Las vendia a cuatro mercados: el 70,8% en 1913, y en Chile el 87,9%.
+>-> ¦{azul|Porque} dependia de eso, cuando se desmoronaron los precios primarios cayo todo junto.
+>-> ¦{azul|entonces} en 1932 (1928 = 100) los precios estaban en 36 y el poder adquisitivo en 43; el de Chile, en 17.
+• ¦{azul|B · Corte del capital de EE. UU.:}
+>-> ¦Desde 1928 EE. UU. dejo de prestar, {azul|porque} la Fed subio las tasas y salio menos capital. Kindleberger lo dice para Argentina, Chile y «Latin America generally».
+>-> ¦Tras el crac, EE. UU. retiro ademas fondos e importaciones.
+>-> ¦{azul|entonces} AL perdio a la vez exportaciones y entradas de capital, y el credito externo era su principal fuente para financiar obras publicas.
+• ¦{azul|C · Crecimiento hacia afuera:}
+>-> ¦El ingreso exportador financiaba al Estado, el ahorro y las importaciones (los eslabonamientos de la estrategia exportadora).
+>-> ¦{azul|Porque} todo dependia de ese ingreso, la caida se propago a toda la economia.
+>-> ¦{azul|entonces}, entre 1929 y 1938, el PIB de AL cayo 17,3% y sus importaciones 64,8%. El PIB de Chile cayo 26,5% y su poder de compra 84,5%, el peor caso, frente a una caida de 13,0% del PIB de los paises industrializados.
+
+!{azul|Conceptos ★}
+
+• ¦{azul|Ojo} Los ★ economias perifericas y primario-exportadoras estan en el reverso de {azul|P11}, la tarjeta de tu compañero. P11 explica el modelo (1870-1913); P14 explica por que ese modelo se derrumbo en 1929.
+@pagina
+!{rojo|Gran Depresion: paradigma liberal y rol del Estado (P15 · U5)}
+
+{azul|P15 · ¿Que cambios produjo la Gran Depresion en el paradigma economico liberal y el rol del Estado, en EE. UU. y en AL?}
+• ¦{azul|Tesis:} «Los principales cambios fueron (A) el abandono del PO y de la ortodoxia fiscal, (B) el proteccionismo en lugar del libre comercio y (C) un Estado que dirige la economia: el New Deal en EE. UU. y la ISI en AL».
+• ¦{azul|A · Fin de la ortodoxia:}
+>-> ¦Se dejaron el PO y el presupuesto equilibrado {azul|porque} eran un «sistema de ideas caduco»: el PO transmitia la deflacion y dejaba a los paises «incapaces de protegerse».
+>-> ¦{azul|entonces} GB sale del oro el 21-9-1931 y la siguen 25 paises, entre ellos Argentina. El Banco Central de Chile escribe en 1934 que el liberalismo «indudablemente se encuentra en decadencia».
+• ¦{azul|B · Proteccionismo:}
+>-> ¦Los paises subieron aranceles {azul|porque} cada uno quiso salvar su produccion y su empleo ante la caida de precios, y los demas respondieron igual.
+>-> ¦{azul|entonces} vinieron la ley Hawley-Smoot en EE. UU. (1930) y la Import Duties Act en GB (1932). El comercio mundial cayo de US$ 2.988 M a 992 M entre enero de 1929 y enero de 1933 (espiral de Kindleberger).
+• ¦{azul|C · Estado interventor:}
+>-> ¦El Estado paso a dirigir la economia {azul|porque} el desempleo era generalizado y duradero (en 1932 triplicaba el de 1929) y el mercado no se ajustaba solo.
+>-> ¦{azul|entonces}, en EE. UU., el New Deal, «dirigista, no socialista», creo 4 M de empleos, y en 1935 se aprobaron las leyes de relaciones laborales y de seguridad social.
+>-> ¦En AL no habia divisas para importar (el poder de compra cayo 53, 7%), asi que se adopto la {azul|ISI} con un Estado promotor.
+
+!{azul|Conceptos ★}
+
+• ¦★ {azul|ISI (industrializacion por sustitucion de importaciones):}
+>-> ¦{azul|Que es:} la estrategia de AL desde los años 30: producir en el pais las manufacturas que antes se importaban, con aranceles y un Estado promotor.
+• ¦★ {azul|Proteccionismo:}
+>-> ¦{azul|Que es:} la politica que protege la produccion nacional de la competencia extranjera con aranceles o cuotas.
+• ¦{azul|Ojo} El ★ free trade/liberalismo (lo que se abandona) esta en {azul|P7}, la tarjeta de tu compañero. El New Deal es «dirigista, no socialista». La ISI es de AL y del Tercer Mundo, no de EE. UU.

@@ -114,6 +114,54 @@ def tarjetas_tex(path):
     return res
 
 
+# ---------------- modo mínimo (--minimo) ----------------
+REF = re.compile(r'^(L\d|D\d|d\.|cl\.|clase\b|pp?\.|fig|\d+[A-Z]\b|9B|8GD|7PGM|Imp\b|Preindustriales|Impactos)')
+
+
+def sin_citas(t):
+    """Quita de los paréntesis las referencias (L1 p. 4, D17, cl.12...) y deja autores y años."""
+    def f(m):
+        trozos = [x.strip() for x in re.split(r'[;,]', m.group(1))]
+        quedan = [x for x in trozos if x and not REF.match(x)]
+        return ('\u27e8' + ', '.join(quedan) + '\u27e9') if quedan else ''
+    prev = None
+    while prev != t:
+        prev, t = t, re.sub(r'\s*\(([^()]*)\)', f, t)
+    t = t.replace('\u27e8', ' (').replace('\u27e9', ')')
+    sang = t[:len(t) - len(t.lstrip(' '))]
+    return sang + re.sub(r'\s+([.,;])', r'\1', re.sub(r'  +', ' ', t.lstrip(' ')))
+
+
+def bloques(md):
+    """Agrupa viñetas de primer nivel con sus sub-viñetas."""
+    out = []
+    for ln in md.split('\n'):
+        if not ln.strip():
+            continue
+        if ln.startswith('- ') or not out or not ln.startswith(' '):
+            out.append([ln])
+        else:
+            out[-1].append(ln)
+    return out
+
+
+FUERA = re.compile(r'^- \*{0,2}(Cierre|Ojo|Orden|Otras|Cita|\*?Otras)', re.I)
+
+
+def min_frente(md):
+    return '\n'.join(sin_citas(l) for b in bloques(md) if not FUERA.match(b[0]) for l in b)
+
+
+def min_reverso(md, cod):
+    bs = bloques(md)
+    est = [b for b in bs if '@EST@' in b[0]]
+    if est:          # solo los conceptos de la guía, con su «qué es»
+        return '\n'.join(sin_citas(l) for b in est for l in [b[0]] + [x for x in b[1:] if 'Qué es' in x])
+    if 'P3' in cod:  # el reverso de P3·P4 es la respuesta de P4
+        return min_frente(md)
+    return ''
+
+
 def a_hoja(md):
     return [x.replace('@EST@', EST) for x in convertir(md)]
 
@@ -123,13 +171,21 @@ def main():
     todas = {}
     for f in orden['tex']:
         todas.update(tarjetas_tex(f))
+    minimo = '--minimo' in sys.argv
     lineas = []
     for item in orden['orden']:
         if lineas:
             lineas.append('@pagina')
         if 'md' in item:                     # tarjeta ya escrita en markdown (índice, R1)
-            lineas += a_hoja(Path(item['md']).read_text(encoding='utf-8')); continue
+            md = Path(item['md']).read_text(encoding='utf-8')
+            lineas += a_hoja(min_frente(md) if minimo else md); continue
         t = todas[item['cod']]
+        if minimo:   # frente y conceptos seguidos, sin saltar de tarjeta
+            md = f"# {t['tit']} ({item['cod']} · {t['uni']})\n\n{min_frente(t['frente'])}"
+            rev = min_reverso(t['reverso'] or '', item['cod'])
+            if rev:
+                md += f"\n\n### {'P4' if 'P3' in item['cod'] else 'Conceptos @EST@'}\n\n{rev}"
+            lineas += a_hoja(md); continue
         lineas += a_hoja(f"# {t['tit']} ({item['cod']} · {t['uni']})\n\n{t['frente']}")
         if t['reverso'] and t['reverso'].strip():
             lineas += ['@pagina'] + a_hoja(f"# {item['cod']} · reverso: conceptos ({t['uni']})\n\n{t['reverso']}")

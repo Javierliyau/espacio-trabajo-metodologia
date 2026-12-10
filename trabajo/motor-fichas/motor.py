@@ -612,10 +612,11 @@ def dibujar_subrayados(lz, tramos, rng):
 def papel(cara, rng, renglones=True):
     img = np.ones((H, W, 3)) * PAPEL
     yy, xx = np.mgrid[0:H, 0:W]
-    luz = 1 - 0.018*((xx/W - 0.4)**2 + (yy/H - 0.45)**2)
-    img *= luz[..., None]
-    grano = ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 0.8)*1.6 + ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 6)*5
-    img += grano[..., None]
+    if not BLANCO:      # blanco: fondo 255 puro, sin sombra ni grano (lo pone la hoja)
+        luz = 1 - 0.018*((xx/W - 0.4)**2 + (yy/H - 0.45)**2)
+        img *= luz[..., None]
+        grano = ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 0.8)*1.6 + ndimage.gaussian_filter(rng.normal(0, 1, (H, W)), 6)*5
+        img += grano[..., None]
     if renglones:
         cfg = CARAS[cara]
         for k in range(cfg['n']):
@@ -741,6 +742,8 @@ def hoja(entrada, salida, rng, banco):
     print(f'PDF -> {salida}.pdf ({len(paginas)} pág., 455 x 588 pt cuadriculado como GoodNotes)')
 
 
+BLANCO = '--blanco' in sys.argv
+PAPEL_BLANCO = np.array([255, 255, 255], float)
 PAPEL_AMARILLO = np.array([249, 246, 224], float)   # crema medido en la foto del 10-12 (papel 207,208,195 normalizado)
 
 
@@ -755,7 +758,7 @@ def tarjetas(entrada, salida, rng, banco, ipad=False):
     solo se corta abajo, en la línea punteada."""
     global PAPEL, W, H, TX0, TX1, TX_MAX, LX0, LX1
     import fitz, io
-    PAPEL = PAPEL_AMARILLO
+    PAPEL = PAPEL_BLANCO if BLANCO else PAPEL_AMARILLO
     cm = 72/2.54
     if ipad:
         ancho, alto = 21.0, 17.95

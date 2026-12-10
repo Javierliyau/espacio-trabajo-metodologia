@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132787.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 15:43. 632 archivos, ~132806.2k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -89,6 +89,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132
 | ⚠ 9.7k | 918 | `trabajo/build-micro-pep1/2026-11-04-prediccion-pep-1-mundaca.log` |  |
 | ⚠ 9.7k | 333 | `trabajo/ficha-dicom/2026-11-03-ficha-caso-ley-dicom-teoria-pep1.tex` |  |
 | ⚠ 9.7k | 917 | `trabajo/build-micro-pep1/2026-11-09-prediccion-final-pep-1-mundaca.log` |  |
+| ⚠ 9.6k | 242 | `trabajo/motor-fichas/salida/tarjetas/clases-pep.txt` |  |
 | ⚠ 9.6k | 898 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-PAUTA.log` |  |
 | ⚠ 9.5k | 888 | `trabajo/macro/pb/pauta.log` |  |
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
@@ -112,6 +113,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132
 | ⚠ 8.6k | 330 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.tex` |  |
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
 | ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
+| ⚠ 8.2k | 275 | `trabajo/motor-fichas/salida/mazo/mazo-min.txt` |  |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.5k | 161 | `research_notes/Tiempo máximo de estudio diario/metodologia_propia.md` | Lo que ya dice la metodología propia del L1; 1. ¿Qué techo diario y qué reglas usa ya L5; 2. ¿Qué dice el perfil del estudiante (e L55; 3. ¿Cuántas horas hace realmente el estu L98; 4. ¿Qué fuentes (papers/libros) ya cita  L128 |
@@ -237,6 +239,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132
 | 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 2.3k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.json` |  |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
+| 2.3k | 198 | `trabajo/motor-fichas/tex_a_hoja.py` | ---------------- modo mínimo (--minimo)  L117 |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
 | 2.2k | 194 | `trabajo/2026-11-29-formulario-volumenes-areas.tex` |  |
 | 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
@@ -271,7 +274,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 12:23. 630 archivos, ~132
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |
 | 1.6k | 72 | `trabajo/hist/editar_semanas_mazo.py` |  |
-| 1.6k | 142 | `trabajo/motor-fichas/tex_a_hoja.py` |  |
 | 1.6k | 68 | `trabajo/politica-economica/2026-12-02-PE1-caso-EEUU.md` | PE-1 · Caso guiado: EE.UU., de 2008 a la L1; Escena 1 · 2008-2012: la crisis rompe el L7; Escena 2 · Marzo 2025: el caos arancelar L21; Escena 3 · Octubre 2025: el trilema de l L31; Escena 4 · Noviembre 2025: ¿qué viene en L43; Escena 5 · Marzo 2026: guerra con Irán ( L56; Cierre (integra todo) L64 |
 | 1.6k | 160 | `trabajo/macro/temario-antes-2026-11-04.json` |  |
 | 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |

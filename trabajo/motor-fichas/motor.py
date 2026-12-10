@@ -741,43 +741,62 @@ def hoja(entrada, salida, rng, banco):
     print(f'PDF -> {salida}.pdf ({len(paginas)} pág., 455 x 588 pt cuadriculado como GoodNotes)')
 
 
-PAPEL_AMARILLO = np.array([251, 241, 186], float)   # tarjeta amarilla pálida
+PAPEL_AMARILLO = np.array([249, 246, 224], float)   # crema medido en la foto del 10-12 (papel 207,208,195 normalizado)
 
 
-def tarjetas(entrada, salida, rng, banco):
-    """Apuntes largos en tarjetas Halley 20 x 12,5 cm (amarillas), una tras otra, letra de lápiz pasta.
+def tarjetas(entrada, salida, rng, banco, ipad=False):
+    """Apuntes largos en tarjetas Halley (crema), una tras otra, letra de lápiz pasta.
     Títulos en rojo subrayados, rótulos en negrita en rojo (como en las tarjetas del estudiante),
-    el resto en azul. Sale un PDF de tarjetas y otro A4 con 2 tarjetas por hoja para imprimir y cortar."""
-    global PAPEL
+    el resto en azul. Normal: 20 x 12,5 cm, 2 por hoja A4. ipad=True: 21 x 17,95 cm (alto = ancho del
+    iPad 10), una por hoja A4 pegada arriba: los bordes de arriba y de los lados son los de la hoja y
+    solo se corta abajo, en la línea punteada."""
+    global PAPEL, W, H, TX0, TX1, TX_MAX, LX0, LX1
     import fitz, io
     PAPEL = PAPEL_AMARILLO
-    CARAS['tarjeta'] = dict(line0=CARAS['reverso']['line0'], n=CARAS['reverso']['n'])
+    cm = 72/2.54
+    if ipad:
+        ancho, alto = 21.0, 17.95
+        W, H = round(ancho*PX_CM), round(alto*PX_CM)
+        LX0, LX1 = 0, W
+        TX0, TX1, TX_MAX = round(0.75*PX_CM), W - round(0.85*PX_CM), W - round(0.7*PX_CM)
+        line0 = round(1.25*PX_CM)
+        n = int((H - line0 - 0.75*PX_CM)//PITCH) + 1
+        CARAS['tarjeta'] = dict(line0=line0, n=n)
+    else:
+        ancho, alto = 20.0, 12.5
+        CARAS['tarjeta'] = dict(line0=CARAS['reverso']['line0'], n=CARAS['reverso']['n'])
     txt = '\n'.join(leer(entrada).values())
     txt = re.sub(r'^!\{rojo\|', '!{rojo,sub|', txt, flags=re.M).replace('{azul|', '{rojo|')
     hojas, _ = componer(txt, 'tarjeta', rng, banco, 1.0, paginar=True)
-    cm = 72/2.54
     doc = fitz.open(); a4 = fitz.open()
     for i, lz in enumerate(hojas, 1):
         img = entintar(papel('tarjeta', rng), lz, rng)
-        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((2362, 1476), Image.LANCZOS)
+        px = (round(ancho/2.54*300), round(alto/2.54*300))
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize(px, Image.LANCZOS)
         if i <= 2 or '--png' in sys.argv:
             im.save(f'{salida}_t{i:02d}.png')
         buf = io.BytesIO(); im.save(buf, 'JPEG', quality=90, dpi=(300, 300)); jpg = buf.getvalue()
-        pg = doc.new_page(width=20*cm, height=12.5*cm); pg.insert_image(pg.rect, stream=jpg)
-        if i % 2 == 1:
-            hoja_a4 = a4.new_page(width=21*cm, height=29.7*cm)
-        y0 = (1.6 if i % 2 == 1 else 15.6)*cm
-        hoja_a4.insert_image(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), stream=jpg)
-        hoja_a4.draw_rect(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), color=(0.75, 0.75, 0.75), width=0.3, dashes='[2 2] 0')
+        pg = doc.new_page(width=ancho*cm, height=alto*cm); pg.insert_image(pg.rect, stream=jpg)
+        if ipad:
+            h4 = a4.new_page(width=21*cm, height=29.7*cm)
+            h4.insert_image(fitz.Rect(0, 0, 21*cm, alto*cm), stream=jpg)
+            h4.draw_line((0, alto*cm), (21*cm, alto*cm), color=(0.6, 0.6, 0.6), width=0.4, dashes='[3 2] 0')
+            h4.insert_text((0.75*cm, alto*cm + 0.5*cm), 'cortar aqui (17,95 cm = ancho del iPad)', fontsize=7, color=(0.6, 0.6, 0.6))
+        else:
+            if i % 2 == 1:
+                h4 = a4.new_page(width=21*cm, height=29.7*cm)
+            y0 = (1.6 if i % 2 == 1 else 15.6)*cm
+            h4.insert_image(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), stream=jpg)
+            h4.draw_rect(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), color=(0.75, 0.75, 0.75), width=0.3, dashes='[2 2] 0')
         print(f'tarjeta {i} lista', flush=True)
     doc.save(f'{salida}.pdf', deflate=True); a4.save(f'{salida}-imprimir-a4.pdf', deflate=True)
-    print(f'PDF -> {salida}.pdf ({len(hojas)} tarjetas de 20 x 12,5 cm) y {salida}-imprimir-a4.pdf ({a4.page_count} hojas A4)')
+    print(f'PDF -> {salida}.pdf ({len(hojas)} tarjetas de {ancho:g} x {alto:g} cm) y {salida}-imprimir-a4.pdf ({a4.page_count} hojas A4)')
 
 
 if __name__ == '__main__':
     if '--tarjetas' in sys.argv:
         _a = [a for a in sys.argv[1:] if not a.startswith('--')]
         _rng = np.random.default_rng(11)
-        tarjetas(_a[0], _a[1], _rng, Banco(_rng))
+        tarjetas(_a[0], _a[1], _rng, Banco(_rng), ipad='--ipad' in sys.argv)
     else:
         main()

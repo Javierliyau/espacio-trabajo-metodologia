@@ -741,5 +741,43 @@ def hoja(entrada, salida, rng, banco):
     print(f'PDF -> {salida}.pdf ({len(paginas)} pág., 455 x 588 pt cuadriculado como GoodNotes)')
 
 
+PAPEL_AMARILLO = np.array([251, 241, 186], float)   # tarjeta amarilla pálida
+
+
+def tarjetas(entrada, salida, rng, banco):
+    """Apuntes largos en tarjetas Halley 20 x 12,5 cm (amarillas), una tras otra, letra de lápiz pasta.
+    Títulos en rojo subrayados, rótulos en negrita en rojo (como en las tarjetas del estudiante),
+    el resto en azul. Sale un PDF de tarjetas y otro A4 con 2 tarjetas por hoja para imprimir y cortar."""
+    global PAPEL
+    import fitz, io
+    PAPEL = PAPEL_AMARILLO
+    CARAS['tarjeta'] = dict(line0=CARAS['reverso']['line0'], n=CARAS['reverso']['n'])
+    txt = '\n'.join(leer(entrada).values())
+    txt = re.sub(r'^!\{rojo\|', '!{rojo,sub|', txt, flags=re.M).replace('{azul|', '{rojo|')
+    hojas, _ = componer(txt, 'tarjeta', rng, banco, 1.0, paginar=True)
+    cm = 72/2.54
+    doc = fitz.open(); a4 = fitz.open()
+    for i, lz in enumerate(hojas, 1):
+        img = entintar(papel('tarjeta', rng), lz, rng)
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((2362, 1476), Image.LANCZOS)
+        if i <= 2 or '--png' in sys.argv:
+            im.save(f'{salida}_t{i:02d}.png')
+        buf = io.BytesIO(); im.save(buf, 'JPEG', quality=90, dpi=(300, 300)); jpg = buf.getvalue()
+        pg = doc.new_page(width=20*cm, height=12.5*cm); pg.insert_image(pg.rect, stream=jpg)
+        if i % 2 == 1:
+            hoja_a4 = a4.new_page(width=21*cm, height=29.7*cm)
+        y0 = (1.6 if i % 2 == 1 else 15.6)*cm
+        hoja_a4.insert_image(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), stream=jpg)
+        hoja_a4.draw_rect(fitz.Rect(0.5*cm, y0, 20.5*cm, y0 + 12.5*cm), color=(0.75, 0.75, 0.75), width=0.3, dashes='[2 2] 0')
+        print(f'tarjeta {i} lista', flush=True)
+    doc.save(f'{salida}.pdf', deflate=True); a4.save(f'{salida}-imprimir-a4.pdf', deflate=True)
+    print(f'PDF -> {salida}.pdf ({len(hojas)} tarjetas de 20 x 12,5 cm) y {salida}-imprimir-a4.pdf ({a4.page_count} hojas A4)')
+
+
 if __name__ == '__main__':
-    main()
+    if '--tarjetas' in sys.argv:
+        _a = [a for a in sys.argv[1:] if not a.startswith('--')]
+        _rng = np.random.default_rng(11)
+        tarjetas(_a[0], _a[1], _rng, Banco(_rng))
+    else:
+        main()

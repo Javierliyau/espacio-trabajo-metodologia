@@ -744,9 +744,12 @@ def hoja(entrada, salida, rng, banco):
 PAPEL_AMARILLO = np.array([249, 246, 224], float)   # crema medido en la foto del 10-12 (papel 207,208,195 normalizado)
 
 
+DPI_T = 600   # salida de las tarjetas: 600 dpi, JPEG 97 sin submuestreo de color (calidad de impresión)
+
+
 def tarjetas(entrada, salida, rng, banco, ipad=False):
     """Apuntes largos en tarjetas Halley (crema), una tras otra, letra de lápiz pasta.
-    Títulos en rojo subrayados, rótulos en negrita en rojo (como en las tarjetas del estudiante),
+    Títulos en rojo (sin subrayar), rótulos en negrita en rojo (como en las tarjetas del estudiante),
     el resto en azul. Normal: 20 x 12,5 cm, 2 por hoja A4. ipad=True: 21 x 17,95 cm (alto = ancho del
     iPad 10), una por hoja A4 pegada arriba: los bordes de arriba y de los lados son los de la hoja y
     solo se corta abajo, en la línea punteada."""
@@ -766,16 +769,16 @@ def tarjetas(entrada, salida, rng, banco, ipad=False):
         ancho, alto = 20.0, 12.5
         CARAS['tarjeta'] = dict(line0=CARAS['reverso']['line0'], n=CARAS['reverso']['n'])
     txt = '\n'.join(leer(entrada).values())
-    txt = re.sub(r'^!\{rojo\|', '!{rojo,sub|', txt, flags=re.M).replace('{azul|', '{rojo|')
+    txt = txt.replace('{azul|', '{rojo|')       # títulos en rojo sin subrayar
     hojas, _ = componer(txt, 'tarjeta', rng, banco, 1.0, paginar=True)
     doc = fitz.open(); a4 = fitz.open()
     for i, lz in enumerate(hojas, 1):
         img = entintar(papel('tarjeta', rng), lz, rng)
-        px = (round(ancho/2.54*300), round(alto/2.54*300))
+        px = (round(ancho/2.54*DPI_T), round(alto/2.54*DPI_T))
         im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize(px, Image.LANCZOS)
         if i <= 2 or '--png' in sys.argv:
             im.save(f'{salida}_t{i:02d}.png')
-        buf = io.BytesIO(); im.save(buf, 'JPEG', quality=90, dpi=(300, 300)); jpg = buf.getvalue()
+        buf = io.BytesIO(); im.save(buf, 'JPEG', quality=97, subsampling=0, dpi=(DPI_T, DPI_T)); jpg = buf.getvalue()
         pg = doc.new_page(width=ancho*cm, height=alto*cm); pg.insert_image(pg.rect, stream=jpg)
         if ipad:
             h4 = a4.new_page(width=21*cm, height=29.7*cm)

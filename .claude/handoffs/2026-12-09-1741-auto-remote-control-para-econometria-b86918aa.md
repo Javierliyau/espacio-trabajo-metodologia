@@ -1,37 +1,36 @@
 ---
 tema: remote-control-para-econometria
-fecha: 2026-12-09 17:41
-resumen: (auto, fin de sesion) ultimo pedido: Explícame no un caso todas estas preguntas teóricas
+fecha: 2026-12-10 10:14
+resumen: (auto, fin de sesion) ultimo pedido: Y la f
 ---
-Handoff automatico de la sesion `b86918aa-ef08-4565-ae4c-d0848c1f3138` («Remote control para econometría»), 11 llamadas, contexto final 86.2k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
+Handoff automatico de la sesion `b86918aa-ef08-4565-ae4c-d0848c1f3138` («Remote control para econometría»), 29 llamadas, contexto final 116.5k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
 
 ## Ultimos pedidos del usuario
-- ACTIVA EL REMOTE CONTROL PARA TRBAJAR EN ECONOMETRIA
-- Ayúdame con las dos
-- Explícame no un caso todas estas preguntas teóricas
+- Mas corto
+- Ahora con el b
+- Ahora con el c
+- En el d
+- La e
+- Y la f
 
 ## Archivos creados o editados (leer primero los relevantes, por rango)
-- (ninguno)
+- `C:\Proyecto Metodologia de estudio\datos\material\econometria-ii\2026-12-10-correccion-pep-definitiva-p1.md`
 
 ## Ultima respuesta de Claude (recortada)
 
-Te explico las cinco preguntas usando los datos de la P4 (el DiD del transporte escolar en la comuna A, con la comuna B de control).
+La f) está 1/6: el McFadden está bien calculado y lo que falta es la interpretación y las dos pruebas de razón de verosimilitud.
 
----
+**Borra:**
+> ~~es mal~~ (junto al 0,080)
+> ~~ln L_R = −1.488 = 1 − … = 1,924 / 5,99, los β no son significativos en conjunto~~
 
-## P4 f) Controles W y errores agrupados (2 pts)
+**Pon:**
+> **McFadden** = 1 − (−1.480 / −1.610) = **0,081**: el modelo mejora un 8,1 % la log-verosimilitud respecto al de solo constante (en corte transversal es normal que sea bajo).
+>
+> **Global:** H₀: β_EDUC = β_MUJER = β_RURAL = 0
+> RV = 2(−1.480 + 1.610) = **260 > 7,81** (χ²₃): se rechaza H₀, el modelo es significativo.
+>
+> **Sin MUJER ni RURAL:** H₀: β_MUJER = β_RURAL = 0
+> RV = 2(−1.480 + 1.488) = **16 > 5,99** (χ²₂): se rechaza H₀, son **conjuntamente significativas** (aunque RURAL sola no lo sea).
 
-**Idea clave:** cada herramienta resuelve un problema distinto. Los controles W mejoran el **estimador**; el agrupamiento corrige el **error estándar**.
-
-**Controles W (edad, sexo, nivel socioeconómico):**
-- El DiD no los necesita para identificar el efecto, porque lo que elimina el sesgo es el supuesto de tendencias paralelas.
-- Sirven para dos cosas:
-  1. **Más precisión:** explican parte de la varianza de la asistencia, así que el residuo se achica y baja el error estándar de β̂₃.
-  2. **Controlar cambios de composición:** si después de 2024 llegaron a A más alumnos de bajo nivel socioeconómico (que faltan más), sin W eso se mezclaría con el efecto del programa.
-
-**Errores agrupados por colegio:**
-- Los alumnos de un mismo colegio comparten shocks (un profesor, un brote de gripe, un paro), así que sus errores **están correlacionados**.
-- MCO trata a cada alumno como información independiente y **subestima los errores estándar**: los z quedan inflados y se rechaza H₀ demasiado seguido.
-- Agrupar por colegio **no cambia β̂₃**, solo corrige la inferencia.
-
-**Respuesta modelo:** «W sirve para ganar precisión y controlar cambios en la composición de los alumnos. El agrupamiento corrige los errores estándar, porque los alumnos de un mismo colegio comparten shocks y sin él la significancia qued
+Con esto la P1 queda completa.

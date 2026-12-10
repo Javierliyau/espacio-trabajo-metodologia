@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132772.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 10:29. 630 archivos, ~132787.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -62,6 +62,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5.txt` |  |
 | ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5u.txt` |  |
 | ⚠ 11.8k | 1086 | `trabajo/overleaf-etapa1/prueba.log` |  |
+| ⚠ 11.7k | 362 | `trabajo/motor-fichas/salida/mazo/mazo-pep1.txt` |  |
 | ⚠ 11.5k | 1032 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.log` |  |
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
@@ -70,7 +71,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/tarjetas/apuntes-historia.txt` |  |
-| ⚠ 11.0k | 802 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
+| ⚠ 11.1k | 805 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
 | ⚠ 10.6k | 1015 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-completo-pep-1.log` |  |
@@ -270,6 +271,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |
 | 1.6k | 72 | `trabajo/hist/editar_semanas_mazo.py` |  |
+| 1.6k | 142 | `trabajo/motor-fichas/tex_a_hoja.py` |  |
 | 1.6k | 68 | `trabajo/politica-economica/2026-12-02-PE1-caso-EEUU.md` | PE-1 · Caso guiado: EE.UU., de 2008 a la L1; Escena 1 · 2008-2012: la crisis rompe el L7; Escena 2 · Marzo 2025: el caos arancelar L21; Escena 3 · Octubre 2025: el trilema de l L31; Escena 4 · Noviembre 2025: ¿qué viene en L43; Escena 5 · Marzo 2026: guerra con Irán ( L56; Cierre (integra todo) L64 |
 | 1.6k | 160 | `trabajo/macro/temario-antes-2026-11-04.json` |  |
 | 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |
@@ -390,6 +392,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | 848 | 66 | `trabajo/espaciado/joint_out.txt` |  |
 | 845 | 133 | `trabajo/macro/candidatos-pep-1-final.json` |  |
 | 843 | 65 | `trabajo/politica-economica/2026-12-02-PE1-pretest.md` | PE-1 · Pretest unidad A · mié 2-12 · sin L1; Alternativas (marca una) L7; Verdadero o falso (si es falsa, corrígel L35; Desarrollo corto (3-5 líneas) L57 |
+| 841 | 39 | `trabajo/motor-fichas/salida/mazo/p9-r1.md` | P9 · ¿Por qué la RI ocurrió en Gran Bret L1 |
 | 841 | 31 | `trabajo/revision-ppt-grupo-b.md` | Revisión de la presentación final del Gr L1; Cifras: todas coinciden con la fuente L6; Problemas que corregir antes de presenta L11; Correcciones aún pendientes en el Word e L27 |
 | 839 | 57 | `trabajo/micro/2026-10-21-control-probable-mundaca.tex` |  |
 | 835 | 61 | `trabajo/arreglar-semanas-29-11.py` | -*- coding: utf-8 -*- L1; Semana del 16: se cierra completa (ya pa L29; Semana del 23: se cierra hasta el sabado L32; Cabecera honesta L35; Domingo 29 nuevo L45 |
@@ -519,8 +522,10 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | 356 | 15 | `trabajo/revision-etapa2/chequeo.R` |  |
 | 349 | 1 | `trabajo/espaciado/joint_res.json` |  |
 | 349 | 1 | `trabajo/espaciado/opt_res.json` |  |
+| 349 | 22 | `trabajo/motor-fichas/a4_halley.py` |  |
 | 343 | 25 | `trabajo/scripts/pptx_txt.py` |  |
 | 342 | 1 | `trabajo/espaciado/opt2_res.json` |  |
+| 336 | 24 | `trabajo/motor-fichas/salida/mazo/indice.md` | Ficha índice · PEP 1 HEM (E = yo · B = B L1 |
 | 332 | 1 | `trabajo/espaciado/opt3_res.json` |  |
 | 331 | 24 | `trabajo/motor-fichas/analizar2.py` |  |
 | 327 | 13 | `trabajo/revision-etapa2/loop2.R` |  |
@@ -561,6 +566,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 09:54. 624 archivos, ~132
 | 197 | 15 | `trabajo/motor-fichas/hoja_contactos.py` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/02_descriptivos.csv` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/02_descriptivos.csv` |  |
+| 191 | 4 | `trabajo/motor-fichas/salida/mazo/orden.json` |  |
 | 189 | 16 | `trabajo/espaciado/j4_900.txt` |  |
 | 187 | 13 | `trabajo/libro/pauta_completa.py` | Integra la d) ampliada de la P1 en la pa L1 |
 | 183 | 9 | `trabajo/lectura-pep1/fix.py` |  |

@@ -140,4 +140,129 @@ El modelo completo mejora en un 20\,\% el log de la verosimilitud respecto del m
 {\small\textbf{Puntaje:} 1 por la fórmula, 2 por el cálculo y 2 por la interpretación con el juicio del ajuste.}
 \end{res}
 
+%% ===================================================================
+\begin{res}{d) Test de razón de verosimilitud global}{5 pts}
+\paso{Paso 1 · Entender qué pregunta}
+¿Las 4 variables, \textbf{todas juntas}, sirven para explicar la mora? Es el equivalente del \textbf{test F global} de MCO. El McFadden (c) dice \emph{cuánto} mejora el modelo; el RV dice si esa mejora es \emph{estadísticamente significativa}.
+
+\paso{Paso 2 · Escribir la hipótesis}
+\begin{gather*}
+H_0\colon \beta_{ING} = \beta_{CARGA} = \beta_{MUJER} = \beta_{EDAD} = 0 \quad\text{(basta con la constante)}\\
+H_1\colon \text{al menos un } \beta_j \neq 0
+\end{gather*}
+
+\paso{Paso 3 · Escribir la fórmula}
+\[
+RV = \mathbf{2}\,(\ln L_{nr} - \ln L_r) \;\sim\; \chi^2_q
+\]
+En el test \textbf{global}, el modelo restringido es el de \textbf{solo constante}, así que $\ln L_r = \ln L_0$.
+
+\paso{Paso 4 · Identificar los datos y los grados de libertad}
+$\ln L_{nr} = -240$ (completo) \qquad $\ln L_r = \ln L_0 = -300$ (solo constante).\\
+$q$ = número de $\beta$ que la $H_0$ iguala a cero = \textbf{4} (la constante no se restringe).
+
+\paso{Paso 5 · Calcular}
+\[
+RV = 2\,(-240 - (-300)) = 2 \cdot 60 = \mathbf{120}
+\]
+\textbf{Control rápido:} el RV siempre es positivo. Si te da negativo, pusiste el restringido primero.
+
+\paso{Paso 6 · Comparar con el valor crítico}
+$\chi^2_{4;\,0,05} = 9{,}49$. Como $120 > 9{,}49$, \textbf{se rechaza $H_0$}.
+
+\paso{Paso 7 · Concluir con palabras}
+Las variables son \textbf{conjuntamente significativas}: el modelo explica la mora mejor que la constante sola.
+\trampa{escribir $q$ en lugar del 2. \textbf{El 2 es fijo}; $q$ solo son los grados de libertad.}
+\trampa{usar $q = 5$ contando la constante. Son 4: solo las variables que la $H_0$ iguala a cero.}
+
+\begin{prueba}
+$H_0\colon \beta_{ING} = \beta_{CARGA} = \beta_{MUJER} = \beta_{EDAD} = 0$ \;vs\; $H_1$: al menos uno $\neq 0$.\\[4pt]
+$RV = 2\,(\ln L_{nr} - \ln L_0) = 2\,(-240 - (-300)) = 2 \cdot 60 = \mathbf{120} \sim \chi^2_4$.\\[4pt]
+Como $120 > \chi^2_{4;\,0,05} = 9{,}49$, \textbf{se rechaza $H_0$}: las variables son conjuntamente significativas y el modelo explica la probabilidad de mora mejor que un modelo con solo constante.
+\end{prueba}
+{\small\textbf{Puntaje:} 1 por la $H_0$, 2 por el cálculo del RV y 2 por los grados de libertad con la conclusión.}
+\end{res}
+
+%% ===================================================================
+\begin{res}{e) Test RV conjunto de MUJER y EDAD}{6 pts}
+\paso{Paso 1 · Entender qué pregunta}
+¿MUJER y EDAD, \textbf{juntas}, aportan algo a explicar la mora una vez que ya están INGRESO y CARGA? Es el equivalente del \textbf{test F de exclusión conjunta} de MCO. Es el mismo molde de la d); solo cambia el modelo restringido.
+
+\paso{Paso 2 · Escribir la hipótesis}
+\begin{gather*}
+H_0\colon \beta_{MUJER} = \beta_{EDAD} = 0 \quad\text{(las dos variables no aportan)}\\
+H_1\colon \text{al menos una } \neq 0
+\end{gather*}
+
+\paso{Paso 3 · Escribir la fórmula}
+\[
+RV = \mathbf{2}\,(\ln L_{nr} - \ln L_r) \;\sim\; \chi^2_q
+\]
+Ahora el restringido \textbf{no} es el de solo constante: es el modelo \textbf{sin MUJER ni EDAD}.
+
+\paso{Paso 4 · Identificar los datos y los grados de libertad}
+$\ln L_{nr} = -240$ (completo) \qquad $\ln L_r = -242$ (sin MUJER ni EDAD).\\
+$q$ = número de $\beta$ que la $H_0$ iguala a cero = \textbf{2}.
+
+\paso{Paso 5 · Calcular}
+\[
+RV = 2\,(-240 - (-242)) = 2 \cdot 2 = \mathbf{4}
+\]
+
+\paso{Paso 6 · Comparar con el valor crítico}
+$\chi^2_{2;\,0,05} = 5{,}99$. Como $4 < 5{,}99$, \textbf{no se rechaza $H_0$}.
+
+\paso{Paso 7 · Concluir y elegir el modelo}
+MUJER y EDAD \textbf{no son conjuntamente significativas}: no hay evidencia de que aporten a explicar la mora una vez que se controla por ingreso y carga. Me quedo con el \textbf{modelo restringido}: explica lo mismo con menos variables (es más parsimonioso). Calza con la b), donde MUJER ($z = -1{,}2$) y EDAD ($z = 0{,}5$) tampoco eran significativas por separado.
+\trampa{aquí $q = 2$, así que escribir $q$ en lugar del 2 da el mismo número \emph{por casualidad}. Es lo que pasó en el simulacro de Riquelme: el resultado salió bien, pero la fórmula estaba mal. \textbf{El 2 es fijo.}}
+\trampa{usar $\ln L_0 = -300$ como restringido. Eso es solo para el test global.}
+\trampa{decir «se acepta $H_0$» o «MUJER y EDAD no afectan». Es «no hay evidencia suficiente».}
+
+\begin{prueba}
+$H_0\colon \beta_{MUJER} = \beta_{EDAD} = 0$ \;vs\; $H_1$: al menos una $\neq 0$.\\[4pt]
+$RV = 2\,(\ln L_{nr} - \ln L_r) = 2\,(-240 - (-242)) = 2 \cdot 2 = \mathbf{4} \sim \chi^2_2$.\\[4pt]
+Como $4 < \chi^2_{2;\,0,05} = 5{,}99$, \textbf{no se rechaza $H_0$}: MUJER y EDAD no son conjuntamente significativas; no hay evidencia de que aporten a explicar la probabilidad de mora una vez que se controla por ingreso y carga. Me quedo con el \textbf{modelo restringido}, que es más parsimonioso.
+\end{prueba}
+{\small\textbf{Puntaje:} 1 por la $H_0$, 2 por el cálculo del RV, 2 por los grados de libertad con la conclusión y 1 por elegir el modelo.}
+\end{res}
+
+%% ===================================================================
+\begin{res}{f) Comente: «más McFadden, mejor modelo»}{4 pts}
+\paso{Paso 1 · Identificar qué afirma}
+Que como el completo tiene un McFadden más alto, es mejor y hay que preferirlo. En un «comente» se dice primero si es \textbf{verdadero, falso o incierto} y después se justifica.
+
+\paso{Paso 2 · Verificar el dato}
+\[
+R^2_{McF,\,r} = 1 - \frac{-242}{-300} = 1 - 0{,}8067 = \mathbf{0{,}193} \;<\; 0{,}20 = R^2_{McF,\,nr}
+\]
+El dato es cierto: el completo tiene un McFadden más alto. Lo que falla es la conclusión.
+
+\paso{Paso 3 · Por qué el razonamiento falla}
+El McFadden \textbf{nunca baja al agregar variables}: agregar variables no puede bajar el $\ln L$ (en el peor caso, la máxima verosimilitud les pone $\beta = 0$ y el modelo queda igual). Es lo mismo que pasa con el $R^2$ de MCO. Por eso, comparar el McFadden \textbf{siempre} favorece al modelo más grande, aporten o no las variables nuevas.
+
+\paso{Paso 4 · Qué se usa en su lugar}
+Para comparar modelos anidados se usa el \textbf{test RV}. En la e) se vio que la mejora de 0,193 a 0,20 \textbf{no es estadísticamente significativa} (RV $= 4 < 5{,}99$).
+
+\paso{Paso 5 · Veredicto}
+\textbf{Falso}: hay que preferir el modelo restringido.
+\trampa{decir solo «verdadero, porque 0,20 > 0,193». El dato es cierto, pero el razonamiento no lo es.}
+
+\begin{prueba}
+\textbf{Falso.} El McFadden del restringido es $1 - (-242)/(-300) = 0{,}193$, efectivamente menor que el $0{,}20$ del completo. Pero el McFadden nunca baja al agregar variables (agregar regresores no puede bajar el $\ln L$), igual que el $R^2$ de MCO, así que compararlo siempre favorece al modelo más grande. Para comparar modelos anidados se usa el test RV: en e), $RV = 4 < 5{,}99$, la mejora no es significativa, así que se prefiere el \textbf{modelo restringido}.
+\end{prueba}
+{\small\textbf{Puntaje:} 1 por calcular el McFadden del restringido, 2 por explicar que nunca baja al agregar variables y 1 por usar el test RV para decidir.}
+\end{res}
+
+%% ===================================================================
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=3pt,bottom=3pt,title={\bfseries Para recordar en la sala},coltitle=black,colbacktitle=gray!20,fonttitle=\small]
+\begin{itemize}[nosep,leftmargin=1.2em]
+  \item $z = \hat\beta / \operatorname{ee}$; se rechaza si $|z| > 1{,}96$. Del $\beta$ del logit solo se lee el signo.
+  \item $R^2_{McF} = 1 - \ln L_{nr}/\ln L_0$. Entre 0,2 y 0,4 ya es buen ajuste. No es el \% de varianza explicada.
+  \item $RV = \mathbf{2}(\ln L_{nr} - \ln L_r) \sim \chi^2_q$. \textbf{El 2 es fijo}; $q$ = número de $\beta$ que la $H_0$ iguala a cero.
+  \item Test global: restringido $=$ solo constante ($\ln L_0$). Test conjunto: restringido $=$ sin las variables que se prueban.
+  \item No rechazar $H_0$ es «no hay evidencia suficiente», nunca «se acepta».
+  \item Para elegir entre modelos anidados: test RV, no el McFadden.
+\end{itemize}
+\end{tcolorbox}
+
 \end{document}

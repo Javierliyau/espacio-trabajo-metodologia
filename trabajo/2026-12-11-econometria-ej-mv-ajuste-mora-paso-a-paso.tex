@@ -1,0 +1,143 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{booktabs,array,enumitem,amsmath,amssymb,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Econometría II · PEP 1 · Ejercicio de MV y ajuste · \textbf{Paso a paso}}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtcolorbox{res}[2]{breakable,colback=orange!4,colframe=orange!60!black,title={\bfseries #1\hfill #2},fonttitle=\small,boxrule=0.6pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{prueba}{breakable,colback=green!4,colframe=green!45!black,title={\bfseries Así lo escribes en la prueba},fonttitle=\small,boxrule=0.5pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\paso}[1]{\par\smallskip\textbf{\textcolor{orange!60!black}{#1}}\par}
+\newcommand{\trampa}[1]{\par\textcolor{red!70!black}{\small\textbf{Trampa:} #1}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Paso a paso · Ejercicio 2 · MV y ajuste}\\[4pt]
+Mora en créditos de consumo · $n = 500$
+\end{center}
+
+\begin{center}\small
+\begin{tabular}{lcc}\toprule
+ & Estimate & Std.\ Error\\\midrule
+(Intercept) & $-1{,}20$ & $0{,}40$\\
+INGRESO & $-0{,}30$ & $0{,}10$\\
+CARGA & $\phantom{-}0{,}05$ & $0{,}02$\\
+MUJER & $-0{,}24$ & $0{,}20$\\
+EDAD & $\phantom{-}0{,}01$ & $0{,}02$\\\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{lc}\toprule
+Modelo & $\ln L$\\\midrule
+Solo constante ($\ln L_0$) & $-300$\\
+Completo (4 variables) & $-240$\\
+Restringido (sin MUJER ni EDAD) & $-242$\\\bottomrule
+\end{tabular}
+\end{center}
+
+%% ===================================================================
+\begin{res}{a) Signos esperados de INGRESO y CARGA}{4 pts}
+\paso{Paso 1 · Entender qué mide $Y$}
+$Y = 1$ es \textbf{caer en mora} (no pagar). Un $\beta$ \textbf{positivo} significa que la variable \textbf{aumenta el riesgo} de no pagar; uno \textbf{negativo}, que lo \textbf{reduce}.
+
+\paso{Paso 2 · INGRESO: signo esperado y porqué}
+\textbf{Negativo ($-$).} Con más ingreso, el cliente tiene más capacidad de pago y más colchón ante imprevistos: le cuesta menos cubrir la cuota, así que es menos probable que caiga en mora.
+
+\paso{Paso 3 · CARGA: signo esperado y porqué}
+\textbf{Positivo ($+$).} Si la cuota se come una parte mayor del ingreso, le queda menos holgura: un gasto inesperado o una baja de ingreso basta para que no pueda pagar, así que es más probable que caiga en mora.
+
+\paso{Paso 4 · Comparar con la estimación}
+INGRESO: $\hat\beta = -0{,}30 < 0$, \textbf{coincide}. \quad CARGA: $\hat\beta = +0{,}05 > 0$, \textbf{coincide}.
+
+\paso{Paso 5 · La línea que suma puntos con Pfeng}
+En un logit, \textbf{del $\beta$ solo se lee el signo}. La magnitud está en log-odds, no en probabilidad.
+\trampa{decir que $-0{,}30$ «baja la probabilidad en 30 p.p.».}
+
+\begin{prueba}
+\textbf{INGRESO ($-$):} a mayor ingreso, mayor capacidad de pago, por lo que se espera una menor probabilidad de mora. $\hat\beta = -0{,}30 < 0$: \textbf{coincide}.\\[2pt]
+\textbf{CARGA ($+$):} a mayor carga financiera, menos holgura para pagar la cuota ante un imprevisto, por lo que se espera una mayor probabilidad de mora. $\hat\beta = +0{,}05 > 0$: \textbf{coincide}.\\[2pt]
+Como es un logit, del $\beta$ solo se interpreta el signo; la magnitud está en log-odds, no en probabilidad.
+\end{prueba}
+{\small\textbf{Puntaje:} 2 por variable (1 por el signo y la comparación, 1 por el porqué).}
+\end{res}
+
+%% ===================================================================
+\begin{res}{b) Significancia individual de INGRESO, CARGA y MUJER}{6 pts}
+\paso{Paso 1 · Escribir la hipótesis}
+\[
+H_0\colon \beta_j = 0 \quad\text{(la variable no afecta la probabilidad de mora)} \qquad H_1\colon \beta_j \neq 0
+\]
+
+\paso{Paso 2 · Escribir la fórmula del estadístico}
+\[
+z = \frac{\hat\beta_j}{\operatorname{ee}(\hat\beta_j)} \;\sim\; N(0,1)
+\]
+Es $z$ (normal) y no $t$, porque el logit se estima por máxima verosimilitud y la distribución es asintótica.
+
+\paso{Paso 3 · Escribir la regla de decisión}
+Al 5\,\%, dos colas: se rechaza $H_0$ si $|z| > 1{,}96$.
+
+\paso{Paso 4 · Calcular}
+\begin{center}
+\begin{tabular}{lcccc}\toprule
+Variable & $\hat\beta / \operatorname{ee}$ & $z$ & $|z|$ vs 1,96 & Decisión\\\midrule
+INGRESO & $-0{,}30 / 0{,}10$ & $-3{,}0$ & $3{,}0 > 1{,}96$ & Se rechaza $H_0$\\
+CARGA & $\phantom{-}0{,}05 / 0{,}02$ & $\phantom{-}2{,}5$ & $2{,}5 > 1{,}96$ & Se rechaza $H_0$\\
+MUJER & $-0{,}24 / 0{,}20$ & $-1{,}2$ & $1{,}2 < 1{,}96$ & No se rechaza $H_0$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\paso{Paso 5 · Concluir con palabras (aquí está el puntaje)}
+Cada decisión se traduce a lo que significa para la mora, con \emph{ceteris paribus}.
+\trampa{decir «se acepta $H_0$» o «MUJER no afecta la mora». Lo correcto es «no hay evidencia suficiente» de que afecte: no rechazar no es lo mismo que aceptar.}
+\trampa{olvidar el valor absoluto: $-3{,}0$ es significativo aunque sea negativo.}
+
+\begin{prueba}
+$H_0\colon \beta_j = 0$ vs $H_1\colon \beta_j \neq 0$; \quad $z = \hat\beta_j / \operatorname{ee}(\hat\beta_j)$; se rechaza al 5\,\% si $|z| > 1{,}96$.\\[3pt]
+\textbf{INGRESO:} $z = -0{,}30/0{,}10 = -3{,}0$; como $|{-3{,}0}| > 1{,}96$, \textbf{se rechaza $H_0$}. El ingreso es estadísticamente significativo: un mayor ingreso reduce la probabilidad de mora, \emph{ceteris paribus}.\\[3pt]
+\textbf{CARGA:} $z = 0{,}05/0{,}02 = 2{,}5$; como $2{,}5 > 1{,}96$, \textbf{se rechaza $H_0$}. La carga financiera es significativa: una mayor carga aumenta la probabilidad de mora, \emph{ceteris paribus}.\\[3pt]
+\textbf{MUJER:} $z = -0{,}24/0{,}20 = -1{,}2$; como $|{-1{,}2}| < 1{,}96$, \textbf{no se rechaza $H_0$}. No hay evidencia suficiente de que ser mujer cambie la probabilidad de mora, \emph{ceteris paribus}.
+\end{prueba}
+{\small\textbf{Puntaje:} 1,5 por la $H_0$ con la fórmula y la regla, y 1,5 por cada variable (cálculo, decisión e interpretación).}
+\end{res}
+
+%% ===================================================================
+\begin{res}{c) Pseudo $R^2$ de McFadden}{5 pts}
+\paso{Paso 1 · Entender qué mide}
+Compara qué tan bien explica los datos \textbf{tu modelo} frente a un modelo \textbf{con solo la constante}, que no usa ninguna variable. Lo compara con el $\ln L$, no con la varianza.
+
+\paso{Paso 2 · Escribir la fórmula}
+\[
+R^2_{McF} = 1 - \frac{\ln L_{nr}}{\ln L_0}
+\]
+$\ln L_{nr}$ es el log de la verosimilitud de tu modelo (el completo) y $\ln L_0$ el del modelo con solo constante.
+
+\paso{Paso 3 · Identificar los datos}
+$\ln L_{nr} = -240$ (completo) \qquad $\ln L_0 = -300$ (solo constante).
+
+\paso{Paso 4 · Calcular}
+\[
+\frac{-240}{-300} = 0{,}80 \quad\text{(los signos negativos se cancelan)} \qquad\Rightarrow\qquad R^2_{McF} = 1 - 0{,}80 = \mathbf{0{,}20}
+\]
+\textbf{Control rápido:} el resultado siempre está entre 0 y 1, porque $\ln L_0 \le \ln L_{nr} < 0$. Si te da negativo o mayor que 1, invertiste algo.
+
+\paso{Paso 5 · Interpretar y juzgar el ajuste (aquí está el puntaje)}
+El modelo mejora en un 20\,\% el log de la verosimilitud frente al modelo con solo constante. Para McFadden, \textbf{un valor entre 0,2 y 0,4 ya es un ajuste muy bueno}. En modelos binarios con datos de corte transversal es normal que sea bajo.
+\trampa{decir «el modelo explica el 20\,\% de la varianza de la mora». No se lee como el $R^2$ de MCO.}
+\trampa{decir «0,20 es bajo, así que el modelo es malo». En McFadden, 0,20 ya es buen ajuste.}
+\trampa{usar $\ln L$ del restringido ($-242$) en vez del completo: la pregunta pide el modelo completo.}
+
+\begin{prueba}
+$R^2_{McF} = 1 - \dfrac{\ln L_{nr}}{\ln L_0} = 1 - \dfrac{-240}{-300} = 1 - 0{,}80 = \mathbf{0{,}20}$.\\[4pt]
+El modelo completo mejora en un 20\,\% el log de la verosimilitud respecto del modelo con solo constante. Es un \textbf{buen ajuste}: en McFadden, valores entre 0,2 y 0,4 ya se consideran muy buenos, y no se interpreta como el $R^2$ de MCO (no es el porcentaje de varianza explicada).
+\end{prueba}
+{\small\textbf{Puntaje:} 1 por la fórmula, 2 por el cálculo y 2 por la interpretación con el juicio del ajuste.}
+\end{res}
+
+\end{document}

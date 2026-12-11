@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{booktabs,array,enumitem,amsmath,amssymb,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Econometría II · PEP 1 · Ejercicio de máxima verosimilitud y ajuste}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtcolorbox{preg}[2]{breakable,colback=blue!3,colframe=blue!45!black,title={\bfseries #1\hfill #2},fonttitle=\small,boxrule=0.6pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\pts}[1]{\hfill\textbf{\small(#1)}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Econometría II · PEP 1}\\[4pt]
+{\large Ejercicio 2 · Máxima verosimilitud y ajuste}\\[4pt]
+Prof. Brian Pfeng · \textbf{20 minutos · 30 puntos} · Con calculadora
+\end{center}
+
+\begin{tcolorbox}[colback=gray!5,colframe=gray!60,boxrule=0.5pt,left=5pt,right=5pt,top=2pt,bottom=2pt]
+\small
+\textbf{Instrucciones.} \textbf{Escriba cada fórmula antes de reemplazar}: sin planteamiento no hay puntaje completo. \textbf{Interprete cada número que calcule} (unidad, sentido económico y \emph{ceteris paribus}). Escriba siempre la $H_0$ de cada test. Si se bloquea en un cálculo, siga con el inciso siguiente. Los datos son ilustrativos.
+\end{tcolorbox}
+
+\begin{center}\small
+\textbf{Valores críticos al 5\,\%}\\[2pt]
+\begin{tabular}{lc|lcccc}\toprule
+Normal (2 colas) & $|z|$ & $\chi^2_q$ & $q=1$ & $q=2$ & $q=3$ & $q=4$\\
+crítico & 1,96 & crítico & 3,84 & 5,99 & 7,81 & 9,49\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{preg}{Mora en créditos de consumo}{30 pts · 20 min}
+Un banco quiere predecir qué clientes caen en \textbf{mora}. Con datos de $n = 500$ clientes estima un logit donde:
+\begin{itemize}[nosep,leftmargin=1.2em]
+  \item \textbf{MORA} $=1$ si el cliente no paga su crédito a tiempo y $0$ si paga.
+  \item \textbf{INGRESO}: ingreso mensual, en cientos de miles de pesos.
+  \item \textbf{CARGA}: carga financiera (cuota / ingreso), en puntos porcentuales.
+  \item \textbf{MUJER} $=1$ si es mujer.
+  \item \textbf{EDAD}: en años.
+\end{itemize}
+
+\medskip
+\texttt{glm(mora \textasciitilde{} ingreso + carga + mujer + edad, family = binomial(link = "logit"))}
+
+\begin{center}
+\begin{tabular}{lcc}\toprule
+ & Estimate & Std.\ Error\\\midrule
+(Intercept) & $-1{,}20$ & $0{,}40$\\
+INGRESO & $-0{,}30$ & $0{,}10$\\
+CARGA & $\phantom{-}0{,}05$ & $0{,}02$\\
+MUJER & $-0{,}24$ & $0{,}20$\\
+EDAD & $\phantom{-}0{,}01$ & $0{,}02$\\\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{lc}\toprule
+Modelo & $\ln L$\\\midrule
+Solo constante ($\ln L_0$) & $-300$\\
+Completo (4 variables) & $-240$\\
+Restringido (sin MUJER ni EDAD) & $-242$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}[label=\textbf{\alph*)},leftmargin=1.6em,itemsep=4pt]
+  \item ¿Qué signo espera para \textbf{INGRESO} y para \textbf{CARGA}, y por qué? ¿Coinciden con la estimación? \pts{4 pts}
+  \item Calcule el estadístico $z$ de \textbf{INGRESO}, \textbf{CARGA} y \textbf{MUJER}, y concluya al 5\,\%. Escriba la $H_0$. \pts{6 pts}
+  \item Calcule el \textbf{pseudo $R^2$ de McFadden} del modelo completo. Interprételo: ¿es un buen ajuste? \pts{5 pts}
+  \item Realice el \textbf{test de razón de verosimilitud global}: $H_0$, estadístico RV, grados de libertad y conclusión. \pts{5 pts}
+  \item Realice el \textbf{test RV conjunto} para MUJER y EDAD: $H_0$, estadístico RV, grados de libertad y conclusión. ¿Con qué modelo se queda? \pts{6 pts}
+  \item \textbf{Comente:} «El modelo completo tiene un McFadden más alto que el restringido, así que es mejor y hay que preferirlo». \pts{4 pts}
+\end{enumerate}
+\end{preg}
+
+\vfill
+\begin{center}\small\itshape
+Al terminar: póngase puntaje usted primero y recién después abra la pauta.
+\end{center}
+
+\end{document}

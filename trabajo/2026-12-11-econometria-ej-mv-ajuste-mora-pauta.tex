@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{booktabs,array,enumitem,amsmath,amssymb,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{lmodern,icomma,fancyhdr,xspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Econometría II · PEP 1 · Ejercicio de MV y ajuste · \textbf{PAUTA}}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtcolorbox{res}[2]{breakable,colback=orange!4,colframe=orange!60!black,title={\bfseries #1\hfill #2},fonttitle=\small,boxrule=0.6pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\trampa}[1]{\par\textcolor{red!70!black}{\small\textbf{Trampa:} #1}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Pauta · Ejercicio 2 · MV y ajuste}\\[4pt]
+Mora en créditos de consumo · 30 puntos
+\end{center}
+
+\begin{res}{a) Signos esperados}{4 pts}
+\textbf{INGRESO: negativo.} Con más ingreso hay más capacidad de pago, así que baja la probabilidad de mora. \textbf{CARGA: positivo.} Si la cuota se come una parte mayor del ingreso, queda menos holgura ante un imprevisto y sube la probabilidad de mora. \textbf{Coinciden}: $-0{,}30$ y $+0{,}05$. \hfill(2 + 2)
+\trampa{en un logit, del $\beta$ solo se lee el \emph{signo} directo; su magnitud está en log-odds, no en probabilidad.}
+\end{res}
+
+\begin{res}{b) Significancia individual}{6 pts}
+$H_0\colon \beta_j = 0$ \;vs\; $H_1\colon \beta_j \neq 0$; \quad $z = \hat\beta_j / \operatorname{ee}(\hat\beta_j)$; se rechaza si $|z| > 1{,}96$. \hfill(1,5)
+\begin{itemize}[nosep,leftmargin=1.2em]
+  \item INGRESO: $z = -0{,}30/0{,}10 = -3{,}0$, y $|{-3{,}0}| > 1{,}96$, así que \textbf{se rechaza} $H_0$: el ingreso es significativo y reduce la probabilidad de mora, \emph{ceteris paribus}. \hfill(1,5)
+  \item CARGA: $z = 0{,}05/0{,}02 = 2{,}5 > 1{,}96$, así que \textbf{se rechaza} $H_0$: la carga es significativa y aumenta la probabilidad de mora. \hfill(1,5)
+  \item MUJER: $z = -0{,}24/0{,}20 = -1{,}2$, y $|{-1{,}2}| < 1{,}96$, así que \textbf{no se rechaza} $H_0$: no hay evidencia de que ser mujer cambie la probabilidad de mora. \hfill(1,5)
+\end{itemize}
+\end{res}
+
+\begin{res}{c) Pseudo $R^2$ de McFadden}{5 pts}
+\[
+R^2_{McF} = 1 - \frac{\ln L_{nr}}{\ln L_0} = 1 - \frac{-240}{-300} = 1 - 0{,}80 = \mathbf{0{,}20}
+\]
+\hfill(1 fórmula + 2 cálculo)\\
+El modelo mejora en un 20\,\% el log de la verosimilitud frente al modelo con solo constante. En McFadden, un valor entre 0,2 y 0,4 ya es un \textbf{buen ajuste}, y en corte transversal es normal que sea bajo. \hfill(2)
+\trampa{decir «explica el 20\,\% de la varianza». No se lee como el $R^2$ de MCO.}
+\end{res}
+
+\begin{res}{d) Test RV global}{5 pts}
+$H_0\colon \beta_{ING} = \beta_{CARGA} = \beta_{MUJER} = \beta_{EDAD} = 0$ (el modelo no es mejor que la constante sola). \hfill(1)
+\[
+RV = 2\,(\ln L_{nr} - \ln L_0) = 2\,(-240 - (-300)) = 2 \cdot 60 = \mathbf{120} \sim \chi^2_4
+\]
+\hfill(2)\\
+Como $120 > \chi^2_{4;\,0,05} = 9{,}49$, \textbf{se rechaza} $H_0$: las variables son \textbf{conjuntamente significativas} y el modelo explica la mora mejor que la constante sola. \hfill(2)
+\end{res}
+
+\begin{res}{e) Test RV conjunto de MUJER y EDAD}{6 pts}
+$H_0\colon \beta_{MUJER} = \beta_{EDAD} = 0$ (las dos variables no aportan). \hfill(1)
+\[
+RV = 2\,(\ln L_{nr} - \ln L_r) = 2\,(-240 - (-242)) = 2 \cdot 2 = \mathbf{4} \sim \chi^2_2
+\]
+\hfill(2)\\
+$q = 2$ restricciones. Como $4 < \chi^2_{2;\,0,05} = 5{,}99$, \textbf{no se rechaza} $H_0$: MUJER y EDAD \textbf{no son conjuntamente significativas}. \hfill(2)\\
+Me quedo con el \textbf{modelo restringido} (solo INGRESO y CARGA): explica lo mismo con menos variables, es más parsimonioso. \hfill(1)
+\trampa{el 2 es fijo, no es $q$; $q$ son los grados de libertad. Invertir el orden da $-4$: el no restringido va primero.}
+\end{res}
+
+\begin{res}{f) Comente}{4 pts}
+\textbf{Falso (o incierto).} El McFadden del restringido es $1 - (-242)/(-300) = 1 - 0{,}8067 = 0{,}193$, menor que $0{,}20$. \hfill(1)\\
+Pero el McFadden \textbf{nunca baja al agregar variables} (agregar regresores no puede bajar $\ln L$), igual que el $R^2$ de MCO, así que compararlo siempre favorece al modelo más grande. \hfill(2)\\
+Para comparar modelos anidados se usa el \textbf{test RV}: en e) se vio que la mejora de 0,193 a 0,20 no es estadísticamente significativa, así que se prefiere el restringido. \hfill(1)
+\end{res}
+
+\medskip
+{\small\textbf{Para recordar en la sala:} $RV = \mathbf{2}(\ln L_{nr} - \ln L_r) \sim \chi^2_q$ · $R^2_{McF} = 1 - \ln L_{nr}/\ln L_0$ · $z = \hat\beta/\operatorname{ee}$ · cada test con su $H_0$ escrita.}
+
+\end{document}

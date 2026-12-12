@@ -1,0 +1,25 @@
+import numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+a,s,d,n=1/3,.25,.06,.02
+K=lambda g:(s/(n+g+d))**(1/(1-a)); k0,k1=K(.02),K(.03)
+plt.rcParams.update({"font.size":12,"axes.spines.top":False,"axes.spines.right":False})
+G,R,B="#666666","#c0392b","#1f5fa8"
+f,(p,q)=plt.subplots(1,2,figsize=(13,5.6))
+x=np.linspace(2.4,5.2,200); p.plot(x,s*x**(a-1),color=B,lw=2.5)
+p.axhline(.10,color=G,lw=2); p.axhline(.11,color=R,lw=2)
+for k,h,c in((k0,.10,G),(k1,.11,R)): p.plot([k,k],[.08,h],":",color=c); p.plot(k,h,"o",color=c,ms=8)
+p.annotate("",(3.1,.11),(3.1,.10),arrowprops=dict(arrowstyle="->",color=R,lw=2))
+p.annotate("",(k1+.04,.083),(k0-.04,.083),arrowprops=dict(arrowstyle="->",color=R,lw=2))
+p.text(5.2,.1106,"n+δ+g nuevo = 0,11",color=R,ha="right"); p.text(5.2,.0972,"n+δ+g viejo = 0,10",color=G,ha="right")
+p.text(2.62,.134,r"$s\,\tilde y/\tilde k$",color=B,fontsize=15)
+p.set_xticks([k1,k0]); p.set_xticklabels(["3,43\n(nuevo)","3,95\n(viejo)"]); p.set_yticks([.10,.11]); p.set_yticklabels(["0,10","0,11"])
+p.set_ylim(.08,.145); p.set_xlim(2.4,5.25); p.set_xlabel(r"$\tilde k=K/(AL)$"); p.set_ylabel("tasas")
+p.set_title("1. Sube g: $\\tilde k^*$ cae (una sola vez)",loc="left",fontweight="bold")
+t=np.linspace(0,20,2001); kt=k0; L=[]
+for i in t: L.append(.03*i+a*np.log(kt)); kt+=.01*(s*kt**a-.11*kt)
+q.plot(t,.02*t+a*np.log(k0),color=G,lw=2.5); q.plot(t,.03*t+a*np.log(k1),"--",color=R,lw=2); q.plot(t,L,color=B,lw=3)
+q.text(20.2,.02*20+a*np.log(k0),"sendero viejo\npendiente 0,02",color=G,va="center")
+q.text(20.2,.03*20+a*np.log(k1)-.03,"sendero nuevo\npendiente 0,03",color=R,va="center"); q.text(13,.955,"trayectoria real",color=B,ha="right")
+c=np.log(k0**a/k1**a)/.01; q.plot(c,.02*c+a*np.log(k0),"o",color="black"); q.annotate("los senderos se cruzan\nen t ≈ 4,8",(c,.02*c+a*np.log(k0)),(6.5,.46),arrowprops=dict(arrowstyle="->"))
+q.set_yticks([a*np.log(k1),a*np.log(k0)]); q.set_yticklabels(["ln 1,51","ln 1,58"]); q.set_xlim(0,20); q.set_ylim(.38,1.06); q.set_xlabel("años desde que sube g, con A(0) = 1"); q.set_ylabel("ln y(t)")
+q.set_title("2. Pero y = A·ỹ termina más arriba",loc="left",fontweight="bold")
+f.tight_layout(); f.savefig("grafico-p2-sube-g.png",dpi=130,bbox_inches="tight")

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 07:31. 635 archivos, ~132813.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 08:04. 636 archivos, ~132813.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -456,6 +456,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 07:31. 635 archivos, ~132
 | 645 | 68 | `trabajo/p3a-woe-practica/3B-scorecard.tex` |  |
 | 641 | 18 | `trabajo/macro/errores-pep1.md` | Lista de errores · PEP 1 Macro II L1 |
 | 641 | 22 | `trabajo/motor-fichas/p09.txt` | frente L3; reverso L15 |
+| 639 | 25 | `trabajo/macro/grafico-p2-sube-g.py` |  |
 | 638 | 1 | `trabajo/espaciado/joint2_res.json` |  |
 | 633 | 31 | `trabajo/opt_reservas.py` | Brechas NO cubiertas por la versión fina L2; Óptimo: mínimo n con todas las obligator L27 |
 | 627 | 27 | `trabajo/revR/runner2.R` |  |

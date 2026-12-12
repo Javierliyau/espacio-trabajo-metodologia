@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133042.2k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 19:04. 697 archivos, ~133052.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -128,6 +128,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
 | ⚠ 7.5k | 161 | `research_notes/Tiempo máximo de estudio diario/metodologia_propia.md` | Lo que ya dice la metodología propia del L1; 1. ¿Qué techo diario y qué reglas usa ya L5; 2. ¿Qué dice el perfil del estudiante (e L55; 3. ¿Cuántas horas hace realmente el estu L98; 4. ¿Qué fuentes (papers/libros) ya cita  L128 |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_tal_cual.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
+| ⚠ 7.3k | 397 | `trabajo/mr-salas/24-fuente.md` | El método de Mr. Salas para aprender idi L1; 1. El método en una página L15; 2. Quién es y qué tanto creerle L35; 3. La idea de fondo y lo que necesitas L54; 4. Los tres pasos diarios, uno por uno L86; 5. Cuánto tiempo: calendario y rutinas L163; 6. Lo que viene después de la base L200; 7. Qué hacer según tu nivel L255; +6 |
 | ⚠ 7.3k | 472 | `trabajo/micro/2026-11-01-parche-motor.py` | ---- parciales L13; ---- resoluciones con correcciones super L86; ---- dominio L104; ---- evaluar: separar el calculo de la e L141; ---- postmortem L264; ---- hash_global L274; ---- tablero L280; ---- predicciones manuales L298; +4 |
 | ⚠ 7.2k | 566 | `trabajo/etapa2-final/informe-etapa-2-con-mineduc.tex` |  |
 | ⚠ 7.1k | 559 | `trabajo/informe-etapa-2.antes-benja.tex` |  |
@@ -351,6 +352,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133
 | 1.2k | 87 | `trabajo/macro-control2-prob-mate.py` | id, lineas, ec/fig, laminas, clase, ayud L11; numero de ejercicios matematicos: 1 larg L40 |
 | 1.2k | 47 | `trabajo/solow_svg.py` |  |
 | 1.2k | 105 | `trabajo/macro/ficha-control-2-gemini-original.json` |  |
+| 1.2k | 29 | `trabajo/mr-salas/parte-a-informe-videos.md` | Identidad L3; Pasos L7; Recursos extra L20; Cambios L23; Fuentes (ID) L26 |
 | 1.2k | 279 | `trabajo/motor-fichas/bandas/meta.json` |  |
 | 1.2k | 61 | `trabajo/2026-11-18-sesion-base-1000.tex` |  |
 | 1.2k | 105 | `trabajo/econometria-ii-demre/scripts/09-corregido-local.R` | El 99 es "prefiero no responder": se pas L10; antes de cualquier group_by(RBD) L11; Se sacan los alumnos sin RBD para que no L19; al pegar las variables quedan con NA. L20; Mediana y no promedio: los tramos de ing L21; Y (segun el profesor): 1 si se matriculo L79; 0 si quedo en la 4a o mas abajo L80; Sin RBD no se conoce la rama: queda NA y L84; +1 |
@@ -448,6 +450,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133
 | 779 | 34 | `trabajo/macro/2026-11-09-seleccion-final-matematicos-pep1.md` | Selección final de matemáticos · PEP 1 M L1; Cómo elige Droller (evidencia) L6; Selección L13; Cuántos salen tal cual (Monte Carlo con  L25; Contraste después de la PEP L33 |
 | 770 | 30 | `trabajo/2026-10-25-simulacro-macro-control-1.md` | Simulacro · Control 1 · Macroeconomía II L1; Pregunta 1 (30 puntos) L8; Pregunta 2 (10 puntos) · Gráficos L19; Pregunta 3 (10 puntos) · Verdadero, fals L24; Pregunta 4 (10 puntos) · Verdadero, fals L28 |
 | 761 | 111 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-pep-1-cimientos.json` |  |
+| 759 | 51 | `trabajo/mr-salas/armar.py` |  |
 | 758 | 12 | `trabajo/dom6-nuevo.md` |  |
 | 758 | 40 | `trabajo/motor-fichas/p11.txt` | frente L2; reverso L23 |
 | 753 | 84 | `trabajo/revision-05/06-base-david-corregido.R` |  |
@@ -519,6 +522,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133
 | 518 | 26 | `trabajo/macro/pb/prio.py` | macros L4; matemáticos L6; definiciones L17 |
 | 516 | 81 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-control-2.json` |  |
 | 516 | 93 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Resueltas/20261007-123249-control-1.json` |  |
+| 508 | 18 | `trabajo/mr-salas/fix.py` |  |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
 | 494 | 20 | `trabajo/pep1-micro/arreglos.py` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |

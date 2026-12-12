@@ -1,0 +1,420 @@
+ 
+ The effect of input modality on incidental vocabulary learning through pop songs
+ Download PDF 
+ Download PDF 
+ Article
+ Open access 
+ Published: 01 July 2026 
+ The effect of input modality on incidental vocabulary learning through pop songs
+ Shangwen Chen 1 , 
+ Fanrong Weng 2 , 
+ Lina Wang 3 , 4 & 
+ …
+ Shelly Xueting Ye 5 
+ Show authors 
+ Humanities and Social Sciences Communications 
+ volume 13 , Article number: 1868 ( 2026 ) Cite this article 
+ Save article 
+ View saved research 
+ 1441 Accesses 
+ 1 Citations 
+ Metrics details 
+ Abstract
+ Incidental vocabulary acquisition can occur through various input materials, including audio, text, video, and text plus audio. Dual modality refers to the simultaneous presentation of information via two modes, typically spoken and written. Although dual modality input is posited to enhance incidental vocabulary learning, research comparing its effects with those of single modality input has yielded inconsistent findings. Moreover, few studies have investigated the effectiveness of pop songs under a dual modality condition (audio combined with lyrics) for facilitating incidental vocabulary learning, and even fewer have compared this with single modality (audio-only) input. The current study addresses these gaps by comparing the impact of listening to a pop song with lyrics versus listening without lyrics on incidental vocabulary acquisition. To achieve this, 114 participants were divided into three groups: no intervention, listening with lyrics, and listening without lyrics. Learning gains were measured through spoken form recognition, meaning recognition, and meaning recall. Results indicated that participants in both the dual modality and single modality groups showed improved learning outcomes compared to the control group, highlighting the efficacy of pop songs in enhancing incidental vocabulary learning. However, dual modality input did not lead to significantly greater learning gains in any of the three dimensions of vocabulary knowledge compared to the single modality condition. These findings provide further insight into the impact of input modality on incidental vocabulary acquisition and offer pedagogical implications for optimizing incidental vocabulary learning outcomes using real-world resources.
+ Similar content being viewed by others
+ MoE-based multimodal alignment for vocal metaverse classrooms
+ Article 
+ Open access 
+ 17 April 2026 
+ Modality, presentation, domain and training effects in statistical learning
+ Article 
+ Open access 
+ 03 December 2022 
+ Directed attention influences optimality of top-down and bottom-up multi-modal perceptual integration
+ Article 
+ Open access 
+ 16 July 2025 
+ Explore related subjects
+ Discover the latest articles and news in related subjects. 
+ Language and linguistics 
+ Introduction
+ Vocabulary knowledge is crucial for developing second language (L2) learners’ overall language proficiency (Laufer, 1992 ; Nation, 2022 ). They need to know a large number of words in order to be proficient language users (Read, 2012 ) and to effectively complete a variety of tasks in English (Webb and Nation, 2017 ). However, due to the constraints of limited class time, explicit instruction alone proves insufficient for learners to acquire the requisite vocabulary (Hulstijn, 2013 ; Webb and Nation, 2017 ). Researchers thus recommend incidental vocabulary learning (IVL) as a complementary approach to deliberate learning (Dang and Long, 2023 ; Teng, 2025a ), where learners gain vocabulary knowledge through meaning-focused activities rather than intentional study. This approach allows learners to encounter words repeatedly in meaningful contexts, which helps them expand and consolidate vocabulary knowledge both in terms of breadth and depth (Dang et al., 2023 ).
+ Given the critical role of comprehensible contexts in facilitating IVL, input materials and their modalities become key considerations. Earlier studies have investigated incidental learning from different materials, such as audiobooks (e.g., Brown et al., 2008 ; Chang and Ma, 2018 ), academic lectures (e.g., Dang et al., 2023 ; Vidal, 2011 ), TV programs (e.g., Perez, 2020 ; Teng, 2023a ), and cartoon series (e.g., Arifani, 2020 ; Chen et al., 2018 ). These studies have found such materials effective in promoting learners’ IVL. However, compared to these sources, research on the contribution of pop songs remains scarce, thus warranting further investigation. This gap is notable given the advantages pop songs possess for language learning. They offer a vast source of language input (Mannarelli and Serrano, 2024 ; Schwarz, 2013 ; Werner, 2022 ), act as effective tools for long-term retention (Coats, 2016 ), and have been shown to mitigate foreign language classroom anxiety (Dolean, 2016 ; Elkhafaifi, 2005 ; Pavia et al., 2019 ). Additionally, the linguistic simplicity and textual repetition often found in songs allow for word recycling and consolidation (Murphey, 1990 ). A further gap in song-based vocabulary learning is that existing studies have been predominantly limited to younger populations (children or adolescents), so the potential benefits for adult tertiary learners remain underexplored (De Wilde et al., 2020 ).
+ IVL outcomes are also influenced by input modalities. Researchers have examined which input modes, i.e., single, dual, and multimodal, are more effective for learning vocabulary incidentally. For example, it is often believed that learning can improve when content is delivered through two modalities simultaneously (Wagner and Toth, 2014 ). However, whether dual modality input offers a significant advantage over single modality for IVL remains unclear, as existing studies have produced inconsistent findings (e.g., Chen, 2021 ; Vu and Peters, 2022 ; Webb and Chang, 2020 ).
+ Thus, the current study aims to address these gaps by exploring how pop songs contribute to IVL among university students, and by comparing learning outcomes in two input modes, namely, the dual modality condition, where learners listen to songs with lyrics, and the single modality condition, where learners engage with songs through audio-only listening. Furthermore, the study measures both receptive and productive dimensions of vocabulary knowledge (spoken form recognition, meaning recall, and meaning recognition) to examine the effects of listening to songs with and without lyrics on IVL.
+ Literature review
+ Defining incidental vocabulary learning
+ The incidental learning approach is becoming increasingly important for vocabulary instruction (Teng, 2023a ). Researchers have defined incidental learning in various ways, but two definitions are particularly prevalent. The first defines IVL as the acquisition of words when learners are involved in meaning-focused activities (e.g., listening to songs, reading novels, or watching TV programs; see Ellis, 1999 ; Webb, 2019 ). It is considered a by-product of the learners’ engagement in meaning-focused tasks rather than a product of deliberate focus on lexical items. The second definition describes incidental learning as a process in which learners are provided with stimulus materials for comprehension without explicit instructions to learn particular lexical items. Subsequently, without prior warning, they are tested on their acquisition of new words (Pellicer-Sánchez and Schmitt, 2010 ). This study adopts the latter definition because it provides a conceptual and operational framework in which learning gains are measured through unannounced testing without prior instruction. This directly informs the methodological design employed herein.
+ Measuring incidental vocabulary learning gains
+ Many studies have demonstrated considerable variation in the size of IVL gains (Webb et al., 2023 ). One factor contributing to differences in learning outcomes is the dimension of vocabulary knowledge being measured. Vocabulary knowledge is a multi-faceted construct, classified into distinct dimensions (Han and Qian, 2024 ). Nation’s ( 2022 ) framework, widely regarded as comprehensive (Schmitt, 2014 ) and commonly cited by most current vocabulary scholars (González-Fernández and Schmitt, 2020 ), delineates three aspects: form, meaning, and use. The first category is “form”, which includes understanding the spoken and written forms of words, as well as knowledge of different word components. Following this, the second dimension is “meaning.” This category involves knowing how to connect a word’s form with its meaning, understanding the relationship between a concept and its representation, and recognizing word associations. The third aspect is “use,” which includes understanding the proper use of a word’s grammatical functions, such as its part of speech (e.g., noun, verb, adjective, and adverb), as well as awareness of word collocations and constraints on its usage.
+ Notably, in the context of IVL, researchers have paid great attention to form and meaning (Uchihara and Clenton, 2023 ). Tests focus on these two dimensions because they lay the foundation for acquiring other aspects of vocabulary knowledge (Pellicer-Sánchez and Schmitt, 2010 ; Webb and Nation, 2017 ). However, learning is not a uniform process. A learner might grasp one aspect of knowledge (e.g., recognizing a word’s form) without mastering another (e.g., recalling its meaning). This distinction necessitates a multi-dimensional measurement approach to provide a more nuanced and accurate picture of IVL gains. A majority of existing studies have measured the participants’ gains in knowledge of form and meaning in both receptive and productive aspects. Receptive knowledge indicates the ability to understand a lexical item well enough to derive meaning from spoken or written language, while productive knowledge refers to the ability to effectively generate language for communication in speech or writing (Schmitt, 2010 ).
+ Operationalizing these distinct dimensions of knowledge requires a variety of test formats. Webb et al. ( 2023 ) found six prevalent approaches, including form recognition (e.g., multiple choice task), meaning recognition (e.g., word matching task), form recall (e.g., L1 to L2 translation), meaning recall (e.g., L2 to L1 translation task), developmental scale (i.e., a vocabulary knowledge scale), and productive knowledge of spelling (i.e., dictation task). Additionally, grammar identification tasks have been used to measure knowledge of word classes (Nie et al., 2022 ; Teng, 2018 ; Webb, 2007 ). In line with these established methodological practices, the present study employed a multiple-choice format to measure receptive knowledge (spoken form and meaning recognition), and a translation task to assess productive knowledge (meaning recall).
+ IVL through listening to songs
+ The contribution of English songs to vocabulary learning gains remains insufficiently examined (Mannarelli and Serrano, 2024 ; Pavia et al., 2019 ) as much of the early research relied on participants’ self-reports rather than on empirically verified outcomes. Medina ( 1993 ) conducted a pioneering empirical study examining the impact of songs on children’s vocabulary development and suggested that exposure to songs can contribute to vocabulary acquisition. However, the study did not quantify the extent of learning gains, nor did it specify which dimensions of vocabulary knowledge were assessed, which highlights the need for more methodologically rigorous investigation.
+ More recent empirical studies have begun to address this gap, yet they have yielded inconsistent results on the effectiveness of songs for vocabulary acquisition. On the one hand, some studies have found significant incidental vocabulary growth resulting from listening to songs. For instance, Nie et al. ( 2022 ) found that university students achieved significant gains in word recognition, meaning association, and grammar identification after listening to two songs. Similarly, research (e.g., De Wilde et al., 2020 ; Mannarelli and Serrano, 2024 ) focusing on adolescent learners has reported statistically significant growth in key dimensions such as meaning recognition and form recall. Other studies have found more modest but still positive gains. Pavia et al. ( 2019 ) explored learning gains in three aspects of target vocabulary items, spoken form recognition, form-meaning connection, and collocation recognition, through exposure to two songs. In their study, 300 fifth- and sixth-grade students demonstrated modest vocabulary gains in both immediate and delayed posttests (ranging from 3.29 to 8.47%). Taken together, these studies suggest that songs can serve as a valuable tool for facilitating IVL.
+ In contrast, other studies (e.g., González-Fernández and Schmitt, 2015 ; Peters, 2018 ) have failed to establish a significant relationship between listening to songs and participants’ vocabulary knowledge gains. This discrepancy could be attributed to the learning context, as these latter studies were often conducted in non-classroom settings where learners may lack the cognitive engagement necessary for effective learning (Milton, 2008 ).
+ This review of the literature reveals a field with inconsistent outcomes and, consequently, several critical, unaddressed gaps. First, prior studies have primarily emphasized receptive vocabulary knowledge, such as recognition of word forms and meanings, while overlooking productive aspects, such as meaning recall, which Nation ( 2020 ) deems essential for holistic vocabulary knowledge. Second, existing research has predominantly targeted younger learners, leaving the potential benefits for university-level adult learners insufficiently explored. Accordingly, future studies should integrate assessments of productive vocabulary knowledge and extend their scope to tertiary education contexts.
+ Beyond these gaps, a methodological question arises concerning the delivery of the lyrical input itself. Learners often struggle to identify word boundaries in song lyrics (Field, 2008 ), and limited awareness of English phonological characteristics can lead to misinterpretations of the aural input (Smith, 2003 ). Consequently, EFL learners may find it difficult to acquire new vocabulary through listening to English songs, particularly when misunderstandings arise from song lyrics. It has been suggested that providing learners with song lyrics could help them leverage partial knowledge and develop decoding skills (Kothari and Bandyopadhyay, 2014 ). Despite this, limited attention has been paid to the differences in vocabulary learning gains between listening to songs with lyrics and audio-only listening. Therefore, it is essential to investigate these differences. The following section then reviews the literature on comparing the effects of single and dual modalities on IVL.
+ Comparing single and dual modalities in incidental vocabulary acquisition
+ The debate over the relative effectiveness of single and dual modality for IVL is rooted in competing theories. Dual modality is defined here as the simultaneous presentation of text and audio. According to dual modality theories, this input mode creates more robust memory traces that facilitate retrieval, leading to better learning outcomes than a single modality alone (Liu and Todd, 2014 ; Low and Sweller, 2005 ). Conversely, cognitive load theory provides a counterargument that supports single modality presentations. The key mechanism is the redundancy effect, which suggests that presenting identical information in both written and spoken forms can impose an extraneous cognitive load. By presenting information through a single channel, this redundancy is eliminated, potentially freeing up cognitive resources for deeper encoding and leading to more efficient learning (Plass et al., 2010 ).
+ This theoretical tension is echoed in the existing empirical studies, which have produced similarly conflicting results. Some studies (e.g., Chen, 2021 ; Teng, 2018 ) have supported the superiority of dual modality. For instance, Teng ( 2018 ) found that learners exposed to reading-while-listening achieved significantly greater gains in form recognition, meaning recall, grammar recognition, and collocation recognition than those in the reading-only condition. The advantages of dual modality input have also been supported by other studies (e.g., Chen, 2021 ; Malone, 2018 ). One explanation for this advantage is that L2 learners are thought to be more likely to convert printed words into corresponding phonological properties when exposed to dual modality. This not only enhances their comprehension of the input but also assists in forming the connection between the orthographical and phonological forms of vocabulary (Bird and Williams, 2002 ).
+ However, other rigorous studies have found no significant advantage for dual modality over single-modality conditions, aligning with cognitive load theory. For example, Brown et al. ( 2008 ) compared reading-while-listening and reading-only conditions and found no significant benefit for the dual modality group. This result is consistent with more recent work by Vu and Peters ( 2022 ), who also revealed that a reading-while-listening condition offered no clear benefit over a reading-only condition for recalling word forms.
+ These conflicting theoretical perspectives and empirical results underscore the need for further research to elucidate the conditions under which modality influences incidental vocabulary acquisition. Furthermore, there is currently limited research comparing vocabulary acquisition through listening with text and listening without text, particularly with pop songs as input materials. Given their increasing incorporation into English language pedagogy (Boothe and West, 2015 ), further investigations are warranted to better understand how presenting songs in different modalities contributes to language acquisition.
+ Gaps and research questions
+ Despite the growing body of research on incidental vocabulary acquisition, three significant gaps persist in the context of using pop songs and lyrics as learning input materials. Firstly, the extent to which listening to songs contributes to vocabulary learning remains uncertain, and the comparative effectiveness of single and dual modality approaches has yet to be established. Secondly, the majority of research has been conducted with children and adolescents, leaving a notable gap in investigations involving university students. Thirdly, prior studies on IVL through songs have overlooked the assessment of gains in meaning recall, thereby constraining our understanding of the acquisition of various dimensions of vocabulary knowledge.
+ To address these gaps, the following two research questions were answered in the current study:
+ 1. 
+ To what extent does incidental vocabulary learning occur through encountering single modality (audio of pop songs) and dual modality (audio plus lyrics of pop songs) input, respectively?
+ 2. 
+ How do vocabulary gains compare between the single modality (audio of pop songs) and dual modality (audio plus lyrics of pop songs) input?
+ Methodology
+ Participants
+ A total of 128 undergraduate students, aged 18–21, were recruited from a university in southern China. All participants were non-English majors with more than 10 years of English learning experience, and none had prior experience studying or living abroad. Detailed information about the study was provided to all participants, who subsequently signed an informed consent form. However, fourteen students did not complete all the tests, and their scores were consequently excluded in the data cleaning process. Therefore, the final number of participants included in the analysis was 114.
+ To ensure that the exclusion of the 14 participants did not introduce bias, a Mann–Whitney U test was performed to compare the baseline vocabulary knowledge of the 14 excluded participants ( M  = 83.93, SD = 7.75) with that of the 114 retained participants ( M  = 84.61, SD = 11.07). The analysis revealed no statistically significant difference between the two groups ( U  = 722.5, p  = 0.57). This indicates that the attrition was random and that the excluded participants had a baseline vocabulary size comparable to that of the final sample.
+ Two weeks before the intervention, participants’ aural vocabulary knowledge was assessed using a simplified Chinese version of the Listening Vocabulary Levels Test (LVLT) (McLean et al., 2015 ). The average LVLT score was 84.61 out of 120, which suggests an estimated vocabulary size of approximately 3525 words and indicates a proficiency level between the Common European Framework of Reference B1 and B2 on the language proficiency scale (Li et al., 2024 ).
+ To investigate the IVL of students through listening to songs, participants were randomly assigned to three groups: the control group (E0, n  = 33), which received no input; experimental group 1 (E1, n  = 40), in which participants listened to the song only; and experimental group 2 (E2, n  = 41), in which participants listened to the song while being provided with lyrics both on-screen and in printed format.
+ Song
+ The song “Captains and Cruise Ships” by Owl City ( 2007 ) was chosen as the listening input material for the study. Given that most participants were born after 2002, their prior exposure to this song was expected to be minimal. To confirm this, a post-intervention questionnaire was administered to gather information about participants’ familiarity with the song, and those who indicated prior exposure were excluded. No participants reported having listened to the song before. This approach ensured that the learning gains observed in the study could be attributed solely to the intervention.
+ The lexical coverage of this song was measured using the online vocabulary analysis tool “VocabProfilers”. The results indicated that the most frequent 3000-word families (K1 to K3) accounted for 96.3% of the lyrics, exceeding the 95% threshold regarded as the cutoff point for comprehension and optimal learning (Nation 2007 ). Given that the participants had an average vocabulary size of 3525, this song was considered an appropriate resource for facilitating vocabulary acquisition.
+ Target words
+ Considering the frequency of encounters, which is an important factor impacting learning outcomes in IVL, six target words (see Table 1 ) that appeared only once in the song were selected. These words were tested immediately after the intervention.
+ Table 1 Target words. Full size table 
+ Listening comprehension task
+ To verify that participants were attending to the auditory input, they completed a comprehension task consisting of four True/False questions about the content of the song (see Supplementary Materials, Instrument-Appendix C ). The primary purpose of this task was not for data analysis but to ensure that participants remained focused on understanding the meaning of the lyrics. This procedure is crucial for maintaining a valid incidental learning condition, as it ensures vocabulary acquisition occurs while comprehending the stimulus materials. A sample question is provided below.
+ Vocabulary tests
+ To examine learning gains, a vocabulary test battery (see Supplementary Materials, Instrument-Appendix D ) was developed to compare participants’ performance between the pretest and the immediate posttest. The test battery included six target words with six distractors, which were selected from their reading textbook. There were two reasons for using distractors in the study. First, they helped maintain participants’ engagement by preventing the task from being overwhelmingly difficult. Second, and more importantly, they masked the exclusive focus on the target items, thereby preserving the incidental nature of the learning context.
+ Given that listening serves as the primary input mode, students in the control group and E1 lacked exposure to the written modality. Furthermore, Cheng et al. ( 2023 ) suggested that vocabulary knowledge acquired through listening is distinct from other types of vocabulary knowledge (e.g., written vocabulary). Thus, the present study focused on investigating the extent to which IVL enhanced participants’ aural vocabulary knowledge, including spoken form recognition, meaning recognition, and meaning recall.
+ To avoid any test effects across different sections, the vocabulary test sequence was as follows: the spoken form recognition test, followed by the meaning recall test, and then the meaning recognition test. The test formats of the three vocabulary aspects aligned with those employed by the majority of previous studies. Following González-Fernández and Schmitt ( 2020 ), word form recognition is constructed as a form of knowledge wherein learners can identify and select accurate word knowledge details regarding a specific item from provided options. Meaning recognition employed the format suggested by Nation and Anthony ( 2016 ), in which participants were required to choose the correct definition from multiple choices. For meaning recall, translation tasks are considered practical, as they can be efficiently implemented with large cohorts, and when assessments are conducted online, responses can be easily compiled for evaluation (Stoeckel et al., 2019 ). In the translation tasks, participants were given target items and instructed to write down the Chinese translation of them. Participants completed the entire vocabulary test online via the Changjiang RainClassroom platform. The three sections of the vocabulary test battery are described in the following sections.
+ Spoken form recognition
+ The first part of the test was spoken form recognition, in which participants listened to the pronunciation of the target words and three pseudo-words as distractors. These pseudo-words were generated using the ARC Nonword Database. To maintain consistency with the target words and minimize the chances of participants noticing differences that could lead to dismissing answers, the pseudo-words had the same number of syllables as the target words and belonged to the same grammatical category.
+ Participants were given Chinese instructions to choose one correct answer from five options, including an “I don’t know” option to reduce guessing. They could not see any words on the screen, but they listened to the spoken form of the options. Each option was presented with a 2-s time interval, while each question was accompanied by a 4-s interval, adhering to the guidelines in Van Zeeland and Schmitt’s ( 2013 ) study on IVL through listening. Each question was played only once. A sample question is provided below.
+ Meaning recall
+ The second section was the meaning recall test, in which participants listened to the target words and were required to write down their meanings. They were told that if they did not know the meaning, they could type “I don’t know” in the chat box. Participants were given 10 s for each item, with a 4-s time lag between each item.
+ Meaning recognition
+ The last part measured students’ meaning recognition knowledge. They listened to the target words once and chose the best Chinese meaning that matched the target words. They could see the Chinese translations on the screen. The time lag between each question was also 4 s. A sample question is provided below.
+ Procedure
+ The data were collected over three sessions, each lasting 40–50 min (see Fig. 1 ). During the first session, all participants completed a Language Learning Background Questionnaire (see Supplementary Materials, Instrument-Appendix A ) and the LVLT (see Supplementary Materials, Instrument-Appendix B ). Afterwards, they took the pretest in Session 2. To mitigate test effects, the intervention was scheduled to begin 1 week after the pretest. In Session 3, participants in the experimental groups were informed that they would listen to a song and answer some questions related to it subsequently. However, they were not informed about the upcoming vocabulary test. To control for potential experimental fatigue, participants listened to the song three times, which was the repetition frequency also used by Nie et al. ( 2022 ) and Pavia et al. ( 2019 ). After listening to the song, they completed the listening comprehension task on the song, took the immediate posttest, which included the six target words, and finished a survey regarding their prior familiarity with the song. The control group did not participate in the intervention session and only completed the tests.
+ Fig. 1 Full size image 
+ Overview of research procedures.
+ Scoring and data analysis
+ Responses on the spoken form recognition, meaning recall, and meaning recognition tests were scored dichotomously as either correct (1) or incorrect (0). Data were analyzed at the item level. All statistical analyses were conducted using R (version 4.5.1; R Core Team 2025 ), an open-source programming language and environment for statistical computing. To answer the research questions, generalized linear mixed-effects models (GLMM) were created using the lme4 package (Bates et al., 2015 ). Given the binary outcome and repeated measures design, a GLMM was selected as it is effective for analyzing binomial data with non-independent observations. The process of model creation, selection, and diagnostics followed the guidelines provided by Gries ( 2021 ) and Teng ( 2025b ).
+ Before generating the models, the reliability of the test battery was investigated using the Kuder-Richardson formula 20 (KR-20). These analyses were conducted using the alpha function within the psych package (Version 2.5.6; Revelle, 2024 ) in R. According to Wallen and Fraenkel ( 2013 ), a threshold of 0.70 was adopted for acceptable consistency.
+ To determine the optimal model structure, we first evaluated the random effects. The initial model structure included random slopes for time by participant. However, this resulted in a singular fit, suggesting that the model was overparameterized. Therefore, a model with random intercepts only was retained. We thus created a full GLMM, glmer(Score ~ Time × Dimension × Group + (1 | Participant) + (1 | Item), family = binomial). The results suggested that the higher-order interaction was not statistically significant. Consequently, the three-way interactions were removed, and a simplified GLMM was employed, glmer(Score ~ (Time + Dimension + Group) 2  + (1 | Participant) + (1 | Item), family = binomial). A likelihood ratio test using an analysis of variance (ANOVA) (Cuevas et al., 2004 ) was conducted to compare these two models. The simplified model showed a lower Akaike Information Criterion compared to the full model (3626.6 and 3632.8, respectively), confirming its superior balance of fit and complexity. Thus, the simplified model was retained. It should be noted that, due to the removal of the higher-order three-way interaction, the reported two-way interaction effects represent marginal effects averaged across the levels of the third factor. For example, the Time × Group interaction reflects the treatment effect averaged across all three vocabulary dimensions.
+ The final model contained three fixed factors: time, dimension, and group, along with their two-way interactions. The time factor had two levels, pretest and posttest, with the pretest as the reference level. The dimension factor included three levels: meaning recall, meaning recognition, and spoken form recognition. The meaning recall was the reference level. The group had three levels, E0, E1, and E2, with E0 serving as the reference level. Categorical fixed factors were dummy coded, and thus, the intercept represents the reference levels, and the coefficients represent the difference between a specific level and the reference. Odds ratios (ORs) and their corresponding 95% confidence intervals (CIs) were computed to quantify the proportional change in the odds of a correct answer. These ORs, representing the exponentiated beta coefficients from the model, indicate how many times greater or smaller the odds of a correct response are for one level of a predictor compared to its reference level (Cohen et al., 2002 ). This allows for a direct interpretation of the effect size on the likelihood of obtaining a correct answer. The broom.mixed package in R was utilized for these calculations (Bolker and Robinson, 2024 ), and predicted probabilities were generated using the emmeans package (Lenth, 2021 ).
+ Following Teng’s ( 2025b ) and Gries’ ( 2021 ) suggestions, model diagnostics were conducted to ensure appropriate model specification and the reliability of the results (see Model Diagnostics in Supplementary Materials ). Diagnostics were performed using the performance package. Dispersion tests detected no significant overdispersion (dispersion ratio = 0.992, p  = 0.88). Additionally, the model successfully converged (gradient < 0.001), and an examination of the random effects structure (participant and item) revealed no singularity issues. Regarding multicollinearity, the variance inflation factor (VIF) was calculated. The VIF values ranged from 1.53 to 2.99, well below the threshold of 5.0 (Hair et al., 2009 ). These results indicate that the model is well-specified, possesses a good fit, and is free from concerning multicollinearity or convergence issues.
+ Results
+ The KR-20 reliability coefficients for the pretest and posttest were 0.68 and 0.70, respectively. Although the reliability of the pretest was slightly below the 0.70 benchmark, a coefficient of 0.68 is still considered acceptable in some educational studies (Taber, 2018 ). Furthermore, this slightly lower coefficient in the pretest was possibly because participants had little to no prior knowledge of the target words, which resulted in a restricted range of variance. The mean for the comprehension task was 3.26 out of 4. As this level of accuracy suggests participants were paying attention to the materials (Teng, 2023b ), the procedure was deemed effective.
+ Given the fixed sample size of the current study, a post-hoc sensitivity analysis was conducted using G*Power software to determine the minimum detectable effect size. With the significance level ( α ) set at 0.05, power (1− β ) at 0.80, and the number of groups set to 3, the analysis indicated that the study was sufficiently sensitive to detect a medium effect size ( f  = 0.29) (Teng, 2023b ). This suggests that the sample size was sufficient to identify differences between the compared groups.
+ Table 2 presents the baseline results for the three dimensions of vocabulary knowledge across the three groups in the pretest. The results revealed no statistically significant differences (all p s > 0.05); that is, prior to the intervention, the groups had similar knowledge regarding the target words at the spoken form recognition, meaning recognition, and meaning recall levels.
+ Table 2 Statistics for the baseline test. Full size table 
+ To address the first research question, the study analyzed learning gains in the three dimensions of vocabulary knowledge. Table 3 displays the outcomes of the main effects of the model. There were significant main effects for the vocabulary dimension (all p s < 0.001). Compared to the learning gains of the reference dimension (meaning recall), both meaning recognition (Estimate = 1.506, p  < 0.001) and spoken form recognition (Estimate = 1.705, p  < 0.001) dimensions showed better performance. This indicates differences in difficulty across vocabulary dimensions, with recall being the most challenging and spoken form recognition the least challenging dimension. However, no significant main effects were found for time or group, and all interaction effects were nonsignificant, suggesting that trajectories of learning were relatively consistent across vocabulary dimensions and that group differences did not vary significantly by dimension. Notably, the nonsignificant time main effect reflects minimal change in the reference control group, while follow-up simple effects suggest targeted gains in the experimental conditions.
+ Table 3 Results of the mixed-effects model analysis for vocabulary gains. Full size table 
+ IVL gains through listening to songs with and without lyrics
+ Table 4 shows the estimated mean probabilities of a correct response for each group at two testing times across the three dimensions of vocabulary knowledge. Both experimental groups (E1 and E2) showed a descriptive increase in mean scores from pretest to posttest across all three dimensions. Scores of the control group (E0), however, showed minimal change between the two testing sessions.
+ Table 4 Estimated mean probabilities of correct responses by group, time, and dimension. Full size table 
+ To measure learning gains within each group, a series of pairwise comparison tests were performed. These post-hoc contrasts were conducted as descriptive and exploratory analyses to characterize the interaction patterns observed in the GLMM. Consequently, the reported p -values are unadjusted for multiple comparisons. The results (see Table 5 ) indicated that there were no significant learning gains across any vocabulary dimension in the control group (all p s > 0.05). However, both experimental groups demonstrated significant within-group vocabulary gains. Significant gains were found in the single modality input mode (E1), where accuracy improved in meaning recall (from 5 to 8.6%, OR = 1.798, p  = 0.013), meaning recognition (from 15 to 22.1%, OR = 1.608, p  = 0.009), and spoken form recognition (from 21.2 to 29.6%, OR = 1.564, p  = 0.010). The dual modality group (E2) produced more pronounced learning gains across all dimensions. The recall dimension increased from 6.7 to 12.4% (OR = 1.967, p  = 0.003), recognition improved from 19.4 to 29.7% (OR = 1.759, p  = 0.001), and spoken form recognition increased from 23.2 to 34.1% (OR = 1.711, p  = 0.002).
+ Table 5 Within-Group vocabulary learning gains from pretest to posttest. Full size table 
+ Comparing single and dual modalities in incidental vocabulary acquisition
+ To compare the effectiveness of the two input modalities, a posttest comparison between the single and dual modality groups was conducted (see Table 6 ). Consistent with the lack of a significant main effect for group in the overall model, there were no statistically significant differences in learning outcomes between the two groups on the three vocabulary dimensions. While the dual modality group consistently produced higher mean scores, these advantages were not large enough to reach statistical significance. This suggests that using lyrics (dual modality) as a support did not lead to significantly greater learning outcomes compared to listening alone.
+ Table 6 Between-Group comparisons at posttest across vocabulary dimensions (contrast single and dual modality). Full size table 
+ Discussion
+ This study extends prior research by offering new empirical evidence on the efficacy of pop songs as a medium for IVL, specifically among university students. Moreover, by measuring learning gains across both receptive and productive dimensions, it provides a more comprehensive and nuanced assessment of vocabulary acquisition. Finally, this study deepens our understanding of the role of input modality by comparing the IVL outcomes of learning through single and dual modality conditions.
+ IVL gains through listening to songs with and without lyrics
+ The current research underscores the role of pop songs in contributing to IVL through both single and dual modalities. Linguistically, the fact that pop songs often feature simple and conversational language within short texts facilitates the rehearsal and consolidation of new lexical items (Murphey, 1992a ). Simple and repeated melodies and rhythms create a robust framework for encoding verbal information, which has been shown to significantly enhance long-term retention (Rainey and Larsen, 2002 ; Wallace, 1994 ). Finally, these benefits are propelled by affective factors. The potential for self-identification and emotional involvement makes listening to songs a highly motivating and voluntary activity for learners, which in turn increases their overall exposure to the language and indirectly promotes lexical acquisition (Abbott, 2002 ; Murphey, 1992b ).
+ Regarding improvements in different aspects of vocabulary knowledge, learners in the two experimental groups demonstrated higher learning rates in form recognition, followed by meaning recognition and meaning recall. These results align with several vocabulary acquisition frameworks. Drawing on developmental approaches to vocabulary knowledge, Milton and Fitzpatrick ( 2017 ) suggested that some components of word knowledge are likely to be acquired before others. For example, recognition of word form is a requirement for developing other dimensions of word knowledge, such as the form and meaning connection. This finding is also supported by Henriksen ( 1999 ), who indicated that acquiring word meaning is a complex process because it requires learners to associate meaning with form and develop an interconnected network of related concepts. This explains why participants exhibited a higher learning rate for word form than for meaning. Furthermore, when examining recognition and recall aspects, González-Fernández and Schmitt ( 2020 ) found that form-meaning recognition precedes recall. This sequence of acquiring different dimensions of vocabulary knowledge contributes to Nation’s ( 2022 ) framework by revealing the possible order in which vocabulary is learned.
+ It should also be noted that there were slight, though statistically nonsignificant, increases in the vocabulary knowledge of the control group from the pretest to the immediate posttest, indicating that the progress made in learning cannot be solely attributed to the treatment. These gains may be due to the learning effect of taking tests or to self-learning outside of the classroom after exposure to the target words (Pavia et al., 2019 ; Webb and Chang, 2020 ). Testing is an effective learning approach (Soderstrom and Bjork, 2015 ; Trumbo et al., 2016 ). However, Hatami ( 2017 ) cautioned that repeatedly administering the same test type to participants may lead to a test effect, potentially confounding the results. This issue becomes particularly problematic when measuring retention rates during the delayed posttest, as it may not be clear whether any learning gains are attributable to the intervention or simplythe result of repeated testing.
+ Comparing single and dual modalities in incidental vocabulary acquisition
+ Of the three dimensions of vocabulary knowledge, descriptively, participants in the single modality input group had smaller score gains from pretest to posttest than their counterparts in the dual modality input group. These results can be attributed to two factors. First, when non-native speakers listen to a language they are learning, they may struggle to recognize the patterns of how sounds and words come together in speech. This makes it harder for them to pick out individual words at rapid speech rates. Sometimes, their ability to hear and distinguish certain sounds might be influenced by their native language, leading to misunderstandings when listening to the new language (Cutler, 2002 ). Secondly, in the listening-only mode, participants have less control over the input and cannot go back to words they do not understand (Jelani and Boers, 2018 ; Vandergrift, 2007 ), which makes it more difficult for them to follow the information and comprehend the content.
+ A key finding of this study is that while the dual modality group achieved descriptively higher scores, this advantage was not statistically significant in promoting IVL. This finding aligns with research by Vu and Peters ( 2022 ) and contributes a counterpoint to studies such as Teng ( 2018 ). Our results fail to support the traditional interpretation of dual-coding theory (Paivio 1986 ) or the multimedia principle, which suggests a learning advantage for the dual modality condition, as receiving information through two channels is thought to create stronger memory traces. On the other hand, our findings are more consistent with cognitive load theory (Sweller et al., 2011 ), particularly the redundancy principle (Mayer and Johnson, 2008 ; Sweller, 2005 ). According to the presentation-mode approach, both aural input (listening) and written input (lyrics) are processed within the same verbal channel. Therefore, presenting identical information simultaneously in a song and its lyrics may have created extraneous cognitive load for learners. This extra processing effort may have contributed to offsetting any potential benefits of the dual presentation (Dang et al., 2023 ; Plass et al., 2010 ).
+ Conclusion
+ The present research is the first to compare IVL gains through pop songs across two modalities. The findings revealed that both modes contributed to the learning of new words in terms of spoken form recognition, meaning recognition, and meaning recall. However, dual modality did not significantly enhance participants’ learning rates for word form and for meaning. Overall, the study provides fresh insights into the use of songs for stimulating IVL and deepens our understanding of the different impacts of input modality.
+ Nevertheless, the study is not without limitations. First, only one pop song was selected to examine the learning gains through it, so the gains were relatively small. Webb and Chang ( 2015 ) suggested that with longer exposure to the input, learning gains might increase. Furthermore, this type of input might present a challenge to learners as they need to infer word meanings with limited context. Additionally, the results may have been confounded by the specific characteristics of the chosen song (e.g., melody or lyrical style). Future research should therefore include more pop songs and extend the study duration to better investigate the impact of song-based listening on IVL. Second, to eliminate the influence of the frequency of encounters, all target words appeared once in the song, which may have affected learning rates. Given that the frequency of encounters is an important predictor of IVL (Peters and Webb, 2018 ), and its effect remains unclear (Uchihara et al., 2019 ), future studies should explore this factor more thoroughly. Third, the possibility of test effects could not be ruled out even though we mitigated them. Participants were tested on the same six target vocabulary items across two different time points. This repeated exposure may have led to practice or memory effects. Future studies could use a larger set of target words to reduce the impact of item-specific memory. Fourth, to minimize the test-retest effect, the study did not examine the long-term retention of the target words, which means that it did not offer insights into how well words were retained over time. A potential solution for future research involves counterbalancing the target words across posttests. For example, the vocabulary could be divided into two lists, List A and List B. Half of the participants could be assessed on List A immediately after the intervention and on List B after a delay, with the other half tested in the reverse order.
+ The study also offers some pedagogical implications. Teachers are encouraged to use pop songs as sources of input in the classroom to support language learning. Additionally, lyrics can be a useful scaffold in the classroom, but teachers should be careful of the possible extraneous cognitive load on students’ working memory that may hinder vocabulary acquisition. Furthermore, this study highlights the challenges of developing productive vocabulary knowledge, underscoring the need for repeated exposure to target words. Unlike receptive knowledge, which may develop from limited encounters, productive mastery requires more robust reinforcement. Teachers should therefore ensure that learners encounter vocabulary multiple times across diverse contexts.
+ Data availability
+ All datasets and materials supporting the findings of this study are available in the Supplementary Materials accompanying this article. These supplementary files include: (1) Instruments; (2) Data collection procedures; (3) Raw and processed data; (4) Statistical scripts and code; (5) Model diagnostics; and (6) Variable details.
+ References
+ Abbott M (2002) Using music to promote L2 learning among adult learners. TESOL J 11(1):10–17
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Arifani Y (2020) Cartoon video-assisted learning: an investigation into the acquisition of EFL children’s incidental vocabulary. CALL-EJ 21(2):17–31
+ Google Scholar 
+ Bates D, Maechler M, Bolker B, Walker S (2015) Fitting linear mixed-effects models using lme4. J Stat Softw 67(1):1–48
+ Article 
+ Google Scholar 
+ Bird SA, Williams JN (2002) The effect of bimodal input on implicit and explicit memory: an investigation into the benefits of within-language subtitling. Appl Psycholinguist 23(4):509–533
+ Article 
+ Google Scholar 
+ Bolker B, Robinson D (2024) broom.mixed: tidying methods for mixed models (R package; Version 0.2.9.6) [Computer software]. https://CRAN.R-project.org/package=broom.mixed 
+ Boothe D, West J (2015) English language learning through music and song lyrics—the performance of a lifetime. In: Proceedings of the future of education conference, 5th edn, pp 248–253. Libreriauniversitaria.it Edizioni. Limena
+ Brown R, Waring R, Donkaewbua S (2008) Incidental vocabulary acquisition from reading, reading-while-listening, and listening to stories. Read Foreign Lang 20(2):136–163
+ Article 
+ Google Scholar 
+ Chang L, Ma J (2018) Comparing the effects of listening input and reading input on EFL learners’ incidental vocabulary acquisition. Chin J Appl Linguist 41(2):169–181
+ Article 
+ ADS 
+ Google Scholar 
+ Chen Y (2021) Comparing incidental vocabulary learning from reading-only and reading-while-listening. System 97: 102442
+ Article 
+ Google Scholar 
+ Chen YR, Liu YT, Todd AG (2018) Transient but effective? Captioning and adolescent EFL learners’ spoken vocabulary acquisition. Engl Teach Learn 42:25–56
+ Article 
+ Google Scholar 
+ Cheng J, Matthews J, Lange K, McLean S (2023) Aural single-word and aural phrasal verb knowledge and their relationships to L2 listening comprehension. TESOL Q 57(1):213–241
+ Article 
+ Google Scholar 
+ Coats G (2016) Analyzing song lyrics as an authentic language learning opportunity. In: In: Moeller AJ (ed) Fostering connections, empowering communities, celebrating the world pp 1–22. Terry: Richmond
+ Cohen J, Cohen P, West SG, Aiken LS (2002) Applied multiple regression/correlation analysis for the behavioral sciences, 3rd edn. Lawrence Erlbaum Associates, Mahwah
+ Cuevas A, Febrero M, Fraiman R (2004) An ANOVA test for functional data. Comput Stat Data Anal 47(1):111–122
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Cutler A (2002) Native listeners. Eur Rev 10(1):27–41
+ Article 
+ Google Scholar 
+ Dang TNY, Long X (2023) Online news as a resource for incidental learning of core academic words, academic formulas, and general formulas. TESOL Q 58(1):32–62
+ Article 
+ Google Scholar 
+ Dang TNY, Lu C, Webb S (2023) Incidental learning of single words and collocations through viewing an academic lecture. Stud Second Lang Acquis 44(3):708–736
+ Article 
+ Google Scholar 
+ De Wilde V, Brysbaert M, Eyckmans J (2020) Learning English through out-of-school exposure: How do word-related variables and proficiency influence receptive vocabulary learning? Lang Learn 70(2):349–381
+ Article 
+ Google Scholar 
+ Dolean DD (2016) The effects of teaching songs during foreign language classes on students’ foreign language anxiety. Lang Teach Res 20(5):638–653
+ Article 
+ Google Scholar 
+ Elkhafaifi H (2005) Listening comprehension and anxiety in the Arabic language classroom. Mod Lang J 89:206–220
+ Article 
+ Google Scholar 
+ Ellis R (1999) Learning a second language through interaction, vol 7. John Benjamins, Amsterdam
+ Field J (2008) Bricks or mortar: Which parts of the input does a second language listener rely on? TESOL Q 42(3):411–432
+ Article 
+ MathSciNet 
+ Google Scholar 
+ González-Fernández B, Schmitt N (2015) How much collocation knowledge do L2 learners have? The effects of frequency and amount of exposure. ITL. Int J Appl Linguist 166(1):94–126
+ Google Scholar 
+ González-Fernández B, Schmitt N (2020) Word knowledge: Exploring the relationships and order of acquisition of vocabulary knowledge components. Appl Linguist 41(4):481–505
+ Article 
+ Google Scholar 
+ Gries ST (2021) Statistics for Linguistics with R: A Practical Introduction, 3rd edn. De Gruyter Mouton, Berlin
+ Hair JF, Black WC, Babin BJ & Anderson RE (2009) Multivariate data analysis, 7th edn. Prentice-Hall, Upper Saddle River
+ Han D, Qian DD (2024) Evaluating the roles of breadth and depth of aural vocabulary knowledge in listening comprehension of EFL learners: an investigation applying auditory measures. System 120: 103207
+ Article 
+ Google Scholar 
+ Hatami S (2017) The differential impact of reading and listening on L2 incidental acquisition of different dimensions of word knowledge. Read Foreign Lang 29:61–85
+ Article 
+ Google Scholar 
+ Henriksen B (1999) Three dimensions of vocabulary development. Stud Second Lang Acquis 21(2):303–317
+ Article 
+ Google Scholar 
+ Hulstijn JH (2013) Incidental learning in second language acquisition. In: Chapelle CA (ed) The encyclopedia of applied linguistics, vol 5. Wiley-Blackwell, Oxford, pp 2632–2640
+ Jelani NAM, Boers F (2018) Examining incidental vocabulary acquisition from captioned video: Does test modality matter? ITL. Int J Appl Linguist 169(1):169–190
+ Google Scholar 
+ Kothari B, Bandyopadhyay T (2014) Same language subtitling of Bollywood film songs on TV: Effects on literacy. Inf Technol Int Dev 10(4):31
+ Google Scholar 
+ Laufer B (1992) How much lexis is necessary for reading comprehension? In: Arnaud PJL, Bejoint H (eds) Vocabulary and applied linguistics. Macmillan, London, pp 126–132
+ Lenth RV (2021) emmeans: estimated marginal means, aka least-squares means. R package version 1.11.2
+ Li Z, Li JZ, Zhang X, Reynolds BL (2024) Mastery of listening and reading vocabulary levels in relation to CEFR: insights into student admissions and English as a medium of instruction. Languages 9(7):239
+ Article 
+ Google Scholar 
+ Liu YT, Todd AG (2014) Dual-modality input in repeated reading for foreign language learners with different learning styles. Foreign Lang Ann 47(4):684–706
+ Article 
+ CAS 
+ Google Scholar 
+ Low R, Sweller J (2005) The modality principle in multimedia learning. In: Cambridge handbook of multimedia learning pp 147–158. Nyw York: Cambridge University Press
+ Malone J (2018) Incidental vocabulary learning in SLA: effects of frequency, aural enhancement, and working memory. Stud Second Lang Acquis 40(3):651–675
+ Article 
+ Google Scholar 
+ Mannarelli P, Serrano R (2024) ‘Thank you for the music’: examining how songs can promote vocabulary learning in an EFL class. Lang Learn J 52(1):1–15
+ Article 
+ Google Scholar 
+ Mayer RE, Johnson CI (2008) Revising the redundancy principle in multimedia learning. J Educ Psychol 100(2):380–386
+ Article 
+ Google Scholar 
+ McLean S, Kramer B, Beglar D (2015) The creation and validation of a listening vocabulary levels test. Lang Teach Res 19(6):741–760
+ Article 
+ Google Scholar 
+ Medina SL (1993) The effects of music on second language vocabulary acquisition. Natl Netw Early Lang Learn 6:1–8
+ Google Scholar 
+ Milton J (2008) Vocabulary uptake from informal learning tasks. Lang Learn J 36(2):227–237
+ Article 
+ Google Scholar 
+ Milton J, Fitzpatrick T (2017) Dimensions of vocabulary knowledge. Bloomsbury Publishing, London
+ Murphey T (1990) Song and music in language learning: an analysis of pop song lyrics and the use of song and music in teaching English to speakers of other languages. Peter Lang, Bern
+ Murphey T (1992a) Music and song. Oxford University Press, Oxford
+ Murphey T (1992b) The discourse of pop songs. TESOL Q 26(4):770–774
+ Article 
+ Google Scholar 
+ Nation ISP (2007) The four strands. Int J Innov Lang Learn Teach 1:1–12
+ Google Scholar 
+ Nation ISP (2022) Learning vocabulary in another language, 3rd edn. Cambridge University Press, Cambridge
+ Nation ISP (2020) The different aspects of vocabulary knowledge. In: Webb S (ed) The Routledge handbook of vocabulary studies pp 15–29. New York: Routledge
+ Nation ISP, Anthony L (2016) Measuring vocabulary size. In: Hinkel E (ed) Handbook of research in second language teaching and learning pp 355–368. New York: Routledge
+ Nie K, Fu J, Rehman H, Zaigham GHK (2022) An empirical study of the effects of incidental vocabulary learning through listening to songs. Front Psychol 13: 891146
+ Article 
+ PubMed 
+ PubMed Central 
+ Google Scholar 
+ Owl City (2007) Captains and cruise ships. In: Of June. Universal Republic
+ Paivio A (1986) Mental representations: a dual coding approach. Oxford University Press, Oxford
+ Pavia N, Webb S, Faez F (2019) Incidental vocabulary learning through listening to songs. Stud Second Lang Acquis 41(4):745–768
+ Article 
+ Google Scholar 
+ Pellicer-Sánchez A, Schmitt N (2010) Incidental vocabulary acquisition from an authentic novel: Do things fall apart? Read Foreign Lang 22(1):31–55
+ Article 
+ Google Scholar 
+ Perez MM (2020) Incidental vocabulary learning through viewing video: the role of vocabulary knowledge and working memory. Stud Second Lang Acquis 42(4):749–773
+ Article 
+ Google Scholar 
+ Peters E (2018) The effect of out-of-class exposure to English language media on learners’ vocabulary knowledge. ITL Int J Appl Linguist 169(1):142–168
+ Article 
+ Google Scholar 
+ Peters E, Webb S (2018) Incidental vocabulary acquisition through viewing L2 television and factors that affect learning. Stud Second Lang Acquis 40(3):551–577
+ Article 
+ Google Scholar 
+ Plass JL, Moreno R, Brünken R (eds) (2010) Cognitive load theory. Cambridge University Press, New York
+ R Core Team (2025) R: A language and environment for statistical computing (Version 4.5.1) [Computer software]. R Foundation for Statistical Computing, Vienna. https://www.r-project.org/ 
+ Rainey DW, Larsen JD (2002) The effect of familiar melodies on initial learning and long-term memory for unconnected text. Music Percept 20(2):173–186
+ Article 
+ Google Scholar 
+ Read J (2012) Assessing vocabulary. In: Coombe C, Davidson P, O’Sullivan B, et al. (eds) The Cambridge guide to second language assessment. Cambridge University Press, Cambridge, pp 257–264
+ Revelle W (2024) psych: procedures for personality and psychological research. R package version 2.5.6. Northwestern University, Evanston, Illinois
+ Schmitt N (2010) Key issues in teaching and learning vocabulary. In: Chacón-Beltrán R, Abello-Contesse C, Torreblanca-López M (eds) Insights into non-native vocabulary teaching and learning pp 28–40. UK: Multilingual Matters
+ Schmitt N (2014) Size and depth of vocabulary knowledge: What the research shows. Lang Learn 64(4):913–951
+ Article 
+ Google Scholar 
+ Schwarz M (2013) Learning with Lady GaGa & CO: incidental EFL vocabulary acquisition from pop songs. VIEWS 22:17–48
+ Google Scholar 
+ Smith GP (2003) Music and mondegreens: extracting meaning from noise. ELT J 57(2):113–121
+ Article 
+ Google Scholar 
+ Soderstrom NC, Bjork RA (2015) Learning versus performance: an integrative review. Perspect Psychol Sci 10(2):176–199
+ Article 
+ PubMed 
+ Google Scholar 
+ Stoeckel T, Stewart J, McLean S, Ishii T, Kramer B, Matsumoto Y (2019) The relationship of four variants of the Vocabulary Size Test to a criterion measure of meaning recall vocabulary knowledge. System 87:1–14
+ Article 
+ Google Scholar 
+ Sweller J (2005) The redundancy principle in multimedia learning. In: Mayer RE (ed) Cambridge handbook of multimedia learning. Cambridge University Press, Cambridge, pp 159–167
+ Sweller J, Ayres P, Kalyuga S (2011) Cognitive load theory. Springer, New York
+ Taber KS (2018) The use of Cronbach’s alpha when developing and reporting research instruments in science education. Res Sci Educ 48(6):1273–1296
+ Article 
+ Google Scholar 
+ Teng MF (2018) Incidental vocabulary acquisition from reading-only and reading-while-listening: a multi-dimensional approach. Innov Lang Learn Teach 12(3):274–288
+ Article 
+ Google Scholar 
+ Teng MF (2023a) Incidental vocabulary learning from captioned videos: learners’ prior vocabulary knowledge and working memory. J Comput Assist Learn 39(2):517–531
+ Article 
+ Google Scholar 
+ Teng MF (2023b) Incidental vocabulary learning from captioned video genres: vocabulary knowledge, comprehension, repetition, and working memory. Comput Assist Lang Learn 38(5–6):1301–1340
+ Google Scholar 
+ Teng MF (2025a) Incidental vocabulary learning from listening, reading, and viewing captioned videos: frequency and prior vocabulary knowledge. Appl Linguist Rev 16(1):477–507
+ Article 
+ Google Scholar 
+ Teng MF (2025b) A method tutorial in using linear mixed-effects modeling in R to understand incidental vocabulary learning from captioned viewing. Int J TESOL Stud 8(3):5–28
+ Google Scholar 
+ Trumbo MC, Leiting KA, McDaniel MA, Hodge GK (2016) Effects of reinforcement on test-enhanced learning in a large, diverse introductory college psychology course. J Exp Psychol Appl 22(2):148–160
+ Article 
+ PubMed 
+ Google Scholar 
+ Uchihara T, Clenton J (2023) The role of spoken vocabulary knowledge in second language speaking proficiency. Lang Learn J 51(3):376–393
+ Article 
+ Google Scholar 
+ Uchihara T, Webb S, Yanagisawa A (2019) The effects of repetition on incidental vocabulary learning: a meta-analysis of correlational studies. Lang Learn 69(3):559–599
+ Article 
+ Google Scholar 
+ Vandergrift L (2007) Recent developments in second and foreign language listening comprehension research. Lang Teach 40:191–210
+ Article 
+ Google Scholar 
+ Van Zeeland H, Schmitt N (2013) Incidental vocabulary acquisition through L2 listening: a dimensions approach. System 41(3):609–624
+ Article 
+ Google Scholar 
+ Vidal K (2011) A comparison of the effects of reading and listening on incidental vocabulary acquisition. Lang Learn 61(1):219–258
+ Article 
+ Google Scholar 
+ Vu D, Peters E (2022) Learning vocabulary from reading-only, reading-while-listening, and reading with textual input enhancement: insights from Vietnamese EFL learners. RELC J 53(1):85–100
+ Article 
+ Google Scholar 
+ Wagner E, Toth PD (2014) Teaching and testing L2 Spanish listening using scripted vs. unscripted texts. Foreign Lang Ann 47(3):404–422
+ Article 
+ Google Scholar 
+ Wallace WT (1994) Memory for music: effect of melody on recall of text. J Exp Psychol Learn Mem Cogn 20(6):1471–1485
+ Article 
+ Google Scholar 
+ Wallen, NE, Fraenkel, JR, 2013. Educational research: a guide to the process. Routledge, New York
+ Webb S (2007) The effects of synonymy on second-language vocabulary learning. Read Foreign Lang 19(2):120–136
+ Article 
+ Google Scholar 
+ Webb S (2019) Incidental vocabulary learning. In: Webb S (ed) The Routledge handbook of vocabulary studies pp 225–239. New York: Routledge
+ Webb S, Chang AC (2015) How does prior word knowledge affect vocabulary learning progress in an extensive reading program? Stud Second Lang Acquis 37:651–675
+ Article 
+ Google Scholar 
+ Webb S, Chang AC (2020) How does mode of input affect the incidental learning of collocations? Stud Second Lang Acquis 44(1):35–56
+ Article 
+ Google Scholar 
+ Webb S, Nation ISP (2017) How vocabulary is learned. Oxford University Press, Oxford
+ Webb S, Uchihara T, Yanagisawa A (2023) How effective is second language incidental vocabulary learning? A meta-analysis. Lang Teach 56(2):161–180
+ Article 
+ Google Scholar 
+ Werner V (2022) Pop culture in applied linguistics: international perspectives. ITL Int J Appl Linguist 173(2):161–171
+ Article 
+ Google Scholar 
+ Download references 
+ Author information
+ Authors and Affiliations
+ Faculty of Arts and Humanities, University of Macau, Macau, China
+ Shangwen Chen
+ School of Foreign Studies, Fuzhou University, Fuzhou, China
+ Fanrong Weng
+ Zhuhai College of Science and Technology, Zhuhai, China
+ Lina Wang
+ Taylor’s University, Subang Jaya, Malaysia
+ Lina Wang
+ Faculty of Humanities and Social Science, City University of Macau, Macau, China
+ Shelly Xueting Ye
+ Authors Shangwen Chen View author publications 
+ Search author on: PubMed Google Scholar 
+ Fanrong Weng View author publications 
+ Search author on: PubMed Google Scholar 
+ Lina Wang View author publications 
+ Search author on: PubMed Google Scholar 
+ Shelly Xueting Ye View author publications 
+ Search author on: PubMed Google Scholar 
+ Contributions
+ SC, FW, and SXY conceptualized the study and performed the formal analysis. SC and LW carried out the data collection. SC and FW wrote the original draft, while LW and SXY reviewed and edited the manuscript. All authors contributed to the revision of the manuscript and approved the final version for submission.
+ Corresponding author
+ Correspondence to
+ Fanrong Weng .
+ Ethics declarations
+ Competing interests
+ The authors declare no competing interests.
+ Declaration of generative AI in scientific writing
+ We hereby declare that during the preparation of this work, the authors used ChatGPT and Grok to enhance the readability and language of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.
+ Ethical approval
+ The study received ethical approval from the Institutional Review Board at the University of Macau (Ethics assessment ID: SSHRE24-APP092-FAH). Initial approval was received via email notification on July 9, 2024. Due to procedural timelines and the summer break, the signed approval form was subsequently returned on September 30, 2024. The ethics approval covered essential areas to ensure the study adhered to responsible and ethical research standards. These areas included participant protection, data security and privacy, risk assessment and mitigation, and transparency and consent. We confirm that all procedures involving human participants were conducted in accordance with both the ethical standards of the institutional and/or national research committees and the 1964 Helsinki Declaration, including its later amendments or comparable ethical standards.
+ Informed consent
+ Written informed consent was obtained from all participants on July 11, 2024. Participants were all over the age of 18 and did not belong to any vulnerable population. Researchers provided a detailed explanation of the study’s purpose and benefits, and printed consent forms outlined (1) the study’s details, (2) participant expectations, (3) potential risks and mitigation, (4) potential benefits, (5) data protection, (6) data usage, and (7) consent to publish. Participants were given time to review the forms before signing, and no payment or incentives were offered for participation. The signed forms were then collected by the researchers.
+ Additional information
+ Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+ Supplementary information
+ Supplementary Materials (download ZIP ) 
+ Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/ .
+ Reprints and permissions 
+ About this article
+ Cite this article
+ Chen, S., Weng, F., Wang, L. et al. The effect of input modality on incidental vocabulary learning through pop songs.
+ Humanit Soc Sci Commun 13 , 1868 (2026). https://doi.org/10.1057/s41599-026-08087-x
+ Download citation 
+ Received : 06 November 2024 
+ Accepted : 18 June 2026 
+ Published : 01 July 2026 
+ Version of record : 22 October 2026 
+ DOI : https://doi.org/10.1057/s41599-026-08087-x 
+ Share this article
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ 

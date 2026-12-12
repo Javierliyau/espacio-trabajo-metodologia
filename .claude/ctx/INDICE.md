@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 08:58. 648 archivos, ~132874.9k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 09:14. 649 archivos, ~132875.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -411,6 +411,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 08:58. 648 archivos, ~132
 | 827 | 51 | `trabajo/macro/agendar_v4.py` | mar 8: M-A + V4-a L25; mié 9: M4 -> V4-b L30; sáb 12: M-C = V4-c, M-B con comentes de  L35; dom 13: D-1 con reservas no vistas, M5 - L41 |
 | 823 | 21 | `trabajo/motor-fichas/p15.txt` | frente L3; reverso L15 |
 | 819 | 84 | `trabajo/revision-05/07-base-consenso.R` |  |
+| 818 | 137 | `trabajo/ejercicios-econometria-pep1-retro.json` |  |
 | 815 | 30 | `trabajo/motor-fichas/p03-04.txt` | frente L3; reverso L17 |
 | 808 | 54 | `trabajo/patch2-29-11.py` | -*- coding: utf-8 -*- L1; 1. Aritmetica honesta de los huecos L17; 2. Regla de reordenamiento L27; 3. Lunes 7 y martes 8 (feriados): segund L36; 4. Sabado 12: el colchon pasa a ser segu L49 |
 | 805 | 49 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.md` | Guion de Javier: láminas 3, 9 y 10 L1; Lámina 3 · Fuentes de datos (40 s) L7; Lámina 9 · Descriptivas (25 s) L20; Lámina 10 · Conclusiones (40 s) L30; Si te preguntan L40 |

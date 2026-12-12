@@ -1,0 +1,330 @@
+Un monopolista con una función de costes totales igual a 𝑐(𝑥) = 𝑥2 + 240 abastece a un
+mercado cuya función inversa de demanda es 𝑝 = 360 − 6𝑥
+
+    1. Obtenga el equilibrio del monopolista y el excedente social de esta economía.
+    2. Calcule la perdida de eficiencia que sufre esta economía respecto a una situación
+
+         de competencia perfecta.
+    3. Compare ambas situaciones con la que se obtendría si una regulación obligara al
+
+         monopolista a comportarse como un monopolio social, es decir, a que obtuviera un
+         beneficio nulo.
+
+Solución
+
+El ingreso del monopolista es:
+
+                                𝐼(𝑥) = 𝑝(𝑥)𝑥 = (360 − 6𝑥)𝑥 = 360𝑥 − 6𝑥2
+
+Por lo que el ingreso marginal es:
+                                          𝜕𝐼(𝑥) 𝜕(360 − 6𝑥2)
+
+                                𝐼𝑀𝑔 = 𝜕𝑥 = 𝜕𝑥 = 360 − 12𝑥
+De la función de costes se derivan los costes marginales:
+
+                                                          𝜕𝐶(𝑥)
+                                               𝐶𝑀𝑔 = 𝜕𝑥 = 2𝑥
+Por tanto, el equilibrio del monopolista se viene dado por:
+                 𝐼𝑀𝑔 = 𝐶𝑀𝑔 → 360 − 12𝑥 = 2𝑥 → 360 = 14𝑥 = 360 = 𝑥𝑀 = 25.71
+
+                                                                                14
+Sustituyendo 𝑥𝑀 en la función inversa de demanda, se obtiene el precio de equilibrio:
+
+                                        𝑃𝑀 = 360 − 6(25.71) = 205.74
+
+El beneficio que obtiene el monopolista en equilibrio es:
+              𝐵𝑀 = 𝐼(𝑥𝑀) − 𝐶(𝑥𝑀) = 205.74 ∗ 25.71 − (25.712 + 240) = 4388.5713
+
+Gráficamente, la producción de equilibrio corresponde al punto de corte de las curvas de
+ingreso marginal y coste marginal. El precio de equilibrio viene determinado por la curva
+de demanda para ese nivel de producción.
+El excedente o bienestar social de una economía (ES) es la suma de los excedentes del
+productor (EP) y de los consumidores (EC): ES=EP+EC
+
+                 𝐸𝑃𝑀 = 𝐼(𝑥𝑀) − 𝐶𝑉(𝑥𝑀) = 𝐵𝑀 + 𝐶𝐹 = 4388.98 + 240 = 4628.98
+
+                               𝐸𝐶𝑀 = (360 − 205.71) ∗ 25.74 = 1985.7123
+                                                       2
+
+                       𝐸𝑆𝑀 = 𝐸𝑃𝑀 + 𝐸𝐶𝑀 = 4628.98 + 1985.7123 = 6614.6923
+
+2.
+
+𝑥𝑠: 𝑃 = 𝐶𝑀𝑔 = 2𝑥 𝑑 } 𝑥𝑑 = 𝑥𝑠 → 360 − 6𝑥 = 2𝑥 → 360 = 8𝑥 → 𝑥𝐶𝑃 = 360 = 45
+𝑥 : 𝑝(𝑥) = 360 − 6𝑥                                       8
+
+Y el precio de equilibrio seria:
+
+                                  𝑝𝐶𝑃 = 360 − 6(45) = 90
+
+La empresa competitiva obtendría un beneficio de:
+
+    𝐵𝐶𝑃 = 𝐼(𝑥𝐶𝑃 ) − 𝐶(𝑥𝐶𝑃) = 90 ∗ 45 − (452 + 240) = 1785
+
+    𝐸𝑃𝐶𝑃 = 𝐼(𝑥𝐶𝑃) − 𝐶𝑉(𝑥𝐶𝑃) = 𝐵𝐶𝑃 + 𝐶𝐹 = 1785 + 240 = 2025
+                       𝐸𝐶𝐶𝑃 = (360 − 90) ∗ 45 = 6075
+                                           2
+𝐸𝑆𝐶𝑃 = 𝐸𝑃𝐶𝑃 + 𝐸𝐶𝐶𝑃 = 2025 + 6075 = 8100
+
+∆𝐸𝑆 = 𝐸𝑆𝑀 − 𝐸𝑆𝐶𝑃 = 6614.6923 − 8100 = −1485.3077
+
+3. Si una regulación obliga al monopolista a comportarse como un monopolista social, el
+equilibrio se producirá donde el precio se iguale al coste medio de producción, por lo que
+obtendrá un beneficio nulo. En concreto:
+
+𝑝(𝑥) = 𝐶𝑀𝑒 → 𝐵(𝑥) = 𝑝(𝑥)𝑥 − 𝐶(𝑥) = 0
+
+Con los datos del ejercicio, los costes medios del monopolista son:
+
+                                 𝐶(𝑥) 𝑥2 + 240  240
+𝐶𝑀𝑒 = 𝑥 = 𝑥 = 𝑥 + 𝑥
+
+El equilibrio vendría dado por:
+
+𝑝 = 𝐶𝑀𝑒 → 360 − 6𝑥 = 𝑥 + 240 → 360𝑥 − 6𝑥2 = 𝑥2 + 240 → 7𝑥2 − 360𝑥 + 240 = 0
+                                      𝑥
+
+                                  𝑥1 = 50.75303 𝑥2 = 0.67554
+
+Sustituyendo en la función inversa de demanda, se obtiene el precio de equilibrio:
+
+𝑝𝑀𝑆 = 360 − 6(50.75303) = 55.48182
+
+El monopolista obtiene, por tanto, un beneficio nulo:
+  𝐵𝑀𝑆 = 𝐼(𝑥𝑀𝑆) − 𝐶(𝑥𝑀𝑆) = 55.48182 ∗ 50.75303 − (50.753032 + 240) = 0.000420734~0
+El excedente del productor seria:
+                               𝐸𝑃𝑀𝑆: 𝐼(𝑥𝑀𝑆) − 𝐶𝑉(𝑥𝑀𝑆) = 𝐵𝑀𝑆 + 𝐶𝐹 = 240
+
+El excedente de los consumidores vendrá dado por:
+                         𝐸𝐶𝑀𝑆 = (360 − 55.48182) ∗ 50.75303 = 7727.610163
+                                                      2
+
+El excedente o bienestar social es, por tanto:
+                    𝐸𝑆𝑀𝑆 = 𝐸𝑃𝑀𝑆 + 𝐸𝐶𝑀𝑆 = 240 + 7727.610163 = 7967.610163
+
+Cuadro resumen:
+
+    Monopolio    Competencia Perfecta  Monopolio Social
+                             2025               240
+EP  4628.98                  6075
+                             8100         7727.610163
+EC  1985.7123                             7967.610163
+
+ES  6614.6923
+
+El excedente del productor en el monopolio social es el menor de las tres situaciones
+consideradas.
+
+El excedente de los consumidores en el equilibrio del monopolio social es superior al
+correspondiente a los equilibrios de competencia perfecta y monopolio.
+
+El mayor excedente social se consigue en competencia perfecta.
+Una empresa monopolista que administra un parque de diversiones vende entradas a dos
+grupos de consumidores claramente identificables.
+
+El primer grupo corresponde a trabajadores con ingresos altos, cuya demanda por entradas
+está dada por:
+
+                                            𝑥𝑑   =  360  −  𝑝
+
+                                              1
+
+El segundo grupo corresponde a estudiantes universitarios cuya demanda es:
+
+                                            𝑥𝑑   =  240  −  𝑝
+
+                                              2
+
+Suponga que no existe posibilidad de reventa entre ambos grupos de consumidores.
+
+La función de costos del monopolista es:
+
+                                            𝑐(𝑥) = 60 𝑥
+
+donde 𝑥 = 𝑥1 + 𝑥2
+
+Se pide:
+
+1. Determine el equilibrio del monopolista cuando la discriminación de precios esta
+    prohibida
+
+2. Suponga ahora que el monopolista puede discriminar precios de tercer grado entre
+    ambos grupos.
+
+3. Calcule la elasticidad precio de la demanda en el equilibrio para ambos mercados.
+
+Solución
+
+Para el primer tramo, cuando 240<p>360 solo compra el grupo 1
+
+Entonces 𝑥 = 360 − 𝑝
+
+Despejando 𝑝 = 360 − 𝑥
+
+Para el segundo tramo, cuando 0<p≤240 compran ambos grupos
+
+Entonces 𝑥 = (360 − 𝑝) + (240 − 𝑝)
+
+                                            𝑥 = 600 − 2𝑝
+
+Despejando 𝑝 = 300 − 𝑥
+
+                                         2
+
+La demanda agregada queda
+
+                                                       360 − 𝑥 𝑥 < 120
+                                            𝑝(𝑥) = {300 − 𝑥 𝑥 ≥ 120
+
+                                                               2
+
+Ingreso del primer tramo
+
+                                            𝐼𝑇 = (360 − 𝑥)𝑥
+
+                                            𝐼𝑇 = 360𝑥 − 𝑥2
+
+Ingreso marginal 𝐼𝑀𝑔 = 360 − 2𝑥
+Ingreso del segundo tramo                        𝑥
+Ingreso marginal 𝐼𝑀𝑔 = 300 − 𝑥  𝐼𝑇 = (300 − 2) 𝑥
+
+                                                  𝑥2
+                                𝐼𝑇 = 300𝑥 − 2
+
+Encontrar el equilibrio
+
+                                       𝐼𝑀𝑔 = 𝐶𝑀𝑔
+
+Primero probamos con el segundo tramo
+
+                                300 − 𝑥 = 60 → 𝑥 = 240
+
+Como 240 > 120 como efectivamente pertenece al segundo tramo.
+
+                                                         240
+                                           𝑝 = 300 − 2 → 𝑝 = 180
+Cantidad comprada por cada grupo
+
+Grupo 1:
+
+                             𝑥1 = 360 − 180 → 𝑥1 = 180
+
+Grupo 2:
+
+                             𝑥2 = 240 − 180 → 𝑥2 = 60
+
+Comprobación 180 + 60 = 240
+
+Beneficio
+
+Ingreso total
+
+                                       𝐼𝑇 = 180(240)
+
+                                       𝐼𝑇 = 43.200
+
+Costo total
+
+                                       𝐶𝑇 = 60(240)
+
+                                       𝐶𝑇 = 14.400
+
+Beneficio
+
+                             𝜋 = 43.200 − 14.400 = 28.800
+
+Resultado apartado 1
+
+Cantidad total 𝑥 = 240 Precio 𝑝 = 180
+
+Grupo 1 compra 180, grupo 2 compra 60
+El beneficio es de 28.800
+
+2. Monopolio CON discriminación de precios
+Ahora cada mercado se resuelve por separado
+Se cumple 𝐼𝑀𝑔𝑖 = 𝐶𝑀𝑔
+Mercado 1
+Demanda
+
+                                                   𝑝1 = 360 − 𝑥1
+Ingreso total
+
+                                  𝐼𝑇1 = (360 − 𝑥1)𝑥1 → 𝐼𝑇1 = 360𝑥1 − 𝑥12
+Ingreso marginal
+
+                                                𝐼𝑀𝑔1 = 360 − 2𝑥1
+Igualando
+
+                                 360 − 2𝑥1 = 60 → 2𝑥1 = 300 → 𝑥1 = 150
+Precio
+
+                                          𝑝1 = 360 − 150 → 𝑝1 = 210
+Mercado 2
+Demanda
+
+                                                   𝑝2 = 240 − 𝑥2
+Ingreso total
+
+                                  𝐼𝑇2 = (240 − 𝑥2)𝑥2 → 𝐼𝑇2 = 240𝑥2 − 𝑥22
+Ingreso marginal
+
+                                                𝐼𝑀𝑔2 = 240 − 2𝑥2
+Igualando
+                                 240 − 2𝑥2 = 60 → 2𝑥2 = 180 → 𝑥2 = 90
+
+Precio
+                                          𝑝2 = 240 − 90 → 𝑝2 = 150
+
+Producción total
+                                           𝑥 = 150 − 90 → 𝑥 = 240
+
+Beneficio
+Ingreso mercado 1 210(150) = 31.500
+Ingreso mercado 1
+
+                                                150(90) = 13.500
+Ingreso total 45.000
+Costo total
+
+                                                60(240) = 14.400
+Beneficio
+
+                                        45.000 − 14.400 = 𝜋 = 30.600
+Resultado apartado 2
+Mercado 1
+
+                                                𝑥1 = 150 𝑝1 = 210
+Mercado 2
+
+                                                𝑥2 = 90 𝑝2 = 150
+Producción total al
+
+                                                       𝑥 = 240
+Beneficio
+
+                                                     𝜋 = 30.600
+La discriminación de precios permite aumentar el beneficio en 1.800 unidades monterías,
+cobrando un precio mayor al grupo con mayor discriminación a pagar y un precio menor al
+grupo más sensible al precio.
+
+3. Elasticidades
+
+La elasticidad-precio puntual es
+                                                           𝑑𝑄 𝑃
+
+                                                     𝐸 = 𝑑𝑃 ∗ 𝑄
+
+Como ambas demandas tienen pendiente -1,
+
+                                                      𝑑𝑄
+                                                      𝑑𝑃 = −1
+Mercado 1 𝐸1 = −1 (210 150) → 𝐸1 = −1,40
+Mercado 2 𝐸2 = −1 (150 90 ) → 𝐸2 = −1,67
+Interpretación económica
+
+El grupo 1 presenta una demanda relativamente menos elástica (|𝐸1| = 1.40), por lo que el
+monopolista puede cobrar un precio más alto (210)
+
+El grupo 2 tiene una demanda más elástica (|𝐸2| = 1.67); por ello. Para maximizar beneficios,
+el monopolista fija un precio menor (150)
+

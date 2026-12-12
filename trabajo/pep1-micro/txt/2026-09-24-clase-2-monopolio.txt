@@ -1,0 +1,1269 @@
+final_pag.png                    Monopolio
+
+                           Cristian Mundaca C´aceres
+                                  Microeconom´ıa II
+                                  2° semestre 2026
+
+Cristian Mundaca C´aceres  Monopolio                  Microeconom´ıa II  1 / 65
+Contenido:
+
+1 Introducci´on
+ final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio  Microeconom´ıa II  2 / 65
+                              Introduccio´n
+
+Contenido:
+
+1 Introducci´on
+final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio      Microeconom´ıa II  3 / 65
+                                                                                     Introduccio´n
+
+Monopolio: definici´on y fuente del poder de mercado
+
+ finaMl_opnaogp.oplinog: existe un u´nico oferente en el mercado.
+             La empresa enfrenta toda la curva de demanda del mercado, por lo que puede
+             elegir cualquier punto sobre ella.
+
+      La fuente fundamental de este poder es la existencia de barreras a la
+      entrada.
+
+             Si nuevas firmas pudieran entrar libremente, la empresa dejar´ıa de ser
+             monopolio.
+             Dos grandes fuentes de barreras: barreras tecnol´ogicas y barreras legales.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  4 / 65
+                                                                                     Introduccio´n
+
+Barreras tecnolo´gicas a la entrada
+
+      Surgen cuando la tecnolog´ıa presenta costos marginales y medios
+ finadle_cpreacgi.epnntges en un amplio rango de producci´on.
+
+      Una sola empresa puede producir a menor costo que varias firmas pequen˜as.
+             Esto da origen al monopolio natural.
+             Una firma entrante deber´ıa comenzar produciendo poco, enfrentando un costo
+             promedio alto.
+
+      Para saber cuando una industria ser´a competitiva o no, se puede analizar la
+      escala m´ınima eficiente entendida como el volumen de producci´on que
+      minimiza el coste medio en relaci´on con el nivel de demanda.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  5 / 65
+                                                                                     Introduccio´n
+
+Barreras tecnolo´gicas a la entrada
+
+ final_pag.png
+
+Cristian Mundaca C´aceres  Monopolio                                                                Microeconom´ıa II  6 / 65
+                                                                                     Introduccio´n
+
+Otras fuentes tecnolo´gicas del monopolio
+
+      Es posible que exista conocimiento exclusivo de una t´ecnica de producci´on
+ final_pag.png
+
+      de bajo costo.
+             La empresa puede intentar mantener esta tecnolog´ıa en secreto.
+
+      Pueden existir recursos exclusivos:
+             depo´sitos minerales
+             tierras espec´ıficas
+             capacidades administrativas singulares
+
+      Estos activos permiten sostener bases duraderas de monopolio.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  7 / 65
+                                                                                     Introduccio´n
+
+Barreras legales y creacio´n estrat´egica de barreras
+
+      Algunas barreras son creadas por ley:
+             patentes
+
+ final_pdaegr.epchnogs de autor
+             concesiones exclusivas
+
+      El objetivo suele ser incentivar innovaci´on o aprovechar condiciones de
+      monopolio natural.
+      La propia firma puede crear barreras estrat´egicamente:
+
+             adquirir recursos u´nicos
+             desarrollar tecnolog´ıas dif´ıciles de imitar
+             influir en regulacio´n o est´andares
+
+      Estas acciones buscan proteger rentas monop´olicas y desalentar la entrada.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II                                             8 / 65
+                           Introduccio´n
+
+Barreras de entrada
+
+final_pag.png
+
+   Un an´alisis completo del monopolio no s´olo debe incluir cuestiones de c´omo
+   minimizar los costos y de c´omo elegir los niveles de producci´on, como en el
+   caso de la competencia perfecta, sino tambi´en un an´alisis de la creaci´on de
+   barreras a la entrada que maximizan el beneficio.
+
+Cristian Mundaca C´aceres  Monopolio      Microeconom´ıa II                        9 / 65
+                           Maximizaci´on de beneficio
+
+Contenido:
+
+1 Introducci´on
+final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio                Microeconom´ıa II  10 / 65
+                                                                   Maximizaci´on de beneficio
+
+Maximizaci´on de beneficios del monopolista
+
+      El monopolista enfrenta:
+             demanda inversa: p(q)
+             costo: c(q)
+
+ final_piangg.repsnog: I(q) = p(q)q
+      El problema de maximizaci´on de beneficio es:
+
+                                            max I(q) − c(q)
+
+                                                                   q
+
+La condici´on de ´optimo es:
+
+                              Img = Cmg
+
+Si Img < Cmg, conviene reducir produccio´n.
+Si Img > Cmg, conviene aumentarla.
+
+Cristian Mundaca C´aceres     Monopolio                                                        Microeconom´ıa II  11 / 65
+                                                                   Maximizaci´on de beneficio
+
+Ingreso marginal en monopolio
+
+      Cuando el monopolista aumenta su producci´on en ∆q, ocurren dos efectos:
+             vende m´as unidades
+             reduce el precio de todas las unidades vendidas
+
+ final_pag.png
+      estos efectos implican que:
+
+                                            ∆I = p∆q + q∆p
+
+Dividiendo toda la igualdad por ∆q se tiene:
+
+                           ∆I         ∆p
+                               =p+ q
+                           ∆q         ∆q
+
+donde el segundo t´ermino refleja el costo en ingresos por bajar el precio.
+
+Cristian Mundaca C´aceres  Monopolio          Microeconom´ıa II              12 / 65
+                                                                   Maximizaci´on de beneficio
+
+Intuicio´n econo´mica del ingreso marginal
+
+     En competencia perfecta:  Img = p
+                               Img < p
+final_pag.png
+     En monopolio:
+
+La razo´n es que vender una unidad adicional exige reducir el precio. Esa
+ca´ıda del precio afecta:
+
+      la nueva unidad
+      todas las unidades previas
+
+Esta es la fuente central del poder de mercado del monopolista.
+
+Cristian Mundaca C´aceres      Monopolio                                                       Microeconom´ıa II  13 / 65
+                                                                   Maximizaci´on de beneficio
+
+Condicio´n o´ptima usando elasticidad
+
+Recordemos que por definici´on se tiene:
+
+final_pag.png                       ∆q/q p∆q ∂q p
+                           εp,q = ∆p/p = q∆p = ∂p · q
+
+                           I = pq
+
+Ante una variaci´on de ∆p y ∆q de p y q respectivamente, se tiene:
+
+                             I′ = (p + ∆p)(q + ∆q)
+                                = pq + p∆q + q∆p + ∆p∆q
+
+Luego, la variaci´on del ingreso, considerando que ∆p y ∆q son pequen˜os,
+est´a dada por:
+
+                                     ∆I = p∆q + q∆p
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  14 / 65
+                                                                   Maximizaci´on de beneficio
+
+Condicio´n o´ptima usando elasticidad
+
+Considerando lo anterior, podemos ver la variaci´on en el ingreso por la
+
+variacio´n en q:
+
+final_pag.png
+
+                           I = pq
+
+                                     ∂I ∂(pq)
+                           Img = =
+
+                                     ∂q ∂q
+                                              ∂p ∂q
+
+                                         =q +p
+                                              ∂q ∂q
+                                                   ∂p
+
+                                         =p+q
+                                                    ∂q
+
+                                        q ∂p
+                           =p 1+ ·
+
+                                        p ∂q
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  15 / 65
+                                                                   Maximizaci´on de beneficio
+
+Condicio´n o´ptima usando elasticidad
+
+finaInls_eprtaagn.dpongla definici´on de elasticidad en el desarrollo del ingreso marginal,
+     tenemos:
+
+                           Img = p        q ∂p
+                                 =p  1+ ·
+
+                                          p ∂q
+                                            1
+
+                                     1+
+                                          εp,q
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  16 / 65
+                                                                   Maximizaci´on de beneficio
+
+Condicio´n o´ptima usando elasticidad
+
+Entonces, el ingreso marginal puede escribirse como:
+
+final_pag.png                                          1
+                           Img(q) = p(q) 1 +
+
+                                                      εp,q
+
+Por lo que la condici´on de ´optimo es:
+
+                                          1   = Cmg(q)
+                           p(q) 1 +
+
+                                        εp,q
+
+Considerando que la elasticidad precio de la demanda es negativa, se tiene
+
+que:
+
+                           p(q) 1 −  1        = Cmg(q)
+
+                                     |εp,q |
+
+Esta expresi´on conecta monopolio con elasticidad de la demanda.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  17 / 65
+                                                                   Maximizaci´on de beneficio
+
+Regla de la inversa de la elasticidad (Lerner)
+
+A partir de la condici´on ´optima del monopolista:
+
+                                                   1         = Cmg
+                                       p 1−
+
+                                                 |εp,q |
+final_pag.png
+
+     reordenando, obtenemos:
+
+                           p − Cmg 1
+                                                          =
+                           p                                 |εp,q |
+
+Esta expresi´on muestra que el margen sobre costo marginal depende
+inversamente de la elasticidad de la demanda:
+
+Si la demanda es m´as inel´astica: el margen es mayor y el poder de mercado
+aumenta
+
+Si la demanda es muy el´astica:
+
+                                         P − Cmg → 0
+                                              P
+
+y el resultado se aproxima al caso competitivo.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  18 / 65
+                                                                   Maximizaci´on de beneficio
+
+Advertencia clave: nunca operar en la zona inel´astica
+
+Un monopolista nunca elige un punto con:
+
+final_pag.png                          |ε| < 1
+
+en esa zona:
+
+                                       Img < 0
+
+es decir, si redujera la producci´on:
+      aumentar´ıa ingreso
+      disminuir´ıa costos
+
+Por lo tanto, el ´optimo s´olo puede estar en el tramo el´astico de la
+demanda, donde
+
+                                            |ε| ≥ 1
+
+Cristian Mundaca C´aceres  Monopolio            Microeconom´ıa II                              19 / 65
+                                                                   Maximizaci´on de beneficio
+
+Monopolio con demanda lineal
+
+Supongamos que el monopolista enfrenta una demanda lineal:
+
+                           p(q) = a − bq
+
+final_pag.png
+
+entonces, su ingreso total es:
+                         I(q) = p(q)q = (a − bq)q = aq − bq2
+
+y la funci´on de ingreso marginal es:
+                                     Img(q) = a − 2bq
+
+Este resultado ser´a especialmente u´til para resolver ejercicios y construir el
+gr´afico del monopolio.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  20 / 65
+                                                                   Maximizaci´on de beneficio
+
+Relacio´n entre demanda e ingreso marginal
+
+      Si la demanda es lineal, la curva de ingreso marginal tiene:
+ final_pag.png
+
+             la misma ordenada en el origen que la demanda
+             una pendiente dos veces mayor en valor absoluto
+      En particular:
+
+                            p(q) = a − bq e Img(q) = a − 2bq
+      Luego, la curva de ingreso marginal es m´as inclinada que la demanda.
+
+             Gr´aficamente, esto permite trazarla de manera r´apida a partir de la demanda.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  21 / 65
+                                                                   Maximizaci´on de beneficio
+
+Produccio´n o´ptima, precio y beneficio
+
+Como ya se sen˜al´o, el nivel ´optimo de producci´on q∗ se determina en el punto
+
+donde:
+
+final_pag.png              Img = Cmg
+
+Una vez encontrado q∗, el precio no se obtiene desde Img, sino desde la
+
+curva de demanda:
+                                             p(q∗)
+
+el ingreso total es:
+
+                           p(q∗) q∗
+
+y restando el costo total c(q∗), se obtiene el beneficio del monopolista.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  22 / 65
+                                                                   Maximizaci´on de beneficio
+
+Fijaci´on del precio como margen sobre costo marginal
+
+Recordando la condici´on ´optima del monopolista:
+
+                           p(q) 1 −  1        = Cmg(q)
+
+                                     |εp,q |
+
+final_pag.png
+
+Al reordenar, se obtiene la regla de precio:
+
+                                     C mg(q)
+                           p(q) = 1 − |εp,q| 1
+
+En palabras, el precio es un margen sobre el costo marginal.
+
+      El taman˜o del margen depende de la elasticidad de la demanda y el factor de
+      margen de ganancia es:
+
+                                                         1
+                                                   1 − |εp,q | 1
+
+este t´ermino es la capacidad que tiene el monopolista para fijar un precio por
+encima de su costo marginal, es una medida de su poder de mercado.
+
+Cristian Mundaca C´aceres  Monopolio                    Microeconom´ıa II                      23 / 65
+                                                                   Maximizaci´on de beneficio
+
+Lectura econ´omica del margen
+
+Como el monopolista opera donde:
+
+final_pag.png                      |ε| > 1
+
+el margen siempre es mayor que 1.
+
+Si la demanda es m´as inel´astica (sin llegar a ser inel´astica):
+
+      el denominador cae
+      el margen aumenta
+      el precio se aleja m´as del costo marginal
+
+Si la elasticidad es constante, el margen tambi´en es constante.
+Esta es la base de muchas reglas de pricing en econom´ıa aplicada 1.
+
+1Sugerencia: ver ejemplo de influencia de impuestos en el monopolista en Varian, H. (2010).
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  24 / 65
+                                                                   Maximizaci´on de beneficio
+
+Implicancias del margen
+
+     Otra raz´on por la que el monopolista no opera en |ε| < 1
+ finCaula_npdaog.sepntgiene 0 < |ε| < 1, el denominador del margen ser´a negativo,
+
+     con esto podr´ıamos concluir que el monopolista puede cobrar un precio no
+     econ´omicamente plausible.
+
+     Relaci´on margen con poder de mercado
+     Mientras mayor sea la elasticidad, menor poder de mercado tendr´a el mo-
+     nopolista (en el l´ımite p = Cmg)
+     Mientras m´as inel´astica sea la demanda, mayor poder de mercado tendr´a el
+     monopolista.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II                                        25 / 65
+                                                                   Maximizaci´on de beneficio
+
+Ejemplo: monopolio con demanda lineal
+
+      Suponga que la demanda de un bien est´a dada por:
+                                            Q = 2000 − 20P
+
+ finaLlu_epgoa,g.lapndgemanda inversa es:
+                                                             Q
+
+                                              P = 100 −
+                                                             20
+
+      Suponga que los costos del productor monopolista est´an dados por:
+                                       C(Q) = 0.05Q2 + 10 000
+
+Recordemos que el monopolista elige Q tal que:
+
+                           Img = Cmg
+
+con esta informaci´on podemos calcular el equilibrio, los beneficios del
+monopolista y sus costos.
+
+Cristian Mundaca C´aceres  Monopolio            Microeconom´ıa II                              26 / 65
+                           Maximizaci´on de beneficio
+
+Resolucio´n del ´optimo
+
+Dada la informaci´on, el ingreso total est´a dado por:
+
+                                                       Q                         Q2
+                         IT = P · Q = 100 −                     Q = 100Q −
+
+                                                       20                        20
+final_pag.png
+
+     Por lo tanto el ingreso marginal es:
+
+                           Img =  ∂IT                  = 100 −  Q
+
+                                  ∂Q                            10
+
+Paralelamente, notamos que el costo marginal est´a dado por:
+
+                           Cmg =                       ∂ C (Q)  = 0.1Q
+
+                                                       ∂Q
+
+Al aplicar la condici´on de ´optimo tenemos que:
+                             100 − Q = 0.1Q ⇒ Q∗ = 500
+                                      10
+
+Cristian Mundaca C´aceres         Monopolio                             Microeconom´ıa II  27 / 65
+                           Maximizaci´on de beneficio
+
+Precio ´optimo y beneficio
+
+Reemplazando en la demanda:
+
+                           P ∗ = 100 − Q = 100 − 500 = 75
+                             20                                20
+
+final_pag.png
+     Luego, el costo total en el ´optimo est´a dado por:
+
+                           C(500) = 0.05(500)2 + 10 000 = 22 500
+
+Adem´as, el costo medio:
+
+                           Cme =                       22 500  = 45
+
+                                                       500
+
+A partir de todo lo anterior, tenemos que el Beneficio es:
+                                   π = (P ∗ − Cme) · Q∗
+
+                           π = (75 − 45) · 500 = 15 000
+
+Cristian Mundaca C´aceres    Monopolio                               Microeconom´ıa II  28 / 65
+                                                                   Maximizaci´on de beneficio
+
+Verificacio´n con la regla de Lerner
+
+Elasticidad en el equilibrio:
+
+                           ε=  ∂Q P  = (−20)                                                   75   = −3
+
+final_pag.png                  ∂P Q                                                            500
+
+Por la regla de Lerner:
+
+                               P − Cmg 1 1
+                                          ==
+                                     P          |ε| 3
+
+Equivalentemente:                          3
+Como Cmg = 50:                       P = Cmg
+
+                                           2
+                                       P = 75
+
+Se confirma el resultado del equilibrio.
+
+Cristian Mundaca C´aceres            Monopolio                                                            Microeconom´ıa II  29 / 65
+                                                                   Maximizaci´on de beneficio
+
+Ejemplo gr´afico: monopolio con demanda lineal
+
+          100    Precio / Costo                                           Demanda
+final_pa8g0.png                                                              I mg
+                                                                            C mg
+            60                                                              C me
+            40
+            20                                   π
+             0
+                                            200     400        600   800                       1,000
+                0
+
+                                                         Cantidad Q
+
+                 Cristian Mundaca C´aceres          Monopolio             Microeconom´ıa II           30 / 65
+                           Ineficiencia del monopolio
+
+Contenido:
+
+1 Introducci´on
+final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio                Microeconom´ıa II  31 / 65
+                                                                   Ineficiencia del monopolio
+
+Ineficiencia del monopolio
+
+Recordemos que en competencia perfecta:
+
+final_pag.png                    P = Cmg
+     mientras que en monopolio:  P > Cmg
+
+Esta es la raz´on por la que el monopolio produce menos y cobra un precio
+m´as alto (siempre en comparaci´on con el equilibrio competitivo).
+
+      Como consecuencia, se reduce el bienestar de los consumidores respecto al
+      caso competitivo.
+
+Este tambi´en es el centro de la cr´ıtica al monopolio: no se trata de
+distribuci´on, sino de eficiencia.
+
+Cristian Mundaca C´aceres        Monopolio                                                     Microeconom´ıa II  32 / 65
+                                                                   Ineficiencia del monopolio
+
+¿Es eficiente en el sentido de Pareto?
+
+   Eficiencia en sentido de Pareto
+finUanla_paasigg.npancig´on es eficiente en el sentido de Pareto si no es posible mejorar
+
+   a alguien sin empeorar a otro.
+
+     Consideremos que en monopolio, el nivel producido es qm y en competencia,
+     el nivel eficiente es qc. Luego, tenemos que
+
+                                                 qm < qc
+     es decir, existe una regio´n donde los consumidores valoran m´as la unidad que
+     su costo de producirla.
+     Por ello concluimos que, el monopolio no es Pareto eficiente.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  33 / 65
+                                                                   Ineficiencia del monopolio
+
+La mejora de Pareto entre qm y qc
+
+Entre qm y qc:
+
+                           p(q) > Cmg(q)
+
+finaelst_opasigg.npifnicga que hay unidades adicionales cuyo valor para el consumidor
+     excede su costo.
+
+Si se vende una unidad extra a un precio p tal que:
+
+                                    Cmg(q) < p < p(q)
+
+tanto consumidor como productor ganan:
+      consumidor: paga menos que su disposici´on a pagar.
+      productor: recibe m´as que el costo marginal.
+
+Por lo tanto, existe una mejora en el sentido de Pareto.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  34 / 65
+                                                                   Ineficiencia del monopolio
+
+Origen de la ineficiencia
+
+      La eficiencia, como concepto, requiere comparar:
+ final_pag.png
+
+                            beneficio marginal social = costo marginal
+
+      El monopolista, en cambio, considera:
+             ingreso sobre la unidad nueva
+             p´erdida de ingreso en unidades inframarginales
+
+      Dado que el segundo efecto no es relevante para eficiencia social, el
+      monopolista restringe producci´on por debajo del nivel eficiente.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II                                        35 / 65
+                                                                   Ineficiencia del monopolio
+
+Comparacio´n entre monopolio y competencia
+
+      Supongamos una funci´on de demanda inversa lineal:
+                                              p(q) = a − bq
+
+      Donde a > 0 (precio de reserva2) y b > 0 (pendiente).
+ final_pag.png
+
+      El Ingreso Total (I) se define como:
+                              I(q) = p(q) · q = (a − bq)q = aq − bq2
+
+Derivando respecto a q para obtener el Ingreso Marginal (Img):
+
+                           ∂I ∂(aq − bq2)               = a − 2bq
+                           Img = =
+                           ∂q             ∂q
+
+Como ya se hab´ıa visto, el Img tiene la misma intersecci´on vertical (a) que
+
+la demanda, pero su pendiente es exactamente el doble (−2b).
+
+2El precio de reserva es el l´ımite m´aximo que un comprador est´a dispuesto a pagar o el monto
+
+m´ınimo que un vendedor aceptar´a en una transaccio´n.
+
+Cristian Mundaca C´aceres      Monopolio                                                       Microeconom´ıa II  36 / 65
+                                                                   Ineficiencia del monopolio
+
+Comparacio´n entre monopolio y competencia
+
+Supongamos un Costo Marginal constante: Cmg = c.
+
+En Competencia Perfecta    En Monopolio
+  final_pag.png                  Condici´on: Img = Cmg
+      Condicio´n: P = Cmg        a − 2bqm = c
+                                 qm = 2b a−c
+      a − bqc = c
+      qc = b a−c
+
+Conclusi´on: El monopolista produce la mitad que en competencia perfecta:
+                                                 1
+
+                                         qm = 2 qc
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  37 / 65
+                           Ineficiencia del monopolio
+
+Comparacio´n entre monopolio y competencia
+
+Para hallar el precio de monopolio (pm), evaluamos qm en la curva de
+demanda:
+
+final_pag.png              pm = a − bqm
+
+                                            a−c
+                           pm = a − b 2b
+
+                                        a − c 2a − a + c
+                           pm = a − 2 = 2
+
+                                   a+c
+                           pm = 2
+
+Ineficiencia Social:
+
+      Como pm > c, existe una transferencia de excedente del consumidor
+      al productor.
+
+      La reducci´on en cantidad (qm < qc) genera una P´erdida
+      Irrecuperable de Eficiencia (PIE).
+
+Cristian Mundaca C´aceres  Monopolio                      Microeconom´ıa II  38 / 65
+                                                                   Ineficiencia del monopolio
+
+Comparacio´n entre monopolio y competencia
+
+                    Precio                        C mg
+final_pag.png
+
+                   pm
+                    pc
+
+                                            I mg  Demanda
+                                                         Cantidad
+                            qm qc
+
+Cristian Mundaca C´aceres   Monopolio                                                          Microeconom´ıa II  39 / 65
+                                                                   Ineficiencia del monopolio
+
+P´erdida irrecuperable de eficiencia
+
+Sabemos que el monopolio cobra:
+
+final_pag.png                    pm > pc
+     y produce:                  qm < qc
+
+Esta combinaci´on reduce el excedente del consumidor.
+Parte de esa p´erdida es una transferencia al monopolista.
+Otra parte corresponde a unidades que ya no se transan.
+La parte que ya no se transa es la P´erdida Irrecuperable de Eficiencia
+(PIE).
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  40 / 65
+                                Ineficiencia del monopolio
+
+PIE
+
+final_pag.png
+
+     Cristian Mundaca C´aceres  Monopolio                   Microeconom´ıa II  41 / 65
+                                                                   Ineficiencia del monopolio
+
+Transferencia vs p´erdida neta
+
+     El ´area A representa una transferencia:
+final_ppa´egr.dpidnagpara consumidores
+
+            ganancia para el monopolista
+
+Por s´ı sola, A no reduce el excedente total.
+
+en cambio, las ´areas:
+
+                           B+C
+
+representan el valor de las unidades que dejaron de producirse.
+
+Esa es la verdadera p´erdida de bienestar social.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  42 / 65
+                                                                   Ineficiencia del monopolio
+
+Interpretacio´n econ´omica de la PIE
+
+Entre qm y qc:
+
+                           p(q) > Cmg(q)
+
+final_pag.png
+
+Cada unidad no producida ten´ıa:
+      valor para consumidores mayor al costo
+      ganancia social positiva
+
+La PIE mide precisamente la suma de esas ganancias sociales
+perdidas.
+
+Gr´aficamente, es el ´area entre:
+      curva de demanda
+      costo marginal
+
+desde qm hasta qc.
+
+Cristian Mundaca C´aceres  Monopolio                                                           Microeconom´ıa II  43 / 65
+                              Monopolio natural
+
+Contenido:
+
+1 Introducci´on
+final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio          Microeconom´ıa II  44 / 65
+                                                                             Monopolio natural
+
+Monopolio natural: el problema central
+
+En teor´ıa, el nivel eficiente satisface:
+
+                           P = Cmg
+
+final_pag.png
+
+Sin embargo, en un monopolio natural esto puede generar:
+                                             π<0
+
+La razo´n es que:
+
+                           Cme > Cmg
+
+en el rango relevante de producci´on.
+
+Como consecuencia, el precio eficiente no siempre es financieramente viable.
+Si se obliga a operar all´ı, la empresa preferir´a cerrar.
+
+Cristian Mundaca C´aceres  Monopolio                                                            Microeconom´ıa II  45 / 65
+                                                                             Monopolio natural
+
+Monopolio natural: el problema central
+
+ final_pag.png
+
+Cristian Mundaca C´aceres  Monopolio                                                            Microeconom´ıa II  46 / 65
+                                                                             Monopolio natural
+
+¿Cu´ando surge un monopolio natural?
+
+     El monopolio natural aparece cuando existen:
+            costos fijos muy altos
+
+final_pcaogs.tponsgmarginales bajos
+            Recordemos que la EME tiene la capacidad de indicar cuando una industria
+            podr´ıa llegar a comportarse de manera monopol´ıstica.
+
+     Ejemplos cl´asicos:
+            electricidad
+            gas
+            telefon´ıa
+            metro
+            agua potable
+
+     Todos los ejemplos tienen algo en comu´n: una sola empresa puede
+     abastecer a menor costo que varias.
+
+Cristian Mundaca C´aceres  Monopolio                                                            Microeconom´ıa II  47 / 65
+                                                                             Monopolio natural
+
+Regulacio´n al costo medio
+
+Una soluci´on pr´actica es fijar el precio tal que:
+
+final_pag.png                      P = Cme
+
+     As´ı la empresa:
+            cubre costos
+            no requiere subsidios
+
+Pero este nivel (como lo vimos gr´aficamente), produce:
+
+                                   qCme < qCmg
+
+Por lo tanto: es viable, pero no plenamente eficiente.
+
+Cristian Mundaca C´aceres          Monopolio                                                    Microeconom´ıa II  48 / 65
+                                                                             Monopolio natural
+
+Precio eficiente con subsidio
+
+Otra opci´on es fijar el precio tal que:
+
+final_pag.png                     P = Cmg
+     y subsidiar la diferencia:  Cme − Cmg
+
+Esto permite alcanzar el nivel eficiente:
+
+                                                                                                qCmg
+
+Es comu´n en:
+
+      transporte pu´blico
+      metro
+      buses
+
+Cristian Mundaca C´aceres        Monopolio                                                            Microeconom´ıa II  49 / 65
+                                                                             Monopolio natural
+
+El verdadero problema regulatorio
+
+      El desaf´ıo no es solo elegir la regla.
+ finaEll _vpeardga.dpenrgo problema es: conocer el costo real de la empresa.
+
+      Si el regulador subestima costos:
+             la firma puede quebrar
+
+      Si los sobreestima:
+             aparecen rentas excesivas
+             se reduce bienestar
+
+      Esta situaci´on da origen a problemas que veremos m´as adelante como los
+      problemas de informaci´on asim´etrica.
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II                                         50 / 65
+                              Aplicaci´on
+
+Contenido:
+
+1 Introducci´on
+final_pag.png
+2 Maximizaci´on de beneficio
+3 Ineficiencia del monopolio
+4 Monopolio natural
+5 Aplicacio´n
+6 Lecturas
+
+Cristian Mundaca C´aceres     Monopolio    Microeconom´ıa II  51 / 65
+                                                                                        Aplicaci´on
+
+Punto de partida: demanda lineal
+
+Consideremos la funci´on de demanda lineal:
+
+                                                 Q = a − bP
+
+final_pag.png
+     con a, b > 0.
+
+Gr´aficamente, esta funci´on genera la recta de demanda que conocemos
+habitualmente.
+
+Su elasticidad precio es:
+
+                                         ε=      dQ P       = −b                                     P
+
+                                                 dP Q                                                Q
+
+Como  P  cambia            a  lo  largo  de  la  curva:
+      Q
+
+tramo superior: demanda el´astica
+
+punto medio: elasticidad unitaria
+
+tramo inferior: demanda inel´astica
+
+La sensibilidad al precio depende del punto en la recta.
+
+Cristian Mundaca C´aceres                        Monopolio                                              Microeconom´ıa II  52 / 65
+                                                                                        Aplicaci´on
+
+Elasticidad en la demanda lineal
+
+                 Precio
+final_pag.png |ε| = ∞
+
+                                        |ε| > 1
+
+a/2b                            |ε| = 1
+                                            |ε| < 1
+                                                                                                     Cantidad
+                                                     |ε| = 0
+
+                           a/2
+
+Cristian Mundaca C´aceres                        Monopolio                                           Microeconom´ıa II  53 / 65
+                                                                                        Aplicaci´on
+
+Nueva forma funcional: demanda isoel´astica
+
+      Ahora consideremos una demanda de la forma:
+                                                  Q = Pe
+
+ finaclon_peag<.p0.ng
+      Esta funci´on se denomina demanda isoel´astica o demanda de elasticidad
+      constante.
+      Su elasticidad precio es:
+                                     ε = dQ P dP Q = eP P e e−1 P = e
+
+A diferencia de la funci´on de demanda lineal:
+      la curva ya no es una recta
+      la elasticidad es la misma en todos los puntos
+
+La sensibilidad porcentual no depende del nivel del precio.
+
+Cristian Mundaca C´aceres  Monopolio                         Microeconom´ıa II  54 / 65
+                                                                                        Aplicaci´on
+
+Forma y usos de la demanda isoel´astica
+
+finaTli_epneagf.orpmnga curva, convexa hacia  Precio
+     el origen.
+                                                                                                     Q = Pe
+     Es muy u´til en estudio de:                                                                                  Cantidad
+            monopolio
+            margen de ganancia constante
+            excedentes
+            CES y macro moderna
+
+     Se usa cuando queremos que la
+     elasticidad sea constante.
+
+Cristian Mundaca C´aceres  Monopolio                                                                 Microeconom´ıa II  55 / 65
+                                                                                        Aplicaci´on
+
+Elasticidad constante y p´erdida de bienestar
+
+      Suponga demanda con elasticidad constante:
+                                          Q = P ε, ε < −1
+
+ final_pag.png
+      Suponga adem´as costo marginal constante:
+                                                 Cmg = c
+
+Sabemos que en competencia perfecta se obtendr´a:
+
+                           Pc = c
+
+Bajo monopolio:                       c
+                           Pm = 1 + ε1
+
+Esto permite cuantificar la p´erdida de bienestar en funci´on de ε.
+
+Cristian Mundaca C´aceres  Monopolio                                                                 Microeconom´ıa II  56 / 65
+                                                                                        Aplicaci´on
+
+Excedente del consumidor como ´area
+
+Recordemos que para un precio cualquiera P0, el excedente del consumidor se
+
+define como:                          ∞
+
+                            EC(P0) = Q(P ) dP
+
+                                                                             P0
+
+final_pag.png
+
+Reemplazando la demanda:
+
+                                                     ∞
+
+                            EC(P0) = P ε dP
+
+                                                   P0
+
+Resolviendo:                EC(P0) =  P ε+1 ∞
+Como ε < −1:                          ε + 1 P0
+
+ Cristian Mundaca C´aceres                   P ε+1                                                   Microeconom´ıa II  57 / 65
+                            EC(P0) = − 0
+
+                                             ε+1
+
+                                       Monopolio
+                                                                                        Aplicaci´on
+
+Comparacio´n del excedente
+
+     En competencia:                      cε+1
+     En monopolio:           ECc = − ε + 1
+final_pag.png
+                                                                                                       c    ε+1
+                                                                                                     1+ 1ε
+                             ECm = −
+                                                                                                     ε+1
+
+El cociente entre ambos es:
+
+                             ECm                                                                     1 ε+1
+                             ECc = 1 + ε1
+
+Si, por ejemplo, ε = −2:
+
+                                  ECm = 1
+                                  ECc 2
+
+El consumidor conserva solo la mitad del excedente competitivo.
+
+Cristian Mundaca C´aceres         Monopolio                                                                      Microeconom´ıa II  58 / 65
+                                                                                        Aplicaci´on
+
+Beneficio del monopolista
+
+     Recordemos que:        πm = PmQm − cQm
+finaFla_ctpoargiz.apnndgo:   πm = (Pm − c)Qm
+
+Reemplazando el precio monop´olico:
+
+                                             c
+                                  Pm = 1 + ε1
+
+obtenemos:                          c
+                                  1 + ε1 − c Qm
+                            πm =
+
+Cristian Mundaca C´aceres         Monopolio                                                          Microeconom´ıa II  59 / 65
+                                      Aplicaci´on
+
+Beneficio del monopolista
+
+Simplificamos (concentr´andonos solo en el t´ermino distinto de Qm):
+                                             c
+
+                                           1 + ε1 − c
+
+finaSla_capnadgo.pfnacgtor comu´n c:            1
+                                         c 1 + ε1 − 1
+
+Llevando a comu´n denominador:
+
+                                      c     1 − 1 + 1ε
+
+                                                   1+ ε1
+
+                                                   c/ε
+                                            = − 1 + ε1
+
+Entonces:                             πm =             c/ε   Qm
+                                                   − 1 + ε1
+ Cristian Mundaca C´aceres
+                                            Monopolio            Microeconom´ıa II  60 / 65
+                                                                                        Aplicaci´on
+
+Resultado final del beneficio
+
+Como la demanda es:
+
+                                 Q = Pε
+
+La cantidad monop´olica es:
+
+final_pag.png                                                                                                cε
+
+                           Qm = Pmε =                                                                           1
+                                                                                                     1+ ε
+
+Sustituyendo:                                                                                                  cε
+                                                                                                             1 + 1ε
+                           πm =      c/ε
+                                 − 1 + ε1
+
+Aplicando leyes de exponentes:
+
+                           πm = −                                                                      c     ε+1 1
+                                                                                                     1 + 1ε       ε
+
+Cristian Mundaca C´aceres        Monopolio                                                                           Microeconom´ıa II  61 / 65
+                                                                                        Aplicaci´on
+
+Interpretacio´n econ´omica
+
+     Adem´as de la raz´on entre los excedentes de consumidor de monopolio y
+     competencia, podemos estudiar el cociente entre el beneficio del monopolio y
+     el excedente del consumidor de competencia.
+final_pag.png
+
+            Este cociente permite ver la proporcio´n de excedente que se va directamente
+            al monopolista como resultado de no estar en competencia.
+
+                                                 πm = 1
+                                                ECc 4
+
+     Por lo tanto:
+            1/4 se transfiere al monopolista
+            1/4 se pierde como PIE
+
+     La elasticidad determina directamente la magnitud de la p´erdida.
+
+Cristian Mundaca C´aceres  Monopolio                                                                 Microeconom´ıa II  62 / 65
+                           Aplicaci´on
+
+Algunas lecciones
+
+   La elasticidad no solo determina el margen de ganancia, sino tambi´en la
+   magnitud exacta de la p´erdida de bienestar social.
+
+final_pag.png
+
+   Mientras m´as cercana sea la elasticidad |ε| a 1:
+         mayor ser´a el margen de ganancia
+         mayor la transferencia al monopolista
+         mayor la p´erdida de bienestar
+
+Mientras m´as el´astica sea la demanda:
+
+                           Pm → c
+
+Es decir, el poder de mercado se desvanece.
+
+Cristian Mundaca C´aceres  Monopolio         Microeconom´ıa II               63 / 65
+                                                                                           Lecturas
+
+Lecturas
+
+ final_pag.png
+      Varian, H. (2010). Cap´ıtulo 24: El monopolio. En Microeconom´ıa Intermedia
+      un enfoque actual (8ª ed., pp. 99–120). Antoni Bosch
+      Nicholson, W. (2008). Cap´ıtulo 13: Modelos de monopolio. En Teor´ıa
+      microecon´omica principios b´asicos y ampliaciones (9ª ed., pp. 385–414).
+      Cengage learning
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  64 / 65
+final_pag.png
+
+Cristian Mundaca C´aceres  Monopolio  Microeconom´ıa II  65 / 65
+

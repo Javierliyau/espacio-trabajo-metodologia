@@ -1,0 +1,50 @@
+Ejercicio 1                                                      P=200-Q. Las empresas poseen Costo medio y marginal a largo plazo igual a 60
+Suponga que el mercado del bien Q tiene la siguiente demanda
+y son empresas que se comportan competitivamente.
+Asuma que el mercado se encuentra en equilibrio de largo plazo.
+
+a) El precio y la cantidad de equilibrio en dicho mercado.
+b) Graficar
+c) Obtener el bienestar social
+
+Ahora asuma que el mercado es monopolico y los costos medios a 20
+d) determinar el precio y la cantidad monopólica. Calcular los bienestar social.
+
+EJERCICIO 2
+Suponga que la demanda de automóviles esta dada por Q= 51 - 2P y la oferta del mercado lo componen 60 empresas idénticas, cada una posee
+una función de costos total igual CT= 10 + 15q + 6q^2, lo que genera un costo marginal igual a 15 +12q.
+
+a) encontrar la función de oferta
+b) calcular precio y cantidad de equilibrio del mercado
+c) calcular los excedentes asociados al mercado
+
+Ahora las 60 empresas forman un monopolio , las empresas oferentes continúan con el costo marginal 15 + 12q y con un ingreso marginal igual a
+25,5 - Q
+
+d) calcular el precio y cantidad de equilibrio del mercado
+e) calcular la pérdida social o pérdida de eficiencia generada por el nuevo monopolio.
+EJERCICIO 3
+Considerando una demanda Qd = (100 - 2P) / 3, calcular el excedente del consumidor si P=10.
+
+EJERCICIO 4
+Un monopolista produce con un costo marginal y promedio constanste de CMg=CMe=5. Vende su producto en dos mercados separados cuyas
+funciones de demanda son:
+Mercado 1: Q1=55-P1
+Mercado 2: Q2=70-2P2
+a) Si el monopolio puede mantener la separacion entre los dos mercados, ¿Que nivel de produccion deberia fabricar en cada mercado y que precio
+habra en cada uno? ¿Cual sera el beneficio total en esta situacion?
+b) ¿Como cambiaria su respuesta si a los demandantes solo les costara $5 transportar los bienes entre los dos mercados?¿Cual seria el nuevo
+nivel de utilidades del monopolista en esta situacion?
+c) ¿Como cambiaria su respuesta si los costos de transporte fueran nulos y la empresa se viera obligada a aplicar una politica de precio unico?
+d) Supongamos que la empresa puede adoptar una tarifa lineal de dos partes, en la cual los precios marginales deben ser iguales en los dos
+mercados, pero la cuota unica para entrar podria variar. ¿Que politica de fijacion de precios debera seguir la empresa?
+EJERCICIO 5
+Un monoplista atiende a dos tipos de consumidores con las siguientes funciones de demanda:
+Consumidor 1 (ALTA DEMANDA): Q1=20-P1
+Consumidor 2 (BAJA DEMANDA): Q2=20-2P2
+La empresa produce con un costo marginal constante de CMg=4 y desea implementar un esquema de tarifa en dos partes de la forma T(q)=A+P*Q,
+donde A es la cuota fija de acceso y P es el precio unitario por consumo.
+a) Calcule la cuota fija A, las cantidades consumidas y el beneficio total si la empresa fija p=4 y extrae todo el exedente del consumidor de menor
+demanda (Consumidor 2)
+b) Determine el precio por unidad P*, la cuota fija A* y el beneficio maximo de la empresa cuando optimiza ambos componentes simultaneamente.
+

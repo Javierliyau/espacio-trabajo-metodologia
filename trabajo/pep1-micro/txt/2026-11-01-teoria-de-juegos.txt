@@ -1,0 +1,1850 @@
+final_pag.png                Teor´ıa de Juegos
+
+                           Cristian Mundaca C´aceres
+                                  Microeconom´ıa II
+                                  2° semestre 2026
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos          Microeconom´ıa II  1 / 100
+Contenido:
+
+1 Motivaci´on
+ final_pag.png
+2 Definiciones
+3 El dilema del prisionero
+4 Juegos consecutivos
+
+       M´as de dos jugadores
+5 Lecturas
+
+Cristian Mundaca C´aceres     Teor´ıa de Juegos  Microeconom´ıa II  2 / 100
+                             Motivaci´on
+
+Contenido:
+
+1 Motivaci´on
+final_pag.png
+2 Definiciones
+
+3 El dilema del prisionero
+
+4 Juegos consecutivos
+      M´as de dos jugadores
+
+5 Lecturas
+
+Cristian Mundaca C´aceres    Teor´ıa de Juegos  Microeconom´ıa II  3 / 100
+                           Motivaci´on
+
+¿Qu´e es un juego?
+
+finaEll _tp´eramg.inpong“juego” puede parecer trivial (azar, deportes, entretenimiento).
+     Pero muchas decisiones importantes tienen esta misma estructura:
+            decisiones acad´emicas
+            decisiones laborales
+            decisiones en negocios
+
+     No son solo juegos, son situaciones donde nuestras decisiones
+     dependen de otros
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                           4 / 100
+                                                                                       Motivaci´on
+
+Elementos de un juego
+
+      La mayor´ıa de los juegos combinan:
+             Azar
+             Habilidad
+
+ final_pag.png
+             Estrategia
+
+      La proporci´on de cada elemento cambia segu´n el contexto.
+      Juego de puro azar:
+
+             lanzar una moneda
+             el resultado no depende de tus decisiones
+
+      Juego de pura habilidad:
+             carrera de velocidad (100 metros)
+             depende casi totalmente de tu capacidad
+
+      En estos casos no hay espacio para estrategia
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     5 / 100
+                           Motivaci´on
+
+¿Qu´e es la estrategia?
+
+     La estrategia es un tipo distinto de habilidad. No se trata solo de ejecutar
+     bien, sino de decidir:
+
+            qu´e hacer
+            cu´ando hacerlo
+final_pcao´gm.ponugsar tus recursos
+
+     Intuici´on central:
+
+                           Estrategia = elegir la mejor acci´on posible
+
+La estrategia aparece cuando:
+      es posible observar a otros
+      es posible reaccionar a sus decisiones
+
+Si no hay interacci´on no hay estrategia relevante
+Si hay interacci´on las decisiones se vuelven estrat´egicas
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                    6 / 100
+                                                                                       Motivaci´on
+
+Interaccio´n estrat´egica
+
+      Pensar estrat´egicamente implica anticipar lo que otros har´an sabiendo que
+ finaelllo_spahga.cepnnglo mismo contigo.
+
+      Un individuo es racional si:
+             conoce sus objetivos
+             reconoce sus restricciones
+             elige de manera consistente
+
+      Entenderemos la teor´ıa de juegos como la interacci´on entre agentes
+      racionales. En espec´ıfico, ser´a el estudio del comportamiento racional en
+      contextos interactivos
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  7 / 100
+                                                                                       Motivaci´on
+
+Ejemplo: la carrera por el promedio
+
+     Imagine un curso universitario evaluado en curva en la que solo el 40% de los
+     alumnos recibe calificaciones sobre 6.0 y 40% obtiene calificaciones entre 5.0
+finayl6_.p0a1.g.png
+
+     En este contexto no basta con hacerlo bien en t´erminos absolutos:
+            importa co´mo le va al resto del curso.
+
+     Si solo una parte del curso puede obtener las mejores notas, entonces el
+     resultado de cada uno depende tambi´en del esfuerzo de los
+     compan˜eros
+
+     En pocas palabras, el esfuerzo individual se vuelve una decisi´on estrat´egica.
+
+    1La evaluaci´on en curva es un m´etodo de calificaci´on que ajusta las notas de los estudiantes
+bas´andose en el rendimiento general del grupo, en lugar de una puntuacio´n absoluta.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                        Microeconom´ıa II  8 / 100
+                                                                                       Motivaci´on
+
+La l´ogica estrat´egica del esfuerzo
+
+      Supongamos que todos acuerdan estudiar un tiempo determinado para el
+ finaralm_poadge.pfonrgma que no sea demasiado para nadie.
+
+      El acuerdo parece conveniente:
+             nadie se esfuerza en exceso;
+             todos evitan una “carrera” innecesaria por subir el promedio.
+
+      Pero cada estudiante tiene un incentivo para romper el acuerdo:
+             estudiar un poco m´as que los dem´as;
+             mejorar su posici´on relativa en la evaluacio´n.
+
+      El problema es que todos piensan lo mismo.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     9 / 100
+                                                                                       Motivaci´on
+
+Resultado: una carrera estrat´egica
+
+      Si todos aumentan su esfuerzo, nadie mejora realmente su posici´on relativa.
+ final_pag.png
+
+      El resultado final puede ser:
+             m´as horas de estudio;
+             m´as presio´n;
+             el mismo orden relativo de notas.
+
+     Leccio´n estrat´egica:
+     una decisi´on individual razonable puede generar un mal resultado colectivo.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  10 / 100
+                                                                                       Motivaci´on
+
+Ejemplo: “no pudimos rendir la prueba”
+
+      Dos estudiantes que viven fuera de Santiago y se movilizan en autom´ovil, con
+ finahlis_tporaigal.pdnegbuen rendimiento, no se preparan para el examen final de un
+
+      ramo debido a que se confiaron y decidieron viajar un fin de semana fuera de
+      la ciudad.
+      Para evitar rendir el examen entregan una excusa comu´n:
+
+             tuvieron un problema en el camino a la universidad: pincharon un neum´atico y
+             no ten´ıan repuesto.
+
+      El profesor, en su gran benevolencia, acepta tomar una prueba recuperativa.
+      Pero los evalu´a en salas separadas.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  11 / 100
+                                                                                       Motivaci´on
+
+La pregunta estrat´egica
+
+ finaLla_pprauge.bpanrgecuperativa tiene dos partes:
+             una pregunta f´acil;
+             una pregunta decisiva.
+
+      La pregunta decisiva es:
+                               ¿Cu´al fue el neum´atico que se pinch´o?
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                        Microeconom´ıa II  12 / 100
+                           Motivaci´on
+
+Dos lecciones
+
+El profesor tambi´en es un jugador estrat´egico: puede anticipar que los
+estudiantes intentan coordinar una excusa.
+
+finMalir_arpahga.cpiangadelante
+   Una buena estrategia exige anticipar las futuras jugadas del otro.
+
+ Los estudiantes debieron preguntarse:
+        ¿co´mo podr´ıa reaccionar el profesor?
+        ¿qu´e pregunta podr´ıa usar para comprobar la historia?
+
+Razonar hacia atr´as
+
+Una buena estrategia debe prever consecuencias futuras, es decir, elegir hoy
+considerando esas consecuencias.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II               13 / 100
+                                                                                       Motivaci´on
+
+Ejemplo: la maldad de un profesor
+
+ finaMlu_cphaogs.pprnogfesores establecen reglas estrictas:
+             no aceptar trabajos atrasados;
+             no tomar pruebas recuperativas sin justificacio´n formal.
+
+      A primera vista, esto puede parecer poco flexible.
+      Pero hay una raz´on estrat´egica:
+
+             es dif´ıcil distinguir una excusa razonable de una excusa oportunista.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     14 / 100
+                                                                                       Motivaci´on
+
+El problema de aceptar excepciones
+
+      Si el profesor acepta una excepci´on, puede parecer justo en ese caso.
+      Pero tambi´en crea un incentivo:
+ final_pag.png
+
+             otros estudiantes pueden intentar obtener el mismo beneficio.
+      El problema es acumulativo:
+
+             m´as solicitudes
+             excusas cada vez menos verificables
+             p´erdida de sentido de las fechas y reglas
+
+           Idea estrat´egica
+           la flexibilidad individual puede debilitar la regla colectiva.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     15 / 100
+                           Motivaci´on
+
+Compromiso cre´ıble
+
+finaUln_apafogr.mpangde evitar el problema de las excepciones es comprometerse de
+     antemano.
+
+     Por ejemplo:
+            anunciar desde el inicio que no habr´a excepciones
+            respaldarse en una regla institucional
+            aplicar el mismo criterio para todos
+
+     Esto reduce la tentaci´on de ceder caso a caso.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                    16 / 100
+                                                                                       Motivaci´on
+
+Reputacio´n como estrategia
+
+ finaSli _npoaegx.ipstneguna regla institucional clara, el profesor puede construir
+      reputaci´on.
+      Por ejemplo:
+             rechazar algunas solicitudes;
+             aplicar consistentemente la regla;
+             ser percibido como estricto.
+      Esto puede ser inc´omodo en el corto plazo, pero en el largo plazo menos
+      estudiantes intentar´an usar excusas estrat´egicas.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     17 / 100
+                                                                                       Motivaci´on
+
+Sen˜ales en decisiones personales
+
+      En muchas interacciones personales queremos mostrar informaci´on positiva
+      sobre nosotros. Pero la otra persona sabe que podemos intentar mostrar solo
+      lo favorable.
+      Entonces aparece un problema estrat´egico:
+ final_p¿aqgu.´epningformacio´n es verdadera?
+
+             ¿qu´e informacio´n fue cuidadosamente seleccionada?
+             ¿qu´e sen˜ales son realmente cre´ıbles?
+
+           Sen˜ales cre´ıbles
+
+           Una sen˜al es m´as cre´ıble cuando implica algu´n costo o sacrificio. Esto
+           puede revelar informaci´on privada.
+
+Filtrar informaci´on: screening
+
+A veces no basta con observar lo que otro dice. Se puede disen˜ar una
+situaci´on para que otra persona revele informaci´on.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II        18 / 100
+                                                                                       Motivaci´on
+
+Conexio´n con oligopolios
+
+      Veremos que en mercados oligop´olicos ocurre algo similar a todos los
+      ejemplos anteriores: las decisiones dependen de lo que otros hacen,
+ final_pag.png
+      creen o esperan.
+      Veremos que una empresa no decide precio o cantidad en aislamiento.
+      Debe preguntarse:
+
+             ¿qu´e har´an mis competidores?
+             ¿co´mo reaccionar´an si cambio mi precio?
+             ¿puedo comprometerme cre´ıblemente con una accio´n?
+
+      Por eso la teor´ıa de juegos ser´a una herramienta central para estudiar
+      oligopolios.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     19 / 100
+                             Definiciones
+
+Contenido:
+
+1 Motivaci´on
+final_pag.png
+2 Definiciones
+
+3 El dilema del prisionero
+
+4 Juegos consecutivos
+      M´as de dos jugadores
+
+5 Lecturas
+
+Cristian Mundaca C´aceres    Teor´ıa de Juegos  Microeconom´ıa II  20 / 100
+                           Definiciones
+
+Definiciones
+
+final_pag.png
+   Juego
+
+   Un juego es una situacio´n cualquiera en la cual los individuos o las empre-
+   sas deben elegir estrategias, y el resultado final depender´a de la estrategia
+   que elija cada persona. Todos los juegos comparten tres elementos: ju-
+   gadores,estrategias, pagos.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                    21 / 100
+                           Definiciones
+
+Definiciones
+
+   Jugadores
+final_pag.png
+
+         Cada una de las personas, empresas, pa´ıses, etc. que toma decisiones
+         en un juego.
+
+         Son capaces de elegir una acci´on de entre un conjunto de estrategias
+         que posiblemente podr´ıan emprender.
+
+         La identidad espec´ıfica de los jugadores es irrelevante.
+
+         Se supone que cada jugador elige el curso de acci´on que le
+         producir´a el resultado m´as favorable, despu´es de tomar en
+         cuenta las acciones del contrincante.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                 22 / 100
+                           Definiciones
+
+Definiciones
+
+   Estrategias
+finCaald_apaugn.opdneg los cursos de acci´on que puede seguir un jugador durante un
+
+   juego.
+
+   Pagos
+         Resultado final que alcanzan los jugadores cuando termina un juego.
+         Normalmente se medir´a los pagos en t´erminos de la utilidad
+         obtenida.
+         Los jugadores prefieren los pagos que proporcionan m´as utilidad en
+         lugar de los que proporcionan menos.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                      23 / 100
+                           Definiciones
+
+Notacio´n
+
+     Por lo general no ser´a necesario expresar un juego empleando notaci´on
+finafolr_mpaalg. .Spingembargo, para presentar resultados de forma compacta, se
+
+     denotar´a un juego J entre dos jugadores A y B como:
+
+                                  J [SA, SB, UA(a, b), UB(a, b)]
+
+     donde:
+            SA y SB representan, respectivamente, el conjunto de estrategias de los
+            jugadores A y B.
+            UA y UB representan la utilidad que obtienen los jugadores cuando A y B
+            eligen estrategias concretas (a ∈ SA, b ∈ SB).
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                      24 / 100
+                           Definiciones
+
+Equilibrio de Nash
+
+   Estrategia de equilibrio de Nash
+
+   Un par de estrategias (a∗, b∗) representa una soluci´on de equilibrio para un
+finjuaelg_opadge.dponsgjugadores si a∗ es una estrategia ´optima de A contra b∗, y si
+
+   b∗ es una estrategia ´optima de B contra a∗.
+
+En t´erminos formales, un par de estrategias constituye un equilibrio de Nash
+si al mismo tiempo se cumple:
+
+                         UA(a∗, b∗) ≥ UA(a′, b∗) ∀ a′ ∈ SA
+                         UB(a∗, b∗) ≥ UB(a∗, b′) ∀ b′ ∈ SB
+
+No todos los juegos tienen un par de estrategias de equilibrio de Nash.
+Adem´as, en algunos casos, un juego puede tener mu´ltiples equilibrios, algunos
+de los cuales son m´as plausibles que otros. Algunos equilibrios de Nash
+pueden no ser especialmente deseables para los jugadores.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                        25 / 100
+                           Definiciones
+
+Matriz de pagos
+
+     Matriz de pagos: representa un juego simult´aneo mostrando las estrategias
+     disponibles para cada jugador y el resultado asociado a cada combinaci´on de
+     estrategias.
+final_pag.png
+     En cada celda, el par ordenado (a, b) representa, respectivamente, el pago del
+     jugador A y del jugador B. Lo importante no es el valor absoluto de los
+     pagos, sino el orden de preferencias que estos representan.
+
+                                               Jugador B
+
+                           Izquierda           Derecha
+
+               Arriba                    1, 2             0, 1
+Jugador A
+                                         2, 1             1, 0
+               Abajo
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                    Microeconom´ıa II  26 / 100
+                                   Definiciones
+
+Estrategia dominante
+
+Un jugador tiene una estrategia dominante si esta es ´optima independiente
+de lo que haga el otro jugador.
+
+final_pag.png                                          Jugador B
+
+                                   Izquierda           Derecha
+
+                           Arriba                1, 2             0, 1
+
+Jugador A
+
+                           Abajo                 2, 1             1, 0
+
+Si A juega Arriba, B prefiere Izquierda: 2 > 1.
+Si A juega Abajo, B prefiere Izquierda: 1 > 0.
+Por tanto, Izquierda es estrategia dominante para B.
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos                    Microeconom´ıa II  27 / 100
+                                   Definiciones
+
+Respuesta de A
+
+Una vez que se sabe la estrategia dominante de B, es posible analizar lo que
+har´a A:
+
+                                                     Jugador B
+
+final_pag.png                      Izquierda           Derecha
+
+                           Arriba                1, 2  0, 1
+
+Jugador A
+
+                           Abajo                 2, 1  1, 0
+
+B tiene estrategia dominante: Izquierda.               Abajo : 2
+Dado que B juega Izquierda, A compara:
+
+                             Arriba : 1 vs.
+
+La mejor respuesta de A es Abajo.
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos              Microeconom´ıa II  28 / 100
+                           Definiciones
+
+Estrategia dominada
+
+finaDli_repmagos.pqnuge una estrategia est´a dominada si existe otra estrategia que
+     entrega un pago mayor para el jugador, independiente de lo que haga el rival.
+     En ese caso, un jugador racional no deber´ıa elegir la estrategia dominada.
+     La idea es simple:
+
+               si una estrategia siempre es peor que otra, puede descartarse.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  29 / 100
+                                                                                      Definiciones
+
+Eliminaci´on iterada de estrategias dominadas
+
+      La eliminaci´on iterada consiste en descartar estrategias dominadas paso a
+ finapla_sop.ag.png
+
+      Primero se elimina una estrategia que nunca ser´ıa ´optima para un jugador.
+      Luego se analiza el juego reducido:
+
+             pueden aparecer nuevas estrategias dominadas
+             el proceso se repite hasta que no sea posible eliminar m´as estrategias
+      Esta herramienta permite simplificar algunos juegos antes de buscar
+      Equilibrios de Nash.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  30 / 100
+                                                                                      Definiciones
+
+Advertencia: dominancia estricta y d´ebil
+
+      En este curso usaremos principalmente dominancia estricta.
+ final_pag.png
+
+      Una estrategia est´a estrictamente dominada si siempre entrega un pago
+      menor que otra estrategia.
+      Hay que tener cuidado con la dominancia d´ebil:
+
+             puede depender del orden de eliminacio´n;
+             puede eliminar equilibrios relevantes.
+      Por eso, para efectos pr´acticos, partiremos eliminando solo estrategias
+      estrictamente dominadas.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                     31 / 100
+                           Definiciones
+
+Equilibrio de Nash
+
+     El equilibrio de estrategia dominante puede ser demasiado exigente.
+
+final_pEagn.lpunggar de que la elecci´on de A sea ´optima para todas las elecciones de
+            B, podemos exigir que sea ´optima en el caso de elecciones ´optimas de B.
+
+                                               Jugador B
+
+                           Izquierda           Derecha
+
+               Arriba                    2, 1             0, 0
+Jugador A
+                                         0, 0             1, 2
+               Abajo
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                    Microeconom´ıa II  32 / 100
+                                     Definiciones
+
+Equilibrio de Nash
+
+                                                         Jugador B
+
+                                     Izquierda           Derecha
+
+final_pag.png                Arriba                2, 1             0, 0
+                  Jugador A  Abajo
+
+                                                   0, 0             1, 2
+
+Si A elige Arriba, lo mejor que puede hacer B es escoger Izquierda. De la
+misma forma, si B escoge Izquierda, lo mejor que puede hacer A es escoger
+Arriba. Es decir, el par (Arriba, Izquierda) es un Equilibrio de Nash.
+
+De la misma forma, puede repetirse el an´alisis y concluir que el par (Abajo,
+Derecha) tambi´en es un Equilibrio de Nash.
+
+Cristian Mundaca C´aceres            Teor´ıa de Juegos                    Microeconom´ıa II  33 / 100
+                                                                                      Definiciones
+
+Problemas del Equilibrio de Nash
+
+Dada la definici´on de Equilibrio de Nash, es posible hallar casos en lo que
+existen mu´ltiples equilibrios o ninguno.
+
+                                                                                                    Jugador B
+
+final_pag.png                      Izquierda
+
+                                                                                                    Derecha
+
+                           Arriba  0, 0                                                             0, −1
+                                                                                                    −1, 3
+Jugador A
+
+                           Abajo   1, 0
+
+Si el jugador A elige Arriba, el jugador B elegir´a Izquierda. Pero si el
+jugador B elige Izquierda, el jugador A elegir´a Abajo.
+
+Del mismo modo, si el jugador A elige Abajo, el jugador B elegir´a Derecha.
+Pero si el jugador B elige Derecha, el jugador A elegir´a Arriba.
+
+En conclusi´on, para este juego no existe equilibrio de Nash.
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos                                                           Microeconom´ıa II  34 / 100
+                           Definiciones
+
+Ejemplo: Cachipu´n
+
+final_pag.png
+     Suponga el juego del cachipu´n entre dos jugadores. En este caso los pagos
+     indican que el perdedor pagar´a un d´olar al ganador siguiendo la jerarqu´ıa
+     habitual (la piedra rompe las tijeras, las tijeras cortan el papel y el papel
+     envuelve la piedra). Adem´as, nadie recibe pago si ambos escogen lo mismo.
+
+        a. Representar juego mediante matriz de pagos.
+        b. Determinar si existe equilibrio de estrategia dominante.
+        c. Hallar, si existe, todos los Equilibrios de Nash del juego.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  35 / 100
+                                   Definiciones
+
+Ejemplo: Cachipu´n
+
+ a. En primer lugar armamos la matriz de pagos ubicando las estrategias
+     disponibles para cada jugador y luego, en las respectivas intersecciones,
+
+finaplo_sipcaiogn.apmngos los pagos dados por el enunciado.
+
+                                                 Jugador B
+
+                           Piedra                Tijeras  Papel
+
+Piedra                     0, 0                  1, −1    −1, 1
+
+Jugador A Tijeras          −1, 1                 0, 0     1, −1
+
+Papel                      1, −1                 −1, 1    0, 0
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos             Microeconom´ıa II  36 / 100
+                           Definiciones
+
+Ejemplo: Cachipu´n
+
+ b. De la misma matriz es posible ver que no existen equilibrios de estrategias
+finadlo_mpiangan.tpensgpues ni A ni B poseen una estrategia que sea preferida ante
+
+     cualquier estrategia del rival.
+
+ c. Tras concluir que no existe equilibrio en estrategias dominantes, puede
+     realizarse la bu´squeda de un Equilibrio de Nash.
+     Al analizar cada combinaci´on de estrategias, se observa que no existe ningu´n
+     resultado en el cual ambos jugadores est´en jugando simult´aneamente una
+     mejor respuesta a la estrategia del rival.
+
+     Por tanto, el juego no posee Equilibrio de Nash en estrategias puras.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  37 / 100
+                                                                                      Definiciones
+
+Ejemplo: Guerra de los sexos
+
+ final_pag.png
+      Un marido (A) y su esposa (B) est´an haciendo planes para sus vacaciones. A
+      prefiere ir a la montan˜a y B prefiere ir a la playa. Los dos jugadores prefieren
+      pasar las vacaciones juntos, en lugar de separados.
+         a. Representar el juego mediante matriz de pagos.
+         b. Determinar si existe equilibrio de estrategia dominante.
+          c. Hallar, si existe, todos los equilibrios de Nash.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  38 / 100
+                                                                                      Definiciones
+
+Ejemplo: Guerra de los sexos
+
+ a. En primer lugar armamos la matriz de pagos ubicando las estrategias
+     disponibles para cada jugador y luego, en las respectivas intersecciones,
+     posicionamos los pagos. Recordemos que los pagos deben representar las
+
+finaplre_fpearegn.cpiansgde cada jugador.
+
+                                                                                                          Jugador B
+
+                                                                                                    Montan˜a  Playa
+
+                           Montan˜a                                                                 2, 1             0, 0
+
+Jugador A
+
+                           Playa                                                                    0, 0             1, 2
+
+b. De la misma matriz vemos que no existen equilibrios de estrategias
+   dominantes pues ni A ni B poseen una estrategia que sea preferida ante
+   cualquier estrategial del rival.
+
+Cristian Mundaca C´aceres            Teor´ıa de Juegos                                                                     Microeconom´ıa II  39 / 100
+                                 Definiciones
+
+                                 Jugador B
+
+                           Montan˜a            Playa
+
+           Montan˜a        2, 1                0, 0
+
+Jugador A
+
+           Playa           0, 0                1, 2
+
+final_pag.png
+
+Tras concluir que no existe equilibrio en estrategias dominantes, puede realizarse
+la bu´squeda de un Equilibrio de Nash:
+
+      Si el jugador B elige Montan˜a, la mejor respuesta del jugador A es
+      Montan˜a; y, dado que A elige Montan˜a, la mejor respuesta de B tambi´en es
+      Montan˜a. Por tanto, (Montan˜a, Montan˜a) es un Equilibrio de Nash.
+
+Si el jugador B elige Playa, la mejor respuesta del jugador A es Playa; y,
+dado que A elige Playa, la mejor respuesta de B tambi´en es Playa. Por
+tanto, (Playa, Playa) es un Equilibrio de Nash.
+
+Por lo tanto concluimos que existen dos Equilibrios de Nash.
+
+Cristian Mundaca C´aceres            Teor´ıa de Juegos  Microeconom´ıa II   40 / 100
+                           Definiciones
+
+Ejemplo eliminaci´on iterada estrategia dominada
+
+A partir de la siguiente matriz de pagos que representa un juego hallaremos
+un Equilibrio de Nash mediante eliminaci´on iterada de estrategias dominadas.
+
+                                                      Jugador B
+
+final_pag.png                            Izquierda    Derecha
+
+                           Arriba        4, 0                    3, 1
+
+Jugador A
+
+                           Abajo         2, 2                    1, 3
+
+Al analizar las estrategias disponibles para A, vemos que Abajo est´a
+estrictamente dominado por Arriba. Por lo tanto sabemos que, sin
+importar lo que escoja B, A escoger´a Arriba.
+
+An´alogamente, vemos que para B, Derecha es estrategia estrictamente
+dominante sobre Izquierda. Por lo tanto, independiente lo que escoja A, B
+escoger´a Derecha.
+
+Finalmente, el u´nico Equilibrio de Nash es (Arriba, Derecha).
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos                   Microeconom´ıa II  41 / 100
+                              Definiciones
+
+Ejemplo eliminaci´on iterada estrategia dominada
+
+                                                         Jugador B
+
+                              L                     C     D
+
+final_pag.png F               4, 2                  1, 3  0, 1
+
+Jugador A G                   3, 1                  2, 2  1, 0
+
+                           H  0, 4                  0, 0  0, 3
+
+En primer lugar, vemos que para el Jugador A, la estrategia H es estrictamente dominada
+por G, por lo tanto la eliminamos del an´alisis.
+
+En segundo lugar, de la restante matriz, para el Jugador B, la estrategia D, es
+estrictamente dominada por C y L.
+
+En tercer lugar, vemos que para el Jugador B, la estrategia L es estrictamente dominada
+por C.
+
+Finalmente, de las opciones restantes, podemos concluir que el Equilibrio de Nash que nace
+de este proceso es el par (G, C).
+
+Cristian Mundaca C´aceres        Teor´ıa de Juegos        Microeconom´ıa II  42 / 100
+                             El dilema del prisionero
+
+Contenido:
+
+1 Motivaci´on
+final_pag.png
+2 Definiciones
+
+3 El dilema del prisionero
+
+4 Juegos consecutivos
+      M´as de dos jugadores
+
+5 Lecturas
+
+Cristian Mundaca C´aceres    Teor´ıa de Juegos         Microeconom´ıa II  43 / 100
+                                                                       El dilema del prisionero
+
+El dilema del prisionero
+
+      El dilema del prisionero muestra un problema central del Equilibrio de
+ finaNla_spha: g.png
+
+             puede predecir decisiones racionales individualmente
+             pero no necesariamente resultados eficientes en sentido de Pareto
+      Suponga que dos personas son interrogadas por separado por haber cometido
+      un delito.Cada una debe decidir entre:
+             confesar
+             no confesar
+
+      Ninguna puede coordinar su decisi´on con la otra.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  44 / 100
+                                                                       El dilema del prisionero
+
+Dilema del prisionero: matriz de pagos
+
+final_pag.png                                    Jugador B
+                                         Confesar No Confesar
+                               Confesar
+                 Jugador A               −3, −3                                                  0, −6
+
+                           No Confesar   −6, 0                                                   −1, −1
+
+Los pagos representan la utilidad de cada jugador.
+Para simplificar, se supone que la utilidad es la negativa del tiempo de prisi´on.
+
+Cristian Mundaca C´aceres                Teor´ıa de Juegos                                       Microeconom´ıa II  45 / 100
+                                                                       El dilema del prisionero
+
+Lectura de la matriz
+
+Si ambos confiesan, cada uno recibe:
+                                           (−3, −3)
+
+final_pag.png
+     Si A confiesa y B no confiesa:
+
+                                     (0, −6)
+
+A queda libre y B recibe la pena m´as alta.
+
+Si A no confiesa y B confiesa:
+
+                                     (−6, 0)
+
+A recibe la pena m´as alta y B queda libre.
+
+Si ambos deciden no confesar, cada uno recibe:
+                                           (−1, −1)
+
+Cristian Mundaca C´aceres            Teor´ıa de Juegos                                           Microeconom´ıa II  46 / 100
+                                                                       El dilema del prisionero
+
+Mejor respuesta del jugador A
+
+Supongamos que el jugador B decide no confesar.
+
+En ese caso, A compara:
+
+                           Confesar : 0 vs. No Confesar : −1
+
+final_pag.png
+
+Por tanto, si B no confiesa, la mejor respuesta de A es:
+                                           confesar.
+
+Ahora supongamos que B decide confesar.
+
+A compara:
+
+                           Confesar : −3 vs. No Confesar : −6
+
+Por tanto, si B confiesa, la mejor respuesta de A tambi´en es:
+
+                           confesar.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  47 / 100
+                                                                       El dilema del prisionero
+
+Confesar como estrategia dominante
+
+     Para el jugador A:       confesar es mejor si B confiesa
+final_pag.png              y tambi´en es mejor si B no confiesa.
+
+Por lo tanto:
+
+                           Confesar es estrategia dominante para A.
+
+Por simetr´ıa, ocurre lo mismo con el jugador B:
+                    Confesar es estrategia dominante para B.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  48 / 100
+                                                                       El dilema del prisionero
+
+Equilibrio de Nash
+
+Como ambos jugadores tienen la misma estrategia dominante, el resultado
+
+esperado es:
+
+final_pag.png              (Confesar, Confesar)
+
+En ese resultado, los pagos son:
+                                           (−3, −3)
+
+Este resultado es un Equilibrio de Nash.
+
+Ningu´n jugador puede mejorar su situaci´on cambiando unilateralmente su
+decisio´n, dado lo que hizo el otro.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  49 / 100
+                                                                       El dilema del prisionero
+
+El dilema: racionalidad individual y eficiencia
+
+      El problema es que el resultado de equilibrio no es el mejor resultado
+      conjunto.
+      Si ambos pudieran coordinarse y negar, obtendr´ıan:
+ final_pag.png
+
+                                                 (−1, −1)
+
+      Este resultado mejora el bienestar de ambos respecto de:
+
+                                                 (−3, −3)
+
+Por tanto:
+
+                           (No Confesar, No Confesar)
+
+es eficiente en sentido de Pareto.
+
+Pero no es estable si cada jugador decide individualmente.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos           Microeconom´ıa II                         50 / 100
+                                                                       El dilema del prisionero
+
+Ineficiencia del equilibrio
+
+El equilibrio:
+
+                           (Confesar, Confesar)
+
+finaels _inpeafgic.iepnntge en sentido de Pareto.
+
+Existe otro resultado:
+
+                           (No Confesar, No Confesar)
+
+que mejora la situaci´on de ambos jugadores.
+
+Sin embargo, cada jugador tiene incentivos individuales para desviarse.
+
+la racionalidad individual no garantiza eficiencia colectiva.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  51 / 100
+                                                                       El dilema del prisionero
+
+Aplicacio´n econo´mica: acuerdos y colusi´on
+
+      El dilema de los presos se aplica a muchos fen´omenos econ´omicos y pol´ıticos.
+ final_pag.png
+
+      Por ejemplo, en un posible acuerdo entre empresas:
+             no confesar puede interpretarse como respetar el acuerdo
+             confesar puede interpretarse como desviarse del acuerdo.
+
+      Aunque mantener el acuerdo podr´ıa beneficiar a ambas partes, cada empresa
+      puede tener incentivos a desviarse.
+      Esta l´ogica ser´a importante para entender problemas de competencia y
+      oligopolio.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  52 / 100
+                                                                       El dilema del prisionero
+
+Leccio´n del dilema del prisionero
+
+      El dilema del prisionero permite distinguir tres ideas clave:
+ final_pag.png
+
+             equilibrio de Nash;
+             estrategia dominante;
+             eficiencia de Pareto.
+      El equilibrio de Nash describe una situaci´on estable desde el punto de vista
+      individual.
+      Pero esa estabilidad no implica necesariamente eficiencia social.
+      Esta tensi´on ser´a central para estudiar mercados con pocos competidores.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  53 / 100
+                           El dilema del prisionero
+
+Juegos repetidos
+
+     En el dilema del prisionero analizado anteriormente, los jugadores se reun´ıan
+     una sola vez.
+final_pag.png
+     ¿Co´mo cambiar´ıa la situaci´on si el mismo juego se repite en el tiempo?
+
+     En un juego repetido, cada jugador puede:
+            castigar una mala conducta pasada
+            premiar la cooperacio´n
+            construir una reputacio´n
+
+   la repetici´on genera nuevas posibilidades estrat´egicas
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos         Microeconom´ıa II  54 / 100
+                                                                       El dilema del prisionero
+
+Cooperaci´on y reputaci´on
+
+      Si un jugador coopera hoy, puede inducir cooperaci´on futura.
+ final_pag.png
+
+      Si un jugador se desv´ıa hoy, puede ser castigado en las rondas siguientes.
+
+     En juegos repetidos, cada jugador tiene incentivos a pensar no solo
+     en el pago inmediato. Tambi´en debe considerar:
+
+           c´omo afectar´a su conducta actual a la conducta futura del rival
+           qu´e reputaci´on est´a construyendo
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                  55 / 100
+                                                                       El dilema del prisionero
+
+Nu´mero finito o indefinido de repeticiones
+
+      La viabilidad de la cooperaci´on depende de si el juego se repite:
+ final_pag.png
+
+             un nu´mero fijo y conocido de veces
+             o un nu´mero indefinido de veces
+      Esta diferencia es clave porque afecta la posibilidad de castigar o premiar
+      conductas futuras.
+      En este caso es necesario preguntarse
+           ¿existe una ronda futura que permita castigar una desviaci´on actual?
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                  56 / 100
+                                                                       El dilema del prisionero
+
+Juego repetido un nu´mero fijo de veces
+
+ finaSlu_ppoangg.apmnogs que el dilema de los presos se juega, por ejemplo, 10 veces.
+      En la ronda 10, ambos jugadores saben que el juego termina.
+      Como no habr´a una ronda posterior:
+             no existe posibilidad de castigar una desviacio´n
+             la u´ltima ronda se parece a un juego jugado una sola vez
+      Por tanto, en la u´ltima ronda se espera que cada jugador elija la
+      estrategia dominante.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                  57 / 100
+                                                                       El dilema del prisionero
+
+Induccio´n hacia atr´as
+
+Si nadie coopera en la u´ltima ronda, entonces surge una nueva pregunta:
+
+                           ¿por qu´e cooperar en la penu´ltima?
+
+final_pag.png
+
+Si en la ronda 9 no habr´a cooperaci´on futura, tampoco hay incentivo para
+cooperar ah´ı.
+
+El mismo razonamiento se aplica a la ronda 8, luego a la 7, y as´ı
+sucesivamente.
+
+Si el nu´mero de rondas es fijo y conocido, la cooperaci´on se deshace desde
+el final.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  58 / 100
+                                                                       El dilema del prisionero
+
+Por qu´e se abandona la cooperaci´on
+
+ finaLla_cpoaogp.eprnagci´on se sostiene porque cada jugador espera que cooperar hoy
+      genere cooperaci´on futura.
+      Pero si existe una u´ltima ronda conocida, en esa ronda ya no hay futuro
+      estrat´egico. Entonces, nadie tiene incentivos a cooperar en la u´ltima ronda.
+      Al anticipar esto, tampoco hay incentivos a cooperar en la ronda anterior.
+      As´ı, la cooperaci´on comienza a abandonarse desde el final del juego.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  59 / 100
+                                                                       El dilema del prisionero
+
+Juego repetido un nu´mero indefinido de veces
+
+      Si el juego se repite un nu´mero indefinido de veces, la situaci´on cambia.
+ final_pag.png
+
+      Ahora siempre puede existir una ronda futura.
+      Por tanto, un jugador puede influir en la conducta futura del rival:
+
+             si coopera hoy, puede inducir cooperacio´n futura
+             si no coopera hoy, puede ser castigado man˜ana
+
+     Con nu´mero indefinido de repeticiones
+     la posibilidad de futuro puede sostener la cooperaci´on.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                  60 / 100
+                                                                       El dilema del prisionero
+
+Amenaza de castigo y eficiencia
+
+      Si ambos jugadores valoran suficientemente los pagos futuros, pueden
+ finasols_tpeanger.plangcooperaci´on.
+
+      La amenaza de castigo hace menos atractiva la desviaci´on presente.
+      En ese caso, cooperar puede ser m´as conveniente que obtener una ganancia
+      inmediata y perder cooperaci´on futura.
+
+     En juegos repetidos indefinidamente, puede mantenerse un resultado
+     eficiente en sentido de Pareto.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  61 / 100
+                                                                       El dilema del prisionero
+
+Estrategia “ojo por ojo”
+
+     Una estrategia simple en juegos repetidos es la estrategia ojo por ojo.
+
+     Su regla es:
+final_peang.lapnprgimera ronda, cooperar
+
+            despu´es, hacer lo mismo que hizo el rival en la ronda anterior
+
+     Si el rival cooper´o, se coopera.
+
+     Si el rival no cooper´o, se responde no cooperando.
+
+     Esta estrategia se caracteriza por:
+            castigar inmediatamente la no cooperacio´n
+            permite volver a cooperar
+
+     Permite sostener la cooperaci´on en el dilema del prisionero repetido
+     indefinidamente.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                     Microeconom´ıa II  62 / 100
+                             Juegos consecutivos
+
+Contenido:
+
+1 Motivaci´on
+final_pag.png
+2 Definiciones
+
+3 El dilema del prisionero
+
+4 Juegos consecutivos
+      M´as de dos jugadores
+
+5 Lecturas
+
+Cristian Mundaca C´aceres    Teor´ıa de Juegos    Microeconom´ıa II  63 / 100
+                                                                           Juegos consecutivos
+
+Juegos consecutivos
+
+      Hasta ahora hemos analizado juegos en los que los jugadores actu´an
+ finasilm_uplat´agn.epanmg ente.
+
+      Sin embargo, en muchos juegos un jugador actu´a primero y el otro responde.
+      Este tipo de juegos es especialmente importante en econom´ıa:
+
+             una empresa puede moverse primero;
+             otra puede observar esa decisio´n;
+             luego decide co´mo responder.
+
+      Un ejemplo relevante ser´a el modelo de Stackelberg, donde una empresa
+      actu´a como l´ıder y otra como seguidora.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  64 / 100
+                           Juegos consecutivos
+
+Un juego consecutivo
+
+Consideremos el siguiente juego:
+      En la primera etapa, el jugador A elige Arriba o Abajo.
+      Luego, el jugador B observa la elecci´on de A y elige Izquierda o Derecha.
+
+ finaLla_dpiafegr.epnnciga central con un juego simult´aneo es que B sabe lo que eligi´o A
+      antes de decidir.
+
+                                                      Jugador B
+
+                                   Izquierda          Derecha
+
+                           Arriba               1, 9             1, 9
+
+Jugador A
+
+                           Abajo                0, 0             2, 1
+
+Si el juego se mira solo como matriz, aparecen dos Equilibrios de Nash:
+(Arriba, Izquierda) y (Abajo, Derecha)
+
+Pero esta matriz no muestra el orden temporal de las decisiones.
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos                   Microeconom´ıa II  65 / 100
+                                                                           Juegos consecutivos
+
+Limitacio´n de la matriz de pagos
+
+ finaLla_mpaagtr.izpndge pagos resume resultados posibles.
+      Sin embargo, en un juego consecutivo la matriz puede ocultar informaci´on
+      clave:
+             qui´en mueve primero;
+             qui´en observa la decisi´on anterior;
+             qu´e decisiones son realmente razonables despu´es de observar.
+      Por eso, en juegos consecutivos suele ser m´as u´til representar el juego en
+      forma extensiva.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                 66 / 100
+                           Juegos consecutivos
+
+Forma extensiva
+
+     La forma extensiva representa un juego mediante un ´arbol de decisi´on.
+final_pag.png
+
+     Esta representaci´on permite observar:
+            el orden en que juegan los jugadores;
+            las decisiones disponibles en cada etapa;
+            los pagos finales asociados a cada camino.
+
+     En este juego:
+
+                       A mueve primero ⇒ B observa y responde.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos    Microeconom´ıa II             67 / 100
+                                                                           Juegos consecutivos
+
+Juego en forma extensiva
+
+final_pag.png              Arriba  Jugador B                                                               (1, 9)
+                                      elige Izquierda                                                      (1, 9)
+           Jugador A                                                                                       (0, 0)
+               elige                             Derecha
+
+                           Abajo                                                                Izquierda
+
+                                   Jugador B Derecha                                                       (2, 1)
+                                      elige
+
+Cada camino del ´arbol termina en un par de pagos.
+El primer nu´mero corresponde al pago de A y el segundo al pago de B.
+
+Cristian Mundaca C´aceres          Teor´ıa de Juegos                                                       Microeconom´ıa II  68 / 100
+                                                                           Juegos consecutivos
+
+Resolver el juego: mirar desde el final
+
+Los juegos consecutivos se analizan empezando desde el final del
+´arbol.
+
+     Supongamos que A ya eligi´o Arriba.
+
+final_pSaigB.penlgige Izquierda, el resultado es (1, 9).
+            Si B elige Derecha, el resultado es (1, 9).
+
+En este caso, para B ambas opciones entregan el mismo pago: 9
+Por tanto, si A eligi´o Arriba, a B le da igual elegir Izquierda o Derecha.
+
+Ahora supongamos que A ya eligi´o Abajo.
+
+      Si B elige Izquierda, el resultado es (0, 0).
+      Si B elige Derecha, el resultado es (2, 1).
+
+En ese caso, B compara entre 0 y 1.
+
+Por lo tanto, si A eligi´o Abajo, la mejor respuesta de B es Derecha. Esto
+genera el resultado:
+
+                                (Abajo, Derecha) = (2, 1).
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                    Microeconom´ıa II  69 / 100
+                                                                           Juegos consecutivos
+
+Induccio´n hacia atr´as
+
+      El procedimiento anterior se conoce como inducci´on hacia atr´as.
+      Consiste en:
+
+             empezar desde las decisiones finales;
+ final_piadge.nptinfigcar qu´e har´a racionalmente cada jugador;
+
+             retroceder hasta la primera decisio´n del juego.
+      En este ejemplo:
+
+                  B responde racionalmente ⇒ A anticipa esa respuesta
+      Por eso, el resultado razonable del juego es:
+
+                                            (Abajo, Derecha)
+
+     Equilibrio
+
+     El resultado que se obtiene cuando todos los jugadores razonan de esta
+     forma se denomina equilibrio por inducci´on hacia atr´as.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                 70 / 100
+                           Juegos consecutivos
+
+Una advertencia
+
+finaEln_lpaamg.apynogr´ıa de los ejemplos simples, la inducci´on hacia atr´as entrega un
+     u´nico resultado.
+
+     Sin embargo, pueden existir casos excepcionales en que un jugador sea
+     indiferente entre dos o m´as acciones.
+
+     En esos casos, puede haber m´as de un equilibrio por inducci´on hacia atr´as.
+
+     Por tanto, el procedimiento sigue siendo el mismo, pero el resultado puede no
+     ser u´nico.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos    Microeconom´ıa II  71 / 100
+                                                                           Juegos consecutivos
+
+Induccio´n hacia atr´as y Equilibrio de Nash
+
+finTaold_oparegs.upltnagdo obtenido por inducci´on hacia atr´as es compatible con la
+   l´ogica del Equilibrio de Nash.
+   Pero no todo Equilibrio de Nash es igualmente razonable en un juego con-
+   secutivo.
+
+     La razo´n es que algunos equilibrios pueden depender de amenazas que no
+     ser´ıan ´optimas si realmente llegara el momento de cumplirlas.
+
+     Por eso, en juegos secuenciales, la inducci´on hacia atr´as permite seleccionar
+     el equilibrio m´as razonable.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                    Microeconom´ıa II  72 / 100
+                                                                           Juegos consecutivos
+
+Por qu´e no todo Equilibrio de Nash es razonable
+
+En la matriz de pagos, el par
+
+final_pag.png                  (Arriba, Izquierda)
+
+aparece como Equilibrio de Nash.
+
+Sin embargo, en el juego consecutivo este equilibrio es poco razonable.
+
+La razo´n es que B decide despu´es de observar lo que hizo A.
+
+Si A elige Abajo, a B no le conviene elegir Izquierda, porque obtiene:
+
+                                  0<1
+
+Por lo tanto, A deber´ıa anticipar que B elegir´a Derecha.
+
+Cristian Mundaca C´aceres      Teor´ıa de Juegos            Microeconom´ıa II                   73 / 100
+                                                                           Juegos consecutivos
+
+Amenazas no cre´ıbles
+
+     El jugador B preferir´ıa que A eligiera Arriba, porque as´ı puede obtener un
+     pago de 9.
+finaPla_rapalogg.rpanrlgo, B podr´ıa amenazar:
+
+                              “si eliges Abajo, yo elegir´e Izquierda”.
+
+Si A creyera esa amenaza, comparar´ıa:
+
+                             Arriba : 1 vs. Abajo : 0
+
+Entonces A elegir´ıa Arriba.
+Pero la amenaza no es cre´ıble: una vez que A eligi´o Abajo, a B le conviene
+elegir Derecha.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                    Microeconom´ıa II  74 / 100
+                                                                           Juegos consecutivos
+
+Compromiso cre´ıble
+
+      El problema de B es que, una vez que A ya eligio´, se espera que B
+ finalc_tu´peagr.apcniognalmente.
+
+      Aunque B quisiera amenazar con elegir Izquierda si A elige Abajo, esa
+      amenaza no es cre´ıble.
+      Para hacerla cre´ıble, B tendr´ıa que comprometerse de antemano.
+      Por ejemplo, podr´ıa limitar sus propias opciones antes de que A decida.
+      En ese caso, A sabr´ıa que elegir Abajo llevar´ıa a un resultado peor para ´el, y
+      podr´ıa terminar eligiendo Arriba.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  75 / 100
+                           Juegos consecutivos
+
+Leccio´n estrat´egica
+
+finEanl_upnagju.epgnog consecutivo, el orden de movimiento importa.
+
+     No basta con buscar Equilibrios de Nash en la matriz de pagos. Es necesario
+     analizar:
+
+            qu´e sabe cada jugador al momento de elegir;
+            qu´e decisiones son cre´ıbles;
+            co´mo se razona desde el final hacia el inicio.
+
+     Esta l´ogica ser´a clave para estudiar modelos de competencia con l´ıderes y
+     seguidores.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos    Microeconom´ıa II  76 / 100
+                             Juegos consecutivos M´as de dos jugadores
+
+Contenido:
+
+1 Motivaci´on
+final_pag.png
+2 Definiciones
+
+3 El dilema del prisionero
+
+4 Juegos consecutivos
+      M´as de dos jugadores
+
+5 Lecturas
+
+Cristian Mundaca C´aceres    Teor´ıa de Juegos                          Microeconom´ıa II  77 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Agregar m´as jugadores
+
+ finaLla_sphaegrr.apmngientas desarrolladas para juegos secuenciales con dos jugadores
+      pueden extenderse sin dificultad a juegos con m´as jugadores.
+      Al agregar jugadores, el ´arbol del juego se vuelve m´as complejo:
+             aparecen m´as ramas;
+             aparecen m´as nodos;
+             aparecen m´as niveles de decisi´on.
+      Sin embargo, los conceptos b´asicos y el m´etodo de inducci´on hacia
+      atr´as no cambian.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                                       78 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Ejemplo: el juego del jard´ın
+
+ finaTlre_spajugg.apdnogras, Emilia, Nana y Thal´ıa, viven en la misma calle.
+      Se les pide contribuir a la creaci´on de un jard´ın en la intersecci´on de su calle
+      con la avenida principal.
+      El taman˜o y la calidad del jard´ın dependen del nu´mero de jugadoras que
+      contribuyan.
+      Aunque todas valoran tener un jard´ın, cada una es reacia a contribuir por el
+      costo que eso implica.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  79 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Resultados posibles desde la perspectiva de cada jugadora
+
+Si dos o tres jugadoras contribuyen, habr´a recursos suficientes y el jard´ın
+ser´a agradable.
+
+     Si contribuye una o ninguna, el jard´ın ser´a escaso y poco atractivo.
+final_pag.png
+
+     Para cada jugadora hay cuatro resultados distinguibles:
+
+        1. No contribuye, pero las otras dos s´ı.
+        2. Contribuye, y una o ambas de las otras tambi´en contribuyen.
+        3. No contribuye, y solo una o ninguna de las otras contribuye.
+        4. Contribuye, pero ninguna de las otras contribuye.
+
+Asignaremos pagos m´as altos a los resultados m´as preferidos. Por tanto:
+      el mejor resultado recibe pago 4;
+      el peor resultado recibe pago 1.
+
+Supondremos, adem´as, que cada jugadora valora m´as un jard´ın agradable que
+evitar el costo de contribuir. En consecuencia:
+
+      el segundo resultado recibe pago 3;
+      el tercer resultado recibe pago 2.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                80 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Secuencia del juego
+
+      Las jugadoras actu´an secuencialmente:
+ final_pag.png
+
+             Primero, Emilia decide si Contribuye o No contribuye.
+             Luego, despu´es de observar a Emilia, Nana decide entre Contribuir o No
+             contribuir.
+             Finalmente, despu´es de observar a Emilia y Nana, Thal´ıa toma la misma
+             decisio´n.
+      Los pagos terminales se escribir´an en el orden:
+
+                                        (Emilia, Nana, Thal´ıa)
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                                       81 / 100
+                               Juegos consecutivos M´as de dos jugadores
+
+Juego del jard´ın en forma extensiva
+
+                                   Contribuye                  Contribuye             (3, 3, 3)
+                               NANA               THAL´IA                             (3, 3, 4)
+                                b                                                     (3, 4, 3)
+                               No contribuye        d No contribuye                   (1, 2, 2)
+                                                                                      (4, 3, 3)
+final_pag.png                      Contribuye                 Contribuye              (2, 1, 2)
+                                c                 ThAL´IA
+                   Contribuye
+                                                  e No contribuye
+     EMILIA                                                               Contribuye
+                a                                 f
+              No contribuye
+                                                  THAL´IA
+                                                             No contribuye
+
+                               NANA               g                       Contribuye  (2, 2, 1)
+                               No contribuye
+
+                                                  THAL´IA                             (2, 2, 2)
+                                                             No contribuye
+
+Cristian Mundaca C´aceres      Teor´ıa de Juegos                          Microeconom´ıa II      82 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Primer paso: decisiones de Thal´ıa
+
+      Aplicamos inducci´on hacia atr´as comenzando por los nodos inmediatamente
+ finaln_tepraiogr.epsnaglos pagos terminales:
+
+                                                d, e, f, g.
+      En cada uno de esos nodos decide Thal´ıa.
+      Sus elecciones ´optimas son:
+
+             en d: No contribuye, porque prefiere 4 a 3;
+             en e: Contribuye, porque prefiere 3 a 2;
+             en f : Contribuye, porque prefiere 3 a 2;
+             en g: No contribuye, porque prefiere 2 a 1.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  83 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Segundo paso: decisiones de Nana
+
+Ahora retrocedemos a los nodos donde decide Nana:
+                                            byc
+
+final_pag.png
+     En b, Emilia ya contribuy´o.
+            Si Nana contribuye, el juego va a d y Thal´ıa luego elegir´a No contribuye;
+            Nana obtiene 3.
+
+            Si Nana no contribuye, el juego va a e y Thal´ıa luego elegir´a Contribuye;
+            Nana obtiene 4.
+
+Por lo tanto, en b Nana prefiere:
+                                       No contribuir
+
+Un razonamiento an´alogo muestra que en c Nana prefiere:
+                                          Contribuir
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  84 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Tercer paso: decisio´n inicial de Emilia
+
+      Finalmente, analizamos la decisi´on de Emilia en el nodo inicial a.
+ final_pag.png
+
+      Emilia anticipa correctamente las decisiones posteriores de Nana y Thal´ıa:
+             Si Emilia contribuye:
+
+                       Nana elegir´a No contribuir;
+                       Thal´ıa elegir´a Contribuir;
+                       Emilia obtendr´a pago 3.
+             Si Emilia no contribuye:
+                       Nana elegir´a Contribuir;
+                       Thal´ıa elegir´a Contribuir;
+                       Emilia obtendr´a pago 4.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                                       85 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Resultado del juego
+
+Como
+
+                           4>3
+
+finalal_mpeajgor.pdnegcisi´on inicial de Emilia es: No contribuir.
+
+Por lo tanto, el resultado del juego es:
+
+      (Emilia: No contribuye, Nana: Contribuye, Thal´ıa: Contribuye)
+
+El vector de pagos correspondiente es:
+
+                           (4, 3, 3)
+
+Este es el resultado obtenido por inducci´on hacia atr´as.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  86 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Leccio´n del ejemplo
+
+ finaAll_apgargeg.aprngm´as jugadores, el ´arbol del juego se vuelve m´as extenso, pero el
+      m´etodo de soluci´on no cambia.
+      La lo´gica sigue siendo:
+             partir desde las decisiones finales;
+             determinar la accio´n o´ptima en cada nodo;
+             retroceder paso a paso hasta la decisio´n inicial.
+      En consecuencia, los juegos secuenciales con m´as jugadores tambi´en
+      pueden resolverse mediante inducci´on hacia atr´as.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  87 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Trayectoria de equilibrio
+
+      La trayectoria de equilibrio corresponde al camino efectivamente recorrido en
+      el ´arbol.
+ final_pag.png
+      En este caso, la trayectoria parte desde el nodo inicial a:
+
+                                               a →c →f
+      Es decir:
+
+          Emilia no contribuye ⇒ Nana contribuye ⇒ Thal´ıa contribuye
+      Esta trayectoria lleva al pago final:
+
+                                                  (4, 3, 3).
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  88 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Decisiones fuera de la trayectoria
+
+      La trayectoria de equilibrio usa solo algunas ramas del ´arbol.
+ final_pag.png
+
+      Sin embargo, para determinar el equilibrio tambi´en importan las ramas
+      que no se recorren.
+      La razo´n es que las decisiones iniciales dependen de lo que cada jugadora
+      espera que ocurrir´ıa en otros nodos.
+      Por ejemplo, Emilia no solo considera lo que ocurrir´a si ella no contribuye.
+      Tambi´en debe anticipar qu´e har´ıan Nana y Thal´ıa si ella hubiese decidido
+      contribuir.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  89 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategia como plan completo
+
+finEanl_tepoar´gıa.pdnegjuegos, una estrategia no es solo la acci´on que se observa en
+   la trayectoria efectiva.
+   Una estrategia es un plan completo de acci´on.
+
+     Esto significa que debe especificar qu´e har´a una jugadora en cada nodo
+     donde podr´ıa tener que decidir.
+
+     Por eso, incluso las decisiones en nodos que no se alcanzan en equilibrio
+     forman parte de la estrategia.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  90 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategias disponibles para Nina
+
+Nana puede llegar a decidir en dos nodos:
+
+                                       byc
+
+final_pag.png
+     Usaremos la siguiente notaci´on:
+
+                           C = Contribuir N = No contribuir
+
+Una estrategia de Nana debe decir qu´e har´a en cada caso:
+      si Emilia contribuye y el juego llega a b;
+      si Emilia no contribuye y el juego llega a c.
+
+Por tanto, Nana tiene cuatro estrategias posibles:
+
+                                CC, CN, NC, NN.
+
+Cristian Mundaca C´aceres              Teor´ıa de Juegos                                                              Microeconom´ıa II  91 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategia ´optima de Nana
+
+      Del an´alisis por inducci´on hacia atr´as sabemos que:
+             en b, Nana elige No contribuir;
+             en c, Nana elige Contribuir.
+
+ final_pag.png
+      Por tanto, su estrategia ´optima es:
+
+                                                     NC
+
+Esto se lee como:                             Contribuir en c.
+                       No contribuir en b,
+
+Aunque en equilibrio solo se alcanza el nodo c, la estrategia completa debe
+indicar tambi´en qu´e har´ıa Nana en b.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  92 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategias disponibles para Thal´ıa
+
+      Thal´ıa puede llegar a decidir en cuatro nodos:
+                                                d, e, f, g.
+
+ final_pag.png
+      En cada uno de esos nodos puede elegir:
+                          C = Contribuir o N = No contribuir.
+
+Por tanto, una estrategia completa de Thal´ıa debe especificar una acci´on
+para cada uno de esos cuatro nodos.
+Como hay dos acciones posibles en cada uno de cuatro nodos, Thal´ıa tiene:
+
+                                    2 × 2 × 2 × 2 = 16
+
+estrategias posibles.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II                                                       93 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategia ´optima de Thal´ıa
+
+Del an´alisis por inducci´on hacia atr´as sabemos que Thal´ıa elige:
+
+                        N en d,  C en e,            C en f,                                                           N en g.
+final_pag.png
+
+Por tanto, fijando el orden de nodos:
+
+                                 d, e, f, g,
+
+su estrategia ´optima puede escribirse como:
+
+                                 NCCN.
+
+Esto representa un plan completo de acci´on, no solo la decisi´on que
+efectivamente se observa en equilibrio.
+
+Cristian Mundaca C´aceres        Teor´ıa de Juegos                                                                    Microeconom´ıa II  94 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Equilibrio por induccio´n hacia atr´as
+
+      Podemos resumir el an´alisis indicando la estrategia ´optima de cada jugadora.
+      Emilia solo decide en el nodo inicial, por lo que su estrategia ´optima es:
+
+                                                      N
+ final_pag.png
+
+      Nana tiene dos posibles nodos de decisi´on, y su estrategia ´optima es:
+                                                     NC
+
+Thal´ıa tiene cuatro posibles nodos de decisi´on, y su estrategia ´optima es:
+                                           NCCN
+
+Por tanto, el equilibrio por inducci´on hacia atr´as es:
+                                    (N, N C, N CCN )
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos              Microeconom´ıa II    95 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Estrategias y trayectoria efectiva
+
+El equilibrio por inducci´on hacia atr´as especifica un plan completo para cada
+
+jugadora:
+
+final_pag.png              (N, N C, N CCN )
+
+Pero la trayectoria efectiva usa solo algunas partes de esos planes.
+
+Como Emilia juega N , el juego llega al nodo c.
+
+En c, la estrategia de Nana indica jugar C.
+
+Luego el juego llega al nodo f , donde la estrategia de Thal´ıa indica jugar C.
+
+Por eso la trayectoria efectiva es:
+
+                                     (N, C, C)
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  96 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Tres conceptos distintos
+
+ fi1 naEls_trpaatge.gpiansg disponibles de cada jugadora
+             Son todos los planes completos que una jugadora podr´ıa seguir.
+
+   2 Estrategia ´optima de cada jugadora
+             Es el plan completo que resulta del an´alisis por induccio´n hacia atr´as.
+
+   3 Trayectoria efectiva del juego
+             Es el camino que efectivamente se recorre al combinar las estrategias o´ptimas.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  97 / 100
+                                                                           Juegos consecutivos M´as de dos jugadores
+
+Leccio´n del ejemplo
+
+finEanl_jupeaggo.spsnegcuenciales, la soluci´on no consiste solo en identificar el camino
+   que se observa.
+   Tambi´en es necesario especificar qu´e har´ıa cada jugador si se alcan-
+   zaran otros nodos del ´arbol.
+
+     Por eso, una estrategia debe entenderse como un plan completo de acci´on.
+
+     Esta distinci´on ser´a importante cuando analicemos decisiones secuenciales
+     entre empresas, como en modelos con l´ıderes y seguidores.
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                                          Microeconom´ıa II  98 / 100
+                                                                                           Lecturas
+
+Lecturas
+
+     Varian, H. (2010). Cap´ıtulo 28: La teor´ıa de los juegos. En Microeconom´ıa
+     Intermedia un enfoque actual (8ª ed., pp. 543–558). Antoni Bosch
+
+     Nicholson, W. (2008). Cap´ıtulo 15: Modelo de teor´ıa de juegos para
+finadle_tepramgi.npanr glos precios. En Teor´ıa microecon´omica principios b´asicos y
+
+     ampliaciones (9ª ed., pp. 440–474). Cengage learning
+
+     Dixit, A., Skeath, S. & Reiley, D. (2015). Cap´ıtulo 1: Basic ideas and
+     examples. En Games of Strategy (4ª ed., pp. 3–16). W. W. Norton &
+     Company
+
+     Dixit, A., Skeath, S. & Reiley, D. (2015). Cap´ıtulo 2: How to think about
+     Strategic Games. En Games of Strategy (4ª ed., pp. 17–46). W. W. Norton
+     & Company
+
+     Dixit, A., Skeath, S. & Reiley, D. (2015). Cap´ıtulo 3: Games with Sequential
+     Moves. En Games of Strategy (4ª ed., pp. 47–90). W. W. Norton &
+     Company
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos                                                         Microeconom´ıa II  99 / 100
+final_pag.png
+
+Cristian Mundaca C´aceres  Teor´ıa de Juegos  Microeconom´ıa II  100 / 100
+

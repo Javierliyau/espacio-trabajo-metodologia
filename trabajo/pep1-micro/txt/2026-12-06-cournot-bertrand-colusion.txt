@@ -1,0 +1,2641 @@
+Modelos de oligopolio: Cournot, Bertrand y Colusi´on
+
+final_pag.png
+
+                           Cristian Mundaca C´aceres
+
+                           Microeconom´ia II
+                           2° semestre 2026
+
+Cristian Mundaca C´aceres  Oligopolio                 Microeconom´ia II  1 / 139
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                      Microeconom´ia II  2 / 139
+                                                                                           Cournot
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  3 / 139
+                                                                                           Cournot
+
+Eleccio´n simult´anea de la cantidad
+
+      Una dificultad del modelo l´ider-seguidor es que supone una situaci´on
+      necesariamente asim´etrica: una empresa decide antes que la otra. Sin
+ finaelm_bpaargo.,pneng algunos mercados esto no parece razonable.
+
+      Supongamos, en cambio, que dos empresas deciden simult´aneamente
+      cu´anto producir.
+      Este caso se conecta directamente con los juegos simult´aneos vistos
+      anteriormente:
+
+             cada empresa elige sin observar antes la decisi´on de la otra;
+             cada empresa debe formarse una expectativa sobre lo que har´a su rival.
+
+      Por tanto, analizaremos este problema usando la l´ogica de mejores
+      respuestas y Equilibrio de Nash.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            4 / 139
+                                                                                           Cournot
+
+El modelo de Cournot
+
+      Analizaremos un modelo de un per´iodo en el que cada empresa elige la
+      cantidad que maximiza su beneficio.
+ final_pag.png
+      Para hacerlo, cada una debe formarse una expectativa sobre la producci´on de
+      su rival.
+
+      Luego buscaremos una situaci´on en la que esas expectativas se confirmen.
+
+           Modelo de Cournot
+           El modelo de Cournot describe una situaci´on en la que las empresas
+           eligen simult´aneamente sus cantidades y cada una maximiza su benefi-
+           cio dada la cantidad esperada de la otra.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  5 / 139
+                                                                                           Cournot
+
+Problema de la empresa 1
+
+Supongamos  que            la  empresa  1  espera                                                   que  la  empresa  2  produzca  qe       unidades.
+
+                                                                                                                                    2
+
+     Si la empresa 1 decide producir q1, la producci´on total esperada ser´a:
+
+final_pag.png
+                                              Q = q1 + q2e
+
+El precio de mercado ser´a entonces:
+                                     p(Q) = p(q1 + q2e)
+
+Por tanto, el problema de la empresa 1 es:
+                               max p(q1 + q2e)q1 - c1(q1)
+
+                                                q1
+
+Cristian Mundaca C´aceres                  Oligopolio                                                                    Microeconom´ia II  6 / 139
+                                                                                           Cournot
+
+Funcio´n de reaccio´n de la empresa 1
+
+      Para cada expectativa sobre la producci´on de la empresa 2, q2e, la empresa 1
+ finateln_dpra´agu.npangproducci´on ´optima.
+
+      Esta relaci´on puede escribirse como:
+                                                q1 = f1(q2e)
+
+      Esta funci´on indica la decisi´on ´optima de la empresa 1 en funci´on de lo que
+      espera que haga la empresa 2.
+      Matem´aticamente, es una funci´on de reacci´on o mejor respuesta.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  7 / 139
+                                                                                           Cournot
+
+Funcio´n de reaccio´n de la empresa 2
+
+     De manera an´aloga, si la empresa 2 espera que la empresa 1 produzca q1e,
+finaelle_gpira´ags.upncgantidad ´optima en funci´on de esa expectativa.
+
+Su funci´on de reacci´on es:
+
+                              q2 = f2(q1e)
+
+Esta funci´on muestra la decisi´on ´optima de la empresa 2 dada su expectativa
+sobre la producci´on de la empresa 1.
+
+En Cournot, ambas empresas eligen simult´aneamente, por lo que cada
+una decide en funci´on de lo que cree que har´a la otra.
+
+Cristian Mundaca C´aceres     Oligopolio                                                            Microeconom´ia II  8 / 139
+                                                                                           Cournot
+
+Condicio´n de equilibrio de Cournot
+
+      Ahora buscamos una combinaci´on de producciones (q1, q2) tal que las
+      expectativas de ambas empresas se cumplan.
+ finaEls_dpeacgir.,pbnugscamos un punto en el que:
+
+                                 q1 = f1(q2) y q2 = f2(q1)
+
+           Equilibrio de Cournot
+           El equilibrio de Cournot es una combinaci´on de cantidades en la que
+           cada empresa maximiza su beneficio dada la cantidad elegida por la
+           otra.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            9 / 139
+                                                                                           Cournot
+
+Interpretacio´n del equilibrio de Cournot
+
+      En el equilibrio de Cournot, cada empresa elige la cantidad ´optima dada la
+ finaplro_dpuacgc.i´opngde su rival.
+
+      Adem´as, las expectativas de ambas empresas se confirman.
+      Por eso, una vez observada la decisi´on de la otra, ninguna empresa tiene
+      incentivos a cambiar unilateralmente su producci´on.
+      En lenguaje de teor´ia de juegos, el equilibrio de Cournot es un
+
+                                Equilibrio de Nash en cantidades.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  10 / 139
+                                                                                           Cournot
+
+Representacio´n gr´afica del equilibrio de Cournot
+
+                 q2           Curva de reacci´on
+final_pag.png                 f1(q2)
+
+                 q                  Equilibrio de Cournot
+
+                           2
+
+                                             Curva de reacci´on
+                                             f2(q1)
+
+                              1q                                 q1
+
+Cristian Mundaca C´aceres        Oligopolio                Microeconom´ia II                        11 / 139
+                                                                                           Cournot
+
+Lectura del gr´afico
+
+     Cada curva de reacci´on muestra la mejor respuesta de una empresa ante la
+finaclan_tpiadgad.penleggida por la otra.
+
+El equilibrio de Cournot es el punto en que ambas curvas se intersectan.
+
+En ese punto:
+
+                           q1 = f1(q2) y q2 = f2(q1)
+
+Por tanto, ambas empresas est´an eligiendo simult´aneamente cantidades que
+son mutuamente consistentes.
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  12 / 139
+                                                                                           Cournot
+
+Un ejemplo de equilibrio de Cournot
+
+      Retomemos el caso de demanda lineal y costos marginales nulos analizado
+      anteriormente:
+
+                                      p(q1 + q2) = a - b(q1 + q2)
+
+ final_pag.png
+      En ese caso, la funci´on de reacci´on de la empresa 2 era:
+                                               q a - bq 2 = 1e
+                                                         2b
+
+Como en este ejemplo la empresa 1 es exactamente igual a la empresa 2, su
+curva de reacci´on tiene la misma forma:
+
+                                        q a - bq 1 = 2e
+                                                   2b
+
+La intersecci´on de ambas curvas de reacci´on determina el equilibrio de
+Cournot.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            13 / 139
+                                                                                           Cournot
+
+Equilibrio de Cournot: sistema de ecuaciones
+
+     Para calcular algebraicamente el equilibrio de Cournot, buscamos el punto
+     (q1, q2) en que cada empresa hace lo que la otra espera.
+final_pag.png
+     En equilibrio, las expectativas se cumplen, por lo que sustituimos:
+
+                                        q1e  q1 ; q2e  q2
+
+As´i obtenemos el siguiente sistema:     q2 = a - bq1
+                         q1 = a - bq2 ;            2b
+                                   2b
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  14 / 139
+                                                                                           Cournot
+
+Resolucio´n del equilibrio
+
+Como ambas empresas son id´enticas, en equilibrio producir´an la misma
+cantidad.
+
+     Por tanto:             q1 = q2
+final_pag.png
+
+Sustituyendo en una de las ecuaciones de reacci´on se tiene:
+
+                            q1 = a - bq1
+                                      2b
+
+Resolviendo:                2bq1 = a - bq1                                                          Microeconom´ia II  15 / 139
+                               3bq1 = a
+ Cristian Mundaca C´aceres      q1 = a
+                                       3b
+
+                                  Oligopolio
+                                                                                           Cournot
+
+Resultado de equilibrio
+
+ finaDla_dpoagq.upenlags dos empresas son id´enticas, tambi´en se cumple:
+                                                  q2 = a
+                                                         3b
+
+      Por lo tanto, la producci´on total de la industria es:
+                                   Q = q1 + q2 = a + a = 2a
+                                                         3b 3b 3b
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            16 / 139
+                                                                                           Cournot
+
+Interpretacio´n del ejemplo
+
+      En el equilibrio de Cournot, cada empresa elige la cantidad que maximiza su
+ finable_npefaicgi.opdnagda la cantidad producida por la otra.
+
+      Adem´as, las expectativas de cada empresa sobre la conducta de su rival se
+      ven confirmadas.
+      Por eso, ninguna tiene incentivos a modificar unilateralmente su nivel de
+      producci´on.
+      En t´erminos de teor´ia de juegos, este punto corresponde a un
+
+                                Equilibrio de Nash en cantidades.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  17 / 139
+                                                                                           Cournot
+
+Ajuste para llegar al equilibrio
+
+Usemos ahora el gr´afico de Cournot para describir un posible proceso de
+ajuste hacia el equilibrio.
+
+     Supongamos que en el per´iodo t las empresas producen:
+final_pag.png
+
+                                (q                                                                  t  ,  q2t  )
+                                                                                                    1
+
+lo que no necesariamente corresponde a un equilibrio.
+
+Si la empresa 1 espera que la empresa 2 mantenga su producci´on en q2t , en el
+per´iodo siguiente elegir´a:
+
+                                        q1t+1 = f1(q2t )
+
+De forma an´aloga, si la empresa 2 espera que la empresa 1 mantenga su
+
+producci´on en q1t , elegir´a:  q2t+1 = f2(q1t )
+
+Cristian Mundaca C´aceres       Oligopolio                                                                        Microeconom´ia II  18 / 139
+                                                                                           Cournot
+
+Ajuste para llegar al equilibrio
+
+Gr´aficamente, partimos desde un punto cualquiera (q1t , q2t ) que no
+necesariamente es de equilibrio.
+
+     Dado q2t , la empresa 1 elige en el per´iodo siguiente su mejor respuesta:
+
+final_pag.png
+                                             q1t+1 = f1(q2t )
+
+En el gr´afico, esto corresponde a un desplazamiento horizontal hasta la
+curva de reacci´on de la empresa 1.
+
+Luego, dada la nueva producci´on de la empresa 1, la empresa 2 elige:
+
+                           q2t+1 = f2(q1t+1)
+
+En el gr´afico, esto corresponde a un desplazamiento vertical hasta la curva
+de reacci´on de la empresa 2.
+
+Repitiendo este proceso, se genera la trayectoria escalonada que puede llevar
+al equilibrio.
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  19 / 139
+                                                                                           Cournot
+
+Ajuste hacia el equilibrio de Cournot
+
+                 q2          Curva de reacci´on
+final_pag.png                f1(q2)
+
+                 q               Equilibrio de Cournot
+
+                          2
+
+                                            Curva de reacci´on
+                                            f2(q1)
+
+                             1q                                                                     q1
+
+Cristian Mundaca C´aceres       Oligopolio                                                          Microeconom´ia II  20 / 139
+                                                                                           Cournot
+
+Equilibrio estable
+
+      En el ejemplo mostrado, el proceso de ajuste converge al equilibrio de
+      Cournot.
+ final_pag.png
+      Cuando esto ocurre, decimos que el equilibrio de Cournot es un equilibrio
+      estable.
+
+           Estabilidad
+           Un equilibrio es estable si, partiendo desde valores cercanos, el proceso
+           de ajuste conduce nuevamente al equilibrio.
+
+      La intuici´on es simple: pequen~os desv´ios no alejan al sistema del equilibrio,
+      sino que tienden a corregirse con el tiempo.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  21 / 139
+                                                                                           Cournot
+
+Advertencia sobre el proceso de ajuste
+
+      Aunque este mecanismo es intuitivo, presenta algunas dificultades:
+ final_pCagad.apnegmpresa supone que la producci´on de la otra se mantiene fija de un
+
+             per´iodo a otro.
+             Sin embargo, en realidad ambas empresas est´an ajustando su conducta al
+             mismo tiempo.
+
+      Solo en el punto de equilibrio las expectativas de una empresa sobre la
+      conducta de la otra se cumplen exactamente.
+      Por eso, en muchos an´alisis se presta m´as atenci´on al equilibrio que al
+      proceso espec´ifico mediante el cual se llega a ´el.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            22 / 139
+                                                                                           Cournot
+
+Muchas empresas en el equilibrio de Cournot
+
+      Hasta ahora analizamos el equilibrio de Cournot con dos empresas.
+ finaAlh_opraags.uppnogngamos que hay n empresas en el mercado y cada empresa tiene
+
+      expectativas sobre las decisiones de producci´on de las dem´as.
+      La producci´on total de la industria es:
+
+                                        Q = q1 + q2 + · · · + qn
+
+      El precio de mercado depende de la producci´on total:
+                                                    p(Q)
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  23 / 139
+                                                                                           Cournot
+
+Condicio´n de ´optimo de la empresa i
+
+     Recordemos que en equilibrio de Cournot, cada empresa elige su producci´on
+     maximizando beneficios, dadas las producciones de las dem´as.
+final_pag.png
+     Para la empresa i, la condici´on de igualdad entre ingreso marginal y costo
+     marginal puede escribirse como:
+
+                                                p
+                                     p(Q) + Q qi = CM (qi)
+
+     El primer t´ermino, p(Q), corresponde al ingreso obtenido por vender una
+     unidad adicional.
+
+     El segundo t´ermino captura que, al aumentar la producci´on total, el precio de
+     mercado cae.
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  24 / 139
+                                                                                           Cournot
+
+Reescritura de la condici´on
+
+La condici´on anterior es:
+
+final_pag.png                         p
+                            p(Q) + Q qi = Cmg(qi)
+
+Sacando p(Q) como factor comu´n y multiplicando el segundo t´ermino por
+Q/Q, obtenemos:
+
+                         p(Q) 1 + p Q qi = Cmg(qi)
+                                       Q p(Q) Q
+
+Esta forma permite introducir dos conceptos:
+      la elasticidad de la demanda agregada;
+      la cuota de mercado de la empresa.
+
+Cristian Mundaca C´aceres   Oligopolio                                                              Microeconom´ia II  25 / 139
+                                                                                           Cournot
+
+Elasticidad y cuota de mercado
+
+Definamos la cuota de mercado de la empresa i como:
+                                            si = qi
+                                                   Q
+
+final_pag.png
+     Recordemos que la elasticidad de la demanda est´a dada por:
+
+                                Q p
+                           =
+
+                                 p Q
+
+Luego, usando la elasticidad de la demanda agregada, la condici´on de ´optimo
+
+se reduce a:               p(Q) 1 - si = Cmg(qi).
+                                        |(Q)|
+
+De forma equivalente:
+                                              1
+
+                           p(Q) 1 - |(Q)|/si = Cmg(qi)
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  26 / 139
+                                                                                           Cournot
+
+Interpretacio´n econ´omica
+
+     Esta expresi´on se parece a la condici´on del monopolista, salvo por el t´ermino
+     si.
+final_pag.png
+     Este t´ermino mide la participaci´on de la empresa i en la producci´on total del
+     mercado.
+
+La expresi´on:
+
+                                                                                                    |(Q)|
+
+                                                                                                    si
+
+puede interpretarse como la elasticidad de la demanda que enfrenta la
+empresa.
+
+Mientras menor es la cuota de mercado de una empresa, m´as el´astica es la
+demanda que enfrenta.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                      Microeconom´ia II  27 / 139
+                                                                                           Cournot
+
+Caso l´imite: monopolio
+
+Si la cuota de mercado de la empresa es:
+
+                                                 si = 1,
+final_pag.png
+
+     entonces la empresa es un monopolio.
+
+En ese caso, la elasticidad relevante es la elasticidad de la demanda total del
+mercado.
+
+La condici´on:             p(Q) 1 - si = Cmg(qi)
+                                        |(Q)|
+
+se convierte en la condici´on habitual del monopolista:
+
+                                            1
+                           p(Q) 1 - |(Q)| = Cmg(qi)
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  28 / 139
+                                                                                           Cournot
+
+Caso l´imite: muchas empresas pequen~as
+
+Si la empresa representa una parte muy pequen~a del mercado, entonces:
+
+final_pag.png              si  0
+
+En ese caso, la demanda que enfrenta la empresa es muy el´astica.
+La condici´on de ´optimo se aproxima a:
+
+                                      p(Q) = Cmg(qi)
+
+Esta es la condici´on del competidor puro.
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  29 / 139
+                                                                                           Cournot
+
+Competencia y concentracio´n de mercado
+
+      En los modelos de oligopolio, el grado de competencia depende en parte del
+ finanlu´_mpeargo.dpengempresas en la industria.
+
+      Desde la organizaci´on industrial, una forma simple de aproximar el grado de
+      competencia es observar la estructura del mercado.
+      En particular, interesa medir qu´e tan concentrada est´a la producci´on o las
+      ventas en pocas empresas.
+      Una industria m´as concentrada suele estar asociada a mayor poder de
+      mercado potencial.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  30 / 139
+                                                                                            Cournot
+
+´Indice de Herfindahl
+
+Un indicador usual de concentraci´on es el ´indice de Herfindahl.
+
+final_pag.png                         n
+     Se define como:
+                           H = i2
+
+                                     i=1
+
+donde:
+
+i es la participaci´on de mercado de la empresa i;
+n es el nu´mero total de empresas;
+las participaciones suelen medirse en puntos porcentuales.
+
+Mientras mayor sea H, mayor ser´a la concentraci´on del mercado.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                Microeconom´ia II  31 / 139
+                                                                                           Cournot
+
+Ejemplo: ´indice de Herfindahl
+
+      Supongamos que existen dos empresas id´enticas en el mercado.
+      Cada una tiene una participaci´on de mercado de:
+ final_pag.png
+
+                                                    50%
+
+Entonces:
+
+                                 H = 502 + 502
+                           H = 2500 + 2500 = 5000
+
+En el caso extremo de monopolio:
+                                    H = 1002 = 10000
+
+Cristian Mundaca C´aceres  Oligopolio                 Microeconom´ia II                             32 / 139
+                                                                                           Cournot
+
+Interpretacio´n del ´indice
+
+      El ´indice de Herfindahl aumenta cuando:
+             hay menos empresas;
+
+ final_puanga.ponpgocas empresas concentran una gran participacio´n de mercado.
+      Por el contrario, disminuye cuando:
+             hay muchas empresas;
+             las participaciones de mercado est´an m´as repartidas.
+
+           Idea central
+           El ´indice de Herfindahl resume cu´an concentrada est´a una industria a
+           partir de las cuotas de mercado de sus empresas.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                            33 / 139
+                                                                                           Cournot
+
+Leccio´n del modelo con muchas empresas
+
+      Si hay pocas empresas, cada una tiene una cuota relevante del mercado.
+ final_pag.png
+
+      Por tanto, cada empresa reconoce que su producci´on afecta el precio.
+      Pero si el nu´mero de empresas es muy grande, la influencia de cada una sobre
+      el precio se vuelve pequen~a.
+
+           Resultado central
+           Con muchas empresas, el equilibrio de Cournot se aproxima al resultado
+           de competencia perfecta.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  34 / 139
+                                                                                          Bertrand
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                                                               Microeconom´ia II  35 / 139
+                                                                                          Bertrand
+
+Eleccio´n simult´anea del precio
+
+ finaEln_Cpaogu.rnpontg, las empresas eligen su nivel de producci´on y el mercado
+      determina el precio.
+      Pero tambi´en puede ocurrir que las empresas elijan directamente el precio y
+      que el mercado determine la cantidad vendida.
+      Este modelo se denomina: competencia de Bertrand.
+      La lo´gica es la de un juego simult´aneo: cada empresa fija su precio sin
+      observar previamente el precio de la otra.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  36 / 139
+                                                                                          Bertrand
+
+Cu´ando tiene sentido el modelo de Bertrand
+
+      El modelo de Cournot tiene sentido cuando la decisi´on estrat´egica central es
+      la cantidad o la capacidad productiva.
+ finaSlin_peamgb.aprnggo, en algunos mercados las empresas pueden ajustar r´apidamente
+      su producci´on para satisfacer la demanda.
+      En esos casos, puede ser m´as natural suponer que las empresas compiten
+      fijando precios.
+      Bajo esta l´ogica, cada empresa elige un precio y se compromete a vender la
+      cantidad demandada a ese precio.
+
+           Idea central
+           Bertrand es m´as adecuado cuando la variable estrat´egica principal es
+           el precio, no la cantidad.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  37 / 139
+                                                                                          Bertrand
+
+Bertrand como juego simult´aneo
+
+     Cuando una empresa elige su precio, debe anticipar el precio que fijar´a la otra
+     empresa.
+final_pag.png
+     En equilibrio, buscamos un par de precios
+
+                           (p     ,    p2                                                           )
+                               1
+
+tal que cada precio sea ´optimo dado el precio de la otra empresa.
+
+Equilibrio de Bertrand
+
+Es un Equilibrio de Nash en precios: ninguna empresa quiere modificar
+unilateralmente su precio, dado el precio elegido por su rival.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                  Microeconom´ia II  38 / 139
+                                                                                          Bertrand
+
+Productos id´enticos y competencia en precios
+
+      Supongamos que las empresas venden productos id´enticos u homog´eneos.
+ final_pag.png
+
+      Si una empresa cobra un precio menor que la otra, los consumidores
+      preferir´an comprarle a la empresa m´as barata.
+      Por eso, una pequen~a diferencia de precio puede desplazar la demanda hacia
+      una sola empresa.
+      Esta es la intuici´on central del modelo:
+
+           con productos id´enticos, competir en precios puede ser muy agresivo.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  39 / 139
+                                                                                          Bertrand
+
+Pagos en competencia de Bertrand
+
+      Supongamos dos empresas que venden un producto homog´eneo.
+ final_pag.png
+
+      Entonces, los consumidores compran a la empresa que ofrece el precio m´as
+      bajo.
+      Luego, para la empresa i:
+
+             si pi < pj, captura todo el mercado;
+             si pi = pj, comparte el mercado con la otra empresa;
+             si pi > pj, no vende nada.
+
+      Esta discontinuidad en los pagos explica por qu´e existe un fuerte incentivo a
+      cobrar apenas menos que el rival.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  40 / 139
+                                                                                          Bertrand
+
+Por qu´e el precio no puede ser menor al costo marginal
+
+ finaSle_apcagel.pconsgto marginal.
+      Entonces, en equilibrio, el precio no puede ser menor que el costo
+      marginal.
+      Si una empresa vendiera a un precio menor que su costo marginal, perder´ia
+      dinero por cada unidad vendida.
+      Por tanto, ninguna empresa querr´ia mantener un precio por debajo del costo
+      marginal.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  41 / 139
+                                                                                          Bertrand
+
+Por qu´e el precio no puede ser mayor al costo marginal
+
+Supongamos ahora que ambas empresas cobran un precio:
+
+final_pag.png              p^ > c
+
+Si la empresa 1 baja levemente su precio:
+                                             p^ - 
+
+puede atraer a los consumidores de la empresa 2.
+Como el nuevo precio sigue siendo mayor que el costo marginal, la empresa 1
+obtiene beneficios positivos.
+Por tanto, si p > c, siempre existe incentivo a rebajar un poco el precio.
+
+Cristian Mundaca C´aceres  Oligopolio                  Microeconom´ia II                            42 / 139
+                                                                                          Bertrand
+
+Mejor respuesta en Bertrand
+
+      Si el rival cobra un precio superior al costo marginal, conviene cobrar apenas
+      menos:
+
+                                                pi = pj - 
+ final_pag.png
+
+      De esa forma, la empresa i captura todo el mercado.
+      Pero este razonamiento se repite para ambas empresas.
+      Por eso, mientras el precio est´e por encima del costo marginal, alguna
+      empresa tendr´a incentivos a rebajarlo.
+
+           Resultado
+           La u´nica situaci´on en que ninguna empresa quiere rebajar unilateral-
+           mente el precio es cuando p1 = p2 = c
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  43 / 139
+                                                                                          Bertrand
+
+Equilibrio de Bertrand
+
+      Si el precio es mayor que el costo marginal, alguna empresa tiene incentivo a
+      bajarlo.
+      Si el precio es menor que el costo marginal, la empresa pierde dinero.
+ final_pag.png
+      Por lo tanto, el u´nico precio que puede sostenerse como equilibrio es:
+
+                                               p1 = p2 = c.
+
+Resultado central
+
+En Bertrand con productos homog´eneos, el equilibrio es competitivo:
+el precio es igual al costo marginal.
+
+El resultado puede parecer sorprendente. La raz´on es que la competencia en
+precios con productos id´enticos genera fuertes incentivos a rebajar el precio
+del rival. Esta conclusi´on suele denominarse paradoja de Bertrand.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II              44 / 139
+                                                                                          Bertrand
+
+Advertencia: costos distintos entre empresas
+
+      El resultado p = Cmg se obtiene bajo supuestos muy espec´ificos:
+             productos homog´eneos;
+
+ final_pag.png
+             empresas sim´etricas;
+             mismo costo marginal;
+             capacidad suficiente para abastecer el mercado.
+
+      Si una empresa tiene un costo marginal menor que la otra, puede cobrar un
+      precio apenas inferior al costo de su rival.
+      En ese caso, la empresa de menor costo puede capturar el mercado.
+      Sin embargo, la competencia potencial del rival limita su capacidad para
+      cobrar un precio monop´olico.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  45 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                                            Microeconom´ia II  46 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Monopolio
+
+Considerando la siguiente funci´on de demanda y de costos:
+
+final_pag.png              p = a - bq ; CT (q) = cq
+
+y la condici´on de ´optimo:  Cmg = Img
+se tiene que:
+
+                               c = a - 2bq
+                             qM = a - c
+
+                                       2b
+
+Cristian Mundaca C´aceres    Oligopolio                                          Microeconom´ia II  47 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Monopolio
+
+     A partir de lo anterior se tiene que el precio y beneficio del monopolista est´an
+finadla_dpoas gp.opr:ng
+
+                                       M = (pM - c)qM
+
+pM = a - bqM                           =                                         a+c   -c  a-c
+                                                                                            2b
+                 a-c                                                             2
+     =a-b·
+                                                                                 a-c a-c
+                   2b                  =                                            ·
+        a+c                                                                      2 2b
+     =
+                                          (a - c)2
+           2                           =
+
+                                              4b
+
+Cristian Mundaca C´aceres  Oligopolio                                                  Microeconom´ia II  48 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Stackelberg
+
+Considerando la funci´on de demanda
+
+finaylc_opsatogs.:png             p = a - bQ
+                           ci = cqi ; Cmg = c
+
+La funci´on de mejor respuesta para el seguidor est´a dada por la maximizaci´on
+de su beneficio:
+
+                              2 = pq2 - cq2
+                                  = (p - c)q2
+                                  = (a - bQ - c)q2
+                                  = (a - bq1 - bq2 - c)q2
+                                  = aq2 - bq1q2 - bq22 - cq2
+
+Cristian Mundaca C´aceres  Oligopolio                                            Microeconom´ia II  49 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Stackelberg
+
+      Luego, para el seguidor, la funci´on de mejor respuesta viende de la C.P.O.
+ finaqlu_epeasgt´a.pdnagda por:
+
+                                                    2 = 0
+                                                    q2
+                                 a - bq1 - 2bq2 - c = 0
+                                                   2bq2 = a - bq1 - c
+
+                                                      q2 = a - c - 1 q1
+                                                               2b 2
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                           50 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Stackelberg
+
+Luego, la mejor respuesta del l´ider est´a dada por:
+
+final_pag.png              max 1(q1, q2) = (a - b(q1 + q2) - c)q1
+
+                             q1
+
+                                                 a-c 1
+                                   s.a. q2 = 2b - 2 q1
+
+Al reemplazar la restricci´on en la maximizaci´on, se tiene:
+
+                                                            a-c 1
+                           1(q1, q2) = a - b q1 + 2b - 2 q1 - c q1
+
+                                         1 a-c
+                           = a - b 2 q1 + 2b - c q1
+
+                           = aq bq 1 - 12 - a - c q1 - cq1
+                           2           2
+
+Cristian Mundaca C´aceres  Oligopolio                                            Microeconom´ia II  51 / 139
+Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Stackelberg
+
+Luego, la C.P.O. del l´ider est´a dada por:
+
+final_pag.png                                  1 = 0
+                                               q1
+
+                                        a-c
+                           a - bq1 - 2 - c = 0
+
+                                                                   a-c
+                                                bq1 = a - c - 2
+                                                 q1S = a - c
+
+                                                          2b
+
+Luego, la producci´on de la empresa seguidora est´a dada por:
+
+                           q2S = a - c - 1 q1
+                                    2b 2
+
+                           =  a-c 1 a-c
+                                                         -·
+                              2b 2 2b
+
+                              a-c
+                           =
+
+                                4b
+
+Cristian Mundaca C´aceres     Oligopolio                                Microeconom´ia II  52 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Stackelberg
+
+La producci´on agregada est´a dada                    El precio est´a dado por:
+por:
+
+QS = q1S + q2S                                                                   pS = a - bQS
+final_pag.png a - c a - c
+   =                              +                                                              3(a - c)
+                              2b     4b                                              =a-b·
+
+      3(a - c)                                                                                       4b
+   =                                                                                    a + 3c
+                                                                                     =
+          4b
+                                                                                           4
+
+A partir de lo anterior, los beneficios para cada empresa est´an dados por:
+
+1S = (pS - c)q1S                                      2S = (pS - c)q2S
+
+=  a + 3c                     -c     a-c              =                          a + 3c  -c  a-c
+                                      2b
+   4                                                                             4           4b
+
+   a-c a-c                                                                       a-c a-c
+=                          ·                          =                             ·
+   4 2b                                                                          4 4b
+
+   (a - c)2                                              (a - c)2
+=                                                     =
+
+       8b                                                   16b
+
+Cristian Mundaca C´aceres                 Oligopolio                                   Microeconom´ia II   53 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Cournot
+
+La mejor respuesta de una empresa i cuando hay n empresas est´a dada por la
+maximizaci´on de su beneficio:
+
+                           1(q1, ..., qn) = pqi - ci                             
+                                               
+
+final_pag.png              = a - b qi + qj - c qi
+
+                                                         j=i
+
+Luego, la C.P.O. est´a dada por:
+                           i = a - 2bqi - b qj - c = 0
+                           qi j=i
+                             qi = a - c - 1 qj
+                                      2b 2 j=i
+
+Para el caso del duopolio se tiene:
+                                     qi = a - c - 1 qj
+                                              2b 2
+
+Cristian Mundaca C´aceres  Oligopolio                                            Microeconom´ia II  54 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Cournot
+
+ finaRle_cporadge.mponsg que en un equilibrio Nash la cantidad que produce la empresa 1
+      debe ser la mejor respuesta a la cantidad que produce la empresa 2, que a su
+      vez es la mejor respuesta a lo que produce la empresa 1. Por lo tanto, es
+      posible obtener el siguiente sistema:
+                                            q1 = a - c - 1 q2
+                                                     2b 2
+                                            q2 = a - c - 1 q1
+                                                     2b 2
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  55 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Cournot
+
+Al  sustituir  q           en  q   se  tiene:
+
+                2               1
+
+final_pag.png                          q1 = a - c - 1          a - c - 1 q1
+                                                2b 2            2b 2
+
+                                   3 q1 = a - c
+                                   4           4b
+
+                                   q1C = a - c
+                                            3b
+
+Luego, por simetr´ia con la empresa 1, para le empresa 2 se tiene:
+                                         q2C = a - c
+                                                   3b
+
+Cristian Mundaca C´aceres                          Oligopolio                    Microeconom´ia II  56 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Cournot
+
+La producci´on agregada est´a dada                    El precio est´a dado por:
+por:
+
+QC = q1C + q2C                                                                   pC = a - bQC
+final_pag.png a - c a - c
+   =                              +                                                              2(a - c)
+                              3b     3b                                              =a-b·
+
+      2(a - c)                                                                                       3b
+   =                                                                                    a + 2c
+                                                                                     =
+          3b
+                                                                                            3
+
+A partir de lo anterior, los beneficios para cada empresa est´an dados por:
+
+1C = (pC - c)q1C                                                                 2C = (pC - c)q2C
+
+=  a + 2c                     -c     a-c                                         =  a + 2c    -c   a-c
+                                      3b
+   3                                                                                3              3b
+
+   a-c a-c                                                                          a-c a-c
+=                          ·                                                     =     ·
+   3 3b                                                                             3 3b
+
+   (a - c)2                                                                         (a - c)2
+=                                                                                =
+
+       9b                                                                               9b
+
+Cristian Mundaca C´aceres                 Oligopolio                                      Microeconom´ia II  57 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Bertrand
+
+La elecci´on del precio para la empresa i proviene de
+
+                           max i(p1, ..., pn)
+
+finaLlo_spcaogn.spunmgidores comprar´an a la empresa que cobre un precio menor y la
+     cantidad vendida a un precio p est´a dada por:
+
+                                 1
+                           Q = (a - p)
+
+                                 b
+
+Luego, el beneficio estar´a dado por 1:        si pi < min{pj}
+                       
+                       (pi - c) · 1b (a - pi)                    j=i
+                       
+                                               si pi = min{pj}
+                i = n1 (pi - c) · 1b (a - pi)
+                                                                j=i
+                       0
+                                               si pi > min{pj}
+
+                                                                j=i
+
+    1El segundo caso es v´alido si y solo si todas las empresas empatan en el precio m´inimo. En el
+caso m´as general, el beneficio se reparte entre las empresas que alcancen el precio m´inimo.
+
+Cristian Mundaca C´aceres  Oligopolio                                            Microeconom´ia II  58 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: Bertrand
+
+Sabemos que, en caso de duopolio, las funciones de mejor respuesta ser´an de
+
+la forma
+
+                                     si pj > a+c 2
+                            a+c
+                           2
+
+final_pag.png              pi = pj -  si c < pj < a+c 2
+                                     [0, ) si pj < c
+
+Luego, en equilibrio, se tiene que:
+
+                                 pi = pj = c
+
+En consecuencia, se tiene:
+
+                            QB = qiB + qjB
+
+                                     a-c a-c
+                                 =               +
+                                     2b                                          2b
+
+                                    a-c
+                                 =
+
+                                       b
+
+Cristian Mundaca C´aceres            Oligopolio                                      Microeconom´ia II  59 / 139
+                        Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+
+Comparacio´n de modelos: resumen
+
+     Caso con demanda p = a - bQ, costo marginal constante c, y duopolio
+     sim´etrico cuando corresponde.
+final_pag.png
+
+   Monopolio Cournot Bertrand                                                       Stackelberg
+                                                                                 L´ider Seguidor
+
+qi 2b a-c                            a-c   a-c                                   a-c             a-c
+p 2 a+c                               3b    2b                                    2b              4b
+
+                                    a+2c    c                                            a+3c
+                                       3                                                    4
+                                           a-c
+Q 2b a-c                           2(a-c)    b                                           3(a-c)
+                                      3b                                                    4b
+                                            0
+i                          (a-c)2  (a-c)2                                        (a-c)2  (a-c)2
+                                      9b                                            8b     16b
+                           4b
+
+Cristian Mundaca C´aceres                  Oligopolio                                    Microeconom´ia II  60 / 139
+                                                                                           Colusi´on
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                                                                 Microeconom´ia II  61 / 139
+                                                                                           Colusi´on
+
+La colusio´n
+
+      En los modelos anteriores, las empresas actuaban de manera independiente.
+ final_pag.png
+
+      Pero si las empresas se ponen de acuerdo, pueden decidir conjuntamente:
+             cu´anto producir
+             qu´e precio cobrar
+             co´mo repartirse los beneficios
+
+      Cuando las empresas coordinan sus decisiones para maximizar los beneficios
+      conjuntos de la industria, se habla de colusi´on.
+      Si el acuerdo se organiza expl´icitamente entre empresas, se habla de un
+      c´artel.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  62 / 139
+                                                                                           Colusi´on
+
+El c´artel como monopolio conjunto
+
+      Un c´artel intenta que varias empresas actu´en como si fueran un u´nico
+      monopolista.
+ finaEln_vpeazg.dpenmgaximizar el beneficio individual de cada empresa por separado, se
+      maximiza el beneficio total de la industria.
+      Para dos empresas, el problema puede escribirse como:
+
+                           max p(q1 + q2)(q1 + q2) - c1(q1) - c2(q2).
+
+                                        q1 ,q2
+
+Idea central
+
+La colusi´on transforma un problema estrat´egico entre empresas en un
+problema de maximizaci´on conjunta.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II               63 / 139
+                                                                                           Colusi´on
+
+Condiciones de optimalidad del c´artel
+
+     Sea:
+                                              Q = q1 + q2
+
+     Las condiciones de ´optimo del c´artel son:
+final_pag.png
+
+                                   p(Q) + p Q = Cmg1(q1)
+                                              Q
+
+                                   p(Q) + p Q = Cmg2(q2)
+                                              Q
+
+Por lo tanto:
+
+                           Cmg1(q1) = Cmg2(q2)
+
+En la soluci´on del c´artel, el ingreso marginal de una unidad adicional
+debe ser el mismo para ambas empresas.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                 Microeconom´ia II  64 / 139
+                                                                                           Colusi´on
+
+Interpretacio´n econ´omica
+
+      Si la empresa 1 aumenta su producci´on, ocurren dos efectos:
+ final_pvaegn.dpenmg´as unidades
+
+             pero reduce el precio de mercado
+
+      En competencia no cooperativa, cada empresa considera principalmente el
+      efecto sobre sus propios beneficios.
+      En un c´artel, en cambio, se considera el efecto sobre los beneficios de toda la
+      industria.
+      Por eso, el c´artel tiende a restringir la producci´on total para sostener un
+      precio mayor.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  65 / 139
+                                                                                           Colusi´on
+
+Asignacio´n de producci´on dentro del c´artel
+
+     La condici´on central es:  Cmg1(q1) = Cmg2(q2)
+final_pag.png
+
+Esto implica que la producci´on debe distribuirse entre empresas de forma
+eficiente.
+
+Si una empresa tiene costos marginales menores, producir´a una cantidad
+mayor en la soluci´on del c´artel.
+
+La raz´on es simple: conviene que produzca m´as la empresa que puede hacerlo
+a menor costo.
+
+Cristian Mundaca C´aceres       Oligopolio                                                            Microeconom´ia II  66 / 139
+                                                                                           Colusi´on
+
+El problema de la colusi´on
+
+      En el mundo real, los c´arteles enfrentan un problema fundamental. Aunque
+      las empresas acuerden restringir la producci´on, cada una tiene incentivos a
+      producir un poco m´as.
+ final_pag.png
+      Si una empresa cree que las dem´as mantendr´an fija su producci´on, puede
+      aumentar la suya y obtener mayores beneficios.
+      Por eso, la colusi´on es internamente inestable.
+
+           Conexi´on con teor´ia de juegos
+
+           La colusi´on reproduce la l´ogica del dilema del prisionero: cooperar
+           puede ser mejor para el grupo, pero desviarse puede ser atractivo para
+           cada jugador individualmente.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  67 / 139
+                                                                                           Colusi´on
+
+Incentivo a desviarse del acuerdo
+
+Supongamos que el c´artel elige la producci´on conjunta ´optima:
+
+                               (q     ,    q2                                                         )
+                                   1
+
+final_pag.png
+
+Si la empresa 1 considera aumentar unilateralmente su producci´on,
+manteniendo fija la producci´on de la empresa 2, su ganancia marginal es:
+
+                           1 = p(Q) + p q1 - Cmg1(q1)
+                           q1      Q
+
+Pero en la soluci´on del c´artel:
+                       p(Q) + p (q1 + q2) - Cmg1(q1) = 0
+                                   Q
+
+Cristian Mundaca C´aceres      Oligopolio                                                                Microeconom´ia II  68 / 139
+                            Colusi´on
+
+Por qu´e desviarse puede ser rentable
+
+A partir de la condici´on del c´artel, se obtiene:
+
+                            p(Q) + p q1 - Cmg1(q1) = - p q2
+                            Q                       Q
+
+final_pag.png
+
+Como la demanda tiene pendiente negativa:
+
+                               p
+                                     <0
+
+                               Q
+
+Entonces:                      - p q2 > 0              Microeconom´ia II  69 / 139
+Por tanto:                       Q
+
+ Cristian Mundaca C´aceres       1 > 0
+                                 q1
+
+                                  Oligopolio
+                                                                                           Colusi´on
+
+La tentaci´on de romper el acuerdo
+
+      Si la empresa 1 cree que la empresa 2 mantendr´a fija su producci´on, querr´a
+ finalu_mpeangt.arpnlag suya.
+
+      Pero la empresa 2 enfrenta exactamente la misma tentaci´on.
+      Si ambas aumentan su producci´on, el precio cae y el acuerdo deja de ser
+      rentable.
+      Por eso, para que un c´artel sea efectivo, las empresas necesitan mecanismos
+      para:
+
+             detectar desviaciones
+             castigar a quienes rompan el acuerdo
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  70 / 139
+                                                                                           Colusi´on
+
+Colusio´n y juegos repetidos
+
+      La estabilidad de la colusi´on depende de si las empresas pueden castigar
+      desviaciones futuras.
+ final_pag.png
+      Si el juego se juega una sola vez, desviarse puede ser muy atractivo.
+      Si el juego se repite, una empresa que rompe el acuerdo puede ser castigada
+      en per´iodos posteriores.
+      La colusi´on se entiende mejor como un problema de juegos repetidos.
+
+           Intuici´on
+           La cooperaci´on puede sostenerse cuando el beneficio futuro de man-
+           tener el acuerdo es mayor que la ganancia inmediata de desviarse.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  71 / 139
+                                                                                           Colusi´on
+
+Ejemplo: demanda lineal y costos marginales nulos
+
+Supongamos una demanda inversa lineal:
+
+final_pag.png              p = a - b(q1 + q2)
+
+Supongamos adem´as costos marginales nulos.
+
+El beneficio agregado de la industria es:
+
+                           (q1, q2) = [a - b(q1 + q2)](q1 + q2)
+
+Si definimos Q = q1 + q2, se tiene:
+                                     (Q) = aQ - bQ2
+
+Cristian Mundaca C´aceres  Oligopolio                            Microeconom´ia II                    72 / 139
+                                     Colusi´on
+
+Produccio´n total del c´artel
+
+     La condici´on de ´optimo es:  d
+                                        = a - 2bQ = 0
+final_pag.png
+     Por lo tanto:                 dQ
+                                         Q = a
+                                                 2b
+
+Como:
+
+                                     Q = q1 + q2,
+
+la solucio´n del c´artel satisface:
+
+                                     q1 + q2 = a
+                                                  2b
+
+Con costos marginales nulos, no importa c´omo se reparte la producci´on entre
+ambas empresas.
+
+Cristian Mundaca C´aceres            Oligopolio        Microeconom´ia II  73 / 139
+                                                                                           Colusi´on
+
+Interpretacio´n gr´afica del c´artel
+
+                q2
+
+final_pag.png                  Combinaciones de producci´on
+                               que maximizan el beneficio
+                      a        total de la industria
+                      2b
+
+                           a                                                                          q1
+
+                           2b
+
+Los beneficios marginales que obtendr´ia cualquiera de las empresas si
+aumentara su produccio´n deber´ian ser los mismos. Esto implica que las
+pendientes de las curvas isobeneficio de cada empresa deben ser tangentes
+entre s´i.
+
+Cristian Mundaca C´aceres      Oligopolio                                                                 Microeconom´ia II  74 / 139
+                                                                                           Colusi´on
+
+Leccio´n del modelo de colusi´on
+
+      La colusi´on permite a las empresas restringir la producci´on total y elevar el
+      precio.
+ final_pag.png
+      En ese sentido, el c´artel intenta reproducir el resultado de monopolio.
+      Sin embargo, cada empresa tiene incentivos a producir m´as de lo acordado.
+      Un c´artel solo puede sostenerse si existen mecanismos cre´ibles de monitoreo y
+      castigo.
+
+           Resultado central
+           La colusi´on puede aumentar los beneficios conjuntos, pero es es-
+           trat´egicamente fr´agil.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  75 / 139
+                                                                                           Colusi´on
+
+Estrategias de castigo
+
+      Un c´artel es internamente inestable: cada empresa tiene incentivos a producir
+ finaml´a_spqauge.plangcantidad acordada.
+
+      Para estabilizar el acuerdo, las empresas pueden amenazar con castigar a
+      quien incumpla.
+
+           Estrategia de castigo
+           Si una empresa incumple el acuerdo y produce m´as que su cuota, las
+           dem´as empresas responden castig´andola en el futuro.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  76 / 139
+                                                                                           Colusi´on
+
+La l´ogica del castigo
+
+      Supongamos un duopolio con dos empresas id´enticas.
+
+      Si ambas respetan el acuerdo del c´artel, cada una produce la mitad de la
+      cantidad monop´olica.
+ final_pag.png
+      Cada empresa obtiene una ganancia por per´iodo:
+
+                                                     m
+
+La amenaza es:
+      Si descubro que produces m´as de lo acordado, dejar´e de cooperar y volver-
+      emos al resultado de Cournot.
+
+En ese caso, cada empresa obtendr´ia:
+
+                            c
+
+donde c < m                 Oligopolio  Microeconom´ia II                                             77 / 139
+
+ Cristian Mundaca C´aceres
+                                                                                           Colusi´on
+
+Beneficio de incumplir el acuerdo
+
+      Si una empresa incumple el acuerdo, puede producir m´as que su cuota.
+      En ese per´iodo obtiene una ganancia mayor:
+ final_pag.png
+
+                                                      d
+      Esta es la ganancia de desviarse del acuerdo.
+      La comparaci´on relevante es:
+
+                                              d > m > c
+
+d: ganancia por desviarse una vez.
+m: ganancia respetando el c´artel.
+c: ganancia bajo Cournot despu´es del castigo.
+
+Cristian Mundaca C´aceres  Oligopolio           Microeconom´ia II                                     78 / 139
+                                                                                           Colusi´on
+
+Valor actual de respetar el acuerdo
+
+      Si la empresa respeta el acuerdo, obtiene m hoy y espera seguir obteniendo
+ finalm_peange.lpfnugturo.
+
+      El valor actual de seguir cooperando puede escribirse como:
+                                      V A(cooperar) = m + m
+                                                                     r
+
+      Donde r representa el tipo de inter´es.
+      Mientras menor sea r, m´as importante es el futuro para la empresa.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  79 / 139
+                                                                                           Colusi´on
+
+Valor actual de incumplir el acuerdo
+
+Si la empresa incumple, obtiene una ganancia alta una sola vez:
+
+final_pag.png              d
+
+Pero desde el per´iodo siguiente enfrenta el castigo: volver al resultado de
+Cournot.
+
+El valor actual de incumplir es:
+                                V A(incumplir) = d + c
+                                                               r
+
+La empresa compara la ganancia inmediata de desviarse con el costo futuro
+del castigo.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                 Microeconom´ia II  80 / 139
+                                                                                           Colusi´on
+
+Condicio´n para sostener el c´artel
+
+Para que el c´artel sea estable, debe cumplirse:
+                            V A(cooperar) > V A(incumplir)
+
+final_pag.png              m + m > d + c
+     Es decir:
+
+                           r                                                                          r
+
+Reordenando:               r < m - c
+                                d - m
+
+Interpretaci´on
+El c´artel es m´as f´acil de sostener cuando el futuro importa lo suficiente.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                    Microeconom´ia II  81 / 139
+                                                                                           Colusi´on
+
+Interpretacio´n de la condici´on
+
+     Considerando:         r < m - c
+final_pag.png                   d - m
+
+Se tiene que el numerador mide cu´anto se pierde en el futuro si el
+acuerdo se rompe.
+
+Mientras que el denominador mide la ganancia adicional de desviarse hoy.
+
+Si la ganancia de desviarse es muy alta, el c´artel es m´as dif´icil de sostener.
+Si el castigo futuro es muy costoso, el c´artel es m´as f´acil de sostener.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                 Microeconom´ia II  82 / 139
+                                                                                           Colusi´on
+
+El rol del tipo de inter´es
+
+     La condici´on:        r < m - c
+final_pag.png                   d - m
+
+indica que el tipo de inter´es debe ser suficientemente bajo.
+
+Si r es bajo, las ganancias futuras pesan mucho en la decisi´on actual.
+
+En ese caso, el castigo futuro es relevante y puede disciplinar a las empresas.
+
+Si r es alto, las empresas valoran poco el futuro y la tentaci´on de incumplir
+aumenta.
+
+Cristian Mundaca C´aceres  Oligopolio                                                                 Microeconom´ia II  83 / 139
+                                                                                           Colusi´on
+
+Debilidad de la estrategia de castigo
+
+      Una estrategia de castigo extrema consiste en volver para siempre al
+ final_pag.png
+
+      equilibrio de Cournot.
+      Esta amenaza puede estabilizar el c´artel, pero tiene una debilidad: castigar
+      para siempre tambi´en perjudica a la empresa que castiga.
+      Por eso, una empresa podr´ia pensar:
+
+            La otra empresa me castigar´a por un tiempo, pero no para siempre.
+      En la pr´actica, la credibilidad del castigo es clave para sostener la
+      colusi´on.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  84 / 139
+                                                                                           Colusi´on
+
+Conexio´n con juegos repetidos
+
+      Las estrategias de castigo muestran que la colusi´on no depende solo del
+      beneficio actual.
+ final_pag.png
+      Tambi´en depende de la relaci´on futura entre las empresas.
+      Si las empresas interactu´an repetidamente, pueden usar amenazas y castigos
+      para sostener la cooperaci´on.
+
+           Lecci´on
+           La colusi´on puede sostenerse cuando la p´erdida futura por ser castigado
+           supera la ganancia inmediata de desviarse.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  85 / 139
+                           Comparaci´on de las soluciones
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                      Microeconom´ia II  86 / 139
+                                                             Comparaci´on de las soluciones
+
+Comparacio´n de las soluciones
+
+      Hemos analizado distintos modelos de conducta en duopolio:
+ final_plaidge.rpaznggo en cantidad: Stackelberg
+
+             eleccio´n simult´anea de cantidad: Cournot
+             eleccio´n simult´anea de precio: Bertrand
+             acuerdo entre empresas: colusi´on
+      Cada modelo representa una forma distinta de interacci´on estrat´egica entre
+      empresas.
+      La pregunta central es:
+
+              ¿qu´e predice cada modelo sobre producci´on, precio y beneficios?
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  87 / 139
+                                                             Comparaci´on de las soluciones
+
+Orden general de los resultados
+
+      En general, la colusi´on es el caso con menor produccio´n total y mayor precio.
+ final_pag.png
+
+      El equilibrio de Bertrand es el caso con mayor producci´on total y menor
+      precio.
+      Los dem´as modelos entregan resultados intermedios.
+
+           Comparaci´on general
+                           QColusi´on < QCournot < QStackelberg < QBertrand
+                            pColusi´on > pCournot > pStackelberg > pBertrand
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  88 / 139
+                                                             Comparaci´on de las soluciones
+
+Intuicio´n econo´mica
+
+      En la colusi´on, las empresas restringen la producci´on para elevar el precio y
+ finamla_xpimagiz.aprnbgeneficios conjuntos.
+
+      En Cournot, las empresas compiten en cantidades, pero cada una reconoce
+      que su producci´on afecta el precio.
+      En Bertrand, la competencia en precios con bienes homog´eneos empuja el
+      precio hasta el costo maaginal.
+      En Stackelberg, el l´ider aprovecha su ventaja estrat´egica y produce m´as que
+      en Cournot.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  89 / 139
+                                                             Comparaci´on de las soluciones
+
+Alcance de los modelos
+
+      Debe notarse que estos modelos son simplificaciones u´tiles, pero no agotan
+      todas las posibilidades.
+      Podr´iamos analizar, por ejemplo:
+ final_pag.png
+
+             productos diferenciados
+             decisiones repetidas en el tiempo
+             empresas con costos distintos
+             incertidumbre sobre demanda o costos
+             restricciones de capacidad
+
+      En esos casos, los modelos pueden entregar resultados m´as complejos.
+
+           Lecci´on final
+           No existe un u´nico modelo de oligopolio: el modelo adecuado depende
+           de c´omo compiten realmente las empresas.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  90 / 139
+                           Ejercicio aplicado
+
+Contenido:
+
+1 Cournot
+2fiBnearlt_rapnadg.png
+3 Comparaci´on Monopolio, Stackelberg, Cournot y Bertrand
+4 Colusio´n
+5 Comparaci´on de las soluciones
+6 Ejercicio aplicado
+7 Lecturas
+
+Cristian Mundaca C´aceres  Oligopolio                      Microeconom´ia II  91 / 139
+                                                                               Ejercicio aplicado
+
+Ejercicio: planteamiento
+
+     La demanda de mercado est´a dada por:
+                                             Xd = 100 - p
+
+final_pag.png
+
+Por lo tanto, la demanda inversa es:
+
+                           p = 100 - x
+
+donde:
+
+                           x = x1 + x2
+
+En el mercado actu´an dos empresas con funciones de costos:
+                              C1 = 4x1 ; C2 = 2x22
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  92 / 139
+                                                                               Ejercicio aplicado
+
+Ejercicio: modelos a resolver
+
+      Se pide calcular y comparar los equilibrios bajo distintos modelos de
+      oligopolio:
+ final_pag.png
+
+          1 Equilibrio de Cournot.
+          2 Equilibrio de Stackelberg, con la empresa 2 como seguidora.
+          3 Equilibrio de c´artel.
+          4 Equilibrio de Bertrand.
+          5 Comparaci´on de resultados.
+
+           Idea
+           El mismo mercado puede generar resultados distintos dependiendo de
+           co´mo compiten las empresas.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                           93 / 139
+                                                                               Ejercicio aplicado
+
+Cournot: beneficio de la empresa 1
+
+En Cournot cada empresa escoge simult´aneamente cantidad anticipando el
+nivel que escoger´a la otra empresa. El equilibrio se obtiene cuando ambas
+empresas est´an jugando una mejor respuesta.
+
+finaLla_dpeamg.apndnag inversa es:
+
+                                    p = 100 - x1 - x2
+
+El beneficio de la empresa 1 est´a dado por:
+
+                        1(x1, x2) = px1 - C1(x1)
+                                      = (100 - x1 - x2)x1 - 4x1
+
+Desarrollando se tiene:
+                        1(x1, x2) = 100x1 - x12 - x1x2 - 4x1
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II  94 / 139
+                                                                               Ejercicio aplicado
+
+Cournot: curva de reaccio´n de la empresa 1
+
+La condici´on de primer orden de la empresa 1 es:
+
+final_pag.png              1 = 0
+     Por tanto:            x1
+
+                           100 - 2x1 - x2 - 4 = 0
+                                 96 - 2x1 - x2 = 0
+
+Despejando x1, obtenemos la curva de reacci´on:
+                                  x1 = f1(x2) = 96 - x2
+                                                          2
+
+Recordemos que esta funci´on indica cu´anto produce la empresa 1 para cada
+producci´on posible de la empresa 2.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  95 / 139
+                           Ejercicio aplicado
+
+Cournot: beneficio y curva de reaccio´n de la empresa 2
+
+El beneficio de la empresa 2 es:
+
+final_pag.png              2(x1, x2) = px2 - C2(x2)
+                                        = (100 - x1 - x2)x2 - 2x22
+                                        = 100x2 - x1x2 - 3x22
+
+A partir de la condici´on de primer orden de la empresa 2, despejando x2,
+obtenemos la curva de reacci´on:
+
+                                       2 = 0
+                                       x2
+                         100 - x1 - 6x2 = 0
+
+                                         x2 = f2(x1) = 100 - x1
+                                                                  6
+
+Esta funci´on indica cu´anto produce la empresa 2 para cada producci´on
+posible de la empresa 1.
+
+Cristian Mundaca C´aceres         Oligopolio                        Microeconom´ia II  96 / 139
+                                                                               Ejercicio aplicado
+
+Equilibrio de Cournot
+
+En equilibrio, ambas empresas deben estar sobre sus curvas de reacci´on:
+
+                           x1 = f1(x2) ; x2 = f2(x1)
+
+final_pag.png
+
+Entonces resolvemos el sistema dado por:
+
+                           x1 = 96 - x2
+                                       2
+
+                           x2 = 100 - x1
+                                       6
+
+Al resolver se obtiene:
+                             x1CO = 43,27 ; x2CO = 9,45
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  97 / 139
+                                                                               Ejercicio aplicado
+
+Cournot: cantidad total y precio
+
+La cantidad total producida puede escribirse como:
+
+final_pag.png              xCO = x1CO + x2CO
+
+Reemplazando:
+
+                           xCO = 43,27 + 9,45 = 52,72
+
+Luego, el precio de equilibrio se obtiene desde la demanda inversa:
+
+                           p = 100 - x
+
+Por lo tanto:
+
+                           pCO = 100 - 52,72 = 47,27
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  98 / 139
+                               Ejercicio aplicado
+
+Cournot: beneficios
+
+finaPla_rapalag.epmnpgresa 1:  1CO = pCOx1CO - 4x1CO
+
+                           1CO = 47,27 · 43,27 - 4 · 43,27 = 1872,53
+
+Para la empresa 2:
+
+                               CO 2 = pCOxCO 2 - 2(xCO 2 )2
+
+                               2CO = 47,27 · 9,45 - 2 · 9,452 = 268,16
+
+Cristian Mundaca C´aceres      Oligopolio                    Microeconom´ia II  99 / 139
+                                                                               Ejercicio aplicado
+
+Cournot: interpretacio´n
+
+      Las empresas producen cantidades distintas porque tienen funciones de costos
+      distintas:
+ final_pag.png
+
+             La empresa 1 tiene costo marginal constante:
+                                                          Cmg1 = 4
+
+             La empresa 2 tiene costo marginal creciente:
+                                                        Cmg2 = 4x2
+
+      Por eso, en equilibrio, la empresa 1 produce m´as que la empresa 2:
+                                               x1CO > x2CO
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  100 / 139
+                                                                               Ejercicio aplicado
+
+Equilibrio de Cournot: representaci´on gr´afica
+
+final_pag.png                 x2
+                              96
+
+                                        x1 = f1(x2)
+
+                           16,67                         x2 = f2(x1)
+
+xCO                        =  9,45
+
+  2
+
+                                    xCO  = 43,27     48               100 x1
+
+                                      1
+
+Cristian Mundaca C´aceres                Oligopolio                                                Microeconom´ia II  101 / 139
+                                                                               Ejercicio aplicado
+
+Resultado del modelo de Cournot
+
+Equilibrio de Cournot
+
+final_pag.png              x1CO = 43,27 ; x2CO = 9,45
+
+                             xCO = 52,72 ; pCO = 47,27
+                           1CO = 1872,53 ; 2CO = 268,16
+
+El equilibrio se obtiene en el punto de intersecci´on de las curvas de
+reacci´on.
+
+En ese punto, cada empresa produce su mejor respuesta frente a la
+producci´on de la otra.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  102 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: estructura del problema
+
+ finaEln_peal gm.opndgelo de Stackelberg las decisiones no son simult´aneas:
+             La empresa 1 actu´a como l´ider: decide primero cu´anto producir.
+             La empresa 2 actu´a como seguidora: observa la produccio´n de la empresa 1 y
+             luego decide cu´anto producir.
+
+      Por tanto, la empresa l´ider debe anticipar c´omo reaccionar´a la empresa
+      seguidora.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  103 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: reaccio´n de la empresa seguidora
+
+      Como la empresa 2 es la seguidora, se ubica sobre su curva de
+      reacci´on (id´entica a la utilizada en el equilibrio de Cournot).
+ finaDle_lpmaog.deplnogde Cournot ya obtuvimos:
+
+                                       x2 = f2(x1) = 100 - x1
+                                                                6
+
+      Esta expresi´on indica cu´anto producir´a la empresa 2 para cada nivel de
+      producci´on elegido por la empresa 1.
+
+           Idea clave
+           La empresa l´ider no toma x2 como fijo: sabe que x2 depende de x1.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                           104 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: problema de la empresa l´ider
+
+La empresa 1 maximiza su beneficio:
+
+final_pag.png              max 1(x1, x2) = (100 - x1 - x2)x1 - 4x1
+
+                             x1
+
+Pero debe considerar que:
+
+                               x2 = 100 - x1
+                                           6
+
+Por tanto, el problema relevante es:
+
+               max 1(x1) = 100 - x1 - 100 - x1 x1 - 4x1
+                           x1                 6
+
+Cristian Mundaca C´aceres      Oligopolio                                                          Microeconom´ia II  105 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: sustituci´on de la reaccio´n
+
+Entonces, comenzamos desde la curva de reacci´on de la empresa 2:
+
+final_pag.png              1(x1) = 100 - x1 - 100 - x1 x1 - 4x1
+                                                              6
+
+Ordenando:
+
+                           1(x1) = 96 - x1 - 100 - x1 x1
+                                                            6
+
+                                    = 476 - 5x1 x1
+                                               6
+
+Entonces:                  1(x1) = 476 x1 - 5 x12
+
+                           6           6
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  106 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: produccio´n de la empresa l´ider
+
+La condici´on de primer orden de la empresa l´ider es:
+
+final_pag.png                     d1 = 0
+     Por tanto:                   dx1
+
+                           476 10
+                            6 - 6 x1 = 0
+                            476 - 10x1 = 0
+
+                                      x1S = 47,6
+
+La empresa l´ider produce m´as que en Cournot:
+                                x1S = 47,6 > x1CO = 43,27
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  107 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: produccio´n de la empresa seguidora
+
+La empresa 2 responde usando su curva de reacci´on:
+
+final_pag.png                            x2 = 100 - x1
+                                                     6
+
+Sustituyendo   xS          =  47,6,  se  tiene:
+
+                 1
+
+                                         x2S = 100 - 47,6
+                                                      6
+
+                                             = 8,73
+
+La empresa seguidora produce menos que en Cournot:
+                                 x2S = 8,73 < x2CO = 9,45
+
+Cristian Mundaca C´aceres                        Oligopolio  Microeconom´ia II                     108 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: cantidad total y precio
+
+La producci´on total puede escribirse como:
+
+final_pag.png                xS = x1S + x2S
+
+Reemplazando:
+
+                             xS = 47,6 + 8,73 = 56,33
+
+El precio de equilibrio es:
+
+                             pS = 100 - xS
+
+Por tanto:
+
+                             pS = 100 - 56,33 = 43,67
+
+Cristian Mundaca C´aceres    Oligopolio                                                            Microeconom´ia II  109 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: beneficios
+
+El beneficio de la empresa l´ider es:
+
+final_pag.png              1S = pS x1S - 4xS1
+                               = 43,67 · 47,6 - 4 · 47,6
+                                1888,13
+
+El beneficio de la empresa seguidora es:
+
+                              2S = pS x2S - 2(xS2 )2
+                                   = 43,67 · 8,73 - 2 · 8,732
+                                    228,81
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  110 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: comparacio´n con Cournot
+
+      En Cournot hab´iamos obtenido:
+                                    x1CO = 43,27 ; x2CO = 9,45
+
+ finaMli_epnatrga.spqnuge en Stackelberg:
+                                       x1S = 47,6 ; x2S = 8,73
+
+La empresa l´ider aumenta su producci´on respecto de Cournot.
+La empresa seguidora reduce su producci´on respecto de Cournot.
+
+    Interpretaci´on
+
+    La ventaja de mover primero permite a la empresa l´ider comprometerse
+    con una producci´on mayor y desplazar parcialmente a la seguidora.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  111 / 139
+                                                                               Ejercicio aplicado
+
+Stackelberg: representacio´n gr´afica
+
+                        x2
+
+                                                  96
+
+final_pag.png
+
+                                                      x1 = f1(x2)
+
+                                 16,67                             x2 = f2(x1)
+
+                    xCO 2                                    48                                    100 x1
+                        xS2
+                                                      xCO 1 xS1
+Cristian Mundaca C´aceres
+                                                                   Oligopolio                      Microeconom´ia II  112 / 139
+                                                                               Ejercicio aplicado
+
+Resultado del modelo de Stackelberg
+
+     Equilibrio de Stackelberg
+ final_pag.png
+
+                                   x1S = 47,6 ; x2S = 8,73
+                                  xS = 56,33 ; pS = 43,67
+                                1S  1888,13 ; 2S  228,81
+
+      La empresa 1 obtiene ventaja al actuar como l´ider.
+      La empresa 2 queda restringida a responder sobre su curva de reacci´on.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                           113 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: estructura del problema
+
+ finaEln_upnagc.´aprtnegl, las empresas no compiten entre s´i.
+      Las empresas coordinan sus decisiones para maximizar el beneficio conjunto.
+      En este caso, actu´an como si fueran un monopolio multiplanta.
+      El problema consiste en determinar:
+             cu´anto debe producir la industria en total;
+             cu´anto debe producir cada empresa;
+             co´mo se reparten los beneficios.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  114 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: problema de maximizaci´on
+
+El c´artel maximiza el beneficio conjunto:
+
+final_pag.png               max (x1, x2) = p(x)x - C1(x1) - C2(x2)
+     donde:
+                            x1 ,x2
+
+                                                x = x1 + x2
+
+Con los datos del ejercicio:
+                     p = 100 - x ; C1 = 4x1 ; C2 = 2x22
+
+Entonces:                   (x1, x2) = (100 - x)x - 4x1 - 2x22
+
+ Cristian Mundaca C´aceres  Oligopolio                                                             Microeconom´ia II  115 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: condiciones de optimalidad
+
+Como el ingreso total depende de la producci´on conjunta del c´artel, el ingreso
+marginal es comu´n. Por lo tanto, en equilibrio debe cumplirse:
+
+final_pag.png              Imgx = Cmg1 = Cmg2
+
+Dada la demanda inversa:
+
+                           p = 100 - x
+
+el ingreso total es:
+
+                           IT = (100 - x)x
+
+y el ingreso marginal conjunto es:
+
+                           Imgx = 100 - 2x
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II  116 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: costos marginales
+
+Para la empresa 1 se tiene:
+
+                           C1 = 4x1  Cmg1 = 4
+
+final_pag.png
+
+Para la empresa 2:
+
+                           C2 = 2x22  Cmg2 = 4x2
+
+La condici´on del c´artel es:   100 - 2x = 4
+y tambi´en:                    100 - 2x = 4x2
+
+Cristian Mundaca C´aceres      Oligopolio                                                          Microeconom´ia II  117 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: resoluci´on del equilibrio
+
+A partir de la primera condici´on, se tiene:
+
+final_pag.png              100 - 2x = 4
+                                   96 = 2x
+
+                                xCA = 48
+
+Como:
+
+                           100 - 2x = 4x2
+
+y sabemos que 100 - 2x = 4, entonces:
+
+                           4 = 4x2
+
+Por tanto:
+
+                           x2CA = 1
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  118 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: producci´on por empresa y precio
+
+Como la producci´on total del c´artel es:
+
+                              xCA = 48
+
+final_pag.png
+     y la empresa 2 produce:
+
+                              x2CA = 1
+
+entonces:
+
+                           x1CA = xCA - x2CA = 48 - 1 = 47
+
+El precio se obtiene desde la demanda inversa:
+
+                                     pCA = 100 - xCA
+                                           = 100 - 48
+                                           = 52
+
+Cristian Mundaca C´aceres     Oligopolio                                                           Microeconom´ia II  119 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: beneficio total
+
+El beneficio total del c´artel es:
+
+                           CA = pCAxCA - C1x1CA - C2x2CA
+
+final_pag.png
+     Reemplazando:
+
+                           CA = 52 · 48 - 4 · 47 - 2 · 12
+                                 = 2496 - 188 - 2
+                                 = 2306
+
+Resultado
+El c´artel obtiene un beneficio conjunto de CA = 2306.
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II  120 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: problema del reparto de beneficios
+
+Si cada empresa recibe ingresos segu´n la cantidad que produce, se obtiene:
+
+final_pag.png              1 = 52 · 47 - 4 · 47 = 2256
+                             2 = 52 · 1 - 2 · 12 = 50
+
+El problema es que la empresa 2 queda peor que en Cournot:
+                               2CA = 50 < 2CO = 268,16
+
+Por tanto, bajo este reparto, la empresa 2 no tendr´ia incentivos a formar
+parte del c´artel.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  121 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: reparto alternativo
+
+      Para que ambas empresas acepten el acuerdo, el c´artel debe repartir
+      los beneficios de manera conveniente.
+ final_pag.png
+      El beneficio total bajo Cournot era:
+
+                                             CO = 2140,69
+      El excedente adicional generado por el c´artel es:
+
+                             CA - CO = 2306 - 2140,69 = 165,31
+
+      Una posibilidad es repartir ese excedente adicional en partes iguales.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  122 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: reparto que beneficia a ambas empresas
+
+Si el excedente adicional se reparte en partes iguales:
+
+final_pag.png              165,31
+                                    = 82,655
+
+                              2
+
+Entonces:
+                1 = 1CO + 165,31 = 1872,53 + 82,655 = 1955,18
+                                    2
+
+Para la empresa 2:
+                 2 = 2CO + 165,31 = 268,16 + 82,655 = 350,81
+                                      2
+
+As´i, ambas empresas quedan mejor que en Cournot.
+
+Cristian Mundaca C´aceres  Oligopolio                    Microeconom´ia II                         123 / 139
+                                                                               Ejercicio aplicado
+
+C´artel: interpretaci´on econo´mica
+
+      La soluci´on del c´artel maximiza el beneficio total de la industria.
+      Como la empresa 1 tiene menor costo marginal en el equilibrio, termina
+ finaplro_dpuacgi.enpdnog mucho m´as:
+
+                                        x1CA = 47 ; x2CA = 1
+
+      Pero esto genera un problema distributivo.
+
+           Para que el c´artel sea viable, no basta con maximizar el beneficio con-
+           junto: tambi´en debe existir un reparto que haga conveniente participar
+           a ambas empresas.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II                                           124 / 139
+                                                                               Ejercicio aplicado
+
+Solucio´n gr´afica del c´artel
+
+               p, Img, Cmg                                     C mg2
+
+                                                          100
+
+final_pag.png
+
+pCA = 52
+
+                                                   4           I mg                                p(x)
+                                                                          xCA = 48
+                  x2CA = 1                                                                                    C mg1
+                                                                  x1CA = 47
+Cristian Mundaca C´aceres                                                                              100 x
+
+                                                               Oligopolio                          Microeconom´ia II  125 / 139
+                           Ejercicio aplicado
+
+Resultado del c´artel
+
+   Equilibrio del c´artel  x1CA = 47 ; x2CA = 1
+final_pag.png              xCA = 48 ; pCA = 52
+
+                                   CA = 2306
+
+El c´artel restringe la producci´on total para elevar el precio.
+La asignaci´on eficiente concentra la producci´on en la empresa con menor
+costo marginal.
+La estabilidad del acuerdo depende de c´omo se repartan los beneficios.
+
+Cristian Mundaca C´aceres  Oligopolio            Microeconom´ia II         126 / 139
+                                                                               Ejercicio aplicado
+
+Bertrand: estructura del problema
+
+ finaEln_eplamg.opdneglo de Bertrand, las empresas compiten en precios.
+      Las decisiones se toman de manera simult´anea.
+      Como el producto es homog´eneo, si las empresas venden a precios distintos,
+      los consumidores compran a la empresa que cobre el precio m´as bajo.
+      Por eso, mientras el precio sea mayor que el costo marginal, las empresas
+      tienen incentivos a seguir bajando el precio para ganar participaci´on de
+      mercado.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  127 / 139
+                                                                               Ejercicio aplicado
+
+Bertrand: condicio´n de equilibrio
+
+En equilibrio de Bertrand, el precio es u´nico.
+
+Adem´as, el precio debe igualar el costo marginal de producci´on:
+
+final_pag.png               p(x) = Cmg1 = Cmg2
+
+En este ejercicio:          p(x) = 100 - x
+Los costos marginales son:
+
+                           Cmg1 = 4 ; Cmg2 = 4x2
+
+Por lo tanto, las condiciones son:
+
+                           100 - x = 4 ; 100 - x = 4x2
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II  128 / 139
+                                Ejercicio aplicado
+
+Bertrand: resolucio´n
+
+     De la primera condici´on:  100 - x = 4
+                                  xB = 96
+     Entonces:
+final_pag.png
+
+Como adem´as:
+
+                                100 - x = 4x2
+
+y sabemos que 100 - x = 4, se obtiene:
+
+                                4 = 4x2
+
+Por lo tanto:
+
+                                x2B = 1
+
+Finalmente:                 x1B = xB - x2B = 96 - 1 = 95         Microeconom´ia II  129 / 139
+
+ Cristian Mundaca C´aceres                           Oligopolio
+                                                                               Ejercicio aplicado
+
+Bertrand: precio de equilibrio
+
+La producci´on total de equilibrio es:
+                                           xB = 96
+
+final_pag.png
+
+El precio se obtiene desde la demanda inversa:
+
+                           p = 100 - x
+
+Por lo tanto:
+
+                           pB = 100 - 96 = 4
+
+Resultado
+En Bertrand, el precio cae hasta igualar el costo marginal relevante.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  130 / 139
+                                                                               Ejercicio aplicado
+
+Bertrand: beneficios
+
+El beneficio de la empresa 1 es:
+
+final_pag.png              1B = pBx1B - C1(xB1 )
+                               = 4 · 95 - 4 · 95
+                               =0
+
+El beneficio de la empresa 2 es:
+
+                                  2B = pBx2B - C2(xB2 )
+                                       = 4 · 1 - 2 · 12
+                                       =2
+
+La suma de beneficios es:
+
+                           B = 1B + 2B = 2
+
+Cristian Mundaca C´aceres         Oligopolio                                                       Microeconom´ia II  131 / 139
+                                                                               Ejercicio aplicado
+
+Bertrand: interpretacio´n econ´omica
+
+El resultado de Bertrand es el m´as cercano a competencia perfecta.
+
+     El precio es bajo:             pB = 4
+final_pag.png                       xB = 96
+
+     La producci´on total es alta:
+
+La empresa 1 obtiene beneficio cero porque tiene costo marginal constante
+igual al precio:
+
+                                      pB = Cmg1 = 4
+
+La empresa 2 obtiene beneficio positivo porque su costo marginal es creciente
+y algunas unidades se producen con costo marginal menor que el precio.
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II  132 / 139
+                                                                               Ejercicio aplicado
+
+Bertrand y c´artel: comparacio´n gr´afica
+
+               p, Img, Cmg               C mg2
+
+                           100
+final_pag.png
+
+                           pB = 4               I mg                                                p(x)
+                                                                                                               C mg1
+                           xB      =  1  Oligopolio
+                                                                                                       100 x
+                             2                                                                     xB = 96
+
+Cristian Mundaca C´aceres                                                                                             Microeconom´ia II  133 / 139
+                                                                               Ejercicio aplicado
+
+Resultado del modelo de Bertrand
+
+   Equilibrio de Bertrand  x1B = 95 ; x2B = 1
+final_pag.png
+                           xB = 96 ; pB = 4
+                           1B = 0 ; 2B = 2
+
+                                    B = 2
+
+Es el resultado con mayor producci´on y menor precio entre los modelos
+analizados.
+
+La competencia en precios reduce fuertemente los beneficios de las empresas.
+
+Cristian Mundaca C´aceres  Oligopolio                                                              Microeconom´ia II  134 / 139
+                                                                               Ejercicio aplicado
+
+Comparacio´n de resultados
+
+Modelo            Precio                     Cantidades                                                         Beneficios
+Cournot      pCO = 47,27                  xCO = 52,72                                                      CO = 2.140,69
+                                    x1 = 43,27; x2 = 9,45                                          1 = 1.872,53; 2 = 268,16
+Stackelberg  pS            =  43,6                                                                           S = 2.116,05
+final_pag.png                                xS = 56,3                                             1 = 1.887,82; 2 = 228,23
+                                    x1 = 47,6; x2 = 8,73
+C´artel      pCA = 52                                                                                        CA = 2.306
+                                             xCA = 48
+Bertrand       pB = 4                   x1 = 47; x2 = 1                                                           B = 2
+                                                                                                            1 = 0; 2 = 2
+                                              xB = 96
+                                        x1 = 95; x2 = 1
+
+Ordenando los modelos desde el mayor al menor precio, obtenemos:
+                 pCA = 52 > pCO = 47, 27 > pS = 43, 6 > pB = 4
+
+Ordenando desde la mayor a la menor producci´on obtenemos:
+                xB = 96 > xS = 56, 3 > xCO = 52, 72 > xCA = 48
+
+Cristian Mundaca C´aceres           Oligopolio                                                     Microeconom´ia II         135 / 139
+                                                                               Ejercicio aplicado
+
+Interpretacio´n econ´omica
+
+      El c´artel restringe la producci´on para elevar el precio y maximizar beneficios
+ finaclon_jpuangt.ops.ng
+
+      Bertrand representa el caso de competencia m´as agresiva: las empresas
+      compiten en precios y el precio cae al costo marginal.
+      Cournot genera un resultado intermedio: las empresas compiten en
+      cantidades, pero cada una mantiene cierto poder de mercado.
+      Stackelberg tambi´en es intermedio, pero la empresa l´ider produce m´as que en
+      Cournot y desplaza parcialmente a la seguidora.
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  136 / 139
+                                                                               Ejercicio aplicado
+
+Comparacio´n sobre la demanda
+
+        p
+
+      100                  C´artel                                                                 Los resultados cumplen la
+                                                                                                   norma general:
+                p(x)              Cournot
+final_pag.png                       Stackelberg                                                      pCA > pCO > pS > pB
+
+      pCA                                                                                          Y, por la pendiente
+      p pS CO                                                                                      negativa de la demanda:
+
+                                  Bertrand                                                           xCA < xCO < xS < xB
+
+pB
+
+                      xCA xCO xS  xB 100x
+
+La forma en que compiten las empresas determina el nivel de pro-
+ducci´on, el precio y la distribuci´on de beneficios. Ac´a, Bertrand se
+acerca a competencia perfecta y el c´artel al comportamiento monop´olico.
+
+Cristian Mundaca C´aceres         Oligopolio                                                       Microeconom´ia II          137 / 139
+                                                                                           Lecturas
+
+Lecturas
+
+ finaVla_ripaang, .Hp.n(g2010). Cap´itulo 27: El oligopolio. En Microeconom´ia Intermedia
+      un enfoque actual (8ª ed., pp. 517 - 542). Antoni Bosch
+      Nicholson, W. (2008). Cap´itulo 14: Modelos tradicionales de competencia
+      imperfecta. En Teor´ia microecon´omica principios b´asicos y ampliaciones (9ª
+      ed., pp. 415-439). Cengage learning
+      Vial, B. & Zurita, F. (2011). Cap´itulo 16: Oligopolio. En Microeconom´ia (1ª
+      ed., pp. 391-410). Ediciones UC
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  138 / 139
+final_pag.png
+
+Cristian Mundaca C´aceres  Oligopolio  Microeconom´ia II  139 / 139
+

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 09:14. 649 archivos, ~132875.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:16. 650 archivos, ~132876.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -482,6 +482,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 09:14. 649 archivos, ~132
 | 569 | 41 | `trabajo/espaciado/j2_360.txt` |  |
 | 569 | 41 | `trabajo/espaciado/joint2_out.txt` |  |
 | 563 | 74 | `trabajo/macro/datos-chile/y.csv` |  |
+| 562 | 21 | `trabajo/macro/grafico-p4c-sube-sr.py` | Romer con lambda=1, phi=0, n=0,02; s_R s L1 |
 | 559 | 36 | `trabajo/guia-filtrada/calc.py` |  |
 | 559 | 76 | `trabajo/hist/7_PGM_y_su_impacto_778920.txt` |  |
 | 559 | 21 | `trabajo/motor-fichas/p10.txt` | frente L3; reverso L16 |

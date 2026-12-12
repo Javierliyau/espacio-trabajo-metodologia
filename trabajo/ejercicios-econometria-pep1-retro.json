@@ -1,0 +1,137 @@
+{
+ "nota": "RETROACTIVA: armada el 12-12-2026, después de la PEP del 11-12 y sabiendo qué cayó según el recuerdo del estudiante. No sirve para medir. «pendiente» = sin registro de que se hiciera.",
+ "ejercicios": [
+  {
+   "id": "mroz",
+   "texto": "Fuerza laboral femenina, MROZ (inlf, kidslt6): láminas clase 1 p. 11 y 38; Wooldridge cap. 7 y 17; ayudantías 1 y 2",
+   "unidad": "U2",
+   "fuentes": [
+    "lamina",
+    "libro",
+    "ayudantia"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "incinerador",
+   "texto": "Incinerador de North Andover (KIELMC): láminas clase 6 p. 42-43; Wooldridge ej. 13.3",
+   "unidad": "U8",
+   "fuentes": [
+    "lamina",
+    "libro"
+   ],
+   "estado": "descartado"
+  },
+  {
+   "id": "card-krueger",
+   "texto": "Salario mínimo, Card y Krueger: láminas clase 6 p. 39-41; Stock y Watson 13.4",
+   "unidad": "U8",
+   "fuentes": [
+    "lamina",
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "hmda",
+   "texto": "Rechazo hipotecario (HMDA): láminas clase 1 p. 3-5 y 48; Stock y Watson 11.6-11.7",
+   "unidad": "U2",
+   "fuentes": [
+    "lamina",
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "star",
+   "texto": "Tamaño de clase (STAR): láminas clase 6; Stock y Watson cap. 13",
+   "unidad": "U7",
+   "fuentes": [
+    "lamina",
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "atletas",
+   "texto": "Graduación de atletas: Wooldridge 17.2",
+   "unidad": "U2",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "conducir",
+   "texto": "Examen de conducir: Stock y Watson 11.1-11.4",
+   "unidad": "U2",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "kentucky",
+   "texto": "Indemnización laboral en Kentucky: Wooldridge ej. 13.4 y 13.7",
+   "unidad": "U8",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "sat",
+   "texto": "Curso de preparación del SAT: Stock y Watson 13.3",
+   "unidad": "U7",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "dormitorio",
+   "texto": "Internet en el dormitorio: Stock y Watson 13.5",
+   "unidad": "U7",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "outlf",
+   "texto": "outlf = 1 - inlf: Wooldridge 7.7",
+   "unidad": "U1",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "capacitacion",
+   "texto": "Capacitación y capacidad: Wooldridge 7.6",
+   "unidad": "U7",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "recipientes",
+   "texto": "Ley de recipientes abiertos: Wooldridge 13.6",
+   "unidad": "U8",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": "porcentaje",
+   "texto": "Porcentaje correctamente predicho: Wooldridge 17.1",
+   "unidad": "U4",
+   "fuentes": [
+    "libro"
+   ],
+   "estado": "pendiente"
+  }
+ ]
+}

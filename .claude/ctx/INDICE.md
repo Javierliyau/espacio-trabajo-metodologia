@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:42. 692 archivos, ~133040.4k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 18:38. 693 archivos, ~133042.2k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -287,6 +287,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:42. 692 archivos, ~133
 | 1.9k | 110 | `trabajo/libro/estilo_libro.py` | Genera versiones "pagina de libro" del s L1; El cuerpo (enunciados, numeros, puntajes L2; la portada del capitulo y la caja de ins L3 |
 | 1.9k | 76 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.md` | Control 1 · Macroeconomía II · 2026-2 ·  L9; P1 · 12 puntos · Modelo de Solow, Dinámi L13; P2 · 12 puntos · Senda de crecimiento ba L38; P3 · 12 puntos · Destrucción de capital, L48; P4 · 12 puntos · Modelo de Solow, Transi L58; P5 · 12 puntos · Cambio en n, Modelo de  L68 |
 | 1.8k | 71 | `trabajo/semana-2026-10-26.bak.md` | Semana 26-10 al 1-11-2026 L1 |
+| 1.8k | 47 | `trabajo/mr-salas/parte-b-nucleo-libro-evidencia.md` | N. Núcleo: la guía 2026 (video 02LNyZBto L3; L. El libro: *De Cero a Políglota: Cómo  L17; E. Evidencia por pieza L25 |
 | 1.8k | 179 | `trabajo/econometria-ii-demre/scripts/04-base-grupo.R` | Base de datos de matriculados, proceso d L2; Fuente: DEMRE, https://demre.cl/portales L3; Integrantes: L4; abrir econometria-ii-demre.Rproj para qu L10; df1: datos del estudiante y de su colegi L20; RBD es el codigo del colegio y SITUACION L21; RAMA_EDUCACIONAL, FECHA_NACIMIENTO, ANYO L22; df2: notas de enseñanza media y puntajes L29; +23 |
 | 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |

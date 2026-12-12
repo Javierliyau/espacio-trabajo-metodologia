@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 15:43. 632 archivos, ~132806.2k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 07:31. 635 archivos, ~132813.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -169,6 +169,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 15:43. 632 archivos, ~132
 | ⚠ 4.7k | 320 | `trabajo/tex-benja/log.txt` |  |
 | ⚠ 4.7k | 600 | `trabajo/macro/respaldo-motor-2026-12-06/indice.json` |  |
 | ⚠ 4.7k | 315 | `trabajo/econometria-ii-estudio/build.log` |  |
+| ⚠ 4.6k | 268 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-paso-a-paso.tex` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
 | ⚠ 4.6k | 344 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.txt` |  |
@@ -310,6 +311,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 15:43. 632 archivos, ~132
 | 1.4k | 71 | `trabajo/econometria/2026-12-05-E8.tex` |  |
 | 1.3k | 146 | `trabajo/hist/8_Gran_Depresion_786995.txt` |  |
 | 1.3k | 98 | `trabajo/revision-05/david.R` |  |
+| 1.3k | 76 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-pauta.tex` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
 | 1.3k | 84 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica.tex` |  |
 | 1.3k | 87 | `trabajo/econometria-ii-logit/agregar_cd.py` | ---------- (c) ---------- L27; ---------- (d) ---------- L61 |
@@ -333,6 +335,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-10 15:43. 632 archivos, ~132
 | 1.1k | 78 | `trabajo/macro/M1-comentes-en-frio.md` | M1 · Los 20 comentes en frío · Macro II, L1; Reglas L5; Parte I (del ayudante B. Puntarelli) L13; Hoja de respuestas L45; Corrección (10 min, recién al terminar l L74 |
 | 1.1k | 175 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/campeon.json` |  |
 | 1.1k | 47 | `trabajo/agenda/editar_8bis.py` |  |
+| 1.1k | 84 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora.tex` |  |
 | 1.1k | 52 | `trabajo/ayud_numeros.R` | ---- germancredit L30; ---- Fatalities L49 |
 | 1.1k | 114 | `trabajo/md2tex_moore.py` |  |
 | 1.1k | 53 | `trabajo/semana-2026-11-23-antes-del-19-11.md` | Semana 23-11 al 29-11-2026 L1 |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:16. 650 archivos, ~132876.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:59. 653 archivos, ~132876.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -612,6 +612,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:16. 650 archivos, ~132
 | 138 | 20 | `trabajo/leer_pdf.py` |  |
 | 132 | 8 | `trabajo/espaciado/eval_agenda.py` |  |
 | 132 | 11 | `trabajo/fix_vif.py` |  |
+| 129 | 5 | `trabajo/macro/pep-sesion-1/z.py` |  |
 | 125 | 5 | `trabajo/revision-05/dic.R` |  |
 | 123 | 7 | `trabajo/econometria-ii-m1/inspeccion.R` |  |
 | 123 | 13 | `trabajo/hist-pred/arreglo.py` |  |
@@ -619,6 +620,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:16. 650 archivos, ~132
 | 119 | 3 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06c_edad_bins_19anios_alternativa.csv` |  |
 | 119 | 7 | `trabajo/libro/arreglar.py` |  |
 | 118 | 9 | `trabajo/macro/fixpct.py` |  |
+| 113 | 6 | `trabajo/macro/pep-sesion-1/r.py` |  |
 | 110 | 7 | `trabajo/motor-fichas/anchos.py` |  |
 | 109 | 1 | `trabajo/motor-fichas/glifos/anchos.json` |  |
 | 108 | 19 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/dominio.json` |  |
@@ -632,6 +634,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 11:16. 650 archivos, ~132
 | 91 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/11_vif_final.csv` |  |
 | 91 | 5 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/09_eliminaciones_vif.csv` |  |
 | 91 | 7 | `trabajo/espaciado/eval_mov.py` |  |
+| 87 | 4 | `trabajo/macro/pep-sesion-1/z6.py` |  |
 | 86 | 15 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/06_monotonia_inicial.csv` |  |
 | 86 | 15 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/07_monotonia_final.csv` |  |
 | 85 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/10_variables_finales.csv` |  |

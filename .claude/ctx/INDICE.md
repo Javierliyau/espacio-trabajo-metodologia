@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:26. 687 archivos, ~133039.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:42. 692 archivos, ~133040.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -582,10 +582,12 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:26. 687 archivos, ~133
 | 291 | 17 | `trabajo/pistas.py` |  |
 | 289 | 23 | `trabajo/c2-2026-1/enunciado.tex` |  |
 | 286 | 22 | `trabajo/espaciado/opt4.py` |  |
+| 284 | 16 | `trabajo/pep1-micro/homologa.py` |  |
 | 281 | 14 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-12.csv` |  |
 | 280 | 21 | `trabajo/econometria-ii-etapa2/informe-salidas/univariado.csv` |  |
 | 278 | 16 | `trabajo/revR/runner.R` |  |
 | 275 | 11 | `trabajo/econometria-ii-etapa2/composicion.R` |  |
+| 272 | 6 | `trabajo/pep1-micro/frec.py` |  |
 | 271 | 10 | `trabajo/scripts/upd_indice.py` |  |
 | 249 | 12 | `trabajo/econometria-ii-m1/m1-dummy-log.R` | M1 (19-10): beta con dummy (TP_DUMMY) y  L1 |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01_inspeccion.csv` |  |
@@ -601,6 +603,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:26. 687 archivos, ~133
 | 225 | 15 | `trabajo/econometria-ii-m1/ejercicio-dummy-log-2026-10-19.md` | M1 · β con dummy y con log (19-10) · eje L1 |
 | 225 | 16 | `trabajo/motor-fichas/hoja_final.py` |  |
 | 220 | 1 | `trabajo/espaciado/joint4_900.json` |  |
+| 218 | 7 | `trabajo/pep1-micro/pistas.py` |  |
 | 217 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08_ranking_iv.csv` |  |
 | 216 | 9 | `trabajo/econometria-ii-etapa2/vif2.R` |  |
 | 216 | 37 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/Resueltas/2026-2-control-2.json` |  |
@@ -621,6 +624,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:26. 687 archivos, ~133
 | 177 | 15 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/08_ranking_iv.csv` |  |
 | 174 | 14 | `trabajo/espaciado/j3_c.txt` |  |
 | 174 | 13 | `trabajo/guia-filtrada/calc2.py` |  |
+| 170 | 10 | `trabajo/pep1-micro/laminas.py` |  |
 | 167 | 7 | `trabajo/pep1-micro/nota_arbol.py` |  |
 | 166 | 7 | `trabajo/motor-fichas/curado.json` |  |
 | 166 | 16 | `trabajo/nota-r-david/salida_v7_tal_cual.txt` |  |
@@ -636,6 +640,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 17:26. 687 archivos, ~133
 | 152 | 7 | `trabajo/pep1-micro/editar2.py` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
+| 145 | 10 | `trabajo/pep1-micro/pistas2.py` |  |
 | 144 | 14 | `trabajo/hist/imgs.py` |  |
 | 143 | 29 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/senales.json` |  |
 | 140 | 10 | `trabajo/motor-fichas/_prueba.txt` |  |

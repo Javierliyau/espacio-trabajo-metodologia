@@ -1,0 +1,265 @@
+{
+ "fecha_declarada": "2026-12-17",
+ "fuente": "C:/Proyecto Metodologia de estudio/datos/material/microeconomia-ii/2026-12-12-prediccion-final-pep-1-mundaca-v3.pdf",
+ "nota": "v3 del 12-12-2026, antes de la prueba. Reemplaza la v2 del 9-11 (registro 2026-2-pep-1). Formato supuesto: 4 comentes x5, 2 desarrollos x10, 1 matemático x20. El PDF publica la columna corregida x0,5 hacia la media de CADA bloque, no hacia la media global que imprime el script. Comentes y desarrollos aciertan por concepto, no por redacción literal.",
+ "candidatos": [
+  {
+   "id": "H1",
+   "bloque": "comente",
+   "texto": "Lerner y margen: margen como fracción del precio => elasticidad",
+   "p": 0.34
+  },
+  {
+   "id": "H2",
+   "bloque": "comente",
+   "texto": "Dominancia y Nash: sin dominantes no hay EN",
+   "p": 0.34
+  },
+  {
+   "id": "H3",
+   "bloque": "comente",
+   "texto": "Monopolio natural: causa o regulación",
+   "p": 0.32
+  },
+  {
+   "id": "H4",
+   "bloque": "comente",
+   "texto": "Precio único que excluye un mercado",
+   "p": 0.24
+  },
+  {
+   "id": "L1",
+   "bloque": "comente",
+   "texto": "Dilema del prisionero estable pero ineficiente",
+   "p": 0.14
+  },
+  {
+   "id": "L2",
+   "bloque": "comente",
+   "texto": "Amenaza no creíble: no todo EN es razonable",
+   "p": 0.14
+  },
+  {
+   "id": "L3",
+   "bloque": "comente",
+   "texto": "Competencia monopolística de LP no es eficiente",
+   "p": 0.12
+  },
+  {
+   "id": "L4",
+   "bloque": "comente",
+   "texto": "Hotelling: centro no es óptimo social",
+   "p": 0.1
+  },
+  {
+   "id": "L5",
+   "bloque": "comente",
+   "texto": "Descuento al grupo más elástico",
+   "p": 0.1
+  },
+  {
+   "id": "L6",
+   "bloque": "comente",
+   "texto": "Segundo grado: el tipo bajo queda en cero",
+   "p": 0.1
+  },
+  {
+   "id": "L7",
+   "bloque": "comente",
+   "texto": "Juego repetido finito o indefinido",
+   "p": 0.09
+  },
+  {
+   "id": "L8",
+   "bloque": "comente",
+   "texto": "Transferencia no es PIE",
+   "p": 0.07
+  },
+  {
+   "id": "L9",
+   "bloque": "comente",
+   "texto": "El monopolista no produce en tramo inelástico",
+   "p": 0.07
+  },
+  {
+   "id": "L10",
+   "bloque": "comente",
+   "texto": "Primer grado es eficiente",
+   "p": 0.05
+  },
+  {
+   "id": "L11",
+   "bloque": "comente",
+   "texto": "Paquetes reducen dispersión",
+   "p": 0.05
+  },
+  {
+   "id": "L12",
+   "bloque": "comente",
+   "texto": "Dominancia débil y orden de eliminación",
+   "p": 0.05
+  },
+  {
+   "id": "L13",
+   "bloque": "comente",
+   "texto": "Monopolio lineal produce la mitad de CP",
+   "p": 0.04
+  },
+  {
+   "id": "L14",
+   "bloque": "comente",
+   "texto": "Dos partes con consumidores heterogéneos",
+   "p": 0.04
+  },
+  {
+   "id": "L15",
+   "bloque": "comente",
+   "texto": "Regulador no conoce el costo real",
+   "p": 0.03
+  },
+  {
+   "id": "L16",
+   "bloque": "comente",
+   "texto": "Playa con tres vendedores no tiene equilibrio",
+   "p": 0.03
+  },
+  {
+   "id": "L17",
+   "bloque": "comente",
+   "texto": "La entrada desplaza la demanda y la hace más elástica",
+   "p": 0.03
+  },
+  {
+   "id": "L18",
+   "bloque": "comente",
+   "texto": "La matriz no basta para un juego secuencial",
+   "p": 0.03
+  },
+  {
+   "id": "D1",
+   "bloque": "desarrollo",
+   "texto": "Matriz 3x3: dominada y EN",
+   "p": 0.48
+  },
+  {
+   "id": "D2",
+   "bloque": "desarrollo",
+   "texto": "Lerner: definición, precio y extremos",
+   "p": 0.38
+  },
+  {
+   "id": "D3",
+   "bloque": "desarrollo",
+   "texto": "Árbol de entrada e inducción hacia atrás",
+   "p": 0.38
+  },
+  {
+   "id": "D4",
+   "bloque": "desarrollo",
+   "texto": "Tercer grado: definir y elasticidades",
+   "p": 0.13
+  },
+  {
+   "id": "D5",
+   "bloque": "desarrollo",
+   "texto": "Monopolio natural y regulación",
+   "p": 0.11
+  },
+  {
+   "id": "D6",
+   "bloque": "desarrollo",
+   "texto": "Competencia monopolística CP y LP",
+   "p": 0.1
+  },
+  {
+   "id": "D7",
+   "bloque": "desarrollo",
+   "texto": "Dilema del prisionero y repetición",
+   "p": 0.08
+  },
+  {
+   "id": "D8",
+   "bloque": "desarrollo",
+   "texto": "Segundo grado o dos partes",
+   "p": 0.08
+  },
+  {
+   "id": "D9",
+   "bloque": "desarrollo",
+   "texto": "Hotelling",
+   "p": 0.04
+  },
+  {
+   "id": "D10",
+   "bloque": "desarrollo",
+   "texto": "Paradoja del primer grado o Pareto",
+   "p": 0.04
+  },
+  {
+   "id": "M1",
+   "bloque": "matematico",
+   "texto": "Tercer grado contra precio único, dos grupos, costo c*x",
+   "p": 0.8
+  },
+  {
+   "id": "M2",
+   "bloque": "matematico",
+   "texto": "El matemático pide gráfico",
+   "p": 0.5
+  },
+  {
+   "id": "M3",
+   "bloque": "matematico",
+   "texto": "Pide excedentes, PIE o Pareto",
+   "p": 0.4
+  },
+  {
+   "id": "M4",
+   "bloque": "matematico",
+   "texto": "Pide elasticidad o Lerner por grupo",
+   "p": 0.35
+  },
+  {
+   "id": "M5",
+   "bloque": "matematico",
+   "texto": "Un grupo queda fuera con precio único",
+   "p": 0.15
+  },
+  {
+   "id": "M6",
+   "bloque": "matematico",
+   "texto": "Costo cuadrático",
+   "p": 0.12
+  },
+  {
+   "id": "M7",
+   "bloque": "matematico",
+   "texto": "Tarifa en dos partes",
+   "p": 0.12
+  },
+  {
+   "id": "M8",
+   "bloque": "matematico",
+   "texto": "Monopolio simple con PIE",
+   "p": 0.1
+  },
+  {
+   "id": "M9",
+   "bloque": "matematico",
+   "texto": "Reventa o arbitraje entre grupos",
+   "p": 0.08
+  },
+  {
+   "id": "M10",
+   "bloque": "matematico",
+   "texto": "Empresa regulada con números",
+   "p": 0.08
+  },
+  {
+   "id": "M11",
+   "bloque": "matematico",
+   "texto": "Paquete con números",
+   "p": 0.04
+  }
+ ]
+}

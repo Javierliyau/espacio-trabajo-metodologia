@@ -267,7 +267,8 @@ Library (tcolorbox): 'tcbposter.code.tex' version '6.10.0'
 ))
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
 tex.def)
-No file 2026-12-12-prediccion-final-pep-1-mundaca-v3.aux.
+(C:/Espacio de trabajo Metodologia de estudio\trabajo\pep1-micro\out\2026-12-12
+-prediccion-final-pep-1-mundaca-v3.aux)
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 
@@ -281,7 +282,7 @@ ase.sty
 fg)) (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
 [1{C:/Users/javie/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
-[3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13]
+[3] [4] [5] [6] [7] [8] [9] [10] [11] [12]
 (C:/Espacio de trabajo Metodologia de estudio\trabajo\pep1-micro\out\2026-12-12
 -prediccion-final-pep-1-mundaca-v3.aux) ) <C:\Users\javie\AppData\Local\MiKTeX\
 fonts/pk/ljfour/jknappen/ec/dpi600\tcbx1095.pk> <C:\Users\javie\AppData\Local\M
@@ -317,7 +318,7 @@ javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><
 C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cms
 y8.pfb>
 Output written on "C:/Espacio de trabajo Metodologia de estudio\trabajo\pep1-mi
-cro\out\2026-12-12-prediccion-final-pep-1-mundaca-v3.pdf" (13 pages, 362356 byt
+cro\out\2026-12-12-prediccion-final-pep-1-mundaca-v3.pdf" (12 pages, 361930 byt
 es).
 Transcript written on "C:/Espacio de trabajo Metodologia de estudio\trabajo\pep
 1-micro\out\2026-12-12-prediccion-final-pep-1-mundaca-v3.log".

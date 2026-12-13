@@ -1,0 +1,231 @@
+% Cuadernillo unico del dom 13-12 (vispera de la PEP 1 de Macro II).
+% Fuentes: simulacro 2026-11-08 (parte 1), prediccion v4 P2-P5 (parte 2), reservas R1 y R4 (parte 3), tarjeta v4 §7 (parte 4).
+% Pautas: 2026-11-08-simulacro-pep-1-PAUTA-no-abrir.md y 2026-12-07-prediccion-final-pep-1-v4-PAUTA.pdf
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage[left=2.25cm,right=2.25cm,top=1.7cm,bottom=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tikz}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.2em,topsep=0.2em}
+\raggedbottom
+% empuja al margen derecho, aunque caiga en linea nueva
+\newcommand{\derecha}[1]{{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill\mbox{#1}}}
+\newcommand{\pts}[1]{\derecha{\textbf{(#1 pts)}}}
+\newcommand{\kt}{\tilde k}
+\newcommand{\yt}{\tilde y}
+% hoja cuadriculada de 5 mm: \hoja{alto en cm}
+\newcommand{\hoja}[1]{\par\vspace{0.3em}\noindent\begin{tikzpicture}
+\draw[step=5mm,gray!28,very thin] (0,0) grid (16.5,#1);
+\end{tikzpicture}\par\vspace{0.3em}}
+\newcommand{\hora}{\hfill Inicio: \underline{\hspace{1.6cm}}\quad Término: \underline{\hspace{1.6cm}}}
+
+\begin{document}
+
+\begin{center}
+{\Large\textbf{Macroeconomía II · Todo lo que falta, de una}}\\[0.2em]
+Domingo 13-12-2026 · PEP 1 (Droller): lunes 14-12, 09:50
+\end{center}
+
+\begin{center}
+\begin{tabular}{@{}clcc@{}}
+\toprule
+\textbf{Parte} & \textbf{Qué} & \textbf{Min} & \textbf{Pts}\\
+\midrule
+1 & Simulacro completo, con reloj y preguntas no vistas & 60 & 60\\
+ & \textit{Pausa: levántate y toma agua} & 10 & \\
+2 & Lo que falló ayer, sin mirar & 26 & 30\\
+3 & Regla de oro y sector de investigación & 16 & 20\\
+4 & Tarjeta final de memoria (en la noche) & 5 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Reglas.} Sin apuntes, sin la v4 y con calculadora. Si a los 12 minutos una pregunta no sale, deja la ecuación y la dirección del efecto, y sigue. Si te quedas sin energía, sáltate la parte 3.
+
+\textbf{Comentes.} Orden para pensar: ecuación $\to$ qué variable se mueve y por qué $\to$ gráfico o cálculo $\to$ veredicto. Deja libre el casillero V/F/I y llénalo \textbf{al final}.
+
+\textbf{Control de salida} (antes de dar por lista cada pregunta):
+\begin{enumerate}[leftmargin=2em]
+\item \textbf{Signo.} ¿Lo que debe crecer me dio positivo? ¿Lo que debe bajar me dio negativo?
+\item \textbf{Traspaso.} ¿La respuesta final dice lo mismo que el borrador?
+\item \textbf{Cierre.} ¿Respondí la última frase del enunciado? ¿El gráfico tiene ejes, curvas y puntos con nombre?
+\end{enumerate}
+
+\vspace{0.4em}
+\textbf{Puntajes} (se llenan con la corrección)
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}|p{6.6cm}|>{\centering\arraybackslash}p{2.4cm}|>{\centering\arraybackslash}p{2.4cm}|>{\centering\arraybackslash}p{2.8cm}|@{}}
+\hline
+\textbf{Bloque} & \textbf{Puntos} & \textbf{Minutos} & \textbf{Confianza (1-5)}\\\hline
+1.I Comentes & \hfill /24 & & \\\hline
+1.II Solow con progreso técnico & \hfill /18 & & \\\hline
+1.III Romer & \hfill /18 & & \\\hline
+2 Lo que falló ayer & \hfill /30 & & \\\hline
+3 Regla de oro e investigación & \hfill /20 & & \\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Al terminar:} manda el PDF o las fotos al chat. La nota del simulacro es puntos$/10+1$.
+
+%======================= PARTE 1 =======================
+\newpage
+\section*{Parte 1 · Simulacro de la PEP 1 (60 min, 60 pts)}
+\hora
+
+\textbf{Justifique todas sus respuestas:} una respuesta sin desarrollo vale cero. En todo gráfico, nombre los ejes, las curvas y los puntos de equilibrio.
+
+\subsection*{1.I · Comentes \pts{24}}
+Cada comente vale 6 puntos. Responda Verdadero, Falso o Incierto.
+
+\textbf{1.} Un aumento permanente de la tasa de depreciación $\delta$ reduce el producto por trabajador de largo plazo y hace que su tasa de crecimiento sea negativa para siempre. \derecha{V / F / I: \underline{\hspace{1cm}}}
+\hoja{8}
+
+\textbf{2.} En el modelo de Romer con $\phi<1$, si la población deja de crecer ($n=0$), el producto por trabajador deja de crecer en el largo plazo, aunque la economía siga teniendo investigadores. \derecha{V / F / I: \underline{\hspace{1cm}}}
+\hoja{8}
+
+\newpage
+\textbf{3.} La tasa de ahorro de regla de oro es la que maximiza el producto por trabajador de estado estacionario; por eso, una economía que ahorra más que $s_{oro}$ produce menos que una que ahorra exactamente $s_{oro}$. \derecha{V / F / I: \underline{\hspace{1cm}}}
+\hoja{10.5}
+
+\textbf{4.} El monopolista de un bien intermedio cobra un precio mayor que su costo marginal porque la demanda que enfrenta es inelástica. \derecha{V / F / I: \underline{\hspace{1cm}}}
+\hoja{10.5}
+
+\newpage
+\subsection*{1.II · Solow con progreso tecnológico \pts{18}}
+Considere $Y=K^{1/2}(AL)^{1/2}$, con $s=0{,}20$, $\delta=0{,}04$, $n=0{,}02$, $\dot A/A=g=0{,}02$ y $A(0)=1$. Sea $\kt=K/(AL)$.
+
+\textbf{(a)} A partir de $\dot K=sY-\delta K$, demuestre paso a paso que $\dfrac{\dot{\kt}}{\kt}=s\,\kt^{\alpha-1}-(\delta+n+g)$. Obtenga $\kt^*$ y $\yt^*$ y calcúlelos. \pts{6}
+\hoja{11}
+
+\textbf{(b)} ¿A qué tasa crecen $y$, $k$, $Y$ y $K$ en la senda de crecimiento balanceado? Demuéstrelo con logaritmos y derivadas. \pts{3}
+\hoja{7.5}
+
+\newpage
+\textbf{(c)} Encuentre la tasa de ahorro de regla de oro (la que maximiza $\tilde c^*$) y el $\tilde c$ correspondiente. Compare con $\tilde c^*$ cuando $s=0{,}20$. ¿Qué le conviene a esta economía? \pts{4}
+\hoja{9}
+
+\textbf{(d)} Partiendo del estado estacionario, una catástrofe destruye la mitad del capital (no afecta ni a $A$ ni a $L$). Calcule $\dot k/k$ y $\dot y/y$ justo después y compárelos con los de antes. Dibuje la trayectoria de $\ln y$ y la de $\dot y/y$ en el tiempo. ¿Es un efecto nivel o un efecto crecimiento? \pts{5}
+\hoja{12}
+
+\newpage
+\subsection*{1.III · Romer \pts{18}}
+La tecnología se acumula según $\dot A=\theta L_A^{\lambda}A^{\phi}$, con $L_A=s_RL$, $\dot L/L=n$, $\lambda=0{,}5$, $\phi=0{,}6$ y $n=0{,}016$. Además, $\alpha=1/2$ y $r=0{,}056$.
+
+\textbf{(a)} Demuestre que en la senda de crecimiento balanceado $g_A=\dfrac{\lambda n}{1-\phi}$ y calcúlelo. \pts{4}
+\hoja{9}
+
+\textbf{(b)} Explique qué representan $\lambda$ y $\phi$. ¿Qué pasaría con $g_A$ si $\lambda=\phi=1$ y $L_A$ crece a tasa $n$? ¿Por qué los datos de EE.\,UU.\ rechazan ese caso? \pts{4}
+\hoja{9}
+
+\newpage
+\textbf{(c)} El productor del intermedio $j$ enfrenta la demanda $p(x)=\alpha L_Y^{1-\alpha}x^{\alpha-1}$ y maximiza $\pi=p(x)x-rx$. Encuentre el precio y calcúlelo. ¿Es mayor o menor que el costo marginal? \pts{4}
+\hoja{7.5}
+
+\textbf{(d)} Con la ecuación de arbitraje $rP_A=\pi+\dot P_A$ y la condición $w_R=w_Y$, se llega a $s_R=\dfrac{1}{1+\frac{r-n}{\alpha g}}$. Calcule $s_R$ con $g=g_A$. ¿Qué ocurre con $s_R$ si $r$ sube a $0{,}066$? Interprete. \pts{3}
+\hoja{6}
+
+\textbf{(e)} ¿Elige el mercado el $s_R$ socialmente óptimo? Nombre los tres efectos y la dirección de cada uno. \pts{3}
+\hoja{6}
+
+\textit{Fin del simulacro. Anota la hora de término al inicio de la parte 1 y toma la pausa.}
+
+%======================= PARTE 2 =======================
+\newpage
+\section*{Parte 2 · Lo que falló ayer, sin mirar (26 min, 30 pts)}
+\hora
+
+\subsection*{2.1 · Comente: convergencia (10 min) \pts{12}}
+\textit{«El país X tiene la mitad del PIB por trabajador del país Y. Según el modelo de Solow, X necesariamente crecerá más rápido que Y.»}
+
+\textbf{(a)} Escriba de memoria la ecuación de $\dot k/k$ en el Solow sin tecnología. Con ella responda V, F o I y explique de qué depende la velocidad de crecimiento. \derecha{\textbf{(6 pts)}\quad V / F / I: \underline{\hspace{1cm}}}
+\hoja{7}
+
+\textbf{(b)} Dibuje $sy/k$ y $n+\delta$ en un caso en que X, siendo más pobre, crezca \textbf{menos} que Y. Marque X, Y y la brecha de cada uno. \pts{4}
+\hoja{6.5}
+
+\textbf{(c)} Diferencie convergencia absoluta de convergencia condicional. \pts{2}
+\hoja{3}
+
+\newpage
+\subsection*{2.2 · Dos trayectorias en el tiempo (5 min) \pts{6}}
+\textbf{(a)} Solow con progreso técnico, en su senda balanceada. En $t_0$ la tasa $g$ sube para siempre de $0{,}02$ a $0{,}03$. Dibuje $\ln y(t)$ junto con la trayectoria que habría seguido sin el cambio y rotule las pendientes. Diga qué pasa con $\yt^*$ y por qué. \pts{3}
+\hoja{6.5}
+
+\textbf{(b)} Romer con $\phi<1$, en su senda balanceada. En $t_0$ la fracción $s_R$ sube para siempre. Dibuje $\ln A(t)$ junto con la trayectoria sin el cambio y rotule la pendiente de largo plazo antes y después. \pts{3}
+\hoja{6.5}
+
+\subsection*{2.3 · Crecimiento de las ideas (3 min) \pts{3}}
+Con $\lambda=0{,}5$ y $n=0{,}015$, calcule $g_A$ si $\phi=0{,}75$ y si $\phi=0{,}5$. ¿Por qué cambia? Diga qué mide $\phi$.
+\hoja{4}
+
+\newpage
+\subsection*{2.4 · Bien final e intermedios (8 min) \pts{9}}
+El bien final se produce con $Y=L_Y^{1-\alpha}\sum_{j=1}^{A}x_j^{\alpha}$ en competencia perfecta. Cada intermedio lo produce un monopolista con patente que transforma una unidad de capital en una de $x_j$, con $\pi_j=p_jx_j-r\,x_j$. Datos: $\alpha=0{,}5$, $r=0{,}125$, $L_Y=100$, $A=20$.
+
+\textbf{(a)} Escriba la demanda inversa de $x_j$ a partir del problema de la firma del bien final. Calcule $p$ y $x$, y diga qué significa el \emph{markup}. \pts{4}
+\hoja{7.5}
+
+\textbf{(b)} Calcule $K=\sum_j x_j$, $Y$ y $w$. Verifique que $wL_Y+rK+\sum_j\pi_j=Y$. \pts{3}
+\hoja{6}
+
+\textbf{(c)} Si el sector intermedio fuera competitivo ($p=r$), ¿cuánto serían $x$ e $Y$? ¿Por qué entonces no habría innovación? Escriba la cadena completa. \pts{2}
+\hoja{5}
+
+%======================= PARTE 3 =======================
+\newpage
+\section*{Parte 3 · Reservas (16 min, 20 pts)}
+\hora
+
+\subsection*{3.1 · Regla de oro (8 min) \pts{10}}
+Sea $y=k^{0{,}5}$ y $n+\delta=0{,}05$.
+
+\textbf{(a)} Calcule $k^*$, $y^*$ y $c^*$ con $s=0{,}25$, con $s_{oro}$ y con $s=0{,}75$. \pts{4}
+\hoja{7.5}
+
+\textbf{(b)} Una economía con $s=0{,}75$ baja a $s_{oro}$ y otra con $s=0{,}25$ sube a $s_{oro}$. ¿Qué pasa con $c$ en el instante y en el largo plazo en cada una? Grafique $c(t)$ en los dos casos. \pts{6}
+\hoja{11}
+
+\newpage
+\subsection*{3.2 · Sector de investigación (8 min) \pts{10}}
+\textbf{(a)} Con el arbitraje $rP_A=\pi+\dot P_A$, muestre que en la senda balanceada $P_A=\dfrac{\pi}{r-n}$. \pts{4}
+\hoja{8}
+
+\textbf{(b)} Igualando el salario del bien final y el de la investigación, llegue a $s_R=\dfrac{1}{1+\frac{r-n}{\alpha g}}$. \pts{6}
+\hoja{13}
+
+%======================= PARTE 4 =======================
+\newpage
+\section*{Parte 4 · Tarjeta final, de memoria (5 min, en la noche)}
+Complétala sin mirar. Lo que no salga se repasa mañana antes de la PEP; nada más.
+
+\renewcommand{\arraystretch}{1}
+\newcommand{\blanco}[1]{\underline{\hspace{#1}}}
+\begin{enumerate}[leftmargin=2em,itemsep=1.35em,topsep=1em]
+\item \textbf{Solow con $A$:}\quad $\dfrac{\dot{\kt}}{\kt}=$ \blanco{4.6cm}\quad $\kt^*=$ \blanco{4.4cm}
+
+\vspace{0.9em}$y^*(t)=$ \blanco{6cm}
+\item \textbf{Senda balanceada:}\quad $g_y=$ \blanco{1.8cm}\quad $g_k=$ \blanco{1.8cm}\quad $g_Y=$ \blanco{1.8cm}\quad $g_K=$ \blanco{1.8cm}
+\item \textbf{Efecto nivel} (qué parámetros): \blanco{4.2cm}\quad \textbf{Efecto tasa:} \blanco{2.8cm}
+\item \textbf{Si sube $g$:}\quad $\kt^*$ \blanco{2.4cm}\quad pero $y(t)$ \blanco{6.4cm}
+\item \textbf{Convergencia condicional} (una línea): \blanco{8cm}
+\item \textbf{Regla de oro:}\quad condición \blanco{4.6cm}\quad con Cobb-Douglas $s_{oro}=$ \blanco{2cm}
+\item \textbf{Romer:}\quad $g_A=$ \blanco{2.6cm}\quad $p=$ \blanco{2cm}\quad $K=$ \blanco{2cm}
+
+\vspace{0.9em}$Y=$ \blanco{4cm}\quad $w=$ \blanco{3cm}\quad $s_R$ es efecto \blanco{2.2cm}
+\item \textbf{Investigación:}\quad $P_A=$ \blanco{2.8cm}\quad $s_R=$ \blanco{4cm}
+\item \textbf{Si $F(K,L)$ es homogénea de grado $\alpha+\beta$:}\quad $F(\lambda K,\lambda L)=$ \blanco{4cm}
+
+\vspace{0.9em}$PMg_K=$ \blanco{3cm}\quad $\partial^2Y/\partial K^2=$ \blanco{4cm}\quad signo: \blanco{1.2cm}
+\end{enumerate}
+
+\end{document}

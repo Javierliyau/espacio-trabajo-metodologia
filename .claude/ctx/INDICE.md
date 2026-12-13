@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:30. 731 archivos, ~133311.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133311.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -603,6 +603,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:30. 731 archivos, ~133
 | 336 | 24 | `trabajo/motor-fichas/salida/mazo/indice.md` | Ficha índice · PEP 1 HEM (E = yo · B = B L1 |
 | 332 | 1 | `trabajo/espaciado/opt3_res.json` |  |
 | 331 | 24 | `trabajo/motor-fichas/analizar2.py` |  |
+| 329 | 14 | `trabajo/macro/grafico-31-regla-de-oro.py` |  |
 | 327 | 13 | `trabajo/revision-etapa2/loop2.R` |  |
 | 325 | 27 | `trabajo/nota-r-david/salida.txt` |  |
 | 324 | 15 | `trabajo/ayud5.R` | 2x2: estados que subieron vs no subieron L9 |
@@ -611,7 +612,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:30. 731 archivos, ~133
 | 316 | 13 | `trabajo/econometria-ii-m1/m1-regresion-postulantes.R` | M1 · MCO simple con la base vigente del  L1; Chequeo: puntajes 0 (¿no rindió?) y regr L10 |
 | 312 | 7 | `trabajo/econometria-ii-m1/pauta-dummy-log-2026-10-19.md` | Pauta (no mostrar antes de que responda) L1 |
 | 310 | 15 | `trabajo/espaciado/nota.py` | peso, S_hoy, calidad_al_recordar (q), q_ L1 |
-| 297 | 10 | `trabajo/macro/grafico-31-regla-de-oro.py` |  |
 | 297 | 19 | `trabajo/motor-fichas/hoja_glifos.py` |  |
 | 291 | 17 | `trabajo/pistas.py` |  |
 | 289 | 23 | `trabajo/c2-2026-1/enunciado.tex` |  |

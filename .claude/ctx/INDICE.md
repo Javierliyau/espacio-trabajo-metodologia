@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 20:12. 728 archivos, ~133307.1k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:30. 731 archivos, ~133311.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -231,6 +231,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 20:12. 728 archivos, ~133
 | 3.5k | 254 | `trabajo/econometria-ii-demre/trabajo-10.log` | A tibble: 3,318 × 3 L63; ℹ 3,308 more rows L76; A tibble: 3,220 × 2 L77; ℹ 3,210 more rows L90; A tibble: 3,318 × 4 L91; ℹ 3,308 more rows L104; A tibble: 317,700 × 15 L105; ℹ 317,690 more rows L118; +25 |
 | 3.5k | 242 | `trabajo/econometria-ii-etapa2/salida-david.txt` | A tibble: 3,318 × 3 L51; ℹ 3,308 more rows L64 |
 | 3.4k | 96 | `trabajo/espaciado/2026-11-02.antes-macro-0927.md` | Semana 2-11 al 8-11-2026 L1 |
+| 3.4k | 231 | `trabajo/macro/2026-12-13-macro-todo-de-una.tex` |  |
 | 3.1k | 93 | `trabajo/espaciado/sem02_bak.md` | Semana 2-11 al 8-11-2026 L1 |
 | 3.1k | 148 | `trabajo/guia-ejercicios-libro/txt/sw13.txt` |  |
 | 3.1k | 289 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.log` |  |
@@ -547,6 +548,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 20:12. 728 archivos, ~133
 | 508 | 18 | `trabajo/mr-salas/fix.py` |  |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
 | 494 | 20 | `trabajo/pep1-micro/arreglos.py` |  |
+| 493 | 20 | `trabajo/macro/grafico-catastrofe-1IId.py` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |
 | 490 | 27 | `trabajo/evidencia-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 487 | 28 | `trabajo/marcar-planes-viejos.py` | -*- coding: utf-8 -*- L1 |
@@ -609,6 +611,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-12 20:12. 728 archivos, ~133
 | 316 | 13 | `trabajo/econometria-ii-m1/m1-regresion-postulantes.R` | M1 · MCO simple con la base vigente del  L1; Chequeo: puntajes 0 (¿no rindió?) y regr L10 |
 | 312 | 7 | `trabajo/econometria-ii-m1/pauta-dummy-log-2026-10-19.md` | Pauta (no mostrar antes de que responda) L1 |
 | 310 | 15 | `trabajo/espaciado/nota.py` | peso, S_hoy, calidad_al_recordar (q), q_ L1 |
+| 297 | 10 | `trabajo/macro/grafico-31-regla-de-oro.py` |  |
 | 297 | 19 | `trabajo/motor-fichas/hoja_glifos.py` |  |
 | 291 | 17 | `trabajo/pistas.py` |  |
 | 289 | 23 | `trabajo/c2-2026-1/enunciado.tex` |  |

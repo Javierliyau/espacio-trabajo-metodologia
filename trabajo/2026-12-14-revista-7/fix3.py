@@ -1,0 +1,21 @@
+s=open('laminas.tex',encoding='utf8').read()
+def r(a,b):
+    global s
+    assert a in s,a
+    s=s.replace(a,b)
+r('{primera planta moderna de Sudamérica: Argentina, con capital británico}','{primera planta moderna: Argentina, con capital británico}')
+r('{del volumen mundial exportado sale del Río de la Plata (1890–94 a 1926–30)}','{del volumen mundial: Río de la Plata, 1890–94 a 1926–30}')
+r('{de la producción la compraba el Reino Unido}','{lo compraba el Reino Unido}')
+open('laminas.tex','w',encoding='utf8').write(s)
+s=open('guion.tex',encoding='utf8').read()
+r('width=12.6cm','width=15.2cm')
+r(r'\fontsize{13}{18}\selectfont}',r'\fontsize{14}{19}\selectfont}')
+r('boxsep=1pt,left=8pt,right=8pt,top=4pt,bottom=4pt,fontupper=\\normalsize]\n','boxsep=1pt,left=8pt,right=8pt,top=4pt,bottom=4pt,fontupper=\\normalsize\\raggedright]\n')
+r('coltext=white,sharp corners,left=8pt','coltext=white,fontupper=\\raggedright,sharp corners,left=8pt')
+r('láminas 1 a 5, unos 5 min','láminas 1 a 5, 4 a 5 min'); r('láminas 6 a 10, unos 5 min','láminas 6 a 10, 4 a 5 min')
+r(r'El guion dura unos \textbf{10 minutos} a ritmo normal.',r'El guion dura \textbf{entre 8 y 10 minutos}, según el ritmo y las pausas.')
+r(' Se lee «Lluch» con elle.','')
+r('y pide situar cada caso en el contexto mundial','y le da importancia a situar cada caso en el contexto mundial')
+r('\\vspace{4pt}\\h{Palabras que conviene manejar}','\\clearpage\\h{Palabras que conviene manejar}')
+r('\\clearpage\\normalsize\n\\h{Preg','\\clearpage\\fontsize{12.5}{16}\\selectfont\n\\h{Preg')
+open('guion.tex','w',encoding='utf8').write(s)

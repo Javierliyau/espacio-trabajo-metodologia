@@ -1,0 +1,33 @@
+s=open('laminas.tex',encoding='utf8').read()
+def r(a,b,n=1):
+    global s
+    assert s.count(a)>=1,a
+    s=s.replace(a,b)
+r(r'\newfontfamily\tit{Georgia}',r'\newfontfamily\tit{Georgia}\newfontfamily\num{Cambria}'+'\n'+r'\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=3000')
+r(r'\documentclass[aspectratio=169,11pt]',r'\documentclass[aspectratio=169,11pt,t]')
+r(r'\vspace{4mm}{\tit\fontsize{17}{20}',r'\vspace{4mm}{\tit\fontsize{16}{19}')
+r(r'{\tit\fontsize{24}{26}\selectfont\color{rojo}#1}\\[-1pt]',r'{\num\bfseries\fontsize{23}{25}\selectfont\color{rojo}#1\par}\vspace{1pt}')
+r(r'Revista de Historia Económica}\\[2mm]',r'Revista de\\ Historia Económica\par}\vspace{2mm}')
+r(r'Latin American Economic History}\\[7mm]',r'Latin\\ American Economic History\par}\vspace{7mm}')
+r('Journal of Iberian and Latin\\\\ A','Journal of Iberian and Latin\\\\ A')
+r('Cambridge University Press · Universidad Carlos III de Madrid}}','Cambridge University Press\\\\ Universidad Carlos III de Madrid}}')
+r('Una revista española con más de 40 años y alcance mundial','Una revista española con más de cuarenta años')
+r('Política editorial: evaluación ciega y datos que se puedan replicar','Política editorial: evaluación ciega y datos abiertos a revisión')
+r('Características: pocos artículos, pero cada vez más leídos','Características: pocos artículos, cada vez más leídos')
+r('El frío convirtió la carne sudamericana en un negocio mundial','El frío hizo mundial el negocio de la carne sudamericana')
+r('Chile siguió otro camino: ovejas, Magallanes y capital británico','Chile siguió otro camino: ovejas y capital de Magallanes')
+r(r'\cifra{35 \% → 60 \%}',r'\cifra{35 \% a 60 \%}')
+r('enlarge x limits=.06','enlarge x limits=.07,xticklabels={2016,2017,2018,2019,2020,2021,2022,2023,2024,2025},xtick={2016,2017,2018,2019,2020,2021,2022,2023,2024,2025}')
+r('\nxtick=data,','\n')
+r(r'nodes near coords style={font=\scriptsize,color=tinta}',r'nodes near coords style={font=\sffamily\scriptsize,color=tinta}')
+r(r'\textbf{1.ª 1908–11} \; \textbf{2.ª 1912–13} \; \textbf{3.ª desde 1925}\\[7pt]',r'\textbf{1.ª}~1908–11 · \textbf{2.ª}~1912–13 · \textbf{3.ª}~1925\\[7pt]')
+r('\\begin{columns}\n\\begin{column}{.3','\\begin{columns}[T]\n\\begin{column}{.3')
+r(r'de rechazo en 2025 (31 \% en 2024)',r'rechazados en 2025\\ (31 \% en 2024)')
+r(r'\includegraphics[width=\textwidth]{bories.jpg}',r'\includegraphics[height=4.55cm]{bories.jpg}')
+r('Frigorífico Bories, Puerto Natales. Foto: colección Carlos Foresti, dominio público.','Frigorífico Bories, Puerto Natales. Carlos Foresti, dominio público.')
+r('''\\vspace{5mm}
+\\fcolorbox{arena}{arena}{\\parbox{.94\\textwidth}{\\small En otros lugares fracasó: la planta de Puerto Cabello, en Venezuela, cerró en 1926.}}''','''\\vspace{3mm}
+\\fcolorbox{arena}{arena}{\\parbox{.94\\textwidth}{\\raggedright\\small En Venezuela fracasó: la planta de Puerto Cabello cerró en 1926.}}''')
+s=s.replace(r'\setlength{\itemsep}{7pt}',r'\setlength{\itemsep}{6pt}\raggedright').replace(r'\setlength{\itemsep}{6pt}'+'\n',r'\setlength{\itemsep}{6pt}\raggedright'+'\n')
+r('\\fontsize{8.2}{10.6}\\selectfont','\\fontsize{8.6}{11.2}\\selectfont\\raggedright')
+open('laminas.tex','w',encoding='utf8').write(s)

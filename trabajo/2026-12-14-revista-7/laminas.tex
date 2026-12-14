@@ -1,0 +1,267 @@
+% !TeX program = xelatex
+\documentclass[aspectratio=169,11pt,t]{beamer}
+\usepackage{fontspec}\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\usetikzlibrary{positioning,calc,arrows.meta}
+\setsansfont{Calibri}\newfontfamily\tit{Georgia}\newfontfamily\num{Cambria}
+\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=3000
+\graphicspath{{img/}}
+\definecolor{crema}{HTML}{FDF6E7}\definecolor{rojo}{HTML}{A8003A}\definecolor{gris}{HTML}{6E6E6E}
+\definecolor{tinta}{HTML}{262626}\definecolor{arena}{HTML}{F0E2C6}
+\setbeamercolor{background canvas}{bg=crema}\setbeamercolor{normal text}{fg=tinta}
+\setbeamercolor{structure}{fg=rojo}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamertemplate{frametitle}{\vspace{4mm}{\tit\fontsize{16}{19}\selectfont\color{tinta}\insertframetitle}\par\vspace{1mm}{\color{rojo}\rule{16mm}{1.6pt}}}
+\setbeamertemplate{footline}{\hspace{9mm}{\fontsize{6.5}{8}\selectfont\color{gris}RHE-JILAEH · Historia Económica Mundial\hfill\insertframenumber\hspace{9mm}}\vspace{2.5mm}}
+\setbeamertemplate{itemize item}{\color{rojo}\raisebox{.15ex}{\rule{1.1ex}{1.1ex}}}
+\newcommand{\cred}[1]{{\fontsize{6.5}{8}\selectfont\color{gris}#1}}
+\newcommand{\cifra}[2]{{\num\bfseries\fontsize{23}{25}\selectfont\color{rojo}#1\par}\vspace{1pt}{\small #2}}
+\begin{document}
+
+% 1
+{\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\fill[gris] (current page.north west) rectangle ([xshift=5mm]current page.south west);
+\node[anchor=east,inner sep=0,draw=gris!50,line width=.4pt] at ([xshift=-12mm]current page.east) {\includegraphics[height=7.6cm]{portada_web.jpg}};
+\node[anchor=west,text width=7.6cm,align=left] at ([xshift=14mm,yshift=6mm]current page.west) {%
+{\small\color{gris}Presentación de revista · J7}\\[5mm]
+{\tit\fontsize{22}{26}\selectfont Revista de\\ Historia Económica\par}\vspace{2mm}
+{\tit\itshape\fontsize{14}{17}\selectfont\color{rojo}Journal of Iberian and Latin\\ American Economic History\par}\vspace{7mm}
+{Cambridge University Press\\ Universidad Carlos III de Madrid}};
+\node[anchor=south west,align=left] at ([xshift=14mm,yshift=8mm]current page.south west) {\small\color{gris}Historia Económica Mundial · Prof. Robles · 2026};
+\end{tikzpicture}
+\end{frame}}
+
+% 2
+\begin{frame}{Una revista española con más de cuarenta años}
+\begin{columns}[T]
+\begin{column}{.5\textwidth}
+\vspace{1mm}
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item \textbf{Nace en 1983}, en España
+\item La edita \textbf{Cambridge} para el Instituto Figuerola (U. Carlos III de Madrid)
+\item \textbf{Tres números al año:} marzo, septiembre y diciembre
+\item Artículos en \textbf{español e inglés}
+\item En papel y en línea
+\end{itemize}
+\end{column}
+\begin{column}{.44\textwidth}
+\vspace{1mm}
+{\small\color{gris}Quiénes la dirigen}\\[3pt]
+\begin{tikzpicture}[every node/.style={text width=5.6cm,align=left,inner sep=5pt,fill=arena,font=\small}]
+\node (a) {\textbf{M.\textsuperscript{a} Ángeles Pons} (editora jefa)\\ U. de Valencia, España};
+\node[below=2.5mm of a] (b) {\textbf{Aurora Gómez Galvarriato}\\ El Colegio de México};
+\node[below=2.5mm of b] (c) {\textbf{Henry Willebald}\\ U. de la República, Uruguay};
+\end{tikzpicture}\\[4pt]
+{\small En el consejo editorial: \textbf{Bernardita Escobar}, U. de Valparaíso, Chile}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 3
+\begin{frame}{Orientación: el largo plazo de Iberia y América Latina}
+\begin{columns}[T]
+\begin{column}{.47\textwidth}
+\vspace{1mm}
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item \textbf{Disciplina:} historia económica y pensamiento económico
+\item \textbf{Región:} península ibérica y América Latina, sin ser exclusiva
+\item \textbf{Época:} de lo premoderno y colonial a lo contemporáneo
+\item \textbf{Mirada:} comparar países y situarlos en la economía mundial
+\end{itemize}
+\end{column}
+\begin{column}{.49\textwidth}
+\vspace{1mm}
+{\small\color{gris}El último número lo muestra (septiembre 2026)}\\[4pt]
+\small\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{@{}p{4.75cm}l@{}}
+\textbf{Tema} & \textbf{Período}\\ \hline
+Industria de la carne, Sudamérica & 1860–1930\\
+Azúcar de Brasil a Portugal & 1761–1807\\
+Comercio Argentina–Japón & 1934–1940\\
+Aduana, deuda y guerra, Uruguay & 1852–1913\\
+Banca española y competencia & 1971–1990\\
+Base de datos mundial del vino & 1835–2023\\ \hline
+\end{tabular}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 4
+\begin{frame}{Política editorial: doble ciego y datos verificables}
+\vspace{3mm}
+\centering
+\begin{tikzpicture}[paso/.style={text width=2.72cm,minimum height=2.45cm,align=center,fill=arena,font=\small,inner sep=4pt},>={Latex}]
+\node[paso] (a) {\textbf{Envío}\\ Texto original, que no esté en evaluación en otra parte};
+\node[paso,right=6mm of a,fill=rojo,text=white] (b) {\textbf{Doble ciego}\\ Ni autor ni evaluador saben quién es el otro};
+\node[paso,right=6mm of b] (c) {\textbf{Datos}\\ Fuentes y métodos a la vista si el evaluador los pide};
+\node[paso,right=6mm of c] (d) {\textbf{Publicación}\\ Por suscripción o en acceso abierto};
+\draw[->,thick,gris] (a)--(b);\draw[->,thick,gris] (b)--(c);\draw[->,thick,gris] (c)--(d);
+\end{tikzpicture}
+\vspace{6mm}
+
+\begin{columns}[T]
+\begin{column}{.3\textwidth}\centering\cifra{52}{manuscritos recibidos\\ en 2025}\end{column}
+\begin{column}{.3\textwidth}\centering\cifra{39 \%}{rechazados en 2025\\ (31 \% en 2024)}\end{column}
+\begin{column}{.3\textwidth}\centering\cifra{54 \%}{trata sobre\\ América Latina}\end{column}
+\end{columns}
+\vspace{4mm}
+\raggedright\cred{Fuente: nota editorial de la revista, vol. 44, n.º 1 (2026).}
+\end{frame}
+
+% 5
+\begin{frame}{Características: pocos artículos, cada vez más leídos}
+\begin{columns}[T]
+\begin{column}{.56\textwidth}
+\vspace{0mm}
+{\small\textbf{Descargas de artículos por año} (miles)}\\[-1mm]
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=5.3cm,ybar,bar width=12pt,ymin=0,ymax=84,axis y line=none,axis x line*=bottom,
+symbolic x coords={2016,2017,2018,2019,2020,2021,2022,2023,2024,2025},
+tick label style={font=\scriptsize},xtick style={draw=none},enlarge x limits=.07,xticklabels={2016,2017,2018,2019,2020,2021,2022,2023,2024,2025},xtick={2016,2017,2018,2019,2020,2021,2022,2023,2024,2025},
+nodes near coords={\pgfmathprintnumber[fixed,precision=0]{\pgfplotspointmeta}},nodes near coords style={font=\sffamily\scriptsize,color=tinta}]
+\addplot[fill=gris!55,draw=none,bar shift=0pt] coordinates {(2016,5.335)(2017,6.293)(2018,10.609)(2019,20.753)(2020,35.544)(2021,40.106)(2022,32.018)(2023,32.386)(2024,41.282)};
+\addplot[fill=rojo,draw=none,bar shift=0pt] coordinates {(2025,73)};
+\end{axis}
+\end{tikzpicture}\\
+\cred{Elaboración propia con la nota editorial, vol. 44, n.º 1 (2026).}
+\end{column}
+\begin{column}{.4\textwidth}
+\vspace{1mm}
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item \textbf{Indexada} en SSCI, Scopus, EconLit y Latindex, entre otras
+\item \textbf{Factor de impacto 1,0} (2025); era 0,5 en 2024
+\item \textbf{Más fuerte en historia} (primer cuartil SJR) que en economía (segundo)
+\item \textbf{16 artículos} en 2024; 7 en acceso abierto
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 6
+{\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight]{highland_169.jpg}};
+\fill[black,opacity=.38] (current page.north west) rectangle (current page.south east);
+\fill[crema] ([xshift=9mm,yshift=8mm]current page.south west) rectangle ([xshift=122mm,yshift=53mm]current page.south west);
+\node[anchor=north west,text width=10.5cm,align=left] at ([xshift=12mm,yshift=51mm]current page.south west) {%
+{\small\color{rojo}\textbf{El artículo}}\\[1.5mm]
+{\tit\fontsize{14.5}{18}\selectfont The South American meat industry during the first global economy (1860–1930)}\\[2mm]
+{\small Andrea Lluch, Pablo Delgado y Vicente Pinilla · vol. 44, n.º 2, sept. 2026, pp. 205–232}\\[2.5mm]
+{\textbf{Pregunta:} ¿de quién era la industria de la carne sudamericana y cómo cambió hasta 1930?}};
+\node[anchor=north east,white,font=\fontsize{6.5}{8}\selectfont] at ([xshift=-4mm,yshift=-3mm]current page.north east) {Carne congelada en la bodega del «Highland Rover», 1910. Bedford Lemere \& Co. / Royal Museums Greenwich};
+\end{tikzpicture}
+\end{frame}}
+
+% 7
+\begin{frame}{El frío hizo mundial el negocio de la carne sudamericana}
+\begin{columns}[T]
+\begin{column}{.59\textwidth}
+\vspace{0mm}
+{\small\textbf{Importaciones británicas de carne fresca, enfriada y congelada, 1852–1935}}\\[1mm]
+\includegraphics[width=\textwidth]{fig1c.png}\\
+\cred{Miles de quintales ingleses (\textit{hundredweight}). Figura 1 del artículo, CC BY 4.0.}
+\end{column}
+\begin{column}{.36\textwidth}
+\vspace{1mm}
+\cifra{1882}{primera planta moderna: Argentina, con capital británico}\\[3mm]
+\cifra{35,4 a 60,5 \%}{del volumen mundial: Río de la Plata, 1890–94 a 1926–30}\\[3mm]
+\cifra{≈ 90 \%}{lo compraba el Reino Unido}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 8
+\begin{frame}{Tres «guerras de la carne» repartieron el mercado}
+\begin{columns}[T]
+\begin{column}{.55\textwidth}
+\vspace{0mm}
+{\small\textbf{Precio mayorista en Londres de la carne argentina}}\\[1mm]
+\begin{tikzpicture}
+\node[anchor=south west,inner sep=0] (f) {\includegraphics[width=\textwidth]{fig5c.png}};
+\begin{scope}[x={(f.south east)},y={(f.north west)}]
+\node[rojo,font=\small\bfseries] at (.17,.49) {1.ª};\node[rojo,font=\small\bfseries] at (.275,.34) {2.ª};\node[rojo,font=\small\bfseries] at (.63,.65) {3.ª};
+\end{scope}
+\end{tikzpicture}\\
+\cred{Peniques por libra, 1905–1937. Figura 5 del artículo, CC BY 4.0; numeración añadida.}
+\end{column}
+\begin{column}{.41\textwidth}
+\vspace{0mm}
+\small
+\textbf{1907} Swift (EE. UU.) compra su primera planta en La Plata\\[3pt]
+\textbf{1.ª}~1908–11 · \textbf{2.ª}~1912–13 · \textbf{3.ª}~1925\\[7pt]
+{\color{gris}Cuotas de exportación tras la tercera (\%)}\\[1mm]
+\begin{tikzpicture}
+\begin{axis}[width=5.0cm,height=4.6cm,xbar,bar width=8pt,xmin=0,xmax=29,axis x line=none,axis y line=none,
+ytick=\empty,symbolic y coords={M,N,W,V,A,S},enlarge y limits=.1,clip=false,
+nodes near coords={\pgfmathprintnumber[fixed,precision=1,use comma]{\pgfplotspointmeta}},nodes near coords style={font=\sffamily\scriptsize,color=tinta}]
+\addplot[fill=rojo,draw=none,bar shift=0pt] coordinates {(24.4,S)(23.9,A)};
+\addplot[fill=gris!60,draw=none,bar shift=0pt] coordinates {(22.5,V)(10,W)(6.5,N)(6.5,M)};
+\foreach \k/\t in {S/Swift,A/Armour,V/Vestey,W/{Smithfield y Wilson},N/Sansinena,M/{Morris y River Plate}}{\edef\x{\noexpand\node[anchor=east,font=\noexpand\scriptsize] at (axis cs:0,\k) {\t};}\x}
+\end{axis}
+\end{tikzpicture}\\
+\cred{Rojo: Swift y Armour, de EE. UU. Tabla 5 del artículo.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 9
+\begin{frame}{Chile siguió otro camino: ovejas y capital de Magallanes}
+\begin{columns}[T]
+\begin{column}{.5\textwidth}
+\vspace{1mm}
+\includegraphics[height=4.55cm]{bories.jpg}\\
+\cred{Frigorífico Bories, Puerto Natales. Carlos Foresti, dominio público.}
+\end{column}
+\begin{column}{.45\textwidth}
+\vspace{1mm}
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item \textbf{Cinco plantas} en la Patagonia chilena, entre 1905 y 1923
+\item Más pequeñas y con menos tecnología que las del Río de la Plata
+\item Dueños: familias ganaderas de \textbf{Magallanes} y \textbf{casas británicas}
+\item Las empresas de EE. UU. \textbf{no entraron}
+\end{itemize}
+\vspace{3mm}
+\fcolorbox{arena}{arena}{\parbox{.94\textwidth}{\raggedright\small En Venezuela fracasó: la planta de Puerto Cabello cerró en 1926.}}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 10
+\begin{frame}{Qué concluye, y por qué representa bien a la revista}
+\begin{columns}[T]
+\begin{column}{.47\textwidth}
+\vspace{1mm}
+{\color{rojo}\textbf{Lo que muestra el artículo}}\\[5pt]
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item EE. UU. ganó mucho peso, pero \textbf{no controló todo}: hubo capital británico y local
+\item Desde mediados de los años 20 pesa más el \textbf{tamaño} de la empresa que su país
+\item El negocio quedó en \textbf{pocas manos}: tres empresas, el 71 \% de la cuota
+\end{itemize}
+\end{column}
+\begin{column}{.47\textwidth}
+\vspace{1mm}
+{\color{rojo}\textbf{Lo que muestra de la revista}}\\[5pt]
+\begin{itemize}\setlength{\itemsep}{6pt}\raggedright
+\item \textbf{Región:} toda Sudamérica, no un solo país
+\item \textbf{Largo plazo:} setenta años
+\item \textbf{Contexto mundial:} la primera globalización
+\item \textbf{Método:} historia de empresas más datos de comercio
+\item \textbf{Acceso abierto}
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% 11
+\begin{frame}{Fuentes y créditos}
+\vspace{1mm}
+\fontsize{8.4}{11.2}\selectfont\raggedright
+\textbf{Revista.} Cambridge Core: cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history (páginas de información, comité editorial, métricas e instrucciones a autores; consulta: 14-12-2026).\\[4pt]
+\textbf{Nota editorial.} RHE-JILAEH, vol. 44, n.º 1 (2026), pp. 1–8. doi.org/10.1017/S0212610926100986\\[4pt]
+\textbf{Artículo.} Lluch, A., Delgado, P. y Pinilla, V. (2026). The South American meat industry during the first global economy (1860–1930). \textit{RHE-JILAEH}, 44(2), 205–232. doi.org/10.1017/S0212610925100827. Licencia CC BY 4.0.\\[4pt]
+\textbf{Imágenes.} Portada: Cambridge University Press. Figuras 1 y 5 y datos de la tabla 5: artículo citado, CC BY 4.0 (recortadas; numeración añadida). Bodega del «Highland Rover» (1910): Bedford Lemere \& Co., Royal Museums Greenwich, vía Wikimedia Commons, dominio público. Frigorífico Bories: Carlos Foresti, vía Wikimedia Commons, dominio público.
+\end{frame}
+\end{document}

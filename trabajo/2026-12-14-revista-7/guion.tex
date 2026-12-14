@@ -1,0 +1,196 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1.9cm,top=1.5cm,bottom=1.6cm]{geometry}
+\usepackage{fontspec,graphicx,xcolor,tabularx,enumitem,fancyhdr,array}\usepackage[most]{tcolorbox}\usepackage[hidelinks]{hyperref}
+\setmainfont{Calibri}\newfontfamily\tit{Georgia}
+\definecolor{rojo}{HTML}{A8003A}\definecolor{azul}{HTML}{1F4E63}\definecolor{gris}{HTML}{666666}\definecolor{arena}{HTML}{F7EEDB}
+\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=3000\raggedright
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+% ---- CAMBIAR LOS NOMBRES AQUÍ ----
+\newcommand{\PA}{Javier}
+\newcommand{\PB}{Danilo}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{gris}Revista 7 · RHE-JILAEH · guion para dos}\fancyfoot[R]{\footnotesize\color{gris}\thepage}
+\newcommand{\h}[1]{{\tit\Large #1}\par\vspace{-2pt}}
+% #1 color #2 nombre #3 lámina #4 tiempo #5 idea clave
+\newcommand{\lam}[5]{\clearpage
+\begin{tcolorbox}[colback=#1,colframe=#1,coltext=white,sharp corners,boxsep=1pt,left=8pt,right=8pt,top=4pt,bottom=4pt]
+{\large\textbf{Habla: #2}}\hfill Lámina #3 de 11 · #4\end{tcolorbox}
+\begin{center}\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{.5pt}\fcolorbox{black!30}{white}{\includegraphics[page=#3,width=15.2cm]{laminas.pdf}}\end{center}
+\begin{tcolorbox}[colback=arena,colframe=arena,sharp corners,boxsep=1pt,left=8pt,right=8pt,top=4pt,bottom=4pt,fontupper=\normalsize\raggedright]
+\textbf{Si pierdes el hilo:} #5\end{tcolorbox}
+\fontsize{14}{19}\selectfont}
+\newcommand{\acc}[1]{{\color{gris}\itshape[#1]}}
+\newcommand{\apoyo}[1]{\par\vfill{\normalsize\color{gris}\textbf{Para ti, no lo digas:} #1\par}}
+\begin{document}
+
+{\small\color{gris}Historia Económica Mundial · Prof. Robles · Presentación de revista (10 \%)}\par
+{\tit\fontsize{20}{25}\selectfont Guion para dos: Revista de Historia Económica (J7)}\par
+{\itshape\color{rojo}Journal of Iberian and Latin American Economic History}
+
+\begin{minipage}[t]{.27\textwidth}\vspace{0pt}\includegraphics[width=\textwidth]{img/portada_web.jpg}\end{minipage}\hfill
+\begin{minipage}[t]{.69\textwidth}\vspace{0pt}\setlength{\parskip}{6pt}
+\h{Cómo se reparte}
+\begin{tcolorbox}[colback=rojo,colframe=rojo,coltext=white,fontupper=\raggedright,sharp corners,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\textbf{\PA: la revista} (láminas 1 a 5, 4 a 5 min)\\ Qué es, orientación disciplinaria, política editorial y características.\end{tcolorbox}
+\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,fontupper=\raggedright,sharp corners,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\textbf{\PB: el artículo} (láminas 6 a 10, 4 a 5 min)\\ La industria de la carne en Sudamérica, 1860–1930, y el cierre.\end{tcolorbox}
+Las dos partes pesan parecido. Si prefieren cambiarse, cada bloque se entiende solo. La lámina 11 (fuentes) no se expone.
+\end{minipage}
+
+\vspace{4pt}
+\h{Qué pide el profesor y dónde está}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X l l@{}}\hline
+\textbf{Punto del programa} & \textbf{Lámina} & \textbf{Habla}\\\hline
+Orientación disciplinaria & 3 & \PA\\
+Política editorial & 4 & \PA\\
+Características básicas & 2 y 5 & \PA\\
+Destacar brevemente un artículo de interés & 6 a 10 & \PB\\\hline
+\end{tabularx}
+
+\h{Antes de presentar}
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+\item El programa no fija la duración. El guion dura \textbf{entre 8 y 10 minutos}, según el ritmo y las pausas.
+\item \textbf{Si les dan 5 minutos:} láminas 1, 3, 4, 6, 8 y 10. Se saltan 2, 5, 7 y 9.
+\item Digan el guion con sus palabras. La franja «Si pierdes el hilo» es lo mínimo que debe quedar dicho.
+\item Proyecten el otro archivo, el de las láminas solas. Este es para ustedes.
+\item Si alcanza el tiempo, lean el resumen y las conclusiones del artículo: es de acceso abierto. \href{https://doi.org/10.1017/S0212610925100827}{\color{rojo}doi.org/10.1017/S0212610925100827}
+\end{itemize}
+
+\lam{rojo}{\PA}{1}{30 s}{nombre de la revista → quién hace cada parte.}
+Buenos días. Nos tocó la \emph{Revista de Historia Económica}, que también se llama \emph{Journal of Iberian and Latin American Economic History}.
+
+El título doble ya dice bastante: es una revista española, pero mira a toda la península ibérica y a América Latina, y se publica en dos idiomas.
+
+Yo voy a presentar la revista: qué estudia, cómo elige lo que publica y qué peso tiene. Después, Danilo va a mostrar un artículo del último número, sobre la industria de la carne en Sudamérica.
+\apoyo{la imagen es la portada del número más reciente, vol. 44, n.º 2, de septiembre de 2026.}
+
+\lam{rojo}{\PA}{2}{1 min}{España, 1983 → Cambridge y Carlos III → tres números al año → dirección repartida entre España, México y Uruguay.}
+La revista nació en España en 1983, así que tiene más de cuarenta años. Hoy la publica Cambridge University Press para el Instituto Figuerola, de la Universidad Carlos III de Madrid.
+
+Salen tres números al año, en marzo, septiembre y diciembre, con artículos en español y en inglés.
+
+Nos llamó la atención quién la dirige. La editora jefa es María Ángeles Pons, de Valencia, pero los otros dos editores trabajan en México y en Uruguay. O sea, América Latina no es solo un tema: también participa en las decisiones. En el consejo editorial hay además una académica de una universidad chilena, Bernardita Escobar, de la Universidad de Valparaíso.
+\apoyo{la directora adjunta es M. Isabel Bartolomé Rodríguez, de la Universidad de Sevilla. ISSN 0212-6109 en papel y 2041-3335 en línea.}
+
+\lam{rojo}{\PA}{3}{1 min 10 s}{historia económica → Iberia y América Latina → largo plazo → comparar con el mundo.}
+Su disciplina es la historia económica, y también la historia del pensamiento económico. Su región es la península ibérica y América Latina, aunque no es exclusiva: acepta otros casos si ayudan a comparar.
+
+Lo que más la define es la mirada de largo plazo. Cubre desde la época premoderna y colonial hasta la actual, y le da importancia a situar cada caso en el contexto mundial.
+
+Eso se ve en el último número. \acc{señalar la tabla} Hay azúcar de Brasil a Portugal en el siglo dieciocho, comercio entre Argentina y Japón en los años treinta, y la banca española de los setenta y ochenta. Son épocas y países muy distintos, pero todos miran cambios económicos a lo largo del tiempo.
+
+También publica notas que presentan bases de datos históricas, como la del vino, que parte en 1835.
+\apoyo{los seis temas están en la portada. El período de Uruguay es aproximado (\emph{ca.} 1852–1913).}
+
+\lam{rojo}{\PA}{4}{1 min 10 s}{original → doble ciego → mostrar los datos → suscripción o abierto. Rechaza a casi cuatro de cada diez.}
+Para publicar, el texto tiene que ser original y no estar en evaluación en otra revista.
+
+Después pasa por una revisión de pares de doble ciego: quien evalúa no sabe quién escribió, y quien escribió no sabe quién evalúa. Así se juzga el trabajo y no el nombre.
+
+Además, los autores deben mostrar sus datos, fuentes y métodos si los evaluadores los piden, para que otra persona pueda rehacer el cálculo.
+
+En cifras: en 2025 llegaron 52 manuscritos y se rechazó el 39 por ciento. El año anterior había sido el 31. Y más de la mitad, el 54 por ciento, trata sobre América Latina.
+
+Una vez aceptado, el artículo sale por suscripción o en acceso abierto. Por eso se dice que es una revista híbrida.
+\apoyo{del resto, cerca de 17 \% trata sobre España y Portugal y 29 \% tiene alcance mundial. En acceso abierto suele haber un cobro por publicar (APC), que muchas veces cubre un convenio de la universidad.}
+
+\lam{rojo}{\PA}{5}{1 min 10 s}{indexada → pocos artículos → descargas de 5 mil a 73 mil → más fuerte en historia que en economía.}
+Es una revista chica: en 2024 publicó 16 artículos. Pero está en los índices principales, como el Social Science Citation Index, Scopus y EconLit.
+
+Y cada vez se lee más. \acc{señalar el gráfico} En 2016 tuvo unas 5 mil descargas; en 2025 llegó a 73 mil. Solo en el último año subieron cerca de 77 por ciento.
+
+Su factor de impacto es 1,0. Eso significa que, en promedio, cada artículo reciente recibe una cita al año. Para economía es bajo, porque ahí se cita mucho más. Para historia es una buena posición: está en el primer cuartil del índice SJR.
+
+Nuestra lectura es que es una revista especializada: pocos artículos, muy enfocada y con un público que crece.
+
+Ahora Danilo va a mostrar cómo se ve eso en un artículo concreto.
+\apoyo{puestos en el JCR 2025: 415 de 626 en Economía, 16 de 45 en Historia de las Ciencias Sociales y 32 de 45 en Historia. La buena posición en historia es la del SJR; en la categoría Historia del JCR va más atrás.}
+
+\lam{azul}{\PB}{6}{50 s}{último número → la carne → ¿de quién era la industria?}
+Gracias. Elegimos el artículo que abre el último número: «La industria cárnica sudamericana durante la primera economía global, 1860 a 1930», de Andrea Lluch, Pablo Delgado y Vicente Pinilla.
+
+Lo elegimos por tres razones: calza con la primera globalización que vimos en el curso, incluye a Chile y cualquiera puede leerlo, porque es de acceso abierto.
+
+La pregunta es simple: ¿de quién era la industria de la carne y cómo cambió hasta 1930?
+
+La mayoría de los estudios mira un solo país, sobre todo Argentina. Este mira toda Sudamérica.
+
+La foto es de 1910: carne congelada en la bodega de un barco. Esa tecnología es el punto de partida de la historia.
+\apoyo{el título en español es traducción nuestra; el original está en inglés.}
+
+\lam{azul}{\PB}{7}{1 min}{frío → 1882 → Gran Bretaña compra → el Río de la Plata domina.}
+Antes del frío industrial, la carne fresca no podía cruzar el Atlántico. Con barcos y plantas refrigeradas, sí.
+
+\acc{señalar el gráfico} Esta curva muestra las importaciones británicas. Hasta 1880 casi no existen; después crecen con fuerza, caen durante la Primera Guerra y vuelven a subir.
+
+En 1882 se abre en Argentina la primera planta moderna de Sudamérica, con capital británico.
+
+El Río de la Plata, es decir, Argentina y Uruguay, pasa de un tercio del volumen mundial exportado a un 60 por ciento hacia fines de los años veinte.
+
+Pero había una debilidad: cerca del 90 por ciento de la producción la compraba un solo cliente, el Reino Unido. Era un éxito exportador muy dependiente.
+\apoyo{habla de la forma de la curva y no de los niveles. La última frase es interpretación nuestra a partir del dato del 90 \%. En clase (Tema 3) la refrigeración de la década de 1880 salió como ejemplo del transporte de perecibles.}
+
+\lam{azul}{\PB}{8}{1 min 20 s}{Swift llega en 1907 → baja precios para ganar cuota → acuerdo → tres empresas con el 71 \%.}
+Hasta 1906 el negocio era británico y local. En 1907 entra la estadounidense Swift, que compra una planta en La Plata, y empieza la competencia dura.
+
+Los autores hablan de tres «guerras de la carne». El mecanismo se repite: una empresa quiere más cuota y presiona el mercado hasta que las demás aceptan un nuevo reparto.
+
+En la primera, Swift vendió muy barato en Londres. \acc{señalar el círculo 1} Se ve cómo cae el precio, hasta que en 1911 firman un acuerdo. La segunda es de 1912 y 1913, y la tercera parte en 1925.
+
+\acc{señalar las barras} Así quedó el reparto: Swift y Armour, de Estados Unidos, con casi la mitad. Y al lado, Vestey, británica, con 22,5 por ciento. Entre las tres suman cerca del 71 por ciento.
+
+Es un cartel: pocas empresas que se reparten el mercado.
+\apoyo{en la segunda guerra el precio de este gráfico no cae, sube un poco; si preguntan, dilo tal cual. El salto de 1914 a 1917 es la Primera Guerra Mundial y faltan datos hasta 1920. «Cartel» es nuestra forma de resumirlo; el artículo habla de acuerdos y cuotas.}
+
+\lam{azul}{\PB}{9}{1 min}{Magallanes → ovejas → cinco plantas chicas → sin Estados Unidos.}
+¿Y Chile? Aquí la historia es distinta. Las empresas de Estados Unidos no entraron a la Patagonia chilena.
+
+Hubo cinco plantas: Río Seco, que abrió en 1905 cerca de Punta Arenas; Puerto Sara, Natales, Bories, que es la de la foto, y Tres Puentes, en 1923.
+
+Eran más chicas y con menos tecnología. Trabajaban con ovejas, no con vacunos, y pertenecían a familias ganaderas de Magallanes y a casas comerciales británicas.
+
+Eso muestra por qué conviene mirar toda la región: el mismo mercado mundial produjo resultados distintos. En el Río de la Plata, grandes empresas. En Magallanes, capital regional y británico. Y en Venezuela fracasó: la planta de Puerto Cabello cerró en 1926.
+\apoyo{Río Seco era de capital británico. Entre los dueños de Magallanes aparecen Iglesias, Braun y Stubenrauch, y entre las casas británicas, Duncan, Fox \& Co. El máximo exportador chileno fue cercano a 170 mil quintales, en 1928–32.}
+
+\lam{azul}{\PB, y cierra \PA}{10}{1 min}{no fue solo Estados Unidos → importa el tamaño → el artículo retrata a la revista.}
+\textbf{\color{azul}\PB:} El artículo concluye tres cosas. Primero, Estados Unidos ganó mucho peso, pero no lo controló todo: siguió habiendo capital británico y local. Segundo, desde mediados de los años veinte importa más el tamaño de la empresa que su nacionalidad. Y tercero, el negocio quedó en pocas manos.
+
+\textbf{\color{rojo}\PA:} Y por eso lo elegimos para mostrar la revista. Tiene todo lo que ella pide: una región completa, setenta años de historia, contexto mundial y datos que se pueden revisar.
+
+Si nos quedamos con una idea, es esta: la revista estudia a América Latina como parte de la economía mundial, y no como un caso aislado. Muchas gracias.
+\apoyo{el 71 \% sale de sumar las cuotas de Swift (24,4), Armour (23,9) y Vestey (22,5): 70,8 \%.}
+
+\clearpage\fontsize{12.5}{16}\selectfont
+\h{Preguntas que puede hacer el profesor}
+\setlength{\parskip}{5pt}
+\newcommand{\q}[2]{\textbf{#1}\par #2\par\vspace{3pt}}
+{\color{rojo}\textbf{Sobre la revista (responde \PA)}}
+
+\q{¿En qué se diferencia de otras revistas de historia económica?}{En la región. El \emph{Journal of Economic History} o la \emph{Economic History Review} no tienen ese foco; esta se concentra en Iberia y América Latina, y acepta textos en español.}
+\q{¿Es más de historia o de economía?}{De las dos. Usa preguntas y datos de la economía sobre períodos históricos. En los índices está mejor ubicada en historia que en economía.}
+\q{¿Qué significa un factor de impacto de 1,0?}{Que los artículos de los dos años anteriores recibieron, en promedio, una cita en el año. Sirve para comparar revistas del mismo campo, no para juzgar un artículo.}
+\q{¿Se puede leer gratis?}{Una parte. Es híbrida: en 2024, 7 de 16 artículos salieron en acceso abierto. El resto se lee con suscripción o por la biblioteca.}
+\q{¿Ha publicado sobre Chile?}{Sí. El artículo que presentamos trata la Patagonia chilena, y está anunciado uno de Rengifo y Briones sobre capital educacional en Chile, 1900–2017.}
+
+\vspace{4pt}{\color{azul}\textbf{Sobre el artículo (responde \PB)}}
+
+\q{¿Qué método usa?}{Une la historia de las empresas (dueños, compras, plantas) con series de comercio y precios.}
+\q{¿Cuál es su aporte?}{Mira toda Sudamérica, incluidos los fracasos, y matiza la idea de que Estados Unidos dominó toda la industria.}
+\q{¿Qué fue una «guerra de la carne»?}{Una pelea por la cuota de exportación. En la primera, Swift vendió a precios muy bajos (\emph{dumping}) hasta que se firmó un acuerdo en 1911.}
+\q{¿Cómo se conecta con el curso?}{Con la primera globalización: baja el costo del transporte, aparece el barco refrigerado, llega capital extranjero y la región se especializa en exportar alimentos a Europa.}
+\q{¿Qué le criticarían?}{Que el análisis se centra en empresas y exportaciones, y dice menos sobre trabajadores y consumo local. \acc{es opinión nuestra: revísenla al leer el artículo}}
+
+\clearpage\h{Palabras que conviene manejar}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+\textbf{Frigorífico} & Planta que faena y enfría o congela la carne para exportarla.\\
+\textbf{Enfriada / congelada} & La enfriada (\emph{chilled}) conserva mejor la calidad y se prefería; la congelada dura más.\\
+\textbf{Dumping} & Vender muy barato para sacar a los competidores.\\
+\textbf{Doble ciego} & Autor y evaluador no conocen la identidad del otro.\\
+\textbf{Revista híbrida} & Publica por suscripción y también en acceso abierto.\\
+\end{tabularx}
+
+\vspace{6pt}\h{Fuentes}
+{\small Todo lo de la revista sale de \href{https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history}{\color{rojo}su sitio en Cambridge Core} (consultado el 14-12-2026) y de su \href{https://doi.org/10.1017/S0212610926100986}{\color{rojo}nota editorial de 2026}. Lo del artículo, de \href{https://doi.org/10.1017/S0212610925100827}{\color{rojo}Lluch, Delgado y Pinilla (2026)}. Los créditos de las imágenes están en la lámina 11. Las definiciones son explicaciones propias.\par}
+\end{document}

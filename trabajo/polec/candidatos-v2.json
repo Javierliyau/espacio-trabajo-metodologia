@@ -1,0 +1,127 @@
+{
+ "fecha_declarada": "2026-12-14",
+ "fuente": "v2: suma ppt Politica Cambiaria (40 lam.) y Comercial (55 lam.) enviadas por Salas el 14-12 a las 12:37; nota PEC 28 (ago-2026) y prensa sobre el dolar record de nov-2026",
+ "nota": "Reemplaza a 2026-2-pep-1 (v1, 16 temas). Juicio con n=1 prueba previa. Acierto = la PEP trae una pregunta cuyo nucleo es ese tema; una pregunta puede acertar dos nucleos. Bloque formato: se cumple o no.",
+ "candidatos": [
+  {
+   "id": "N1",
+   "bloque": "repite",
+   "texto": "Shock de oferta externo (petroleo): crecimiento, inflacion y tipo de cambio, y si sirven las politicas monetaria y fiscal",
+   "p": 0.8
+  },
+  {
+   "id": "N2",
+   "bloque": "repite",
+   "texto": "Trade-off de corto plazo entre bajar la inflacion y el empleo; largo plazo: inflacion monetaria y crecimiento por factores y PTF; politicas de crecimiento",
+   "p": 0.75
+  },
+  {
+   "id": "N3",
+   "bloque": "repite",
+   "texto": "Apertura comercial, aranceles y cobre: crecimiento de largo plazo y volatilidad de corto plazo; politicas comerciales",
+   "p": 0.78
+  },
+  {
+   "id": "N4",
+   "bloque": "repite",
+   "texto": "Gasto y proteccion social como amortiguador, efecto en el Gini y politicas ante una recesion",
+   "p": 0.65
+  },
+  {
+   "id": "N5",
+   "bloque": "repite",
+   "texto": "Diagnostico breve (15 lineas) de los desafios de Chile 2026 con jerarquia",
+   "p": 0.65
+  },
+  {
+   "id": "N6",
+   "bloque": "nuevo",
+   "texto": "Politica fiscal: balance estructural, deuda, consolidar o reactivar",
+   "p": 0.4
+  },
+  {
+   "id": "N7",
+   "bloque": "nuevo",
+   "texto": "Crisis asiatica, subprime o pandemia y la combinacion de politicas para enfrentarlas",
+   "p": 0.35
+  },
+  {
+   "id": "N8",
+   "bloque": "nuevo",
+   "texto": "Metas de inflacion y banda de metas (solo metas; el tipo de cambio pasa a N17)",
+   "p": 0.25
+  },
+  {
+   "id": "N9",
+   "bloque": "nuevo",
+   "texto": "Instrumentos del Banco Central y canales de transmision de la TPM",
+   "p": 0.35
+  },
+  {
+   "id": "N10",
+   "bloque": "nuevo",
+   "texto": "Trump, aranceles y desglobalizacion: efectos en el mundo y en Chile",
+   "p": 0.45
+  },
+  {
+   "id": "N11",
+   "bloque": "lectura",
+   "texto": "Ffrench-Davis: experimento neoliberal, liberalizacion de importaciones, deuda o recesion de 1999",
+   "p": 0.3
+  },
+  {
+   "id": "N12",
+   "bloque": "nuevo",
+   "texto": "Estancamiento de la PTF en Chile como pregunta propia de crecimiento",
+   "p": 0.3
+  },
+  {
+   "id": "N13",
+   "bloque": "lectura",
+   "texto": "Piketty: desigualdad y r mayor que g",
+   "p": 0.25
+  },
+  {
+   "id": "N14",
+   "bloque": "lectura",
+   "texto": "Blanchard et al.: que cambio en la politica macro despues de 2008 (divina coincidencia, macroprudencial)",
+   "p": 0.25
+  },
+  {
+   "id": "N15",
+   "bloque": "nuevo",
+   "texto": "Politica financiera: regulacion y supervision como pregunta propia",
+   "p": 0.15
+  },
+  {
+   "id": "N16",
+   "bloque": "nuevo",
+   "texto": "Creacion de dinero o funciones del dinero: definicion o calculo con el multiplicador",
+   "p": 0.1
+  },
+  {
+   "id": "N17",
+   "bloque": "nuevo",
+   "texto": "Tipo de cambio: regimen cambiario (banda a flotacion), traspaso a inflacion o intervencion del Banco Central como centro de una pregunta",
+   "p": 0.6
+  },
+  {
+   "id": "F1",
+   "bloque": "formato",
+   "texto": "Cinco preguntas de desarrollo de igual ponderacion",
+   "p": 0.8
+  },
+  {
+   "id": "F2",
+   "bloque": "formato",
+   "texto": "Alguna pregunta nombra a un autor o una lectura especifica",
+   "p": 0.35
+  },
+  {
+   "id": "F3",
+   "bloque": "formato",
+   "texto": "Alguna pregunta pide solo definir o enumerar (sin analisis)",
+   "p": 0.2
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+s=open('mk9.py',encoding='utf8').read()
+def r(a,b,n=1):
+    global s
+    assert s.count(a)>=1,a
+    s=s.replace(a,b)
+r(r'\fontsize{14}{18.5}\selectfont',r'\fontsize{16}{21.5}\selectfont')
+r("'08a-tipos',14.2","'08a-tipos',17");r("'08b-palabras',14.2","'08b-palabras',17")
+r("(0,110,1518,480)),im('08b-palabras',17,(0,110,1518,480))","(200,140,1318,390)),im('08b-palabras',17,(200,140,1318,390))")
+r("'14a-red',13.6,(0,100,1518,470)","'14a-red',17,(180,110,1118,400)");r("'14b-mnc',13.6,(0,130,1518,470)","'14b-mnc',17,(180,170,1118,420)")
+r("'15a-limites',14.2,(0,110,1518,450)","'15a-limites',17,(180,130,1118,350)");r("'15b-cuotas',14.2,(0,110,1518,450)","'15b-cuotas',17,(180,120,1118,350)")
+r("'12a-boton',11.2,(0,95,1518,350)","'12a-boton',13,(0,190,1518,350)");r("'12b-tabla4',14.6,(100,90,1430,610)","'12b-tabla4',17,(100,100,1430,600)")
+r('1958 → cinco editores hasta 2007 → hoy dirigen en equipo.','1958, Francis Hyde → varios cambios de dirección → hoy la comparten dos personas.')
+r('Son casi setenta años publicando sin parar, así que es una de las revistas con más trayectoria en este campo.','Son casi setenta años de publicación, así que no es una moda: es un campo con trayectoria.')
+r('Si preguntan: la revista no está juzgando a la empresa; el artículo no trata del daño a los pueblos originarios.','Si preguntan por los pueblos originarios: el artículo no trata el daño que causó la expansión ganadera; mira solo quién dirigía las empresas.')
+r('ya se conocían y se elegían entre ellos','ya se conocían, y ese círculo de hombres tendía a repetirse')
+r('Señala el título y los autores.','Señala el título y quiénes lo escribieron.')
+r('Señala el título del número especial.','Baja hasta el artículo marcado y muestra los de al lado.')
+r('Aquí, las extranjeras con sede en Chile o Argentina.','Aquí, las extranjeras que funcionan en Chile o Argentina.')
+r("open('guion-sitio.tex','w',encoding='utf8').write(o)",r"o=re.sub(r'(\d) \\%',r'\1~\\%',o);open('guion-sitio.tex','w',encoding='utf8').write(o)")
+open('mk9.py','w',encoding='utf8').write(s)

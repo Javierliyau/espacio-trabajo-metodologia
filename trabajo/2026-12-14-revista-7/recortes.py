@@ -1,0 +1,23 @@
+from PIL import Image,ImageDraw
+R=(224,0,42)
+def go(src,dst,crop,marks=()):
+    im=Image.open(f'ss/{src}.png').convert('RGB');d=ImageDraw.Draw(im)
+    for m in marks:d.rounded_rectangle(m,8,outline=R,width=6)
+    im=im.crop(crop);im.save(f'sitio/{dst}.png',optimize=True);print(dst,im.size)
+W=1920
+go('s01_inicio','01-inicio',(0,60,W,1186))
+go('s02_about','02-about',(0,60,W,790))
+go('s03_board','03-board',(0,60,W,1080))
+go('s04_review','04-review',(0,60,W,680))
+go('s05_oa','05-oa',(0,60,W,920))
+go('s06_metrics','06-metrics',(0,30,W,1060))
+go('s07_index','07-index',(0,60,W,1180))
+go('s08_latest','08-latest',(0,30,W,1120))
+go('s09_art','09-articulo',(0,0,1440,1200))
+go('s10_fig1','10a-fig1',(0,480,1440,875),[(790,574,870,652)])
+go('x7','10b-fig1',(100,210,1826,1058))
+go('s11_fig5','11a-fig5',(0,180,1440,635),[(790,272,870,350)])
+go('x6','11b-fig5',(100,115,1826,1152))
+go('s11b_tabla5','12-tabla5',(0,60,1440,1000),[(304,538,1416,686)])
+go('s12_chile','13-chile',(0,60,1440,1110))
+go('s13b_concl','14-conclusiones',(0,60,1440,1000))

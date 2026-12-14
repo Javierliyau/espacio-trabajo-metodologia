@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133776.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 15:38. 1133 archivos, ~138251.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -23,17 +23,46 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 1012.1k | 168715 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/00_ids_y.csv` |  |
 | ⚠ 906.9k | 52889 | `trabajo/guia-ejercicios-libro/txt/w.txt` |  |
 | ⚠ 906.9k | 52889 | `trabajo/guia-ejercicios-libro/txt/wool.txt` |  |
+| ⚠ 752.9k | 91586 | `trabajo/2026-12-14-revista-7/ss/perfil/ActorSafetyLists/9.8200.9609/listdata.json` |  |
 | ⚠ 727.9k | 36080 | `trabajo/guia-ejercicios-libro/txt/s.txt` | 0,05 ! 4 # 0,02 % 0,56. El número espera L2752 |
 | ⚠ 727.9k | 36080 | `trabajo/guia-ejercicios-libro/txt/sw.txt` | 0,05 ! 4 # 0,02 % 0,56. El n�mero espera L2752 |
+| ⚠ 240.1k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/txt/typosquat.txt` |  |
+| ⚠ 202.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/background.js` |  |
+| ⚠ 157.1k | 47 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_sidebar_main.js` |  |
+| ⚠ 157.0k | 47 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_rat_detection.js` |  |
+| ⚠ 155.6k | 1195 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/craw_background.js` |  |
 | ⚠ 130.7k | 38636 | `trabajo/motor-fichas/banco_ipad.json` |  |
 | ⚠ 120.2k | 5373 | `trabajo/revision-05/salida.txt` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 14 L100; ℹ 317,690 more rows L113; +27 |
+| ⚠ 112.4k | 63 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/vendors.js` |  |
+| ⚠ 105.4k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_annotation.js` |  |
+| ⚠ 98.2k | 4913 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/shared_proto_db/000003.log` |  |
 | ⚠ 90.8k | 4049 | `trabajo/econometria-ii-demre/trabajo-08.log` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 6 L103; ℹ 317,690 more rows L116; +20 |
 | ⚠ 88.2k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/7-estadisticas-seleccion/ADM2026_INDICADORES_POR_CARRERA_PROMEDIO_OBLIGATORIAS_20260116.csv` |  |
 | ⚠ 86.8k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/6-oferta-academica/OfertaAcadémica_Admisión2026.csv` |  |
+| ⚠ 75.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_esd_enrolled_toast.js` |  |
+| ⚠ 75.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_aps_balloon.js` |  |
+| ⚠ 75.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_idps.js` |  |
+| ⚠ 75.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_no_native_toast.js` |  |
+| ⚠ 75.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_download_scan_popup.js` |  |
+| ⚠ 75.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_aps_toast.js` |  |
+| ⚠ 75.2k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_activate_banner.js` |  |
+| ⚠ 75.2k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_page_banner.js` |  |
+| ⚠ 74.7k | 556 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/craw_window.js` |  |
 | ⚠ 70.7k | 3082 | `trabajo/polec/lec/14.txt` |  |
 | ⚠ 63.7k | 3572 | `trabajo/polec/lec/10.txt` |  |
+| ⚠ 60.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/foreground_sidebar_main.js` |  |
+| ⚠ 60.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/dfd_landing_page.js` |  |
+| ⚠ 58.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_banner.js` |  |
+| ⚠ 55.0k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_site_listener.js` |  |
+| ⚠ 54.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_push_notification.js` |  |
+| ⚠ 54.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_aps_observer.js` |  |
+| ⚠ 49.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/settings.js` |  |
 | ⚠ 48.3k | 1 | `trabajo/motor-fichas/glifos/banco.json` |  |
+| ⚠ 46.2k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/site_status_block_page.js` |  |
+| ⚠ 44.9k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/site_status_site_report.js` |  |
+| ⚠ 41.4k | 273 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/service_worker_bin_prod.js` |  |
 | ⚠ 41.0k | 216 | `trabajo/metodo-musica/canciones.md` | Q: incidental vocabulary learning throug L2; Q: singing can facilitate foreign langua L14; Q: systematic review songs foreign langu L26; Q: lexical coverage of popular songs Eng L38; Q: listening to songs and singing second L50; Q: catching the lyrics intelligibility s L62; Q: efficacy of singing in foreign-langua L74; Q: out-of-class exposure English languag L86; +11 |
+| ⚠ 39.6k | 260 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/offscreendocument_main.js` |  |
 | ⚠ 39.3k | 1 | `trabajo/motor-fichas/glifos/banco_ok.json` |  |
 | ⚠ 34.5k | 2369 | `trabajo/respaldo-motor-2026-12-12/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; fase 7: senal de formato. Peso en "prueb L66; ---------------------------------------- L72; ---------------------------------------- L118; ---------------------------------------- L260; ---------------------------------------- L430; ---------------------------------------- L551; +33 |
 | ⚠ 33.6k | 2181 | `trabajo/polec/lec/13.txt` |  |
@@ -44,13 +73,39 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 29.0k | 2779 | `trabajo/micro-txt/o6u.txt` |  |
 | ⚠ 29.0k | 2779 | `trabajo/pep1-micro/txt/2026-12-06-cournot-bertrand-colusion.txt` |  |
 | ⚠ 28.8k | 2004 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; ---------------------------------------- L68; ---------------------------------------- L114; ---------------------------------------- L234; ---------------------------------------- L398; ---------------------------------------- L519; ---------------------------------------- L573; +31 |
+| ⚠ 27.8k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/fr/messages.json` |  |
+| ⚠ 27.8k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/fr_CA/messages.json` |  |
+| ⚠ 27.6k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/el/messages.json` |  |
+| ⚠ 27.0k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/ru/messages.json` |  |
+| ⚠ 26.7k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/hu/messages.json` |  |
+| ⚠ 26.4k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/pl/messages.json` |  |
+| ⚠ 26.2k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/de/messages.json` |  |
+| ⚠ 26.0k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/es_419/messages.json` |  |
+| ⚠ 25.9k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/es/messages.json` |  |
+| ⚠ 25.7k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/sk/messages.json` |  |
+| ⚠ 25.7k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/pt_PT/messages.json` |  |
+| ⚠ 25.6k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/it/messages.json` |  |
+| ⚠ 25.5k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/fi/messages.json` |  |
+| ⚠ 25.4k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/pt_BR/messages.json` |  |
+| ⚠ 25.3k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/nl/messages.json` |  |
 | ⚠ 25.2k | 1 | `trabajo/macro/datos-africa/NY.GDP.PCAP.KD.json` |  |
+| ⚠ 25.2k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/cs/messages.json` |  |
+| ⚠ 25.1k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/sr/messages.json` |  |
 | ⚠ 25.1k | 1 | `trabajo/macro/datos-africa/NE.GDI.TOTL.ZS.json` |  |
+| ⚠ 25.1k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/da/messages.json` |  |
+| ⚠ 25.1k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/hr/messages.json` |  |
+| ⚠ 25.0k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/tr/messages.json` |  |
+| ⚠ 24.8k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/nb/messages.json` |  |
+| ⚠ 24.8k | 1836 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/en/messages.json` |  |
+| ⚠ 24.7k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/sv/messages.json` |  |
 | ⚠ 24.2k | 1 | `trabajo/macro/datos-africa/SP.POP.GROW.json` |  |
 | ⚠ 24.1k | 1 | `trabajo/macro/datos-africa/NY.GDP.MKTP.KD.ZG.json` |  |
 | ⚠ 23.4k | 1786 | `trabajo/eco-laminas/2026-10-29-clase-evaluacion-politicas-did-panel.txt` |  |
 | ⚠ 21.5k | 1112 | `trabajo/polec/lec/05.txt` |  |
 | ⚠ 21.3k | 1915 | `trabajo/overleaf-etapa1/main.log` |  |
+| ⚠ 21.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/site_status_block_page.css` |  |
+| ⚠ 21.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/site_status_site_report.css` |  |
+| ⚠ 21.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/site_status_typosquatting.css` |  |
 | ⚠ 21.0k | 135 | `trabajo/pistas-crudas.txt` |  |
 | ⚠ 20.2k | 1949 | `trabajo/pep1-micro/txt/2026-11-01-teoria-de-juegos.txt` |  |
 | ⚠ 19.8k | 420 | `trabajo/metodo-musica/ft_chen.txt` |  |
@@ -58,40 +113,72 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 17.6k | 1037 | `trabajo/hist-pred/L10.txt` |  |
 | ⚠ 17.5k | 1221 | `trabajo/overleaf-etapa1/log.txt` |  |
 | ⚠ 17.0k | 1237 | `trabajo/guia-maxi.txt` |  |
+| ⚠ 17.0k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/ko/messages.json` |  |
+| ⚠ 16.9k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_mb.css` |  |
+| ⚠ 16.5k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/ja/messages.json` |  |
 | ⚠ 16.3k | 427 | `trabajo/metodo-musica/ft_thompson.txt` |  |
+| ⚠ 16.3k | 44 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Session Storage/000003.log` |  |
 | ⚠ 16.2k | 250 | `trabajo/metodo-musica/ft_souza.txt` |  |
 | ⚠ 15.8k | 3951 | `trabajo/motor-fichas/glifos/banco_final.json` |  |
 | ⚠ 15.6k | 1395 | `trabajo/2026-12-14-revista-7/laminas.log` |  |
+| ⚠ 15.6k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_esd.css` |  |
 | ⚠ 15.5k | 1543 | `trabajo/pep1-micro/txt/2026-10-08-clase-3-4-discriminacion-precios.txt` |  |
+| ⚠ 15.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/iframe_form_detection.js` |  |
 | ⚠ 14.9k | 80 | `trabajo/metodo-musica/analisis2.md` | Q: Boers etymological elaboration idioms L2; Q: dictation transcription L2 listening  L12; Q: connected speech instruction listenin L22; Q: narrative imagined music listening st L32; Q: lyrics interpretation meaning listene L42; Q: concept album narrative listening ord L52; Q: metaphor in song lyrics emotion compr L62; Q: autonomy choice self-selected music l L72 |
 | ⚠ 14.8k | 70 | `trabajo/metodo-musica/analisis.md` | Q: effects of classroom discussion on st L2; Q: self-explanation interpretation liter L12; Q: music-evoked dopamine modulates rewar L22; Q: choice effects intrinsic motivation m L32; Q: implementation intentions goal achiev L42; Q: song lyrics have become simpler and m L52; Q: curriculum interest development four- L62 |
+| ⚠ 14.7k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/settings.css` |  |
 | ⚠ 14.6k | 1031 | `trabajo/respaldo-motor-2026-12-12/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L543; ---------------------------------------- L600; ---------------------------------------- L711; +9 |
 | ⚠ 14.6k | 1367 | `trabajo/overleaf-etapa1/presentacion-grupo.log` |  |
 | ⚠ 14.6k | 70 | `trabajo/metodo-musica/palabras.md` | Q: How effective are intentional vocabul L2; Q: glossing second language incidental v L12; Q: formulaic sequences learning collocat L22; Q: etymological elaboration figurative i L32; Q: effects of repetition on incidental v L42; Q: retrieval practice second language vo L52; Q: involvement load hypothesis meta-anal L62 |
 | ⚠ 14.5k | 1027 | `trabajo/macro/respaldo-motor-2026-12-06/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L543; ---------------------------------------- L600; ---------------------------------------- L711; +9 |
 | ⚠ 14.3k | 1180 | `trabajo/eco-laminas/2026-10-08-clase-respuesta-binaria-roc-v2.txt` |  |
 | ⚠ 14.2k | 1019 | `trabajo/micro/respaldo-motor-2026-11-01/scripts/banco.py` | Nivel gratis: ~20 peticiones/dia POR MOD L54; ---------------------------------------- L59; ---------------------------------------- L127; ---------------------------------------- L240; ---------------------------------------- L284; ---------------------------------------- L539; ---------------------------------------- L596; ---------------------------------------- L707; +9 |
+| ⚠ 14.2k | 1702 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/zh_CN/messages.json` |  |
+| ⚠ 14.1k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_metadata/verified_contents.json` |  |
 | ⚠ 14.1k | 1058 | `trabajo/eco-laminas/2026-10-15-clase-metodos-scoring.txt` |  |
+| ⚠ 14.0k | 1699 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/zh_TW/messages.json` |  |
 | ⚠ 13.8k | 70 | `trabajo/metodo-musica/escucha.md` | Q: Teaching L2 learners how to listen do L2; Q: effectiveness of second-language list L12; Q: narrow listening narrow viewing relat L22; Q: repeated listening second language li L32; Q: dictation second language listening c L42; Q: connected speech instruction listenin L52; Q: captioned video vocabulary glossed ke L62 |
+| ⚠ 13.6k | 1517 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/json/engines.json` |  |
+| ⚠ 13.5k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/nps_survey.css` |  |
+| ⚠ 13.2k | 25 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/wa-common.js` |  |
 | ⚠ 13.1k | 781 | `trabajo/jv5-traduccion.txt` |  |
+| ⚠ 13.1k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_rat_detection.css` |  |
 | ⚠ 12.7k | 446 | `trabajo/macro/pb/pb.tex` |  |
+| ⚠ 12.6k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_mb_faq.css` |  |
 | ⚠ 12.6k | 1333 | `trabajo/pep1-micro/txt/2026-09-24-clase-2-monopolio.txt` |  |
+| ⚠ 12.4k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_home.css` |  |
+| ⚠ 12.3k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_detection_toast.css` |  |
 | ⚠ 12.2k | 1098 | `trabajo/econometria-ii-etapa2/informe/informe-etapa-2.log` |  |
+| ⚠ 12.2k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/advanced_protection_signal_toast.css` |  |
 | ⚠ 12.2k | 430 | `trabajo/macro/pb/pb-antes.tex` |  |
+| ⚠ 12.1k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_consent_toast.css` |  |
+| ⚠ 12.1k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_opt_in_toast.css` |  |
 | ⚠ 12.1k | 966 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.log` |  |
 | ⚠ 12.0k | 995 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.log` |  |
+| ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/advanced_protection_signal.css` |  |
+| ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_intro_toast.css` |  |
 | ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5.txt` |  |
 | ⚠ 12.0k | 1152 | `trabajo/micro-txt/o5u.txt` |  |
 | ⚠ 12.0k | 1152 | `trabajo/pep1-micro/txt/2026-12-06-oligopolio-stackelberg.txt` |  |
 | ⚠ 12.0k | 417 | `trabajo/polec/v2/pred.tex` |  |
+| ⚠ 11.9k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/dfd_landing_page.css` |  |
+| ⚠ 11.9k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/Sailer-Package/feature_collector.js` |  |
+| ⚠ 11.9k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/mb_page_banner.css` |  |
+| ⚠ 11.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/scripts/content_mb_activate_banner.css` |  |
+| ⚠ 11.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/scripts/content_mb_page_banner.css` |  |
+| ⚠ 11.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/activate_banner_mb.css` |  |
+| ⚠ 11.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/mb_activate_banner.css` |  |
+| ⚠ 11.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/page_banner_mb.css` |  |
 | ⚠ 11.8k | 1102 | `trabajo/2026-12-14-revista-7/guion.log` |  |
 | ⚠ 11.8k | 1086 | `trabajo/overleaf-etapa1/prueba.log` |  |
 | ⚠ 11.7k | 362 | `trabajo/motor-fichas/salida/mazo/mazo-pep1.txt` |  |
+| ⚠ 11.6k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_iframe_banner.js` |  |
 | ⚠ 11.5k | 1032 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.log` |  |
 | ⚠ 11.4k | 1046 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.log` |  |
 | ⚠ 11.4k | 1047 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.log` |  |
 | ⚠ 11.2k | 1023 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.log` |  |
 | ⚠ 11.1k | 808 | `trabajo/motor-fichas/motor.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; medido en 11 PDF de GoodNotes sobre la t L65; +8 |
+| ⚠ 11.1k | 695 | `trabajo/polec/v2/p.txt` |  |
 | ⚠ 11.1k | 1016 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.log` |  |
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
@@ -107,6 +194,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 10.5k | 972 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.log` |  |
 | ⚠ 10.5k | 971 | `trabajo/overleaf-etapa1/lo-que-digo-javier-oscuro.log` |  |
 | ⚠ 10.4k | 971 | `trabajo/overleaf-etapa1/lo-que-digo-javier.log` |  |
+| ⚠ 10.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/MockingBird-Package/scripts/mockingbird_content_main.js` |  |
 | ⚠ 10.2k | 216 | `research_notes/Tiempo máximo de estudio diario/fatiga_cognitiva_y_descansos.md` | Fatiga cognitiva, descansos, sueño y lím L1; 1. Fatiga mental/cognitiva: ¿qué le pasa L7; 2. Agotamiento del ego (ego depletion):  L47; 3. Duración de sesiones y pausas: ciclos L70; 4. Rendimientos decrecientes específicos L119; 5. Sueño: consolidación, privación, tras L149; 6. Efectos circadianos y hora del día; c L175; 7. ¿Existe una estimación experimental d L195 |
 | ⚠ 10.1k | 937 | `trabajo/overleaf-etapa1/guion-presentacion.log` |  |
 | ⚠ 10.1k | 951 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-pep-1-version-simple.log` |  |
@@ -114,6 +202,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 10.1k | 939 | `trabajo/polec/v2/pred.log` |  |
 | ⚠ 10.0k | 934 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
 | ⚠ 9.9k | 475 | `trabajo/polec/ppt2/p28.txt` |  |
+| ⚠ 9.8k | 614 | `trabajo/polec/v2/q.txt` |  |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
 | ⚠ 9.7k | 681 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.tex` |  |
 | ⚠ 9.7k | 681 | `trabajo/respaldo-lectura-pep1/2026-11-02-lectura-pep1-casos-reales.tex` |  |
@@ -137,6 +226,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 9.5k | 371 | `trabajo/polec/ppt/c4.txt` | Parte VI Problemas de Política Económica L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +51 |
 | ⚠ 9.4k | 853 | `trabajo/tex/2026-11-05-ejercicios-calcados-ayudantias.log` |  |
 | ⚠ 9.4k | 897 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-mundaca.log` |  |
+| ⚠ 9.4k | 70 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Local Storage/leveldb/000003.log` |  |
 | ⚠ 9.4k | 883 | `trabajo/macro/pb/enun.log` |  |
 | ⚠ 9.4k | 879 | `trabajo/macro/pb/final-enun.log` |  |
 | ⚠ 9.4k | 705 | `trabajo/motor-fichas/motor_antes_ipad.py` | ---------------- geometría (escala de la L29; ---------------- colores (balance de bla L39; ---------------- modo hoja GoodNotes: A4 L51; Medido en los PDF reales de GoodNotes de L52; página 455 x 588 pt, cuadro de 16 pt, cu L53; azul (0,.48,1), rojo (.82,0,0); el borde L54; (la letra se apoya SOBRE la línea); la x L55; ======================= trazos sintético L91; +5 |
@@ -172,6 +262,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 7.0k | 601 | `trabajo/nota-r-david/salida4.txt` |  |
 | ⚠ 7.0k | 421 | `trabajo/nota-r-david/auditado.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +62 |
 | ⚠ 6.9k | 194 | `trabajo/micro/caso-daraprim-6-comentes.html` |  |
+| ⚠ 6.9k | 383 | `trabajo/2026-12-14-revista-7/ss/perfil/Subresource Filter/Unindexed Rules/9.74.0/LICENSE.txt` |  |
 | ⚠ 6.8k | 328 | `trabajo/micro/2026-10-21-lectura-pasiva-errores-control-1.tex` |  |
 | ⚠ 6.7k | 232 | `trabajo/sociologia/miniclase-weber.html` |  |
 | ⚠ 6.6k | 582 | `trabajo/nota-r-david/salida3.txt` |  |
@@ -193,6 +284,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 5.9k | 501 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-consenso.tex` |  |
 | ⚠ 5.9k | 209 | `trabajo/sociologia/miniclase-preambulo.html` |  |
 | ⚠ 5.9k | 503 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-corregido.tex` |  |
+| ⚠ 5.9k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/iframe_block_page.js` |  |
 | ⚠ 5.8k | 501 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david.tex` |  |
 | ⚠ 5.8k | 167 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.tex` |  |
 | ⚠ 5.8k | 247 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.tex` |  |
@@ -202,6 +294,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 5.7k | 452 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-finalfinal.tex` |  |
 | ⚠ 5.6k | 140 | `trabajo/espaciado/plan-conjunto.antes-meta6-0942.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
+| ⚠ 5.1k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/ESD-Package/scripts/esd_content_main.js` |  |
 | ⚠ 5.1k | 463 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david-limpio.tex` |  |
 | ⚠ 5.0k | 644 | `trabajo/hem-slides.txt` |  |
 | ⚠ 5.0k | 461 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david-entrega.tex` |  |
@@ -243,6 +336,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | ⚠ 4.3k | 297 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-mundaca.txt` |  |
 | ⚠ 4.3k | 97 | `trabajo/espaciado/plan_conjunto_v1_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L19; 3. Inventario de Micro L41; 4. Las sesiones, día a día L57; 5. Jueves 12, minuto a minuto L73; 6. Reglas de ajuste L87; 7. Cómo se calculó L95 |
 | ⚠ 4.2k | 166 | `trabajo/metodo-musica/cab27.md` | Evidencia del método Salas con música L1; 1. Lo más importante, en seis líneas L13; 2. Canciones y aprender idiomas L24; 3. Qué tan difícil es una letra L40; 4. Aprender a escuchar, y palabras L53; 5. Entender lo que significa L71; 6. Memoria, ganas y constancia L94; 7. Lo que contradice o frena al método L112; +2 |
+| ⚠ 4.2k | 221 | `trabajo/2026-12-14-revista-7/ss/exp2.txt` |  |
 | ⚠ 4.2k | 329 | `trabajo/eco-laminas/sel.txt` |  |
 | ⚠ 4.2k | 301 | `trabajo/nota-r-david/salida_entrega_ruta_pc.txt` |  |
 | ⚠ 4.0k | 293 | `trabajo/nota-r-david/salida_pc_profe.txt` |  |
@@ -266,6 +360,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 3.5k | 242 | `trabajo/econometria-ii-etapa2/salida-david.txt` | A tibble: 3,318 × 3 L51; ℹ 3,308 more rows L64 |
 | 3.4k | 96 | `trabajo/espaciado/2026-11-02.antes-macro-0927.md` | Semana 2-11 al 8-11-2026 L1 |
 | 3.4k | 231 | `trabajo/macro/2026-12-13-macro-todo-de-una.tex` |  |
+| 3.4k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_metadata/verified_contents.json` |  |
+| 3.2k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/computed_hashes.json` |  |
 | 3.2k | 208 | `trabajo/polec/ppt/0.txt` | Las políticas de crecimiento económico 2 L1; S1 L3; S2 L8; S3 L12; S4 L19; S5 L26; S6 L33; S7 L48; +30 |
 | 3.2k | 208 | `trabajo/polec/ppt/c0.txt` | Las políticas de crecimiento económico 2 L1; S1 L3; S2 L8; S3 L12; S4 L19; S5 L26; S6 L33; S7 L48; +30 |
 | 3.1k | 93 | `trabajo/espaciado/sem02_bak.md` | Semana 2-11 al 8-11-2026 L1 |
@@ -299,6 +395,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 2.8k | 164 | `trabajo/micro/2026-10-21-formulario-resumen-control-1.tex` |  |
 | 2.7k | 233 | `trabajo/revR/salida2.txt` |  |
 | 2.7k | 166 | `trabajo/econometria-ii-demre/informe/_editar3.py` | --- 1 Introducción --------------------- L10; --- 3.3 Filtros ------------------------ L22; --- 3.4 Observaciones ------------------ L35; --- 4 Variable de respuesta ------------ L51; --- 5.2 Dummies ------------------------ L77; --- 6 Datos sin información ------------ L85; --- 7 Definición de las variables ------ L99; --- 8 Base final ----------------------- L111; +1 |
+| 2.7k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/site_status_typosquatting.js` |  |
 | 2.7k | 159 | `trabajo/macro-control2-prob.py` | id, enunciado, rangos de lineas, ec/fig, L30; iso (parecido al Control 1 segun el luga L31; control de lectura: pesan mas los rasgos L77; formatos: (prob, lugares D, A, C) L81 |
 | 2.7k | 161 | `trabajo/espaciado/joint.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; PEP de DOS bloques (08:15-11:10): pesos  L17; Micro: peso = puntos esperados de 60 (pr L22; ---------- franjas: (id, materia, etique L35; plan actual: econ v2 (opt2) + Micro 8,5  L137 |
 | 2.6k | 225 | `trabajo/econometria-ii-etapa2/etapa2-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
@@ -317,14 +414,20 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 2.3k | 152 | `trabajo/overleaf-etapa1/lo-que-digo-javier.md` | Lo que digo yo (Javier) L1; Lámina 3 · Fuentes de datos L3; Lámina 9 · Descriptivas (solo si sigue e L13; Lámina 10 · Conclusiones L19; Lámina 11 · Cierre L26; Todas las preguntas que podría hacer el  L33; A. Población y N L37; B. Variable de respuesta L63; +4 |
 | 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 2.3k | 42 | `trabajo/metodo-musica/refs.txt` |  |
+| 2.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_search_categorization.js` |  |
 | 2.3k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.json` |  |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
 | 2.3k | 162 | `trabajo/polec/lec/09.txt` |  |
+| 2.3k | 580 | `trabajo/2026-12-14-revista-7/ss/perfil/optimization_guide_model_store/24/E6DC4029A1E4B4C1/BDC504537BBCA8F0/enus_denylist_encoded_241007.txt` |  |
 | 2.3k | 66 | `trabajo/polec/v2/ed4.py` | letras: D->E, C->D L9; preguntas L13; porcentajes A y B L21; D L37; claves L48 |
 | 2.3k | 198 | `trabajo/motor-fichas/tex_a_hoja.py` | ---------------- modo mínimo (--minimo)  L117 |
+| 2.3k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/dws.css` |  |
+| 2.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/nps_survey.js` |  |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
+| 2.2k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/verified_contents.json` |  |
 | 2.2k | 16 | `trabajo/metodo-musica/clave2.md` |  |
 | 2.2k | 194 | `trabajo/2026-11-29-formulario-volumenes-areas.tex` |  |
+| 2.2k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_video_check.js` |  |
 | 2.2k | 49 | `trabajo/seccion10.md` | 10. De dónde sale este calendario (la ev L2 |
 | 2.2k | 104 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.tex` |  |
 | 2.1k | 92 | `trabajo/politica-economica/2026-12-02-PE1-caso-tata.md` | PE-1 · «La Fed explicada a la Tata» · ~1 L1; El caso L3; Preguntas L57 |
@@ -341,11 +444,13 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 2.0k | 84 | `trabajo/scripts/upd_sim.py` | ---------- simulacro ---------- L12; ---------- pauta ---------- L42 |
 | 2.0k | 248 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/items.json` |  |
 | 2.0k | 170 | `trabajo/revR/salida3.txt` |  |
+| 2.0k | 25 | `trabajo/2026-12-14-revista-7/ss/exp3.txt` |  |
 | 2.0k | 143 | `trabajo/micro/2026-11-01-prueba-parche.py` | Prueba el parche sobre una copia del ban L1; 1. parcial: la ficha de memoria queda ma L42; 2. ficha real L63; 3. dominio: la migracion y el retorno te L72; 4. corregir: original intacta, vigente c L85; 5. dominio de practica L100; 6. manual L107; 7. tablero en la copia L122; +1 |
 | 1.9k | 112 | `trabajo/p3a-woe-practica/3B-pauta.tex` |  |
 | 1.9k | 1 | `trabajo/macro/datos-chile/crec.json` |  |
 | 1.9k | 95 | `trabajo/hist/9B_Crisis_de_1929_y_AL_786997.txt` |  |
 | 1.9k | 1 | `trabajo/macro/datos-chile/pib_pc.json` |  |
+| 1.9k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/no_native_toast.css` |  |
 | 1.9k | 156 | `trabajo/revR/salida.txt` |  |
 | 1.9k | 110 | `trabajo/libro/estilo_libro.py` | Genera versiones "pagina de libro" del s L1; El cuerpo (enunciados, numeros, puntajes L2; la portada del capitulo y la caja de ins L3 |
 | 1.9k | 76 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.md` | Control 1 · Macroeconomía II · 2026-2 ·  L9; P1 · 12 puntos · Modelo de Solow, Dinámi L13; P2 · 12 puntos · Senda de crecimiento ba L38; P3 · 12 puntos · Destrucción de capital, L48; P4 · 12 puntos · Modelo de Solow, Transi L58; P5 · 12 puntos · Cambio en n, Modelo de  L68 |
@@ -353,8 +458,12 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.8k | 47 | `trabajo/mr-salas/parte-b-nucleo-libro-evidencia.md` | N. Núcleo: la guía 2026 (video 02LNyZBto L3; L. El libro: *De Cero a Políglota: Cómo  L17; E. Evidencia por pieza L25 |
 | 1.8k | 179 | `trabajo/econometria-ii-demre/scripts/04-base-grupo.R` | Base de datos de matriculados, proceso d L2; Fuente: DEMRE, https://demre.cl/portales L3; Integrantes: L4; abrir econometria-ii-demre.Rproj para qu L10; df1: datos del estudiante y de su colegi L20; RBD es el codigo del colegio y SITUACION L21; RAMA_EDUCACIONAL, FECHA_NACIMIENTO, ANYO L22; df2: notas de enseñanza media y puntajes L29; +23 |
 | 1.8k | 55 | `trabajo/metodo-musica/ft_juggling.txt` |  |
+| 1.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/iframe_form_check.js` |  |
 | 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
+| 1.8k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_iframe_helper.js` |  |
+| 1.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/how_it_works.css` |  |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |
+| 1.7k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/preference.html` |  |
 | 1.7k | 60 | `trabajo/macro/candidatos-pep1-v4.json` |  |
 | 1.7k | 165 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/temario.json` |  |
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
@@ -363,6 +472,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.6k | 68 | `trabajo/politica-economica/2026-12-02-PE1-caso-EEUU.md` | PE-1 · Caso guiado: EE.UU., de 2008 a la L1; Escena 1 · 2008-2012: la crisis rompe el L7; Escena 2 · Marzo 2025: el caos arancelar L21; Escena 3 · Octubre 2025: el trilema de l L31; Escena 4 · Noviembre 2025: ¿qué viene en L43; Escena 5 · Marzo 2026: guerra con Irán ( L56; Cierre (integra todo) L64 |
 | 1.6k | 160 | `trabajo/macro/temario-antes-2026-11-04.json` |  |
 | 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |
+| 1.6k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Service Worker/Database/000003.log` |  |
 | 1.5k | 265 | `trabajo/pep1-micro/candidatos-v3.json` |  |
 | 1.5k | 123 | `trabajo/econometria-ii-demre/scripts/03-base-seleccion.R` | los archivos del DEMRE vienen con ; y co L9; lo que elegimos de cada archivo, mas lo  L15; RBD, SITUACION_EGRESO, RAMA_EDUCACIONAL, L16; PREFERENCIA es para la Y, TIPO_MATRICULA L27; SITUACION_EGRESO: 1 es promocion del año L30; TIPO_PREF: la misma carrera se repite si L35; postulaciones trae una fila por preferen L39; left_join deja a todos los postulantes,  L44; +14 |
 | 1.5k | 42 | `trabajo/sociologia/fallos-pep1.md` | Fallos y apuestas para el repaso del mié L1; Marx (sáb 24-10 · bloque 1: 5/5 · ronda  L6; Weber (dom 25-10 · Ronda Weber: 10/10 ·  L13; Durkheim (dom 25-10 · Ronda Durkheim: 8/ L18; Tocqueville (lun 26-10 · Ronda Tocquevil L23; Repaso de reincidentes (lun 26-10 · 5/5  L31; Simulacro de la Prueba 1 (mar 27-10 · 38 L35 |
@@ -370,25 +480,30 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.5k | 93 | `trabajo/p1b-logit/1B-pauta.tex` |  |
 | 1.5k | 105 | `trabajo/espaciado/opt.py` | ---------- datos ---------- L3; tema: (peso P(sale), S hoy [0=nuevo], q  L4; franjas (dias desde vie 10:00), cupo max L10 |
 | 1.5k | 141 | `trabajo/hist-pred/modelo.py` | --- Rúbrica por unidad (puntaje 0-3 en c L15; ej = ejemplo del profesor · clase = tiem L16; lect = páginas de lecturas obligatorias  L17; --- Temas dentro de cada unidad (peso re L32 |
+| 1.5k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/how_it_works.html` |  |
 | 1.5k | 73 | `trabajo/econometria/2026-12-02-E5.tex` |  |
 | 1.5k | 79 | `trabajo/2026-11-18-sesion-base-1500.tex` |  |
 | 1.5k | 78 | `trabajo/agenda/calendario_png.py` | legend + footer L71 |
 | 1.5k | 84 | `trabajo/econometria/2026-12-01-E4-pauta-P3-c-e.tex` |  |
+| 1.5k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/iframe_block.js` |  |
 | 1.5k | 130 | `trabajo/2026-12-07-micro-o1-cournot-bertrand.tex` |  |
 | 1.5k | 74 | `trabajo/econometria-ii-etapa2/etapa2-verificacion.R` | Verificación del instructivo Etapa 2 (Ec L1; Reproduce la base del profesor (clase 5, L2; ---------- Paso 0: leer ---------- L7; ---------- Paso 1: filtros en A -------- L14; ---------- Paso 2: B' y flag_postula --- L24; ---------- Paso 3: C' y left_join; I --- L29; ---------- Paso 4: X candidatas -------- L37; ---------- Etapa 2a: univariado -------- L57; +1 |
 | 1.5k | 68 | `trabajo/econometria/2026-12-03-E6.tex` |  |
 | 1.5k | 80 | `trabajo/macro/2026-10-25-guia-tecnologia-tipo-control.tex` |  |
 | 1.5k | 84 | `trabajo/macro/pb/final.py` | --- encabezado y nota L10; --- matemáticos sin el 7 L21; --- definiciones: las 4 primeras L25; --- comentes L36; --- fichas L59 |
 | 1.5k | 68 | `trabajo/espaciado/sem09_bak.md` | Semana 9-11 al 15-11-2026 L1 |
+| 1.5k | 83 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_main/sidebar_esd.html` |  |
 | 1.4k | 56 | `trabajo/ajuste_pep_econo.py` | 1) calendario L3; 2) protocolo L15; 3) semana actual L21; 4) semana siguiente L40 |
 | 1.4k | 72 | `trabajo/reajuste_19_11.py` |  |
 | 1.4k | 90 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.tex` |  |
 | 1.4k | 39 | `trabajo/hist/edit_agenda.py` |  |
 | 1.4k | 33 | `trabajo/econometria-ii-m2/2026-10-24-m2-paes-PAUTA-no-abrir.md` | PAUTA · M2 con la salida PAES · 24-10 (n L1; Hito 1 · ficha L5; Hito 2 L12; Hito 3 · E7 (ítems 1, 2 y 4; el 3 ya es  L26; Puntaje sugerido (por hito, sobre 5) L32 |
 | 1.4k | 39 | `trabajo/espaciado/sec3v3.md` | 3. Las 10 sesiones · versión 3: PEP de d L1 |
+| 1.4k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_navigate_complete.js` |  |
 | 1.4k | 103 | `trabajo/motor-fichas/extraer2.py` | plantillas L14 |
 | 1.4k | 44 | `trabajo/espaciado/sec3.md` | 3. Las 10 sesiones, optimizadas (≈ 5 h 1 L1 |
 | 1.4k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 2 - Droller.json` |  |
+| 1.4k | 91 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_main/sidebar_mb.html` |  |
 | 1.4k | 85 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica-z.tex` |  |
 | 1.4k | 106 | `trabajo/nota-r-david/salida_v7_parche.txt` | A tibble: 2 × 3 L16; A tibble: 2 × 3 L21 |
 | 1.4k | 105 | `trabajo/nota-r-david/salida_auditado.txt` | A tibble: 2 × 3 L10; A tibble: 2 × 3 L15 |
@@ -401,15 +516,21 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.3k | 76 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-pauta.tex` |  |
 | 1.3k | 79 | `trabajo/reajuste_sem.py` | reconstruir viernes L42; M2: dejar texto limpio L73 |
 | 1.3k | 84 | `trabajo/econometria/2026-11-30-ayud5-P1c-curva-logistica.tex` |  |
+| 1.3k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/topbar_iframe_block.css` |  |
 | 1.3k | 87 | `trabajo/econometria-ii-logit/agregar_cd.py` | ---------- (c) ---------- L27; ---------- (d) ---------- L61 |
+| 1.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/how_it_works.js` |  |
 | 1.3k | 95 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/05_bivariado.csv` |  |
 | 1.3k | 109 | `trabajo/econometria-ii-demre/scripts/02-construir-base.R` | los archivos del DEMRE vienen con ; y co L9; VIA: 1 regular, 2 BEA, 3 PACE, 4 +MC L15; TIPO_MATRICULA: 1 postulacion regular, 2 L17; SITUACION_EGRESO: 1 es promocion del año L21; los de preferencia 0 no vienen de postul L24; postulaciones trae una fila por preferen L27; left_join deja a todos los postulantes,  L34; puntajes repite columnas del colegio que L39; +12 |
+| 1.3k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/download_scan_popup.css` |  |
 | 1.3k | 93 | `trabajo/revision-etapa2/stats.txt` |  |
 | 1.3k | 102 | `trabajo/optimizacion-informe-43.py` |  |
 | 1.3k | 59 | `trabajo/overleaf-etapa1/guion-javier-final.tex` |  |
 | 1.3k | 46 | `trabajo/agenda/editar_4_12.py` | --- semana 30-11 --- L22; --- semana 07-12 --- L30; --- calendario --- L39; --- prediccion micro --- L42 |
 | 1.3k | 196 | `trabajo/respaldo-motor-2026-12-12/campeon.json` |  |
+| 1.3k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/site_status_block_page.html` |  |
+| 1.3k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationGuideModelsManifest/1.20261108.2/_metadata/verified_contents.json` |  |
 | 1.2k | 103 | `trabajo/econometria-ii-demre/scripts/10-postulantes-local.R` | Y: 1 si se matriculo en una de sus 3 pri L76; 0 si se matriculo en la 4a o mas abajo,  L77 |
+| 1.2k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_main.css` |  |
 | 1.2k | 87 | `trabajo/macro-control2-prob-pauta.py` | id, lineas, ec/fig, laminas, clase, ayud L11; numero de ejercicios matematicos: 1 larg L40 |
 | 1.2k | 30 | `trabajo/espaciado/micro_v2.py` | Micro v2 (704 min, nota 5,34): reemplaza L1 |
 | 1.2k | 87 | `trabajo/macro-control2-prob-mate.py` | id, lineas, ec/fig, laminas, clase, ayud L11; numero de ejercicios matematicos: 1 larg L40 |
@@ -418,6 +539,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.2k | 29 | `trabajo/mr-salas/parte-a-informe-videos.md` | Identidad L3; Pasos L7; Recursos extra L20; Cambios L23; Fuentes (ID) L26 |
 | 1.2k | 279 | `trabajo/motor-fichas/bandas/meta.json` |  |
 | 1.2k | 61 | `trabajo/2026-11-18-sesion-base-1000.tex` |  |
+| 1.2k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_metadata/computed_hashes.json` |  |
 | 1.2k | 105 | `trabajo/econometria-ii-demre/scripts/09-corregido-local.R` | El 99 es "prefiero no responder": se pas L10; antes de cualquier group_by(RBD) L11; Se sacan los alumnos sin RBD para que no L19; al pegar las variables quedan con NA. L20; Mediana y no promedio: los tramos de ing L21; Y (segun el profesor): 1 si se matriculo L79; 0 si quedo en la 4a o mas abajo L80; Sin RBD no se conoce la rama: queda NA y L84; +1 |
 | 1.2k | 85 | `trabajo/pep1-micro/verifica_sim.py` | --- C1 L6; --- juegos L9; A1: filas No entrar/Entrar; columnas Aco L20; RA2 compromiso L30; --- monopolio con 2 grupos x_i = a_i - b L37; RM2 costo X^2/4 L72; RM3 L81 |
 | 1.1k | 54 | `trabajo/econometria/2026-11-30-E4.tex` |  |
@@ -447,6 +569,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.1k | 80 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/05_bivariado.csv` |  |
 | 1.1k | 57 | `trabajo/macro/2026-10-25-solow-chile-terremoto.py` | -*- coding: utf-8 -*- L1; Diagrama de Solow L22; Zoom L34; ln y contra t L42 |
 | 1.1k | 68 | `trabajo/t_pep.py` |  |
+| 1.1k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/site_status_typosquatting.html` |  |
 | 1.1k | 27 | `trabajo/revision-etapa2/stats.R` | orden VIF, restringido a VIF>2 L16 |
 | 1.1k | 37 | `trabajo/reajuste_sem2.py` | --- lunes L10; --- martes L24; --- miércoles L30 |
 | 1.0k | 76 | `trabajo/econometria-ii-etapa2/exportar-informe.R` | Corre prueba-david.R y exporta tablas (C L1; Uso: Rscript exportar-informe.R L2; Embudo de filtros L8; Composición de I L14; Univariado L23; IV y monotonía L44; Tramos de todas las variables (para anex L52; VIF L59; +1 |
@@ -454,10 +577,14 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 1.0k | 37 | `trabajo/micro/2026-11-04-manual-pep-1.json` |  |
 | 1.0k | 127 | `trabajo/polec/candidatos-v2.json` |  |
 | 1.0k | 31 | `trabajo/espaciado/agenda_sesiones.py` |  |
+| 1.0k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/nps_survey.html` |  |
 | 1.0k | 66 | `trabajo/macro/2026-12-02-recuperacion-y-M4.tex` |  |
+| 1.0k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/TrustTokenKeyCommitments/2026.10.12.1/keys.json` |  |
 | 1.0k | 35 | `trabajo/2026-10-25-simulacro-macro-control-1-PAUTA-no-abrir.md` | PAUTA · Simulacro Control 1 Macro II (do L1; P1 (30) L5; P2 (10) L18; P3 (10) · **Falso** L23; P4 (10) · **Verdadero** (convergencia co L27; Después de corregir L31 |
+| 1.0k | 59 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_main/sidebar_home.html` |  |
 | 1.0k | 42 | `trabajo/etapa2-final/verificar-informe.R` | guardar las bases crudas antes de que el L10 |
 | 998 | 23 | `trabajo/motor-fichas/p02.txt` | frente L3; reverso L16 |
+| 996 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/MockingBird-Package/scripts/worklet_processor.js` |  |
 | 995 | 42 | `trabajo/hist-pred/parche.py` |  |
 | 994 | 39 | `trabajo/macro/editar_pep1.py` |  |
 | 979 | 45 | `trabajo/hist/editar_plan_mazo.py` |  |
@@ -471,6 +598,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 939 | 59 | `trabajo/revision-05/corregido.R` |  |
 | 934 | 61 | `trabajo/macro/2026-10-25-mini-control-tecnologia.tex` |  |
 | 934 | 38 | `trabajo/macro/2026-11-09-seleccion-final-comentes-pep1.md` | Selección final de comentes literales ·  L1; Los 5 principales (orden probable en la  L6; Reserva 1 (pre-registrada) L15; Reserva 2 (nueva, 9-11): cubre las famil L21; Cuántos salen tal cual (Monte Carlo; 5 y L29; Contraste después de la PEP L37 |
+| 928 | 50 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/manifest.json` |  |
 | 923 | 21 | `trabajo/micro/errores-pep1.md` | Lista de errores · PEP 1 Micro II L1 |
 | 922 | 26 | `trabajo/2026-11-17-anclas-casos-comentes-macro.md` | Anclas de casos reales para los 10 comen L1; Datos de Chile que se pueden citar (redo L19; Chile frente a la URSS (una línea) L25 |
 | 922 | 141 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-pep-1.json` |  |
@@ -479,10 +607,13 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 914 | 66 | `trabajo/overleaf-etapa1/laminas-faltantes.tex` |  |
 | 906 | 48 | `trabajo/pep1-micro/verifica.py` | arbol en forma normal: filas entrante (E L33; costo cuadratico x^2/2 L39 |
 | 905 | 29 | `trabajo/reajuste_cal.py` |  |
+| 902 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/site_status_site_report.html` |  |
+| 900 | 43 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Sync Data/LevelDB/000003.log` |  |
 | 892 | 34 | `trabajo/cierre_moore.py` | 1. nota en la prediccion L2; 2. indice L12; 3. buzon del informe L22 |
 | 890 | 65 | `trabajo/macro/controles/c2-ficha.txt` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
 | 889 | 64 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 2 - Droller.md` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
 | 885 | 55 | `trabajo/pep1-micro/txt/2026-10-13-ayudantia-3.txt` |  |
+| 883 | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/iframe_block_page.css` |  |
 | 883 | 90 | `trabajo/econometria-ii-demre/scripts/08-revision-finalfinal.R` |  |
 | 883 | 28 | `trabajo/pep1-micro/editar.py` | caja de exactitud pasa a ser la seccion  L13 |
 | 880 | 70 | `trabajo/motor-fichas/renglones.py` |  |
@@ -510,6 +641,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 805 | 49 | `trabajo/overleaf-etapa1/guion-javier-3-9-10.md` | Guion de Javier: láminas 3, 9 y 10 L1; Lámina 3 · Fuentes de datos (40 s) L7; Lámina 9 · Descriptivas (25 s) L20; Lámina 10 · Conclusiones (40 s) L30; Si te preguntan L40 |
 | 802 | 90 | `trabajo/revision-05/05-base-final.R` | rutas relativas a la carpeta del proyect L5 |
 | 801 | 25 | `trabajo/espaciado/build_plan.py` |  |
+| 797 | 65 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/dws.html` |  |
 | 797 | 132 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Correcciones/20261007-123249-control-1--20261107-083508.json` |  |
 | 792 | 54 | `trabajo/micro/grafico_cm_lp.py` |  |
 | 789 | 47 | `trabajo/macro/2025-06-11-control-iii-droller.tex` |  |
@@ -517,6 +649,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 779 | 34 | `trabajo/macro/2026-11-09-seleccion-final-matematicos-pep1.md` | Selección final de matemáticos · PEP 1 M L1; Cómo elige Droller (evidencia) L6; Selección L13; Cuántos salen tal cual (Monte Carlo con  L25; Contraste después de la PEP L33 |
 | 770 | 30 | `trabajo/2026-10-25-simulacro-macro-control-1.md` | Simulacro · Control 1 · Macroeconomía II L1; Pregunta 1 (30 puntos) L8; Pregunta 2 (10 puntos) · Gráficos L19; Pregunta 3 (10 puntos) · Verdadero, fals L24; Pregunta 4 (10 puntos) · Verdadero, fals L28 |
 | 761 | 111 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-pep-1-cimientos.json` |  |
+| 759 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/about.html` |  |
 | 759 | 51 | `trabajo/mr-salas/armar.py` |  |
 | 759 | 62 | `trabajo/polec/pptviejo.py` |  |
 | 758 | 12 | `trabajo/dom6-nuevo.md` |  |
@@ -527,11 +660,13 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 742 | 127 | `trabajo/candidatos-control-2.json` |  |
 | 742 | 54 | `trabajo/espaciado/joint2.py` | Econometria fija (plan v2, sesiones A-J) L1 |
 | 734 | 35 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.md` | Control 1 · Microeconomía II · 2026-2 ·  L9; PIII.a · 20 pts · equilibrio de monopoli L15; PIII.b · 20 pts · pérdida irrecuperable  L27 |
+| 732 | 21 | `trabajo/polec/v2/reg.py` |  |
 | 726 | 40 | `trabajo/etapa2-final/correr.R` | camino del codigo (automatico) ya corrid L17; camino del grupo: NEM, RANKING, luego IN L19; consistencia L34 |
 | 725 | 145 | `trabajo/micro/2026-11-01-manual-control-1.json` |  |
 | 720 | 51 | `trabajo/motor-fichas/medir_goodnotes.py` |  |
 | 718 | 21 | `trabajo/motor-fichas/p14.txt` | frente L3; reverso L15 |
 | 715 | 37 | `trabajo/hist/Guia_de_Estudio_Prueba_1_2026_787217.txt` |  |
+| 711 | 38 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/manifest.json` |  |
 | 706 | 39 | `trabajo/econometria/2026-11-29-E2prima.tex` |  |
 | 703 | 23 | `trabajo/motor-fichas/p07.txt` | frente L3; reverso L17 |
 | 702 | 59 | `trabajo/nota-r-david/salida2.txt` | A tibble: 2 × 3 L19; A tibble: 2 × 3 L24 |
@@ -541,13 +676,19 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 691 | 53 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01b_frecuencias.csv` |  |
 | 691 | 28 | `trabajo/metodo-musica/ft_pz.txt` |  |
 | 691 | 35 | `trabajo/motor-fichas/transcripcion.json` |  |
+| 687 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/preference.js` |  |
+| 682 | 49 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_rat_detection.html` |  |
 | 682 | 64 | `trabajo/hist/chequear_bloque.py` |  |
 | 679 | 103 | `trabajo/macro/candidatos-pep-1-cimientos.json` |  |
 | 679 | 22 | `trabajo/motor-fichas/p13.txt` | frente L3; reverso L15 |
 | 678 | 1 | `trabajo/espaciado/joint2_res_360.json` |  |
 | 677 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/20260102_Percentiles_Pruebas_REG2026.csv` |  |
 | 676 | 102 | `trabajo/econometria-ii-demre/datos/crudos/8-percentiles/Percentiles_ADM2026-INV.csv` |  |
+| 675 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/whitelist.js` |  |
 | 675 | 21 | `trabajo/motor-fichas/p12.txt` | frente L3; reverso L15 |
+| 673 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/about.js` |  |
+| 671 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/iw/messages.json` |  |
+| 670 | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/mcafee_fonts.css` |  |
 | 669 | 61 | `trabajo/micro/2026-10-21-ejemplo-2do-grado-paquetes.tex` |  |
 | 662 | 113 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Correcciones/20261029-100429-control-2--20261104-171359.json` |  |
 | 661 | 56 | `trabajo/micro/2026-11-01-recalculo-control-1.py` | Recalcula la resolucion del Control 1 de L1 |
@@ -589,13 +730,22 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 553 | 57 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-3-did-slep.tex` |  |
 | 549 | 24 | `trabajo/econometria-ii-estudio/calc-lectura.py` |  |
 | 538 | 19 | `trabajo/pep1-micro/editar4.py` |  |
+| 533 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/TrustTokenKeyCommitments/2026.10.12.1/_metadata/verified_contents.json` |  |
+| 527 | 39 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/no_native_toast.html` |  |
+| 524 | 38 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/advanced_protection_signal_toast.html` |  |
 | 524 | 24 | `trabajo/econometria-ii-etapa2/cruces.py` | matriculados sin postular? L21; matriculados en C pero otra via, dentro  L23 |
 | 518 | 26 | `trabajo/macro/pb/prio.py` | macros L4; matemáticos L6; definiciones L17 |
 | 516 | 81 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/2026-2-control-2.json` |  |
 | 516 | 93 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Resueltas/20261007-123249-control-1.json` |  |
 | 515 | 21 | `trabajo/polec/v2/ed3.py` |  |
+| 513 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/OnDeviceHeadSuggestModel/20251024.824731831.14/_metadata/verified_contents.json` |  |
+| 512 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/PrivacySandboxAttestationsPreloaded/2025.6.16.0/_metadata/verified_contents.json` |  |
+| 511 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/PlatformRuntime/2026.11.30.0/_metadata/verified_contents.json` |  |
 | 508 | 18 | `trabajo/mr-salas/fix.py` |  |
+| 505 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/ActorSafetyLists/9.8200.9609/_metadata/verified_contents.json` |  |
+| 505 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationHints/795/_metadata/verified_contents.json` |  |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
+| 497 | 115 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/css/craw_window.css` |  |
 | 494 | 20 | `trabajo/pep1-micro/arreglos.py` |  |
 | 493 | 20 | `trabajo/macro/grafico-catastrofe-1IId.py` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |
@@ -612,15 +762,22 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 459 | 29 | `trabajo/vif_block.tex` |  |
 | 455 | 21 | `trabajo/2026-12-14-revista-7/fix3.py` |  |
 | 454 | 24 | `trabajo/espaciado/joint4.py` | Micro al maximo, respetando Macro (sab 2 L1; tope Econ+Micro = ~300 min - Macro - His L10 |
+| 451 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/activate_banner_mb.js` |  |
+| 451 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/dfd_landing_page.html` |  |
+| 450 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/page_banner_mb.js` |  |
 | 450 | 35 | `trabajo/motor-fichas/analizar.py` |  |
 | 449 | 76 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Resueltas/20261029-100429-control-2.json` |  |
 | 446 | 19 | `trabajo/prueba_fase8.py` |  |
+| 441 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/OptGuidePredictionModels/GeolocationPermissions/2026.12.11.1602/_metadata/verified_contents.json` |  |
 | 440 | 22 | `trabajo/etapa2-final/correr2.R` |  |
 | 440 | 15 | `trabajo/revision-etapa2/chequeo2.R` |  |
+| 437 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Subresource Filter/Unindexed Rules/9.74.0/_metadata/verified_contents.json` |  |
 | 433 | 37 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.tex` |  |
 | 431 | 41 | `trabajo/2026-11-20-m4-principal-ii-d-f.tex` |  |
 | 431 | 21 | `trabajo/econometria-ii-etapa2/grid.py` |  |
+| 429 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_change_native_installer_url.js` |  |
 | 428 | 15 | `trabajo/macro/grafico-p3-convergencia.py` |  |
+| 425 | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/interactive_balloon.css` |  |
 | 425 | 24 | `trabajo/metodo-musica/biblio.py` |  |
 | 424 | 23 | `trabajo/revR/runner3.R` |  |
 | 423 | 23 | `trabajo/lectura-pep1/verif.py` | exact 0.1 change L10; strict >0.5 L22 |
@@ -631,30 +788,58 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 415 | 32 | `trabajo/econometria/2026-11-29-E3.tex` |  |
 | 415 | 17 | `trabajo/etapa2-final/correr-david.R` |  |
 | 414 | 25 | `trabajo/hist-pred/final.py` |  |
+| 413 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_injection_check.js` |  |
 | 412 | 17 | `trabajo/econometria-ii-etapa2/etapa3-prueba.R` |  |
+| 411 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/FileTypePolicies/159.0.8152.0/_metadata/verified_contents.json` |  |
 | 410 | 15 | `trabajo/buzon_moore.py` | 2026-10-31 · Macro II, lectura JV 5.1 pa L6 |
 | 406 | 24 | `trabajo/espaciado/opt3.py` | pesos para DOS bloques (prediccion 31-10 L5 |
 | 406 | 32 | `trabajo/hist/extraer.py` |  |
 | 405 | 22 | `trabajo/polec/ext.py` |  |
+| 398 | 30 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/en_US/messages.json` |  |
 | 397 | 31 | `trabajo/macro/2026-11-08-nota-probabilidad-pep1.md` | Nota 8-11 · recalibración de la probabil L1; Escala (60 % de exigencia, 60 pts) L4; Modelo L7; Evidencia nueva desde el 6-11 (no estaba L12; Probabilidad actualizada (antes del simu L17; Traducción simulacro → prueba (media sim L22 |
 | 393 | 18 | `trabajo/2026-12-14-revista-7/fix2.py` |  |
 | 393 | 27 | `trabajo/motor-fichas/rectificar.py` |  |
 | 391 | 16 | `trabajo/macro/pistas-pep1-2026-11-06.md` | Pistas para la PEP 1 · desde el mini rep L1 |
 | 391 | 21 | `trabajo/metodo-musica/oa.py` | Busca en OpenAlex y guarda resumen. uso: L1 |
 | 389 | 22 | `trabajo/polec/ext2.py` |  |
+| 387 | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/foreground_sidebar_main.css` |  |
 | 387 | 16 | `trabajo/macro/candidatos-control-2.json` |  |
 | 381 | 9 | `trabajo/metodo-musica/refs.py` |  |
 | 379 | 28 | `trabajo/hist-pred/sensib.py` |  |
 | 375 | 19 | `trabajo/econometria-ii-etapa2/replica.py` | variante: solo REG_ANTERIOR, INV_ACTUAL, L19 |
 | 374 | 28 | `trabajo/espaciado/opt2.py` |  |
 | 372 | 18 | `trabajo/w23.py` |  |
+| 370 | 27 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/manifest.json` |  |
+| 358 | 16 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_opt_in_toast.html` |  |
 | 357 | 57 | `trabajo/motor-fichas/medidas_ipad.json` |  |
 | 356 | 15 | `trabajo/revision-etapa2/chequeo.R` |  |
+| 350 | 12 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/shared_proto_db/metadata/000003.log` |  |
 | 349 | 1 | `trabajo/espaciado/joint_res.json` |  |
 | 349 | 1 | `trabajo/espaciado/opt_res.json` |  |
 | 349 | 22 | `trabajo/motor-fichas/a4_halley.py` |  |
+| 344 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_HK/messages.json` |  |
 | 343 | 25 | `trabajo/scripts/pptx_txt.py` |  |
 | 342 | 1 | `trabajo/espaciado/opt2_res.json` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/advanced_protection_signal.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/advanced_protection_signal_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/download_scan_popup.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/dws.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/esd_enrolled_consent_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/esd_enrolled_detection_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/esd_enrolled_intro_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/esd_enrolled_opt_in_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/interactive_balloon.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/mb_activate_banner.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/mb_page_banner.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/mcafee_fonts.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/no_native_toast.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_esd.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_home.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_main.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_mb.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_mb_faq.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/sidebar_rat_detection.js` |  |
+| 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/topbar_iframe_block.js` |  |
 | 336 | 24 | `trabajo/motor-fichas/salida/mazo/indice.md` | Ficha índice · PEP 1 HEM (E = yo · B = B L1 |
 | 332 | 1 | `trabajo/espaciado/opt3_res.json` |  |
 | 331 | 24 | `trabajo/motor-fichas/analizar2.py` |  |
@@ -668,31 +853,113 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 312 | 7 | `trabajo/econometria-ii-m1/pauta-dummy-log-2026-10-19.md` | Pauta (no mostrar antes de que responda) L1 |
 | 310 | 15 | `trabajo/espaciado/nota.py` | peso, S_hoy, calidad_al_recordar (q), q_ L1 |
 | 297 | 19 | `trabajo/motor-fichas/hoja_glifos.py` |  |
+| 296 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/settings.html` |  |
+| 293 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/el/messages.json` |  |
+| 293 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zu/messages.json` |  |
 | 291 | 17 | `trabajo/pistas.py` |  |
+| 290 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/my/messages.json` |  |
 | 289 | 23 | `trabajo/c2-2026-1/enunciado.tex` |  |
+| 288 | 303 | `trabajo/2026-12-14-revista-7/ss/perfil/optimization_guide_model_store/24/E6DC4029A1E4B4C1/BDC504537BBCA8F0/vocab_en-us.txt` |  |
 | 286 | 22 | `trabajo/espaciado/opt4.py` |  |
+| 285 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/de/messages.json` |  |
 | 284 | 16 | `trabajo/pep1-micro/homologa.py` |  |
+| 283 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/hu/messages.json` |  |
+| 281 | 22 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/download_scan_popup.html` |  |
 | 281 | 14 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-12.csv` |  |
+| 280 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/tr/messages.json` |  |
 | 280 | 21 | `trabajo/econometria-ii-etapa2/informe-salidas/univariado.csv` |  |
+| 279 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ml/messages.json` |  |
 | 278 | 16 | `trabajo/revR/runner.R` |  |
+| 277 | 14 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_consent_toast.html` |  |
 | 277 | 17 | `trabajo/metodo-musica/ft.py` | texto completo abierto: uso ft.py salida L1 |
+| 276 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/lt/messages.json` |  |
 | 275 | 11 | `trabajo/econometria-ii-etapa2/composicion.R` |  |
+| 274 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/eu/messages.json` |  |
+| 273 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sw/messages.json` |  |
+| 273 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/te/messages.json` |  |
 | 272 | 6 | `trabajo/pep1-micro/frec.py` |  |
+| 271 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/gl/messages.json` |  |
 | 271 | 12 | `trabajo/polec/cand2.py` |  |
 | 271 | 10 | `trabajo/scripts/upd_indice.py` |  |
+| 270 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/lv/messages.json` |  |
+| 269 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/kk/messages.json` |  |
+| 268 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fr/messages.json` |  |
+| 268 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ka/messages.json` |  |
+| 267 | 30 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_main/sidebar_mb_faq.html` |  |
+| 266 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fr_CA/messages.json` |  |
+| 266 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sl/messages.json` |  |
+| 265 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ta/messages.json` |  |
+| 264 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/es/messages.json` |  |
+| 263 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/es_419/messages.json` |  |
+| 263 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/et/messages.json` |  |
+| 262 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/pl/messages.json` |  |
+| 261 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fil/messages.json` |  |
+| 261 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/kn/messages.json` |  |
+| 261 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ne/messages.json` |  |
+| 260 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ms/messages.json` |  |
+| 259 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/be/messages.json` |  |
+| 259 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/bg/messages.json` |  |
+| 259 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/cy/messages.json` |  |
+| 257 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sq/messages.json` |  |
+| 255 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ca/messages.json` |  |
+| 255 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/hr/messages.json` |  |
+| 255 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/nl/messages.json` |  |
+| 254 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/mk/messages.json` |  |
+| 252 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/af/messages.json` |  |
+| 252 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/as/messages.json` |  |
+| 252 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/or/messages.json` |  |
+| 252 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/si/messages.json` |  |
+| 251 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/az/messages.json` |  |
+| 251 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ro/messages.json` |  |
+| 250 | 20 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/sidebar/sidebar_main/sidebar_main.html` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/bn/messages.json` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/it/messages.json` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/pa/messages.json` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ru/messages.json` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/uk/messages.json` |  |
+| 250 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/vi/messages.json` |  |
+| 249 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fi/messages.json` |  |
+| 249 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/pt_PT/messages.json` |  |
+| 249 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sk/messages.json` |  |
+| 249 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sr/messages.json` |  |
 | 249 | 12 | `trabajo/econometria-ii-m1/m1-dummy-log.R` | M1 (19-10): beta con dummy (TP_DUMMY) y  L1 |
+| 247 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fa/messages.json` |  |
+| 247 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/mr/messages.json` |  |
+| 245 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/km/messages.json` |  |
+| 244 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/da/messages.json` |  |
+| 244 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/hi/messages.json` |  |
+| 244 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ur/messages.json` |  |
+| 244 | 21 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/dasherSettingSchema.json` |  |
+| 243 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/gu/messages.json` |  |
+| 242 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/hy/messages.json` |  |
+| 242 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/mn/messages.json` |  |
+| 242 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/no/messages.json` |  |
+| 241 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/cs/messages.json` |  |
+| 241 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/is/messages.json` |  |
+| 241 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sv/messages.json` |  |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01_inspeccion.csv` |  |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/01_inspeccion.csv` |  |
 | 241 | 13 | `trabajo/fix_moore.py` |  |
+| 239 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ar/messages.json` |  |
+| 239 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/uz/messages.json` |  |
+| 238 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/id/messages.json` |  |
+| 238 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/pt_BR/messages.json` |  |
 | 238 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/13_resumen_X_definitivas.csv` |  |
+| 236 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/en/messages.json` |  |
+| 236 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/en_CA/messages.json` |  |
+| 235 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/en_GB/messages.json` |  |
 | 235 | 15 | `trabajo/hist/shapes.py` |  |
 | 233 | 21 | `trabajo/econometria-ii-demre/informe/texput.log` |  |
 | 233 | 3 | `trabajo/pep1-micro/txt/a.txt` |  |
+| 231 | 28 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html` |  |
 | 230 | 38 | `trabajo/respaldo-motor-2026-12-12/versiones/v1.1.json` |  |
+| 229 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/th/messages.json` |  |
 | 229 | 16 | `trabajo/econometria-ii-estudio/run.log` |  |
+| 226 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/lo/messages.json` |  |
 | 226 | 18 | `trabajo/modal_hem.py` |  |
 | 225 | 15 | `trabajo/econometria-ii-m1/ejercicio-dummy-log-2026-10-19.md` | M1 · β con dummy y con log (19-10) · eje L1 |
 | 225 | 16 | `trabajo/motor-fichas/hoja_final.py` |  |
+| 220 | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/topbar/topbar_iframe_block.html` |  |
 | 220 | 1 | `trabajo/espaciado/joint4_900.json` |  |
 | 218 | 7 | `trabajo/pep1-micro/pistas.py` |  |
 | 217 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08_ranking_iv.csv` |  |
@@ -700,46 +967,100 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 216 | 37 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/Manuales/Resueltas/2026-2-control-2.json` |  |
 | 209 | 20 | `trabajo/econometria-ii-etapa2/informe-salidas/iv.csv` |  |
 | 203 | 1 | `trabajo/espaciado/joint4_600.json` |  |
+| 202 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/am/messages.json` |  |
+| 200 | 28 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/dnr_rules/sdk_block_rules.json` |  |
 | 199 | 10 | `trabajo/econometria-ii-etapa2/informe-salidas/vif-finales.csv` |  |
 | 199 | 9 | `trabajo/polec/v2/ed5.py` |  |
+| 197 | 11 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_detection_toast.html` |  |
 | 197 | 15 | `trabajo/motor-fichas/hoja_contactos.py` |  |
 | 195 | 11 | `trabajo/metodo-musica/pagina.py` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/02_descriptivos.csv` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/02_descriptivos.csv` |  |
+| 193 | 11 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_intro_toast.html` |  |
 | 191 | 4 | `trabajo/motor-fichas/salida/mazo/orden.json` |  |
 | 191 | 39 | `trabajo/respaldo-motor-2026-12-12/versiones/v1.2.json` |  |
 | 189 | 16 | `trabajo/espaciado/j4_900.txt` |  |
 | 189 | 13 | `trabajo/pep1-micro/lim.py` |  |
 | 187 | 13 | `trabajo/libro/pauta_completa.py` | Integra la d) ampliada de la P1 en la pa L1 |
+| 185 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/whitelist.html` |  |
+| 185 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ca/messages.json` |  |
+| 185 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fr/messages.json` |  |
 | 185 | 39 | `trabajo/respaldo-motor-2026-12-12/versiones/v1.3.json` |  |
+| 183 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hu/messages.json` |  |
 | 183 | 9 | `trabajo/lectura-pep1/fix.py` |  |
 | 182 | 9 | `trabajo/metodo-musica/wiki.py` |  |
+| 181 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/es/messages.json` |  |
+| 181 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fil/messages.json` |  |
+| 181 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/lv/messages.json` |  |
+| 180 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ja/messages.json` |  |
+| 180 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ko/messages.json` |  |
+| 179 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/de/messages.json` |  |
 | 178 | 16 | `trabajo/espaciado/j4_600.txt` |  |
+| 177 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/lt/messages.json` |  |
 | 177 | 15 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/08_ranking_iv.csv` |  |
+| 176 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/el/messages.json` |  |
+| 176 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/vi/messages.json` |  |
+| 175 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/bg/messages.json` |  |
+| 175 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sk/messages.json` |  |
+| 174 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/es_419/messages.json` |  |
+| 174 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fi/messages.json` |  |
+| 174 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pt_BR/messages.json` |  |
 | 174 | 14 | `trabajo/espaciado/j3_c.txt` |  |
 | 174 | 13 | `trabajo/guia-filtrada/calc2.py` |  |
+| 173 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/foreground_sidebar_main.html` |  |
+| 173 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/cs/messages.json` |  |
+| 173 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ro/messages.json` |  |
+| 171 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pl/messages.json` |  |
+| 171 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sv/messages.json` |  |
+| 170 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/da/messages.json` |  |
+| 170 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/nb/messages.json` |  |
 | 170 | 10 | `trabajo/pep1-micro/laminas.py` |  |
+| 169 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/nl/messages.json` |  |
+| 169 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pt_PT/messages.json` |  |
+| 169 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/th/messages.json` |  |
+| 168 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hr/messages.json` |  |
+| 168 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sl/messages.json` |  |
+| 168 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/tr/messages.json` |  |
 | 167 | 7 | `trabajo/pep1-micro/nota_arbol.py` |  |
+| 166 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/id/messages.json` |  |
+| 166 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ru/messages.json` |  |
+| 166 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sr/messages.json` |  |
 | 166 | 7 | `trabajo/motor-fichas/curado.json` |  |
 | 166 | 16 | `trabajo/nota-r-david/salida_v7_tal_cual.txt` |  |
+| 165 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/it/messages.json` |  |
 | 164 | 8 | `trabajo/etapa2-final/filtros.R` |  |
+| 163 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/component_crx_cache/metadata.json` |  |
+| 163 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/en/messages.json` |  |
+| 163 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/en_GB/messages.json` |  |
+| 163 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/et/messages.json` |  |
+| 163 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hi/messages.json` |  |
+| 162 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/uk/messages.json` |  |
 | 162 | 6 | `trabajo/econometria-ii-etapa2/informe-salidas/tramos-retramificados.csv` |  |
 | 159 | 4 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06b_edad_bins_automaticos.csv` |  |
 | 158 | 6 | `trabajo/econometria-ii-etapa2/cod.R` |  |
 | 158 | 11 | `trabajo/espaciado/j3_b.txt` |  |
+| 155 | 15 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/advanced_protection_signal.html` |  |
 | 155 | 11 | `trabajo/scripts/fix_tex.py` |  |
 | 154 | 7 | `trabajo/pep1-micro/editar3.py` |  |
 | 153 | 16 | `trabajo/respaldo-motor-2026-12-12/versiones/v1.0.json` |  |
 | 152 | 11 | `trabajo/motor-fichas/grilla_char.py` |  |
 | 152 | 7 | `trabajo/pep1-micro/editar2.py` |  |
+| 151 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_CN/messages.json` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
+| 148 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_TW/messages.json` |  |
 | 148 | 7 | `trabajo/macro/diagnostico-pep1-2026-11-06.md` | Diagnóstico PEP 1 Macro II · vie 6-11 (b L1; B1 Solow básico (hoja: Downloads/Sesión  L3 |
+| 145 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ja/messages.json` |  |
 | 145 | 10 | `trabajo/pep1-micro/pistas2.py` |  |
 | 144 | 14 | `trabajo/hist/imgs.py` |  |
 | 143 | 29 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/senales.json` |  |
+| 142 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ko/messages.json` |  |
+| 140 | 8 | `trabajo/2026-12-14-revista-7/ss/perfil/OptGuidePredictionModels/GeolocationPermissions/2026.12.11.1602/model_info.pb.txt` |  |
 | 140 | 10 | `trabajo/motor-fichas/_prueba.txt` |  |
+| 139 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/zh_TW/messages.json` |  |
 | 139 | 9 | `trabajo/espaciado/j3_a.txt` |  |
 | 138 | 20 | `trabajo/leer_pdf.py` |  |
+| 135 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/zh_CN/messages.json` |  |
+| 132 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/iframe_block_page.html` |  |
 | 132 | 8 | `trabajo/espaciado/eval_agenda.py` |  |
 | 132 | 11 | `trabajo/fix_vif.py` |  |
 | 129 | 5 | `trabajo/macro/pep-sesion-1/z.py` |  |
@@ -752,15 +1073,20 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 118 | 9 | `trabajo/macro/fixpct.py` |  |
 | 113 | 6 | `trabajo/macro/pep-sesion-1/r.py` |  |
 | 110 | 7 | `trabajo/motor-fichas/anchos.py` |  |
+| 109 | 2 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Site Characteristics Database/000003.log` |  |
 | 109 | 1 | `trabajo/motor-fichas/glifos/anchos.json` |  |
 | 108 | 19 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/dominio.json` |  |
+| 107 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/page_banner_mb.html` |  |
 | 107 | 1 | `trabajo/espaciado/v3_360.json` |  |
 | 107 | 7 | `trabajo/lectura-pep1/verif2.py` |  |
 | 105 | 7 | `trabajo/pep1-micro/lam.py` |  |
+| 102 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/activate_banner_mb.html` |  |
 | 98 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06_monotonia_inicial.csv` |  |
 | 98 | 18 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/07_monotonia_final.csv` |  |
+| 97 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/page_embed_script.js` |  |
 | 97 | 4 | `trabajo/econometria-ii-demre/scripts/01-leer-datos.R` |  |
 | 95 | 9 | `trabajo/macro/pb/ver.py` |  |
+| 93 | 7 | `trabajo/2026-12-14-revista-7/hc.py` |  |
 | 92 | 7 | `trabajo/metodo-musica/sel.py` |  |
 | 91 | 5 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/09_eliminaciones_vif.csv` |  |
 | 91 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/11_vif_final.csv` |  |
@@ -774,6 +1100,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 83 | 8 | `trabajo/econometria-ii-etapa2/fix_pct.py` |  |
 | 79 | 9 | `trabajo/econometria-ii-etapa2/informe-salidas/tukey.csv` |  |
 | 77 | 8 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/11_vif_final.csv` |  |
+| 76 | 15 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extension State/000003.log` |  |
 | 76 | 3 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08b_revision_iv_altos.csv` |  |
 | 72 | 8 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/10_variables_finales.csv` |  |
 | 57 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/00_resumen_controles.csv` |  |
@@ -783,13 +1110,31 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:59. 788 archivos, ~133
 | 53 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/03_atipicos.csv` |  |
 | 53 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/03_atipicos.csv` |  |
 | 53 | 5 | `trabajo/econometria-ii-etapa2/informe-salidas/composicion-I.csv` |  |
+| 52 | 9 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Local Extension Settings/ghbmnnjooekpmoecnnnilnnbdlolhkhi/000003.log` |  |
 | 46 | 1 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08a_bins_pequenos.csv` |  |
+| 45 | 10 | `trabajo/2026-12-14-revista-7/ss/perfil/PlatformRuntime/2026.11.30.0/manifest.json` |  |
 | 45 | 7 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/04_consistencia.csv` |  |
 | 45 | 7 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/04_consistencia.csv` |  |
 | 42 | 6 | `trabajo/overleaf-etapa1/prueba.tex` |  |
 | 39 | 12 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/dominio.json` |  |
+| 38 | 8 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extension Rules/000003.log` |  |
+| 38 | 8 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extension Scripts/000003.log` |  |
 | 38 | 2 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/06d_decisiones_retramificacion.csv` |  |
 | 38 | 10 | `trabajo/micro/2026-11-01-manual-control-1-aciertos.json` |  |
+| 33 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/Subresource Filter/Unindexed Rules/9.74.0/manifest.json` |  |
+| 32 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OptGuidePredictionModels/GeolocationPermissions/2026.12.11.1602/manifest.json` |  |
+| 31 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OnDeviceHeadSuggestModel/20251024.824731831.14/manifest.json` |  |
+| 31 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationHints/795/manifest.json` |  |
+| 28 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/offscreendocument.html` |  |
+| 28 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/PrivacySandboxAttestationsPreloaded/2025.6.16.0/manifest.json` |  |
+| 25 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/FileTypePolicies/159.0.8152.0/manifest.json` |  |
+| 24 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationGuideModelsManifest/1.20261108.2/manifest.json` |  |
+| 23 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/ActorSafetyLists/9.8200.9609/manifest.json` |  |
+| 23 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/TrustTokenKeyCommitments/2026.10.12.1/manifest.json` |  |
+| 9 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def/Local Storage/leveldb/000003.log` |  |
 | 7 | 13 | `trabajo/pep1-micro/txt/2026-09-29-ayudantia-1.txt` |  |
 | 7 | 13 | `trabajo/pep1-micro/txt/2026-10-20-ayudantia-4.txt` |  |
 | 6 | 1 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/04b_exclusiones_previas.csv` |  |
+| 4 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/extensions_crx_cache/metadata.json` |  |
+| 0 | 0 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/GCM Store/Encryption/000003.log` |  |
+| 0 | 0 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def/Session Storage/000003.log` |  |

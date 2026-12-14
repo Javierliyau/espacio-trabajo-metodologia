@@ -1,0 +1,10 @@
+import {abrir,B} from './cdp.mjs';const c=await abrir();
+const A=B+'/article/south-american-meat-industry-during-the-first-global-economy-18601930/08950A0CBAEF67746C079B19798424EB';
+await c.ir(B);console.log(await c.js(`(()=>{const a=[...document.querySelectorAll('a')].find(a=>a.offsetParent&&/^Journal information$/.test(a.textContent.trim()));a.click();return a.getAttribute('href')})()`));await c.sl(4000);
+console.log(await c.js('location.pathname'));await c.foto('y1');
+console.log(await c.js(`[...document.querySelectorAll('a,button')].filter(e=>e.offsetParent&&/^(About this journal|Peer review information|Journal policies|Author instructions)$/.test(e.textContent.trim())).map(e=>e.tagName+' '+e.textContent.trim()+' '+(e.getAttribute('href')||'')+' '+e.getAttribute('aria-expanded')).join('\\n')`));
+await c.js(`[...document.querySelectorAll('a,button')].filter(e=>e.offsetParent&&/^Peer review information$/.test(e.textContent.trim()))[0].click()`);await c.sl(3000);console.log(await c.js('location.pathname'));await c.foto('y2');
+await c.ir(A+'#fig1');await c.sl(2500);
+const r=await c.js(`(()=>{const f=document.getElementById('fig1').querySelector('img').getBoundingClientRect();return [f.right-18,f.top+18]})()`);
+for(const t of ['mousePressed','mouseReleased'])await c.cmd('Input.dispatchMouseEvent',{type:t,x:r[0],y:r[1],button:'left',clickCount:1});
+await c.sl(3000);await c.foto('x7');await c.fin();process.exit(0);

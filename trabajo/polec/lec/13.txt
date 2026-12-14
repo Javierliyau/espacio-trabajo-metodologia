@@ -1,0 +1,2103 @@
+                                          Observatorio Social
+                              Subsecretaría de Evaluación Social
+                          Ministerio de Desarrollo Social y Familia
+
+                  Pobreza
+y Distribución de los Ingresos
+
+                  en Chile
+
+                              Resumen de Resultados
+
+                                                                                                                                     08 de enero 2026
+Contenidos  1. Objetivos y proceso de producción de la encuesta
+            2. Actualización de la metodología de medición de la pobreza
+            3. Ingresos de los hogares y su distribución
+            4. Pobreza por ingresos
+            5. Pobreza multidimensional
+            6. Pobreza severa
+            7. Anexos
+1. Objetivos y proceso de
+producción de la encuesta
+Actores institucionales involucrados
+
+Observatorio Social                        Organismo responsable de la Encuesta Casen 2024
+       SES-MDSF
+
+Instituto Nacional de Estadísticas (INE)   Diseño muestral, actualización del Marco Muestral
+                                                   y elaboración de factores de expansión
+
+DESUC, Universidad Católica de Chile*      Pruebas cognitivas Cuestionario Casen 2024
+
+                Centro de Microdatos,                            Recolección y procesamiento de datos
+            FEN, Universidad de Chile*
+                                                         Cálculo de indicadores de pobreza por ingresos,
+                             CEPAL                    corrección por no respuesta de variables de ingreso
+                              PNUD
+                                           Cálculo de carencias e índice sintético de pobreza multidimensional
+                            Cadem*
+                                                 Supervisión externa de la capacitación, trabajo operativo y
+Panel de Expertos y Expertas Casen 2024                                       recolección de datos
+
+                                              Acompañamiento y asesoría transversal de todos los procesos
+
+Comisión Asesora Presidencial Expertos       Revisión y propuestas de actualización de la metodología de
+   y Expertas para la Actualización de la                                medición de la pobreza
+                 Medición de Pobreza
+                                           Revisión y validación técnica de las propuestas realizadas por la
+Mesa Técnica (MDSF, INE, CEPAL, PNUD)                                               Comisión
+
+(*) Adjudicados vía licitación pública
+Actores institucionales involucrados
+
+                                       Panel de Expertos y Expertas
+                                                      Casen 2024
+
+                                      1. Alejandra Rasse Figueroa
+                                      2. Berta Teitelboim Grinblatt
+                                      3. Gabriel Ugarte Vera
+                                      4. Hans Rosenkranz Silva
+                                      5. Iris Delgado Becerra
+                                      6. Marcela Perticará Torilo
+                                      7. María Luisa Méndez Layera
+                                      8. Sergio Toro Maureira*
+
+(*) Presentó su renuncia al panel en noviembre de 2025, por razones personales.
+Actores institucionales involucrados: revisión
+metodológica
+
+                     Comisión Experta Asesora Presidencial para la
+                 Actualización de la Medición de la Pobreza en Chile
+
+                1. Osvaldo Larrañaga Jiménez (Presidente)
+                2. Alejandra Abufhele Milad
+                3. Emmanuelle Barozet
+                4. Gonzalo Durán Sanhueza
+                5. Sylvia Eyzaguirre Tafra
+                6. Paulina Henoch Inostroza
+                7. Andrés Hernando García
+                8. Juan Cristóbal Romero Buccicardi
+                9. Amanda Telias Simunovic
+                10. Rodrigo Yáñez Rojas
+Actores institucionales involucrados: revisión
+metodológica
+
+                                                    Mesa Técnica
+
+            • Observatorio Social, Subsecretaría de Evaluación Social,
+                  Ministerio de Desarrollo Social y Familia (MDSF).
+
+            • Subdirección Técnica, Instituto Nacional de Estadísticas (INE).
+            • Unidad de Estadísticas Sociales, División de Estadísticas,
+
+                  Comisión Económica para América Latina y el Caribe (CEPAL).
+            • Área de Reducción de la Pobreza y Desarrollo Inclusivo,
+
+                  Programa de Naciones Unidas para el Desarrollo (PNUD).
+Proceso de producción de la Encuesta Casen 2024
+
+Publicación de        Suscripción del                                                                               Publicación de resultados de
+    bases de         contrato para el                                                                            pobreza e ingresos, base de datos
+                    levantamiento de
+licitación Casen  Casen (CMD U. Chile)                                                                              y documentos metodológicos
+                                                                                                                                   (MDSF)
+    Detección de  Programación,             Procesamiento,
+    necesidades   Prueba Piloto y             validación y                   Entrega recomendaciones
+                  Capacitaciones              codificación              Comisión, validación Mesa Técnica
+       (MDSF y    (CMD U. Chile y
+      múltiples                             (CMD U. Chile)                 y definición metodología 2024
+       actores)         MDSF)
+
+20                                      20                              20
+
+24                                      25                              26
+
+                       Diseño y                                            Estimaciones
+                  construcción de                                       metodología 2024
+
+                    instrumentos         Recolección                         Cálculo de Factores de Expansión (INE)    Publicación de resultados
+                        (MDSF)          (CMD U. Chile)                     Corrección por no respuesta de ingresos y      de sectores y grupos
+                                                                        estimaciones metodología 2013 de pobreza por             prioritarios
+                                                       Supervisión                                                                 (MDSF)
+                                             externa (Cadem y MDSF)                ingresos (CEPAL) e IPM (PNUD).
+                                              e interna (CMD U. Chile)     Verificación de resultados y estimación de
+
+                                                                                       desagregaciones (MDSF)
+
+                  Comisión Asesora Presidencial Medición de la Pobreza
+Proceso de producción de la Encuesta Casen 2024
+
+     o El trabajo de campo de la Encuesta Casen 2024 se realizó entre el 1 de
+        noviembre de 2024 y el 2 de febrero de 2025.
+
+     o En ese período, el Centro de Microdatos de la Universidad de Chile completó
+        entrevistas en 78.654 hogares, que habitan 77.618 viviendas en 335 comunas
+        de las 16 regiones del país, obteniendo información respecto de 218.367
+        personas.
+
+     o La tasa de logro sobre la muestra objetivo fue de 104,0%.
+
+     o La información obtenida es representativa a nivel nacional, en las áreas
+        geográficas urbana y rural, y a nivel de cada una de las regiones del país.
+2. Proceso de actualización
+     de la metodología de
+
+   medición de la pobreza
+Actualización de metodología de medición de
+la pobreza
+
+   o Chile mide la tasa de pobreza por ingresos desde 1987, y por más de 25 años
+       se usó la misma metodología.
+
+   o En 2012 se convocó a una Comisión Asesora Presidencial para la Actualización de la
+       Medición de la Pobreza y, en el marco de la Encuesta Casen 2013, se actualizó
+       la metodología de cálculo de la pobreza por ingresos y se incorporó la
+       medición de la pobreza multidimensional como un indicador complementario.
+
+   o Habiendo transcurrido 10 años de esta actualización, y siguiendo la recomendación de
+       dicha Comisión, en diciembre de 2023, el Gobierno conformó una nueva
+       Comisión Asesora Presidencial de Expertos y Expertas para la Actualización
+       de la Medición de la Pobreza.
+
+   o En julio de 2025, la Comisión entregó al Presidente de la República su Informe
+       Final de Recomendaciones (*).
+
+(*) Disponible en:
+https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Comision_Pobreza_2024_Informe_Final_Recomendaciones.pdf
+Actualización de metodología de medición de
+la pobreza
+
+    o En junio de 2025 se inició el trabajo de una Mesa Técnica, convocada por el MDSF, para
+       revisar y validar técnicamente las propuestas emanadas de la Comisión. Esta instancia
+       estuvo integrada por profesionales del Instituto Nacional de Estadísticas (INE), la
+       Comisión Económica para América Latina y el Caribe (CEPAL), el Programa de las
+       Naciones Unidas para el Desarrollo (PNUD) y la División Observatorio Social de la
+       Subsecretaría de Evaluación Social del Ministerio de Desarrollo Social y Familia. En
+       septiembre de 2025, la Mesa Técnica entregó a la autoridad del MDSF un informe con el
+       trabajo de revisión.
+
+    o Con base en las propuestas de la Comisión y en las recomendaciones de la Mesa Técnica,
+       en octubre de 2025 la autoridad definió la metodología 2024 de medición de la
+       pobreza por ingresos y pobreza multidimensional (*).
+
+    o La “metodología 2024” fue aplicada a la Encuesta Casen 2024 y se construyó una
+       serie comparable de pobreza por ingresos desde 2009 y, en el caso de la pobreza
+       multidimensional, desde 2022.
+
+(*) Resumen del proceso de revisión en una nota técnica disponible en:
+https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/pobreza/202510_notatecnica_decisiones_pobreza.pdf.
+3. Ingresos de los hogares
+        y su distribución
+Ingresos
+Ingreso promedio mensual de los hogares por tipo de ingreso,
+2009-2024
+
+($ noviembre 2024)
+
+Indicador            2009    2011    2013    2015    2017                                                  2020    2022          2024
+
+Ingreso del trabajo  933.187 955.522 1.124.983 1.148.619 1.205.382 1.080.634 1.166.440 1.259.980
+
+Ingreso autónomo     1.073.996 1.096.585 1.283.592 1.325.166 1.385.655 1.291.665 1.350.295 1.456.694
+
+Subsidios            32.366  27.624  33.725  36.824  40.313                                                65.708  74.515        84.573
+monetarios
+
+Ingreso monetario    1.106.362 1.124.210 1.317.317 1.361.990 1.425.969 1.357.373 1.424.810 1.541.266
+
+* Al 95% de confianza, las diferencias entre 2024 y los años previos SON estadísticamente significativas para todas las series.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+Ingreso del trabajo promedio mensual de los hogares por decil
+de ingreso autónomo per cápita del hogar, 2024
+
+($ noviembre 2024)
+
+4.500.000                                                                                                                                   4.109.599
+4.000.000
+
+3.500.000
+
+3.000.000
+
+2.500.000                1.259.980                                                                                               2.155.131
+2.000.000
+1.500.000                                                                                                      1.558.648
+                                                                          1.078.507 1.196.501
+
+1.000.000                                    894.774
+   500.000
+                                    715.812
+
+                         521.655
+
+                329.390
+
+        52.557
+0
+
+            I   II       III        IV                                 V                             VI  VII  VIII  IX                      X
+
+* Al 95% de confianza, las diferencias entre el promedio nacional y los promedios por decil SON estadísticamente significativas para todos los
+deciles.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ingresos
+Ingreso del trabajo promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2009-2024
+
+($ noviembre 2024)
+
+4.500.000            I        II      III      IV                           V         VI                        VII       VIII         IX         X
+4.000.000       87.353   278.763  375.327  495.025                     562.330   716.812                    858.444   1.065.421  1.453.735  3.446.576
+3.500.000       113.441  295.263  413.910  500.653                     629.638   707.138                    852.577   1.081.112  1.528.572  3.444.624
+3.000.000       123.675  346.592  465.790  587.994                     708.263   858.254                   1.003.864  1.263.705  1.828.960  4.071.441
+2.500.000       133.959  368.342  506.829  618.432                     767.958   921.520                   1.055.773  1.358.382  1.807.906  3.963.258
+2.000.000       130.711  373.418  528.837  659.800                     759.134   976.321                   1.131.917  1.345.407  1.938.714  4.216.931
+1.500.000       13.610   181.541  364.775  476.106                     615.357   798.835                    984.705   1.309.101  1.962.327  4.108.498
+1.000.000       63.283   324.036  486.778  603.618                     780.100   979.813                   1.114.429  1.438.992  1.937.924  3.976.804
+                52.557   329.390  521.655  715.812                     894.774  1.078.507                  1.196.501  1.558.648  2.155.131  4.109.599
+   500.000
+             0
+
+          2009
+          2011
+          2013
+          2015
+          2017
+          2020
+          2022
+          2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas en todos los deciles, excepto en el II y el X. Entre 2017 y 2024
+también SON estadísticamente significativas para todos los deciles, excepto en el III y el X.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Ingreso autónomo promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2024
+
+($ noviembre 2024)
+
+5.000.000                                                                                                                           4.717.868
+
+4.500.000
+
+4.000.000
+
+3.500.000
+
+3.000.000                                                                                                                2.436.333
+2.500.000
+
+2.000.000                                                                                                     1.765.693
+
+1.500.000                    1.456.694                              1.253.610 1.371.133
+
+1.000.000                    637.158                     1.035.180
+   500.000                              836.204
+
+                    434.724
+
+            93.302
+
+0
+
+            I       II       III        IV  V                                                        VI  VII  VIII       IX         X
+
+* Al 95% de confianza, las diferencias entre el promedio nacional y los promedios por decil SON estadísticamente significativas para todos los deciles.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ingresos
+Ingreso autónomo promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2009-2024
+
+($ noviembre 2024)
+
+5.000.000            I        II      III      IV                            V          VI                      VII       VIII         IX         X
+4.500.000       112.458  329.676  443.719  570.911                      660.714    829.010                  986.760   1.228.564  1.693.956  3.892.954
+4.000.000       145.743  356.210  486.216  583.287                      737.762    827.798                  981.426   1.271.597  1.757.234  3.831.747
+3.500.000       171.033  420.326  559.565  696.851                      836.344   1.001.408                1.147.045  1.455.157  2.074.571  4.482.879
+3.000.000       182.099  451.417  601.325  727.732                      894.559   1.069.041                1.217.523  1.558.323  2.079.298  4.488.401
+2.500.000       182.152  459.270  635.649  773.211                      897.070   1.126.505                1.297.410  1.532.927  2.216.068  4.744.565
+2.000.000       25.789   290.432  492.883  623.790                      787.273    986.365                 1.204.145  1.544.529  2.273.638  4.697.701
+1.500.000       103.485  422.591  601.749  732.214                      919.969   1.140.738                1.270.744  1.634.663  2.186.506  4.537.094
+1.000.000       93.302   434.724  637.158  836.204                     1.035.180  1.253.610                1.371.133  1.765.693  2.436.333  4.717.868
+
+   500.000
+             0
+
+          2009
+          2011
+          2013
+          2015
+          2017
+          2020
+          2022
+          2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON significativas en todos los deciles, excepto el X; y las diferencias entre 2017 y 2024 SON
+significativas en todos los deciles, excepto III y X.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Subsidios monetarios promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2024
+
+($ noviembre 2024)
+
+  250.000
+
+         211.779
+
+200.000
+
+150.000                    145.637
+
+                                    117.554
+
+100.000                                      99.670
+
+ 50.000                                              85.127                                                                      84.573
+
+          0                                                  70.197
+                        I
+                                                                                                         48.680
+
+                                                                                                                 36.868
+
+                                                                                                                         21.589
+
+                                                                                                                                 7.842
+
+                           II       III      IV      V                                               VI  VII     VIII    IX      X
+
+* Al 95% de confianza, las diferencias entre el promedio nacional y los promedios por decil son estadísticamente significativas para todos los
+deciles, excepto el V.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ingresos
+Subsidios monetarios promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2009-2024
+
+($ noviembre 2024)
+
+  250.000
+
+200.000
+
+150.000
+
+100.000
+
+50.000
+
+   0          I        II      III     IV       V      VI                                                     VII    VIII     IX         X
+         87.385   56.444   46.421   38.394  29.874  23.982                                                 16.819  14.690  7.099      2.230
+2009     79.202   48.337   39.850   30.299  23.090  19.278                                                 14.389  11.665  5.702      3.641
+2011     98.320   59.865   47.272   37.793  29.862  25.012                                                 15.036  11.482  7.748      4.486
+2013     102.890  64.362   51.272   42.265  32.694  27.293                                                 20.061  13.962  8.575      4.759
+2015     109.284  69.698   56.738   46.635  35.127  29.834                                                 22.060  16.090  10.465     6.289
+2017     137.701  139.589  106.316  79.546  63.470  48.644                                                 36.526  26.010  11.450     6.359
+2020     174.969  124.065  102.239  90.167  76.435  64.508                                                 44.135  35.487  21.055     9.338
+2022     211.779  145.637  117.554  99.670  85.127  70.197                                                 48.680  36.868  21.589     7.842
+2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas en los deciles I a VII. Las diferencias
+entre 2017 y 2024 SON estadísticamente significativas en todos los deciles, excepto el X.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Ingreso monetario promedio mensual de los hogares
+por decil de ingreso autónomo per cápita del hogar, 2024
+
+($ noviembre 2024)
+
+5.000.000                                                                                                                      4.725.710
+4.500.000
+
+4.000.000
+
+3.500.000
+
+3.000.000                                                                                                           2.457.923
+2.500.000
+
+2.000.000                            1.541.266                                                         1.802.562
+1.500.000            580.360 754.712 935.874                      1.323.807 1.419.814
+1.000.000
+                                                1.120.307
+   500.000
+            305.081
+
+0                    II  III  IV                V                                                    VI  VII  VIII  IX         X
+             I
+
+* Al 95% de confianza, las diferencias entre el promedio nacional y los promedios por decil SON estadísticamente significativas para todos los
+deciles.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ingresos
+Ingreso monetario promedio mensual de los hogares por
+decil de ingreso autónomo per cápita del hogar, 2009-2024
+
+($ noviembre 2024)
+
+5.000.000            I        II      III      IV                            V          VI                      VII       VIII         IX         X
+4.500.000       199.843  386.119  490.140  609.304                      690.588    852.992                 1.003.579  1.243.254  1.701.056  3.895.184
+4.000.000       224.945  404.548  526.066  613.586                      760.852    847.076                  995.816   1.283.262  1.762.937  3.835.389
+3.500.000       269.353  480.192  606.837  734.644                      866.205   1.026.420                1.162.081  1.466.640  2.082.319  4.487.365
+3.000.000       284.989  515.779  652.596  769.997                      927.253   1.096.334                1.237.584  1.572.284  2.087.873  4.493.159
+2.500.000       291.436  528.969  692.387  819.847                      932.197   1.156.339                1.319.471  1.549.016  2.226.533  4.750.854
+2.000.000       163.491  430.021  599.199  703.336                      850.743   1.035.008                1.240.671  1.570.540  2.285.088  4.704.061
+1.500.000       278.454  546.656  703.987  822.380                      996.404   1.205.245                1.314.879  1.670.150  2.207.561  4.546.432
+1.000.000       305.081  580.360  754.712  935.874                     1.120.307  1.323.807                1.419.814  1.802.562  2.457.923  4.725.710
+
+   500.000
+             0
+
+          2009
+          2011
+          2013
+          2015
+          2017
+          2020
+          2022
+          2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas en todos los deciles, excepto el X. Lo mismo ocurre entre 2017 y
+2024.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Composición del ingreso monetario de los hogares por decil de
+ingreso autónomo per cápita del hogar, 2009-2024 (deciles I al V)
+
+(Porcentaje)
+
+Decil      Tipo de ingreso       2009        2011        2013        2015                                  2017        2020        2022        2024
+        I  Ingreso autónomo           56,3        64,8        63,5        63,9                                  62,5        15,8        37,2        30,6
+       II  Subsidios monetarios       43,7        35,2        36,5        36,1                                  37,5        84,2        62,8        69,4
+           Ingreso monetario           100         100         100         100                                   100         100         100         100
+      III  Ingreso autónomo           85,4        88,1        87,5        87,5                                  86,8        67,5        77,3        74,9
+       IV  Subsidios monetarios       14,6        11,9        12,5        12,5                                  13,2        32,5        22,7        25,1
+        V  Ingreso monetario           100         100         100         100                                   100         100         100         100
+           Ingreso autónomo           90,5        92,4        92,2        92,1                                  91,8        82,3        85,5        84,4
+           Subsidios monetarios         9,5         7,6         7,8         7,9                                   8,2       17,7        14,5        15,6
+           Ingreso monetario           100         100         100         100                                   100         100         100         100
+           Ingreso autónomo           93,7        95,1        94,9        94,5                                  94,3        88,7        89,0        89,4
+           Subsidios monetarios         6,3         4,9         5,1         5,5                                   5,7       11,3        11,0        10,6
+           Ingreso monetario           100         100         100         100                                   100         100         100         100
+           Ingreso autónomo           95,7        97,0        96,6        96,5                                  96,2        92,5        92,3        92,4
+           Subsidios monetarios         4,3         3,0         3,4         3,5                                   3,8         7,5         7,7         7,6
+           Ingreso monetario           100         100         100         100                                   100         100         100         100
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para los deciles I a III, para
+todos los tipos de ingreso. Las diferencias entre 2017 y 2024 SON estadísticamente significativas para todos los deciles
+presentados en la tabla.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Composición del ingreso monetario de los hogares por decil de
+ingreso autónomo per cápita del hogar, 2009-2024 (deciles VI al X)
+
+(Porcentaje)
+
+Decil  Tipo de ingreso       2009  2011  2013                                2015                          2017  2020  2022  2024
+                                                                                                                                  94,7
+       Ingreso autónomo      97,2  97,7                                97,6  97,5                          97,4  95,3  94,6         5,3
+                                                                                                                                   100
+VI     Subsidios monetarios  2,8   2,3                                 2,4   2,5                           2,6   4,7   5,4        96,6
+                                                                                                                                    3,4
+       Ingreso monetario     100   100                                 100   100                           100   100   100         100
+                                                                                                                                  98,0
+       Ingreso autónomo      98,3  98,6                                98,7  98,4                          98,3  97,1  96,6         2,0
+                                                                                                                                   100
+VII Subsidios monetarios     1,7   1,4                                 1,3   1,6                           1,7   2,9   3,4        99,1
+                                                                                                                                    0,9
+       Ingreso monetario     100   100                                 100   100                           100   100   100         100
+                                                                                                                                  99,8
+       Ingreso autónomo      98,8  99,1                                99,2  99,1                          99,0  98,3  97,9         0,2
+                                                                                                                                   100
+VIII Subsidios monetarios    1,2   0,9                                 0,8   0,9                           1,0   1,7   2,1
+
+       Ingreso monetario     100   100                                 100   100                           100   100   100
+
+       Ingreso autónomo      99,6  99,7                                99,6  99,6                          99,5  99,5  99,0
+
+IX     Subsidios monetarios  0,4   0,3                                 0,4   0,4                           0,5   0,5   1,0
+
+       Ingreso monetario     100   100                                 100   100                           100   100   100
+
+       Ingreso autónomo      99,9  99,9                                99,9  99,9                          99,9  99,9  99,8
+
+X      Subsidios monetarios  0,1   0,1                                 0,1   0,1                           0,1   0,1   0,2
+
+       Ingreso monetario     100   100                                 100   100                           100   100   100
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 NO SON estadísticamente significativas, para todos los tipos de
+ingreso. Las diferencias entre 2017 y 2024 SON estadísticamente significativas para todos los tipos de ingreso en todos los
+deciles, excepto el X.
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Indicadores de la distribución del ingreso de los hogares,
+2024
+
+Indicador            Ingreso del trabajo Ingreso autónomo Ingreso monetario
+Índice 10/10
+                     77,8   50,3   15,4
+
+Índice 20/20         16,4   13,6   8,1
+
+Índice 10/40         2,5    2,4    1,8
+
+Coeficiente de Gini  0,470  0,488  0,464
+
+* Al 95% de confianza, las diferencias entre el ingreso del trabajo y el ingreso autónomo SON estadísticamente significativas para todos los indicadores
+excepto el índice 10/40. Las diferencias entre el ingreso del trabajo y el ingreso monetario SON estadísticamente significativas en todos los indicadores
+excepto el coeficiente de Gini. Las diferencias entre el ingreso autónomo y el monetario SON estadísticamente significativas en todos los indicadores.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Los deciles utilizados en los índices 10/10, 20/20 y 10/40 se construyen con base en el ingreso autónomo per cápita del hogar.
+
+Nota: Las medidas de desigualdad de ingreso oficiales son generadas utilizando una metodología estándar que permite
+comparabilidad temporal y entre países. Pese a ello, se debe considerar, tal como lo documenta la literatura especializada,
+que las encuestas de hogares presentan limitaciones para representar adecuadamente los ingresos de la parte más alta de la
+distribución, lo que debe ser considerado al momento de interpretar estas cifras.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ingresos
+
+Indicadores de la distribución del ingreso del trabajo de los
+hogares, 2009-2024
+
+Indicador            2009   2011   2013   2015   2017   2020   2022   2024
+Índice 10/10
+                     39,3   29,6   32,9   29,4   31,6   301,7  61,2   77,8
+
+Índice 20/20         13,4   12,3   12,5   11,4   12,3   31,0   15,5   16,4
+
+Índice 10/40         2,8    2,6    2,7    2,4    2,5    4,0    2,7    2,5
+
+Coeficiente de Gini  0,505  0,506  0,505  0,489  0,495  0,522  0,480  0,470
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para el índice 10/10 y el coeficiente de Gini. Las
+diferencias entre 2017 y 2024 SON estadísticamente significativas para el índice 10/10, índice 20/20 y el coeficiente de Gini.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Los deciles utilizados en los índices 10/10, 20/20 y 10/40 se construyen con base en el ingreso autónomo per cápita del hogar.
+
+Nota: Las medidas de desigualdad de ingreso oficiales son generadas utilizando una metodología estándar que permite
+comparabilidad temporal y entre países. Pese a ello, se debe considerar, tal como lo documenta la literatura especializada,
+que las encuestas de hogares presentan limitaciones para representar adecuadamente los ingresos de la parte más alta de la
+distribución, lo que debe ser considerado al momento de interpretar estas cifras.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Indicadores de la distribución del ingreso autónomo de los
+hogares, 2009-2024
+
+Indicador            2009   2011   2013   2015   2017   2020   2022   2024
+Índice 10/10
+                     34,5   25,6   26,2   24,5   25,5   182,1  42,7   50,3
+
+Índice 20/20         12,7   11,2   11,1   10,3   10,9   21,9   12,9   13,6
+
+Índice 10/40         2,7    2,4    2,4    2,3    2,3    3,3    2,4    2,4
+
+Coeficiente de Gini  0,507  0,500  0,501  0,491  0,496  0,527  0,491  0,488
+
+ * Al 95% de confianza, la diferencia entre 2022 y 2024 ES estadísticamente significativa para el índice 10/10. Las diferencias entre 2017 y
+ 2024 SON estadísticamente significativas para el índice 10/10 y el índice 20/20.
+ * Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+ * Los deciles utilizados en los índices 10/10, 20/20 y 10/40 se construyen con base en el ingreso autónomo per cápita del hogar.
+
+Nota: Las medidas de desigualdad de ingreso oficiales son generadas utilizando una metodología estándar que permite
+comparabilidad temporal y entre países. Pese a ello, se debe considerar, tal como lo documenta la literatura especializada,
+que las encuestas de hogares presentan limitaciones para representar adecuadamente los ingresos de la parte más alta de la
+distribución, lo que debe ser considerado al momento de interpretar estas cifras.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+Ingresos
+
+Indicadores de la distribución del ingreso monetario de los
+hogares, 2009-2024
+
+Indicador            2009   2011   2013   2015   2017   2020   2022   2024
+Índice 10/10
+                     19,4   16,6   16,6   15,7   16,0   28,8   15,9   15,4
+
+Índice 20/20         9,6    8,9    8,8    8,2    8,5    11,7   8,2    8,1
+
+Índice 10/40         2,3    2,2    2,1    2,0    2,0    2,5    1,9    1,8
+
+Coeficiente de Gini  0,495  0,489  0,489  0,480  0,484  0,509  0,470  0,464
+
+ * Al 95% de confianza, las diferencias entre 2022 y 2024 NO SON estadísticamente significativas. La diferencia entre 2017 y 2024 ES estadísticamente
+ significativa para el coeficiente de Gini.
+ * Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+ * Los deciles utilizados en los índices 10/10, 20/20 y 10/40 se construyen con base en el ingreso autónomo per cápita del hogar.
+
+Nota: Las medidas de desigualdad de ingreso oficiales son generadas utilizando una metodología estándar que permite
+comparabilidad temporal y entre países. Pese a ello, se debe considerar, tal como lo documenta la literatura especializada,
+que las encuestas de hogares presentan limitaciones para representar adecuadamente los ingresos de la parte más alta de la
+distribución, lo que debe ser considerado al momento de interpretar estas cifras.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009-2024.
+4. Pobreza por ingresos
+Principales cambios en la metodología de
+medición de la pobreza por ingresos
+
+    1. Uso de la IX Encuesta de Presupuestos Familiares (EPF 2021-2022): se
+         utiliza la última versión disponible de la EPF como fuente de información para
+         determinar la estructura de consumo de la población y estimar las líneas de pobreza.
+
+    2. Ajustes nutricionales a la Canasta Básica de Alimentos (CBA): se avanza hacia
+         una CBA más saludable, que reduce en un 50% el consumo de alimentos
+         ultraprocesados.
+
+    3. Diferenciación de líneas de pobreza y pobreza extrema para arrendatarios y no
+         arrendatarios.
+
+    4. No consideración del alquiler imputado como parte de los ingresos en la
+         Encuesta Casen: las diferencias en capacidad de consumo según el pago de
+         arriendo se consideran directamente en las líneas de pobreza, por lo que la tasa de
+         pobreza se calcula en función del ingreso monetario y no del ingreso total ─que
+         incluye el alquiler imputado─, como en la metodología 2013.
+Pobreza por ingresos
+
+Distribución de las personas según situación de pobreza por
+ingresos, 2024
+
+(Porcentaje y número de personas)
+
+     6,9                      17,3
+
+(1.381.221)               (3.478.364)
+
+               10,4
+
+             (2.097.143)
+
+                                             82,7
+
+                                               (16.640.850)
+
+                                                         Pobreza extrema Pobreza no extrema No pobreza
+
+* Entre las personas, la tasa de pobreza total es 17,3%, que se compone por 6,9% de pobreza extrema y 10,4% de pobreza no
+extrema.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+ Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza en la población, 2006-2024
+
+Metodologías 1987, 2013 y 2024
+
+(Porcentaje, personas)
+
+  50
+
+40               37,7  35,4  27,6                                                                            28,3
+30 28,7          24,8  21,7
+
+                 11,4                    24,5              22,5
+                 2009
+20                                                                                                                 20,5  17,3
+                                                                                                                    6,5   4,9
+                             13,9                                                                                  2022  2024
+
+                                         11,2                                                                10,7
+
+10  13,7                                                   8,5
+
+                       10,9
+
+                             7,8
+
+0                      2011  2013                 2015     2017                                              2020
+           2006                          Metodología 2013
+
+                       Metodología 1987                         Metodología 2024
+
+* Los datos presentados corresponden a las estadísticas oficiales para cada metodología.
+* Debido a su diseño, los datos derivados de metodologías distintas no son comparables entre sí.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2006 - 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza extrema en la población, 2006-2024
+
+Metodologías 1987, 2013 y 2024
+
+(Porcentaje, personas)
+
+ 50
+
+40
+
+30
+
+20                  19,6  18,0
+              12,4
+                     9,7                       11,9           10,3                          14,3                    8,5   6,9
+10                        7,9                                  3,4     9,2                                          2,0   1,5
+                     3,6                                                                                           2022  2024
+ 0 3,2              2009                        4,3           2015                           4,3
+              2006                                   Metodología 2013  2,3
+
+                          3,1               2,5
+
+                          2011  2013                                   2017                                  2020
+
+                          Metodología 1987                             Metodología 2024
+
+* Los datos presentados corresponden a las estadísticas oficiales para cada metodología.
+* Debido a su diseño, los datos derivados de metodologías distintas no son comparables entre sí.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2006 - 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza en la población según área,
+2009-2024
+
+(Porcentaje, personas según área)
+
+60                  49,5
+              54,3
+
+50
+
+40                  33,4  40,7  35,7                                                                         33,2  35,0  27,9
+30 35,3                   25,8  23,0                                                                         21,1  27,4  19,5
+20                                                                                                                             23,2
+10                                                                                                                             16,5
+
+0                   2011  2013  2015        2017                                                                   2020  2022  2024
+            2009                  Urbana  Rural
+
+* Al 95% de confianza, las diferencias con respecto al 2024 SON estadísticamente significativas para todos los años en ambas series.
+Además, para todos los años las diferencias entre las áreas Urbana y Rural SON estadísticamente significativas.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza extrema en la población según área,
+2009-2024
+
+(Porcentaje, personas según área)
+
+ 60
+
+50
+
+40                   26,1  18,8  15,4                                                                        13,5    16,4
+               31,1  16,9  10,9                                                                                      14,0
+                     2011  2013   9,6                                                                           8,6        12,0   9,5
+30                                                                                                                   2020   8,0  6,5
+                                 2015                                                                          2017        2022  2024
+20                                  Urbana                                                                   Rural
+               18,0
+
+10
+
+ 0
+               2009
+
+* Al 95% de confianza, las diferencias con respecto al 2024 SON estadísticamente significativas para todos los años en ambas
+series. Además, para todos los años la diferencia entre las áreas Urbana y Rural SON estadísticamente significativas.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza en la población según región, 2024
+
+(Porcentaje, personas según región)
+
+        60
+
+50
+
+40
+
+30                                                           28,6
+
+    21,4 20,8                              24,3  23,9              22,3
+
+20             16,4  18,6 20,7 17,8  17,9              19,3                                                                   16,5  14,3  17,3
+
+                                                                                  13,3
+                                                                                                                                                                                                 9,9
+
+10
+
+0
+
+* Al 95% de confianza, las diferencias entre el promedio regional y el promedio nacional SON estadísticamente significativas
+para todas las regiones, excepto las regiones de Antofagasta, Atacama, Valparaíso, O’Higgins y Los Lagos.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+ Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza en la población según región,
+2009 -2024
+
+(Porcentaje, personas según región)
+
+Región              2009  2011  2013  2015                                                                   2017  2020  2022  2024
+Arica y Parinacota  27,7  38,7  31,6  27,1                                                                   26,5  32,8  25,3  21,4
+Tarapacá            38,9  30,7  22,4  22,2                                                                   23,1  30,8  26,8  20,8
+Antofagasta         20,8  20,3  16,3  15,9                                                                   16,5  26,9  19,5  16,4
+Atacama             32,1  29,1  18,5  20,0                                                                   22,2  26,2  21,2  18,6
+Coquimbo            42,3  39,4  27,9  29,3                                                                   32,1  30,6  24,3  20,7
+Valparaíso          37,4  38,5  28,9  25,3                                                                   21,0  30,4  20,9  17,8
+Metropolitana       30,3  29,3  22,2  18,5                                                                   16,8  24,4  16,5  13,3
+O'Higgins           36,1  30,9  28,7  26,8                                                                   25,1  27,6  21,1  17,9
+Maule               48,4  43,3  35,2  32,1                                                                   27,7  31,4  26,1  24,3
+Ñuble                                                                                                        34,6  36,1  29,6  23,9
+Biobío                 -     -     -     -                                                                   28,7  31,9  22,0  19,3
+La Araucanía        47,1  45,7  36,4  32,5                                                                   34,8  39,9  32,0  28,6
+Los Ríos            60,7  51,2  40,2  38,4                                                                   29,5  33,2  20,8  22,3
+Los Lagos           53,1  44,8  37,2  29,1                                                                   28,1  29,4  21,4  16,5
+Aysén               45,8  41,4  34,2  30,2                                                                   14,8  24,0  14,9  14,3
+Magallanes          37,8  29,1  20,0  20,4                                                                   12,3  20,1  14,7   9,9
+Total               24,3  21,2  17,8  14,5                                                                   22,5  28,3  20,5  17,3
+                    37,7  35,4  27,6  24,5
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas, excepto las regiones del Maule,
+Los Ríos y Aysén.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+
+Incidencia de la pobreza extrema en la población según
+región, 2024
+
+(Porcentaje, personas según región)
+
+        60
+
+50
+
+40
+
+30
+
+20
+
+10 9,9 9,0 7,1 7,4 9,1 6,8 5,0 7,0 10,1 10,3 7,2  13,0
+
+                                                        8,5 6,4 5,3 4,2 6,9
+
+0
+
+* Al 95% de confianza, las diferencias entre el promedio regional y el promedio nacional SON estadísticamente significativas
+para todas las regiones, excepto en las regiones de: Antofagasta, Atacama, Valparaíso, O’Higgins, Biobío y Los Lagos.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza por ingresos                        en la       población según
+
+Incidencia de la pobreza extrema                  2017
+                                                  10,5
+región, 2009 -2024                                 8,4
+                                                   7,4
+(Porcentaje, personas según región)               10,0
+                                                  14,3
+Región              2009  2011  2013  2015         7,8  2020  2022                                                            2024
+Arica y Parinacota  15,5  20,4  15,6  11,3         6,9  16,7  11,5                                                             9,9
+Tarapacá            20,0  15,4   9,0   9,0         9,7  17,1  12,6                                                             9,0
+Antofagasta          7,0   7,1   5,4   6,9        10,2  13,4   8,6                                                             7,1
+Atacama             18,2  15,1   7,8   8,4        14,6  12,9   9,9                                                             7,4
+Coquimbo            21,4  19,5  13,3  12,1        11,5  15,6  10,8                                                             9,1
+Valparaíso          18,4  19,1  12,7  10,8        14,7  14,4   8,6                                                             6,8
+Metropolitana       15,1  14,6   8,7   7,3        11,8  13,0   6,4                                                             5,0
+O'Higgins           17,2  14,2  11,3  11,0        11,8  12,7   9,0                                                             7,0
+Maule               26,3  20,8  13,4  12,6         6,2  14,5  10,6                                                            10,1
+Ñuble                                              4,7  16,9  13,7                                                            10,3
+Biobío                 -     -     -     -         9,2  16,1   9,4                                                             7,2
+La Araucanía        26,2  25,0  17,6  14,8              20,3  13,7                                                            13,0
+Los Ríos            37,9  30,6  20,9  17,6              16,3   7,3                                                             8,5
+Los Lagos           28,7  23,2  17,9  13,3              14,7   9,0                                                             6,4
+Aysén               22,7  21,3  14,7  13,7              12,1   5,6                                                             5,3
+                    18,5  12,5   8,0   7,4               9,7   6,2                                                             4,2
+                                                        14,3   8,5                                                             6,9
+Magallanes          12,1   8,3   6,9   6,3
+Total               19,6  18,0  11,9  10,3
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas, excepto en Arica y Parinacota,
+Antofagasta, Coquimbo, Maule, La Araucanía, Los Ríos, Aysén y Magallanes.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Ministerio de Desarrollo Social y Familia, Encuesta Casen 2009 - 2024.
+Pobreza por ingresos
+Incidencia de la pobreza en la población según sexo, 2009-2024
+
+(Porcentaje, personas según sexo)
+
+60
+
+50                  37,4  29,4  26,0     24,0     29,5
+              39,1  33,4  25,9  23,0     21,0     27,0
+
+40                                                      22,0  18,6
+              36,2                                      19,0  16,0
+
+30
+20
+10
+
+0                   2011  2013  2015       2017   2020  2022  2024
+            2009                Hombres  Mujeres
+
+* Al 95% de confianza, las diferencias con respecto al 2024 SON estadísticamente significativas para todos los años, en ambas categorías presentadas.
+Las diferencias entre Hombres y Mujeres SON estadísticamente significativas para todos los años.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+Incidencia de la pobreza en la población según grupo de edad,
+2009-2024
+
+(Porcentaje, personas por grupo de edad)
+
+         60
+
+50
+
+40
+
+30
+
+20
+
+10
+
+   0  0 a 3 años  4 a 17 años             18 a 29 años  30 a 44 años  45 a 59 años  60 años y más
+          48,8         47,6                     34,4          36,0          31,6           32,5
+2009      48,1         47,8                     31,7          33,7          28,7           28,7
+2011      37,7         38,1                     25,3          25,1          22,5           22,8
+2013      34,7         33,8                     22,4          21,9          19,9           21,1
+2015      32,1         31,2                     21,6          20,0          18,0           19,0
+2017      37,0         36,2                     29,5          24,3          26,7           23,3
+2020      29,9         28,3                     20,5          17,4          18,3           16,7
+2022      25,7         24,6                     18,2          14,5          15,0           13,5
+2024
+
+* Al 95% de confianza, las diferencias de cada año con 2024 SON estadísticamente significativas para todos los grupos de edad.
+* Al 95% de confianza, en 2024, las diferencias con respecto al total (17,3%) SON estadísticamente significativas para todos los
+grupos de edad.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+Incidencia de la pobreza en la población según pertenencia a
+pueblos indígenas, 2009-2024
+
+(Porcentaje, personas según pertenencia a pueblos indígenas)
+
+60
+
+    52,0
+
+50                   47,1
+
+40                   34,4  38,3  33,7                                                                        31,3  34,3                        26,9
+               36,6        26,6  23,6                                                                        21,6  27,6                        19,8
+                                                                                                                                                     24,0
+30                                                                                                                                                   16,5
+
+20
+
+10
+
+0                    2011  2013  2015                                                                        2017  2020                        2022  2024
+             2009
+
+                           Pertenece a pueblos indígenas                                                     No pertenece a pueblos indígenas
+
+* Al 95% de confianza, las diferencias con respecto al 2024 SON estadísticamente significativas para todos los años en ambas categorías. Además, las
+diferencias entre las categorías de pertenencia a pueblos indígenas son significativas para todos los años.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+Pobreza por ingresos
+Incidencia de la pobreza en la población según lugar de
+nacimiento, 2009-2024
+
+(Porcentaje, personas según lugar de nacimiento)
+
+   60
+
+50
+
+40  37,7         35,5
+                 34,3
+30 36,8                27,6  24,5                                                                                  34,4             25,6
+                       27,2  24,3                                                                                  27,8          20,0      23,4
+                                                                                                             22,4                         16,7
+20                                                                                                           23,4
+
+10
+
+0                2011  2013  2015                                                                            2017  2020          2022     2024
+           2009
+
+                       Nacido(a) fuera de Chile                                                              Nacido(a) en Chile
+
+* Al 95% de confianza, las diferencias con respecto al 2024 SON estadísticamente significativas para todos los años en ambas categorías, excepto para
+los Nacidos(as) fuera de Chile en 2013, 2015, 2017 y 2022. Además, las diferencias entre las categorías Nacido(a) en Chile y Nacido(a) fuera de Chile
+SON significativas para los años 2020, 2022 y 2024.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2009 - 2024.
+5. Pobreza multidimensional
+Principales cambios en la metodología de medición
+de la pobreza multidimensional
+
+    1. Se igualan las ponderaciones de cada dimensión: cada dimensión pesa 20%.
+         Con esto la dimensión de Redes y Cohesión Social aumenta su ponderación de 10%
+         a 20%.
+
+    2. Aumenta el número de indicadores, manteniendo la estructura de cinco
+         dimensiones: cada dimensión aumenta el número de indicadores de 3 a 4,
+         llegando a 20 en total, y a cada uno se le asigna un peso relativo de 5%.
+
+    3. Cambios a nivel de indicadores: Se modifica la definición de algunos indicadores,
+         volviéndolos más exigentes. Se eliminan algunos indicadores y se agregan
+         indicadores nuevos.
+
+    4. Umbral de pobreza: El hogar se define en pobreza multidimensional si es carente
+         en 25% o más de los indicadores, lo que es equivalente a ser carente en más de
+         una dimensión completa.
+Pobreza multidimensional
+
+Educación (20%)          Salud (20%)             Trabajo y            Vivienda y  Redes y Cohesión
+                                            Seguridad social      Entorno (20%)      social (20%)
+            Asistencia         Atención de
+              escolar                salud          (20%)             Déficit     Apoyo
+                                                                  cuantitativo
+        Rezago escolar                               Ocupación y
+                                                      subempleo
+           Escolaridad
+                         Acceso a           Informalidad             Déficit      Trato igualitario
+          Aprendizaje    alimentos                                cualitativo
+          escolar en el
+       establecimiento    Acceso a salud      Jubilación           Accesibilidad    Seguridad
+                             preventiva                           Contaminación
+                                            Participación                         Conectividad
+                         Apoyo en cuidado   por cuidados                               digital
+                          de personas con
+
+                             dependencia
+                               funcional
+Pobreza multidimensional
+Porcentaje y número de personas según situación de pobreza
+multidimensional, 2024
+
+(Porcentaje, personas)
+
+17,7%
+
+       Pobreza multidimensional: 3.472.261 personas.
+       Fuera de pobreza multidimensional: 16.165.763 personas.
+
+                 82,3%
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024 esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares)
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población,
+2022-2024
+
+Metodología 2015 y 2024
+
+(Porcentaje, personas)
+
+  60
+
+50
+
+40
+
+30
+
+20                                                                20,0  17,7
+
+    16,9  14,6
+
+10
+
+0                                                                 Metodología 2024
+                                     Metodología 2015
+
+                                                       2022 2024
+
+* Al 95% de confianza las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas metodologías.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según área, 2022-2024
+
+(Porcentaje, personas según área)
+
+  60
+
+50
+
+40
+
+30                                                                25,0
+20 19,4 17,3
+                                                                               20,8
+
+10
+
+0                                                                       Rural
+                                               Urbana
+
+                                                       2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Las
+diferencias entre las categorías Urbana y Rural SON significativas para cada año.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según región, 2024
+
+(Porcentaje, personas según región)
+
+      60
+
+50
+
+40
+
+30
+
+         22,2        20,2             19,7
+
+20 18,7        17,3        17,0 15,9        17,9        17,0 15,5 15,9                                                      16,3             17,7
+                                                                                                                                        6,1
+                                                  13,7                  14,4                                                      12,1
+
+10
+
+0
+
+ * Al 95% de confianza, las diferencias entre las regiones y el promedio nacional SON estadísticamente significativas para
+ todas las regiones excepto: Arica y Parinacota, Antofagasta, Coquimbo, Valparaíso, O’Higgins, Ñuble y Los Lagos.
+ * Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+ información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+ * Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según sexo, 2022-2024
+
+(Porcentaje, personas según sexo)
+
+ 60
+
+50
+
+40
+
+30
+
+    19,6                                                                    20,5           18,0
+
+20                                                         17,3
+
+10
+
+0                                                                                 Mujeres
+                                                  Hombres
+
+                                                                 2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Las
+diferencias entre Hombres y Mujeres SON estadísticamente significativas en 2022, mientras que para 2024 NO SON
+significativas.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según grupo de edad, 2022-2024
+
+(Porcentaje, personas según grupo de edad)
+
+    60
+
+50
+
+40
+
+30  26,2
+
+          22,5             21,7 20,1
+
+20                                       18,1             17,5 15,7     16,3 14,9
+                                                    15,4
+
+10
+
+0                          18 a 29 años  30 a 44 años     45 a 59 años  60 años y más
+              0 a 17 años
+
+                                         2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para cada grupo de edad. En
+2022, las diferencias entre los grupos de edad SON significativas, excepto entre: 30 a 44 años y 45 a 59 años. En 2024, las
+diferencias entre los grupos de edad SON significativas excepto entre: 30 a 44 años con 45 a 59 años, y con 60 años y más.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según pertenencia a pueblos indígenas, 2022-2024
+
+(Porcentaje, personas según pertenencia a pueblos indígenas)
+
+  60
+
+50
+
+40
+
+30  26,3
+
+          23,8
+
+20                                                            19,4  17,0
+
+10
+
+0                                                             No pertenece a pueblos indígenas
+                               Pertenece a pueblos indígenas
+
+                                                                                                 2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Las
+diferencias entre las categorías SON estadísticamente significativas para ambos años.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional
+
+Incidencia de la pobreza multidimensional en la población
+según lugar de nacimiento, 2022-2024
+
+(Porcentaje, personas según lugar de nacimiento)
+
+  60
+
+50
+
+40
+
+    32,1
+
+30        27,6
+
+20                                                                                                         18,9  16,8
+
+10
+
+0                                                                                                          Nacido(a) en Chile
+                                  Nacido(a) fuera de Chile
+
+                                                            2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Las
+diferencias entre las categorías Nacido(a) en Chile y Nacido(a) fuera de Chile SON estadísticamente significativas para ambos años.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+Pobreza multidimensional                                                                                                   de
+Porcentaje de hogares carentes según indicadores
+pobreza multidimensional, 2022-2024
+
+(Porcentaje, hogares)
+
+Dimensión                                          Indicador                   2022  2024
+
+                       Asistencia escolar                                      1,3   1,2
+
+Educación              Rezago escolar                                          1,6   1,2
+                       Escolaridad                                             17,2  15,1
+
+                       Aprendizaje escolar en el establecimiento               7,1   5,2
+
+                       Atención de salud                                       6,1   6,0
+
+Salud                  Acceso a alimentos                                      16,6  14,6
+                       Acceso a salud preventiva                               11,1  8,2
+
+                       Apoyo en cuidado de personas con dependencia funcional  3,3   5,5
+
+                       Ocupación y subempleo                                   20,9  21,9
+
+Trabajo y Seguridad Informalidad                                               31,4  28,8
+                                                                               9,2   6,4
+social                 Jubilación
+
+                       Participación por cuidados                              12,9  11,3
+
+                       Déficit cuantitativo                                    6,2   4,9
+
+Vivienda y Entorno Déficit cualitativo                                         18,1  17,4
+                                Accesibilidad                                  7,1   7,0
+
+                       Contaminación                                           10,5  9,4
+
+                       Apoyo                                                   10,5  11,5
+
+Redes y Cohesión       Trato igualitario                                       17,6  17,9
+         social        Seguridad                                               30,0  28,2
+
+                       Conectividad digital                                    19,1  14,0
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para todos los indicadores,
+excepto: Asistencia escolar, Atención de salud, Accesibilidad y Trato igualitario.
+* Se excluye del índice de pobreza multidimensional aquellos hogares, y sus integrantes, para los cuales no se dispone de
+información completa (en 2024, esto equivale a 2,45% para el caso de personas, y de 2,11% para el caso de hogares).
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022-2024.
+6. Pobreza severa
+Indicador de pobreza severa
+
+ o La Comisión Asesora Presidencial recomendó a las autoridades denominar “pobreza severa” a
+     aquella medida que cuantifica a la población y a los hogares que se encuentran
+     simultáneamente en situación de pobreza por ingreso y de pobreza multidimensional.
+
+ o Este indicador ya era publicado por el Ministerio de Desarrollo Social y Familia como parte de la
+     entrega inicial de resultados de la Encuesta Casen, bajo la etiqueta “descomposición de la
+     pobreza multidimensional según pobreza por ingresos”.
+
+ o La Comisión menciona que estos hogares se encuentran “en una situación más compleja y
+     severa de pobreza” y que “enfrentan una mayor probabilidad de estar en pobreza crónica, es
+     decir, en situación de pobreza de largo plazo” que, para ser abordada, requiere de una oferta
+     integrada de políticas públicas.
+
+ o A partir de la Encuesta Casen 2024, el indicador adopta formalmente el nombre de “pobreza
+     severa” y se incorpora como parte oficial del conjunto de medidas de pobreza del país.
+
+ o Dada la disponibilidad de estimaciones para la medida de pobreza multidimensional, es posible
+     calcular el indicador a partir de 2022.
+Pobreza severa
+Incidencia de la pobreza severa en la población,
+2022-2024
+
+(Porcentaje, personas)
+
+50
+
+45
+
+40
+
+35
+
+30
+
+25
+
+20
+
+15
+
+10
+
+5 7,8                                                   6,1
+                                                       2024
+0
+                                                 2022
+
+* Al 95% de confianza, la diferencia entre 2022 y 2024 ES estadísticamente significativa.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la
+población en 2024).
+
+ Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa
+Porcentaje y número de personas según situación de pobreza
+severa, 2024
+
+(Porcentaje, personas)
+
+                                                            6,1
+                                                      (1.193.010)
+
+                                      %
+
+                              93,9
+                        (18.445.014)
+
+                        %
+
+                                      Pobreza severa  Fuera de la pobreza severa
+
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la
+población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Pobreza severa
+Incidencia de la pobreza severa en la población según
+área, 2022-2024
+
+(Porcentaje, personas según área)
+
+ 50
+
+40
+
+30
+
+20
+
+10
+
+    7,5          5,8             10,8 8,4
+                                                Rural
+0
+
+         Urbana
+
+                      2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Tanto
+para 2022 como para 2024, la diferencia entre el área Urbana y Rural ES estadísticamente significativa.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la
+población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa                                                                                                             según
+Incidencia de la pobreza severa en la población
+región, 2022-2024
+
+(Porcentaje, personas según región)
+
+Región                                                                                                       2022  2024
+
+Arica y Parinacota                                                                                           10,6  7,5
+
+Tarapacá                                                                                                     14,2  9,0
+
+Antofagasta                                                                                                  8,9   6,4
+
+Atacama                                                                                                      7,7   6,9
+
+Coquimbo                                                                                                     8,6   7,0
+
+Valparaíso                                                                                                   7,2   5,7
+
+Metropolitana                                                                                                7,7   5,5
+
+O'Higgins                                                                                                    8,2   6,2
+
+Maule                                                                                                        7,9   6,1
+
+Ñuble                                                                                                        7,3   6,9
+
+Biobío                                                                                                       6,3   6,2
+
+La Araucanía                                                                                                 10,5  8,6
+
+Los Ríos                                                                                                     7,1   6,5
+
+Los Lagos                                                                                                    7,4   5,7
+
+Aysén                                                                                                        4,6   4,5
+
+Magallanes                                                                                                   1,9   1,5
+
+Total                                                                                                        7,8   6,1
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas, excepto en las regiones de:
+Atacama, Coquimbo, Ñuble, Biobío, Los Ríos, Aysén y Magallanes.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar.
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la
+población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa
+
+Incidencia de la pobreza severa en la población según sexo,
+2022 - 2024
+
+(Porcentaje, personas según sexo)
+
+ 50
+
+40
+
+30
+
+20
+
+10
+
+    7,3           5,7             8,4           6,4
+
+0
+
+         Hombres                       Mujeres
+
+                       2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas tanto para Hombres como
+Mujeres. Tanto para 2022 como para 2024, la diferencia entre Hombres y Mujeres ES estadísticamente significativa.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la
+población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa
+
+Incidencia de la pobreza severa en la población según grupo
+de edad, 2022-2024
+
+(Porcentaje, personas según grupo de edad)
+
+ 50
+
+40
+
+30
+
+20
+
+10                        12,8 9,8      7,7 6,2                  7,1 5,3                                      6,0 5,0         4,8 3,7
+             13,6 10,0    4 a 17 años  18 a 29 años            30 a 44 años                                  45 a 59 años  60 años y más
+                                                           2024
+ 0                                                   2022
+              0 a 3 años
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para cada grupo de edad. En 2024, las diferencias con
+respecto al total nacional (6,1%) en cada grupo de edad SON estadísticamente significativas, excepto para el grupo de 18 a 29 años.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa
+Incidencia de la pobreza severa en la población según
+pertenencia a pueblos indígenas, 2022-2024
+
+(Porcentaje, personas según pertenencia a pueblos indígenas)
+
+50
+
+40
+
+30
+
+20
+
+10
+
+    11,3  9,7                                                                                                7,5
+
+                                                                                                                  5,6
+
+0                                                                                                            No pertenece a pueblos indígenas
+                              Pertenece a pueblos indígenas
+
+                                                             2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Tanto para 2022 como para
+2024, la diferencia entre las categorías de pertenencia a pueblos indígenas ES estadísticamente significativa.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+Pobreza severa
+Incidencia de la pobreza severa en la población según
+lugar de nacimiento, 2022-2024
+
+(Porcentaje, personas según lugar de nacimiento)
+
+50
+
+40
+
+30
+
+20
+
+10
+
+    14,0  11,8
+
+                                                                                                             7,3  5,6
+
+0                                                                                                            Nacido(a) en Chile
+                                  Nacido(a) fuera de Chile
+
+                                                                                            2022 2024
+
+* Al 95% de confianza, las diferencias entre 2022 y 2024 SON estadísticamente significativas para ambas categorías. Tanto en 2022 como en
+2024, la diferencia entre las categorías Nacido(a) en Chile y Nacido(a) fuera de Chile ES estadísticamente significativa.
+* Se excluye servicio doméstico puertas adentro y su núcleo familiar
+* Se excluye a las personas que no tienen información completa en el índice de pobreza multidimensional (2,45% de la población en 2024).
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuestas Casen 2022 - 2024.
+           Anexo:
+      Innovaciones
+de la Encuesta Casen
+Innovaciones de la Encuesta Casen 2024
+
+   Actualización del submódulo de pensiones
+
+   o El submódulo de pensiones del cuestionario de la Encuesta Casen tiene por objetivo
+       recolectar información sobre los ingresos que reciben las personas por concepto de pensión o
+       jubilación. Se obtiene información respecto de: pensión de vejez, pensión de invalidez,
+       pensión de sobrevivencia o montepío, pensión de orfandad y las pensiones por leyes
+       especiales, entre otras.
+
+   o La Encuesta Casen captura adecuadamente los montos totales de los ingresos por
+       concepto de pensiones y jubilaciones; sin embargo, históricamente se han observado
+       diferencias sistemáticas entre la información proveniente de registros
+       administrativos y la obtenida por la encuesta respecto de la composición de dichos
+       ingresos, especialmente en lo relativo a su desagregación entre pensiones autofinanciadas y
+       aquellas provenientes de aportes del Estado.
+
+   o Por esta razón, durante el proceso de diseño de Casen 2024 se realizó un estudio para
+       mejorar la información que se recolecta respecto de los ingresos por concepto de jubilaciones
+       y pensiones. Como resultado, se introdujeron mejoras al cuestionario que permiten
+       asignar de manera más adecuada las jubilaciones y pensiones al pilar contributivo y
+       no contributivo.
+                 Anexo:
+Ficha técnica de la encuesta
+Ficha técnica de la Encuesta Casen 2024
+
+Organismo responsable Ministerio de Desarrollo Social y Familia.
+
+Organismos ejecutores  • Instituto Nacional de Estadísticas (INE): diseño estadístico.
+                       • Dirección de Estudios Sociales de la Universidad Católica de Chile (DESUC): pruebas cualitativas(1).
+                       • Centro de Microdatos de la Universidad de Chile (CMD): recolección y procesamiento de datos(1).
+                       • Consultores Asociados de Marketing (Cadem): supervisión externa(1).
+
+Organismo asesor       • Panel de expertos y expertas Casen 2024: asesoría en los procesos de diseño, implementación y
+                          evaluación de resultados.
+Cobertura temática
+Población objetivo     • Comisión experta asesora presidencial para la actualización de la medición de la pobreza en Chile: asesoría
+Unidades de análisis      en la definición de nueva metodología de medición de pobreza.
+
+Marco Muestral         • Comisión Económica para América Latina y el Caribe (CEPAL), Programa de Naciones Unidas para el
+                          Desarrollo (PNUD), Instituto Nacional de Estadísticas (INE): apoyo técnico en medición de pobreza.
+
+                       Características sociodemográficas, educación, trabajo, salud, identidades, redes y participación, vivienda,
+                       orientación sexual e identidad de género, ingresos, pobreza por ingresos y pobreza multidimensional.
+                       Hogares que habitan viviendas particulares ocupadas y sus residentes habituales.
+
+                       Personas y hogares.
+
+                       El marco muestral de Casen 2024 fue construido a partir del Marco Muestral de Viviendas 2021 (MMV 2021)
+                       del INE. El MMV 2021 cubre 345 de las 346 comunas del país, excluyendo únicamente la comuna de la
+                       Antártica.
+                       La cobertura del marco muestral de Casen 2024 es nacional, urbana y rural y está conformada por 335
+                       comunas, pues excluye 10 comunas definidas como áreas especiales por el INE, además de algunas
+                       Unidades Primarias de Muestreo (UPM) de otras 11 comunas(2).
+                       Las UPM del marco muestral de Casen 2024 se encuentran estratificadas geográficamente (comunas) y por
+                       áreas (urbana–rural). Además, presentan una estratificación por nivel socioeconómico (NSE) construida a
+                       partir de la clasificación socioeconómica del MMV (actualizada al año 2021) y adecuada especialmente para
+                       esta encuesta.
+
+(1) Adjudicación por licitación pública.
+(2) Quedan excluidas aquellas comunas que, luego de la evaluación operativa del INE, todas sus unidades primarias de muestreo (UPM)
+
+     quedaron clasificadas como áreas especiales. Estas comunas son: Ollagüe, Juan Fernández, Isla de Pascua, Cochamó, Chaitén,
+     Futaleufú, Hualaihué, Palena, Guaitecas y O'Higgins. Así también, se excluyen algunas UPM consideradas como áreas especiales en
+     las comunas de: General Lagos, Colchane, Tortel y Cabo de Hornos.
+Ficha técnica de la Encuesta Casen 2024
+
+Representatividad      Nacional.
+Diseño de la muestra   Áreas geográficas urbana y rural.
+                       Regional (para las 16 regiones del país).
+Error muestral
+                       Diseño probabilístico, estratificado y bietápico, donde los estratos muestrales están conformados por la
+                       combinación Comuna-Área-Nivel Socioeconómico(3), las UPM son conglomerados de viviendas y la
+                       unidad final de selección es la vivienda.
+                       La variable de interés para la determinación del tamaño muestral es la tasa de pobreza por ingresos
+                       estimada en Casen 2022, utilizando la metodología 2013.
+                       * A nivel nacional, los errores muestrales esperados se fijaron en 0,3% para el error absoluto y en
+                       3,9% para el error relativo. En el ámbito regional, se estableció que los errores absolutos no deben
+                       exceder el 2,4%, mientras que los errores relativos no deben superar el 46,9%.
+                       * Los errores efectivos obtenidos a nivel nacional son de 0,2% en el caso del error absoluto y de 4,5%
+                       en el relativo. A nivel regional, los errores absolutos presentan un rango de 0,4% en la Región
+                       Metropolitana a 1,8% en la Región de Arica y Parinacota, mientras que los errores relativos presentan
+                       un rango que va desde 11,4% en la Región Metropolitana y La Araucanía, a 35,5% en la Región de
+                       Magallanes.
+
+Período de trabajo de  Por su parte, los errores efectivos asociados a la tasa de pobreza por ingresos utilizando la metodología
+campo                  2024 son: a nivel nacional de 0,4% en el caso del error absoluto y de 2,3% en el relativo. A nivel
+Modo de aplicación     regional, los errores absolutos presentan un rango de 0,7% en la Región Metropolitana a 2,5% en la
+                       Región de Tarapacá, mientras que los errores relativos presentan un rango de 5,4% en la Región
+Informante             Metropolitana, a 15,4% en la Región de Aysén.
+
+                       01 de noviembre 2024 – 02 de febrero 2025.
+
+                       Entrevista cara a cara asistida mediante dispositivo móvil (Computer-Assisted Personal Interviewing,
+                       CAPI).
+                       Integrante del hogar de 18 años o más, que conozca la información de las personas que residen
+                       habitualmente en la vivienda.
+
+(3) El Nivel Socioeconómico (NSE) de las UPM fue determinado por el INE. Para mayor detalle ver: Metodología Diseño Muestral Casen
+2022
+Ficha técnica de la Encuesta Casen 2024
+
+Resultados del trabajo  Tasa de logro objetivo: 104,0%
+de campo                Tasa de respuesta: 74,1%
+                        Tasa de rechazo: 9,3%
+Tamaños logrados        Tasa de cooperación: 88,4%
+                        Tasa de contacto: 83,8%
+Supervisiones           Tasa de elegibilidad: 91,1%
+Tiempo de entrevista    Viviendas: 77.618 viviendas
+Otros                   Hogares: 78.654 hogares
+                        Personas: 218.367 personas
+                        Núcleos: 92.485 núcleos
+                        Servicio Doméstico Puertas Adentro (SDPA): 107 personas
+                        23,8% supervisión interna CMD y 7,8% supervisión externa Cadem(4).
+                        Mediana de 56 minutos y media de 1 hora y 2 minutos (hogar de 3 personas)(5).
+
+                        Bases  de               datos          anonimizadas       de         acceso                                          público.
+                                                              de los informantes  (nombres,  direcciones,                                teléfonos).
+                        Se excluyen identificadores directos
+
+                        Entrevista voluntaria.
+
+(4) Porcentaje de hogares logrados que presentan supervisión de entrevistas indirecta. Este proceso consiste en una reentrevista con un
+    cuestionario reducido que verifica protocolos de aplicación e incluye la comparación de respuestas a preguntas relevantes del
+    instrumento.
+
+(5) El tamaño promedio de los hogares según la Encuesta Casen 2024 es de 2,8 personas.
+Ficha técnica de la Encuesta Casen 2024
+
+Personas y hogares en la muestra lograda por área según región
+
+           Región   Urbana        Personas         Total                                             Urbana        Hogares         Total
+                           7.908     Rural              8.535                                               2.579     Rural             2.795
+Arica y Parinacota         9.200              627       9.732                                               2.896             216       3.093
+Tarapacá                                      532                                                           3.287             197       3.505
+Antofagasta              10.011               594     10.605                                                2.965             218       3.257
+Atacama                    8.507              791       9.298                                               2.808             292       3.638
+Coquimbo                   8.145           2.140                                                            7.130             830       8.415
+Valparaíso                                 3.619      10.285                                                               1.285
+Metropolitana            19.332            2.523      22.951                                              13.315              836     14.151
+O'Higgins                38.135            4.092      40.658                                                3.783          1.541        5.324
+Maule                    10.498            4.456      14.590                                                3.846          1.732        5.578
+Ñuble                    10.201            2.797      14.657                                                2.436          1.060        3.496
+Biobío                                     3.828                                                            6.748          1.376        8.124
+La Araucanía               6.595           4.512        9.392                                               3.778          1.680        5.458
+Los Ríos                 18.619            2.734      22.447                                                2.412          1.021        3.433
+Los Lagos                                  3.149      14.457                                                3.051          1.229        4.280
+Aysén                      9.945           1.040                                                            1.273             480       1.753
+Magallanes                 6.433              526       9.167                                               2.125             229       2.354
+Total                      8.194        37.960        11.343                                                            14.222
+                           3.218                                                                         64.432                      78.654
+                           5.466                        4.258
+                      180.407                           5.992
+                                                   218.367
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Personas y hogares expandido por área según región
+
+           Región      Urbana       Personas            Total                                         Urbana       Hogares          Total
+                          240.793      Rural             261.967                                           78.453     Rural             85.845
+Arica y Parinacota        388.110          21.174        408.188                                                           7.392
+Tarapacá                  695.663          20.078        719.381                                         122.636           7.095      129.731
+Antofagasta               293.137          23.718        320.250                                         227.410           8.141      235.551
+Atacama                   727.492          27.113        883.306                                         101.060           9.454      110.514
+Coquimbo                                 155.814                                                         249.731         58.959       308.690
+Valparaíso             1.865.039         166.137      2.031.176                                          677.576         59.072       736.648
+Metropolitana          8.127.971         312.081      8.440.052                                       2.838.738         102.048    2.940.786
+O'Higgins                                248.692      1.028.597                                          276.450         93.615       370.065
+Maule                     779.905        293.372      1.175.652                                          327.623        112.249       439.872
+Ñuble                     882.280        149.496                                                         135.685         55.943       191.628
+Biobío                    372.987        183.781         522.483                                         539.611         64.494       604.105
+La Araucanía           1.504.051         287.462      1.687.832                                          279.108        103.914       383.022
+Los Ríos                  746.129        111.330      1.033.591                                          111.239         40.409       151.648
+Los Lagos                 301.916        228.383                                                         252.387         87.427       339.814
+Aysén                     685.557          19.509        413.246                                                           8.732
+Magallanes                                 14.244        913.940                                           35.434          6.021        44.166
+Total                       89.053                       108.562                                           65.065     824.965           71.086
+                          169.215    2.262.384           183.459                                     6.318.206                    7.143.171
+                    17.869.298                     20.131.682
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Precisión de las estimaciones de porcentaje de la población en situación de pobreza por ingresos (metodología
+2013) por área, 2024.
+
+                                                  Casen 2024
+
+Nivel     Estadísticos                   Pobreza  Pobreza no  Pobreza                                                                                                     No pobreza
+                                         extrema    extrema
+                                                                                                                                                                             95,1%
+          Estimación                       1,5%   3,4%        4,9%                                                                                                            0,1%
+          Error estándar                   0,1%                                                                                                                              94,9%
+Nacional                                   1,4%   0,1%        0,1%                                                                                                           95,3%
+ Urbana   95% de intervalo de              1,6%                                                                                                                              95,4%
+          confianza            Inferior    1,4%   3,2%        4,7%                                                                                                            0,1%
+  Rural                        Superior    0,1%                                                                                                                              95,2%
+          Estimación                       1,3%   3,6%        5,1%                                                                                                           95,7%
+          Error estándar       Inferior    1,5%                                                                                                                              92,5%
+                               Superior    2,3%   3,2%        4,6%                                                                                                            0,3%
+          95% de intervalo de              0,2%                                                                                                                              91,8%
+          confianza            Inferior    1,9%   0,1%        0,1%                                                                                                           93,2%
+                               Superior    2,7%
+          Estimación                              3,0%        4,3%
+          Error estándar
+                                                  3,4%        4,8%
+          95% de intervalo de
+          confianza                               5,2%        7,5%
+
+                                                  0,3%        0,3%
+
+                                                  4,7%        6,8%
+
+                                                  5,8%        8,2%
+
+ Nota: Las medidas de precisión se presentan respecto de la estimación de pobreza por ingresos metodología 2013, debido a que esta es la variable utilizada en el diseño
+ muestral de la encuesta.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Precisión de las estimaciones de porcentaje de la población en situación de pobreza por ingresos (metodología 2013)
+
+por región, 2024
+
+                                                                                                              Casen 2024
+
+Nivel                         Estadísticos                                                           Pobreza  Pobreza no  Pobreza                                        No pobreza
+                                                                                                     extrema    extrema
+
+                  Estimación                                                                         2,7%     5,0%        7,7%                                           92,3%
+
+Arica y           Error estándar                                                                     0,4%     0,7%        0,9%                                           0,9%
+
+Parinacota 95% de intervalo de              Inferior                                                 1,9%     3,8%        6,1%                                           90,3%
+
+                  confianza                 Superior                                                 3,7%     6,6%        9,7%                                           93,9%
+
+                  Estimación                                                                         2,0%     5,5%        7,5%                                           92,5%
+
+Tarapacá          Error estándar            Inferior                                                 0,3%     0,6%        0,8%                                           0,8%
+                  95% de intervalo de                                                                1,4%     4,4%        6,1%                                           90,7%
+
+                  confianza                 Superior                                                 2,7%     6,9%        9,3%                                           93,9%
+
+                  Estimación                                                                         1,8%     3,2%        5,0%                                           95,0%
+
+Antofagasta Error estándar                  Inferior                                                 0,3%     0,4%        0,5%                                           0,5%
+                       95% de intervalo de                                                           1,3%     2,5%        4,1%                                           93,9%
+
+                  confianza                 Superior                                                 2,6%     4,1%        6,1%                                           95,9%
+
+                  Estimación                                                                         1,7%     3,8%        5,6%                                           94,4%
+
+Atacama           Error estándar            Inferior                                                 0,3%     0,5%        0,6%                                           0,6%
+                  95% de intervalo de                                                                1,2%     2,9%        4,5%                                           93,1%
+
+                  confianza                 Superior                                                 2,4%     5,0%        6,9%                                           95,5%
+
+                  Estimación                                                                         1,7%     5,0%        6,7%                                           93,3%
+
+Coquimbo          Error estándar            Inferior                                                 0,2%     0,5%        0,6%                                           0,6%
+                  95% de intervalo de                                                                1,3%     4,0%        5,6%                                           92,1%
+
+                  confianza                 Superior                                                 2,3%     6,1%        7,9%                                           94,4%
+
+Nota: Las medidas de precisión se presentan respecto de la estimación de pobreza por ingresos metodología 2013, debido a que esta es la variable utilizada en el diseño
+muestral de la encuesta.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Precisión de las estimaciones de porcentaje de la población en situación de pobreza por ingresos (metodología 2013)
+
+por región, 2024
+
+                                                                                                              Casen 2024
+
+Nivel                         Estadísticos                                                           Pobreza  Pobreza no  Pobreza                                        No pobreza
+                                                                                                     extrema    extrema
+
+                  Estimación                                                                         1,3%     3,4%        4,7%                                           95,3%
+
+Valparaíso        Error estándar              Inferior                                               0,1%     0,3%        0,3%                                           0,3%
+                  95% de intervalo de                                                                1,0%     2,9%        4,1%                                           94,6%
+
+                  confianza                   Superior                                               1,6%     4,0%        5,4%                                           95,9%
+
+                  Estimación                                                                         1,0%     2,3%        3,3%                                           96,7%
+
+Metropolitana Error estándar                  Inferior                                               0,1%     0,2%        0,2%                                           0,2%
+                         95% de intervalo de                                                         0,8%     2,0%        2,9%                                           96,3%
+
+                  confianza                   Superior                                               1,2%     2,6%        3,7%                                           97,1%
+
+                  Estimación                                                                         1,8%     3,3%        5,1%                                           94,9%
+
+O’Higgins         Error estándar              Inferior                                               0,2%     0,3%        0,4%                                           0,4%
+                  95% de intervalo de                                                                1,4%     2,7%        4,3%                                           94,1%
+
+                  confianza                   Superior                                               2,4%     4,0%        5,9%                                           95,7%
+
+                  Estimación                                                                         2,6%     5,1%        7,7%                                           92,3%
+
+Maule             Error estándar              Inferior                                               0,3%     0,4%        0,5%                                           0,5%
+                  95% de intervalo de                                                                2,1%     4,4%        6,8%                                           91,3%
+
+                  confianza                   Superior                                               3,3%     5,9%        8,7%                                           93,2%
+
+                  Estimación                                                                         2,7%     5,3%        8,0%                                           92,0%
+
+Ñuble             Error estándar              Inferior                                               0,3%     0,5%        0,6%                                           0,6%
+                  95% de intervalo de                                                                2,1%     4,4%        6,9%                                           90,8%
+
+                  confianza                   Superior                                               3,4%     6,3%        9,2%                                           93,1%
+
+Nota: Las medidas de precisión se presentan respecto de la estimación de pobreza por ingresos metodología 2013, debido a que esta es la variable utilizada en el diseño
+muestral de la encuesta.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Precisión de las estimaciones de porcentaje de la población en situación de pobreza por ingresos por región
+
+(metodología 2013), 2024
+
+                                                                                                              Casen 2024
+
+Nivel                     Estadísticos                                                               Pobreza  Pobreza no  Pobreza                                        No pobreza
+                                                                                                     extrema    extrema
+
+              Estimación                                                                             1,4%     4,1%        5,5%                                           94,5%
+
+Biobío        Error estándar            Inferior                                                     0,2%     0,3%        0,3%                                           0,3%
+              95% de intervalo de                                                                    1,1%     3,5%        4,9%                                           93,9%
+
+              confianza                 Superior                                                     1,7%     4,7%        6,1%                                           95,1%
+
+              Estimación                                                                             3,2%     6,9%        10,1%                                          89,9%
+
+La Araucanía  Error estándar            Inferior                                                     0,3%     0,5%        0,6%                                           0,6%
+                                        Superior                                                     2,6%     6,0%        9,0%                                           88,7%
+              95% de intervalo de                                                                    3,9%     7,9%        11,3%                                          91,0%
+              confianza
+
+              Estimación                                                                             1,7%     3,9%        5,5%                                           94,5%
+
+Los Ríos      Error estándar            Inferior                                                     0,3%     0,4%        0,5%                                           0,5%
+              95% de intervalo de                                                                    1,2%     3,1%        4,6%                                           93,3%
+
+              confianza                 Superior                                                     2,2%     4,8%        6,7%                                           95,4%
+
+              Estimación                                                                             1,3%     2,9%        4,2%                                           95,8%
+
+Los Lagos     Error estándar            Inferior                                                     0,2%     0,4%        0,4%                                           0,4%
+              95% de intervalo de                                                                    0,9%     2,3%        3,5%                                           94,8%
+
+              confianza                 Superior                                                     1,8%     3,7%        5,2%                                           96,5%
+
+              Estimación                                                                             0,9%     2,1%        3,0%                                           97,0%
+
+Aysén         Error estándar            Inferior                                                     0,3%     0,5%        0,5%                                           0,5%
+              95% de intervalo de                                                                    0,5%     1,3%        2,1%                                           95,8%
+
+              confianza                 Superior                                                     1,6%     3,2%        4,2%                                           97,9%
+
+Nota: Las medidas de precisión se presentan respecto de la estimación de pobreza por ingresos metodología 2013, debido a que esta es la variable utilizada en el diseño
+muestral de la encuesta.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+Ficha técnica de la Encuesta Casen 2024
+
+Precisión de las estimaciones de porcentaje de la población en situación de pobreza por ingresos (metodología 2013)
+por región, 2024
+
+                                                    Casen 2024
+
+Nivel       Estadísticos                   Pobreza  Pobreza no  Pobreza                                                                                                   No pobreza
+                                           extrema    extrema
+                                                                                                                                                                             97,5%
+Magallanes  Estimación           Inferior    0,9%   1,6%        2,5%                                                                                                          0,5%
+  Nacional  Error estándar       Superior    0,2%   0,4%        0,5%                                                                                                         96,5%
+                                             0,5%   1,0%        1,7%                                                                                                         98,3%
+            95% de intervalo de  Inferior    1,5%   2,5%        3,5%                                                                                                         95,1%
+            confianza            Superior    1,5%   3,4%        4,9%                                                                                                          0,1%
+                                             0,1%   0,1%        0,1%                                                                                                         94,9%
+            Estimación                       1,4%   3,2%        4,7%                                                                                                         95,3%
+            Error estándar                   1,6%   3,6%        5,1%
+
+            95% de intervalo de
+            confianza
+
+ Nota: Las medidas de precisión se presentan respecto de la estimación de pobreza por ingresos metodología 2013, debido a que esta es la variable utilizada en el diseño
+ muestral de la encuesta.
+
+Fuente: Elaboración del Ministerio de Desarrollo Social y Familia, con base en Encuesta Casen 2024.
+

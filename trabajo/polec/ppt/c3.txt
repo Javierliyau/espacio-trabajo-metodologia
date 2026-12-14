@@ -1,0 +1,507 @@
+# Parte V Políticas Coyunturales. la Política Monetaria.pptx (65 slides) mod=2026-11-26 20:58:23
+
+## S1
+Parte V: Las Políticas económicas coyunturales. Problemas macroeconómicos y Políticas específicas. Discusión teórica y análisis de aplicaciones. Teorías y experiencias
+Política monetaria
+Política fiscal
+Política financiera
+Política cambiaria
+
+## S2
+POLITICA MONETARIA
+Víctor Salas Opazo
+
+## S3
+Víctor Salas Opazo
+3
+Definición de Política Monetaria
+Es el manejo de la oferta monetaria. 
+
+Luego se trata de controlar la cantidad de dinero existente en la economía y la liquidez del sistema.
+
+## S4
+Dinero y sociedad
+El dinero es una convención social (dinero fiduciario que no tiene valor intrínseco)
+
+Nadie discute que un peso (moneda o billete) vale un peso. 
+
+Existe el acuerdo social de que solo el Banco Central los pone a disposición de la economía.
+
+## S5
+Definiciones del dinero
+El dinero es un activo, líquido por excelencia, que tiene varias funciones en la economía:
+Como medio de cambio, para realizar transacciones de bienes y servicios y activos
+para atesorar o depósito de valor, pero imperfecto por la inflación que hace perder su valor al dinero atesorado (bajo el colchón, en la caja fuerte y similares)
+como unidad de cuenta, sirve como patrón para medir las transacciones económicas
+Las propiedades de un activo son 
+Rentabilidad, el rendimiento que ofrece por disponer del dinero (1+r)
+Riesgo, es la diferencia entre los rendimientos ofrecidos y los entregados. Alto riesgo es cuando es baja la probabilidad de cumplimiento de los rendimientos ofrecidos
+Liquidez, es la posibilidad de disposición inmediata del dinero. En ese caso es difícil conseguir altas rentabilidades, son bajas o ninguna. 
+
+En el caso del dinero, no se negocia el valor del activo: un peso vale un peso. Dinero sirve para realizar transacciones indirectas y evitar el trueque. 
+Vendes tus factores o productos y obtienes dinero y compras bs de consumo
+
+## S6
+Víctor Salas Opazo
+6
+Funciones del Dinero
+Unidad de cuenta
+
+Medio de pago
+
+Medio de atesoramiento
+
+## S7
+Víctor Salas Opazo
+7
+Mercado Monetario
+Oferta de Dinero, Oferta Monetaria
+
+Es una responsabilidad de la autoridad monetaria.
+Se crea a partir de la Base Monetaria, dinero duro o Emisión que realiza, normalmente el Banco Central de una economía
+
+En economía cerrada corresponde al Crédito Interno
+
+En economía abierta corresponde al Crédito Interno más las Reservas Internacionales.
+
+## S8
+Víctor Salas Opazo
+8
+Demanda de Dinero
+Motivos para demandar dinero:
+
+Motivo transacción depende del Y
+Motivo Precaución depende del Y
+Motivo Especulación asociado a la r
+
+## S9
+Víctor Salas Opazo
+9
+Equilibrio del mercado monetario
+Varias alternativas de ajuste:
+Aumento de oferta monetaria provoca un aumento de los precios en el largo plazo sin afectar al PIB de pleno empleo (ajuste clásico/neoclásico) flexibilidad de precios
+Aumento de oferta monetaria aumenta sólo el Producto e Ingreso de la economía (ajuste keynesiano) rigidez de precios
+Ajuste mixto: Disminuye la tasa de interés y aumenta el Producto y suben los Precios
+
+## S10
+Banco Central y la oferta de dinero
+En nuestras sociedades los Bancos Centrales tienen la exclusividad para la creación del dinero.
+Son ellos los que manejan la oferta monetaria de la economía, a eso se le denomina política monetaria
+La Oferta Monetaria se define, operacionalmente, como la suma de los billetes y monedas que están en libre circulación más los depósitos en cuenta corriente bancaria 
+Así,  
+	Ms = B.y M. en l. circulación + Depósitos en cta cte bancaria
+	Ms = Circulante o Efectivo + Depósitos bancarios
+
+## S11
+¿Cómo se crea dinero?
+El Banco Central decide cuanto dinero debe haber en la economía. Es una decisión de política económica (monetaria)
+Como es el único que puede crear dinero entonces el BC genera la Base Monetaria de la economía (B) o dinero duro (H). Esta es Emisión del Banco Central. 
+Esa base monetaria tiene dos destinos. Una parte va a las manos, cajas, bolsillos de las empresas y consumidores para hacer transacciones. La otra parte de la base monetaria se destina a constituir las reservas que el Banco Central le exige tener a los Bancos Comerciales para cubrir los Depósitos en cuenta corriente que abren. Esto en el caso de que sean reservas fraccionarias donde los bancos pueden crear dinero
+
+## S12
+Distribución de la emisión
+Luego,  Emisión = circulante + reservas bancarias
+ caso especial sin circulante   H   =   eD -------  D = (1/e) H ---- 500 = (1/0,2) 100
+		       H = cD + eD
+Donde:
+cD, es el circulante, es decir, la tasa de cash o tasa de circulante x los Depósitos en cuenta corriente que las personas tienen en los bancos comerciales. Indica cuanto circulante tiene la economía 
+eD son las reserva bancarias, calculadas con la tasa de encaje bancario multiplicada por los Depósitos en cuenta corriente que las personas tienen en los bancos comerciales
+ factorizando tenemos:
+                                     H = (c +e) D ---------                D = (1/ (c+e) ) H
+
+## S13
+Depósitos en Cta. Cte. y emisión
+H = (c +e) D 
+Con esta distribución de la base monetaria (emisión del B. Central) se puede calcular el total de Depósitos que puede crear el sistema bancario comercial
+Así 			D =  [1/ (c+e)] H
+Es decir, el sistema bancario puede crear Depósitos en la magnitud del multiplicador, [1/ (c+e)], por la base monetaria (H)
+Se puede estimar el efecto de cuantas veces se crea dinero al aumentar los Depósitos utilizando datos ad hoc
+Si c=0,05 y e=0,20, entonces el multiplicador bancario, [1/ (c+e)], es 4 y si  H = 100, entonces, los bancos comerciales pueden crear dinero (Depósitos  en cuenta corriente) por valor de 400 mil billones de u.m.
+
+## S14
+Emisión y Oferta monetaria
+Entonces, tenemos que el Banco Central emite dinero (H), parte del cual sirve al sistema bancario comercial para crear dinero adicional (D), cuyas magnitudes estarán determinadas por las tasas de encaje (e) y de cash (c) de la economía 
+Luego, la Oferta Monetaria de la economía será como hemos dicho antes 
+                                   Ms = circulante + Depósitos en cta cte.
+			     Ms = cD + D
+Factorizando            Ms = (c+1) D
+
+## S15
+Oferta monetaria y multiplicador de la of.mon
+Factorizando                       Ms = (c+1) D
+Y D lo conocemos y es:     D =  [1/ (c+e)] H
+Reemplazando tenemos
+				      	Ms = [(c+1) / (c+e)] H
+ 	  				Ms = [(0,05+1) / (0,05+0,20)] 100
+					Ms = 4,2 x 100 = 420
+Así, el multiplicador de la oferta monetaria: [(c+1) / (c+e)]  operado con la Base monetaria determina la oferta de dinero en la economía
+
+## S16
+cálculos
+Calculamos la Ms con los datos que tenemos
+Ms = cD + D  
+Si el multiplicador es 4 entonces D = 400
+Si la tasa de cash es 0,05 entonces cD = 0,05 x 400 = 20
+Luego, la Ms = 420 mil billones de u.m.
+la tasa de encaje como instrumento de pol. monetaria
+D =  [1/ (c+e)] H                            
+multiplicador es  entonces D = 
+Si la tasa de cash es 0,05 entonces cD = 0,05 x 400 = 20
+
+## S17
+Síntesis de creación de dinero
+H   =  cD  +  eD   distribución de la emisión entre circulante y reservas
+Bancos comerciales crean dinero, prestando y abriendo depósitos (dinero)
+D =  [1/ (c+e)] H     relación ente depósitos en cuenta corriente y emisión
+
+Ms = [(c+1) / (c+e)] H   oferta monetaria y emisión
+cálculos
+Ms = [(0,05+1) / (0,05+0,20)] 100 = 4,2 x 100 = 420
+Ms = circulante + Depósitos en cta cte.
+Ms = cD + D
+Ms = (c + 1) D         Ms = (c +1) [1/ (c+e)] H -----   Ms = [(c+1) / (c+e)] H 
+Ms = 0,05 x 400 + 400 = 420
+
+## S18
+Banco Central y creación de dinero
+El Banco Central ha utilizado distintos mecanismos para manejar la oferta monetaria. 
+1. Utilizar los agregados monetarios como M1 (money one) que es el circulante + los Depósitos en cuenta corriente bancaria. Puede aumentar la Emisión (H)  para una tasa de cash y encaje dado
+2. Puede utilizar la tasa de encaje, con una emisión y tasa de circulante dado
+3. Puede utilizar un ancla nominal como la tasa de interés de política monetaria (TPM) interviniendo en un mercado bancario específico como el mercado interbancario (overnight) diario de bancos comerciales
+
+## S19
+Mecanismo convencional de creación de dinero
+Una vez que el BC define cual es la tasa de interés que le interesa que exista en la economía entonces interviene en el mercado interbancario diario por medio de Operaciones de Mercado Abierto (OMA), comprando o vendiendo bonos del estado de corto plazo
+Si el BC quiere aumentar la Oferta Monetaria entonces aumenta la emisión o base monetaria y con ese dinero compra bonos en el mercado interbancario. 
+Así, el BC recibe Bonos y entrega dinero, aumentando la Base Monetaria y la Oferta Monetaria
+Opera al revés, si quiere disminuir la Ms. En ese caso vende Bonos y reduce la Emisión y la Ms. El BC entrega Bonos y recibe dinero (H)
+
+## S20
+Mecanismos no convencionales de control de la base monetaria
+También el Banco central utiliza la “ventanilla de descuento”. Los bancos comerciales les piden prestamos al Central en esta ventanilla
+El precio de los recursos es la tasa de descuento, mientras más baja más barato es el dinero base que consiguen y entonces aumenta la base monetaria y la oferta monetaria. En la ventanilla el banco central pone el precio del préstamo y los bancos comerciales deciden cuanto solicitan
+En otros mecanismos “no convencionales” el Banco Central fija la cantidad de préstamos junto con un proceso competitivo de puja entre los bancos comerciales, mediante el cual se determina el precio
+
+## S21
+Quantative easing o relajamiento cuantitativo
+En este caso el BC en vez de comprar bonos de corto plazo, compra títulos a largo plazo y de mayor riesgo, generando mayor cantidad de base monetaria 
+Estas medidas se utilizan cuanto el BC considera que no puede bajar más la TPM (en pandemia estuvo en 0,5%) porque los bancos comerciales no bajarán más la tasa de interés real de la economía y peor aún aumentarán en exceso sus reservas.
+Luego, si el BC quiere aumentar la liquidez utiliza este mecanismo del quantitative easing que se traduce en entregar directamente liquidez al sistema (bancos y empresas) a cambio de bonos + riesgosos y de lp
+
+## S22
+Víctor Salas Opazo
+22
+Metas intermedias
+Una meta intermedia es el manejo de una variable que mediante su valor o la dimensión que logra permite afectar el nivel de los precios
+La metas intermedias o anclas nominales pueden ser:
+Agregados monetarios (Ms)
+Tasa de interés (i)
+Tipo de cambio (tc)
+
+## S23
+Víctor Salas Opazo
+23
+Agregados monetarios
+Es la más clásica de las políticas monetarias. 
+Se utiliza preferentemente cuando los shocks o los golpes que afectan a la economía se originan en la demanda de bienes.
+
+## S24
+Víctor Salas Opazo
+24
+Tasa de interés
+Son más adecuadas cuando se desconoce o no se puede estimar adecuadamente la demanda de dinero (no es estable). 
+Así se controla el rango de error en la aplicación.
+
+## S25
+Víctor Salas Opazo
+25
+Tipo de cambio
+Se usa como meta intermedia cuando se quiere “importar” credibilidad para mantener la estabilidad de los precios
+Una versión extrema es tener una Caja de Conversión 1 a 1 como en Argentina. 
+Pero en este caso el país no tiene política monetaria
+
+## S26
+Víctor Salas Opazo
+26
+Metas operativas
+Son los instrumentos específicos sobre los cuales se actúa y que tienen alguna relación con la meta intermedia, la cual a su vez tiene relación con el objetivo de la política monetaria
+La relación entre las metas operativas y las intermedias normalmente se denominan mecanismos de transmisión de la p.m.
+
+## S27
+Víctor Salas Opazo
+27
+Instrumentos de p.m.
+Operaciones de mercado abierto, OMA
+
+Encaje legal
+
+Servicios de mantenimiento de liquidez
+
+## S28
+Víctor Salas Opazo
+28
+Operaciones de mercado abierto
+Las Operaciones de mercado abierto son el instrumento indirecto más importante de la política monetaria. 
+Comprenden la compra o venta, definitiva o no, de valores públicos con el propósito de expandir o contraer la liquidez de la economía y el volumen de los medios de pago.
+El Banco Central determina periódicamente los lineamientos para estas operaciones en función de las metas de su programa monetario y del desempeño estimado de la economía. 
+Sobre la base de estos lineamientos y del pronóstico de liquidez del sistema financiero, se establecen para períodos más cortos (semanalmente) montos, plazos y monedas o denominaciones de la oferta de valores del Banco.
+
+## S29
+Víctor Salas Opazo
+29
+Omas: Instrumentos operativos del BCCh
+La política monetaria que aplica el Banco Central de Chile tiene como principal instrumento operativo las operaciones de mercado abierto que realiza administrando mes a mes los cupos de licitaciones de sus propios títulos de deuda y colocando o sustrayendo liquidez del mercado interbancario de muy corto plazo, según sea necesario (operaciones de repo y anti-repo, en la jerga internacional), con el objeto de estabilizar la tasa de interés interbancaria (a un día) en torno a su objetivo operativo o instrumental, definido como la tasa de interés de política monetaria.
+
+## S30
+Víctor Salas Opazo
+30
+evolución de la tpm en crisis subprime
+[IMAGEN]
+
+## S31
+Víctor Salas Opazo
+31
+Encaje como instrumento prudencial
+El Encaje Legal constituye un porcentaje de los depósitos u obligaciones que los bancos deben mantener como reserva en el banco central. 
+El encaje legal fue/es aún un instrumento de política monetaria.
+En la actualidad es considerado por los bancos centrales como un instrumento prudencial 
+Sin embargo, la importancia de este instrumento con fines prudenciales, ha disminuido porque, con el desarrollo de los mercados financieros, la escala de otros activos líquidos disponibles para los bancos comerciales se ha incrementado notablemente, incluyendo los activos que el propio banco central puede descontar o aceptar como colateral.  
+Sin embargo, ante la posible aparición de perturbaciones que puedan limitar la liquidez de moneda extranjera en el mercado, los bancos centrales como prestamistas de última instancia dependen en gran medida de sus reservas internacionales para atender esta demanda. 
+Por este motivo, en economías abiertas y más aún en las dolarizadas resulta fundamental la aplicación de un instrumento prudencial como el encaje legal.
+
+## S32
+Víctor Salas Opazo
+32
+Servicios permanentes
+Los Servicios permanentes son generalmente un mecanismo para ofrecer liquidez inmediata y están estructurados normalmente de modo de desalentar su utilización frecuente. 
+Generalmente tienen una tasa de interés penalizada (no existe licitación por tasa), la cual representa el tope máximo en las tasas del mercado monetario, superando, por tanto, a la tasa de intervención del banco central. 
+El servicio de “préstamo tardío” en Inglaterra, el servicio “lombardo” en Alemania, la “ventanilla de descuento” en Estados Unidos y los créditos con garantía del Fondo RAL en Bolivia, son algunos ejemplos de este tipo de mecanismo.
+Los servicios permanentes pueden también adoptar la forma de descuento, esto es, la compra directa de bonos, como en el caso de Inglaterra, donde los bancos de compensación tienen la posibilidad de ofrecer Bonos de Tesorería al banco central para su compra inmediata.
+
+## S33
+Víctor Salas Opazo
+33
+Mantenimiento de liquidez
+En su rol de prestamista de última instancia, el BCCh mantiene una activa participación de apoyo al sistema financiero mediante el otorgamiento de  recursos temporales de corto plazo a través de operaciones de reporto y de créditos. 
+Esto permite al sistema financiero atender el retiro de depósitos del sector privado en los momentos de incertidumbre política y social.
+
+## S34
+Víctor Salas Opazo
+34
+Mecanismos de transmisiónson, como ya dijimos, la relación entre las metas operativas y las intermedias que normalmente se denominan mecanismos de transmisión de la p.m.
+Tasa de interés
+
+Tipo de cambio
+
+Precio de los activos
+
+Crédito
+
+## S35
+Víctor Salas Opazo
+35
+Esquema de mecanismos de transmisión
+
+## S36
+Víctor Salas Opazo
+36
+Transmisión por tasa de interés
+Cuando el banco central decide aplicar una política contractiva reduce la oferta de dinero, ya sea mediante operaciones de mercado abierto o limitando sus créditos, ocasionando un incremento de las tasas de interés. 
+El incremento en el costo del dinero se traduce en una caída de la inversión y en una reducción del consumo, principalmente de bienes durables y del gasto en vivienda, factores que determinan la contracción de la demanda agregada y del producto, y consecuentemente la caída del nivel de precios.
+
+## S37
+Víctor Salas Opazo
+37
+efectos p.m. en tasas de interés en el corto plazo
+Un cambio no anticipado en la tasa de política del BCCh se transmite inmediatamente a otras tasas de corto plazo del mercado monetario. 
+Las tasas interbancarias se ajustan correspondientemente, afectando desde ahí las tasas nominales de captación y colocación a plazos entre 30 y 90 días y, con un poco menos de intensidad, las tasas nominales y reales de los títulos, depósitos y colocaciones hasta un año plazo, donde se destacan los papeles del Banco Central, como los PRBC a 90 días y los PDBC de 360 días. 
+Sin embargo, estas tasas no siempre varían en la magnitud exacta en que lo hace la tasa de política, y, transitoriamente, también puede haber ajustes en los spreads o márgenes entre tasas activas (colocación) y pasivas (depósitos).
+
+## S38
+Víctor Salas Opazo
+38
+Efectos p.m. en tasa de interés de largo plazo e inversión
+Existen quienes sostienen que los agentes económicos toman sus decisiones de inversión sobre la base de la tasa de interés real de largo plazo. 
+Y, como la política monetaria sólo tendría un efecto importante en las tasas de interés de corto plazo del mercado monetario, entonces  tiene un impacto muy reducido en las tasas de interés de largo plazo, especialmente en la tasa de interés real. 
+Así, parecería poco razonable que la política monetaria pueda afectar la actividad económica a través de las tasas de interés.
+
+## S39
+Víctor Salas Opazo
+39
+efectos p.m. en t.i. de largo plazo
+Una alteración en la tasa de política inequívocamente provoca cambios, en el mismo sentido, sobre otras tasas de corto plazo (a pesar de que algunas se ajustan lentamente). Pero el impacto sobre las tasas de interés a plazos más largos puede ser en cualquier dirección. 
+Esto se debe a que dichas tasas de largo plazo se ven afectadas por un promedio de tasas de corto plazo tanto actuales como futuras, de tal forma que el resultado depende de la dirección y de la magnitud del impacto que tiene el cambio en la tasa de política sobre las expectativas acerca del comportamiento futuro de las tasas de interés. 
+Por ejemplo, un aumento en la tasa de política podría generar la expectativa de una reducción futura de las tasas de interés, en cuyo caso las tasas largas podrían hasta caer en respuesta a un aumento en dicha tasa de política. 
+Sin embargo, en situaciones normales tiende a predominar el efecto al alza, aunque claramente de menor cuantía que el incremento en la tasa de política.
+
+## S40
+Víctor Salas Opazo
+40
+T de interés, efecto en el sector real
+En esta discusión hay otros que sostienen que el efecto de política monetaria sobre la inversión existe.
+Taylor (1995), suponiendo expectativas racionales, demuestra que el mecanismo de la tasa de interés es un elemento fundamental para explicar cómo las medidas de política monetaria son transmitidas al sector real de la economía. 
+Al igual que otros autores, coincide en que una política monetaria contractiva incrementa la tasa de interés nominal de corto plazo. 
+Sin embargo, bajo el supuesto de precios constantes y expectativas racionales Taylor concluye que el incremento de la tasa de interés nominal de corto plazo produce una subida de la tasa de interés real de largo plazo. 
+Tasas de interés reales más altas se traducen en menor formación bruta de capital, así como en una caída
+de la acumulación de inventarios, 
+de la inversión en vivienda y
+ del consumo de bienes durables
+Se produce así la contracción de la demanda agregada y los precios.
+
+## S41
+Víctor Salas Opazo
+41
+Transmisión por t de cambio
+Un incremento en las tasas de interés, producto de una política monetaria contractiva, hace de los depósitos domésticos más atractivos que las colocaciones en otros países, lo cual aumenta la demanda por moneda nacional y conduce a su apreciación. 
+Un tipo de cambio apreciado afecta la competitividad del sector transable de la economía y produce una caída de las exportaciones netas y del producto. 
+El menor ingreso disponible se traduce en una contracción de la demanda agregada, seguida de una disminución del nivel de precios internos.
+
+## S42
+Víctor Salas Opazo
+42
+efectos pm en t.c. y activos
+En el caso de economía como la chilena el impacto preciso que tiene una modificación en la tasa de política sobre el tipo de cambio es incierto, debido a que dicho impacto dependerá de las expectativas existentes sobre las tasas de interés y la inflación interna y externa. 
+Estas expectativas, a su vez, se pueden ver influidas por los cambios en las políticas. 
+Sin embargo, si todo lo demás permanece igual, un aumento inesperado en la tasa de política normalmente conduce a una apreciación inmediata del peso (y posiblemente de la UF) frente al dólar. 
+La apreciación se debe al hecho de que el aumento de las tasas de interés internas con relación a las externas aplicadas a activos equivalentes en moneda extranjera, ocasiona que los activos en pesos (y en UF) resulten más atractivos a los inversionistas locales y extranjeros. 
+El tipo de cambio se mueve entonces hacia un nivel en el cual los inversionistas esperan una depreciación futura del peso (y de la UF) que reduce el atractivo de los títulos en esta moneda.
+
+## S43
+Víctor Salas Opazo
+43
+efecto pm en t. c. y sistema cambiario
+Es útil recalcar que los efectos de la política monetaria sobre el tipo de cambio pueden ser más limitados cuando existe una banda cambiaria y regulaciones a la cuenta de capitales.
+A partir de la flexibilización del régimen cambiario, este canal de transmisión ha entrado a operar en forma prácticamente plena en Chile.
+
+## S44
+Víctor Salas Opazo
+44
+Transmisión por precio activos
+Si todo lo demás permanece igual (especialmente las expectativas), un aumento en las tasas de interés también hace bajar los precios de otros valores como las acciones y las propiedades. 
+Esto se debe a que los retornos esperados a futuro se descuentan a una tasa mayor, de tal manera que el valor presente de cualquier fuente de ingresos futura sufre una caída.
+
+## S45
+Víctor Salas Opazo
+45
+Transmisión por crédito
+La contracción de la oferta monetaria conduce a la caída de las reservas bancarias y de los depósitos bancarios.
+Esta menor disponibilidad de fondos prestables se refleja en una menor colocación de cartera, la cual implica una caída de la inversión, el consumo y el producto.
+
+## S46
+El Requerimiento de Capital Contracíclico (RCC)
+En la Reunión de Política Financiera del primer semestre de 2023, el Banco Central de Chile decidió activar el Requerimiento de Capital Contracíclico (RCC) para la banca, estableciendo una magnitud de 0,5% de los activos ponderados por riesgo, con plazo de un año para su implementación. El RCC es una medida macroprudencial que busca fortalecer la resiliencia de la economía frente a riesgos sistémicos en escenarios de estrés severo. Según los expertos restringe el crédito en la economía nacional. En el mercado cambiario se agrega la decisión del Banco Central de aumentar las Reservas internacionales
+
+## S47
+Inflación en Chile en el mediano plazo
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S48
+La Política Monetaria en 2023, con alto IPC.En el IMC de julio 2023 se decía:
+“Durante el mes de julio 2023 el Banco Central mantuvo su política monetaria contractiva en una alta tasa de política monetaria, TPM, de 11,25%, medida con la que aún no se ha conseguido la necesaria reducción de la demanda interna, pese a los fuertes aumentos que han tenido las tasas de interés de la economía (a mayo 2023: consumo, 28,2%, comerciales, 16,09%; y vivienda, 4,29%)”. 
+“La permanencia de una tasa de política monetaria aún contractiva tiene que ver con el comportamiento del IPC sin volátiles, que en mayo 2023 creció en 0.5%, conservando así alta su tasa anualizada, cercana a 10%, observándose con ello, un lento ajuste de la convergencia a la meta del Banco Central, la cual desde luego, no se alcanzará este año”. 
+“La inflación de los precios internos se mantiene también por la persistencia de los factores externos: precios internacionales aún altos con efectos sobre el tipo de cambio”.
+
+## S49
+POLÍTICA MONETARIA CHILE Y USA. IMC septiembre 2024
+Jerome Powell, presidente de la Fed, ha advertido que no se prevén más recortes en la TPM de USA, aunque no lo descartó totalmente.  
+
+El último recorte por parte de la FED en septiembre (-0,5%) estuvo en línea con el dinamismo del mercado laboral en Estados Unidos y la convergencia a la meta del 2%. Se espera que en caso de hacer otro recorte no sea tan agresivo, sino mas bien del 0,25%, al igual que en el caso de Chile.
+
+La Reserva Federal y el Banco Central de Chile están logrando avances hacia sus objetivos de aterrizaje, pero la incertidumbre esta puesta en el contexto geopolítico internacional que puede provocar aumento de precios del petróleo y otros según profundidad del conflicto en MO
+[GRAFICO]
+[OBJ CHART (3)]
+[IMAGEN]
+
+## S50
+INFLACIÓN E IMACEC. 
+IMC septiembre 2024
+El IMACEC de agosto de 2024 varió un 2,3% interanual, en donde destaca el crecimiento de la minería (8,0%). Lo que nos deja en un nuevo nivel de estancamiento, algo más arriba de 2 puntos que en 2023
+
+Se corrigió a la baja el límite superior del intervalo de proyección del PIB (2,25% – 2,75%).
+
+La variación estimada por el ECPE del IPC mensual era del 0,3%, pero el dato observado fue de 0,1%.
+
+IPC acumulado en 12 meses quedó en 4,1%, 0,06% menos que el acumulado de agosto de 4,7%.
+Desde el ECPE se calcula que a diciembre la inflación acumulada debería ubicarse en 4,4%. 
+
+Alzas de cuentas de la luz en octubre serán en promedio del 23%, lo que puede generar nuevas presiones alcistas que lleven a un 4,5 o 4,6% de inflación anual a diciembre
+[GRAFICO]
+[OBJ CHART (3)]
+[IMAGEN]
+
+## S51
+Columnas recientes V. Salas
+Los resultados recientes exigen seguir atentos a la inflación
+El control de precios se vuelve más complejo porque se debe considerar, a la vez, lo que pasa con la actividad productiva y ahí también hemos tenido recientes malas noticias, el IMACEC de septiembre 2024 tuvo crecimiento nulo, lo que seguramente nos permitirá llegar este año a un crecimiento del PIB solo del orden del 2% y con una tasa de desempleo alta, del orden del 8,7%. Víctor Salas | sábado, 9 de noviembre de 2024, 13:19
+​Tenemos un nuevo espacio para controlar la inflación con el tipo de cambio?
+Varios de los factores que afectan al tipo de cambio han tenido variaciones relevantes en las últimas semanas, entre ellos: los cambios en los precios del cobre, del petróleo y de otros productos importados, por los impactos de los recientes conflictos bélicos sobre estos productos; las fluctuantes tendencias en el crecimiento económico de nuestros principales socios comerciales (en exportaciones e importaciones); y las variaciones en las diferencias de tasas de política monetaria entre Chile y EE. UU. Además, se reconocen las intervenciones en el mercado cambiario de Hacienda y Banco Central. Víctor Salas | martes, 8 de octubre de 2024, 07:42
+​“Nuevamente se está estancando la economía y los precios están subiendo”
+La decisión de abrir nuestra economía para que entren los mayores precios del petróleo (evitando un mayor gasto fiscal) generó fuertes efectos inflacionarios en el país. La inflación (anualizada) de estos primeros tres meses ha fluctuado entre 2,8% en enero, a 2,4% en febrero y volvió al 2,8% en marzo y ha subido a 4,0% anualizada, en abril 2026. Lo que demuestra que la política fiscal también puede tener efectos inflacionarios. Víctor Salas | miércoles, 20 de mayo de 2026, 18:33  https://www.diarioestrategia.cl/texto-diario/mostrar/5889508/nuevamente-esta-estancando-economia-precios-estan-subiendo
+
+## S52
+La inflación aún está fuera de control, con expectativas de que tome línea con la meta del 3% en el horizonte de dos años. (IMC de abril 2025
+“En abril de 2025 la inflación subió en 0,2% mensual, por debajo de las expectativas del mercado, ajustando de 4,9% a 4,5% la inflación anualizada. Las principales alzas se observaron en las divisiones de bienes y servicios diversos (1,2%) y vivienda y servicios básicos (0,2%), mientras que vestuario y calzado presentó una disminución de -2,0%. 
+Los aumentos de precios de la producción empujan los costos. Los datos más recientes son de marzo de 2025, donde el Índice de Precios de Productor de Industrias, IPP de Industrias, del INE, que agrupa los sectores de manufactura, minería y electricidad, gas y agua, registró una variación mensual de 0,4%, acumulando un 1,8% en lo que va del año y una variación anualizada de 5,9%, resultados que indican la persistencia de las presiones inflacionarias. El sector de la minería fue el principal impulsor del alza, con una variación mensual de 1,5%, destacando la clase de extracción y procesamiento de cobre, que presentó un aumento de 1,7%. Mientras que el sector de electricidad, gas y agua anotó una variación positiva de 0,2%, con la generación, captación y distribución de energía eléctrica aumentando un 0,3%. Estos datos tienen implicancias en la inflación de corto plazo, ya que, las variaciones en los precios de producción están directamente relacionados con los precios al consumidor, dado que los productores no están dispuestos a absorber la totalidad del incremento de los costos de producción y siempre buscan traspasar los aumentos a la población”.
+
+## S53
+Índice de Precios al Consumidor en variación anual y mensual
+Fuente: Banco Central de Chile
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S54
+Proyecciones
+Desde el ECPE-USACH se estima que la inflación de mayo será de 0,32%, por lo que la inflación en 12 meses a mayo 2025 alcanzaría a 4,52%, vale decir, que el indicador no baja y se mantiene fuera de control, pero estable en el margen de la meta y en línea con la meta del 3% en el horizonte de dos años.
+
+## S55
+DOCUMENTOS RECIENTES
+VER NOTA PEC 23. “Las dificultades de la Política Monetaria para controlar la inflación post Pandemia en Chile”
+Víctor Salas Opazo, Joaquín Núñez y Equipo del Conversatorio de Política Económica, ECPE-USACH, Departamento de Economía, USACH
+https://economia.usach.cl/index.php/informes-y-notas/notas-de-politica-economica
+
+VER IMC de noviembre 2025
+
+## S56
+La Política Monetaria reciente. 2020-2021
+Es sabido que la dinámica macroeconómica de Chile en el período 2020 – 2021 (en pandemia) fue el origen del “recalentamiento” inflacionario en nuestro país. A fines de 2020 y mediados de 2021, el M1 creció en 53,9% interanual, impulsado por grandes aumentos en los saldos de cuentas corrientes de empresas y depósitos a la vista, lo que ocurrió por: la política monetaria expansiva tomada por el BCCh en marzo de 2020 (TPM bajó a su mínimo técnico: 0,5%); los estímulos fiscales de pandemia (IFE universal, bonos y transferencias públicas); y los retiros de los fondos previsionales de las AFP.
+
+## S57
+2022-2023
+El 2022 se combinó la inercia del exceso de gasto interno de 2021 con choques externos severos (guerra Rusia-Ucrania, alza de precios de energía y alimentos), entre otros. La inflación se disparó a tasas de dos dígitos (IPC agosto fue de 14,1% interanual) y a diciembre 2022 fue de +0,3% mensual y 12,8% interanual, resultados logrados con una política monetaria extremadamente contractiva entre 2021 y 2022 con efectos rezagados (el rezago de la política monetaria fue entre 16 y 18 meses), lo que siguió desde 2023 en adelante, período de desaceleración inflacionaria y un primer acercamiento a una normalización en nuestro país.
+
+## S58
+2022-2023 2ª hoja
+Hasta aquí se veía un exitoso control inflacionario al que colaboraba la política fiscal, principalmente la reducción del presupuesto de 2022 en 22,5%. En 2023 se confirmó la tendencia a la baja de la inflación que finalmente en diciembre se situó en 3,9% anual, retornando por primera vez a la meta desde 2021. Varios elementos contribuyeron a este resultado: la disipación del shock de commodities de 2022, la estabilización del tipo de cambio (el peso se apreció respecto al peor momento de 2022), y sobre todo la contracción de la demanda interna debido al ajuste de políticas.
+
+## S59
+Apoyo de la política fiscal
+Junto a esto, la política fiscal de este período mantuvo moderación. El balance fiscal empezó a mejorar, en donde el déficit efectivo de 2023, según Hacienda, fue de 2,4% del PIB. El gobierno se comprometió con una trayectoria fiscal prudente hasta 2025, aunque no se salvó el gasto de posibles presiones, por año electoral. Esta combinación de medidas ayudó a anclar las expectativas inflacionarias del mercado cerca del 3% y facilitar la estabilización del nivel de precios internos.
+
+## S60
+2024
+Pero en 2024 y 2025 la inflación se mantuvo cercana y sobre 4%, dificultando su control. Durante 2024 la inflación se mantuvo contenida entre 4%-5% anual y no pudo bajar a la meta de 3%. Se inició en torno a 5% y terminó el año ligeramente más baja, en 4,5% (dic 2024). La inflación dejó de caer, básicamente por el rezago de la política monetaria, lo que implica que las políticas contractivas de 2023-24 aún no habían impactado de forma plena en la economía local. A la vez, las reducciones de la TPM suavizan el efecto de la contracción de la misma forma que estimulan el gasto interno al bajar las tasas de interés reales, sosteniendo la demanda interna, contrarrestando parcialmente la tendencia a la baja inflacionaria. No obstante, a fines de 2024 surgió cautela al observase aumentos leves en los riesgos para la inflación, por el aumento de costos a nivel nacional e internacional.
+
+## S61
+2025
+En 2025, el consenso (Banco Central y mercado) estima que la inflación seguirá bajando, pero de forma más gradual hacia la meta, proyectando que la inflación anual descenderá a alrededor de 3,8% en diciembre 2025. Esto implica que, por tercer año consecutivo, la meta puntual no se cumpliría estrictamente, aunque sí habría una clara convergencia hacia ella. En conclusión, el manejo óptimo de la TPM en adelante se puede resumir en gradualismo, data-dependencia y firmeza en el objetivo. La TPM debería acompañar la baja inflacionaria, sin apresurarse, probablemente manteniéndose algo contractiva hasta comprobar que la inflación converge a 3%. Si todo evoluciona según lo previsto, hacia fines de 2025 la TPM podría situarse cerca de su neutral nominal (en torno al ~4%), permitiendo a la economía crecer en torno a su tendencia con la inflación ya encarrilada al 3%.
+
+## S62
+2026
+​“Nuevamente se está estancando la economía y los precios están subiendo”
+Archivado en: Columnistas
+Víctor Salas | miércoles, 20 de mayo de 2026, 18:33
+ https://www.diarioestrategia.cl/texto-diario/mostrar/5889508/nuevamente-esta-estancando-economia-precios-estan-subiendo
+
+## S63
+Los datos recientes indican que la economía chilena ha vuelto a estancarse y a tomar aires inflacionarios. Situación que el país ya vivió entre agosto de 2022 y diciembre 2023, en que la actividad productiva mensual, que mide el IMACEC, estuvo creciendo alrededor de zero (-0,59% promedio, anualizado) y la inflación estuvo alrededor del 10% (9,32% promedio, anualizada), por lo que el Banco Central buscó reducir la inflación manteniendo altas las tasas de política monetaria, TPM, entre 10,25% en agosto 2022 y 9,00% en diciembre 2023 (política monetaria contractiva) y también el Gobierno mantuvo una política fiscal no expansiva, ambas políticas (monetaria y fiscal) dificultaron el aumento de la actividad productiva del país, permitiendo el control de los precios internos. Esta vez, la actual situación económica está siendo impulsada tanto por factores externos como por decisiones de política interna.
+
+## S64
+En el primer trimestre de 2026 hemos tenido un crecimiento negativo del IMACEC (-0,3%), dato que el Banco Central elevó a -0,5%, en términos del PIB, en su informe de Cuentas Nacionales del período. Resultado que no debiera sorprendernos, puesto que nuestra economía no ha estado creciendo mucho en los últimos años (1,4895%, tasa promedio del crecimiento mensual del IMACEC, anualizada, entre marzo 2022 y febrero 2026). Y, aunque en el último año estuvimos cerca del 2% (exactamente 1,975% promedio entre marzo de 2025 y febrero de 2026), es claro que esa es una tasa de crecimiento de la que tampoco uno debe alegrarse demasiado. A su vez, la tasa de desempleo que estaba en niveles altos, de 8,3% en diciembre 2025, permaneció en esa tasa los meses de enero y febrero 2026 y ha subido a 8,9% en marzo, mostrando lo delicado de la situación del mercado laboral chileno y de la economía nacional. Entonces, en estos últimos tiempos no le ha ido bien a nuestra economía ni se perciben expectativas de muy alto crecimiento en el futuro cercano por los efectos externos que nos trae la guerra USA-Irán y por las decisiones respecto de la política fiscal en el país.
+
+## S65
+Columnas recientes sobre Coyuntura Económica de Chile
+https://www.diarioestrategia.cl/texto-diario/mostrar/5889508/nuevamente-esta-estancando-economia-precios-estan-subiendo Víctor Salas | miércoles, 20 de mayo de 2026, 18:33
+https://www.diarioestrategia.cl/texto-diario/mostrar/5909053/imacec-senal-negativa-urge-reactivacion-coyuntural-economia  Víctor Salas | viernes, 5 de junio de 2026, 12:17
+https://www.diarioestrategia.cl/texto-diario/mostrar/5925868/informe-macroeconomico-coyuntural-enero-mayo-2026 Víctor Salas | viernes, 19 de junio de 2026, 11:33
+https://www.diarioestrategia.cl/texto-diario/mostrar/5940701/economia-hombre-entiende Víctor Salas | jueves, 2 de julio de 2026, 09:13

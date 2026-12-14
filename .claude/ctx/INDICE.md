@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133311.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 07:33. 756 archivos, ~133629.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -30,10 +30,13 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 90.8k | 4049 | `trabajo/econometria-ii-demre/trabajo-08.log` | A tibble: 3,319 × 3 L58; ℹ 3,309 more rows L71; A tibble: 3,220 × 2 L72; ℹ 3,210 more rows L85; A tibble: 3,319 × 4 L86; ℹ 3,309 more rows L99; A tibble: 317,700 × 6 L103; ℹ 317,690 more rows L116; +20 |
 | ⚠ 88.2k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/7-estadisticas-seleccion/ADM2026_INDICADORES_POR_CARRERA_PROMEDIO_OBLIGATORIAS_20260116.csv` |  |
 | ⚠ 86.8k | 2151 | `trabajo/econometria-ii-demre/datos/crudos/6-oferta-academica/OfertaAcadémica_Admisión2026.csv` |  |
+| ⚠ 70.7k | 3082 | `trabajo/polec/lec/14.txt` |  |
+| ⚠ 63.7k | 3572 | `trabajo/polec/lec/10.txt` |  |
 | ⚠ 48.3k | 1 | `trabajo/motor-fichas/glifos/banco.json` |  |
 | ⚠ 41.0k | 216 | `trabajo/metodo-musica/canciones.md` | Q: incidental vocabulary learning throug L2; Q: singing can facilitate foreign langua L14; Q: systematic review songs foreign langu L26; Q: lexical coverage of popular songs Eng L38; Q: listening to songs and singing second L50; Q: catching the lyrics intelligibility s L62; Q: efficacy of singing in foreign-langua L74; Q: out-of-class exposure English languag L86; +11 |
 | ⚠ 39.3k | 1 | `trabajo/motor-fichas/glifos/banco_ok.json` |  |
 | ⚠ 34.5k | 2369 | `trabajo/respaldo-motor-2026-12-12/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; fase 7: senal de formato. Peso en "prueb L66; ---------------------------------------- L72; ---------------------------------------- L118; ---------------------------------------- L260; ---------------------------------------- L430; ---------------------------------------- L551; +33 |
+| ⚠ 33.6k | 2181 | `trabajo/polec/lec/13.txt` |  |
 | ⚠ 33.2k | 2401 | `trabajo/metodo-musica/ft_parada.txt` |  |
 | ⚠ 32.4k | 2231 | `trabajo/macro/respaldo-motor-2026-12-06/motor.py` | hiperparametros versionados (la Fase 5 l L25; versiones/vX.Y.json no se editan nunca;  L26; ---------------------------------------- L68; ---------------------------------------- L114; ---------------------------------------- L255; ---------------------------------------- L425; ---------------------------------------- L546; ---------------------------------------- L600; +32 |
 | ⚠ 30.6k | 1742 | `trabajo/hist-pred/L9.txt` |  |
@@ -46,6 +49,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 24.2k | 1 | `trabajo/macro/datos-africa/SP.POP.GROW.json` |  |
 | ⚠ 24.1k | 1 | `trabajo/macro/datos-africa/NY.GDP.MKTP.KD.ZG.json` |  |
 | ⚠ 23.4k | 1786 | `trabajo/eco-laminas/2026-10-29-clase-evaluacion-politicas-did-panel.txt` |  |
+| ⚠ 21.5k | 1112 | `trabajo/polec/lec/05.txt` |  |
 | ⚠ 21.3k | 1915 | `trabajo/overleaf-etapa1/main.log` |  |
 | ⚠ 21.0k | 135 | `trabajo/pistas-crudas.txt` |  |
 | ⚠ 20.2k | 1949 | `trabajo/pep1-micro/txt/2026-11-01-teoria-de-juegos.txt` |  |
@@ -89,6 +93,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 11.1k | 988 | `trabajo/tex/2026-11-01-caso-intel-asml-control-2.log` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/hoja/apuntes-historia.txt` |  |
 | ⚠ 11.1k | 281 | `trabajo/motor-fichas/salida/tarjetas/apuntes-historia.txt` |  |
+| ⚠ 10.8k | 511 | `trabajo/polec/ppt/c3.txt` | Parte V Políticas Coyunturales. la Polít L1; S1 L3; S2 L12; S3 L16; S4 L24; S5 L32; S6 L46; S7 L56; +58 |
+| ⚠ 10.8k | 511 | `trabajo/polec/ppt/3.txt` | Parte V Políticas Coyunturales. la Polít L1; S1 L3; S2 L12; S3 L16; S4 L24; S5 L32; S6 L46; S7 L56; +58 |
 | ⚠ 10.7k | 384 | `trabajo/macro/pb/final.tex` |  |
 | ⚠ 10.6k | 995 | `trabajo/ficha-streaming/2026-11-03-ficha-caso-streaming-teoria-pep1.log` |  |
 | ⚠ 10.6k | 1015 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-completo-pep-1.log` |  |
@@ -101,6 +107,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 10.1k | 937 | `trabajo/overleaf-etapa1/guion-presentacion.log` |  |
 | ⚠ 10.1k | 951 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-pep-1-version-simple.log` |  |
 | ⚠ 10.1k | 937 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.log` |  |
+| ⚠ 9.9k | 927 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
 | ⚠ 9.7k | 681 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.tex` |  |
 | ⚠ 9.7k | 681 | `trabajo/respaldo-lectura-pep1/2026-11-02-lectura-pep1-casos-reales.tex` |  |
@@ -114,8 +121,12 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 9.5k | 888 | `trabajo/macro/pb/pauta.log` |  |
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
 | ⚠ 9.5k | 458 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.tex` |  |
+| ⚠ 9.5k | 373 | `trabajo/polec/ppt/5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
+| ⚠ 9.5k | 373 | `trabajo/polec/ppt/c5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
 | ⚠ 9.5k | 901 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-mundaca.log` |  |
 | ⚠ 9.5k | 340 | `trabajo/2026-10-24-plan-finde.md` | Plan del fin de semana 24-25 oct y ruta  L1; 0. Lo esencial en 6 líneas L13; 1. Estado de cada ramo L24; 2. Tabla de prioridades L135; 3. Horas disponibles y horas necesarias  L152; 4. Sábado 24 y domingo 25, hora por hora L208; 5. Esbozo del lun 26 al jue 5-11 L283; 6. Pendientes arrastrados sin marcar: qu L308; +1 |
+| ⚠ 9.5k | 371 | `trabajo/polec/ppt/4.txt` | Parte VI Problemas de Política Económica L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +51 |
+| ⚠ 9.5k | 371 | `trabajo/polec/ppt/c4.txt` | Parte VI Problemas de Política Económica L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +51 |
 | ⚠ 9.4k | 853 | `trabajo/tex/2026-11-05-ejercicios-calcados-ayudantias.log` |  |
 | ⚠ 9.4k | 897 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-mundaca.log` |  |
 | ⚠ 9.4k | 883 | `trabajo/macro/pb/enun.log` |  |
@@ -129,6 +140,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 9.1k | 825 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1.log` |  |
 | ⚠ 9.1k | 757 | `trabajo/eco-laminas/2026-09-24-clase-1-respuesta-binaria.txt` |  |
 | ⚠ 9.0k | 799 | `trabajo/build-prediccion/2026-11-01-prediccion-final-control-2.log` |  |
+| ⚠ 8.9k | 273 | `trabajo/polec/ppt/2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
+| ⚠ 8.9k | 273 | `trabajo/polec/ppt/c2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
 | ⚠ 8.9k | 805 | `trabajo/tex/2026-11-01-simulacro-control-2-droller.log` |  |
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
 | ⚠ 8.6k | 167 | `research_notes/Tiempo máximo de estudio diario/horas_vs_rendimiento.md` | Horas de estudio (y de trabajo) vs rendi L1; 1. Tiempo de estudio vs notas en univers L7; 2. Horas de estudio reales típicas y rec L45; 3. Períodos de examen y regímenes intens L70; 4. Burnout estudiantil (MBI-SS, Salmela- L99; 5. Productividad de las horas de trabajo L121; 6. Estimaciones directas de horas diaria L145 |
@@ -136,6 +149,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 8.5k | 375 | `trabajo/guia-filtrada/2026-11-03-guia-filtrada-10-ejercicios-pep1.tex` |  |
 | ⚠ 8.4k | 371 | `trabajo/tex-benja/2026-12-05-tarjetas-estudiante-pep-1.tex` |  |
 | ⚠ 8.2k | 275 | `trabajo/motor-fichas/salida/mazo/mazo-min.txt` |  |
+| ⚠ 7.8k | 302 | `trabajo/polec/ppt/1.txt` | Parte IV Comportamiento de la Economía m L1; S1 L3; S2 L9; S3 L17; S4 L21; S5 L27; S6 L35; S7 L44; +41 |
+| ⚠ 7.8k | 302 | `trabajo/polec/ppt/c1.txt` | Parte IV Comportamiento de la Economía m L1; S1 L3; S2 L9; S3 L17; S4 L21; S5 L27; S6 L35; S7 L44; +41 |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 40 | `trabajo/metodo-musica/clave.md` |  |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
@@ -196,6 +211,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | ⚠ 4.7k | 298 | `trabajo/nota-r-david/parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +32 |
 | ⚠ 4.7k | 320 | `trabajo/tex-benja/log.txt` |  |
 | ⚠ 4.7k | 600 | `trabajo/macro/respaldo-motor-2026-12-06/indice.json` |  |
+| ⚠ 4.7k | 316 | `trabajo/polec/out/log.txt` |  |
 | ⚠ 4.7k | 315 | `trabajo/econometria-ii-estudio/build.log` |  |
 | ⚠ 4.6k | 268 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-paso-a-paso.tex` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
@@ -220,6 +236,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 4.0k | 250 | `trabajo/overleaf-etapa1/ficha.tex` |  |
 | 3.9k | 327 | `trabajo/nota-r-david/entrega_prueba.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo basta cambiar `ruta` (carp L9; read.csv2: separador ";" y decimales con L21; 99 = "prefiero no responder" -> NA L29; +58 |
 | 3.9k | 16 | `trabajo/metodo-musica/clave3.md` |  |
+| 3.7k | 293 | `trabajo/polec/lec/06.txt` |  |
 | 3.6k | 279 | `trabajo/motor-fichas/extraer_ipad.py` |  |
 | 3.6k | 232 | `trabajo/tex/log.txt` |  |
 | 3.6k | 103 | `trabajo/macro/ficha-viaje-solow.html` |  |
@@ -232,12 +249,15 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 3.5k | 242 | `trabajo/econometria-ii-etapa2/salida-david.txt` | A tibble: 3,318 × 3 L51; ℹ 3,308 more rows L64 |
 | 3.4k | 96 | `trabajo/espaciado/2026-11-02.antes-macro-0927.md` | Semana 2-11 al 8-11-2026 L1 |
 | 3.4k | 231 | `trabajo/macro/2026-12-13-macro-todo-de-una.tex` |  |
+| 3.2k | 208 | `trabajo/polec/ppt/0.txt` | Las políticas de crecimiento económico 2 L1; S1 L3; S2 L8; S3 L12; S4 L19; S5 L26; S6 L33; S7 L48; +30 |
+| 3.2k | 208 | `trabajo/polec/ppt/c0.txt` | Las políticas de crecimiento económico 2 L1; S1 L3; S2 L8; S3 L12; S4 L19; S5 L26; S6 L33; S7 L48; +30 |
 | 3.1k | 93 | `trabajo/espaciado/sem02_bak.md` | Semana 2-11 al 8-11-2026 L1 |
 | 3.1k | 148 | `trabajo/guia-ejercicios-libro/txt/sw13.txt` |  |
 | 3.1k | 289 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.log` |  |
 | 3.1k | 278 | `trabajo/nota-r-david/primero.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Modelo logit con WOE. Variable objetivo: L4; (1 = quedó matriculado en una de sus 3 p L5; N_MATRICULADOS no se incluye: se conoce  L26; Base maestra: los que rinden (df2) L39; Postulaciones: solo se marca si postuló; L50; El filtro de vía y tipo se hace en la ma L55; FECHA_NACIMIENTO L82; +33 |
 | 3.1k | 179 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.R` | Salidas de estudio con la base PAES del  L1; Base armada igual que etapa-2-script-dav L2; Deja en salidas-paes-estudio.txt una sal L3; interpretar en las sesiones, y guarda la L4; efecto discreto de TP (0 -> 1) en el pro L129; scorecard: 600 puntos con odds 50:1, PDO L172 |
 | 3.1k | 202 | `trabajo/econometria-ii-demre/informe/informe-etapa-1.tex` |  |
+| 3.0k | 238 | `trabajo/polec/lec/08.txt` |  |
 | 3.0k | 85 | `trabajo/semana7-dias.md` |  |
 | 3.0k | 40 | `trabajo/econometria/errores-pep1.md` | Lista de errores · PEP 1 Econometría II L1 |
 | 3.0k | 63 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/08a_todos_los_bins.csv` |  |
@@ -270,6 +290,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 2.5k | 136 | `trabajo/micro/2026-11-01-datos-control-1.py` | Reemplaza la ficha del Control 1 de Micr L1; Uso: python este.py ficha / dominio / ma L2 |
 | 2.5k | 151 | `trabajo/espaciado/joint_1bloque.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
 | 2.5k | 151 | `trabajo/espaciado/joint_v2econ.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; Micro: peso = puntos esperados de 60 (pr L16; ---------- franjas: (id, materia, etique L29; plan actual: econ v2 (opt2) + Micro 8,5  L128 |
+| 2.5k | 191 | `trabajo/polec/lec/07.txt` |  |
 | 2.4k | 42 | `trabajo/metodo-musica/biblio.md` |  |
 | 2.4k | 63 | `trabajo/espaciado/bot.md` | 4. Las sesiones, día a día L1; 5. Jueves 12, minuto a minuto L17; 6. Reglas de ajuste L31; 7. Cómo se calculó L40 |
 | 2.4k | 86 | `trabajo/semana-2026-10-26.bak2.md` | Semana 26-10 al 1-11-2026 L1 |
@@ -281,6 +302,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 2.3k | 42 | `trabajo/metodo-musica/refs.txt` |  |
 | 2.3k | 108 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 1 - Droller.json` |  |
 | 2.3k | 115 | `trabajo/overleaf-etapa1/guion-presentacion.md` | Guion: Econometría II, Etapa 1 (jue 15-1 L1; Bloque A · Láminas 1 a 4 · 2:30 L17; Bloque B · Láminas 5 y 6 · 2:00 L42; Bloque C · Láminas 7 y 8 · 3:00 L58; Bloque D · Láminas 9 a 11 · 1:00 L75; Preguntas probables L89; Antes de entrar L111 |
+| 2.3k | 162 | `trabajo/polec/lec/09.txt` |  |
 | 2.3k | 198 | `trabajo/motor-fichas/tex_a_hoja.py` | ---------------- modo mínimo (--minimo)  L117 |
 | 2.3k | 184 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; Etapa 2: la base maestra es df2 (los que L41; Etapa 2: de las postulaciones solo se ma L52; Etapa 2: el filtro de via y tipo se hace L58; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; las categoricas como texto para que woeb L97; mas de 5 % de NA -> la variable no se us L116; +8 |
 | 2.2k | 16 | `trabajo/metodo-musica/clave2.md` |  |
@@ -292,6 +314,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 95 | `trabajo/econometria/2026-12-04-E7.tex` |  |
+| 2.1k | 149 | `trabajo/polec/lec/12.txt` |  |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-macro-0927.md` | Semana 9-11 al 15-11-2026 L1 |
 | 2.1k | 97 | `trabajo/econometria/2026-12-05-E9.tex` |  |
 | 2.0k | 124 | `trabajo/econometria/2026-12-05-E9-paso-a-paso.tex` |  |
@@ -458,6 +481,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 831 | 72 | `trabajo/practica-pep1/4A-did-slep.tex` |  |
 | 827 | 51 | `trabajo/macro/agendar_v4.py` | mar 8: M-A + V4-a L25; mié 9: M4 -> V4-b L30; sáb 12: M-C = V4-c, M-B con comentes de  L35; dom 13: D-1 con reservas no vistas, M5 - L41 |
 | 823 | 21 | `trabajo/motor-fichas/p15.txt` | frente L3; reverso L15 |
+| 821 | 24 | `trabajo/polec/candidatos.json` |  |
 | 819 | 84 | `trabajo/revision-05/07-base-consenso.R` |  |
 | 818 | 137 | `trabajo/ejercicios-econometria-pep1-retro.json` |  |
 | 815 | 30 | `trabajo/motor-fichas/p03-04.txt` | frente L3; reverso L17 |
@@ -583,6 +607,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-13 09:49. 731 archivos, ~133
 | 410 | 15 | `trabajo/buzon_moore.py` | 2026-10-31 · Macro II, lectura JV 5.1 pa L6 |
 | 406 | 24 | `trabajo/espaciado/opt3.py` | pesos para DOS bloques (prediccion 31-10 L5 |
 | 406 | 32 | `trabajo/hist/extraer.py` |  |
+| 405 | 22 | `trabajo/polec/ext.py` |  |
 | 397 | 31 | `trabajo/macro/2026-11-08-nota-probabilidad-pep1.md` | Nota 8-11 · recalibración de la probabil L1; Escala (60 % de exigencia, 60 pts) L4; Modelo L7; Evidencia nueva desde el 6-11 (no estaba L12; Probabilidad actualizada (antes del simu L17; Traducción simulacro → prueba (media sim L22 |
 | 393 | 27 | `trabajo/motor-fichas/rectificar.py` |  |
 | 391 | 16 | `trabajo/macro/pistas-pep1-2026-11-06.md` | Pistas para la PEP 1 · desde el mini rep L1 |

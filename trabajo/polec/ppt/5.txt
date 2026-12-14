@@ -1,0 +1,372 @@
+# la Inflación y la política de estabilización 2o sem2026.pptx (59 slides) mod=2026-12-08 01:03:35
+
+## S1
+InflaciónPolítica Estabilización de Precios
+Materias para Política Económica 
+Profesor Víctor Salas Opazo.
+2026
+
+## S2
+Inflación
+Profesor: Víctor Salas Opazo
+
+## S3
+Víctor Salas Opazo
+3
+Definición de Inflación
+Aumento sostenido y generalizado en el nivel de los precios de una economía 
+
+Sostenido: es un hecho permanente, no esporádico
+
+Generalizado: afecta, finalmente, a todos los bienes y servicios de la sociedad.
+
+## S4
+Víctor Salas Opazo
+4
+Sistema de precios
+El sistema de precios representa al conjunto de precios relativos o reales de la economía. 
+Sistema que se supone constante por períodos más o menos largo de tiempo. Por la estabilidad 
+de los gustos y preferencias de los consumidores; y 
+de la tecnología.
+
+## S5
+Víctor Salas Opazo
+5
+Nivel de precios
+El nivel de precios representa al conjunto de  precios absolutos, nominales o monetarios de la economía. 
+La situación inicial queda representada por el Índice de Precios al Consumidor (base) y sus cambios corresponden a las variaciones de estos precios
+
+## S6
+Víctor Salas Opazo
+6
+Porqué la inflación es un problema
+Los precios absolutos evolucionan a distintas velocidades y no se ajustan período tras período en las mismas proporciones. 
+Por consiguiente, al tomar decisiones con los precios nominales se puede estar tomando precios reales equivocados. 
+Lo que afecta la asignación de los recursos, poco si la inflación es baja, mucho si la inflación es alta.
+También, porque reduce la capacidad de compra de los ingresos.
+
+## S7
+Víctor Salas Opazo
+7
+Causas de la inflación
+La inflación de precios tiene distintas causas:
+puede corresponder a una expansión de la Demanda Agregada por sobre la capacidad productiva de la economía; 
+puede ocurrir por shocks internos o externos (desastres naturales, pandemias, conflictos sociales, guerras en el extranjero, bajo crecimiento de los socios comerciales, aumento o disminución de los precios de los bienes importados, etc) que afecten tanto a la demanda agregada como a la oferta agregada de la economía
+
+## S8
+Víctor Salas Opazo
+8
+Enfoques de políticas antiinflacionarias
+Políticas Ortodoxas: basadas en el control de la demanda, básicamente del gasto público, asociadas con procesos recesivos de la economía
+Políticas Heterodoxas: basadas en políticas de control de precios y control de salarios. También con restricción del gasto público. Se aplica en casos extremos de descontrol de precios
+
+## S9
+Víctor Salas Opazo
+9
+Relación entre dinero e inflación
+En lo que sigue se revisan algunas discusiones sobre la relación entre dinero e inflación (De Gregorio y otros)
+En particular se revisa la discusión respecto de cual agregado monetario utilizar como medio de política, si M1 o M2; y los análisis formulados a partir del hecho de que se observan grandes aumentos de dinero y no se observan procesos inflacionarios del mismo orden, lo que debería ocurrir según la teoría cuantitativa
+
+## S10
+Víctor Salas Opazo
+10
+Uso de M1 y/o M2 (a)
+For most of the paper, the focus is on narrow money (M1), but I also look at broad money (M2) at the end of the empirical section to confirm that the broad conclusions hold for M2. 
+This is an important issue, because, as already highlighted for the Chilean experience, different aggregates could have very different behavior. 
+Indeed, as Friedman and Schwartz (1966) show, there could be large differences between different aggregates, and they could lead to different policy evaluations. 
+While broad money was declining during the Great Depression, high powered money was expanding (Friedman and Schwartz, 1966, ch. 7.2).
+
+## S11
+Víctor Salas Opazo
+11
+Uso de M1 y/o M2 (b)
+McCandless and Weber (1995) found that, for 110 countries during a 30-year period, inflation and monetary aggregates are positively correlated in the long run. 
+However, as the time horizon shortens, the correlation falls, as confirmed also by King (2002). 
+In addition, part of this correlation is due to the presence of high-inflation countries in the sample; when the sample is limited to low-inflation countries, this correlation weakens, as shown in De Grauwe and Polan (2001). 
+Within individual countries, recent evidence for New Zealand by Razzak (2001) and for Chile by García and Valdés (2003) shows that the time series correlation is high only during high- inflation periods and disappears when inflation is low.
+
+## S12
+Víctor Salas Opazo
+12
+Dinero e inflación
+Una primera mirada al cuadro siguiente indica claramente que no hubo ningún fenómeno de explosión inflacionaria como predeciría una aplicación simple de la teoría cuantitativa. En ningún país la inflación se disparó. 
+Para observar con más cuidado los datos, se grafica la expansión de M1 contra la inflación en el período, y no se observa ninguna correlación significativa. 
+Ni siquiera en esta muestra de países, en aquellos donde la expansión de M1 fue mayor, la inflación fue también mayor.
+
+## S13
+Víctor Salas Opazo
+13
+Dinero e inflación 2
+
+## S14
+Víctor Salas Opazo
+14
+Dinero e inflación 3
+
+## S15
+Víctor Salas Opazo
+15
+Dinero e inflación 4
+Sin embargo, se podría argumentar que lo que ocurre es que la inflación es la que sube, por lo tanto la comparación relevante sería con el aumento de la inflación. Tampoco se observa una correlación significativa. 
+Luego, es necesario examinar la posibilidad de que lo que haya ocurrido sea que las condiciones económicas de cada país hicieron que la demanda por dinero creciera a distintas velocidades. 
+Por ejemplo, en una economía con tasas de interés bajando y con el producto aumentando, esperaríamos una tasa de crecimiento del dinero mayor que en un caso de tasas subiendo y producto creciendo poco. 
+En consecuencia, lo que a uno le gustaría medir es el “exceso de dinero” por sobre lo que aumenta la demanda. Ese es el dinero que haría subir a los precios.
+
+## S16
+Víctor Salas Opazo
+16
+Dinero e inflación 5
+Por lo tanto, se podría ajustar una demanda por dinero a cada país y ver los residuos. Lo que aquí se hace es tomar una demanda por dinero muy simple y común para todos los países. 
+Para ello se considera una elasticidad unitaria con respecto al producto, y una semielasticidad respecto de la tasa de interés igual a -0,5. 
+Al residuo de esa estimación se le llama “crecimiento excesivo del dinero” y se lo correlaciona con el cambio en la tasa de inflación. 
+Esto se muestra en la figura siguiente. En ella se presenta el cambio de la inflación y este “exceso” de crecimiento de M1. 
+Nuevamente, no se observa ningún tipo de correlación entre inflación y dinero, en exceso en este caso.
+
+## S17
+Víctor Salas Opazo
+17
+Dinero e inflación 6
+
+## S18
+Política de estabilización
+Víctor Salas Opazo
+18
+
+## S19
+Víctor Salas Opazo
+19
+Objetivo del Banco Central de Chile
+La Ley Orgánica del Banco Central de Chile establece que esta institución tiene por objeto 
+“(...) velar por la estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos”. 
+Para cumplir con este propósito, la ley otorga al Banco Central atribuciones para 
+regular la cantidad de dinero y de crédito en circulación, 
+ejecutar operaciones de créditos y cambios internacionales, y 
+dictar normas en materias monetarias, crediticias, financieras y cambiarias. 
+Estas atribuciones le permiten al Banco configurar su principal herramienta: la política monetaria.
+
+## S20
+Víctor Salas Opazo
+20
+El Marco de políticas macro de Chile es:
+Un Banco central autónomo con el objetivo explícito de mantener la estabilidad de los precios y el normal funcionamiento del sistema de pagos.
+Un esquema de metas de inflación que incluye un régimen de tipo de cambio flexible
+Una Política Fiscal que da gran solvencia al sector público, anclada en una regla de balance estructural.
+Un sistema financiero sólido, con bancos dinámicos, competitivos y con alto nivel de capitalización, apropiadamente supervisados y regulados.
+
+## S21
+Víctor Salas Opazo
+Efecto de la p.m. sobre inflación, producto y empleo
+Aunque se puede afirmar que, en el largo plazo, la inflación está determinada por la política monetaria
+Se observa que, en el corto plazo, la política monetaria afecta el nivel del producto y del empleo y por lo tanto, la p.m. tiene un papel central como herramienta de estabilización.
+
+## S22
+Víctor Salas Opazo
+Esquema de p.m. últimos años (meta de inflación)
+
+## S23
+Víctor Salas Opazo
+p.m. en Chile y meta inflación como ancla nominal
+
+## S24
+Víctor Salas Opazo
+24
+p.m. con esquema de meta de inflación
+
+## S25
+Canales de transmisión de p.m. en Chile
+La política monetaria se transmite a través de tres canales:
+Las Expectativas de Inflación, donde lo importantes es la comunicación oportuna de la política y la transparencia de las decisiones de política
+Las tasas de interés y el precio de los activos financieros
+Los agregados monetarios (M!) y crediticios (M2, M3, …
+
+## S26
+Víctor Salas Opazo
+26
+Marco de metas de inflación
+El marco de metas de inflación para la política monetaria se estableció en 1999-2000 e incluyó mejoras en las capacidades del Banco Central para modelar y pronosticar. 
+Además, se fortaleció su estrategia de comunicaciones para aumentar la transparencia y la credibilidad de sus políticas. 
+En 1999, el Banco Central abandonó la política bajo la cual también establecía metas para el tipo de cambio nominal, que había mantenido desde 1984. 
+El uso de metas para el tipo de cambio, a pesar de cierta flexibilidad en ajustar las bandas de fluctuación en respuesta a los shocks adversos de fines de los noventa, contribuyó a exacerbar la recesión post crisis rusa. 
+Un régimen más flexible de tipo de cambio, anclado en metas de inflación creíbles, tiende a jugar un rol más estabilizador en respuesta a shocks externos adversos y a fluctuaciones en los términos de intercambio.
+
+## S27
+Víctor Salas Opazo
+27
+Desviaciones de la inflación
+Chile ahora está cerca de las mejores prácticas internacionales, y la implementación exitosa de la banda meta de política monetaria a través de los años ha contribuido a la eliminación paulatina de la indexación formal e informal a la inflación pasada, que había prevalecido en el período de alta inflación hasta mediados de los noventa. 
+Sin embargo, se sigue haciendo amplio uso de la indexación en contratos de largo plazo, incluyendo arriendos, pasivos tributarios e instrumentos de renta fija, donde los términos del contrato suelen estar vinculados al Índice de Precios al Consumidor (Unidad de Fomento). 
+La evidencia empírica muestra que las desviaciones de la inflación efectiva respecto a la meta tienen un impacto importante en las expectativas de inflación. 
+El Banco Central también responde a estas desviaciones de acuerdo a una función de reacción bien definida
+
+## S28
+Víctor Salas Opazo
+28
+Anclar expectativas inflacionarias
+Estas conclusiones sugieren que ahora se mira mucho más hacia el futuro al diseñar las políticas monetarias y que el uso de metas de inflación ha jugado el rol deseable de anclar las expectativas de inflación en Chile. 
+
+Esto es un logro considerable ya que, mientras el uso de metas de inflación tanto en países emergentes como en países industriales ha sido asociado a una caída de la inflación en relación al período anterior, la evidencia empírica sugiere que es en los mercados emergentes donde existe una mayor probabilidad que la inflación se desvíe de las metas centrales y traspase los límites superiores.
+
+Esto se debe a debilidades institucionales generales y a los efectos de la volatilidad macroeconómica, que es más alta en mercados emergentes que en economías más maduras, frecuentemente como resultado de una falta de resistencia a los shocks externos.
+
+## S29
+Víctor Salas Opazo
+29
+*Ajustes de banda de metas de inflación
+La deflación gradual en los noventa le ha permitido a Chile ajustar la banda de metas de inflación a través del tiempo. 
+Este logro es particularmente digno de mención tras el abandono en 1999 de las metas de tipo de cambio ya que una economía basada en recursos naturales tiende a estar más expuesta a shocks de términos de intercambio y, por lo tanto, a fluctuaciones transitorias de la inflación relacionadas al tipo de cambio, requiriendo bandas de metas de inflación relativamente más anchas. 
+Además, a diferencia de la mayoría de países que usan estas bandas, el Banco Central no ha enfatizado el punto medio de la banda, aún en los primeros años de su implementación. 
+Con la deflación gradual conduciendo a expectativas de inflación bien ancladas, economías más maduras han tendido a restarle énfasis al punto medio de la meta de inflación.
+
+## S30
+Víctor Salas Opazo
+30
+Temas pendientes en el control de la inflación
+Aunque el uso de metas de inflación está funcionando bien, se podrían considerar tres temas en la agenda de investigación y desarrollo de políticas del Banco Central:
+Con la inflación de precios al consumidor y la inflación esperada ya firmemente dentro del rango meta de mediano plazo, surge la pregunta de si se debería establecer la meta en términos de la inflación subyacente, en vez de usar la inflación de precios al consumidor. 
+El uso de metas de inflación subyacente, en vez de inflación al consumidor, le permite al Banco Central reaccionar a las presiones de inflación subyacentes en vez de a aquellas que surgen de shocks transitorios de precios; al hacer esto, se puede minimizar el trade-off entre la inflación y el producto. 
+En su estrategia de comunicación, el Banco Central ya se refiere a las tendencias observadas en diferentes medidas de inflación subyacente, lo que facilitaría la transición. 
+Es importante, sin embargo, tomar en cuenta los riesgos que esto puede implicar para la credibilidad del marco de política, ya que la elección de una medida dada de inflación subyacente es esencialmente arbitraria.
+También hay que considerar que en Chile -al igual que Brasil y México, los otros dos países latinoamericanos con regímenes de metas de inflación bien establecidos todavía existe una proporción relativamente alta de precios “administrados” en el índice de precios al consumidor, restándole fuerza a los argumentos a favor de su exclusión de la medida de inflación a usarse como meta.
+
+## S31
+Víctor Salas Opazo
+31
+Mayor comunicación
+Una estrategia de comunicación efectiva es un factor importante en el uso de metas de inflación. El Banco Central publica un Informe de Política Monetaria tres veces al año, en los meses de enero, mayo y septiembre, además de las minutas de sus reuniones mensuales de política monetaria. 
+Sin embargo, el retraso en la publicación de estas últimas podría seguir reduciéndose, de las actuales tres semanas hasta idealmente una o dos semanas. Internacionalmente, el retraso entre los países que usan metas de inflación es, por ejemplo, de dos semanas en el Reino Unido y Suecia, y una semana en Brasil, un país latinoamericano comparable.
+
+## S32
+Víctor Salas Opazo
+32
+Explicaciones pública a desviaciones
+Para fomentar la transparencia, el Presidente del Banco Central podría publicar una carta abierta explicando las desviaciones de la meta cuando ésta no se cumpla, además de la discusión ya incluida en los Informes de Política Monetaria presentados al Senado. 
+Sin embargo, se podría argumentar que la mayoría de los países donde la emisión de estas cartas abiertas es requerida no le han entregado independencia de jure a sus bancos centrales.
+
+## S33
+Situación actual de estabilización de precios
+Ver Columna de Víctor Salas, publicada viernes 20 de mayo 2022, por el Diario Estrategia:
+"Lo difícil que será que el Central controle la inflación en Chile" cuyo link es http://www.diarioestrategia.cl/texto-diario/mostrar/3761099/dificil-sera-central-controle-inflacion-chile
+“Los desafíos para la estabilidad macroeconómica de Chile” por Víctor Salas Opazo 31 marzo, 2023. Los desafíos para la estabilidad macroeconómica de Chile (elmostrador.cl)
+“Informe Macroeconómico Coyuntural, junio 2023”. Víctor Salas Opazo y Equipo del Conversatorio de Política Económica Departamento de Economía, USACH https://fae.usach.cl/fae/docs/informe-macroeconomico-coyuntural/informe-macroeconomico-coyuntural-2023-junio.pdf https://fae.usach.cl/fae/index.php/informe-macroeconomico-coyuntural
+
+## S34
+Política de estabilización de precios, reciente
+
+## S35
+Los esfuerzos por controlar la inflación dieron sus frutos en 2023
+A lo largo de 2023 la economía chilena siguió con el proceso de ajuste de los desequilibrios macroeconómicos derivados de la pandemia (2020) y del fuerte impulso de reactivación (2021). Esto ocurrió porque la Tasa de Política Monetaria (TPM), controlada por el Banco Central, continuó en su máximo nivel, 11,25%, fijado en octubre 2022. El aumento progresivo de la TPM entre julio de 2021 y octubre de 2022 estuvo alineado estrechamente con las expectativas y con la evolución del IPC sin volátiles (IPC SV), correlación que se mantuvo parcialmente en el periodo de máxima restricción monetaria, que provocó el descenso desde 14,1% a 4,8% del IPC general entre octubre de 2022 y noviembre de 2023. Sin embargo, el resultado de fin de año para el IPC es más concordante a la proyección de la inflación que hizo el Banco Central en el IPOM de marzo (4,6%) respecto a la esperada en el informe de septiembre (4,3%). Hacienda también hizo esfuerzos para controlar los precios.
+El IPC sin volátiles es una medida subyacente de la inflación, que a diferencia del IPC SAE (que excluye alimentos y energía, o de exclusión fija) permite en su procedimiento de elaboración una exclusión fija o variable   de los componentes de la canasta, lo cual permite mitigar el sesgo provocado por shock transitorios sobre el precio de bienes o servicios que por la coyuntura estén con mayor volatilidad (ruido). El IPC sin volátiles es menos sesgado, más persistente, menos volátil y contiene mayor poder predictivo en comparación con el IPC SAE (Carlomagno y Sansone, 2019).
+
+## S36
+Evolución de la Tasa de Política Monetaria y el IPC. En porcentajes
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S37
+2023 fue un año perdido para la actividad productiva. Su estancamiento fue acorde a lo esperado en el contexto del ajuste de precios
+El IMACEC de octubre presentó una variación de 0,3% con respecto al mismo mes del año 2022, la serie desestacionalizada disminuyó 0,1%, mismo resultado en doce meses. La variación anual del IMACEC fue explicada por la industria manufacturera, el resto de los bienes y los servicios, compensada en parte por la caída de la minería y el comercio. En tanto, la disminución del Imacec en términos desestacionalizados estuvo determinada por el desempeño de la minería, efecto atenuado por el aumento de los servicios, el comercio y la industria. El Imacec no minero presentó un crecimiento de 1,0% en doce meses, mientras que en términos desestacionalizados aumentó 0,5% respecto del mes anterior.
+Se observa que las reducciones de precios, con una alta tasa de política monetaria durante el año (11,25%) va logrando controlar la inflación, pero ello está asociado con menores niveles de actividad productiva.
+
+## S38
+IMACEC, IPC General y Desempleo. Años 2022 y 2023
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S39
+El Tipo de Cambio tuvo alta variabilidad y volatilidad en 2023 y, también fuertes intervenciones estatales
+
+## S40
+Tendencias del dolar
+El tipo de cambio tuvo, durante el primer semestre de 2023, un valor promedio mensual de 806,075 pesos por dólar, mientras que en los últimos cinco meses alcanzó niveles de 873,284 pesos por dólar, mostrando niveles de 926,35 $/US$ en octubre y 886,6 $/US$ en noviembre. 
+Durante todo el año 2023 el tipo de cambio (dólar observado) tuvo una tendencia creciente, desde $783,5 pesos por dólar en mayo, hasta $945,61 en octubre y $921.65 el 21 de noviembre, cayendo post plebiscito a niveles más estables, alrededor de $872,95 (22 diciembre).
+El dólar comienza a mostrar una leve tendencia a la baja en el segundo semestre de este año, impactando positivamente en la evolución decreciente del IPC, pero que desde 2021 sobrepasa la barrera de los 800 pesos en comparación a los 600-650 pesos que variaba en 2019 y 2020.
+
+## S41
+Trayectoria 2023 del tipo de cambio observado, pesos por dólar.
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S42
+Factores que impactan el t.c.
+Entre los factores que impactaron en valor del tipo de cambio está, sin dudas, la depreciación que significa la tendencia a la baja que ha tenido durante todo 2023 el precio del cobre (desde 4,08 la libra en enero a 3,62 en noviembre recién pasado), valores que siguen por sobre los valores mostrados en prepandemia, pero que no han repuntado a sus máximos de 2022 (4,64 dólares por libra de cobre, en marzo). 
+También impacta, en sentido contrario al cobre, las variaciones del precio del petróleo. El WTI, inicia el año en 78,11 dólares el barril (promedio de enero), en el segundo semestre sube a 89,58 dólares y este fin de año ha entrado en un camino de fuerte caída (77,43 dólares en noviembre y 71,22 en diciembre), movimientos que tienden a apreciar nuestra moneda respecto del dólar
+
+## S43
+Trayectoria del precio del Cobre y petróleo WTI.
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S44
+Eficiente conducta Fiscal reciente, consolidada en 2023
+Se inicia el año 2023 con un superávit fiscal después de 10 años, alcanzando $2.958.527 millones de pesos, equivalente al 1,1% del PIB proyectado. El Balance Cíclicamente Ajustado (BCA) llega a $644.834 millones, representando el 0,2% del PIB. Este superávit confirma la normalización de las finanzas públicas tras el déficit estructural del 10,8% del PIB en 2021 debido al fuerte gasto público impulsado por la pandemia para apuntalar los ingresos de los hogares y a las empresas, como por ejemplo, con el IFE focalizado en 2020 y el IFE universal en 2021, mecanismos que significaron la entrada de US$ 54.000 millones a la demanda interna (aproximadamente el 65% del presupuesto anual de Chile en 2022), y el IFE laboral y ayudas para facilidades de acceso al crédito comercial, con foco en las MiPymes (FOGAPE en 2020 y FOGAPE reactiva en 2021). Al cierre de 2022, la Deuda Bruta del Gobierno Central (DBGC) totalizó US$116.021 millones, el 38,0% del PIB efectivo, frenando parcialmente su crecimiento progresivo, registrado desde la crisis financiera internacional de 2008-2009. 
+En paralelo, se anticipa que los ingresos totales del Gobierno Central ascenderán a $66.253.556 millones, con un aumento significativo impulsado en un 34,0% por el incremento de rentas de la propiedad, principalmente por el litio. En relación con la regla del Balance Estructural, se espera un déficit estructural de $5.257.235 millones, equivalente al 1,9% del PIB, lo que representa una reducción de 0,2 puntos porcentuales en comparación con el informe previo y está 0,2 puntos porcentuales por debajo de la meta establecida en el Informe de Finanzas Públicas del tercer trimestre de 2022.
+
+## S45
+Déficit fiscal 2023
+En el panorama fiscal del país a 2023 se proyecta un déficit efectivo de $5.303.501 millones, equivalente al 1,9% del PIB y un déficit cíclicamente ajustado estimado en $5.993.894 millones, equivalente al 2,1% del PIB, 0,2 puntos porcentuales menor al Balance Estructural previo.
+Los ingresos del Gobierno Central Total se estiman en $65.490.247 millones, con una caída real anual del 10,9% y un gasto total proyectado de $70.793.747 millones, con un aumento del 0,7% respecto a 2022. Por último, el déficit estructural estimado para 2023, mantiene la deuda bruta en el 38,1% del PIB proyectado. El aumento del Gasto del Gobierno Central Total es estimado en un 2,2% real respecto a 2022 y un 1,2% respecto a la Ley Inicial, alcanzando el 25,4% del PIB. La aprobación del tramitado proyecto de Presupuesto 2024 equivalente a US$92.404 millones aumentará la deuda como proporción del PIB a 41%.
+
+## S46
+Consideraciones finales sobre estabilidad macro
+En resumen, aunque 2023 ha sido un año de ajuste y estancamiento, los esfuerzos coordinados entre el Banco Central y el Gobierno están mostrando resultados positivos en el control de los precios. Se vislumbra un camino hacia la estabilidad económica y la recuperación del crecimiento tendencial de Chile en el próximo bienio, pero sin que eso signifique una fuerte expansión productiva, más bien estaremos creciendo en los dos próximos años a tasas alrededor del 2% que son las que teníamos antes del estallido social. Luego, se requieren medidas adicionales para impulsar el crecimiento, fomentar la confianza empresarial y acelerar la recuperación del empleo.
+
+## S47
+Informe Macroeconómico Coyuntural de junio 2024
+Víctor Salas Opazo y Equipo 
+Conversatorio de Política Económica
+Departamento de Economía, USACH    
+
+En el Equipo del además participan el profesor Carlos Yévenes y Sebastián Cuéllar Pedreros como coordinador de ayudantes de investigación y Benjamín Oyarce, como ayudante de investigación.
+
+## S48
+Estado de las cosas a junio 2024
+La actividad productiva del país ha estado ajustándose en sus tasas anualizadas (1,1% de aumento del IMACEC en mayo), después de un fuerte repunte en el primer cuatrimestre de 2024 (2,8%), lo que indica que este año tendremos una economía en recuperación, pero lenta y se espera el PIB tenga, a fin de año, un crecimiento entre 2,5% y 2,7%, tasas mucho mejores que el 0,2% de 2023. 
+A su vez, el mercado laboral sigue débil con altas tasas de desempleo, sobre 8%, donde faltan empleos y más del 50% de los nuevos empleos son informales. 
+La inflación se mantiene “congelada” al 4% y seguramente a fin de año se instale entre 4,2 y 4,5%, mientras los factores externos, léase decisiones de la FED, dificulten el ajuste de la TPM a nuestro Banco Central. Los actores políticos internos siguen sin conseguir acuerdos
+
+## S49
+La inflación persistirá en tasas anualizadas alrededor del 4,0% este año
+La convergencia de la inflación a la meta del 3% se mantiene en el horizonte de dos años, no obstante, los niveles fueron ajustados al alza para este año y 2025.
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S50
+Se espera que, en julio 2024, dado el descongelamiento de las tarifas eléctricas, volvamos a niveles alrededor del promedio de 2023, es decir, alrededor de 0,4% de variación mensual.
+En este contexto, con un ajuste al alza de precios para 2024 y 2025, cabe considerar solo una rebaja de 0,25% en la Tasa de Interés de Política Monetaria que aplicó el Banco Central en su última reunión de junio 2024, la cual ubicó la TPM en 5,75%. Los datos dejan en evidencia la ralentización del proceso de recorte debido a que la evolución de la inflación actualmente no permite vislumbrar un ritmo sostenido de convergencia a la meta del 3%, por el contrario, el Banco Central anunció que 2024 terminaría con un nivel de 4,2% (estimaba 3,6% en marzo), lo que claramente es un retroceso. Si bien son varios los factores que pueden afectar la inflación, el Banco Central atribuyó el ajuste al alza que experimentaran las tarifas eléctricas producto del término del congelamiento aplicado luego de la crisis económica derivada del Estallido Social de 2019 y principalmente del COVID-19.
+
+## S51
+La FED
+En paralelo, la Reserva Federal de Estados Unidos (la FED) prácticamente ha descartado recortes en su TPM para 2024, sin embargo, su par europeo (Banco Central Europeo), ejecutó un recorte en sus Tipos de Interés de 25 puntos básicos, ubicando el Tipo de Interés de la Tasa de Deposito en 3,75%; el Tipo de Interés principal de Refinanciación en 4,25% y el Tipo sobre la facilidad Marginal de Crédito en 4,5%, al mismo tiempo, el BCE elevó la proyección de crecimiento en 0,9% para este año (estimaba 0,6% en marzo) y la inflación en dos décimas, es decir, 2,5% para 2024 (estimaba 2,3% en marzo), mientras la meta para el BCE es de 2%. 
+Estos datos entregan señales de que la economía europea está viviendo un auge tras un largo periodo de estancamiento, no obstante, las autoridades monetarias están siendo claras en que a futuro los recortes de los Tipos se pueden ralentizar, ya que, la inflación aún no está controlada en su totalidad. Sin embargo, se debe estar atento a datos recientes de USA que indican que su inflación “ha reanudado su tendencia a la baja”, mientras que su actividad económica tiende a ralentizarse (Bloomberg Línea), lo que facilitaría al menos un recorte de su tasa de referencia este año.
+
+## S52
+En síntesis, se decía en 2024
+Se espera que la TPM en Chile se ubique entre 5% y 4,75% a fin de año. La velocidad de ajuste que aplique el Banco Central de Chile dependerá de la evolución del IPC y en gran medida del factor externo, por el impacto que tiene el diferencial de tasas en el flujo de salida de capitales y el traspaso cambiario, como determinantes de los precios internos. 
+En concreto son relevantes las decisiones de política monetaria que adopten la Reserva Federal en EE. UU (FED) y el Banco Central Europeo (BCE). Ambos organismos y también en el caso local, están con dificultades en el último tramo para controlar definitivamente la inflación, y están siendo muy cautelosos tanto en el traspaso de información al mercado (credibilidad de sus futuras decisiones de política monetaria) como en la ejecución.
+
+## S53
+Tasas de Política Monetaria en EE. UU, Zona euro y Chile, (en %)
+[GRAFICO]
+[OBJ CHART (3)]
+
+## S54
+Comentarios finales a junio 2024
+Desde la perspectiva del Conversatorio de Política Económica de la Universidad de Santiago, creemos que la economía local y de nuestros principales socios comerciales, es decir, EE. UU y la Zona Euro comenzaron a despertar del largo letargo que significó la depresión derivada del COVID-19. Sin embargo, todos enfrentan el desafió común de controlar la inflación y al mismo tiempo flexibilizar relativamente las condiciones monetarias para permitir un mayor espacio de maniobra en los respectivos hogares y empresas. 
+En este sentido, la incertidumbre respecto al anclaje del IPC y la restricción que implica para el descenso del precio del dinero se verá prontamente afectada por el periodo de elecciones políticas que se avecinan entre fines de este año y el próximo, tanto para las potencias del hemisferio Norte como el mundo subdesarrollado local. En función de las variantes políticas se presenta la vuelta del riesgo geopolítico en el escenario económico que dilataría aún más de lo que está haciendo el escenario actual, la vuelta a los equilibrios macroeconómicos prepandemia.
+
+## S55
+La situación a abril 2025
+La economía chilena transitó en abril 2025, por un escenario de moderada recuperación en un contexto global caracterizado por alta incertidumbre financiera, tensiones comerciales y señales de desaceleración en los principales socios comerciales de Chile. A nivel interno, persisten presiones inflacionarias que, si bien muestran signos de contención, se mantienen por sobre el rango meta del Banco Central, al mes de abril, la inflación anualizada alcanzó a 4,5%. La actividad productiva de la economía por su parte, medida por el Índice Mensual de Actividad Económica, IMACEC, sigue en niveles bajos, alcanzando, exactamente, 2,066% promedio en el primer semestre de 2025. En paralelo, el mercado laboral continúa mostrando signos de fragilidad, con una alta tasa de desempleo de 8,7% en marzo 2025, igual a la del año pasado; donde en vez de crear nuevos puestos de trabajo, en marzo 2025 se destruyeron 8 mil puestos; con niveles de informalidad elevados, aunque a la baja, en marzo la tasa de ocupación informal fue 25,8%, disminuyendo 2,3 puntos porcentuales (pp.) en doce meses; y una recuperación del empleo que no logra consolidarse plenamente. El tipo de cambio ha exhibido una marcada volatilidad fluctuando su valor entre 936,74 y 1.000,01 pesos por dólar, influido por factores externos como la política arancelaria de Estados Unidos y la evolución del precio del cobre. Este panorama desafiante exige una conducción económica prudente, en línea con las decisiones adoptadas por las autoridades monetarias y fiscales (Banco Central y el Gobierno por medio del Ministerio de Hacienda respectivamente) para preservar la estabilidad y mitigar los riesgos asociados al entorno internacional y la estrechez fiscal que tenemos.
+
+## S56
+TPM en 2025
+En la reunión de abril 2025, el Consejo del Banco Central destacó que la percepción sobre el desempeño de la economía mundial, y en particular de Estados Unidos, se ha deteriorado en semanas recientes. Este deterioro se ha visto acompañado por mayores expectativas inflacionarias a nivel global, y ha estado influenciado por medidas como el anuncio de aranceles del 2 de abril, por parte del gobierno estadounidense, lo cual ha repercutido negativamente en los mercados.
+
+## S57
+Tenemos una Política Monetaria cautelosa, lo que no es novedad.
+Durante abril de 2025, la economía chilena ha estado influida por un entorno internacional desafiante, marcado por tensiones comerciales y una creciente incertidumbre financiera. Frente a este panorama, el Banco Central de Chile optó por mantener la Tasa de Política Monetaria (TPM) en 5,0%, ratificando esta decisión en las reuniones de enero, marzo y más recientemente en abril de 2025, decisión que ha sostenido desde diciembre de 2024, como parte de una estrategia de cautela ante las condiciones globales.
+
+## S58
+Tasa de Política Monetaria (TPM) en porcentaje, 2024 a 2025
+
+## S59

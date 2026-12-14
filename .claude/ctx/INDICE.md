@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:11. 757 archivos, ~133639.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:14. 758 archivos, ~133639.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -593,6 +593,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:11. 757 archivos, ~133
 | 433 | 37 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.tex` |  |
 | 431 | 41 | `trabajo/2026-11-20-m4-principal-ii-d-f.tex` |  |
 | 431 | 21 | `trabajo/econometria-ii-etapa2/grid.py` |  |
+| 428 | 30 | `trabajo/chk_resumen.py` | C1 L3; natural L8; tangencia L24; nash L26 |
 | 428 | 15 | `trabajo/macro/grafico-p3-convergencia.py` |  |
 | 425 | 24 | `trabajo/metodo-musica/biblio.py` |  |
 | 424 | 23 | `trabajo/revR/runner3.R` |  |

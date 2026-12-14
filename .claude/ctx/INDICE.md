@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 07:33. 756 archivos, ~133629.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 12:11. 757 archivos, ~133639.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -107,7 +107,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 07:33. 756 archivos, ~133
 | ⚠ 10.1k | 937 | `trabajo/overleaf-etapa1/guion-presentacion.log` |  |
 | ⚠ 10.1k | 951 | `trabajo/build-micro-pep1/resumen/2026-11-09-resumen-pep-1-version-simple.log` |  |
 | ⚠ 10.1k | 937 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.log` |  |
-| ⚠ 9.9k | 927 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
+| ⚠ 10.0k | 934 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
 | ⚠ 9.7k | 681 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.tex` |  |
 | ⚠ 9.7k | 681 | `trabajo/respaldo-lectura-pep1/2026-11-02-lectura-pep1-casos-reales.tex` |  |
@@ -118,6 +118,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 07:33. 756 archivos, ~133
 | ⚠ 9.6k | 905 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.log` |  |
 | ⚠ 9.6k | 60 | `trabajo/metodo-musica/memoria.md` | Q: Spontaneous mental replay of music im L2; Q: Bedtime music involuntary musical ima L12; Q: music with lyrics interferes with cog L22; Q: States of curiosity modulate hippocam L32; Q: music-related reward responses predic L42; Q: people misunderstand intended meaning L52 |
 | ⚠ 9.6k | 898 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-PAUTA.log` |  |
+| ⚠ 9.6k | 912 | `trabajo/polec/out/2026-12-14-simulacro-pep-unica-salas.log` |  |
 | ⚠ 9.5k | 888 | `trabajo/macro/pb/pauta.log` |  |
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
 | ⚠ 9.5k | 458 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.tex` |  |

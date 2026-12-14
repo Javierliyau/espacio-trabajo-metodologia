@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~141900.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~141942.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -228,6 +228,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 12.1k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_opt_in_toast.css` |  |
 | ⚠ 12.1k | 966 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.log` |  |
 | ⚠ 12.0k | 995 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.log` |  |
+| ⚠ 12.0k | 1133 | `trabajo/2026-12-14-revista-9/guion-sitio.log` |  |
 | ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/advanced_protection_signal.css` |  |
 | ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/advanced_protection_signal.css` |  |
 | ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_intro_toast.css` |  |
@@ -327,6 +328,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 8.9k | 273 | `trabajo/polec/ppt/2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
 | ⚠ 8.9k | 273 | `trabajo/polec/ppt/c2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
 | ⚠ 8.9k | 805 | `trabajo/tex/2026-11-01-simulacro-control-2-droller.log` |  |
+| ⚠ 8.9k | 316 | `trabajo/2026-12-14-revista-9/guion-sitio.tex` |  |
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
 | ⚠ 8.8k | 273 | `trabajo/2026-12-14-revista-7/guion-sitio.tex` |  |
 | ⚠ 8.7k | 444 | `trabajo/polec/ppt2/2.txt` | n2.pptx (55 slides) mod=2026-12-14 15:50 L1; S1 L3; S2 L8; S3 L17; S4 L23; S5 L40; S6 L45; S7 L52; +48 |
@@ -353,6 +355,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 6.8k | 328 | `trabajo/micro/2026-10-21-lectura-pasiva-errores-control-1.tex` |  |
 | ⚠ 6.7k | 232 | `trabajo/sociologia/miniclase-weber.html` |  |
 | ⚠ 6.6k | 582 | `trabajo/nota-r-david/salida3.txt` |  |
+| ⚠ 6.6k | 261 | `trabajo/2026-12-14-revista-9/mk9.py` |  |
 | ⚠ 6.5k | 338 | `trabajo/guia-ejercicios-libro/txt/c7.txt` |  |
 | ⚠ 6.5k | 222 | `trabajo/sociologia/miniclase-tocqueville.html` |  |
 | ⚠ 6.3k | 570 | `trabajo/nota-r-david/salida_entrega.txt` |  |
@@ -384,6 +387,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 5.6k | 140 | `trabajo/espaciado/plan-conjunto.antes-meta6-0942.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-7/mk.py` |  |
+| ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-9/base-mk.py` |  |
 | ⚠ 5.1k | 1 | `trabajo/2026-12-14-revista-9/w.json` |  |
 | ⚠ 5.1k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/ESD-Package/scripts/esd_content_main.js` |  |
 | ⚠ 5.1k | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/ESD-Package/scripts/esd_content_main.js` |  |
@@ -400,6 +404,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 4.9k | 324 | `trabajo/pep1-micro/out/log.txt` |  |
 | ⚠ 4.8k | 322 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.txt` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-7/guion.tex` |  |
+| ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-9/base.tex` |  |
 | ⚠ 4.8k | 323 | `trabajo/polec/v2/l.txt` |  |
 | ⚠ 4.8k | 323 | `trabajo/polec/v2/log.txt` |  |
 | ⚠ 4.8k | 341 | `trabajo/econometria-ii-etapa2/informe/informe-etapa-2.tex` |  |
@@ -430,6 +435,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | ⚠ 4.2k | 166 | `trabajo/metodo-musica/cab27.md` | Evidencia del método Salas con música L1; 1. Lo más importante, en seis líneas L13; 2. Canciones y aprender idiomas L24; 3. Qué tan difícil es una letra L40; 4. Aprender a escuchar, y palabras L53; 5. Entender lo que significa L71; 6. Memoria, ganas y constancia L94; 7. Lo que contradice o frena al método L112; +2 |
 | ⚠ 4.2k | 221 | `trabajo/2026-12-14-revista-7/ss/exp2.txt` |  |
 | ⚠ 4.2k | 329 | `trabajo/eco-laminas/sel.txt` |  |
+| ⚠ 4.2k | 286 | `trabajo/2026-12-14-revista-9/x.log` |  |
 | ⚠ 4.2k | 301 | `trabajo/nota-r-david/salida_entrega_ruta_pc.txt` |  |
 | ⚠ 4.0k | 293 | `trabajo/nota-r-david/salida_pc_profe.txt` |  |
 | ⚠ 4.0k | 116 | `trabajo/macro/ctl2-respaldo.md` | Predicción del Control 2 de Macroeconomí L1; 1. Formato: lo que fue el Control 1 (26- L17; 2. Molde probable del Control 2 (mismo e L33; 3. Las 12 preguntas más probables (con r L45; 4. Numérico de práctica (para fijar las  L102; 5. Qué estudiar primero (con lo que qued L110 |
@@ -850,6 +856,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | 603 | 60 | `trabajo/econometria-ii-estudio/2026-11-01-ejercicio-2-woe-iv.tex` |  |
 | 599 | 33 | `trabajo/espaciado/joint3.py` | Micro hacia 5,2-5,4: franjas extra y top L1 |
 | 596 | 1 | `trabajo/2026-12-14-revista-7/h.json` |  |
+| 589 | 20 | `trabajo/2026-12-14-revista-9/ed.py` |  |
 | 589 | 46 | `trabajo/micro/2026-11-01-verificar.py` | Compara campeon.json con el respaldo y r L1 |
 | 585 | 22 | `trabajo/motor-fichas/p06.txt` | frente L3; reverso L15 |
 | 581 | 29 | `trabajo/num_reservas.py` |  |
@@ -1413,6 +1420,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 17:00. 1462 archivos, ~14
 | 85 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/10_variables_finales.csv` |  |
 | 83 | 9 | `trabajo/build-micro-pep1/resumen/fix.py` |  |
 | 83 | 8 | `trabajo/econometria-ii-etapa2/fix_pct.py` |  |
+| 82 | 6 | `trabajo/2026-12-14-revista-9/hoja.py` |  |
+| 79 | 8 | `trabajo/2026-12-14-revista-9/hoja2.py` |  |
 | 79 | 9 | `trabajo/econometria-ii-etapa2/informe-salidas/tukey.csv` |  |
 | 77 | 8 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/11_vif_final.csv` |  |
 | 76 | 6 | `trabajo/2026-12-14-revista-7/hp.py` |  |

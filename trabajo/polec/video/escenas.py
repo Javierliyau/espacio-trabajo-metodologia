@@ -138,7 +138,7 @@ ESCENAS = [
         "Entran menos\ndólares",
         "El peso se deprecia\n→ inflación ↑",
         "Inversión y\nrecaudación ↓",
-    ], porfila=5, frases=[
+    ], porfila=3, frases=[
         (0, "Pero abrirse también tiene un riesgo: la volatilidad."),
         (1, "El 57 % de lo que exporta Cuprania es minería."),
         (3, "Si el precio del cobre cae, entran menos dólares."),
@@ -188,7 +188,7 @@ ESCENAS = [
         "Consumo e inversión ↓\nel peso se aprecia",
         "Producto y\nempleo ↓",
         "La inflación cede\ncon rezago (16-18 meses)",
-    ], porfila=5, frases=[
+    ], porfila=3, frases=[
         (0, "En 2022, la inflación de Cuprania se desató: llegó a 14,1 %."),
         (1, "El banco central aplicó la medicina amarga: subió la tasa hasta 11,25 %."),
         (2, "El crédito se encareció."),
@@ -265,7 +265,7 @@ ESCENAS = [
         "Pobreza ↓",
         "Los hogares pobres gastan\ncasi todo → consumo se sostiene",
         "Estabilizador automático\n· menos conflicto social",
-    ], porfila=5, frases=[
+    ], porfila=3, frases=[
         (1, "Llega la recesión a Cuprania y miles de personas pierden su empleo."),
         (2, "La protección social, es decir, transferencias, seguros y pensiones, reemplaza parte del ingreso perdido."),
         (3, "Eso baja la pobreza."),
@@ -411,7 +411,7 @@ ESCENAS = [
     ]),
     dict(cap=7, tipo="titulo", sup="SI SALE ALGO QUE NO VISTE AQUÍ", titulo="D · M · E · P · C",
          sub="Engancha el shock externo · cierra con el diagnóstico",
-         texto="Nunca dejes una pregunta en blanco: cada una vale el 20 % de la nota. ¡Éxito el miércoles!",
+         texto="Nunca dejes una pregunta en blanco: cada una vale lo mismo. ¡Éxito el miércoles!",
          frases=[
         (0, "Si sale algo que no viste aquí, usa D, M, E, P, C, engancha el shock externo donde calce y cierra con el diagnóstico."),
         (0, "Y nunca dejes una pregunta en blanco: cada una vale lo mismo. Éxito el miércoles."),

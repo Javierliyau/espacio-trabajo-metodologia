@@ -31,8 +31,9 @@ Vive en el PROYECTO: `datos/agenda/` (ver su `README.md`). Al abrir el chat, un 
 `AG` = `"C:/Users/javie/AppData/Local/Python/pythoncore-3.14-64/python.exe" "C:/Proyecto Metodologia de estudio/datos/agenda/agenda.py"`
 
 - «¿Qué hacemos hoy?» / «¿qué viene?» → `AG hoy` y proponer sobre eso.
+- «¿Cuántas horas llevamos?» → `AG horas` (por ramo; `--desde`/`--hasta` para un rango).
 - Fecha nueva, cambiada o cumplida → editar `datos/agenda/calendario.md` (estado incluido) antes que cualquier otro archivo.
-- Al terminar cada tarea → `AG anotar "<ramo>" "<qué se hizo, archivo, qué queda>"` y marcar `[x]` en `datos/agenda/semanas/<lunes>.md`.
+- Al terminar cada tarea → `AG anotar "<ramo>" "<qué se hizo, archivo, qué queda>" --min N` (minutos reales de estudio; si no se sabe, preguntar hora de inicio y término) y marcar `[x]` en `datos/agenda/semanas/<lunes>.md`.
 - Planificar una semana → `AG nueva-semana <fecha>` y repartir en los días según `horario.md`.
 
 ## Proyecto Emprendimiento Chile

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~141967.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 06:26. 1479 archivos, ~142000.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -291,6 +291,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~14
 | ⚠ 10.0k | 83 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Local Storage/leveldb/000003.log` |  |
 | ⚠ 10.0k | 934 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
 | ⚠ 9.9k | 475 | `trabajo/polec/ppt2/p28.txt` |  |
+| ⚠ 9.8k | 670 | `trabajo/polec/video/tts.json` |  |
 | ⚠ 9.8k | 614 | `trabajo/polec/v2/q.txt` |  |
 | ⚠ 9.8k | 1233 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Motor/items.json` |  |
 | ⚠ 9.7k | 681 | `trabajo/econometria-ii-estudio/2026-11-02-lectura-pep1-casos-reales.tex` |  |
@@ -330,6 +331,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~14
 | ⚠ 8.9k | 273 | `trabajo/polec/ppt/2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
 | ⚠ 8.9k | 273 | `trabajo/polec/ppt/c2.txt` | Parte V Políticas Coyunturales. La Polít L1; S1 L3; S2 L7; S3 L12; S4 L18; S5 L24; S6 L30; S7 L37; +42 |
 | ⚠ 8.9k | 805 | `trabajo/tex/2026-11-01-simulacro-control-2-droller.log` |  |
+| ⚠ 8.9k | 419 | `trabajo/polec/video/escenas.py` | Guion del video «Cuprania»: repaso de la L1; Cada escena: tipo de visual + datos + fr L2; Las cifras son las de Chile que están en L3 |
 | ⚠ 8.9k | 316 | `trabajo/2026-12-14-revista-9/guion-sitio.tex` |  |
 | ⚠ 8.8k | 398 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.tex` |  |
 | ⚠ 8.8k | 273 | `trabajo/2026-12-14-revista-7/guion-sitio.tex` |  |
@@ -403,6 +405,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~14
 | ⚠ 5.0k | 193 | `trabajo/respaldo-motor-2026-12-12/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L98; Límites de Gemini L187 |
 | ⚠ 4.9k | 122 | `trabajo/espaciado/new.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |
 | ⚠ 4.9k | 122 | `trabajo/espaciado/plan_conjunto_v2_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L22; 3. Inventario de Micro L44; 4. Las sesiones, día a día L60; 5. Jueves 12, minuto a minuto L76; 6. Reglas de ajuste L90; 7. Cómo se calculó L99 |
+| ⚠ 4.9k | 335 | `trabajo/polec/video/imagenes.txt` |  |
 | ⚠ 4.9k | 324 | `trabajo/pep1-micro/out/log.txt` |  |
 | ⚠ 4.8k | 322 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.txt` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-7/guion.tex` |  |
@@ -421,9 +424,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~14
 | ⚠ 4.6k | 268 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-paso-a-paso.tex` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
+| ⚠ 4.6k | 288 | `trabajo/polec/video/guion.md` | Guion · «Cuprania»: repaso de la PEP úni L1; CUPRANIA L5; Episodio 1 · Shock externo L25; Episodio 2 · Apertura comercial L69; Episodio 3 · Trade-off y crecimiento L118; Episodio 4 · Gasto social L173; Episodio 5 · Diagnóstico de Chile 2026 L206; Episodio 6 · Tipo de cambio L233; +1 |
 | ⚠ 4.6k | 344 | `trabajo/econometria-ii-estudio/salidas-paes-estudio.txt` |  |
 | ⚠ 4.5k | 283 | `trabajo/ficha-streaming/log2.txt` |  |
 | ⚠ 4.5k | 181 | `trabajo/macro/respaldo-motor-2026-12-06/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L98; Límites de Gemini L175 |
+| ⚠ 4.5k | 405 | `trabajo/polec/video/construir.py` | ---------------- voz ---------------- L29; ---------------- dibujo ---------------- L84; --- tipos de escena --- L181 |
 | ⚠ 4.5k | 304 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.txt` |  |
 | ⚠ 4.5k | 304 | `trabajo/pep1-micro/out/p.txt` |  |
 | ⚠ 4.4k | 214 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.tex` |  |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 06:26. 1479 archivos, ~142000.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:13. 1479 archivos, ~142000.3k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -750,6 +750,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 06:26. 1479 archivos, ~14
 | 902 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/site_status_site_report.html` |  |
 | 902 | 1 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/site_status_site_report.html` |  |
 | 900 | 43 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Sync Data/LevelDB/000003.log` |  |
+| 899 | 44 | `CLAUDE.md` | Espacio de trabajo: Metodología de estud L1; Fuente única: `C:/Proyecto Metodologia d L5; Reglas L22; Agenda (fechas, plan del día y bitácora) L28; Proyecto Emprendimiento Chile L39; Informe de Politica Economica (Tema 43) L42 |
 | 892 | 34 | `trabajo/cierre_moore.py` | 1. nota en la prediccion L2; 2. indice L12; 3. buzon del informe L22 |
 | 890 | 65 | `trabajo/macro/controles/c2-ficha.txt` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
 | 889 | 64 | `trabajo/macro/respaldo-motor-2026-12-06/Fichas-macro/2026-2 Control 2 - Droller.md` | Control 2 · Macroeconomía II · 2026-2 ·  L9; P1a · 5 · Modelo de Romer, Función de pr L13; P1b · 5 · Modelo de Romer, Tasa de creci L24; P2 · 10 · Modelo de Romer, Parámetros la L30; P3 · 10 · Modelo de Romer, Parámetros la L40; P4a · Modelo de Romer, Sector de bienes  L50; P4b · Modelo de Romer, Sector de bienes  L60 |
@@ -763,7 +764,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 06:26. 1479 archivos, ~14
 | 873 | 54 | `trabajo/macro/pb/reordenar.py` | índice 0 = comente 14 del orden anterior L13; macros y nota inicial L46 |
 | 866 | 61 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.json` |  |
 | 850 | 38 | `trabajo/espaciado/top.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11 |
-| 849 | 43 | `CLAUDE.md` | Espacio de trabajo: Metodología de estud L1; Fuente única: `C:/Proyecto Metodologia d L5; Reglas L22; Agenda (fechas, plan del día y bitácora) L28; Proyecto Emprendimiento Chile L38; Informe de Politica Economica (Tema 43) L41 |
 | 849 | 26 | `trabajo/sociologia/ronda-repetidas.md` | Ronda «Lo que más repitió» (lun 26-10) — L1; Clave (no mirar antes) L25 |
 | 848 | 66 | `trabajo/espaciado/joint_out.txt` |  |
 | 845 | 133 | `trabajo/macro/candidatos-pep-1-final.json` |  |

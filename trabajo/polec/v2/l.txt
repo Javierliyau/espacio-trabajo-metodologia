@@ -1,7 +1,7 @@
 This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex.fmt)
  restricted \write18 enabled.
 entering extended mode
-(v2/pred.tex
+(fichas.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -270,8 +270,7 @@ aryarrows.meta.code.tex)
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarypositioning.code.tex)
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
-tex.def)
-(C:\Espacio de trabajo Metodologia de estudio\trabajo\polec\v2\pred.aux)
+tex.def) (fichas.aux)
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 
@@ -285,39 +284,20 @@ ase.sty
 fg)) (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
 (C:\Users\javie\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
 [1{C:/Users/javie/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
-[3] [4] [5] [6] [7] [8] [9] [10] [11]
-(C:\Espacio de trabajo Metodologia de estudio\trabajo\polec\v2\pred.aux) ) <C:\
-Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk
-> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1
-200.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600
-\ecti0900.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
-dpi600\tcrm0900.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknapp
-en/ec/dpi600\ecrm0900.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/
-jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/l
-jfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\javie\AppData\Local\MiKTeX\font
-s/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\javie\AppData\Local\MiKTe
-X\fonts/pk/ljfour/jknappen/ec/dpi600\tcbx1000.pk> <C:\Users\javie\AppData\Local
-\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\javie\AppData
-\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1095.pk> <C:\Users\javie\A
-ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\j
-avie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:\U
-sers\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk>
- <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm10
-95.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
-tcbx1440.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
-pi600\ecbx1440.pk><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/pub
-lic/amsfonts/cm/cmmi10.pfb><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/
-type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/javie/AppData/Local/Programs/MiKTe
-X/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/javie/AppData/Local/Progra
-ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/javie/AppData/Loca
-l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/javie/AppD
-ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/jav
-ie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Us
-ers/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.p
-fb><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
-/cmsy8.pfb><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
-fonts/cm/cmsy9.pfb>
-Output written on "C:\Espacio de trabajo Metodologia de estudio\trabajo\polec\v
-2\pred.pdf" (11 pages, 351617 bytes).
-Transcript written on "C:\Espacio de trabajo Metodologia de estudio\trabajo\pol
-ec\v2\pred.log".
+[3] (fichas.aux) ) <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappe
+n/ec/dpi600\tcrm1000.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecbx1200.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/lj
+four/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\javie\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\javie\AppData\Local\MiKTeX
+\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\javie\AppData\Local\
+MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1095.pk> <C:\Users\javie\AppData\
+Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:\Users\javie\Ap
+pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk> <C:\Users\ja
+vie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Us
+ers\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcbx1440.pk> 
+<C:\Users\javie\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx144
+0.pk><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmmi10.pfb><C:/Users/javie/AppData/Local/Programs/MiKTeX/fonts/type1/public/
+amsfonts/cm/cmsy10.pfb>
+Output written on fichas.pdf (3 pages, 157179 bytes).
+Transcript written on fichas.log.

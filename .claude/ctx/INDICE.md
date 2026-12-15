@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~141942.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 21:35. 1474 archivos, ~141967.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -227,6 +227,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~14
 | ⚠ 12.1k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_consent_toast.css` |  |
 | ⚠ 12.1k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/esd_enrolled_opt_in_toast.css` |  |
 | ⚠ 12.1k | 966 | `trabajo/moore-pdf/2026-10-31-lectura-control-2-caso-moore.log` |  |
+| ⚠ 12.0k | 1116 | `trabajo/latex/2026-12-14-resumen-pep-unica.log` |  |
 | ⚠ 12.0k | 995 | `trabajo/build-repaso/2026-11-01-repaso-matematico-control-2.log` |  |
 | ⚠ 12.0k | 1133 | `trabajo/2026-12-14-revista-9/guion-sitio.log` |  |
 | ⚠ 12.0k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/advanced_protection_signal.css` |  |
@@ -297,6 +298,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~14
 | ⚠ 9.7k | 918 | `trabajo/build-micro-pep1/2026-11-04-prediccion-pep-1-mundaca.log` |  |
 | ⚠ 9.7k | 333 | `trabajo/ficha-dicom/2026-11-03-ficha-caso-ley-dicom-teoria-pep1.tex` |  |
 | ⚠ 9.7k | 917 | `trabajo/build-micro-pep1/2026-11-09-prediccion-final-pep-1-mundaca.log` |  |
+| ⚠ 9.7k | 921 | `trabajo/polec/v2/fichas.log` |  |
 | ⚠ 9.6k | 242 | `trabajo/motor-fichas/salida/tarjetas/clases-pep.txt` |  |
 | ⚠ 9.6k | 905 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.log` |  |
 | ⚠ 9.6k | 60 | `trabajo/metodo-musica/memoria.md` | Q: Spontaneous mental replay of music im L2; Q: Bedtime music involuntary musical ima L12; Q: music with lyrics interferes with cog L22; Q: States of curiosity modulate hippocam L32; Q: music-related reward responses predic L42; Q: people misunderstand intended meaning L52 |
@@ -405,7 +407,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~14
 | ⚠ 4.8k | 322 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.txt` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-7/guion.tex` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-9/base.tex` |  |
-| ⚠ 4.8k | 323 | `trabajo/polec/v2/l.txt` |  |
 | ⚠ 4.8k | 323 | `trabajo/polec/v2/log.txt` |  |
 | ⚠ 4.8k | 341 | `trabajo/econometria-ii-etapa2/informe/informe-etapa-2.tex` |  |
 | ⚠ 4.8k | 219 | `trabajo/polec/ppt2/1.txt` | S1 L2; S2 L7; S3 L20; S4 L25; S5 L30; S6 L35; S7 L39; S8 L43; +32 |
@@ -427,6 +428,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~14
 | ⚠ 4.5k | 304 | `trabajo/pep1-micro/out/p.txt` |  |
 | ⚠ 4.4k | 214 | `trabajo/simulacro-final/2026-11-04-simulacro-final-pep1-pauta.tex` |  |
 | ⚠ 4.4k | 302 | `trabajo/p.log` |  |
+| ⚠ 4.4k | 303 | `trabajo/polec/v2/l.txt` |  |
 | ⚠ 4.4k | 120 | `trabajo/polec/v2/ed1.py` | portada L10; s1 L27; s2 ranking L30; 3.3 L59; 3.6 L81; cifras L116 |
 | ⚠ 4.4k | 303 | `trabajo/polec/v2/log2.txt` |  |
 | ⚠ 4.3k | 570 | `trabajo/micro/respaldo-motor-2026-11-01/banco/indice.json` |  |
@@ -445,6 +447,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-14 18:15. 1471 archivos, ~14
 | 3.9k | 327 | `trabajo/nota-r-david/entrega_prueba.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo basta cambiar `ruta` (carp L9; read.csv2: separador ";" y decimales con L21; 99 = "prefiero no responder" -> NA L29; +58 |
 | 3.9k | 267 | `trabajo/2026-12-14-revista-7/laminas.tex` |  |
 | 3.9k | 16 | `trabajo/metodo-musica/clave3.md` |  |
+| 3.7k | 125 | `trabajo/polec/v2/fichas.tex` |  |
 | 3.7k | 293 | `trabajo/polec/lec/06.txt` |  |
 | 3.6k | 279 | `trabajo/motor-fichas/extraer_ipad.py` |  |
 | 3.6k | 232 | `trabajo/tex/log.txt` |  |

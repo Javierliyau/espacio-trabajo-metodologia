@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[hmargin=1.8cm,top=1.5cm,bottom=1.7cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{parsep=1pt}
+\newtcolorbox{clave}{colback=blue!5,colframe=blue!50!black,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt}
+\newtcolorbox{nuevo}{colback=orange!7,colframe=orange!70!black,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt}
+\newtcolorbox{modelo}[1]{breakable,colback=teal!5,colframe=teal!60!black,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt,title={#1},fonttitle=\bfseries\small,coltitle=white}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\f}[1]{{\small\textcolor{blue!55!black}{[#1]}}}
+\newcommand{\ext}{\textsuperscript{\textcolor{orange!80!black}{$\star$}}}
+\newcommand{\preg}[3]{\subsection*{#1. #2\hfill{\normalsize P = #3}}}
+\hyphenpenalty=600
+\emergencystretch=1.5em
+
+\newcommand{\lin}[2]{\textbf{\textcolor{teal!50!black}{#1}}\enspace #2\par}
+\newtcolorbox{ficha}[2]{colback=teal!4,colframe=teal!60!black,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt,title={#1\hfill P = #2},fonttitle=\bfseries,coltitle=white}
+\newcommand{\pregunta}[1]{\textit{«#1»}\par\smallskip}
+\newcommand{\var}[1]{\textcolor{orange!75!black}{\small\textbf{Si cambia:} #1}\par}
+\begin{document}
+
+{\Large\bfseries Fichas para memorizar · PEP única de Política Económica (Salas)}\par
+\smallskip
+Miércoles 16-12-2026 · Las seis preguntas más probables, con la respuesta mínima que se aprende de memoria. Salen de la predicción del 14-12 (versión 2); P es mi estimación de que el tema salga, no un dato del profesor.
+
+\begin{clave}
+\textbf{Cómo usarlas (unos 15 minutos por ficha).} (1) Lee la ficha 3 minutos. (2) Tápala y escríbela en papel de memoria. (3) Compara y encierra lo que faltó. (4) Repite solo lo encerrado. Al día siguiente, escríbela de nuevo \emph{antes} de mirarla.
+
+\textbf{En la prueba} desarrolla cada línea con tus palabras, en este orden: \textbf{D} define · \textbf{M} mecanismo, con un \emph{porque} en cada flecha (vale 4 de 10) · \textbf{E} dos cifras con su fuente · \textbf{P} políticas para Chile, cada una con su límite · \textbf{C} tu juicio y de qué depende. Responde \textbf{las dos partes}: explicar y proponer.
+\end{clave}
+
+\begin{nuevo}
+\textbf{Si solo tienes 40 minutos:} fichas 1 y 2. La ficha 1 sirve también para el cobre, los aranceles y el dólar; el diagnóstico (ficha 5) sirve para cerrar cualquier pregunta.
+\end{nuevo}
+
+\begin{ficha}{1. Shock externo: petróleo (o cobre, o arancel)}{62 \%}
+\pregunta{Sube el petróleo. Explique cómo afecta a la inflación, el crecimiento y el tipo de cambio en Chile. ¿Pueden la política monetaria y fiscal corregir esos efectos? Señale las políticas.}
+\lin{D}{Shock de oferta externo: encarece producir por una causa ajena al país. Chile importa casi todo su petróleo.}
+\lin{M}{Costos $\uparrow$ $\to$ oferta $\downarrow$ $\to$ \textbf{producto $\downarrow$} · combustibles $\uparrow$ y después tarifas, salarios y UF (segunda vuelta) $\to$ \textbf{inflación $\uparrow$} · más dólares para importar lo mismo $\to$ \textbf{el peso se deprecia} $\to$ más inflación importada. Resultado: \textbf{estancamiento con inflación}.}
+\lin{E}{Petróleo de US\$67 (2025) a US\$87 (2026); PIB 2026: 0,25-0,75 \%; inflación 4,3 \% a diciembre \f{IPoM sept.}.}
+\lin{P}{\textbf{Monetaria:} subir la tasa no produce petróleo; baja la inflación con más desempleo. Si es transitorio y las expectativas siguen en 3 \%, tolerar el efecto directo y actuar ante la segunda vuelta. \textbf{Fiscal:} gastar en general suma inflación; mejor ayuda focalizada y transitoria (límite: déficit estructural de 3,55 \% del PIB). \textbf{Cambiaria:} dejar flotar.}
+\lin{C}{Se puede estabilizar, pero no volver gratis al punto inicial: hay que elegir cuánta inflación y cuánto desempleo. Depende de si el shock es transitorio y las expectativas siguen ancladas.}
+\var{con el \textbf{cobre}, el golpe entra por \emph{ingresos}: menos dólares, menos inversión minera, menos recaudación (el cobre cayó cerca de 20 \% en un mes en noviembre). Con un \textbf{arancel} ajeno, baja la demanda externa. Error típico: «sube la inflación, entonces subir la tasa» sin separar oferta de demanda.}
+\end{ficha}
+
+\vspace{-4pt}\subsection*{Cifras para llevar (de memoria)}
+{\small
+\begin{tabularx}{\linewidth}{@{}l Y@{}}
+\toprule
+Actividad & PIB 2026: 0,25-0,75 \% \f{IPoM sept.} · desempleo 10 \% (ago-oct)\\
+Inflación & 4,8 \% anual (nov.) · subyacente 3,4 \% · meta 3 \% · TPM 4,5 \% (revisa la decisión del martes 15)\\
+Externo & petróleo US\$87 · cobre $-$20 \% en un mes · dólar cerca de \$1.050 (récord, 25-11)\\
+Comercio & arancel 94 \% (1973) $\to$ 6 \% (2002) · 29 acuerdos · 57 \% de las exportaciones es minería\\
+Crecimiento & 7,6 \% (1985-97) contra 1,49 \% (2022-26) · PTF casi nula en 20 años \f{CNP}\\
+Desigualdad & Gini 0,488 $\to$ 0,464 con subsidios (2024) \f{CASEN}\\
+Fiscal & déficit estructural 3,55 \% del PIB (2025)\\
+\bottomrule
+\end{tabularx}}
+
+\textbf{Si sale algo que no está aquí} (crisis mundiales, Trump, metas de inflación, Blanchard): usa D-M-E-P-C, engancha la ficha 1 donde calce y cierra con el diagnóstico. Nunca dejes una pregunta en blanco: cada una vale el 20 \% de la nota.
+
+\begin{ficha}{2. Apertura comercial y aranceles}{61 \%}
+\pregunta{¿Cómo influye la apertura comercial en el crecimiento de largo plazo y en la volatilidad de Chile? ¿Qué políticas comerciales debería seguir el país frente a los aranceles?}
+\lin{D}{Apertura = bajar barreras al comercio, por tres vías: rebajas unilaterales, acuerdos bilaterales y multilaterales.}
+\lin{M (crece)}{Mercado pequeño $\to$ exportar da \textbf{escala} · \textbf{competencia} mueve recursos a las empresas eficientes · \textbf{insumos baratos} · reglas estables bajan \textbf{costos de transacción}.}
+\lin{M (riesgo)}{57 \% de lo exportado es minería $\to$ si cae el cobre, entran menos dólares $\to$ el peso se deprecia, sube la inflación, caen inversión y recaudación. El arancel también daña a quien lo pone: importados caros $\to$ salario real $\downarrow$.}
+\lin{E}{Arancel de 94 \% (1973) a 6 \% (2002); 29 acuerdos; arancel efectivo 0,72 \% en 2020 \f{Comercial S5-6}.}
+\lin{P}{TLC más rebaja unilateral pareja (limita la desviación de comercio) · diversificar productos y destinos (litio, servicios, India, Sudeste Asiático) · ante aranceles, negociar sin represalias: un país pequeño no mueve el precio mundial · amortiguar con tipo de cambio flexible y regla fiscal.}
+\lin{C}{Las ganancias son moderadas y no arreglan la distribución. La volatilidad es razón para diversificar, no para cerrarse.}
+\var{si piden \textbf{acuerdos}: AAP (preferencias en algunos productos) $<$ ACE (casi todo el comercio de bienes) $<$ TLC (más servicios, inversión, propiedad intelectual). \textbf{Desviación}: compro al socio aunque un tercero sea más barato.}
+\end{ficha}
+
+\begin{ficha}{3. Trade-off de corto plazo y crecimiento de largo plazo}{59 \%}
+\pregunta{Explique el trade-off entre inflación y actividad en el corto plazo, y por qué en el largo plazo la inflación es un fenómeno de política. Señale políticas que eleven el crecimiento de tendencia.}
+\lin{D}{Trade-off = costo en producto y empleo de bajar la inflación con política monetaria contractiva.}
+\lin{M (corto)}{TPM $\uparrow$ $\to$ crédito caro $\to$ consumo e inversión $\downarrow$, y el peso se aprecia $\to$ producto y empleo $\downarrow$ $\to$ la inflación cede \textbf{con rezago} (16-18 meses), porque precios y salarios se ajustan lento.}
+\lin{M (largo)}{Las expectativas se ajustan $\to$ Phillips \textbf{vertical} $\to$ más dinero solo trae más precios. El crecimiento depende de capital, trabajo y \textbf{PTF}; el capital tiene rendimientos decrecientes (Solow) $\to$ lo sostenido viene de la PTF.}
+\lin{E}{Con TPM de 11,25 \%, la inflación bajó de 14,1 \% (ago-2022) a 3,9 \% (dic-2023), con Imacec de $-$0,59 \%. Chile creció 7,6 \% (1985-97) y 1,49 \% (2022-26).}
+\lin{P}{PTF: innovación, competencia, tecnología para pymes · inversión: permisos rápidos y reglas estables · trabajo: capacitación y participación femenina. Límite: rinden en años.}
+\lin{C}{No compiten: la estabilidad ayuda a invertir. Pero no basta: Chile controló la inflación y siguió creciendo poco.}
+\var{si preguntan por la \textbf{inflación subyacente}: filtra lo transitorio y reduce el trade-off (hoy 4,8 \% total y 3,4 \% subyacente). Error típico: proponer bajar la tasa como política de crecimiento.}
+\end{ficha}
+
+\begin{ficha}{4. Gasto social como amortiguador}{54 \%}
+\pregunta{Analice el papel del gasto social como amortiguador ante una recesión, con evidencia de Chile. ¿Qué diseño propondría?}
+\lin{D}{Protección social = transferencias, seguros y pensiones que sostienen el ingreso cuando falla el empleo.}
+\lin{M}{Reemplaza ingreso perdido $\to$ menos pobreza · los hogares pobres gastan casi todo $\to$ \textbf{sostiene el consumo} · parte sube sola en la crisis (estabilizador automático) · reduce el conflicto social.}
+\lin{E}{Subsidios bajan el Gini de \textbf{0,488} (autónomo) a \textbf{0,464} (monetario) en 2024 \f{CASEN}. Pandemia: IFE focalizado llegó al 77 \% del 40 \% más vulnerable; el universal costó US\$10.342 millones.}
+\lin{P}{Automático: seguro de cesantía que crezca con el desempleo · focalizado y transitorio: Registro Social de Hogares, con fecha de término · subsidio al empleo formal · ahorrar en el auge para gastar en la crisis.}
+\lin{C}{Buen amortiguador, no motor: sin crecimiento sostiene el ingreso pero no recupera el empleo. Ojo: el impulso de 2020-21 alimentó la inflación de 2022.}
+\var{nunca cites un Gini sin decir si es autónomo o monetario: la evidencia es la diferencia entre ambos.}
+\end{ficha}
+
+\begin{ficha}{5. Diagnóstico de Chile 2026 (máximo 15 líneas)}{54 \%}
+\pregunta{En 15 líneas, ordene por urgencia la inflación, el crecimiento y el empleo, la apertura y la desigualdad en Chile hoy. Defienda el primer lugar.}
+\small
+\textbf{Apréndela casi literal.} Chile enfrenta en 2026 un estancamiento con inflación. Lo más urgente es el \textbf{bajo crecimiento y el desempleo}: el PIB cayó en los tres primeros trimestres y la desocupación llegó a 10 \%. Le doy prioridad porque daña hoy el ingreso de los hogares, reduce la recaudación que financia las otras políticas y, si dura, deja secuelas. Segundo, la \textbf{inflación}: es alta (4,8 \%), pero la empujan los combustibles; la subyacente está en 3,4 \% y las expectativas a dos años en 3 \%. Exige vigilancia, no otro ajuste fuerte. Tercero, la \textbf{desigualdad}: el Gini monetario es 0,464 y el primer decil obtiene de subsidios el 69 \% de su ingreso, así que la caída del empleo puede volverse conflicto social. Cuarto, la \textbf{apertura}: expone al petróleo y a los aranceles, pero el tipo de cambio flexible absorbe parte del golpe. Propongo inversión pública de ejecución rápida, subsidio al empleo formal y permisos más ágiles, dentro de una convergencia fiscal creíble. Si el alza de precios pasara a salarios y expectativas, la inflación tomaría el primer lugar.\par
+\normalsize
+\var{puedes poner la inflación primero; lo que se evalúa es ordenar y dar una buena razón. Este párrafo también sirve para cerrar las otras preguntas.}
+\end{ficha}
+
+\begin{ficha}{6. Tipo de cambio: ¿flotar o intervenir?}{52 \%}
+\pregunta{El dólar marca un máximo histórico. ¿Por qué Chile pasó de la banda a la flotación? ¿Debería intervenir hoy el Banco Central? Compare con 2019 y 2022.}
+\lin{D}{Regímenes fijo, flotante e intermedios (banda, flotación sucia). Chile flota desde septiembre de 1999; interviene solo en casos excepcionales.}
+\lin{M}{\textbf{Flotar:} con capitales libres no se puede fijar a la vez el tipo de cambio y la tasa $\to$ al flotar, la tasa queda para la inflación y el tipo de cambio absorbe los shocks. La banda obligó a subir la tasa en la crisis asiática. \textbf{Miedo a flotar} (Calvo y Reinhart): traspaso a precios y deudas en dólares.}
+\lin{E}{2019: anuncio de hasta US\$20.000 millones; bajó la volatilidad (positivo). 2022: el dólar subió 24 \% en cinco semanas, máximo de \$1.042,97; resultado dudoso. Hoy: cerca de \$1.050 (25-11).}
+\lin{P}{No intervenir para bajar el nivel: hay causas reales (cobre a la baja, Fed subiendo). Sí, si el mercado deja de funcionar: monto y plazo anunciados, esterilizada, contra la volatilidad y no el nivel, con fecha de término.}
+\lin{C}{Flotar es el primer amortiguador de un país exportador de cobre; intervenir es un seguro para emergencias. Cambiaría si la depreciación pasa a las expectativas de inflación.}
+\var{nunca escribas «el dólar se deprecia» cuando sube: es \textbf{el peso} el que se deprecia. Las ventas de dólares de Hacienda no son política cambiaria.}
+\end{ficha}
+
+\end{document}

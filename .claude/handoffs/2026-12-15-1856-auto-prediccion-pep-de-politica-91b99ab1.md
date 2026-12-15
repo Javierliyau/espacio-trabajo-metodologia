@@ -1,6 +1,6 @@
 ---
 tema: prediccion-pep-de-politica
-fecha: 2026-12-15 18:56
+fecha: 2026-12-15 20:40
 resumen: (auto, fin de sesion) ultimo pedido: es posible sacarse un 1
 ---
 Handoff automatico de la sesion `91b99ab1-1805-4bcc-8d1a-dfe9a17ce6fe` («Predicción PEP de política»), 14 llamadas, contexto final 94.2k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.

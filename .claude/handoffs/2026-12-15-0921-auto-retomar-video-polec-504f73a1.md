@@ -1,35 +1,46 @@
 ---
 tema: retomar-video-polec
-fecha: 2026-12-15 09:21
-resumen: (auto, antes de compactar) ultimo pedido: como mas que nada armar el caso , entenderlo y depues explicarlo con mis propias palabareas el caso armado de 
+fecha: 2026-12-15 18:56
+resumen: (auto, fin de sesion) ultimo pedido: de cuanto tienen que ser las sesiones optimas
 ---
-Handoff automatico de la sesion `504f73a1-ae0f-4c3e-8ec5-730d70fffd18` («/retomar video-polec»), 34 llamadas, contexto final 164.9k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
+Handoff automatico de la sesion `504f73a1-ae0f-4c3e-8ec5-730d70fffd18` («/retomar video-polec»), 71 llamadas, contexto final 148.0k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
 
 ## Ultimos pedidos del usuario
-- ya me vi el video cual seria la metodologia optima para estudiar para este pep
-- genial esto haremos , ya vi el video En el iPad voy a escribir, voy a leer el caso, voy a leer el caso, después vamos a ver como la forma que tiene, porque me acuerdo con eso de las letras del D, M, C, todo eso. Lo escribo, yo hago lo mismo con todos los casos, con los 6. Y después, yo con todo eso 
-- segun las fuentes pedagogicas y de aprendizaje cual sria la mejor forma citando
-- cual seria entonces el mejor metodo por lejos despues de ver el video
-- me gusta primero leer el caso primero y responder
-- como mas que nada armar el caso , entenderlo y depues explicarlo con mis propias palabareas el caso armado de forma estrategica para armarlo en mi cerebro visual esa estructura y poder responder la pregunta investiga las fuentes de como tienes que armar este caso y tambien tomando mi ficha pedagogic
+- genera en latex los 7 casos los leo hacemos la metodologia
+- que funetes investigaste para armar esto de forma optima
+- cuales son las instrucciones y que nota esperamos minima y rango siguendo esto
+- es lo optimo y  mejor que podemso hacer?
+- podrias mejorar que el piso sea un 4
+- de cuanto tienen que ser las sesiones optimas
 
 ## Archivos creados o editados (leer primero los relevantes, por rango)
 - `trabajo/polec/video/escenas.py`
 - `trabajo/polec/video/construir.py`
 - `trabajo/polec/video/tts.ps1`
+- `C:\Proyecto Metodologia de estudio\datos\material\politica-economica\2026-12-15-armar-casos-pep-unica.tex`
 
 ## Ultima respuesta de Claude (recortada)
 
-Está bien hacerlo así: leer primero y después responder también es práctica de recuperación. Es justamente el formato de Roediger y Karpicke (2006), donde los estudiantes leían el texto y después lo recordaban por escrito. Solo cuida dos cosas:
+No hay una duración óptima que valga para todos. Lo que sí tiene respaldo es lo siguiente:
 
-1. **Cierra la ficha antes de responder.** Si la tienes a la vista mientras escribes, estás copiando y pierdes casi todo el beneficio.
-2. **Deja pasar un rato entre leer y responder.** Si respondes apenas terminas de leer, todavía lo tienes fresco y recordar cuesta poco. Mientras más te cuesta recordar, más se fija (Pyc y Rawson, 2009, *Journal of Memory and Language*, 60).
+- **Tu propio registro:** bloques de 30 a 90 minutos te funcionan. Las maratones de 5-6 horas no, y tu ficha pone un máximo de 3 horas al día.
+- **La atención cae con el tiempo** en tareas largas y monótonas, y una pausa breve la recupera (Ariga y Lleras, 2011).
+- **Descansar despierto justo después de aprender**, sin pantalla ni material nuevo, ayuda a consolidar lo aprendido (Dewar y col., 2012). Por eso las pausas son sin celular.
 
-Una forma fácil de lograr ese rato es **leer dos casos seguidos y después responder el primero**:
+## Plan para hoy (unas 2 h 15 de trabajo)
 
-- Lees el caso 1 y el caso 2.
-- Respondes el 1 de memoria y lo corriges en otro color.
-- Lees el caso 3, respondes el 2 y lo corriges.
-- Sigues así hasta el 6, y al final respondes el 6.
+| Bloque | Duración | Qué haces |
+|---|---|---|
+| **A** | 70 min | Kit del piso (leerlo, 4 min) → casos 1 a 4, con desfase |
+| Pausa | 15 min | Moverte, sin celular |
+| **B** | 65 min | Casos 5 a 7 → kit de memoria (5 min) → hoja en blanco mezclada (20 min) → ensayo sorpresa (10 min) |
+| Pausa | 15-20 min | Comer o caminar |
+| **C** | 25 min | Casos 1 y 3 como respuestas completas, con reloj (12 min cada uno) |
+| Noche | 10-15 min | Solo lo rojo. Después, nada de estudio, y a dormir 7-8 h |
+| Mañana | 10 min | Las cadenas en rojo, de memoria, antes de la prueba |
 
-Así cada respuesta te cuesta un poco más, sin que el plan se alargue. Después viene la hoja en blanco con los 6, como habías pensado.
+Entre un caso y otro, para 1 o 2 minutos de pie. Eso no rompe el bloque.
+
+Si llegas al bloque C sin energía, haz solo el caso 1. El sueño vale más que la segunda respuesta, y el jueves tienes Micro (35 %).
+
+El chat ya va en 73 % de contexto. Antes de empezar, guarda el estado con `/handoff polec-casos` y abre un chat nuevo con `/retomar polec-casos`. Ah

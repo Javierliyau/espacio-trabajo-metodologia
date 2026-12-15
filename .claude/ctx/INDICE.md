@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:13. 1479 archivos, ~142000.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:42. 1480 archivos, ~142000.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -986,6 +986,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:13. 1479 archivos, ~14
 | 349 | 22 | `trabajo/motor-fichas/a4_halley.py` |  |
 | 344 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_HK/messages.json` |  |
 | 344 | 1 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_HK/messages.json` |  |
+| 344 | 24 | `trabajo/scripts/unir_mundaca.py` |  |
 | 343 | 25 | `trabajo/scripts/pptx_txt.py` |  |
 | 342 | 1 | `trabajo/espaciado/opt2_res.json` |  |
 | 339 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/advanced_protection_signal.js` |  |

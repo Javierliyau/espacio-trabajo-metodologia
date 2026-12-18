@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:42. 1480 archivos, ~142000.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-17 22:29. 1481 archivos, ~142000.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -1357,6 +1357,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-15 18:42. 1480 archivos, ~14
 | 158 | 6 | `trabajo/econometria-ii-etapa2/cod.R` |  |
 | 158 | 11 | `trabajo/espaciado/j3_b.txt` |  |
 | 157 | 16 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/WebStorage/4/FileSystem/t/Paths/000003.log` |  |
+| 157 | 1 | `trabajo/c2-micro-aciertos.json` |  |
 | 155 | 15 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/advanced_protection_signal.html` |  |
 | 155 | 15 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/advanced_protection_signal.html` |  |
 | 155 | 11 | `trabajo/scripts/fix_tex.py` |  |

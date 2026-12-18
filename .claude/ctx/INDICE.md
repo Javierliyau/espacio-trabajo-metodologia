@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-17 22:29. 1481 archivos, ~142000.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~142020.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -301,6 +301,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-17 22:29. 1481 archivos, ~14
 | ⚠ 9.7k | 917 | `trabajo/build-micro-pep1/2026-11-09-prediccion-final-pep-1-mundaca.log` |  |
 | ⚠ 9.7k | 921 | `trabajo/polec/v2/fichas.log` |  |
 | ⚠ 9.6k | 242 | `trabajo/motor-fichas/salida/tarjetas/clases-pep.txt` |  |
+| ⚠ 9.6k | 12 | `trabajo/rosa_ent.txt` |  |
 | ⚠ 9.6k | 905 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.log` |  |
 | ⚠ 9.6k | 60 | `trabajo/metodo-musica/memoria.md` | Q: Spontaneous mental replay of music im L2; Q: Bedtime music involuntary musical ima L12; Q: music with lyrics interferes with cog L22; Q: States of curiosity modulate hippocam L32; Q: music-related reward responses predic L42; Q: people misunderstand intended meaning L52 |
 | ⚠ 9.6k | 898 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-PAUTA.log` |  |
@@ -309,6 +310,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-17 22:29. 1481 archivos, ~14
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
 | ⚠ 9.5k | 909 | `trabajo/polec/v2/sim.log` |  |
 | ⚠ 9.5k | 458 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.tex` |  |
+| ⚠ 9.5k | 26 | `trabajo/rosa_nac.txt` |  |
 | ⚠ 9.5k | 373 | `trabajo/polec/ppt/5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
 | ⚠ 9.5k | 373 | `trabajo/polec/ppt/c5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
 | ⚠ 9.5k | 901 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-mundaca.log` |  |

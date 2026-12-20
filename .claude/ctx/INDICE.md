@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 09:46. 1488 archivos, ~142040.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~142040.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -391,8 +391,8 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 09:46. 1488 archivos, ~14
 | ⚠ 5.7k | 443 | `trabajo/overleaf-etapa1/presentacion-grupo.tex` |  |
 | ⚠ 5.7k | 452 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-finalfinal.tex` |  |
 | ⚠ 5.6k | 140 | `trabajo/espaciado/plan-conjunto.antes-meta6-0942.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
-| ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.5k | 178 | `trabajo/sociologia/miniclase-rosa.html` |  |
+| ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-7/mk.py` |  |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-9/base-mk.py` |  |
 | ⚠ 5.1k | 1 | `trabajo/2026-12-14-revista-9/w.json` |  |

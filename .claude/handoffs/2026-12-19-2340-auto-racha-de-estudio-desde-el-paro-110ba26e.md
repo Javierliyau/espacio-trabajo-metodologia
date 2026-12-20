@@ -1,36 +1,36 @@
 ---
 tema: racha-de-estudio-desde-el-paro
-fecha: 2026-12-19 23:40
-resumen: (auto, fin de sesion) ultimo pedido: dej como hooby lo del emprendimiento para que liberes si hay dias que podamos trbajar en eso
+fecha: 2026-12-20 09:32
+resumen: (auto, antes de compactar) ultimo pedido: @"C:\Users\javie\Downloads\Informe_Etapa_2_Econometria (3).pdf" @"C:\Users\javie\Downloads\PPT etapa 2 Econome
 ---
-Handoff automatico de la sesion `110ba26e-2ef3-402f-8e1d-15ab32eaa181` («Racha de estudio desde el paro»), 40 llamadas, contexto final 143.0k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
+Handoff automatico de la sesion `110ba26e-2ef3-402f-8e1d-15ab32eaa181` («Racha de estudio desde el paro»), 49 llamadas, contexto final 166.5k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
 
 ## Ultimos pedidos del usuario
-- depsues de semanas de mucho estres ve cuanto es la rqacha de estudio desde que volvimos del paro que dia estudiamos y cuales no
-- y que se viene para la otra semana y cuantas horas hay que dedicarle a cada cosa?
 - organiza las sesiones para dias relajados , cuantas horas serian diarias
 - que dias recomiendas dejar libres
 - organiza eso entonces estrategicamente
 - dej como hooby lo del emprendimiento para que liberes si hay dias que podamos trbajar en eso
+- al final ayer me lo tome libre para descansar4 y despéjar la mente
+- @"C:\Users\javie\Downloads\Informe_Etapa_2_Econometria (3).pdf" @"C:\Users\javie\Downloads\PPT etapa 2 Econometria.pdf" @"C:\Users\javie\Downloads\PPT Econometria_II___Etapa_1__presentacion_.pdf" / hoy en la tarde vemos lo de econometría , hace el plan completo revisa donde nos quedamos analiza la t
 
 ## Archivos creados o editados (leer primero los relevantes, por rango)
 - (ninguno)
 
 ## Ultima respuesta de Claude (recortada)
 
-Hecho. Emprendimiento quedó como **hobby opcional**. Está anotado en tres días livianos, y si un día no hay ganas no pasa nada: no se arrastra al día siguiente ni cuenta como estudio.
+Qué bueno, te hacía falta después de seis evaluaciones en ocho días. Lo anoté como día libre y repartí lo que quedó pendiente:
 
-| Día | Estudio | Hobby (si hay ganas) |
+| Día | Qué | Horas |
 |---|---|---|
-| mar 29 | Informe, 50 min | Perfil del fundador con Claude (1 h 30) |
-| jue 31 | Informe, 30 min | Leer el método (20 min) |
-| sáb 2 | Informe, 45 min | Elegir 3-5 sectores (30 min) |
-| Cuando esté todo | — | Cierre de la Fase 0 (`/revision`) |
+| **Hoy, dom 20** | Econometría: los 3 logit, en la mañana (2 h) · Sociología: respuesta de Rosa a mano, en la tarde (45 min) | **2 h 45** |
+| **lun 21** | Econometría: informe y guion del video (1 h 30) · Historia: ensayo con reloj (45 min) · Sociología: respuesta de Han (45 min) | **3 h** |
+| **mar 22** | 🎯 Presentaciones de Historia · Econometría: grabar y entregar (2 h) · Sociología: relacionar a Rosa y Han (35 min) | **2 h 35** (3 h 05 si hace falta Macro) |
+| **mié 23** | 🎯 Trabajo práctico de Macro · Sociología: hoja de memoria (15 min) · 🎯 Prueba 2 | **15 min** |
 
-Puse el perfil el mar 29 porque es el bloque más largo, y ese día el informe es corto. El orden respeta lo que pide el proyecto: primero el perfil, después el método y al final los sectores.
+**El costo del descanso** es que el lunes y el martes quedan más cargados que antes. Los días libres del 24 al 26 y el 1-01 no se tocan.
 
-**Los días libres siguen intactos** (jue 24, vie 25, sáb 26 y vie 1). Los dejé limpios a propósito, para que el descanso sea de verdad. Si igual algún día de esos te dan ganas de trabajar en el emprendimiento por gusto, hazlo.
+**Dos cosas para hoy:**
+- **Escríbele a tu grupo de Econometría.** La grabación pasó del lunes al martes después de las 12:45, y hay que confirmar que puedan. Aprovecha de pedir que alguien tome el guion del video, así el lunes te baja la carga.
+- **No dejes los logit para mañana.** El informe, el video y la entrega dependen de ellos, y el único colchón que queda es el mismo mié 23.
 
-Un detalle: el calendario del proyecto Emprendimiento todavía muestra el 26-12 como fecha del perfil, y el aviso diario te lo va a mostrar ese día. Ignóralo, o cámbialo allá la próxima vez que abras `/retomar emprende`.
-
-Edité [semanas/2026-12-21.md](../Proyecto%20Metodologia%20de%20estudio/datos/agenda/semanas/2026-12-21.md) y [semanas/2026-12-28.md](../Proyecto%20Metodologia%20de%20estudio/datos/agenda/semanas/2026-12-28.md), y agregué una línea a la bitácora.
+Para partir con los logit, abre un chat nuevo, porque este ya está largo. La agenda está al día y ahí va a aparecer el plan de hoy.

@@ -1,2 +1,5 @@
-2026/12/20-09:45:20.395 1a58 Creating DB C:\Espacio de trabajo Metodologia de estudio\trabajo\sociologia\build\edge\Default\shared_proto_db\metadata since it was missing.
-2026/12/20-09:45:20.809 1a58 Delete type=3 #1
+2026/12/20-10:21:47.155 3920 Recovering log #3
+2026/12/20-10:21:47.155 3920 Level-0 table #5: started
+2026/12/20-10:21:47.181 3920 Level-0 table #5: 253 bytes OK
+2026/12/20-10:21:47.191 3920 Delete type=0 #3
+2026/12/20-10:21:47.191 3920 Delete type=3 #2

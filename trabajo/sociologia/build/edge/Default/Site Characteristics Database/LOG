@@ -1,2 +1,5 @@
-2026/12/20-09:45:20.204 a74 Creating DB C:\Espacio de trabajo Metodologia de estudio\trabajo\sociologia\build\edge\Default\Site Characteristics Database since it was missing.
-2026/12/20-09:45:20.321 a74 Delete type=3 #1
+2026/12/20-10:21:47.013 854 Recovering log #3
+2026/12/20-10:21:47.014 854 Level-0 table #5: started
+2026/12/20-10:21:47.017 854 Level-0 table #5: 130 bytes OK
+2026/12/20-10:21:47.027 854 Delete type=0 #3
+2026/12/20-10:21:47.027 854 Delete type=3 #2

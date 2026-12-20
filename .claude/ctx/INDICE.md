@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 14:43. 1492 archivos, ~142055.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~142057.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -554,6 +554,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 14:43. 1492 archivos, ~14
 | 2.1k | 150 | `trabajo/econometria/2026-12-05-E7-P2d-paso-a-paso.tex` |  |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-meta6-0942.md` | Semana 9-11 al 15-11-2026 L1 |
+| 2.1k | 82 | `trabajo/2026-12-20-marco-granja-de-ideas-emprendimiento.md` | Marco teórico: «Experimento n = 1: ¿es C L1; Tesis central (con foco sociológico) L5; La pregunta del experimento L26; Hipótesis, pruebas e instrumentos L32; Método de documentación: la bitácora de  L46; Límites (dichos de frente) L63; Bibliografía base L69 |
 | 2.1k | 95 | `trabajo/econometria/2026-12-04-E7.tex` |  |
 | 2.1k | 149 | `trabajo/polec/lec/12.txt` |  |
 | 2.1k | 71 | `trabajo/espaciado/2026-11-09.antes-macro-0927.md` | Semana 9-11 al 15-11-2026 L1 |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~142020.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 09:46. 1488 archivos, ~142040.5k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -152,6 +152,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | ⚠ 24.7k | 1702 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/_locales/sv/messages.json` |  |
 | ⚠ 24.2k | 1 | `trabajo/macro/datos-africa/SP.POP.GROW.json` |  |
 | ⚠ 24.1k | 1 | `trabajo/macro/datos-africa/NY.GDP.MKTP.KD.ZG.json` |  |
+| ⚠ 23.5k | 201 | `trabajo/sociologia/c7.txt` |  |
 | ⚠ 23.4k | 1786 | `trabajo/eco-laminas/2026-10-29-clase-evaluacion-politicas-did-panel.txt` |  |
 | ⚠ 21.5k | 1112 | `trabajo/polec/lec/05.txt` |  |
 | ⚠ 21.3k | 1915 | `trabajo/overleaf-etapa1/main.log` |  |
@@ -301,7 +302,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | ⚠ 9.7k | 917 | `trabajo/build-micro-pep1/2026-11-09-prediccion-final-pep-1-mundaca.log` |  |
 | ⚠ 9.7k | 921 | `trabajo/polec/v2/fichas.log` |  |
 | ⚠ 9.6k | 242 | `trabajo/motor-fichas/salida/tarjetas/clases-pep.txt` |  |
-| ⚠ 9.6k | 12 | `trabajo/rosa_ent.txt` |  |
+| ⚠ 9.6k | 1 | `trabajo/rosa-nac.txt` |  |
 | ⚠ 9.6k | 905 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.log` |  |
 | ⚠ 9.6k | 60 | `trabajo/metodo-musica/memoria.md` | Q: Spontaneous mental replay of music im L2; Q: Bedtime music involuntary musical ima L12; Q: music with lyrics interferes with cog L22; Q: States of curiosity modulate hippocam L32; Q: music-related reward responses predic L42; Q: people misunderstand intended meaning L52 |
 | ⚠ 9.6k | 898 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-PAUTA.log` |  |
@@ -310,7 +311,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | ⚠ 9.5k | 884 | `trabajo/macro/pb/final-pauta.log` |  |
 | ⚠ 9.5k | 909 | `trabajo/polec/v2/sim.log` |  |
 | ⚠ 9.5k | 458 | `trabajo/tex-benja/2026-12-05-tarjetas-benjamin-pep-1.tex` |  |
-| ⚠ 9.5k | 26 | `trabajo/rosa_nac.txt` |  |
 | ⚠ 9.5k | 373 | `trabajo/polec/ppt/5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
 | ⚠ 9.5k | 373 | `trabajo/polec/ppt/c5.txt` | la Inflación y la política de estabiliza L1; S1 L3; S2 L10; S3 L14; S4 L24; S5 L33; S6 L40; S7 L49; +52 |
 | ⚠ 9.5k | 901 | `trabajo/build-micro-pep1/2026-11-09-simulacro-final-pep-1-mundaca.log` |  |
@@ -392,6 +392,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | ⚠ 5.7k | 452 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-finalfinal.tex` |  |
 | ⚠ 5.6k | 140 | `trabajo/espaciado/plan-conjunto.antes-meta6-0942.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
+| ⚠ 5.5k | 178 | `trabajo/sociologia/miniclase-rosa.html` |  |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-7/mk.py` |  |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-9/base-mk.py` |  |
 | ⚠ 5.1k | 1 | `trabajo/2026-12-14-revista-9/w.json` |  |
@@ -934,6 +935,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | 440 | 22 | `trabajo/etapa2-final/correr2.R` |  |
 | 440 | 15 | `trabajo/revision-etapa2/chequeo2.R` |  |
 | 437 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Subresource Filter/Unindexed Rules/9.74.0/_metadata/verified_contents.json` |  |
+| 434 | 13 | `trabajo/econometria-ii-etapa3/pruebas/r1.R` |  |
 | 433 | 37 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.tex` |  |
 | 431 | 41 | `trabajo/2026-11-20-m4-principal-ii-d-f.tex` |  |
 | 431 | 21 | `trabajo/econometria-ii-etapa2/grid.py` |  |
@@ -1251,9 +1253,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | 197 | 11 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_detection_toast.html` |  |
 | 197 | 11 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_detection_toast.html` |  |
 | 197 | 15 | `trabajo/motor-fichas/hoja_contactos.py` |  |
+| 195 | 8 | `trabajo/econometria-ii-etapa3/pruebas/pre.R` |  |
 | 195 | 11 | `trabajo/metodo-musica/pagina.py` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/02_descriptivos.csv` |  |
 | 194 | 9 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/02_descriptivos.csv` |  |
+| 194 | 6 | `trabajo/econometria-ii-etapa3/pruebas/r3.R` |  |
 | 193 | 11 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_intro_toast.html` |  |
 | 193 | 11 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_intro_toast.html` |  |
 | 191 | 4 | `trabajo/motor-fichas/salida/mazo/orden.json` |  |
@@ -1270,6 +1274,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-18 08:44. 1483 archivos, ~14
 | 185 | 39 | `trabajo/respaldo-motor-2026-12-12/versiones/v1.3.json` |  |
 | 183 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hu/messages.json` |  |
 | 183 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hu/messages.json` |  |
+| 183 | 5 | `trabajo/econometria-ii-etapa3/pruebas/r2.R` |  |
 | 183 | 9 | `trabajo/lectura-pep1/fix.py` |  |
 | 182 | 9 | `trabajo/metodo-musica/wiki.py` |  |
 | 181 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/es/messages.json` |  |

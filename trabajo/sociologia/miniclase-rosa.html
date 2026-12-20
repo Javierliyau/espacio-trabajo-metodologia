@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Hartmut Rosa · Mini clase para la Prueba 2</title><style>
+  @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.6pt; line-height: 1.42; color: #1d1d1f; margin: 0; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; margin: 0; }
+  .cover { background: linear-gradient(135deg, #134e4a 0%, #0f766e 55%, #14b8a6 100%); color: #fff; border-radius: 14px; padding: 22px 26px; margin-bottom: 14px; }
+  .cover .kicker { letter-spacing: 3px; font-size: 9pt; text-transform: uppercase; opacity: .85; }
+  .cover h1 { font-size: 34pt; line-height: 1.05; margin: 6px 0 4px; }
+  .cover .sub { font-size: 12pt; opacity: .95; }
+  .card { display: flex; gap: 14px; border: 2px solid #1d1d1f; border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; background: #fffbea; }
+  .card .avatar { font-size: 44pt; line-height: 1; }
+  .card table { border-collapse: collapse; font-size: 9.8pt; }
+  .card td { padding: 1px 8px 1px 0; vertical-align: top; }
+  .card td:first-child { font-weight: 700; white-space: nowrap; }
+  .legend { font-size: 9pt; color: #444; margin: 0 0 12px; }
+  .ep { border-left: 6px solid #0f766e; padding: 2px 0 2px 12px; margin: 14px 0 6px; page-break-inside: avoid; }
+  .ep .n { font-size: 8.5pt; letter-spacing: 2px; text-transform: uppercase; color: #0f766e; font-weight: 700; }
+  .ep h2 { font-size: 15pt; }
+  .block { page-break-inside: avoid; }
+  .profe { background: #eef4ff; border: 1px solid #b6c9f0; border-radius: 10px; padding: 7px 11px; margin: 7px 0; }
+  .profe::before { content: "🎙 El profe dijo: "; font-weight: 700; color: #1e40af; }
+  .profe .t { color: #64748b; font-size: 8.5pt; }
+  .libro { background: #f3f4f6; border: 1px solid #d1d5db; border-radius: 10px; padding: 7px 11px; margin: 7px 0; }
+  .libro::before { content: "📖 La lectura: "; font-weight: 700; color: #374151; }
+  .trampa { background: #fff1f2; border: 1.5px dashed #e11d48; border-radius: 10px; padding: 7px 11px; margin: 7px 0; }
+  .trampa::before { content: "⚠ Trampa de prueba: "; font-weight: 700; color: #be123c; }
+  .tip { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 10px; padding: 7px 11px; margin: 7px 0; }
+  .tip::before { content: "💡 Para recordarlo: "; font-weight: 700; color: #047857; }
+  .building { width: 78%; margin: 8px auto; text-align: center; font-size: 9.8pt; }
+  .roof { background: #fde68a; border: 2px solid #92400e; border-radius: 8px 8px 0 0; padding: 6px; }
+  .roof .row { display: flex; gap: 6px; margin-top: 4px; }
+  .roof .row div { flex: 1; background: #fff7d6; border: 1px solid #b45309; border-radius: 6px; padding: 4px; }
+  .arrow { font-size: 9pt; color: #92400e; padding: 3px 0; border-left: 2px solid #92400e; border-right: 2px solid #92400e; background: #fffdf3; }
+  .base { background: #78350f; color: #fff; border: 2px solid #78350f; border-radius: 0 0 8px 8px; padding: 7px; }
+  table.saga { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 6px 0; }
+  table.saga th { background: #1d1d1f; color: #fff; text-align: left; padding: 5px 7px; }
+  table.saga td { border-bottom: 1px solid #ddd; padding: 5px 7px; vertical-align: top; }
+  table.saga tr:nth-child(even) td { background: #fafafa; }
+  .clock { display: flex; height: 30px; border-radius: 8px; overflow: hidden; margin: 8px 0 2px; font-weight: 700; font-size: 10pt; color: #fff; }
+  .clock .paid { flex: 6; background: #16a34a; display: flex; align-items: center; justify-content: center; }
+  .clock .free { flex: 10; background: #0f766e; display: flex; align-items: center; justify-content: center; }
+  .clocklbl { display: flex; font-size: 8.5pt; color: #555; }
+  .clocklbl div:first-child { flex: 6; text-align: center; } .clocklbl div:last-child { flex: 10; text-align: center; }
+  .formulas { display: flex; gap: 10px; margin: 6px 0; }
+  .formulas div { flex: 1; border: 2px solid #1d1d1f; border-radius: 10px; padding: 8px 10px; }
+  .formulas .f { font-family: Consolas, monospace; font-size: 15pt; font-weight: 700; }
+  .alien { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 0; }
+  .alien div { border: 1px solid #c4b5fd; background: #f5f3ff; border-radius: 8px; padding: 6px 9px; }
+  .alien b { color: #6d28d9; }
+  .bridge { display: flex; gap: 8px; margin: 6px 0; }
+  .bridge div { flex: 1; border-radius: 10px; padding: 8px 10px; color: #fff; font-size: 9.8pt; }
+  .newpage { page-break-before: always; }
+  .quiz { border: 2.5px solid #1d1d1f; border-radius: 14px; padding: 12px 16px; background: #fffdf5; }
+  .quiz h2 { font-size: 17pt; margin-bottom: 2px; }
+  .quiz ol { padding-left: 20px; margin: 8px 0 0; }
+  .quiz li { margin-bottom: 11px; }
+  .bet { float: right; font-size: 9pt; color: #555; }
+  .bet span { display: inline-block; width: 16px; height: 16px; border: 1.5px solid #555; border-radius: 4px; text-align: center; line-height: 13px; margin-left: 3px; font-size: 8pt; }
+  .score { font-size: 9.5pt; background: #f1f5f9; border-radius: 8px; padding: 7px 10px; margin-top: 6px; }
+  .tweet { border: 1px solid #cbd5e1; border-radius: 12px; padding: 9px 12px; margin: 8px 0; background: #fff; }
+  .tweet .who { font-weight: 700; } .tweet .who span { color: #64748b; font-weight: 400; }
+  ul.t { margin: 4px 0; padding-left: 18px; } ul.t li { margin-bottom: 3px; }
+  .foot { font-size: 8pt; color: #777; margin-top: 10px; border-top: 1px solid #ddd; padding-top: 5px; }
+
+  .top { background:#fef08a; border:2px solid #ca8a04; border-radius:10px; padding:7px 11px; margin:7px 0; }
+  .top::before { content:"★ El profe lo recalcó: "; font-weight:700; color:#854d0e; }
+  .t { color:#64748b; font-size:8.5pt; }
+  mark { background:#fef08a; padding:0 2px; }
+  .ej { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:7px 11px; margin:7px 0; }
+  .ej::before { content:"✏ Ejemplo propio: "; font-weight:700; color:#047857; }
+  .chain { display:flex; align-items:stretch; gap:4px; margin:8px 0; font-size:9.3pt; text-align:center; }
+  .chain div { flex:1; border:2px solid #0f766e; border-radius:9px; padding:6px 5px; background:#f0fdfa; }
+  .chain span { align-self:center; font-weight:700; color:#0f766e; }
+  p { margin:6px 0; }
+</style></head><body>
+<div class="cover"><div class="kicker">Sociología Económica · Prueba 2 · mié 23-12</div>
+<h1>HARTMUT ROSA</h1><div class="sub">Aceleración → alienación → resonancia · 6 episodios · unos 12 minutos · contado como lo contó el profe</div></div>
+
+<div class="card"><div class="avatar">🎻</div><table>
+<tr><td>Personaje</td><td>Sociólogo alemán, vivo y vigente. El profe lo presenta como el representante más reciente de la <b>Escuela de Frankfurt</b> (la de Adorno), con un toque de Marx.</td></tr>
+<tr><td>Pregunta</td><td><b>¿Qué es una buena vida hoy y por qué no la tenemos?</b></td></tr>
+<tr><td>Enemigo</td><td>La <b>aceleración social</b>.</td></tr>
+<tr><td>Daño</td><td>La <b>nueva alienación</b>: el mundo deja de respondernos.</td></tr>
+<tr><td>Propuesta</td><td>La <b>resonancia</b>. Por eso es optimista, y por eso el profe lo prefirió a Žižek para cerrar el curso.</td></tr>
+</table></div>
+
+<p class="legend"><mark>★</mark> = el profe lo recalcó con sus palabras («lo más importante», «cuestión valiosa») o es su definición central · 🎙 = lo dijo en la clase 7, con el minuto · 📖 = está en la lectura <i>El nacimiento del concepto de resonancia</i> (N, página del PDF). Las frases vienen de una transcripción automática: se corrigieron palabras sueltas mal oídas.</p>
+
+<div class="block">
+<div class="ep"><div class="n">Antes de empezar</div><h2>Cómo tiene el profe a Rosa en la cabeza</h2></div>
+<p>Lo cuenta siempre como una historia de <b>problema → daño → salida</b>. Si tu respuesta sigue ese orden, va a reconocer su propia clase.</p>
+<div class="chain"><div><b>1. Buena vida</b><br>sentirse dueño de la vida</div><span>→</span><div><b>2. Aceleración</b><br>el obstáculo: 3 dimensiones</div><span>→</span><div><b>3. Pedaleo</b><br>estabilización dinámica</div><span>→</span><div><b>4. Alienación</b><br>no es la vida que quiero</div><span>→</span><div><b>5. Resonancia</b><br>4 momentos, 3 ejes</div></div>
+<div class="top">«Tienen que saber uno o dos conceptos importantes del compadre. Saber explicarlo con un ejemplo» <span class="t">[01:14:44]</span>. Y explica siempre igual: <b>concepto → ejemplo cotidiano</b>.</div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 1</div><h2>El obstáculo para la buena vida</h2></div>
+<p>La aceleración es el rasgo más llamativo de nuestro tiempo, y se nota en lo cotidiano: desde las bebidas energéticas hasta el burnout.</p>
+<div class="top">«La aceleración es <b>el principal obstáculo para una buena vida</b>» <span class="t">[00:09:47]</span></div>
+<div class="profe">La buena vida no es un estado continuo de felicidad, sino <b>momentos</b> «de satisfacción, de felicidad, de <b>sentirnos dueños de nuestra vida</b>» <span class="t">[00:09:47]</span></div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 2</div><h2>Las tres aceleraciones</h2></div>
+<table class="saga"><tr><th>Dimensión</th><th>Qué cambia</th><th>🎙 Ejemplo del profe</th></tr>
+<tr><td><b>Tecnológica</b></td><td>Se contrae el espacio y todo es instantáneo</td><td>Las fábricas de Manchester perdían un día para ir al banco de Londres <span class="t">[00:10:55]</span></td></tr>
+<tr><td><b>Del cambio social</b></td><td>Mutan las instituciones y las identidades</td><td>El trabajo para toda la vida, con el reloj de regalo al jubilar <span class="t">[00:17:09]</span></td></tr>
+<tr><td><b>Del ritmo de vida</b></td><td>El tiempo siempre es escaso</td><td>Dormimos menos, comida rápida, la app que cuenta los pasos <span class="t">[00:22:16]</span></td></tr></table>
+<div class="top">Una «<b>cuestión valiosa de esta sesión</b>»: las <b>fuentes de identidad</b> (nación, familia, clase social) han cambiado radicalmente en un periodo cortísimo <span class="t">[00:18:17]</span>. Hoy compiten con el medio ambiente, el feminismo, la identidad étnica, el consumo o el deporte.</div>
+<div class="profe">El ritmo de vida es el «<b>gran paraguas</b>» que cubre a las otras dos <span class="t">[00:20:59]</span>. La paradoja: la tecnología se vende para darnos tiempo, y nos falta más que nunca.</div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 3 · CONCEPTO CLAVE</div><h2>Pedalear para no caerse</h2></div>
+<p>¿Por qué no paramos? Por la <b>estabilización dinámica</b>: la sociedad moderna necesita crecer, acelerar e innovar sin descanso <b>solo para mantenerse igual</b>. No es para estar mejor.</p>
+<div class="top">Estamos en un «<b>pedaleo, un cicleteo permanente</b>». Sin crecimiento, «las fábricas quiebran, el empleo disminuye, el Estado no recauda» y no hay para la previsión social <span class="t">[00:25:00]</span></div>
+<div class="libro">«Aceleramos, pero sólo para no caer» <span class="t">(N p. 10)</span>. Antes el crecimiento era una promesa, porque los hijos vivirían mejor; ahora es una obligación.</div>
+<div class="profe">Hay un segundo motor, el <b>cultural</b>: la modernidad nos prometió que podíamos desplegar todo nuestro potencial, así que no aprovecharlo se siente como perder <span class="t">[00:26:26]</span>. Rosa tampoco pide decrecer.</div>
+<div class="profe"><b>Desincronización:</b> las finanzas corren más que la producción, y la economía más que la naturaleza, la política y tu propio tiempo <span class="t">[00:29:11]</span>. También está en la lectura <span class="t">(N p. 11)</span>.</div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 4</div><h2>La nueva alienación</h2></div>
+<p>En Marx, la alienación estaba en el trabajo. Para Rosa esa idea «se quedó chica» <span class="t">[00:36:26]</span>: hoy la alienación alcanza la vida entera.</p>
+<div class="top">Es la sensación «de que <b>no estamos llevando exactamente la vida que queremos vivir</b>» <span class="t">[00:37:37]</span></div>
+<div class="alien">
+<div><b>Del espacio</b><br>Te cambias de casa varias veces y se pierde el negocio de la esquina.</div>
+<div><b>De las cosas</b><br>Ya no hay «mi chaleco favorito»: hay Netflix y Spotify, miles de opciones que no son tuyas.</div>
+<div><b>De las acciones</b><br>No hay tiempo para aprender un instrumento o terminar un libro.</div>
+<div><b>De uno mismo y de los otros</b><br>Siempre mirando hacia afuera: soledad y mala salud mental (los cuadros de Hopper).</div></div>
+<div class="profe">Somos «<b>pobres en experiencias memorables, ricos en experiencias olvidables</b>» <span class="t">[00:46:49]</span></div>
+<div class="libro"><b>El matiz que sube la nota:</b> la velocidad es solo la causa <b>indirecta</b>. El problema de fondo es una <b>crisis de las relaciones</b> (con la naturaleza, con los demás y con uno mismo), porque la aceleración no deja tiempo para entrar en relación. <span class="t">(N p. 12)</span></div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 5 · LO MÁS IMPORTANTE</div><h2>La resonancia y sus cuatro momentos</h2></div>
+<div class="top">Es «<b>vibrar en la misma frecuencia de onda</b>» con algo fuera de nosotros, una práctica u otras personas: una <b>relación vibrante con el mundo</b> <span class="t">[00:52:02]</span></div>
+<div class="profe">Rosa se pregunta por qué, en el peor de los días, reventado y sin ganas, sales el viernes con los amigos y sientes que valió la pena <span class="t">[00:52:02]</span>.</div>
+<table class="saga"><tr><th>Momento</th><th>Qué es</th><th>🎙 El profe</th><th>📖 N p. 16</th></tr>
+<tr><td><b>1. Afección</b></td><td>Algo de afuera te toca</td><td>Un short en el scroll, una idea en clase</td><td>Un paisaje, una música, una persona</td></tr>
+<tr><td><b>2. Autoeficacia</b> (respuesta)</td><td>Te decides a responder</td><td>Buscar más, practicar, engancharte en una conversación</td><td>Decir en la entrevista algo que no tenías preparado</td></tr>
+<tr><td><mark><b>★ 3. Transformación</b></mark></td><td>Sales distinto</td><td>Se integra a tu biografía</td><td>El profesor que suelta el manual y cambia su clase</td></tr>
+<tr><td><b>4. Indisponibilidad</b></td><td>No se puede producir a voluntad</td><td>La entrada al concierto no asegura nada; comprar el libro tampoco</td><td>La misma entrada al concierto</td></tr></table>
+<div class="top">«Este es <b>uno de los puntos más importantes</b>. En la resonancia lo que se produce es una <b>transformación</b>»: esas actividades «<b>literalmente te cambian la vida</b>» <span class="t">[00:59:56]</span></div>
+<div class="profe">Como es indisponible, a lo más podemos tener «<b>una actitud de apertura</b>» <span class="t">[01:02:20]</span>.</div>
+<div class="ej">Te recomiendan una canción y te golpea (1). Aprendes a tocarla (2). Hoy tocas en una banda y eso es parte de quién eres (3). No la buscabas ni podías programarlo (4).</div>
+</div>
+
+<div class="block"><div class="ep"><div class="n">Episodio 6</div><h2>Los tres ejes y la salida</h2></div>
+<table class="saga"><tr><th>Eje</th><th>Con qué</th><th>🎙 El profe</th><th>📖 La lectura</th></tr>
+<tr><td><b>Horizontal ↔</b></td><td>Los otros</td><td>Amigos, familia, una banda, un partido</td><td>El amigo frente al simple conocido (p. 19)</td></tr>
+<tr><td><b>Diagonal ⤢</b></td><td>El trabajo y las cosas</td><td>Marx: el trabajo despliega lo que somos; hacer clases</td><td>El padre panadero y la masa (p. 23)</td></tr>
+<tr><td><b>Vertical ↕</b></td><td>Lo que nos supera</td><td>La religión, el arte, lo sublime de Kant</td><td>El cielo estrellado, una sinfonía (p. 22)</td></tr></table>
+<div class="top">Las cosas «pueden <b>aumentar el alcance del mundo, pero no aseguran</b> esa resonancia» <span class="t">[01:09:10]</span>. Es su conexión con el consumo, el tema del curso, y la enlaza con el dinero en <b>Simmel</b>: un medio que se vuelve fin <span class="t">[01:03:37]</span>.</div>
+<div class="libro"><b>La salida no es ir más lento:</b> Rosa no se identifica con el movimiento <i>slow</i> <span class="t">(N p. 12)</span>. Tampoco basta con un poco de resonancia dentro de un mal sistema: hacen falta reformas políticas y que el crecimiento no sea la única meta <span class="t">(N p. 24)</span>.</div>
+<div class="trampa">(1) «Resonancia = estar feliz o relajado»: no, es una <b>relación</b> que te transforma. (2) «Rosa propone desacelerar»: no. (3) «Las neuronas espejo prueban la resonancia»: no, es solo una posible línea de investigación; él mismo no llega tan lejos <span class="t">([00:57:14]; N p. 15)</span>.</div>
+</div>
+
+<div class="block newpage">
+<div class="ep"><div class="n">Para leer como él</div><h2>La clase salió de esta lectura</h2></div>
+<p>Los ejemplos de la clase y los de <i>El nacimiento del concepto de resonancia</i> coinciden tanto que conviene citar esa. Que sea la obligatoria es una <b>inferencia</b>: falta que lo confirme la delegada.</p>
+<table class="saga"><tr><th>Lo que contó en clase</th><th>Dónde está</th></tr>
+<tr><td>Heredero de la Escuela de Frankfurt <span class="t">[00:35:06]</span></td><td>N p. 8</td></tr>
+<tr><td>Las desincronizaciones: naturaleza y política <span class="t">[00:29:11]</span></td><td>N p. 11</td></tr>
+<tr><td>Los macacos, las nueces y las neuronas espejo <span class="t">[00:55:54]</span></td><td>N pp. 14-15</td></tr>
+<tr><td>Los cuatro momentos, la clase que resuena y la entrada al concierto <span class="t">[00:57:14]-[01:02:20]</span></td><td>N p. 16</td></tr>
+<tr><td>Los tres ejes <span class="t">[01:03:37]-[01:09:10]</span></td><td>N pp. 19-23</td></tr>
+<tr><td>A la gente de iglesia le incomoda que la resonancia sea anterior a la religión <span class="t">[01:10:36]</span></td><td>N pp. 22-23</td></tr></table>
+<p><b>Lo que esa lectura no trae</b> y solo tienes por la clase: las tres dimensiones de la aceleración, ordenadas como lista, y las cuatro formas de alienación. Si las pones, muestras que estuviste en clase.</p>
+<p><b>Si quieres leer solo lo esencial del original:</b> pp. 10-12, 16 y 22-24.</p>
+</div>
+
+<div class="quiz block"><h2>Ahora tú</h2>
+<p>Cierra el PDF y responde en el chat, con tus palabras. Las tres primeras son cortas; la última es como la de la prueba.</p>
+<ol>
+<li>¿Qué es la <b>estabilización dinámica</b>? Una frase y un ejemplo que <b>no</b> sea la bicicleta.</li>
+<li>¿Por qué dice Rosa que la alienación de Marx se quedó chica? Da una de las cuatro formas con un ejemplo tuyo.</li>
+<li>Compras la entrada para ver a tu artista favorito. ¿Eso es resonancia? Explícalo con el momento que corresponde.</li>
+<li><b>Tipo prueba (28 min, a mano):</b> ¿Qué es la resonancia y por qué es la respuesta a la alienación que produce la aceleración? Explique con un ejemplo.</li>
+</ol>
+<div class="score"><b>Checklist de la 4:</b> 2 conceptos con su término exacto · una definición en una frase de cada uno · 1 ejemplo propio de punta a punta · 1 cita con página · 1 línea que lo conecte con la tesis o con Han.</div></div>
+<p class="foot">Fuentes: clase 7 (16-12-2026), transcripción y apunte; Rosa, «El nacimiento del concepto de resonancia» (PDF del curso). Los ejemplos marcados ✏ no los dijo el profesor. Las preguntas son propias, no del profesor.</p>
+</body></html>

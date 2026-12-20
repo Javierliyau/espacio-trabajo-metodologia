@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~142040.5k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 14:43. 1492 archivos, ~142055.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -376,6 +376,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~14
 | ⚠ 6.1k | 629 | `trabajo/pep1-micro/txt/2026-09-24-clase-1-repaso.txt` |  |
 | ⚠ 6.1k | 536 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-consenso.log` |  |
 | ⚠ 6.0k | 518 | `trabajo/overleaf-etapa1/abrir-en-overleaf.html` |  |
+| ⚠ 6.0k | 516 | `trabajo/tarjetas-present/l8.txt` |  |
 | ⚠ 6.0k | 465 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-postulantes.tex` |  |
 | ⚠ 5.9k | 480 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/shared_proto_db/000003.log` |  |
 | ⚠ 5.9k | 501 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-consenso.tex` |  |
@@ -386,6 +387,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~14
 | ⚠ 5.8k | 501 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-david.tex` |  |
 | ⚠ 5.8k | 167 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas-pauta.tex` |  |
 | ⚠ 5.8k | 247 | `trabajo/econometria/pep80/2026-12-07-pep1-definitiva-80-min-con-reservas.tex` |  |
+| ⚠ 5.7k | 416 | `trabajo/tarjetas-present/r9.txt` |  |
 | ⚠ 5.7k | 219 | `trabajo/sociologia/miniclase-marx.html` |  |
 | ⚠ 5.7k | 510 | `trabajo/overleaf-etapa1/main.tex` |  |
 | ⚠ 5.7k | 443 | `trabajo/overleaf-etapa1/presentacion-grupo.tex` |  |
@@ -585,6 +587,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~14
 | 1.8k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/how_it_works.css` |  |
 | 1.8k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/how_it_works.css` |  |
 | 1.8k | 97 | `trabajo/2026-09-26-macro2-guia-sesion-1.md` | Macro II — Guía de la sesión 1 (sábado 2 L1; Materiales (dejar abiertos antes de empe L7; Paso 0 · Intención (09:00, 2 min) L14; Paso 1 · Reconocimiento Perry + caso (09 L19; Paso 2 · Preguntas predichas (09:10, 5 m L27; Paso 3 · Lectura con propósito (09:15, 2 L35; Paso 4 · Tus 3 respuestas (09:39, 6 min) L47; Paso 5 · ConcepTest solo (09:50, 15 min) L53; +7 |
+| 1.8k | 69 | `trabajo/tarjetas-present/guion.txt` |  |
 | 1.7k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/preference.html` |  |
 | 1.7k | 1 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/preference.html` |  |
 | 1.7k | 60 | `trabajo/macro/candidatos-pep1-v4.json` |  |
@@ -593,6 +596,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 11:10. 1488 archivos, ~14
 | 1.7k | 118 | `trabajo/2026-11-17-respuestas-comentes-macro.md` | Respuestas modelo · Comentes PEP 1 Macro L1; Comente 1 (guía 5) · Verdadero, en valor L7; Comente 2 (guía 7) · Falso L30; Comente 3 (guía 13) · Falso L51; Comente 4 (guía 17) · Verdadero L70; Comente 5 (guía 18) · Falso L89; Lista de errores (vuelven tapados el jue L111 |
 | 1.7k | 118 | `trabajo/macro/M1-comentes-en-frio.tex` |  |
 | 1.6k | 72 | `trabajo/hist/editar_semanas_mazo.py` |  |
+| 1.6k | 121 | `trabajo/motor-fichas/tarjetas_voz.py` |  |
 | 1.6k | 68 | `trabajo/politica-economica/2026-12-02-PE1-caso-EEUU.md` | PE-1 · Caso guiado: EE.UU., de 2008 a la L1; Escena 1 · 2008-2012: la crisis rompe el L7; Escena 2 · Marzo 2025: el caos arancelar L21; Escena 3 · Octubre 2025: el trilema de l L31; Escena 4 · Noviembre 2025: ¿qué viene en L43; Escena 5 · Marzo 2026: guerra con Irán ( L56; Cierre (integra todo) L64 |
 | 1.6k | 160 | `trabajo/macro/temario-antes-2026-11-04.json` |  |
 | 1.6k | 118 | `trabajo/econometria/2026-12-05-E8-paso-a-paso.tex` |  |

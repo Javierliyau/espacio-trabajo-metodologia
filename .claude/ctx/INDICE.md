@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~142057.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 10:08. 1497 archivos, ~142067.4k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -413,6 +413,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~14
 | ⚠ 4.9k | 335 | `trabajo/polec/video/imagenes.txt` |  |
 | ⚠ 4.9k | 324 | `trabajo/pep1-micro/out/log.txt` |  |
 | ⚠ 4.8k | 322 | `trabajo/pep1-micro/out/2026-12-12-prediccion-final-pep-1-mundaca-v3.txt` |  |
+| ⚠ 4.8k | 307 | `trabajo/prep_H1/texto.txt` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-7/guion.tex` |  |
 | ⚠ 4.8k | 196 | `trabajo/2026-12-14-revista-9/base.tex` |  |
 | ⚠ 4.8k | 323 | `trabajo/polec/v2/log.txt` |  |
@@ -454,6 +455,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~14
 | ⚠ 4.0k | 338 | `trabajo/nota-r-david/prueba_pc_profe.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo: poner en `ruta` la carpet L9; Si esa carpeta no existe en el computado L10; cualquiera de los 4 CSV y usa la carpeta L11; +61 |
 | 4.0k | 163 | `trabajo/micro/respaldo-motor-2026-11-01/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L96; Límites de Gemini L157 |
 | 4.0k | 250 | `trabajo/overleaf-etapa1/ficha.tex` |  |
+| 4.0k | 98 | `trabajo/prep_H2/texto.txt` |  |
 | 3.9k | 327 | `trabajo/nota-r-david/entrega_prueba.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo basta cambiar `ruta` (carp L9; read.csv2: separador ";" y decimales con L21; 99 = "prefiero no responder" -> NA L29; +58 |
 | 3.9k | 267 | `trabajo/2026-12-14-revista-7/laminas.tex` |  |
 | 3.9k | 16 | `trabajo/metodo-musica/clave3.md` |  |
@@ -881,6 +883,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~14
 | 571 | 41 | `trabajo/espaciado/j2_420.txt` |  |
 | 569 | 41 | `trabajo/espaciado/j2_360.txt` |  |
 | 569 | 41 | `trabajo/espaciado/joint2_out.txt` |  |
+| 566 | 35 | `trabajo/prep_H2/dossier.md` | Dossier · byungchulhanlaexpulsiondelodis L1; Presupuesto (óptimo LP) L5; Mapa por página L9; Figuras renderizadas L26; Términos clave L29; Cruces con clase (3) L32 |
 | 563 | 74 | `trabajo/macro/datos-chile/y.csv` |  |
 | 562 | 21 | `trabajo/macro/grafico-p4c-sube-sr.py` | Romer con lambda=1, phi=0, n=0,02; s_R s L1 |
 | 559 | 36 | `trabajo/guia-filtrada/calc.py` |  |
@@ -1214,6 +1217,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-20 20:10. 1493 archivos, ~14
 | 239 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/uz/messages.json` |  |
 | 239 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ar/messages.json` |  |
 | 239 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/uz/messages.json` |  |
+| 239 | 29 | `trabajo/prep_H1/dossier.md` | Dossier · kupdfnet_lasociedaddelcansanci L1; Presupuesto (óptimo LP) L5; Mapa por página L9; Figuras renderizadas L22; Términos clave L25; Cruces con clase (0) L28 |
 | 238 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/id/messages.json` |  |
 | 238 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/pt_BR/messages.json` |  |
 | 238 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/id/messages.json` |  |

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 10:08. 1497 archivos, ~142067.4k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 11:56. 1498 archivos, ~142067.7k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -1054,6 +1054,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 10:08. 1497 archivos, ~14
 | 312 | 7 | `trabajo/econometria-ii-m1/pauta-dummy-log-2026-10-19.md` | Pauta (no mostrar antes de que responda) L1 |
 | 310 | 15 | `trabajo/espaciado/nota.py` | peso, S_hoy, calidad_al_recordar (q), q_ L1 |
 | 299 | 14 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/shared_proto_db/metadata/000003.log` |  |
+| 298 | 23 | `trabajo/scripts/litcheck.py` |  |
 | 297 | 23 | `trabajo/2026-12-14-revista-7/recortes.py` |  |
 | 297 | 19 | `trabajo/motor-fichas/hoja_glifos.py` |  |
 | 296 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/settings.html` |  |

@@ -2,6 +2,9 @@
   "permissions": {
     "additionalDirectories": [
       "C:/Proyecto Metodologia de estudio"
+    ],
+    "deny": [
+      "mcp__computer-use"
     ]
   },
   "model": "sonnet",

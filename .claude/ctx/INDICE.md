@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 11:56. 1498 archivos, ~142067.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 19:05. 1500 archivos, ~142078.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -375,6 +375,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 11:56. 1498 archivos, ~14
 | ⚠ 6.2k | 1 | `trabajo/motor-fichas/glifos/plantillas.json` |  |
 | ⚠ 6.1k | 629 | `trabajo/pep1-micro/txt/2026-09-24-clase-1-repaso.txt` |  |
 | ⚠ 6.1k | 536 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-consenso.log` |  |
+| ⚠ 6.1k | 178 | `trabajo/sociologia/miniclase-han.html` |  |
 | ⚠ 6.0k | 518 | `trabajo/overleaf-etapa1/abrir-en-overleaf.html` |  |
 | ⚠ 6.0k | 516 | `trabajo/tarjetas-present/l8.txt` |  |
 | ⚠ 6.0k | 465 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-postulantes.tex` |  |
@@ -447,6 +448,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 11:56. 1498 archivos, ~14
 | ⚠ 4.3k | 97 | `trabajo/espaciado/plan_conjunto_v1_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L19; 3. Inventario de Micro L41; 4. Las sesiones, día a día L57; 5. Jueves 12, minuto a minuto L73; 6. Reglas de ajuste L87; 7. Cómo se calculó L95 |
 | ⚠ 4.2k | 166 | `trabajo/metodo-musica/cab27.md` | Evidencia del método Salas con música L1; 1. Lo más importante, en seis líneas L13; 2. Canciones y aprender idiomas L24; 3. Qué tan difícil es una letra L40; 4. Aprender a escuchar, y palabras L53; 5. Entender lo que significa L71; 6. Memoria, ganas y constancia L94; 7. Lo que contradice o frena al método L112; +2 |
 | ⚠ 4.2k | 221 | `trabajo/2026-12-14-revista-7/ss/exp2.txt` |  |
+| ⚠ 4.2k | 100 | `trabajo/sociologia/miniclase-han-body.html` |  |
 | ⚠ 4.2k | 329 | `trabajo/eco-laminas/sel.txt` |  |
 | ⚠ 4.2k | 286 | `trabajo/2026-12-14-revista-9/x.log` |  |
 | ⚠ 4.2k | 301 | `trabajo/nota-r-david/salida_entrega_ruta_pc.txt` |  |

@@ -1,0 +1,70 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "PEP",
+ "numero": 2,
+ "anio": 2023,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Segunda prueba parcial compuesta por 3 preguntas de desarrollo de 20 puntos cada una (60 puntos totales), evaluando cálculo de límites con L'Hôpital, estudio completo de una función racional y optimización de utilidad de un monopolista.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "regla de L'Hôpital",
+    "racionalización",
+    "límites algebraicos"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Utilizando la regla de l'Hôpital, calcule el siguiente límite\n\n$$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2-x}\\right)$$",
+   "pauta": "Primero notemos que el límite es de la forma $\\infty-\\infty$, entonces no podemos usar la regla de l'Hôpital, tendremos que arreglar la función,\n\n$$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2-x}\\right)=\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2-x}\\right)\\cdot\\frac{x+\\sqrt{x^2-x}}{x+\\sqrt{x^2-x}}=\\lim_{x\\to+\\infty}\\frac{x^2-x^2+x}{x+\\sqrt{x^2-x}}=\\lim_{x\\to+\\infty}\\frac{x}{x+\\sqrt{x^2-x}}$$\n\nahora nuestro límite es de la forma $\\frac{\\infty}{\\infty}$ y podemos aplicar la regla, es decir,\n\n$$\\lim_{x\\to+\\infty}\\frac{x}{x+\\sqrt{x^2-x}}\\overset{l'H}{=}\\lim_{x\\to+\\infty}\\frac{(x)'}{\\left(x+\\sqrt{x^2-x}\\right)'}=\\lim_{x\\to+\\infty}\\frac{1}{1+\\frac{2x-1}{2\\sqrt{x^2-x}}}=\\lim_{x\\to+\\infty}\\frac{1}{1+\\frac{x\\left(2-\\frac{1}{x}\\right)}{2x\\sqrt{1-\\frac{1}{x}}}}=\\frac{1}{1+1}=\\frac{1}{2}$$\n\npor lo tanto, se tiene que,\n\n$$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2-x}\\right)=\\frac{1}{2}\\ \\text{(2 pt)}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "aplicaciones de la derivada",
+    "asíntotas",
+    "reglas de derivación"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Considere la función $f(x)=\\dfrac{x^2+1}{x^2-4}$. Determine:\n\na) Dominio e intersección con los ejes.\n\nb) Puntos críticos.\n\nc) Monotonía y valores extremos.\n\nd) Intervalos de concavidad y puntos de inflexión.\n\\ne) Asíntotas.\n\nf) Bosquejo de la gráfica.",
+   "pauta": "a) Tenemos $\\operatorname{Dom}f:\\mathbb{R}-\\{-2,2\\}$. (1 pt) Mientras que los interceptos:\n\nSi $x=0\\Rightarrow y=-\\dfrac{1}{4}$. (1 pt)\n\nSi $y=0\\Rightarrow\\nexists x$. (1 pt)\n\nSolo intersecta a $\\left(0,-\\dfrac{1}{4}\\right)$.\n\nb) Derivamos\n\n$$f'(x)=\\frac{2x(x^2-4)-(x^2+1)(2x)}{(x^2-4)^2}$$\n$$f'(x)=\\frac{2x\\left[(x^2-4)-(x^2+1)\\right]}{(x^2-4)^2}$$\n$$f'(x)=\\frac{2x\\cdot(-5)}{(x^2-4)^2}=\\frac{-10x}{(x^2-4)^2}\\ \\text{(2 pt)}$$\n\nUtilizando el teorema de Fermat\n\n$$\\frac{-10x}{(x^2-4)^2}=0\\Rightarrow x=0\\ \\text{(1 pt)}$$\n\nAsí, los puntos críticos son $x=\\{-2,0,2\\}$. (1 pt)\n\nc) Hacemos la tabla de signo con la primera derivada\n\n| Factor | $]-\\infty,-2[$ | $]-2,0[$ | $]0,2[$ | $]2,+\\infty[$ |\n|---|---|---|---|---|\n| $-10x$ | $+$ | $+$ | $-$ | $-$ |\n| $(x^2-4)^2$ | $+$ | $+$ | $+$ | $+$ |\n| $f'(x)$ | $+$ | $+$ | $-$ | $-$ |\n\n(2 pt)\n\nDe esta manera\n\n$f$ es creciente cuando $x\\in\\,]-\\infty,-2[\\,\\cup\\,]-2,0]$. (1 pt)\n\n$f$ es creciente cuando $x\\in\\,]0,2[\\,\\cup\\,]2,+\\infty[$. (1 pt)\n\nd) Derivamos nuevamente\n\n$$f'(x)=\\frac{-10x}{(x^2-4)^2}\\iff f''=\\frac{-10(x^2-4)^2+10x\\cdot2(x^2-4)\\cdot2x}{(x^2-4)^4}$$\n$$\\iff f''(x)=\\frac{-10(x^2-4)\\left[(x^2-4)-4x^2\\right]}{(x^2-4)^4}$$\n$$\\iff f''(x)=\\frac{-10\\left(-3x^2-4\\right)}{(x^2-4)^3}$$\n$$\\iff f''(x)=\\frac{10\\left(3x^2+4\\right)}{(x^2-4)^3}\\ \\text{(1 pt)}$$\n\nIgualamos a cero\n\n$$f''(x)=\\frac{10\\left(3x^2+4\\right)}{(x^2-4)^3}=0$$\n\nResultando que la función no tiene puntos de inflexión con su segunda derivada. Generamos la tabla de signo\n\n| Factor | $]-\\infty,-2[$ | $]-2,2[$ | $]2,+\\infty[$ |\n|---|---|---|---|\n| $10(3x^2+4)$ | $+$ | $+$ | $+$ |\n| $(x^2-4)^3$ | $+$ | $-$ | $+$ |\n| $f''(x)$ | $+$ | $-$ | $+$ |\n\n(2 pt)\n\nLuego\n\n$f$ es convexa cuando $x\\in\\,]-\\infty,-2[\\,\\cup\\,]2,+\\infty[$. (1 pt)\n\n$f$ es cóncava cuando $x\\in\\,]-2,2[$. (1 pt)\n\\ne) Asíntotas verticales:\n\n$$\\lim_{x\\to2^\\pm}\\frac{x^2+1}{x^2-4}=\\pm\\infty$$\n$$\\lim_{x\\to-2^\\pm}\\frac{x^2+1}{x^2-4}=\\pm\\infty$$\n\nPor lo tanto $x=\\pm2$ es asíntota vertical. (1 pt)\n\nAsíntota horizontal:\n\n$$\\lim_{x\\to\\infty}\\frac{x^2+1}{x^2-4}=1$$\n\nAsí $y=1$ es una asíntota horizontal. (1 pt)\n\nf) Bosquejo: [gráfico no transcribible; ver PDF] (2 pt)",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "aplicaciones de la derivada",
+    "ganancia marginal"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Para el producto de un monopolista, la función de demanda y la función costo promedio, son respectivamente\n\n$$p(q)=\\frac{40}{\\sqrt{q}},\\qquad c(q)=\\frac{1}{3}-\\frac{2000}{q}$$\n\ndonde $q$ es la cantidad del producto en unidades.\n\na) Encuentre la producción que maximiza la utilidad.\n\nb) ¿Cuál es la utilidad máxima?\n\nc) Determine el precio que maximiza la utilidad.",
+   "pauta": "Sabemos que $I(q)=p(q)\\cdot q$ y $C(q)=c(q)\\cdot q$, entonces tenemos que\n\n$$U(q)=I(q)-C(q)$$\n$$U(q)=\\frac{40}{\\sqrt{q}}\\cdot q-\\left(\\frac{1}{3}-\\frac{2000}{q}\\right)\\cdot q$$\n$$U(q)=40q^{1/2}-\\frac{1}{3}q+2000$$\n\na) \n$$U'(q)=\\frac{20}{\\sqrt{q}}-\\frac{1}{3}$$\n\nahora calculamos el punto crítico,\n\n$$\\frac{20}{\\sqrt{q}}-\\frac{1}{3}=0$$\n$$\\frac{20}{\\sqrt{q}}=\\frac{1}{3}$$\n$$60=\\sqrt{q}$$\n$$3600=q$$\n\nahora para saber si es máximo o mínimo, haremos el criterio de la segunda derivada, es decir,\n\n$$U''(q)=-\\frac{10}{\\sqrt{q^3}}$$\n$$U''(3600)=-\\frac{10}{\\sqrt{3600^3}}<0$$\n\nentonces $q=3600$ es un máximo relativo.\n\nLa producción que maximiza la utilidad es de 3600 unidades.\n\nb) La utilidad máxima es\n\n$$U(3600)=40\\sqrt{3600}-\\frac{1}{3}(3600)+2000=3200$$\n\nLa utilidad máxima es de \\$3200.\n\nc) El precio que maximiza la utilidad es cuando $q=3600$, es decir,\n\n$$p(3600)=\\frac{40}{\\sqrt{3600}}=\\frac{4}{6}=0{,}66$$\n\nel precio que maximiza es \\$0,66.",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2023-2 PEP 2 - sin profesor [ambos].md",
+   "sha1": "3a892222f576a32cdcdc2bc1e1e422fcf6bcd78f",
+   "contenido": "ambos",
+   "original": "2023-2-PEP-2.md"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2023-2-pep-2-sin-profesor"
+}

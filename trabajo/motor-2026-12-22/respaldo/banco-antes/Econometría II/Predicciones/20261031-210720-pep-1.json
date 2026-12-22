@@ -1,0 +1,605 @@
+{
+ "id": "20261031-210720-pep-1",
+ "emitida": "2026-10-31T21:07:20",
+ "ramo": "Econometría II",
+ "evaluacion": "PEP 1",
+ "tipo": "PEP",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-11-05",
+ "fecha_provisional": true,
+ "profesor": "Pfeng",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "090ab1931e5c1f52d8de62542a58f1aa2be21e40",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U0",
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5",
+  "U6",
+  "U7",
+  "U8"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [],
+  "ramo": []
+ },
+ "n_clases": 10,
+ "fuerza": "débil: sin historia",
+ "sen": {
+  "n_clases": 10,
+  "ultima_clase": "2026-10-29",
+  "tiempo": {
+   "U1": 0.58,
+   "U2": 0.51,
+   "U3": 0.9099999999999999,
+   "U4": 0.44,
+   "U5": 2.24,
+   "U0": 0.39999999999999997,
+   "U7": 0.8300000000000001,
+   "U6": 0.72,
+   "U8": 0.9500000000000001
+  },
+  "claves": {
+   "U5": 14,
+   "U0": 3,
+   "U1": 2,
+   "U2": 2,
+   "U3": 2,
+   "U4": 2,
+   "U6": 3,
+   "U7": 2,
+   "U8": 3
+  },
+  "ultima": {
+   "U2": "2026-10-09",
+   "U3": "2026-10-09",
+   "U4": "2026-10-09",
+   "U5": "2026-10-22",
+   "U0": "2026-09-24",
+   "U1": "2026-10-08",
+   "U6": "2026-10-22",
+   "U7": "2026-10-29",
+   "U8": "2026-10-29"
+  },
+  "dichos": [
+   {
+    "texto": "No voy a hacer cosas que en la primera prueba algo salga de esto",
+    "unidades": [
+     "U0"
+    ],
+    "tipo": "entra",
+    "evaluacion": "PEP 1",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "Con esto vamos a conseguir de las 4 o 5 notas que les dije que iban a estar en los controles, ahí vamos a tener 3 altivos",
+    "unidades": [
+     "U2"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "control",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "Aquí hay alta distancia porque también están las P2, ¿ya? O sea, la entrega va a ser antes de la P2",
+    "unidades": [
+     "U2"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "PEP 2",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "por si es más corta para la prueba cuando tenga que desarrollar algún ejercicio.",
+    "unidades": [
+     "U2"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-08"
+   },
+   {
+    "texto": "chiquillos, esto va a entrar en la prueba, por si acaso, ya, porque después no me digan que no hago el ejercicio",
+    "unidades": [
+     "U2",
+     "U3"
+    ],
+    "tipo": "entra",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-08"
+   },
+   {
+    "texto": "Háganlo ahora, el primero que lo consiga va a tener un punto adicional en la P1.",
+    "unidades": [
+     "U2",
+     "U3"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "PEP 1",
+    "fecha": "2026-10-08"
+   },
+   {
+    "texto": "Cuando le evalúe la parte de la regresión logística, como va a cachar yo le voy a pasar fusión, usted va a tener que probar puntos, calcular efectos parciales, efectos promedios.",
+    "unidades": [
+     "U2",
+     "U3"
+    ],
+    "tipo": "entra",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-08"
+   },
+   {
+    "texto": "arma la matriz de confusión y calcula lo indicado. Entonces esas cosas tienen que aprendérselas de aquí a la PEP, ¿ya?",
+    "unidades": [
+     "U4"
+    ],
+    "tipo": "entra",
+    "evaluacion": "PEP 1",
+    "fecha": "2026-10-08"
+   },
+   {
+    "texto": "ojalá se la graben porque en el fondo es lo que se basa todo modelamiento el desempeño futuro refleja el comportamiento pasado",
+    "unidades": [
+     "U5"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": "2026-10-15"
+   },
+   {
+    "texto": "Esto es un punto importante que usted va a tener que utilizar en su trabajo",
+    "unidades": [
+     "U5"
+    ],
+    "tipo": "entra",
+    "evaluacion": "trabajo práctico",
+    "fecha": "2026-10-15"
+   },
+   {
+    "texto": "Tienen que entregarlo el próximo jueves y presentarlo el próximo jueves.",
+    "unidades": [
+     "U5",
+     "U6"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "etapa II taller",
+    "fecha": "2026-10-22"
+   },
+   {
+    "texto": "en la PEP, yo le voy a preguntar cosas de este estilo, pero con los datos ahí. Usted tiene que traer su calculadora, quizá va a tener que calcular algún bobe",
+    "unidades": [
+     "U5"
+    ],
+    "tipo": "entra",
+    "evaluacion": "PEP",
+    "fecha": "2026-10-22"
+   },
+   {
+    "texto": "En el trabajo de la PAES no es necesario que lleguen a SportCard. ¡Ojo! No es necesario que llegue a la Scorca",
+    "unidades": [
+     "U6"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": "trabajo PAES",
+    "fecha": "2026-10-22"
+   },
+   {
+    "texto": "pero es voluntaria, no se lo voy a evaluar",
+    "unidades": [
+     "U7"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": null,
+    "fecha": "2026-10-29"
+   },
+   {
+    "texto": "yo les podría poner la prueba, las medias, y ustedes podían calcular automáticamente el DIT",
+    "unidades": [
+     "U8"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-29"
+   },
+   {
+    "texto": "Yo les voy a mandar ese ejercicio para que lo hagan, o capaz que le aparezcan la prueba",
+    "unidades": [
+     "U8"
+    ],
+    "tipo": "entra",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-29"
+   },
+   {
+    "texto": "hasta DIT entra en la prueba, en la próxima semana",
+    "unidades": [
+     "U8"
+    ],
+    "tipo": "entra",
+    "evaluacion": "prueba",
+    "fecha": "2026-10-29"
+   }
+  ]
+ },
+ "q_pos": null,
+ "incierto": false,
+ "hash_temario": "65deb05e56f0b26ba46b560c8df03ec62aa814ed",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U0": {
+    "p": 0.1395,
+    "e": 4.49,
+    "e_cond": 32.1864,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U1": {
+    "p": 0.2292,
+    "e": 7.6525,
+    "e_cond": 33.3879,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U2": {
+    "p": 0.3575,
+    "e": 12.945,
+    "e_cond": 36.2098,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U3": {
+    "p": 0.2603,
+    "e": 8.9025,
+    "e_cond": 34.2009,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U4": {
+    "p": 0.2014,
+    "e": 6.6425,
+    "e_cond": 32.9816,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U5": {
+    "p": 0.5518,
+    "e": 22.0475,
+    "e_cond": 39.9556,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U6": {
+    "p": 0.3598,
+    "e": 12.8575,
+    "e_cond": 35.7351,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U7": {
+    "p": 0.2882,
+    "e": 9.875,
+    "e_cond": 34.2644,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U8": {
+    "p": 0.403,
+    "e": 14.5875,
+    "e_cond": 36.1973,
+    "q10": 0.0,
+    "q90": 50.0
+   }
+  },
+  "central": {
+   "U0": {
+    "p": 0.1298,
+    "e": 4.785,
+    "e_cond": 36.8644,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U1": {
+    "p": 0.1809,
+    "e": 6.8325,
+    "e_cond": 37.7695,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U2": {
+    "p": 0.2337,
+    "e": 9.02,
+    "e_cond": 38.5965,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U3": {
+    "p": 0.2203,
+    "e": 8.29,
+    "e_cond": 37.6305,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U4": {
+    "p": 0.1266,
+    "e": 4.7375,
+    "e_cond": 37.421,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U5": {
+    "p": 0.5798,
+    "e": 26.955,
+    "e_cond": 46.4902,
+    "q10": 0.0,
+    "q90": 75.0
+   },
+   "U6": {
+    "p": 0.2929,
+    "e": 11.545,
+    "e_cond": 39.4162,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U7": {
+    "p": 0.2797,
+    "e": 11.1525,
+    "e_cond": 39.8731,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U8": {
+    "p": 0.3967,
+    "e": 16.6825,
+    "e_cond": 42.0532,
+    "q10": 0.0,
+    "q90": 50.0
+   }
+  },
+  "audaz": {
+   "U0": {
+    "p": 0.0927,
+    "e": 4.615,
+    "e_cond": 49.7843,
+    "q10": 0.0,
+    "q90": 0.0
+   },
+   "U1": {
+    "p": 0.1144,
+    "e": 5.8075,
+    "e_cond": 50.7649,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U2": {
+    "p": 0.1209,
+    "e": 6.1525,
+    "e_cond": 50.8892,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U3": {
+    "p": 0.1657,
+    "e": 8.5075,
+    "e_cond": 51.3428,
+    "q10": 0.0,
+    "q90": 25.0
+   },
+   "U4": {
+    "p": 0.0732,
+    "e": 3.515,
+    "e_cond": 48.0191,
+    "q10": 0.0,
+    "q90": 0.0
+   },
+   "U5": {
+    "p": 0.5141,
+    "e": 30.9225,
+    "e_cond": 60.1488,
+    "q10": 0.0,
+    "q90": 100.0
+   },
+   "U6": {
+    "p": 0.2051,
+    "e": 10.41,
+    "e_cond": 50.7557,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U7": {
+    "p": 0.2315,
+    "e": 12.0825,
+    "e_cond": 52.1922,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U8": {
+    "p": 0.3342,
+    "e": 17.9875,
+    "e_cond": 53.8226,
+    "q10": 0.0,
+    "q90": 75.0
+   }
+  }
+ },
+ "pi_central": {
+  "U0": 0.0455,
+  "U1": 0.0684,
+  "U2": 0.0907,
+  "U3": 0.0857,
+  "U4": 0.0488,
+  "U5": 0.2697,
+  "U6": 0.1169,
+  "U7": 0.1104,
+  "U8": 0.164
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U0": 0.0435,
+    "U1": 0.087,
+    "U2": 0.1739,
+    "U3": 0.087,
+    "U4": 0.087,
+    "U5": 0.1739,
+    "U6": 0.1304,
+    "U7": 0.087,
+    "U8": 0.1304
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U0": 0.0435,
+    "U1": 0.087,
+    "U2": 0.1739,
+    "U3": 0.087,
+    "U4": 0.087,
+    "U5": 0.1739,
+    "U6": 0.1304,
+    "U7": 0.087,
+    "U8": 0.1304
+   }
+  ],
+  [
+   "Pfeng",
+   {
+    "U0": 0.0435,
+    "U1": 0.087,
+    "U2": 0.1739,
+    "U3": 0.087,
+    "U4": 0.087,
+    "U5": 0.1739,
+    "U6": 0.1304,
+    "U7": 0.087,
+    "U8": 0.1304
+   }
+  ],
+  [
+   "clase",
+   {
+    "U0": 0.0504,
+    "U1": 0.0757,
+    "U2": 0.1004,
+    "U3": 0.0949,
+    "U4": 0.066,
+    "U5": 0.2703,
+    "U6": 0.1171,
+    "U7": 0.0906,
+    "U8": 0.1345
+   }
+  ],
+  [
+   "biblio",
+   {
+    "U0": 0.0549,
+    "U1": 0.0825,
+    "U2": 0.1094,
+    "U3": 0.1034,
+    "U4": 0.0588,
+    "U5": 0.2411,
+    "U6": 0.1045,
+    "U7": 0.0987,
+    "U8": 0.1466
+   }
+  ],
+  [
+   "cercania",
+   {
+    "U0": 0.0455,
+    "U1": 0.0684,
+    "U2": 0.0907,
+    "U3": 0.0857,
+    "U4": 0.0488,
+    "U5": 0.2697,
+    "U6": 0.1169,
+    "U7": 0.1104,
+    "U8": 0.164
+   }
+  ]
+ ],
+ "factores_central": {
+  "U0": {
+   "clase": 1.6029,
+   "biblio": 1.2214
+  },
+  "U1": {
+   "clase": 1.2045,
+   "biblio": 1.2214
+  },
+  "U2": {
+   "clase": 0.7987,
+   "biblio": 1.2214
+  },
+  "U3": {
+   "clase": 1.5087,
+   "biblio": 1.2214
+  },
+  "U4": {
+   "clase": 1.0491
+  },
+  "U5": {
+   "clase": 2.1492,
+   "cercania": 1.3499
+  },
+  "U6": {
+   "clase": 1.2416,
+   "cercania": 1.3499
+  },
+  "U7": {
+   "clase": 1.4409,
+   "biblio": 1.2214,
+   "cercania": 1.3499
+  },
+  "U8": {
+   "clase": 1.4262,
+   "biblio": 1.2214,
+   "cercania": 1.3499
+  }
+ }
+}

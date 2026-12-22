@@ -1,0 +1,89 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+Problem Set #3 
+14.30 - Intro. to Statistical Methods in Economics 
+Instructor: Konrad Menzel 
+Due: Tuesday, March 3, 2009 
+Question One 
+1. Write down the definition of a cumulative distribution function (CDF). Explain 
+what it means in words, perhaps using an example. 
+2. Verify whether the following function is a valid CDF. If yes, draw a graph of 
+the corresponding PDF. 
+Cu
+mu
+l
+ative
+ 
+d
+i
+s
+t
+r
+i
+b
+u
+t
+i
+on function for problem 1, part 2.
+3. Verify that the following function is a valid PDF and draw the corresponding 
+CDF. 
+Proba
+b
+i
+l
+i
+t
+y
+ 
+d
+istribution function for problem 1, part 3.
+Image by MIT OpenCourseWare. 
+Image by MIT OpenCourseWare. 
+Question Two 
+1. Give a p.d.f, whose c.cLf, is not wntinuous but is right-continuous. 
+%e/f~/uncertaix AIways give a bfief explanation if the statement is tme, or 
+counter-examples and a short ~ I a n a t i o n 
+of the wunter-wmpleer if the statement 
+is Ealse or mrt;ain, 
+1. If P(Al B> > P(A) and P(AIC) > P(A), then P(AIB,C) P(A). 
+2. A continuous p.d.f. can never take s d u e greater than 1. 
+3. P(A) = P(AI B)P(B) m e a ~ 
+that A anld B are independent. 
+Question Three 
+(Source: B&n/Engelhardt, Ch. 2, ex. 8) 
+A nonnegative integer-valued random variable X hw a CDF of the form PIX) = 
+1-(1/2)~+~ 
+forx=O, 1,2 ,.,. aadzeroifx<O. 
+1. Find the pdf of X. 
+2, Find P 110 < X 5 201. 
+3. Find PIX b evert] . 
+Question Four 
+1. Suppose that n randam variable has a PDF that is proportional ko s on the 
+interval [O, I]. Write down a formula for this PDF. What is the corwpanding 
+GbF? 
+2. Now suppose that the random &able has a CDF that is parportional to s on 
+the interval [a, 11. Write down a formula for thh CDF. What is the correspond- 
+ing PDF? 
+Question Five 
+Suppose that the joint PDF of X and Y is given by 
+kzSy f o r O < x < y < l 
+fx,. = { 11 
+elsewhere 
+1. What is the value of k? 
+2. What is the marginal PDF, fi ($1, of &? 
+3. What is the value of the marginal cdfof x, Fx(x), d x = i? 
+4 What is the conditiod PBF of y (conditional on x, i.6 f (ylx]}? Are X wd 
+Y ixkdependent? Explain. 
+5. Wt is the probability that X +V < l? 
+Question Six 
+(Bh/EngeIhardt, Ch. 2, ex. ID) 
+Let X be ~a W e t e random variable such that P[X = x] = U othade. Snppcse 
+the CDF is P(s) = .05x(X + x] ah the values z = 1, 2,3, or 4. 
+I. Sketch the graph af the CDF. 
+2; Sketch th6 graph of th& &mete pdf, f(x), 
+3. Write down the debition of E[X] 
+a d 
+find E[A. 

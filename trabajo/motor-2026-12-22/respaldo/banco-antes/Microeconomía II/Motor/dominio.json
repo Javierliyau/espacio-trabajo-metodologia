@@ -1,0 +1,26 @@
+{
+ "U1": {
+  "auto": 3,
+  "logrado": 6.025,
+  "posible": 10.0
+ },
+ "U2": {
+  "auto": 2,
+  "logrado": 1.4,
+  "posible": 4.0
+ },
+ "_escala": "preguntas equivalentes: cada pregunta vale 1 x su fraccion en la unidad, sin importar sus puntos",
+ "_migracion": {
+  "fecha": "2026-11-01",
+  "antes": {
+   "U1": "43,5/75 puntos",
+   "U2": "3,5/5 puntos"
+  },
+  "U1": "33/40 de matemático (bitácora 2026-10) = 0,825/1; el resto, 10,5/35, repartido en 5 preguntas = 1,5/5.",
+  "U2": "3,5/5 como una pregunta = 0,7/1.",
+  "supuesto": "No se halló el detalle del resto de U1: se supuso 3 comentes de 5 y 2 desarrollos de 10."
+ },
+ "_fuentes": [
+  "microeconomia-ii/2026-2-control-1-mundaca"
+ ]
+}

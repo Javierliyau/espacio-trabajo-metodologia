@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Solow con tecnología</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+ onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]});"></script>
+<style>
+@page { size: A4; margin: 14mm 15mm; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1a1a1a; max-width: 190mm; margin: 0 auto; }
+h1 { font-size: 17pt; margin: 0 0 1mm; }
+.sub { color: #555; font-size: 9.3pt; margin-bottom: 4mm; }
+h2 { font-size: 12.5pt; margin: 6mm 0 2mm; padding: 1.5mm 3mm; background: #1f3a5f; color: #fff; border-radius: 2px; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 4mm 0 1mm; color: #1f3a5f; page-break-after: avoid; }
+.box { border: 1px solid #c8d0da; border-radius: 3px; padding: 2.5mm 4mm; margin: 2mm 0; page-break-inside: avoid; }
+.key { border-left: 4px solid #1f3a5f; background: #f3f6fa; padding: 2mm 4mm; margin: 2mm 0; page-break-inside: avoid; }
+.enun { background: #fbf7ee; border: 1px solid #e6dcc3; border-radius: 3px; padding: 2.5mm 4mm; margin: 2mm 0; page-break-inside: avoid; }
+.cita { font-size: 8.4pt; color: #6b6b6b; font-style: italic; }
+.paso { color: #1f3a5f; font-weight: 600; }
+table { border-collapse: collapse; width: 100%; font-size: 10pt; margin: 2mm 0; page-break-inside: avoid; }
+td, th { border: 1px solid #c8d0da; padding: 1.4mm 2.2mm; text-align: center; }
+th { background: #e7edf5; }
+td:first-child, th:first-child { text-align: left; }
+.pb { page-break-before: always; }
+.katex-display { margin: 1.6mm 0; }
+</style></head><body>
+
+<h1>Solow con progreso técnico</h1>
+<div class="sub">Control 1 · Macroeconomía II (Droller) · teoría ordenada y 4 ejercicios resueltos.<br>
+<span class="cita">Fuentes: slides de la clase 2 «2-Solow», última sección («crecimiento de tendencia»); slides de la clase 1 (efectos nivel, tasa y transitorio); Jones-Vollrath, 3.ª ed., §2.2.</span></div>
+
+<!-- ===================== TEORÍA ===================== -->
+<h2>1 · Supuestos del modelo</h2>
+<div class="box">
+$$Y = K^{\alpha}\,(AL)^{1-\alpha}, \qquad 0<\alpha<1$$
+$$\dot K = sY - \delta K, \qquad L(t)=L(0)\,e^{nt}\;\Rightarrow\;\frac{\dot L}{L}=n, \qquad A(t)=A(0)\,e^{gt}\;\Rightarrow\;\frac{\dot A}{A}=g$$
+La tecnología \(A\) multiplica al trabajo: \(AL\) son los <b>trabajadores efectivos</b>.
+</div>
+
+<h2>2 · Variables por trabajador efectivo</h2>
+<div class="box">
+$$\tilde k \equiv \frac{K}{AL}, \qquad \tilde y \equiv \frac{Y}{AL} = \frac{K^{\alpha}(AL)^{1-\alpha}}{AL} = \left(\frac{K}{AL}\right)^{\alpha} = \tilde k^{\,\alpha}$$
+Relación con las variables por trabajador:
+$$y=\frac{Y}{L}=A\,\tilde y, \qquad k=\frac{K}{L}=A\,\tilde k$$
+</div>
+
+<h2>3 · Ecuación de movimiento de \(\tilde k\)</h2>
+<div class="box">
+<span class="paso">Paso 1.</span> Tomar logaritmo y derivar respecto al tiempo:
+$$\ln\tilde k = \ln K - \ln A - \ln L \;\;\Longrightarrow\;\; \frac{\dot{\tilde k}}{\tilde k} = \frac{\dot K}{K} - \frac{\dot A}{A} - \frac{\dot L}{L}$$
+<span class="paso">Paso 2.</span> Reemplazar \(\dot K/K = sY/K - \delta\), \(\dot A/A = g\), \(\dot L/L = n\):
+$$\frac{\dot{\tilde k}}{\tilde k} = s\,\frac{Y}{K} - \delta - g - n = s\,\frac{\tilde y}{\tilde k} - (n+g+\delta)$$
+<span class="paso">Paso 3.</span> Multiplicar por \(\tilde k\):
+</div>
+<div class="key">
+$$\boxed{\;\dot{\tilde k} = s\,\tilde k^{\,\alpha} - (n+g+\delta)\,\tilde k\;}$$
+Es la misma ecuación de Solow sin tecnología, con \((n+\delta)\) reemplazado por \((n+g+\delta)\). El capital por trabajador efectivo se «diluye» por depreciación (\(\delta\)), por más personas (\(n\)) y por más tecnología (\(g\)).
+</div>
+
+<h2>4 · Estado estacionario</h2>
+<div class="box">
+Imponer \(\dot{\tilde k}=0\):
+$$s\,\tilde k^{\,\alpha} = (n+g+\delta)\,\tilde k \;\;\Longrightarrow\;\; \tilde k^{\,1-\alpha} = \frac{s}{n+g+\delta}$$
+</div>
+<div class="key">
+$$\tilde k^{*} = \left(\frac{s}{n+g+\delta}\right)^{\frac{1}{1-\alpha}}, \qquad
+\tilde y^{*} = \left(\frac{s}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}}, \qquad
+\tilde c^{*} = (1-s)\,\tilde y^{*}$$
+</div>
+
+<h2>5 · Senda de crecimiento balanceado</h2>
+<div class="box">
+Como \(y = A\,\tilde y\) y en estado estacionario \(\tilde y = \tilde y^*\):
+</div>
+<div class="key">
+$$\boxed{\;y(t) = A(t)\left(\frac{s}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}}\;}$$
+</div>
+<div class="box">
+<span class="paso">Tasa de crecimiento de \(y\)</span> (logaritmo y derivada):
+$$\ln y(t) = \ln A(t) + \frac{\alpha}{1-\alpha}\ln\!\left(\frac{s}{n+g+\delta}\right)
+\;\;\Longrightarrow\;\; \frac{\dot y}{y} = \frac{\dot A}{A} + 0 = g$$
+El segundo término es constante: <b>los parámetros \(s\) y \(n\) solo afectan el nivel; la pendiente la pone \(g\).</b>
+</div>
+
+<table>
+<tr><th>Variable</th><th>Sin tecnología (estado estacionario)</th><th>Con tecnología (senda balanceada)</th><th>Por qué</th></tr>
+<tr><td>\(\tilde k,\ \tilde y\)</td><td>—</td><td>\(0\)</td><td>estado estacionario</td></tr>
+<tr><td>\(k,\ y,\ c\)</td><td>\(0\)</td><td>\(g\)</td><td>\(y=A\tilde y\)</td></tr>
+<tr><td>\(K,\ Y\)</td><td>\(n\)</td><td>\(n+g\)</td><td>\(Y=AL\,\tilde y\)</td></tr>
+<tr><td>\(K/Y\)</td><td>\(0\)</td><td>\(0\)</td><td>\(K/Y=\tilde k/\tilde y\)</td></tr>
+</table>
+
+<h2>6 · Efecto nivel vs. efecto tasa</h2>
+<div class="box">
+Comparando dos sendas balanceadas con parámetros distintos (mismo \(A(t)\)):
+$$\frac{y'(t)}{y(t)} = \left(\frac{s'}{s}\right)^{\frac{\alpha}{1-\alpha}} \qquad\text{(cambio en } s\text{)}, \qquad
+\frac{y'(t)}{y(t)} = \left(\frac{n+g+\delta}{n'+g+\delta}\right)^{\frac{\alpha}{1-\alpha}} \qquad\text{(cambio en } n\text{)}$$
+</div>
+<table>
+<tr><th>Shock permanente</th><th>\(\tilde k^*\)</th><th>Nivel de la senda de \(\ln y\)</th><th>Crecimiento en la transición</th><th>Crecimiento de largo plazo</th></tr>
+<tr><td>\(s\uparrow\)</td><td>sube</td><td>sube (salto paralelo)</td><td>\(\dot y/y > g\)</td><td>\(g\) — <b>efecto nivel</b></td></tr>
+<tr><td>\(n\uparrow\)</td><td>baja</td><td>baja (salto paralelo)</td><td>\(\dot y/y < g\)</td><td>\(g\) — <b>efecto nivel</b></td></tr>
+<tr><td>\(g\uparrow\)</td><td>baja</td><td>cambia la pendiente</td><td>—</td><td>\(g'\) — <b>efecto tasa</b></td></tr>
+</table>
+<div class="box">
+<b>Gráfico de \(\ln y\) contra \(t\):</b> una recta de pendiente \(g\). Si \(s\) sube en \(t_0\), la economía pasa a una recta paralela más alta y en la transición la trayectoria es más empinada que \(g\). Nombre ejes, ambas rectas, \(t_0\) y las pendientes.
+</div>
+
+<!-- ===================== EJERCICIOS ===================== -->
+<h2 class="pb">7 · Ejercicios resueltos</h2>
+
+<h3>Ejercicio 1 · Encadenado con \(\tilde k\) (molde del Control III, con \(g\))</h3>
+<div class="enun">
+\(\tilde y = \tilde k^{\,0{,}5}\); \(s=0{,}3\); \(n=0{,}02\); \(g=0{,}02\); \(\delta=0{,}06\); \(\tilde k_0 = 4\).
+Calcule \(\tilde y\), la inversión, la inversión de mantenimiento, \(\dot{\tilde k}\) y \(\tilde k\) del año siguiente para los años 0, 1 y 2. Luego, \(\tilde k^*\), \(\tilde y^*\) y \(\tilde c^*\).
+</div>
+<div class="box">
+<span class="paso">Dato clave:</span> \(n+g+\delta = 0{,}02+0{,}02+0{,}06 = 0{,}10\). Regla de cada año:
+$$\dot{\tilde k}_t = s\,\tilde y_t - (n+g+\delta)\,\tilde k_t, \qquad \tilde k_{t+1} = \tilde k_t + \dot{\tilde k}_t$$
+<span class="paso">Año 0:</span>
+$$\tilde y_0=\sqrt4=2,\quad s\tilde y_0=0{,}3\cdot2=0{,}6,\quad 0{,}10\cdot4=0{,}4,\quad \dot{\tilde k}_0=0{,}6-0{,}4=0{,}2,\quad \tilde k_1=4{,}2$$
+<span class="paso">Año 1:</span>
+$$\tilde y_1=\sqrt{4{,}2}=2{,}0494,\quad s\tilde y_1=0{,}6148,\quad 0{,}10\cdot4{,}2=0{,}42,\quad \dot{\tilde k}_1=0{,}1948,\quad \tilde k_2=4{,}3948$$
+<span class="paso">Año 2:</span>
+$$\tilde y_2=\sqrt{4{,}3948}=2{,}0964,\quad s\tilde y_2=0{,}6289,\quad 0{,}10\cdot4{,}3948=0{,}4395,\quad \dot{\tilde k}_2=0{,}1894,\quad \tilde k_3=4{,}5842$$
+</div>
+<table>
+<tr><th>Año</th><th>\(\tilde k\)</th><th>\(\tilde y\)</th><th>\(s\tilde y\)</th><th>\((n+g+\delta)\tilde k\)</th><th>\(\dot{\tilde k}\)</th></tr>
+<tr><td>0</td><td>4</td><td>2</td><td>0,6</td><td>0,4</td><td>0,2</td></tr>
+<tr><td>1</td><td>4,2</td><td>2,0494</td><td>0,6148</td><td>0,42</td><td>0,1948</td></tr>
+<tr><td>2</td><td>4,3948</td><td>2,0964</td><td>0,6289</td><td>0,4395</td><td>0,1894</td></tr>
+<tr><td>3</td><td>4,5842</td><td colspan="4">\(\dot{\tilde k}\) va bajando: la economía se acerca a \(\tilde k^*\) cada vez más lento</td></tr>
+</table>
+<div class="key">
+$$\tilde k^* = \left(\frac{0{,}3}{0{,}10}\right)^{\frac{1}{0{,}5}} = 3^2 = 9, \qquad \tilde y^* = 3^{1} = 3, \qquad \tilde c^* = 0{,}7\cdot 3 = 2{,}1$$
+</div>
+
+<h3>Ejercicio 2 · Senda balanceada (el inciso final más probable)</h3>
+<div class="enun">
+Con los datos del ejercicio 1: (a) ¿a qué tasa crecen \(y\), \(k\), \(Y\) y \(K\) en la senda balanceada? (b) Si \(A(0)=1\), calcule \(y\) en \(t=0\) y \(t=10\). (c) \(s\) sube permanentemente a \(0{,}4\): calcule el nuevo \(\tilde y^*\) y diga si cambia el crecimiento de largo plazo.
+</div>
+<div class="box">
+<span class="paso">(a)</span> \(\dfrac{\dot y}{y}=\dfrac{\dot k}{k}=g=2\%\), &nbsp; \(\dfrac{\dot Y}{Y}=\dfrac{\dot K}{K}=n+g=4\%\).
+<br><span class="paso">(b)</span>
+$$y(0)=A(0)\,\tilde y^*=1\cdot3=3, \qquad y(10)=e^{0{,}02\cdot10}\cdot3=e^{0{,}2}\cdot3\approx1{,}2214\cdot3\approx3{,}66$$
+<span class="paso">(c)</span>
+$$\tilde k^{*\prime}=\left(\frac{0{,}4}{0{,}10}\right)^{2}=16, \qquad \tilde y^{*\prime}=4, \qquad \frac{\tilde y^{*\prime}}{\tilde y^*}=\frac43\approx1{,}33$$
+El nivel de la senda sube un <b>33 %</b>; el crecimiento de largo plazo sigue siendo \(g=2\%\) (efecto nivel). Durante la transición \(y\) crece a más de 2 %.
+</div>
+
+<h3>Ejercicio 3 · Demostración</h3>
+<div class="enun">Demuestre que en la senda balanceada el producto por trabajador crece a la tasa \(g\) y el producto agregado a \(n+g\).</div>
+<div class="box">
+$$y = A\,\tilde y \;\Rightarrow\; \ln y = \ln A + \ln\tilde y \;\Rightarrow\; \frac{\dot y}{y} = \frac{\dot A}{A} + \frac{\dot{\tilde y}}{\tilde y} = g + 0 = g$$
+$$Y = A L\,\tilde y \;\Rightarrow\; \frac{\dot Y}{Y} = \frac{\dot A}{A} + \frac{\dot L}{L} + \frac{\dot{\tilde y}}{\tilde y} = g + n + 0 = n+g$$
+\(\dot{\tilde y}/\tilde y = 0\) porque en estado estacionario \(\tilde k\) es constante y \(\tilde y = \tilde k^{\,\alpha}\).
+</div>
+
+<h3>Ejercicio 4 · Comparar dos países</h3>
+<div class="enun">Dos países tienen el mismo \(A(t)\), \(\alpha=1/3\) y \(n+g+\delta=0{,}08\). El país 1 ahorra \(s_1=0{,}2\) y el país 2, \(s_2=0{,}3\). ¿Cuántas veces más rico es el país 2 en la senda balanceada? ¿Cuál crece más rápido?</div>
+<div class="box">
+$$\frac{\alpha}{1-\alpha} = \frac{1/3}{2/3} = \frac12 \qquad\Longrightarrow\qquad \frac{y_2}{y_1} = \left(\frac{0{,}3}{0{,}2}\right)^{1/2} = \sqrt{1{,}5} \approx 1{,}22$$
+El país 2 es un <b>22 % más rico</b>, pero <b>ambos crecen a \(g\)</b>: \(s\) explica diferencias de nivel, no de crecimiento de largo plazo.
+<br><span class="cita">Con \(\alpha = 0{,}5\) el exponente es 1 y el país 2 sería un 50 % más rico: el exponente \(\alpha/(1-\alpha)\) decide cuánto pesa el ahorro.</span>
+</div>
+
+</body></html>

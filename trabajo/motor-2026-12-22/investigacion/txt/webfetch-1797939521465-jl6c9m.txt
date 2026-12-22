@@ -1,0 +1,132 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+ 
+14.30 Exam II 
+Spring 2009 
+Instructions: This exam is closed-book and closed-notes. You may use a calculator. Please read 
+through the exam ﬁrst in order to ask clarifying questions and to allocate your time appropriately. In 
+order to receive partial credit in the case of computational errors, please show all work. You have 
+approximately 85 minutes to complete the exam. Good luck! 
+1.(15 points) Short Questions Answers should be brief, but complete. 
+(a) Conﬁrm or correct the following statement: for any random variables X1 and X2, 
+E[X1 + X2] = E[X1] + E[X2] and Var(X1 + X2) = Var(X1) + Var(X2). 
+(b) Suppose X ∼ U[0, 1], and Y = −λ 
+1 log(1 −X). Find the c.d.f. of Y . 
+(c) Brieﬂy explain the relationship (1) between the binomial distribution and the standard normal 
+distribution, and (2) between the binomial distribution and the Poisson distribution for a large 
+number n of trials in the binomial experiment. 
+2. (20 points) We are investigating the duration of unemployment for workers who just lost their jobs, 
+and unemployment durations T are distributed according to the p.d.f. 
+fT (t; λ) = 
+λe−λt 
+0 
+if t ≥ 0 
+otherwise 
+for some λ > 0. 
+(a) Calculate E[T ] and E[T 2] for a ﬁxed value for λ. 
+(b) Calculate Var(T ) for a given λ. 
+Suppose now that there are two diﬀerent types of workers losing their jobs: there is a proportion 
+pS = 0.2 of skilled workers which are in high demand and tend to ﬁnd a new job easily, and a share 
+(1 −pS) of unskilled workers U that tend to be unemployed for a longer period. For skilled workers, the 
+distribution of unemployment durations measured in weeks is given by the p.d.f. stated above with 
+λS = 0.32, and for unskilled workers, we have λ = λU = 0.08. In other words, we can treat λ as a 
+random variable which takes the values λS and λU with probabilities pS and 1 −pS, respectively, and 
+the p.d.f. fT (t; λ) corresponds to the conditional p.d.f. of T given λ. 
+(c) Calculate the unconditional expectation E[T ] of length of an unemployment spell. 
+(d) Calculate the (unconditional) variance Var(T ) of unemployment duration. 
+(e) State the joint p.d.f. fλ,T of (λ, T ), and calculate the conditional probability P(λ = λS|T = 10). 
+How does this compare to the unconditional probability P(λ = λS) = pS? Intuitively, how do you 
+explain this diﬀerence? 
+3. (10 points) Suppose you have the following information about the joint distribution of two random 
+variables X and Y : Their expectations are E[X] = 2 and E[Y ] = 1.5, and the variances are Var(X) = 4 
+and Var(Y ) = 9, respectively. Also, it is known that the correlation coeﬃcient is ̺
+(X, Y ) = 1
+3 . 
+Calculate the expectation of the product E[XY ]. 
+4. (30 points) Suppose X ∼ N(0, σ2), and we deﬁne 
+ 
+ −1 
+if X < −1 
+Y = g(X) := 
+0 
+if |X| ≤1 
+ 
+1 
+if X > 1 
+1 
+ 
+(a) Given σ2, what is the p.d.f. of Y ? 
+(b) Calculate the expectation E[Y ] and the variance Var(Y ) as a function of σ2 . 
+(c) What would σ2 have to be in order for the variance to be Var(Y ) = 0.05? 
+Now, suppose instead that X is from some unknown symmetric distribution, i.e. with a c.d.f. satisfying 
+FX(x) = 1 −FX(x), and suppose that E[X] = 0 and Var(X) = σ2 . Also given this new random 
+variable, Y = g(X) is deﬁned as above. 
+(d) Find the expectation E[Y ] and the variance Var(Y ) in terms of values of the c.d.f. FX(x). 
+(e) Use Chebyshev’s Inequality 
+Var(X)
+P(|X −E[X]| > ε) ≤ 
+ε2 
+to give the largest value of σ2 which ensures Var(Y ) ≤ 0.05 without any further knowledge on the 
+distribution of X. How does this compare to your answer in (c)? Hint: Start by rewriting the 
+left-hand side Chebyshev’s Inequality in terms of the c.d.f. of X. 
+5. (15 points) Suppose you observe a sample X1, . . . , Xn of i.i.d. random variables, where the Xis are 
+exponentially distributed with failure rate λ for each i, i.e. Xi has marginal p.d.f. 
+λe−λx 
+if x ≥ 0 
+fX(x) = 
+0 
+otherwise 
+We are interested in the maximum of the sample, Yn := max{X1, . . . , Xn}. 
+(a) Give the cumulative distribution function (c.d.f) FYn (y) of Yn. 
+(b) Now suppose λ = 1. Derive the c.d.f. FY˜n (y) of Y˜n := max{X1, . . . , Xn} −log n, and show that for 
+n →∞, 
+lim F ˜ (y) = e −e −y 
+n→∞ 
+Yn 
+2 
+3 
+Ta
+ble 
+of c
+umul
+ativ
+e ar
+eas 
+unde
+r th
+e st
+anda
+rd n
+orma
+l di
+stri
+buti
+on.
+Image by MIT OpenCourseWare. 
+4 
+Tab
+le 
+of 
+cum
+ula
+tiv
+e a
+rea
+s u
+nde
+r t
+he 
+sta
+nda
+rd 
+nor
+mal
+ di
+str
+ibu
+tio
+n.
+Image by MIT OpenCourseWare. 

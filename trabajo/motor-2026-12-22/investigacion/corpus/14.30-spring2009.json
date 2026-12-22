@@ -1,0 +1,337 @@
+{
+ "curso": "14.30",
+ "semestre": "Spring 2009",
+ "profesor": "Konrad Menzel",
+ "url": "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-methods-in-economics-spring-2009/",
+ "area": "econometria",
+ "sesiones_total": 24,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Probabilidad: conjuntos, conteo, condicional y Bayes",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U2",
+   "nombre": "Variables aleatorias y distribuciones (incl. conjuntas)",
+   "orden": 2,
+   "sesion_ini": 4,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U3",
+   "nombre": "Transformaciones y estadísticos de orden",
+   "orden": 3,
+   "sesion_ini": 9,
+   "sesion_fin": 11
+  },
+  {
+   "id": "U4",
+   "nombre": "Esperanza, varianza, covarianza y esperanza condicional",
+   "orden": 4,
+   "sesion_ini": 12,
+   "sesion_fin": 13
+  },
+  {
+   "id": "U5",
+   "nombre": "Distribuciones especiales",
+   "orden": 5,
+   "sesion_ini": 14,
+   "sesion_fin": 14
+  },
+  {
+   "id": "U6",
+   "nombre": "Ley de grandes números y TCL",
+   "orden": 6,
+   "sesion_ini": 15,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U7",
+   "nombre": "Métodos de estimación y propiedades",
+   "orden": 7,
+   "sesion_ini": 17,
+   "sesion_fin": 18
+  },
+  {
+   "id": "U8",
+   "nombre": "Intervalos de confianza",
+   "orden": 8,
+   "sesion_ini": 19,
+   "sesion_fin": 20
+  },
+  {
+   "id": "U9",
+   "nombre": "Pruebas de hipótesis",
+   "orden": 9,
+   "sesion_ini": 21,
+   "sesion_fin": 23
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 4,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 6,
+   "unidades": {
+    "U2": 0.8,
+    "U1": 0.2
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 8,
+   "unidades": {
+    "U2": 1.0
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 10,
+   "unidades": {
+    "U3": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 14,
+   "unidades": {
+    "U3": 0.8,
+    "U4": 0.2
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 16,
+   "unidades": {
+    "U4": 1.0
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 18,
+   "unidades": {
+    "U5": 0.6,
+    "U6": 0.4
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 20,
+   "unidades": {
+    "U6": 0.4,
+    "U7": 0.6
+   }
+  },
+  {
+   "nombre": "PS9",
+   "sesion": 23,
+   "unidades": {
+    "U8": 0.4,
+    "U9": 0.6
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Exam 1",
+   "tipo": "parcial",
+   "sesion": 8,
+   "alcance_declarado": [
+    "U1",
+    "U2"
+   ],
+   "practica": {
+    "U1": 0.42,
+    "U2": 0.52,
+    "U5": 0.06
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 15.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 15.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 30.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 2",
+   "tipo": "parcial",
+   "sesion": 16,
+   "alcance_declarado": [
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+   ],
+   "practica": {
+    "U3": 0.15,
+    "U4": 0.515,
+    "U5": 0.165,
+    "U6": 0.17
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 15.0,
+     "unidades": {
+      "U4": 0.34,
+      "U3": 0.33,
+      "U5": 0.33
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "unidades": {
+      "U4": 0.8,
+      "U1": 0.2
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 30.0,
+     "unidades": {
+      "U4": 0.4,
+      "U3": 0.2,
+      "U5": 0.2,
+      "U6": 0.2
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 15.0,
+     "unidades": {
+      "U3": 0.7,
+      "U6": 0.3
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 3",
+   "tipo": "final",
+   "sesion": 24,
+   "alcance_declarado": [
+    "U7",
+    "U8",
+    "U9"
+   ],
+   "practica": {
+    "U4": 0.23,
+    "U5": 0.05,
+    "U7": 0.25,
+    "U8": 0.101,
+    "U9": 0.37
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 15.0,
+     "unidades": {
+      "U9": 0.67,
+      "U7": 0.33
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 25.0,
+     "unidades": {
+      "U7": 0.4,
+      "U3": 0.2,
+      "U8": 0.4
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 35.0,
+     "unidades": {
+      "U7": 0.45,
+      "U9": 0.55
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 15.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Calendario oficial OCW. 'practica' = reparto por puntos del examen de Spring 2008 publicado junto a cada prueba (también sirve como señal de prueba de año anterior). Alcance declarado inferido: el syllabus dice que las pruebas no son acumulativas y el calendario las ubica. PS1 es imagen ilegible: se asigna a U1 por fecha. Fracciones de PS estimadas por conteo de preguntas (texto OCR ruidoso). Exam 1-3 2009 suman 90 puntos según enunciado. PS incluyen preguntas de libro (Bain & Engelhardt); origen desconocido."
+}

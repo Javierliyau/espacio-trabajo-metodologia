@@ -1,0 +1,121 @@
+## microeconomia-ii/2024-2-control-3-campos
+   1 4.0 analisis ['U3'] ['juegos secuenciales', 'inducción hacia atrás'] Considere el siguiente juego sobre el proceso de adopción de estándares en televisión de alta definición (TVAD
+   2 2.0 analisis ['U3'] ['dilema del prisionero'] Responda brevemente los problemas siguientes, justificando su respuesta: a) Tres parejas se reúnen para cenar.
+## microeconomia-ii/2024-2-control-4-campos
+   1 4.0 matematico ['U4'] ['competencia de Cournot', 'modelo de Stackelberg', 'competencia de Bertrand', 'maximización de beneficios'] 1. Considere un mercado en el que existen dos empresas, A y B, que producen el mismo bien homogéneo. Ambas emp
+   2 2.0 analisis ['U4'] ['competencia de Bertrand'] 2. De acuerdo al modelo de Bertrand visto en clases, la competencia en precios conduce los beneficios económic
+## microeconomia-ii/2026-1-control-1-campos
+   1 2.0 matematico ['U1'] ['competencia perfecta', 'costos totales', 'equilibrio de monopolio', 'bienestar social'] Considere la industria de rollerblades cuya demanda está descrita por $Q^d = A - p$, donde $Q^d$ y $p$ denotan
+   2 3.0 matematico ['U1'] ['monopolio', 'ingreso marginal', 'maximización de beneficios', 'costos totales'] Cielos Azules es un fabricante de aviones de un solo motor que transportan hasta 12 pasajeros. La empresa es r
+   3 1.0 matematico ['U1'] ['poder de mercado'] En el mercado chileno de supermercados participan las siguientes empresas: - Walmart Chile (Líder): 30% - Cenc
+## microeconomia-ii/2026-1-control-1-mundaca
+   Comente 1 5.0 comente ['U1'] ['monopolio', 'elasticidad precio de la demanda', 'maximización de beneficios'] Un monopolista maximizador de beneficios puede elegir operar en el tramo inelástico de la demanda si allí el p
+   Comente 2 5.0 comente ['U1'] ['monopolio', 'ingreso marginal', 'equilibrio de monopolio'] Una vez que el monopolista encuentra el precio óptimo usando $Img = Cmg$, la cantidad óptima se obtiene desde 
+   Comente 3 5.0 comente ['U1'] ['monopolio', 'pérdida irrecuperable de eficiencia', 'excedente del consumidor'] La pérdida irrecuperable de eficiencia del monopolio corresponde a toda la pérdida de excedente del consumidor
+   Comente 4 5.0 comente ['U2', 'U1'] ['discriminación de precios', 'pérdida de eficiencia', 'monopolio'] Cuando el monopolista puede aplicar discriminación perfecta se tiene que la perdida de eficiencia respecto de 
+   Desarrollo 1 10.0 analisis ['U1'] ['índice de Lerner', 'elasticidad precio de la demanda', 'poder de mercado'] Explique la relación entre elasticidad de demanda y poder de mercado del monopolista. (Pista: Lerner)
+   Desarrollo 2 10.0 analisis ['U1'] ['monopolio', 'eficiencia de Pareto', 'bienestar social'] Explique por qué el monopolio no es eficiente en sentido de Pareto.
+   Matemático 1a 20.0 matematico ['U1'] ['monopolio', 'equilibrio de monopolio', 'costos totales'] Un monopolista posee una función de costes totales de la forma $c(q) = 2q^2$ y abastece a un mercado cuya func
+   Matemático 1b 20.0 matematico ['U1'] ['pérdida irrecuperable de eficiencia', 'competencia perfecta', 'excedente del consumidor', 'excedente del productor'] Un monopolista posee una función de costes totales de la forma $c(q) = 2q^2$ y abastece a un mercado cuya func
+## microeconomia-ii/2026-1-control-2-campos
+   1 1.0 matematico ['U4'] ['competencia de Cournot', 'bienestar social'] 1. Considere una industria en la que operan tres empresas con funciones de costos dadas por: $C_i(q_i) = c_i q
+   2 1.0 matematico ['U3'] ['dilema del prisionero', 'bienestar social'] 2. La municipalidad de Providencia está organizando una operación llamada “Providencia Verde”. En una calle si
+## microeconomia-ii/2026-1-control-2-mundaca
+   Comente 1 5.0 comente ['U3'] ['juegos secuenciales', 'inducción hacia atrás', 'amenazas no creíbles'] En juegos secuenciales, la inducción hacia atrás permite seleccionar equilibrios que no dependen de amenazas n
+   Comente 2 5.0 comente ['U3'] ['dilema del prisionero', 'juegos repetidos'] En un dilema del prisionero repetido un número fijo de veces, la última ronda se parece al juego jugado una so
+   Comente 3 5.0 comente ['U4'] ['competencia de Cournot', 'competencia perfecta'] En Cournot, si aumenta mucho el número de empresas, el resultado no varía.
+   Comente 4 5.0 comente ['U4'] ['modelo de Stackelberg', 'competencia de Cournot'] En Stackelberg, la empresa líder produce menos que en Cournot porque debe dejar espacio a la seguidora.
+   Analisis 1 10.0 analisis ['U1', 'U4'] ['poder de mercado', 'competencia de Cournot'] Explique la relación entre cuota de mercado y poder de mercado en el modelo de Cournot con muchas empresa y co
+   Analisis 2 10.0 analisis ['U4'] ['cártel', 'maximización de beneficios'] Explique por qué la maximización conjunta del cártel no garantiza por sí sola que el acuerdo sea aceptado por 
+   Matematico 1a 20.0 matematico ['U4'] ['competencia de Cournot'] Suponga que la demanda de un bien está dada por $Q = 200 - 2P$. Suponga, además, que el mercado está compuesto
+   Matematico 1b 8.571428571428571 matematico ['U4'] ['competencia de Bertrand'] b. Calcule el equilibrio en el modelo de Bertrand.
+   Matematico 1c 8.571428571428571 matematico ['U4'] ['competencia de Cournot', 'competencia de Bertrand'] c. Grafique ambos equilibrios.
+## microeconomia-ii/2026-1-control-3-campos
+   1 4.0 matematico ['U4', 'U3', 'U1'] ['competencia de Cournot', 'juegos secuenciales', 'inducción hacia atrás', 'monopolio'] 1. La demanda de mercado de un monopolista es $P(q) = 160 - q$ y su función de costos $C(q) = 40q$, donde el p
+   2 2.0 analisis ['U4'] ['competencia de Bertrand'] 2. Responda brevemente: a. ¿Qué es la paradoja de Bertrand? ¿En qué sentido es una paradoja? b. Explique dos m
+## microeconomia-ii/2026-1-examen-suficiencia-mundaca
+   Comente 1 5.0 comente ['U1'] ['índice de Lerner', 'monopolio', 'elasticidad precio de la demanda'] Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un terci
+   Comente 2 5.0 comente ['U5'] ['información asimétrica'] Si una aseguradora cobra una prima basada en el riesgo promedio de toda la población, quienes terminan contrat
+   Comente 3 5.0 comente ['U5'] ['información asimétrica', 'bienestar social'] La existencia de información asimétrica implica que cualquier resultado de mercado observado es necesariamente
+   Comente 4 5.0 comente ['U5'] ['información asimétrica'] Cuando quien toma una decisión recibe directamente una parte importante de los beneficios y costos marginales 
+   Desarrollo 1 9.0 analisis ['U2'] ['discriminación de precios'] Defina la Discriminación de Precios de Tercer Grado, explique su rol y la consecuencia de variaciones en la el
+   Desarrollo 2 10.0 analisis ['U3'] ['juegos secuenciales', 'inducción hacia atrás', 'amenazas no creíbles'] Considere el siguiente juego secuencial entre una empresa entrante A y una empresa incumbente B. Primero, A de
+   Matemático 1 21.0 matematico ['U4'] ['competencia de Cournot', 'modelo de Stackelberg', 'cártel'] Considere la siguiente función de demanda y de costos para cada empresa: $$Q = 200 - 2P \quad ; \quad Q = q_1 
+## microeconomia-ii/2026-1-pep-1-campos
+   1 1.6 matematico ['U1'] ['monopolio', 'maximización de beneficios', 'equilibrio de monopolio'] Suponga que Microsoft tiene un monopolio en la provisión de sistemas operativos para computadores personales, 
+   2 1.7 matematico ['U2', 'U1'] ['discriminación de precios', 'maximización de beneficios', 'poder de mercado'] Suponga que el estadio Nacional tiene capacidad para 70.000 personas y es utilizado para exactamente seis part
+   3 1.2 matematico ['U1'] ['competencia perfecta', 'costos totales', 'excedente del productor'] Considere un mercado donde operan 50 empresas idénticas precio aceptante, cuyos costos de producción a corto p
+   4 1.5 analisis ['U1', 'U2'] ['índice de Lerner', 'elasticidad precio de la demanda', 'discriminación de precios'] Responda brevemente justificando su respuesta: a. Windows es una empresa dominante en el mercado de sistemas o
+## microeconomia-ii/2026-1-pep-1-mundaca
+   Comente 1 5.0 comente ['U1'] ['índice de Lerner', 'elasticidad precio de la demanda', 'monopolio'] Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un terci
+   Comente 2 5.0 comente ['U3'] ['juegos secuenciales', 'dilema del prisionero'] En un juego en forma normal, la inexistencia de estrategias dominantes asegura que el juego no tendrá ningún E
+   Comente 3 5.0 comente ['U2', 'U1'] ['discriminación de precios', 'eficiencia de Pareto', 'monopolio'] Si un monopolista atiende a dos mercados aplicando una discriminación de precios de tercer grado, y el regulad
+   Comente 4 5.0 comente ['U1'] ['monopolio', 'costos totales'] Un monopolio natural surge debido a que sus costos marginales son estrictamente crecientes a lo largo de todo 
+   Analisis 1 10.0 analisis ['U1'] ['índice de Lerner', 'elasticidad precio de la demanda', 'poder de mercado'] Defina la Regla de Lerner (inversa de la elasticidad), su rol en la fijación de precios y la consecuencia de q
+   Analisis 2 10.0 analisis ['U3'] ['dilema del prisionero'] Considere la siguiente matriz de pagos que representa un juego simultáneo entre el Jugador A (filas) y el Juga
+   Matematico a 6.666666666666667 matematico ['U1'] ['monopolio', 'equilibrio de monopolio', 'maximización de beneficios'] (20 pts. total para el ejercicio 1) Una empresa monopolista que administra un exclusivo club deportivo y socia
+   Matematico b 6.666666666666667 matematico ['U1', 'U2'] ['monopolio', 'discriminación de precios', 'equilibrio de monopolio'] b) Suponga ahora que el monopolista puede discriminar precios de tercer grado entre ambos grupos. Determine el
+## microeconomia-ii/2026-1-pep-2-campos
+   1 1.8 matematico ['U2', 'U5'] ['discriminación de precios', 'información asimétrica'] La empresa SoS está a punto de lanzar unos nuevos audífonos inalámbricos, con tecnología *bluetooth*, que bloq
+   2 0.7 analisis ['U4', 'U3'] ['cártel', 'juegos repetidos'] ¿Cómo afecta la asimetría en el tamaño de las empresas la probabilidad de colusión en una industria oligopólic
+   3 1.7 matematico ['U4', 'U1'] ['competencia de Cournot', 'modelo de Stackelberg', 'monopolio'] La compañía farmacéutica Maravilla, tiene una patente sobre la droga A-rena, la demanda anual de la cual puede
+   4 1.8 analisis ['U3'] ['juegos secuenciales', 'inducción hacia atrás', 'dilema del prisionero'] Guillermo y Miguel comparten un departamento donde cada uno tiene su habitación. A la hora de decorarlo, cada 
+## microeconomia-ii/2026-2-control-1-mundaca
+   Comente 1 5.0 comente ['U1'] ['monopolio', 'poder de mercado'] Un monopolista que enfrenta un aumento en el costo de producción de cada unidad puede mantener su cantidad ópt
+   Comente 2 5.0 comente ['U2'] ['discriminación de precios'] En el diseño de una tarifa en dos partes óptima con consumidores idénticos, la empresa fija el precio por unid
+   Comente 3 5.0 comente ['U2'] ['discriminación de precios'] Una empresa monopolista comienza a aplicar discriminación de precios de tercer grado, cobrando un precio menor
+   Comente 4 5.0 comente ['U1'] ['monopolio', 'pérdida irrecuperable de eficiencia'] La pérdida irrecuperable de eficiencia generada por un monopolio se debe a que este produce una cantidad infer
+   Desarrollo 1 10.0 analisis ['U2'] ['discriminación de precios', 'competencia perfecta'] Detalle la paradoja del primer grado en la teoría de la discriminación de precios en relación con la competenc
+   Desarrollo 2 10.0 analisis ['U1'] ['índice de Lerner', 'elasticidad precio de la demanda', 'poder de mercado'] Explique la relación entre elasticidad de demanda y poder de mercado del monopolista. (Pista: Lerner)
+   Matemático 1 20.0 matematico ['U1'] ['monopolio', 'equilibrio de monopolio', 'pérdida irrecuperable de eficiencia', 'competencia perfecta'] El único proveedor de servicios de internet de banda ancha en una localidad aislada tiene una función de coste
+## microeconomia-ii/s-f-x-pep-1-sin-profesor
+   Comente 1 5.0 comente ['U1'] ['índice de Lerner', 'elasticidad precio de la demanda', 'monopolio'] Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un terci
+   Comente 2 5.0 comente ['U1'] ['teoría de juegos', 'estrategia dominante', 'equilibrio de Nash'] En un juego en forma normal, la inexistencia de estrategias dominantes asegura que el juego no tendrá ningún E
+   Comente 3 5.0 comente ['U1'] ['discriminación de precios de tercer grado', 'eficiencia de Pareto', 'monopolio'] Si un monopolista atiende a dos mercados aplicando una discriminación de precios de tercer grado, y el regulad
+   Comente 4 5.0 comente ['U1'] ['monopolio natural', 'costos marginales', 'costos fijos'] Un monopolio natural surge debido a que sus costos marginales son estrictamente crecientes a lo largo de todo 
+   Matemático a 5.0 matematico ['U1'] ['monopolio con precio único', 'demanda agregada', 'maximización de beneficios'] **MATEMATICO** (20 pts. total para el ejercicio 1) Una empresa monopolista que administra un exclusivo club de
+   Matemático b 5.0 matematico ['U1'] ['discriminación de precios de tercer grado', 'maximización de beneficios'] b) Suponga ahora que el monopolista puede discriminar precios de tercer grado entre ambos grupos. Determine el
+## mate-2/2023-2-control-1-sin-profesor
+   1 20.0 analisis ['false'] ['identidades trigonométricas'] Utilizando identidades trigonométricas pruebe que $$\bigl(\sec(\alpha)-\tan(\alpha)\bigr)^2=\frac{1-\operatorn
+   2 20.0 matematico ['U1'] ['límites algebraicos', 'racionalización'] Calcular $$\lim_{x\to a}\frac{\sqrt{x-b}-\sqrt{a-b}}{x^2-a^2}$$
+   3 20.0 matematico ['U1'] ['límites laterales', 'límites trigonométricos'] Dada la función $$f(x)=\begin{cases}\dfrac{\operatorname{sen}(10x)-\operatorname{sen}(mx)}{x}, & \text{si } x<
+## mate-2/2023-2-control-2-sin-profesor
+   1 20.0 matematico ['U6', 'U10'] ['ingreso marginal', 'ganancia marginal', 'aplicaciones de la derivada'] La demanda semanal de televisores para una empresa es $$p(x)=180-0{,}006x,\qquad\text{con } 0\le x\le15000$$ d
+   2 20.0 analisis ['U8', 'U9'] ['ecuaciones diferenciales', 'derivación implícita', 'derivación logarítmica'] a) (10 ptos.) Verificar si $y(x)=(3x+4)e^{-2x}$, con $x\in\mathbb{R}$, es solución de la ecuación diferencial 
+   3 20.0 matematico ['U5', 'U6'] ['recta tangente', 'recta normal', 'reglas de derivación'] Sea la función $f(x)=\dfrac{4x-2}{x(x^2+1)}$, con $x\neq0$, determine la ecuación de la recta tangente y norma
+## mate-2/2023-2-control-3-sin-profesor
+   1 20.0 matematico ['U10', 'U1'] ["regla de L'Hôpital", 'límites trigonométricos', 'aplicaciones de la derivada'] Utilizando la regla de L'Hôpital, calcule $$\lim_{x\to0}\frac{\ln(1+x)-\operatorname{sen}(x)}{x\operatorname{s
+   2 20.0 matematico ['U10', 'U5'] ['linealización', 'recta tangente', 'aplicaciones de la derivada'] Dada la función $f(x)=\sqrt[3]{3x+8}$, con $x\ge-\dfrac{8}{3}$. Utilice la linealización para estimar el valor
+   3 20.0 analisis ['U10', 'U5'] ['teorema del valor medio', 'recta tangente', 'aplicaciones de la derivada'] Sea $f$ la función definida por $f(x)=x^2-6x$, con $x\in\mathbb{R}$. Verificar el Teorema del Valor Medio para
+## mate-2/2023-2-pep-1-sin-profesor
+   1a 10.0 matematico ['U1'] ['límites algebraicos'] Calcule el valor de $L\in\mathbb{R}$ si se sabe que $$L=\lim_{x\to+\infty}\left(\frac{x+4}{x+2}\right)^{(2x+1)
+   1b 10.0 matematico ['U1'] ['límites algebraicos', 'racionalización'] Si $$\lim_{x\to+\infty}\left(\sqrt{x^2+3ax}-\sqrt{x^2+ax}\right)=6,\quad\text{con } a>0.$$ Determine el valor 
+   2 20.0 matematico ['U1', 'U2'] ['límites trigonométricos', 'identidades trigonométricas', 'límites laterales', 'continuidad'] Se define la función $$f(x)=\begin{cases}\dfrac{1-\cos(2x)}{x^2} & \text{si } x<0\\[2mm] ax+b & \text{si } 0\l
+   3a 10.0 matematico ['U1', 'U3'] ['límites algebraicos', 'asíntotas'] Dada la función $$f(x)=\frac{c\cdot x^2+x-3}{6x^2-5x-1},\quad\text{para } x\neq1 \text{ y } x\neq-\frac{1}{6},
+   3b 10.0 matematico ['U1', 'U3'] ['límites laterales', 'asíntotas'] Dada la función $$f(x)=\frac{c\cdot x^2+x-3}{6x^2-5x-1},\quad\text{para } x\neq1 \text{ y } x\neq-\frac{1}{6},
+## mate-2/2023-2-pep-2-sin-profesor
+   1 20.0 matematico ['U10', 'U1'] ["regla de L'Hôpital", 'racionalización', 'límites algebraicos'] Utilizando la regla de l'Hôpital, calcule el siguiente límite $$\lim_{x\to+\infty}\left(x-\sqrt{x^2-x}\right)$
+   2 20.0 analisis ['U10', 'U3', 'U6'] ['aplicaciones de la derivada', 'asíntotas', 'reglas de derivación'] Considere la función $f(x)=\dfrac{x^2+1}{x^2-4}$. Determine: a) Dominio e intersección con los ejes. b) Puntos
+   3 20.0 analisis ['U10', 'U6'] ['aplicaciones de la derivada', 'ganancia marginal'] Para el producto de un monopolista, la función de demanda y la función costo promedio, son respectivamente $$p
+## mate-2/2024-2-control-1-sin-profesor
+   1 20.0 matematico ['U1'] ['límites algebraicos'] Calcular, si es que existe, el siguiente límite: $$\lim_{x\to+\infty}\left(\frac{3x^2+x-1}{3x^2-2}\right)^{2x+
+   2 20.0 matematico ['U2', 'U1'] ['continuidad', 'límites laterales', 'límites algebraicos'] Determine el valor de las constantes $A, B\in\mathbb{R}$, si existen, de modo que la función $f$ sea continua 
+   3 20.0 analisis ['U10', 'U2'] ['teorema del valor medio', 'continuidad'] Demuestre que la ecuación $$\operatorname{sen}\left(\frac{\pi}{2}x\right)+\pi-\frac{7}{2}=0$$ tiene al menos u
+## mate-2/2024-2-control-2-sin-profesor
+   1 20.0 matematico ['U10', 'U9'] ['aplicaciones de la derivada', 'derivación implícita'] Usted se prepara un vaso de su bebida favorita y cuando lo quiere mejorar con un poco de hielo, nota que una d
+   2 20.0 matematico ['U10'] ['linealización', 'aplicaciones de la derivada'] Los costos de producción $C$, en euros, de un cierto chip electrónico vienen dados por: $$C(x)=\frac{2500}{x}-
+   3 20.0 analisis ['U10', 'U6'] ['teorema del valor medio', 'aplicaciones de la derivada', 'reglas de derivación'] Dada la función $$f(x)=\begin{cases}\arctan\left(2x^2-x-1\right) & ;\ x\in\left[-\tfrac{1}{2},1\right]\\[1mm] 
+## mate-2/2024-2-pep-1-sin-profesor
+   1 20.0 matematico ['U3', 'U1'] ['asíntotas', 'límites algebraicos'] Sea la función $f:A\to\mathbb{R}$, definida por $$f(x)=\frac{x^3-x^2-2x}{x^2+x-12}$$ determine, si existen, to
+   2 20.0 matematico ['U7'] ['regla de la cadena'] Si $f(x+3)=g(x^2)$, hallar $g'(4)$ sabiendo además que $f'(5)=8$.
+   3a 10.0 analisis ['U8', 'U6'] ['ecuaciones diferenciales', 'reglas de derivación'] Demuestre que $y(x)=(4x-3)e^{-2x}$ es solución de la ecuación diferencial $$y''(x)+4y'(x)+4y(x)=0$$
+   3b 10.0 matematico ['U9'] ['derivación implícita'] Se define de manera implícita $y=y(x)$, donde se cumple la siguiente ecuación: $$x\ln(y)=e^{x+y}-x^2+y^3$$ Cal
+## mate-2/2024-2-pep-2-sin-profesor
+   1 20.0 matematico ['U10', 'U1'] ["regla de L'Hôpital", 'límites algebraicos'] Utilizando regla de l'Hôpital, calcule justificando sus pasos el siguiente límite $$\lim_{x\to\infty}x\bigl(\l
+   2 20.0 analisis ['U10', 'U3'] ['aplicaciones de la derivada', 'asíntotas'] Dada la función $f(x)=x^2+\dfrac{2}{x}$, con $x\neq0$, determine: a) Intervalos de monotonía. b) Máximos y mín
+   3 20.0 matematico ['U10', 'U6'] ['aplicaciones de la derivada', 'ganancia marginal'] A través de mercadotecnia, una empresa estima que la función de precio $p$, en USD, asociada al nivel de produ
+## mate-2/2024-2-prueba-sin-profesor
+   1a 12.0 matematico ['U1'] ['límites algebraicos', 'límites trigonométricos', 'racionalización'] Calcule, sin usar regla de l'Hôpital, los siguientes límites $$\lim_{x\to0^-}\frac{5x^3}{\operatorname{sen}(x)
+   1b 8.0 analisis ['U2', 'U1'] ['continuidad', 'límites laterales'] Determine si existen valores de $a,b$ de modo que la función $f$ definida por: $$f(x)=\begin{cases}\dfrac{5x^3
+   2 20.0 matematico ['U6', 'U10'] ['ingreso marginal', 'ganancia marginal', 'aplicaciones de la derivada'] La demanda semanal de un cierto equipo de música para una empresa es $$p(x)=600-0{,}05x,\qquad 0\le x\le12000$
+   3 20.0 analisis ['U3', 'U10', 'U6'] ['asíntotas', 'aplicaciones de la derivada', 'reglas de derivación'] Considere la función $f:\mathbb{R}\to\mathbb{R}$ definida por $f(x)=\dfrac{3x^2+1}{x^2+4}$. a) Dominio e inter

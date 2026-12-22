@@ -1,0 +1,133 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Mundaca",
+ "universidad": "Universidad de Santiago de Chile",
+ "tipo": "Control",
+ "numero": 2,
+ "anio": 2026,
+ "semestre": 1,
+ "fecha": null,
+ "resumen": "Evaluación escrita que consta de cuatro comentes (20 pts), dos preguntas de análisis teórico (20 pts) y un ejercicio práctico-matemático (20 pts). Evalúa contenidos de teoría de juegos (juegos secuenciales, dilema del prisionero repetido) y modelos de oligopolio (Cournot, Stackelberg, Bertrand y cárteles).",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts.",
+   "temas": [
+    "juegos secuenciales",
+    "inducción hacia atrás",
+    "amenazas no creíbles"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En juegos secuenciales, la inducción hacia atrás permite seleccionar equilibrios que no dependen de amenazas no creíbles.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts.",
+   "temas": [
+    "dilema del prisionero",
+    "juegos repetidos"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En un dilema del prisionero repetido un número fijo de veces, la última ronda se parece al juego jugado una sola vez.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts.",
+   "temas": [
+    "competencia de Cournot",
+    "competencia perfecta"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En Cournot, si aumenta mucho el número de empresas, el resultado no varía.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts.",
+   "temas": [
+    "modelo de Stackelberg",
+    "competencia de Cournot"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En Stackelberg, la empresa líder produce menos que en Cournot porque debe dejar espacio a la seguidora.",
+   "pauta": null
+  },
+  {
+   "n": "Analisis 1",
+   "puntaje": "10 pts.",
+   "temas": [
+    "poder de mercado",
+    "competencia de Cournot"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Explique la relación entre cuota de mercado y poder de mercado en el modelo de Cournot con muchas empresa y con una empresa.",
+   "pauta": null
+  },
+  {
+   "n": "Analisis 2",
+   "puntaje": "10 pts.",
+   "temas": [
+    "cártel",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Explique por qué la maximización conjunta del cártel no garantiza por sí sola que el acuerdo sea aceptado por todas las empresas.",
+   "pauta": null
+  },
+  {
+   "n": "Matematico 1a",
+   "puntaje": "20 pts.",
+   "temas": [
+    "competencia de Cournot"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "Suponga que la demanda de un bien está dada por $Q = 200 - 2P$. Suponga, además, que el mercado está compuesto por dos empresas cuyos costos están dados por $C_1 = 8q_1$ y $C_2 = 6q_2^2$.\n\na. Calcule el equilibrio en el modelo de Cournot.",
+   "pauta": null
+  },
+  {
+   "n": "Matematico 1b",
+   "puntaje": null,
+   "temas": [
+    "competencia de Bertrand"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "b. Calcule el equilibrio en el modelo de Bertrand.",
+   "pauta": null
+  },
+  {
+   "n": "Matematico 1c",
+   "puntaje": null,
+   "temas": [
+    "competencia de Cournot",
+    "competencia de Bertrand"
+   ],
+   "tipo_pregunta": "grafico",
+   "dificultad": "media",
+   "enunciado": "c. Grafique ambos equilibrios.",
+   "pauta": null
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-1 Control 2 - Mundaca [enunciado]",
+   "sha1": "07299c0d230717dca15b4e0b16a279e8dd020974",
+   "contenido": "enunciado",
+   "original": "Control 2"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-09-24",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-1-control-2-mundaca"
+}

@@ -1,0 +1,64 @@
+14.01 Fall 2010 
+Problem Set 3 
+1. (12 points) Assume the government has two policy options, a cash grant of $200 and providing food 
+stamps worth $200. 
+(a) (3 points) Draw the budget constraint faced by the consumer in each of these two situations. 
+(b) (3 points) Now, draw a set of indiﬀerence curves that corresponds to an individual who would be 
+indiﬀerent between these two policies. 
+(c) (3 points) Next, draw a set of indiﬀerence curves corresponding to an individual who would prefer 
+to have a cash grant rather than food stamps. 
+(d) (3 points) Is there a consumer who strictly prefers food stamps to cash grants (i.e., is better oﬀ 
+with food stamps rather than a cash grant?) Why does the government use food stamps? 
+Problem 1 by MIT OpenCourseWare. 
+2. (22 points) Suppose there are exactly two consumers (Albie and Bubbie) who demand strawberries. 
+Suppose that Albie’s demand for strawberries is given by 
+qa(p) = p αfa(Ia) 
+and Bubbie’s demand is given by  
+qb(p) = p β fb(Ib)  
+where Ia and Ib are Albie and Bubbie’s incomes, and fa(·) and fb(·) are two unknown functions. 
+(a) (5 points) Find Albie and Bubbie’s (own-price) elasticities of demand, qa,p and qb,p. Use the sign 
+∂y x
+convention that y,x = ∂x y . 
+(b) (5 points) Suppose that α > 0 > β. Are strawberries a Giﬀen good for Albie? Are strawberries a 
+Giﬀen good for Bubbie? 
+(c) (12 points) Are strawberries an inferior good for Albie? Are strawberries an inferior good for Bub­
+bie? Assume that these demands arise from utility maximization, given linear budget constraints. 
+Hint: This question should not require much/any algebra beyond (b). 
+3. (24 points) Joe considers beer and soda to be perfect substitutes at a rate of 1:2, that is, he always 
+receives the same utility if he has one beer or two sodas to drink. He spends $12 a day on drinks, and 
+beers cost $3 while sodas cost $1 each. However, one day the price of beers decreases to $2; there is no 
+change in his budget. 
+(a) (6 points) How does consumption change when the price of beers changes?  What is Joe’s new 
+level of utility? 
+(b) (6 points) Show with the aid of a graph what happens to the optimal allocation and the level of 
+utility when the price of beer changes. 
+(c) (6 points) How much must Joe’s budget decrease to return him to the original utility level? 
+(d) (6 points) Now assume the price of beers returns to the original price of $3. Describe the demand 
+curve for soda holding the price of beer and income constant; a graphic representation is optional. 
+Problem 3 by MIT OpenCourseWare. 
+4. (42 points) Xiaoyu spends all her income on statistical software (S) and clothes (C). Her preferences 
+can be represented by the utility function: U(S, C) = 4 ln(S) + 6 ln(C). 
+(a) (6 points) Compute the marginal rate of substitution of software for clothes. Is the MRS increasing 
+or decreasing in S? How do we interpret this? 
+(b) (6 points) Find Xiaoyu’s demand functions for software and clothes, QS (pS , pC , I) and QC (pS , pC , I), 
+in terms of the price of software (pS ), the price of clothes (pC ), and Xiaoyu’s income (I). 
+1 
+(c) (6 points) Draw the Engel curve for software. 
+(d) (6 points) Suppose that the price of software is pS = 2, the price of clothes is pC = 3, and Xiaoyu’s 
+income is I = 10. What bundle of software and clothes (S, C) maximizes Xiaoyu’s utility? 
+(e) (6 points) Suppose the price of software increases to pS = 4. What bundle of software and clothes 
+does Xiaoyu demand now? 
+(f) (6 points) Given the price increase, how much income does Xiaoyu need to remain as happy (have 
+the same utility) as she was before the price change? What bundle of software and clothes would 
+Xiaoyu consume if she had that additional income, given the new prices? 
+(g) (6 points) Going back to the situation in part (e) (pS = 4 and I = 10), decompose the total change 
+of software and clothes demanded into substitution and income eﬀects. In a clearly-labeled diagram 
+with software on the horizontal axis, show the income and substitution eﬀects of the increase in 
+the price of software. 
+Problem 4 courtesy of William Wheaton. Used with permission. 
+2 
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.01SC Principles of Microeconomics 
+Fall 2011 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 

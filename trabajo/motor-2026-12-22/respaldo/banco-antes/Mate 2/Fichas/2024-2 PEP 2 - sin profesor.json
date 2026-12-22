@@ -1,0 +1,68 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "PEP",
+ "numero": 2,
+ "anio": 2024,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Evaluación de cálculo en varias áreas: cálculo de límites indeterminados mediante la regla de L'Hôpital, estudio completo del comportamiento de una función (monotonía, extrema, concavidad, asíntotas) y un problema de aplicación económica para maximizar la utilidad.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "regla de L'Hôpital",
+    "límites algebraicos"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Utilizando regla de l'Hôpital, calcule justificando sus pasos el siguiente límite\n\n$$\\lim_{x\\to\\infty}x\\bigl(\\ln(x+1)-\\ln(x)\\bigr)$$",
+   "pauta": "Podemos notar que al calcular directamente el límite no nos da una forma indeterminada para la regla de l'Hôpital. (1 pt)\n\nReescribimos el límite usando propiedades logarítmicas:\n\n$$\\ln(x+1)-\\ln(x)=\\ln\\left(1+\\frac{1}{x}\\right).\\ \\text{(3 pt)}$$\n\nPor lo tanto:\n\n$$\\lim_{x\\to\\infty}x\\bigl(\\ln(x+1)-\\ln(x)\\bigr)=\\lim_{x\\to\\infty}x\\ln\\left(1+\\frac{1}{x}\\right).\\ \\text{(2 pt)}$$\n\nHacemos un cambio de variable $u=\\frac{1}{x}$, con $u\\to0^+$ cuando $x\\to\\infty$. (4 pt)\n\nResultando en\n\n$$\\lim_{x\\to\\infty}x\\ln\\left(1+\\frac{1}{x}\\right)=\\lim_{u\\to0^+}\\frac{\\ln(1+u)}{u}.\\ \\text{(3 pt)}$$\n\nSi calculamos el límite anterior, nos da de la forma $\\frac{0}{0}$. (1 pt)\n\nAplicamos la regla de L'Hôpital:\n\n$$\\lim_{u\\to0^+}\\frac{\\ln(1+u)}{u}=\\lim_{u\\to0^+}\\frac{\\frac{1}{1+u}}{1}=\\lim_{u\\to0^+}\\frac{1}{1+u}=1.\\ \\text{(4 pt)}$$\n\nConcluyendo que\n\n$$\\lim_{x\\to\\infty}x\\bigl(\\ln(x+1)-\\ln(x)\\bigr)=1.\\ \\text{(2 pt)}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "aplicaciones de la derivada",
+    "asíntotas"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Dada la función $f(x)=x^2+\\dfrac{2}{x}$, con $x\\neq0$, determine:\n\na) Intervalos de monotonía.\n\nb) Máximos y mínimos relativos de la función.\n\nc) Concavidad y puntos de inflexión.\n\nd) Asíntotas y gráfica de la función.",
+   "pauta": "Al derivar se obtiene que\n\n$$f'(x)=2x-\\frac{2}{x^2}\\ \\text{(1 pt)}$$\n\npara $f'(x)=0$, se obtiene la ecuación\n\n$$2x-\\frac{2}{x^2}=0\\ \\Rightarrow\\ x^3-1=0$$\n\nque al factorizar se obtiene que $(x-1)(x^2+x+1)=0$, es decir la solución es $x=1$, con $x\\neq0$. (2 pt)\n\nEl análisis de la derivada entrega que:\n\nPara $x\\in\\,]-\\infty,0[$ se tiene que $f'(x)<0$, $f$ es decreciente en el intervalo $]-\\infty,0[$. (1 pt)\n\nPara $x\\in\\,]0,1[$ se tiene que $f'(x)<0$, $f$ es decreciente en el intervalo $]0,1[$. (1 pt)\n\nPara $x\\in\\,]1,+\\infty[$ se tiene que $f'(x)>0$, $f$ es creciente en el intervalo $]1,+\\infty[$. (1 pt)\n\nEl punto de coordenadas $(1,3)$ es un mínimo de la función. (1 pt)\n\nLa segunda derivada de la función es\n\n$$f''(x)=2+\\frac{4}{x^3}\\ \\text{(2 pt)}$$\n\nde la ecuación $f''(x)=0$ se obtienen las soluciones $x=-\\sqrt[3]{2}$, con $x\\neq0$. (1 pt)\n\nDel análisis de la segunda derivada se tiene que:\n\nPara $x\\in\\,]-\\infty,-\\sqrt[3]{2}[$ se tiene que $f''(x)>0$, $f$ tiene una concavidad positiva en el intervalo $]-\\infty,-\\sqrt[3]{2}[$. (1 pt)\n\nPara $x\\in\\,]-\\sqrt[3]{2},0[$ se tiene que $f''(x)<0$, $f$ tiene una concavidad negativa en el intervalo $]-\\sqrt[3]{2},0[$. (1 pt)\n\nPara $x\\in\\,]0,+\\infty[$ se tiene que $f''(x)>0$, $f$ tiene una concavidad positiva en el intervalo $]0,+\\infty[$. (1 pt)\n\nademás, se tiene que el punto $\\bigl(-\\sqrt[3]{2},f(-\\sqrt[3]{2})\\bigr)$ es un punto de inflexión. (2 pt)\n\nPara las asíntotas verticales se tiene que\n\n$$\\lim_{x\\to0^-}f(x)=\\lim_{x\\to0^-}\\left(x^2+\\frac{2}{x}\\right)=-\\infty$$\n\nademás,\n\n$$\\lim_{x\\to0^+}f(x)=\\lim_{x\\to0^+}\\left(x^2+\\frac{2}{x}\\right)=\\infty$$\n\nla recta $x=0$ es una asíntota vertical de la función. (1 pt)\n\nPara asíntotas horizontales, se tiene que\n\n$$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(x^2+\\frac{2}{x}\\right)=+\\infty$$\n\npor lo tanto, no tiene asíntota horizontal la función. (1 pt)\n\nPara la asíntota oblicua, se tiene que\n\n$$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(x+\\frac{2}{x^2}\\right)=+\\infty$$\n\nla función no posee asíntota oblicua. (1 pt)\n\nSu gráfica es: [gráfico no transcribible; ver PDF] (2 pt)",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "aplicaciones de la derivada",
+    "ganancia marginal"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "A través de mercadotecnia, una empresa estima que la función de precio $p$, en USD, asociada al nivel de producción mensual $q$ de cierta figura de acción viene dada por $p(q)=45-\\sqrt{q}$. Si se estima que los costos fijos mensuales asociados a la producción de la figura son 1000 USD y que producir cada figura cuesta 6 USD, encuentre el nivel de producción de figuras que maximiza la utilidad de la empresa y encuentre dicha utilidad.",
+   "pauta": "Como $p(q)=45-\\sqrt{q}$, tenemos que la función de ingreso es $I(q)=q\\,p(q)=45q-q^{3/2}$ (2 pt).\n\nPor otra parte, del enunciado se infiere que la función de costo total asociado al problema es $C(q)=1000+6q$ (2 pt). Con ello, la función de utilidad asociada al problema es:\n\n$$U(q)=I(q)-C(q)\\ \\text{(2 pt)}$$\n$$U(q)=45q-q^{3/2}-1000-6q\\ \\text{(2 pt)}$$\n$$U(q)=-q^{3/2}+39q-1000$$\n\nDe ello se sigue que $U'(q)=-\\dfrac{3}{2}\\sqrt{q}+39$ (2 pt).\n\nIgualando a cero, tenemos como solución $q=676$ (2 pt). Como además $U''(q)=-\\dfrac{3}{4\\sqrt{q}}$ (2 pt) y $U''(676)=-\\dfrac{3}{104}<0$ (2 pt), se tiene que $q=676$ es el máximo local buscado (2 pt).\n\nLa utilidad máxima se obtiene con una producción de 676 figuras de acción mensuales, es decir, $U(676)=7788$ USD. (2 pt)",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2024-2 PEP 2 - sin profesor [ambos].md",
+   "sha1": "85c282f8a247553f5d2b9f653a2184279f7a07fc",
+   "contenido": "ambos",
+   "original": "2024-2-PEP-2.md"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2024-2-pep-2-sin-profesor"
+}

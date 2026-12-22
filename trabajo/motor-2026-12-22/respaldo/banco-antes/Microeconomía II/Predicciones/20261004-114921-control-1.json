@@ -1,0 +1,147 @@
+{
+ "id": "20261004-114921-control-1",
+ "emitida": "2026-10-04T11:49:21",
+ "ramo": "Microeconomía II",
+ "evaluacion": "Control 1",
+ "tipo": "Control",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-10-08",
+ "fecha_provisional": true,
+ "profesor": "Mundaca",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "7e576b0e48eea06257a02a37a757977e9ba55920",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1"
+ ],
+ "origen_alcance": "provisional: clases vistas hasta la fecha",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [
+   "microeconomia-ii/2026-1-control-1-mundaca",
+   "microeconomia-ii/2026-1-control-2-mundaca",
+   "microeconomia-ii/2026-1-pep-1-mundaca",
+   "microeconomia-ii/2026-1-examen-suficiencia-mundaca"
+  ],
+  "ramo": [
+   "microeconomia-ii/2026-1-control-1-campos",
+   "microeconomia-ii/2026-1-control-2-campos",
+   "microeconomia-ii/2026-1-control-3-campos",
+   "microeconomia-ii/2026-1-pep-1-campos",
+   "microeconomia-ii/2026-1-pep-2-campos",
+   "microeconomia-ii/2024-2-control-3-campos",
+   "microeconomia-ii/2024-2-control-4-campos"
+  ]
+ },
+ "n_clases": 2,
+ "fuerza": "media: las pruebas del profesor son enunciados reconstruidos, sin pauta",
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 1.0
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 1.0
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 1.0
+   }
+  ],
+  [
+   "Mundaca",
+   {
+    "U1": 1.0
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 1.0
+   }
+  ],
+  [
+   "cercania",
+   {
+    "U1": 1.0
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 1.6487,
+   "cercania": 1.3499
+  }
+ }
+}

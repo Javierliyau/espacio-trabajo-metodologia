@@ -1,0 +1,102 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+Problem Set #9 
+14.30 - Intro. to Statistical Methods in Economics 
+Instructor: Konrad Menzel  
+Due: Friday, May 8, 2009  
+Question One: Confidence Intervals 
+(Adapted from BainIEngelhardt p. 384) 
+Consider a random sample of size n from a normal distribution, Xi 
+N(p, a2). 
+1. If it is known that a2= 15, find a 90% confidence interval for p based on the estimate 
+P = 25.3 with n = 16. 
+2. Based on the information in (I), find a one-sided lower 90% confidence limit for p. 
+Also, find a one-sided upper 90% confidence limit for p. 
+3. For a confidence interval of the form given by (5- @-'(I -
+-
+(1
+6-'
++
+P
++, 
+;)
+" 
+2)$), 
+derive a formula for the sample size required to obtain an interval of specified length, 
+A. If a2= 9, then what sample size is needed to achieve a 90% confidence interval of 
+length 2? 
+4. Suppose now that a2is unknown. Find a 90% confidence interval for p if 3 = 25.3 and 
+s2= 15.21 with n = 16. 
+5. Based on the data in (4), find a 99% confidence interval for  a2.Also show for n = 14. 
+(Hint: What is the distribution of $? 
+It's a Xi-1,
+which happens to approach the 
+Normal distribution, but use the xi-, for this part.) 
+6. Now use the Normal approximation to get a 99% confidence interval for a2. Also show 
+for n = 14. Does your estimate make sense for n = 16 and n = 14? Explain. 
+Question Two: Empirical Example 
+The following data are times (in hours) between failures of air conditioning equipment in a 
+particular airplane: 74, 57, 48, 29, 502, 12, 70, 21, 29, 386, 59, 27, 153, 25, 232. Assume 
+that the data are observed values of a random sample from an exponential distribution 
+Xi N EXP(t9). 
+1. Find a 90% confidence interval for the mean time between failures, 8. 
+2. Find a one-sided lower 95% confidence limit for the 10th percentile of the distribution 
+of time between failures. 
+Question Three: Hypothesis Testing Concepts 
+1. Define the null, Ho,and alternative, Ha,hypotheses and explain their difference. 
+2. Write down the definition of a Type I error twice: first, mathematically and second, in 
+words. 
+3. Now, write down the definition of a Type I1 error twice:  first, mathematically and 
+second, in words. 
+4.  Fill in where "Type I error" and "Type I1 error" fall in the following box: 
+5. In the United States, the criminal justice system claims that a suspect is "innocent 
+until proven guilty." Write down the equivalent null hypothesis and its complementary 
+alternative for this statement. Further, define the Type I and Type I1 errors. Give 
+your answer in a box as above in (4). 
+Question Four: Power Curves 
+Suppose that a sample of size one is taken from the PDF fy(y) = xe-:, 
+with y > 0, for the 
+purpose of testing 
+Ho: X = lversusH1 : X > 1. 
+The null hypothesis is rejected if y > 3.20. 
+1. Calculate the probability of committing a Type I error. 
+2. Calculate the probability of committing a Type I1 error when X = 1, 9, 9 , 2, q, 3, or 3.2. 
+3. Let the Type I1 error be represented by P. Plot the values of 1- /3 from (2) against X 
+and connect the dots. You just constructed the power curve for the test! 
+4.  Sketch what you think the power curve for the test Ho: X = 1versus X #l will look like 
+if we reject the null hypothesis in the event that y @ [0.25,1.75]. In particular, will it be 
+symmetric or skewed? Compute the probability of a Type I1 error if X = 0.25 and 1.75 
+to corroborate your answer. 
+Question Five: Application of Hypothesis Testing 
+Commercial fisherman working certain parts of the Atlantic Ocean sometimes find their 
+efforts being hindered by the presence of whales. Ideally, they would like to scare away 
+the whales without frightening the fish. One of the strategies being experiment with is to 
+transmit underwater the sounds of a killer whale. On the 52 occasions that this technique 
+has been tried, it worked 24 times (that is, the whales got lost). Experience has shown, 
+though, that 40% of all whales sighted near fishing boats leave of their own accord anyway, 
+probably just to get away from the noise of the boat and the bad smell. 
+1. Let p be the probability that a whale leaves the area after hearing the sounds of a killer 
+whale. Test Ho : p = 0.40 versus HI : p > 0.40 at the a = 0.05 level of significance. 
+Can it be argued on the basis of these data that transmitting underwater predator 
+sounds it an effective technique for clearing fishing waters of unwanted whales? 
+2.  Calculate the p - values for these data. For what values of a would Ho be rejected? 
+Question Six: One v. Two Sided Hypotheses; Sample Vari- 
+ance 
+Suppose that babies' weights at birth are normally distributed with a mean of 7 pounds and 
+a variance of 1pound. A particular obstetrician is suspected of giving pregnant women poor 
+advice on diet, which would cause babies to be 1pound lighter on average (but still have the 
+same variance). You observe the weight of n = 10 babies that he delivers. The mean weight 
+of the 10 babies is 6.2 pounds. 
+1. Suppose you want to do a test of the null hypothesis that the obstetrician is not 
+giving poor advice against the alternative hypothesis that he is. Write down the null 
+hypothesis and alternative hypothesis mathematically. 
+2. Perform a 5% test of the null hypothesis. 
+3.  Suppose you only knew the mean of the distribution of babies' weight, not the variance, 
+but you did have an estimate of the variance, s2= 1.5. Perform a 5% test of the null 
+against the alternative. 
+4.  Would any of your answers above change if your alternative hypothesis was that the ob- 
+stetrician was doing something to affect babies' weights, either negatively or positively? 
+If so, adjust your p-values and conclusions accordingly. 

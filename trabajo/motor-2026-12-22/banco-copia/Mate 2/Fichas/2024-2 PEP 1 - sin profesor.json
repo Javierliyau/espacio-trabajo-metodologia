@@ -1,0 +1,83 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "PEP",
+ "numero": 1,
+ "anio": 2024,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Evaluación parcial que mide cálculo de asíntotas (verticales y oblicuas), regla de la cadena para derivación, comprobación de soluciones de ecuaciones diferenciales y derivación implícita. Consta de 3 preguntas de desarrollo con pauta detallada.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "asíntotas",
+    "límites algebraicos"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Sea la función $f:A\\to\\mathbb{R}$, definida por\n\n$$f(x)=\\frac{x^3-x^2-2x}{x^2+x-12}$$\n\ndetermine, si existen, todas las posibles asíntotas a la gráfica de la función $f$.",
+   "pauta": "Primero que todo, tenemos que\n\n$$f(x)=\\frac{x^3-x^2-2x}{x^2+x-12}=\\frac{x(x+1)(x-2)}{(x-3)(x+4)}.$$\n\nPor lo tanto, el dominio es $A=\\mathbb{R}\\setminus\\{-4,3\\}$. Así, tenemos los candidatos a asíntotas verticales. (2 pt)\n\nAsíntotas verticales: Para $x=-4$, tenemos\n\n$$\\lim_{x\\to-4^{\\pm}}\\frac{x(x+1)(x-2)}{(x-3)(x+4)}=\\frac{-72}{0}\\ \\text{(2 pt)}\\quad[\\text{el OCR entrega \"}-720\\text{\"}]$$\n\nComo el límite no existe, tenemos que $x=-4$ es asíntota vertical. (1 pt)\n\nPara $x=3$, tenemos que\n\n$$\\lim_{x\\to3^{\\pm}}\\frac{x(x+1)(x-2)}{(x-3)(x+4)}=\\frac{12}{0}\\ \\text{(2 pt)}\\quad[\\text{el OCR entrega \"}120\\text{\"}]$$\n\nComo el límite no existe, tenemos que $x=3$ es asíntota vertical. (1 pt)\n\nAsíntotas horizontales: Calculamos el límite\n\n$$\\lim_{x\\to\\pm\\infty}\\frac{x(x+1)(x-2)}{(x-3)(x+4)}=\\infty\\ \\text{(4 pt)}$$\n\nLo anterior, debido al límite notable de polinomios racionales. Así, $f$ no tiene asíntotas horizontales. (2 pt)\n\nAsíntotas oblicuas: Calculamos la posible asíntota horizontal [sic], para esto comenzamos con la pendiente:\n\n$$m=\\lim_{x\\to\\pm\\infty}\\frac{f(x)}{x}=\\lim_{x\\to\\pm\\infty}\\frac{\\frac{x(x+1)(x-2)}{(x-3)(x+4)}}{x}=\\lim_{x\\to\\pm\\infty}\\frac{(x+1)(x-2)}{(x-3)(x+4)}=\\lim_{x\\to\\pm\\infty}\\frac{x^2-x-2}{x^2+x-12}=1\\ \\text{(2 pt)}$$\n\nLuego, el coeficiente de posición:\n\n$$n=\\lim_{x\\to\\pm\\infty}\\bigl(f(x)-m\\cdot x\\bigr)=\\lim_{x\\to\\pm\\infty}\\left(\\frac{x(x+1)(x-2)}{(x-3)(x+4)}-x\\right)=\\lim_{x\\to\\pm\\infty}\\frac{x(x+1)(x-2)-x(x-3)(x+4)}{(x-3)(x+4)}=\\lim_{x\\to\\pm\\infty}\\frac{-2x^2+10x}{x^2+x-12}=-2\\ \\text{(2 pt)}$$\n\nDe esta manera, la asíntota oblicua es $y=x-2$. (2 pt)",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "regla de la cadena"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Si $f(x+3)=g(x^2)$, hallar $g'(4)$ sabiendo además que $f'(5)=8$.",
+   "pauta": "Derivando tenemos:\n\n$$f'(x+3)(x+3)'=g'(x^2)(x^2)'\\ \\text{(5 pt)}$$\n$$f'(x+3)(1)=g'(x^2)(2x)$$\n$$f'(x+3)=g'(x^2)(2x)\\ \\text{(5 pt)}$$\n\nComo $f'(5)=8$ entonces $x=2$ (5 pt):\n\n$$f'(5)=g'(4)(2\\cdot2)$$\n$$8=g'(4)\\cdot4$$\n$$g'(4)=2\\ \\text{(5 pt)}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3a",
+   "puntaje": "10 ptos.",
+   "obtenido": null,
+   "temas": [
+    "ecuaciones diferenciales",
+    "reglas de derivación"
+   ],
+   "tipo_pregunta": "demostracion",
+   "dificultad": "media",
+   "enunciado": "Demuestre que $y(x)=(4x-3)e^{-2x}$ es solución de la ecuación diferencial\n\n$$y''(x)+4y'(x)+4y(x)=0$$",
+   "pauta": "La primera derivada es\n\n$$y'(x)=4e^{-2x}-2(4x-3)e^{-2x}=(10-8x)e^{-2x}\\ \\text{(4 pt)}$$\n\nla segunda derivada es\n\n$$y''(x)=-8e^{-2x}-2(10-8x)e^{-2x}=(16x-28)e^{-2x}\\ \\text{(4 pt)}$$\n\nal reemplazar en la ecuación diferencial, se obtiene que\n\n$$y''(x)+4y'(x)+4y(x)=(16x-28)e^{-2x}+4(10-8x)e^{-2x}+4(4x-3)e^{-2x}=0\\ \\text{(2 pt)}$$\n\npor lo tanto, es solución de la ecuación.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3b",
+   "puntaje": "10 ptos.",
+   "obtenido": null,
+   "temas": [
+    "derivación implícita"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "Se define de manera implícita $y=y(x)$, donde se cumple la siguiente ecuación:\n\n$$x\\ln(y)=e^{x+y}-x^2+y^3$$\n\nCalcule $y'(1,1)$.",
+   "pauta": "Derivando a ambos lados respecto de $x$ y despejando $y'$, resulta:\n\n$$\\ln(y)+\\frac{xy'}{y}=e^{x+y}(1+y')-2x+3y^2y'\\ \\text{(3 pt)}$$\n$$\\frac{xy'}{y}-e^{x+y}y'-3y^2y'=e^{x+y}-\\ln(y)-2x$$\n$$\\left(\\frac{x}{y}-e^{x+y}-3y^2\\right)y'=e^{x+y}-\\ln(y)-2x$$\n$$y'=\\frac{e^{x+y}-\\ln(y)-2x}{\\frac{x}{y}-e^{x+y}-3y^2}\\ \\text{(5 pt)}$$\n\nEn $(-1,1)$ nos queda $y'=-\\frac{3}{5}$ (2 pt). [el OCR entrega \"$-35$\"; la pauta evalúa en $(-1,1)$ mientras el enunciado pide $y'(1,1)$]",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2024-2 PEP 1 - sin profesor [ambos].md",
+   "sha1": "71a56362ee7ad22362cb0c2b2c62f654f4d589c4",
+   "contenido": "ambos",
+   "original": "2024-2-PEP-1.md"
+  }
+ ],
+ "dudas": [
+  "En la pregunta 3b, el enunciado pide calcular y'(1,1), pero la pauta evalúa en el punto (-1,1).",
+  "En P1 la pauta incluye aclaraciones sobre erratas del OCR en los valores -720 y 120."
+ ],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2024-2-pep-1-sin-profesor"
+}

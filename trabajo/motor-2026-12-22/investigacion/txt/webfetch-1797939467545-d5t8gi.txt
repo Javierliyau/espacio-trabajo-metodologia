@@ -1,0 +1,314 @@
+14.02 – Principles of Macroeconomics 
+Quiz 2 
+SOLUTIONS 
+Spring 2023 
+1 
+1 True or False [20 Points] 
+1. [2.5 Points] A change in the workers’ bargaining power does not change the natural rate of unem­
+ployment. 
+Solution: FALSE. 
+If workers have more bargaining power then the natural rate of unemployment increases 
+2. [2.5 Points] If people assume that inflation will be the same as last year’s inflation, the Phillips 
+curve relation will be a relation between the change in the inflation rate and the unemployment 
+gap. 
+Solution: TRUE. 
+The Phillips Curve is given by 
+πt = πe + α (ut − un) 
+If πe = πt−1 then 
+πt − πt−1 = α (ut − u n) 
+3. [2.5 Points] If unemployment is constantly below its natural level and people expect that inflation 
+will be the same as last year’s inflation the inflation rate explodes over time (that is, it increases 
+over time). 
+Solution: TRUE. 
+The Phillips curve is 
+πt = πt−1 + α (ut − u n) 
+If ut − un > 0 for all t then πt > πt−1 and inflation explodes. 
+4. [2.5 Points] A negative financial shock in the IS-LM model shifts the IS curve to the left. Solution: 
+TRUE. 
+A negative financial shock in the IS-LM model reduces investment for a given interest rate. This 
+represents a shift of the IS curve to the left. 
+2 
+Consider a modified version of the Solow Model with technological progress that includes human 
+capital. 
+5. [2.5 Points] Adding human capital to the Solow model doesn’t change steady state growth. 
+Solution: TRUE. 
+Steady state growth is given by the rate of technological progress, regardless of the presence of 
+human capital. 
+6. [2.5 Points] Human capital doesn’t influence the level of output per worker in steady state. 
+Solution: FALSE. 
+Even though human capital does not change steady state growth, it affects the level of output per 
+worker in steady state. 
+7. [2.5 Points] If we assume no difference in productivity across countries, the model predicts higher 
+inequality in output per worker than we observe in the data. 
+Solution: FALSE. 
+If we assume no difference in productivity across countries, the model predicts lower inequality 
+than we observe in the data. 
+8. [2.5 Points] On average, poor countries grow faster than rich countries. 
+Solution: TRUE. 
+On average poor countries are further from their steady state than rich countries, so they tend to 
+grow faster. 
+2 The IS-LM-PC Model [40 Points] 
+Consider an economy whose aggregate demand side is characterized by 
+Zt = C (Yt, T) + I (Yt, rt) + G 
+where 
+C (Yt, T) =c0 + c1 (Yt − T) 
+I (Yt, rt) =b0 + b1Yt − rt 
+Taxes T and government spending G are exogenously given, and rt is set by the central bank. The 
+parameters c0, c1, b0, and b1 are all strictly positive with c1 < 1, b1 < 1, and c1 + b1 < 1. The supply side 
+of the economy is characterized by the production function 
+Yt = Nt 
+where the total employment Nt is given by Nt = (1 − ut) Lt and the labor force Lt = ¯ L is fixed. From the 
+wage-setting relation and the price-setting relation, we can derive the Phillips curve 
+πt = πe 
+t − α (ut − un) 
+where the natural level of output is given by Yn = (1 − un) ¯L and the natural rate of unemployment is 
+given by 
+u n = m + z 
+α 
+α is a parameter, z is an exogenous catch-all variable that stands for all other factors that can potentially 
+affect the labor market equilibrium, and m is the exogenous markup. Assume that inflation expectations 
+are anchored πe 
+t = ¯ 
+π
+3 
+1. [5 Points] Solve for equilibrium output as a function of rt, G, and other exogenous variables/parameters. 
+Solution: In equilibrium 
+Yt =Zt 
+=c0 + c1 (Yt − Tt) + G + b0 + b1Yt − rt 
+= 
+1 
+1 − c1 − b1 
+(c0 + b0 + G − c1T − rt) 
+2. [5 Points] Rewrite the Phillips curve relationship in terms of (Yt − Yn) instead of (ut − un), where 
+Yn is the natural output. Calculate the natural output Yn in terms of the exogenous variables and 
+fixed parameters. 
+Solution: Use 
+Yt − Yn = (un − ut) ¯L 
+Replace in the Phillips Curve 
+πt = πe 
+t + α 
+¯L (Yt − Yn) 
+Finally, Yn = (1 − un) ¯L. Replacing with un = m+z 
+α
+Yn = 
+ 
+1 − m + z 
+α 
+ 
+¯L 
+4 
+3. [5 Points] Draw the IS-LM and PC curves corresponding to a medium-run equilibrium in two 
+diagrams, and label the natural level of output Yn in each. Be sure to label your axes. 
+Solution: 
+Yt 
+rt 
+Yt 
+πt 
+IS 
+rn 
+LM 
+PC 
+Yn 
+¯π 
+5 
+4. [5 Points] Suppose that this economy is initially at a medium-run equilibrium. During the pan­
+demic, many people developed a strong preference for leisure and staying at home. This translated 
+into a lower supply of work for a given wage, which can be viewed as an increase in the catch-all 
+variable z to z = z + Δz. Using the IS-LM-PC diagram, show graphically what happens to output 
+Y and inflation π in the short run. 
+Solution: 
+Yt 
+rt 
+Yt 
+πt 
+IS 
+rn 
+LM 
+PC 
+PC 
+Yn 
+¯π 
+π 
+6 
+5. [10 Points] Assume that after the increase in z, the fiscal authorities decide to adjust government 
+spending to bring the economy to the new medium-run equilibrium. Calculate the required change 
+in government spending. Using the IS-LM-PC diagram, show graphically how this policy change 
+moves the economy to the new medium-run equilibrium. If, instead, policymakers decide to 
+change taxes to move the economy to the new medium-run equilibrium, calculate the required 
+change in taxes. Is the change in taxes needed to reach the new medium-run equilibrium smaller 
+than, larger than or equal to (in absolute value) the required change in government spending that 
+you just calculated? Why? 
+Solution: 
+Yt 
+rt 
+Yt 
+πt 
+IS 
+rn 
+LM 
+PC 
+PC 
+Yn 
+¯π 
+π 
+IS 
+Y 
+t 
+The required change in output is 
+ΔYt = −Δu n ¯L = − Δz 
+α 
+¯L 
+Using the IS equation: 
+ΔYt = 
+1 
+1 − c1 − b1 
+(−c1ΔT + ΔG) 
+Then the required change in government spending/taxes is 
+ΔG = − (1 − c1 − b1) ¯L Δz 
+α 
+ΔT = 1 − c1 − b1 
+c1 
+¯L Δz 
+α 
+7 
+6. [10 Points] Now assume that fiscal policy does not respond to the increase in z, but that monetary 
+policy does. Calculate the required change in the real interest rate that would bring the economy to 
+the new medium-run equilibrium. Using the IS-LM-PC diagram, show graphically how this policy 
+change moves the economy to the new medium-run equilibrium. 
+Solution: 
+Yt 
+rt 
+Yt 
+πt 
+IS 
+rn 
+LM 
+PC 
+PC 
+Yn 
+¯π 
+π 
+r 
+t 
+LM 
+Y 
+t 
+The required change in output is 
+ΔYt = −Δu n ¯L = − Δz 
+α 
+¯L 
+Using the IS equation: 
+ΔYt = − 
+1 
+1 − c1 − b1 
+Δrt 
+Then the required change in government spending is 
+Δrt = (1 − c1 − b1) ¯L Δz 
+α 
+8 
+3 The Solow Growth Model [40 Points] 
+Consider the Solow growth model: 
+Yt = Kα 
+t (AtNt)1−α 
+where the subscript t = 0, 1, 2, . . . is the time index; Yt denotes output, Kt denotes the amount of capital 
+being used in production, Nt denotes the amount of labor and At is a measure of technology. Assume 
+that capital depreciates at rate δ ∈ (0, 1). Savings rate is constant and satisfies s ∈ (0, 1). Finally, assume 
+that Nt and At grow at a constant rate n and g, respectively. That is, 
+Nt+1 = (1 + n) Nt 
+At+1 = (1 + g) At 
+The relationship between investment and capital accumulation is given by 
+Kt+1 = It + (1 − δ) Kt 
+where It = sYt denotes investment. Assume that g = 0 and at t = 0 At = 1 
+1. [5 Points] Show that this production function has constant returns to scale and decreasing marginal 
+returns to capital and labor. 
+Solution: First we show the function has constant returns to scale 
+F (λKt, λAtNt) = (λKt)α (λAtNt)1−α = λKα 
+t (AtNt)1−α = λF (Kt, AtNt) 
+Now we show that the function has decreasing marginal returns 
+FK = αKα−1 
+t 
+(AtNt)1−α =⇒ FKK = α (1 − α) Kα−2 
+t 
+(AtNt)1−α < 0 
+FN = (1 − α)αKα 
+t A1−α 
+t 
+Nα 
+t =⇒ FNN = −α (1 − α) Kα 
+t A1−α Nt)−α−1 < 0 
+2. [5 Points] Let kt+1 be the capital per worker. Derive the law of motion for kt. That is, express kt+1 
+as a function of kt, s, n, δ, and α. (Hint: divide by Nt on both sides, and use kt+1n ≈ ktn) 
+Solution: 
+Kt+1 =sYt + (1 − δ) Kt 
+Kt+1 
+Nt 
+=syt + (1 − δ) kt 
+Kt+1 
+Nt+1 
+(1 + n) =syt + (1 − δ) kt 
+kt+1 (1 + n) =syt + (1 − δ) kt 
+kt+1 ≈syt + (1 − δ − n) kt 
+kt+1 ≈skα 
+t + (1 − δ − n) kt
+9 
+3. [5 Points] Find the steady state level of kt, denote it k∗ . How does it depend on δ? Provide an 
+economic intuition. 
+Solution: In a steady state 
+k∗ = s (k∗)α + (1 − δ − n) k∗ =⇒ k∗ = 
+ 
+s 
+n + δ 
+ 1 
+1−α 
+It depends negatively on δ: if capital depreciates at a faster rate then the level at which it will be 
+constant is lower. 
+4. [10 Points] Assume that at t = 0 the economy is in the steady state, i.e., k0 = k∗ and that s < α. 
+However, at t = 2 the savings rate changes permanently to s = α. Describe the transition path 
+for capital per worker and consumption per worker. You don’t need to do any math here, you can 
+show the result graphically by sketching the time evolution of each variable. 
+Solution: 
+t 
+t 
+kt 
+t = 2 
+t = 2 
+ct 
+10 
+Now consider the case of g > 0. 
+5. [5 Points] Find the steady state level of the capital stock per effective worker and output per worker. 
+Solution: The law of motion for capital per effective worker is 
+ˆkt+1 = s 
+ 
+ˆk 
+α 
++ (1 − δ − n − g) ˆk 
+Then in a steady state ˆk∗ = 
+ 
+s 
+δ+n+g 
+ 1 
+1−α . Output per worker is given by yt = At ˆy. Then in a steady 
+state ˆy = 
+ 
+ˆk∗ α 
+. If At = 1 then yt = (1 + g)t  
+ˆk∗ α 
+11 
+6. [10 Points] Assume that at t = 0 the economy is at the steady state with saving rate s < α. However, 
+at t = 2 the savings rate decreases permanently. Plot the evolution of output per effective worker, 
+consumption per effective worker, total output and consumption per worker. 
+Solution: 
+t = 2 
+t = 2 
+t = 2 
+t = 2 
+ˆyt 
+ˆct 
+Yt 
+ct 
+12 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.02 Principles of Macroeconomics 
+Spring 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

@@ -1,0 +1,218 @@
+14.01: Midterm 2 Review 
+Unit 3: Producer Theory 
+Lecture 8: Production 
+• 
+I. Production Functions 
+ Q = f(L, K); 
+II. Short Run Production 
+ there is a xed factor of production, usually capital (plant size is xed in SR); 
+III. Long Run Production 
+ all factors are variable; 
+Lecture 9 - Production & Costs 
+• 
+I. Productivity 
+II. Costs 
+ Fixed cost = cost on xed factor; 
+ Variable cost = cost on variable factor; 
+ Total cost = Fixed cost + Variable Cost; 
+ Marginal cost = additional cost of producing one more unit, MC = 4TC . If total 
+4Q 
+cost function is dierentiable, then MC = dT C .
+dQ 
+ Average cost = cost per unit of output; 
+III. Long Run Cost Curves 
+ all factors variable, factor input demand is such that MRT S = w , tangency between 
+r 
+isoquant and isocost curve determines optimal mix of inputs and minimum cost of pro- 
+duction; 
+ Marginal cost and Average cost dened in the same way; 
+ LRAC is the lower envelope of SRAC for dierent plant sizes, i.e. LR cost of production 
+lower than SR cost of production. 
+ LRAC=SRAC implies SRMC=LRMC. 
+ economies of scale and scope. 
+Lecture 10 - Competition 
+• 
+I. Perfect Competition 
+ rms and consumers are price takes; 
+ symmetric information; 
+ no transaction costs; 
+1 
+ free entry and exit in the long run; 
+II. Short Run Prot Maximization 
+ rm maximizes prots by producing output where MR = MC; 
+ competitive rm faces a perfectly elastic demand curve, MR = P . Hence, for a perfectly 
+competitive rm, P = MC; 
+ in short run rms use short run cost curves (SRMC, ATC, AVC) to make prot maxi- 
+mization and shut down decisions; 
+ rm shuts down if P < min AV C; 
+ derive individual rm short run supply curve using P = MC and Q = 0 (shut down) for 
+P < min AV C. 
+ SR market supply curve is horizontal sum of individual rm SR supply curves. 
+ industry prots can be positive or negative in SR. 
+Lecture 11 - Competition II 
+• 
+I. Competition in the Long Run 
+ in LR free entry and exit drives economic prots to 0, i.e. P = MC = AC. Hence, 
+LR industry supply curve is perfectly elastic at P = min AC and each rm produces at 
+q = arg min AC; 
+ with barriers to entry, problem is as in the SR only rms use their LR cost curves; LR 
+individual supply curve with barriers to entry is LRMC curve above minimum of AC and 
+0 below. 
+ SR supply less elastic than LR supply with entry barriers, which is less elastic than LR 
+supply with free entry. 
+ Increasing input prices can lead to an upward sloping LR supply curve even with free 
+entry; 
+Unit 4: Welfare Economics 
+Lecture 12 - Competition III 
+• 
+I. Do Firms Maximize Prots? 
+ agency problem when manager of rm does not own full stake in the rm; 
+ allign incentives by using stock options and other payment schemes - can lead to excessive 
+risk taking and short term behavior; 
+Lecture 13 - Welfare Economics 
+• 
+I. Consumer Surplus 
+ demand curve represents marginal willingness to pay for good; 
+ area under demand curve and above the price is the value from consuming the good 
+in monetary terms - consumer surplus; 
+2 
+II. Producer Surplus 
+ supply curve comes from marginal cost of production; 
+ area above supply curve and below price is net benet to producers - producer 
+surplus; 
+III. Competition Maximizes Welfare 
+ total welfare (CS+PS) maximized when demand=supply, i.e. at perferctly compet- 
+itive output level; 
+ any other output level leads to a deadweight loss (gains from trade that are left 
+unexploited); 
+ government policies done for redistributive reasons or to raise tax revenues; 
+IV. Government policies 
+ price controls (price ceiling); 
+ price support/minimum wage (price oor); 
+ import taris/quotas; 
+ unit tax/subsidy; 
+Unit 5: Monopoly and Oligopoly 
+Lecture 14 - Monopoly I 
+• 
+I. Monopoly Prot Maximization 
+ total revenue is TR = P (Q) Q; 
+· 
+ average revenue for a rm is given by demand curve, AR = P (Q); 
+ marginal revenue is additional revenue from selling one more unit, MR = 4TR or if 
+4Q 
+revenue function is dierentiable, MR = dT R .
+dQ 
+ perfectly competitive rm faces a perfectly elastic demand curve, P (Q) = P and 
+hence, MR = P = AR. 
+ monopoly faces downward sloping demand curve and hence MR = P (Q) + Q dP <
+· dQ 
+P (Q) since dP < 0.
+dQ 
+ monopolist has to decrease price on all units sold in order to sell one additional unit. 
+Not the case with a perfectly competitive rm, which cannot inuence the price at 
+which it sells. 
+ MR curve for monopolist is below AR curve (the demand curve). 
+ MR = P (Q) + Q · dP = P (Q)(1 + 
+Q 
+dP ) = P · (1 + 1 ). For |D| < 1, MR < 0
+dQ 
+P (Q) dQ 
+D 
+and so a monopoly never produces at the inelastic part of the demand curve. 
+ Prot maximization = ⇒ MR = MC. Hence, P · (1 + 
+1 
+D ) = MC or P −
+P
+MC = −
+1 
+D : 
+mark-up, measure of monopoly power. 
+ Shut down decision is like that of a competitive rm. 
+II. Welfare Eects of Monopoly 
+ Because MR < AR, monopolist would supply less than the socially optimal (welfare 
+maximizing) level of output, which leads to a deadweight loss; 
+3 
+Lecture 15 - Monopoly II 
+• 
+I. Price Discrimination 
+ above analysis is for a uniform pricing monopoly - the monopolist sets the same price 
+for every unit sold or for every consumer type. 
+ monopolist can price discriminate - set dierent prices for dierent units, charge 
+dierent uniform prices for dierent consumer groups, use two part taris, etc. 
+ perfect price discrimination/1st degree price discrimination - monopolist charges each 
+consumer their willingness to pay for the good, and hence extracts all the consumer 
+surplus. MR curve is now the AR curve, i.e. the demand curve. Set output where 
+new MR curve equals MC, i.e. where demand intersects MC. 
+ hence, a perfectly price discriminating monopolist produces the socially optimal 
+output level. 
+II. How do Monopolies Arise? 
+ cost advantages - natural monopoly, for any output produce at lower AC than any 
+other rm can (AC is declining); 
+ barriers to entry - xed costs, patents; 
+III. Regulating Monopolies 
+ Government regulation of monopoly, through a price ceiling can improve welfare. 
+Setting a price ceiling at the competitive price leads to zero DWL. 
+ Eect of a unit tax on the price of good - price of good can increase by less than 1 
+for 1 with the tax or by more - dierence with perfectly competitive market. 
+IV. Contestable Markets 
+ threat of entry disciplines monopolist and they charge a price close to the perfectly 
+competitive price. 
+Lecture 16 - Other Market Structures 
+• 
+I. Oligopoly 
+ small number of rms that interact strategically (not price takers but have to take 
+into account other rms' decisions when making their own decisions); 
+ duopoly - narket with two rms; 
+II. Game Theory 
+ study of the outcome of strategic interactions; 
+ player's objective is to maximize payos given actions of others; 
+ non-cooperative games - players cannot enforce mutually benecial strategies; 
+ strategies - possible actions that players choose from to maximized payos; 
+ dominant strategy - strategy that maximizes a player's payo no matter what the 
+other player does; 
+ Nash equilibrium - each player is doing the best it can (maximized payo) given the 
+actions of its opponents; 
+4 
+III. Cournot Model of Noncooperative Equilibrium 
+ Cournot doupoly - two rms compete by setting output levels simultaneously. Each 
+rm treats the output of its competitor as xed; 
+ Reaction curve - relationship between rm's prot maximizing output and output it 
+thinks its competitor will produce; 
+ Cournot equilibrium - Nash equilibrium of Cournot duopoly game. Output levels for 
+which reaction curves intersect. 
+Lecture 17: Oligopoly Continued (Chapter 12) 
+I. Cournot Math 
+• Cournot: All ﬁrms set quantities at the same time 
+• Calculate residual demand for a given ﬁrm and solve its proﬁt maximization problem to ﬁnd its 
+best response function to other ﬁrms’ output decisions. 
+• Solution is a set of quantities (one for each ﬁrm) that solves this system of equations. 
+II. Cooperative Equilibrium - Cartels 
+• Firms can form a cartel and behave like a single monopolist, maximizing total industry proﬁts. 
+• Cartels are unusual because they are fundamentally unstable (incentive to “cheat” and raise own 
+production) and because they are illegal (antitrust laws). 
+III. Comparing Equilibria 
+• In terms of welfare, usually Perfect Competition > Oligopoly > Monopoly 
+• Quantity as an indicator of social welfare 
+• DWL in welfare analysis comes from trades that aren’t made 
+IV. Many Firms 
+• In Cournot, as number of ﬁrms →∞, Cournot equilibrium approaches competitive equilibrium 
+• As number of ﬁrms → 1, approaches monopoly 
+• Markup over competitive price depends on number of ﬁrms and elasticity of demand: 
+p − MC 
+1 
+p 
+= − nϵ 
+V. Price Competition 
+• Bertrand: ﬁrms set prices (instead of quantities) at the same time 
+• Two ﬁrms may be enough to remove market power (i.e. restore competitive outcome) if products 
+are identical 
+• Recall proof from class that identical Bertrand duopolists drive price down to marginal cost 
+• Also recall the Stackelberg model where one ﬁrm set their quantity before the other ﬁrm. In this 
+case, the best response function for the Stackelberg leader takes into account the fact that the 
+follower will respond to the leader’s output decision. 
+5 
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.01SC Principles of Microeconomics 
+Fall 2011 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 

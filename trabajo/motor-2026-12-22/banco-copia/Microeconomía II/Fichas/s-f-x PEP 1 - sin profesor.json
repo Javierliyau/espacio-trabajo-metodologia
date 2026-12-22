@@ -1,0 +1,116 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "PEP",
+ "numero": 1,
+ "anio": null,
+ "semestre": null,
+ "fecha": null,
+ "resumen": "Evaluación tipo PEP que consta de cuatro preguntas conceptuales tipo comente (5 pts. c/u) y un ejercicio matemático con dos incisos (20 pts. total) sobre monopolio, discriminación de precios de tercer grado y teoría de juegos.",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts.",
+   "obtenido": null,
+   "temas": [
+    "índice de Lerner",
+    "elasticidad precio de la demanda",
+    "monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "baja",
+   "enunciado": "Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un tercio del precio (1/3), la elasticidad precio de la demanda en ese punto debe ser $-3$.",
+   "pauta": "Verdadero en el monopolio:\n$$IL = \\frac{P - Cmg}{P} = \\frac{1}{|\\varepsilon|}$$\nSi $IL = \\frac{P - Cmg}{P} = \\frac{1}{3}$, con elasticidad $|\\varepsilon| = 3 \\Rightarrow [\\varepsilon = -3]$.\nQueda demostrado que la elasticidad es $-3$ ya que el monopolista opera en el tramo elástico y tiene una elasticidad de $|\\varepsilon| = |-3|$.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts.",
+   "obtenido": null,
+   "temas": [
+    "teoría de juegos",
+    "estrategia dominante",
+    "equilibrio de Nash"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En un juego en forma normal, la inexistencia de estrategias dominantes asegura que el juego no tendrá ningún Equilibrio de Nash.",
+   "pauta": "Falso. Una estrategia dominante es la que entrega el mayor pago siempre sin importar qué hace el rival y por otra parte el equilibrio de Nash es la mejor respuesta donde ningún jugador gana nada cambiando su decisión. Por lo cual pueden haber equilibrios de Nash si un jugador no tiene una estrategia dominante, como el ejemplo visto en clases de las vacaciones en la montaña y playa donde hay 2 equilibrios de Nash y ninguna estrategia dominante.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts.",
+   "obtenido": null,
+   "temas": [
+    "discriminación de precios de tercer grado",
+    "eficiencia de Pareto",
+    "monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Si un monopolista atiende a dos mercados aplicando una discriminación de precios de tercer grado, y el regulador lo obliga a fijar un precio único que resulta en la exclusión total de uno de los mercados, este cambio constituye una mejora en el sentido de Pareto.",
+   "pauta": "Falso ya que al cobrar un precio único estoy perdiendo mayor beneficio porque pierdo un mercado completo y también ellos pierden al quedar fuera y no poder pagar el pasaje por lo que no hay mejora de Pareto que es mejorar a alguien sin empeorar a otro, en este caso pierde tanto el monopolista como el mercado excluido.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts.",
+   "obtenido": null,
+   "temas": [
+    "monopolio natural",
+    "costos marginales",
+    "costos fijos"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "baja",
+   "enunciado": "Un monopolio natural surge debido a que sus costos marginales son estrictamente crecientes a lo largo de todo el nivel de producción.",
+   "pauta": "Falso. Un monopolio natural surge debido a sus altos costos fijos, no marginales ya que los monopolios tienen costos marginales muy bajos ($Cmg$). Si planteamos el caso del metro, subir una persona extra no cuesta nada pero construir un nuevo túnel/andén sí, por lo que los costos fijos son muy altos.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "Matemático a",
+   "puntaje": null,
+   "obtenido": null,
+   "temas": [
+    "monopolio con precio único",
+    "demanda agregada",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "**MATEMATICO**\n(20 pts. total para el ejercicio 1)\n\nUna empresa monopolista que administra un exclusivo club deportivo y social vende membresías a dos grupos de consumidores claramente identificables. El primer grupo corresponde a profesionales ejecutivos, cuya demanda por membresías está dada por:\n$$x_1^d = 720 - 2p$$\nEl segundo grupo corresponde a estudiantes universitarios cuya demanda es:\n$$x_2^d = 480 - 2p$$\nSuponga que no existe posibilidad de reventa de membresías entre ambos grupos de consumidores. La función de costos del monopolista es:\n$$c(x) = 120x$$\ndonde $x = x_1 + x_2$.\n\nSe pide:\na) Determine el equilibrio del monopolista cuando la discriminación de precios está prohibida.",
+   "pauta": "$$x_1^d = 720 - 2p, \\quad x_2^d = 480 - 2p, \\quad c(x) = 120x \\implies Cmg = 120$$\nDemanda agregada:\n$$X = x_1 + x_2 = 720 - 2p + 480 - 2p = 1200 - 4p$$\nDemanda inversa:\n$$X + 4p = 1200 \\implies 4p = 1200 - X \\implies P = 300 - \\frac{X}{4}$$\nIngreso total:\n$$It = \\left(300 - \\frac{X}{4}\\right) X = 300X - \\frac{X^2}{4}$$\nIngreso marginal e igualación con costo marginal:\n$$Img = 300 - \\frac{2X}{4} = 300 - \\frac{X}{2}$$\n$$Img = Cmg \\implies 300 - \\frac{X}{2} = 120 \\implies 300 - 120 = \\frac{X}{2} \\implies 180 = \\frac{X}{2} \\implies [X = 360]$$\nPrecio:\n$$P = 300 - \\frac{360}{4} = 300 - 90 \\implies [P = 210]$$\nBeneficio:\n$$\\pi = (360 \\cdot 210) - 120(360) = 75600 - 43200 \\implies [\\pi = 32.400]$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "Matemático b",
+   "puntaje": null,
+   "obtenido": null,
+   "temas": [
+    "discriminación de precios de tercer grado",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "b) Suponga ahora que el monopolista puede discriminar precios de tercer grado entre ambos grupos. Determine el equilibrio en este caso.",
+   "pauta": "Discriminación de precios:\n$$\\max \\pi = (P_1 \\cdot x_1) - 120x_1 + (P_2 \\cdot x_2) - 120x_2$$\n\n1) Profesionales ejecutivos:\n$$x_1^d = 720 - 2p_1 \\implies 2p_1 = 720 - x_1 \\implies P_1 = 360 - \\frac{x_1}{2}$$\n$$It_1 = \\left(360 - \\frac{x_1}{2}\\right) x_1 = 360x_1 - \\frac{x_1^2}{2}$$\n$$Img_1 = 360 - x_1$$\n$$Img_1 = Cmg \\implies 360 - x_1 = 120 \\implies 360 - 120 = x_1 \\implies [x_1 = 240]$$\n$$P_1 = 360 - \\frac{240}{2} = 360 - 120 \\implies [P_1 = 240]$$\n\n2) Estudiantes universitarios:\n$$x_2^d = 480 - 2p_2 \\implies 2p_2 = 480 - x_2 \\implies P_2 = 240 - \\frac{x_2}{2}$$\n$$It_2 = \\left(240 - \\frac{x_2}{2}\\right) x_2 = 240x_2 - \\frac{x_2^2}{2}$$\n$$Img_2 = 240 - x_2$$\n$$Img_2 = Cmg \\implies 240 - x_2 = 120 \\implies 240 - 120 = x_2 \\implies [x_2 = 120]$$\n$$P_2 = 240 - \\frac{120}{2} = 240 - 60 \\implies [P_2 = 180]$$\n\nBeneficio total:\n$$\\pi = (240 \\cdot 240) - 120(240) + (180 \\cdot 120) - 120(120)$$\n$$\\pi = 28.800 + 7.200 = 36.000 \\implies [\\pi = 36.000]$$",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/s-f-x PEP 1 - sin profesor [ambos].pdf",
+   "sha1": "950d6bcfe43d8f197fd0ac267f3c05c80b9e066f",
+   "contenido": "ambos",
+   "original": "74317761-Pep_1_Sim.pdf"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-12-16",
+ "parcial": false,
+ "revisar": true,
+ "id": "microeconomia-ii/s-f-x-pep-1-sin-profesor"
+}

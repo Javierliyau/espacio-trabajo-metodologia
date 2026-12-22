@@ -1,0 +1,126 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Mundaca",
+ "universidad": "Universidad de Santiago de Chile",
+ "tipo": "PEP",
+ "numero": 1,
+ "anio": 2026,
+ "semestre": 1,
+ "fecha": null,
+ "resumen": "Evaluación parcial que mide conocimientos sobre teoría del monopolio (regla de Lerner, discriminación de precios, monopolio natural) y teoría de juegos (estrategias dominantes y equilibrio de Nash). Consta de cuatro comentes (V/F), dos preguntas conceptuales de análisis y un ejercicio matemático con cálculos de equilibrio sin y con discriminación de precios.",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts.",
+   "temas": [
+    "índice de Lerner",
+    "elasticidad precio de la demanda",
+    "monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un tercio del precio (1/3), la elasticidad precio de la demanda en ese punto debe ser $-3$.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts.",
+   "temas": [
+    "juegos secuenciales",
+    "dilema del prisionero"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "En un juego en forma normal, la inexistencia de estrategias dominantes asegura que el juego no tendrá ningún Equilibrio de Nash.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts.",
+   "temas": [
+    "discriminación de precios",
+    "eficiencia de Pareto",
+    "monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Si un monopolista atiende a dos mercados aplicando una discriminación de precios de tercer grado, y el regulador lo obliga a fijar un precio único que resulta en la exclusión total de uno de los mercados, este cambio constituye una mejora en el sentido de Pareto.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts.",
+   "temas": [
+    "monopolio",
+    "costos totales"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Un monopolio natural surge debido a que sus costos marginales son estrictamente crecientes a lo largo de todo el nivel de producción.",
+   "pauta": null
+  },
+  {
+   "n": "Analisis 1",
+   "puntaje": "10 pts.",
+   "temas": [
+    "índice de Lerner",
+    "elasticidad precio de la demanda",
+    "poder de mercado"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Defina la Regla de Lerner (inversa de la elasticidad), su rol en la fijación de precios y la consecuencia de que la elasticidad en valor absoluto tienda a infinito.",
+   "pauta": null
+  },
+  {
+   "n": "Analisis 2",
+   "puntaje": "10 pts.",
+   "temas": [
+    "dilema del prisionero"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Considere la siguiente matriz de pagos que representa un juego simultáneo entre el Jugador A (filas) y el Jugador B (columnas).\n\n| Jugador A \\ Jugador B | Izquierda | Centro | Derecha |\n|---|---|---|---|\n| **Arriba** | 3, 3 | 2, 4 | 1, 2 |\n| **Medio** | 4, 2 | 1, 1 | 2, 3 |\n| **Centro** | 2, 1 | 3, 2 | 1, 4 |\n\n- Analice la matriz y demuestre lo siguiente: primero, que ninguno de los jugadores posee una estrategia dominante, y segundo, que existe exactamente un único Equilibrio de Nash en estrategias puras. Halle este último y fundamente su procedimiento.",
+   "pauta": null
+  },
+  {
+   "n": "Matematico a",
+   "puntaje": null,
+   "temas": [
+    "monopolio",
+    "equilibrio de monopolio",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "(20 pts. total para el ejercicio 1)\n\nUna empresa monopolista que administra un exclusivo club deportivo y social vende membresías a dos grupos de consumidores claramente identificables.\nEl primer grupo corresponde a profesionales ejecutivos, cuya demanda por membresías está dada por:\n$$x_1^d = 720 - 2p$$\n\nEl segundo grupo corresponde a estudiantes universitarios cuya demanda es:\n$$x_2^d = 480 - 2p$$\n\nSuponga que no existe posibilidad de reventa de membresías entre ambos grupos de consumidores.\nLa función de costos del monopolista es:\n$$c(x) = 120x$$\ndonde $x = x_1 + x_2$.\n\nSe pide:\na) Determine el equilibrio del monopolista cuando la discriminación de precios está prohibida.",
+   "pauta": null
+  },
+  {
+   "n": "Matematico b",
+   "puntaje": null,
+   "temas": [
+    "monopolio",
+    "discriminación de precios",
+    "equilibrio de monopolio"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "b) Suponga ahora que el monopolista puede discriminar precios de tercer grado entre ambos grupos. Determine el equilibrio en este caso.",
+   "pauta": null
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-1 PEP 1 - Mundaca [enunciado]",
+   "sha1": "db7deb573e1c28cfa8e55b72f86bdaeafcf083fd",
+   "contenido": "enunciado",
+   "original": "PEP 1"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-09-24",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-1-pep-1-mundaca"
+}

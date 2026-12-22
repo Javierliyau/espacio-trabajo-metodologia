@@ -1,0 +1,322 @@
+{
+ "id": "20261206-170703-pep-1",
+ "emitida": "2026-12-06T17:07:03",
+ "ramo": "Macroeconomía II",
+ "evaluacion": "PEP 1",
+ "tipo": "PEP",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-12-14",
+ "fecha_provisional": true,
+ "profesor": "Droller",
+ "version_modelo": "1.1",
+ "parametros": {
+  "version": "1.1",
+  "fecha": "2026-10-04",
+  "origen": "Retador estructural propuesto en la Fase 4 y aprobado en la Fase 5: alcance por posicion (P(u en alcance | tipo y numero), de las pruebas pasadas con el mismo tipo y numero). Parametros fijados antes de correr la compuerta; solo aplica sin calendario ni clases cerca.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14,
+  "padre": "1.0",
+  "alcance_posicion": {
+   "activo": true,
+   "a": 1.0
+  }
+ },
+ "hash_datos": "7f874756240ef384936b2275a26cf69e21c42fe3",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5",
+  "U6"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [
+   "macroeconomia-ii/2026-2-control-2-droller",
+   "macroeconomia-ii/2026-2-control-1-droller"
+  ],
+  "ramo": []
+ },
+ "n_clases": 1,
+ "fuerza": "media: menos de 3 pruebas del profesor",
+ "sen": {
+  "n_clases": 1,
+  "ultima_clase": null,
+  "tiempo": {
+   "U1": 0.67,
+   "U2": 0.18,
+   "U5": 0.15
+  },
+  "claves": {
+   "U1": 1,
+   "U2": 1,
+   "U5": 0
+  },
+  "ultima": {},
+  "dichos": [
+   {
+    "texto": "Después lo vamos a usar y va a quedar más práctico cuando les pongamos preguntas.",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": null
+   }
+  ]
+ },
+ "q_pos": null,
+ "incierto": false,
+ "hash_temario": "42d9d33ec489aa149d8e43dacc2e1ad8e0682302",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 0.6459,
+    "e": 20.7708,
+    "e_cond": 32.158,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U2": {
+    "p": 0.5465,
+    "e": 16.0018,
+    "e_cond": 29.2806,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U3": {
+    "p": 0.5368,
+    "e": 15.8825,
+    "e_cond": 29.5874,
+    "q10": 0.0,
+    "q90": 41.6667
+   },
+   "U4": {
+    "p": 0.5536,
+    "e": 16.3542,
+    "e_cond": 29.5415,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U5": {
+    "p": 0.4732,
+    "e": 13.0668,
+    "e_cond": 27.6138,
+    "q10": 0.0,
+    "q90": 40.0
+   },
+   "U6": {
+    "p": 0.5928,
+    "e": 17.9238,
+    "e_cond": 30.2359,
+    "q10": 0.0,
+    "q90": 50.0
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 0.6713,
+    "e": 25.0277,
+    "e_cond": 37.2824,
+    "q10": 0.0,
+    "q90": 66.6667
+   },
+   "U2": {
+    "p": 0.4433,
+    "e": 14.11,
+    "e_cond": 31.8295,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U3": {
+    "p": 0.4609,
+    "e": 14.7927,
+    "e_cond": 32.0952,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U4": {
+    "p": 0.4838,
+    "e": 15.8442,
+    "e_cond": 32.7494,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U5": {
+    "p": 0.3461,
+    "e": 10.5048,
+    "e_cond": 30.352,
+    "q10": 0.0,
+    "q90": 40.0
+   },
+   "U6": {
+    "p": 0.568,
+    "e": 19.7207,
+    "e_cond": 34.7195,
+    "q10": 0.0,
+    "q90": 50.0
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 0.6378,
+    "e": 30.1943,
+    "e_cond": 47.3414,
+    "q10": 0.0,
+    "q90": 90.0
+   },
+   "U2": {
+    "p": 0.3506,
+    "e": 13.8667,
+    "e_cond": 39.5512,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U3": {
+    "p": 0.3047,
+    "e": 11.8377,
+    "e_cond": 38.8502,
+    "q10": 0.0,
+    "q90": 50.0
+   },
+   "U4": {
+    "p": 0.3748,
+    "e": 15.278,
+    "e_cond": 40.7631,
+    "q10": 0.0,
+    "q90": 58.3333
+   },
+   "U5": {
+    "p": 0.2202,
+    "e": 8.2563,
+    "e_cond": 37.4947,
+    "q10": 0.0,
+    "q90": 30.0
+   },
+   "U6": {
+    "p": 0.4787,
+    "e": 20.567,
+    "e_cond": 42.9643,
+    "q10": 0.0,
+    "q90": 70.0
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 0.2543,
+  "U2": 0.1432,
+  "U3": 0.1446,
+  "U4": 0.1583,
+  "U5": 0.1062,
+  "U6": 0.1934
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 0.1667,
+    "U2": 0.1667,
+    "U3": 0.1667,
+    "U4": 0.1667,
+    "U5": 0.1667,
+    "U6": 0.1667
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 0.1667,
+    "U2": 0.1667,
+    "U3": 0.1667,
+    "U4": 0.1667,
+    "U5": 0.1667,
+    "U6": 0.1667
+   }
+  ],
+  [
+   "Droller",
+   {
+    "U1": 0.1667,
+    "U2": 0.1811,
+    "U3": 0.1522,
+    "U4": 0.1667,
+    "U5": 0.1667,
+    "U6": 0.1667
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 0.2636,
+    "U2": 0.1484,
+    "U3": 0.1498,
+    "U4": 0.1641,
+    "U5": 0.1101,
+    "U6": 0.1641
+   }
+  ],
+  [
+   "biblio",
+   {
+    "U1": 0.2543,
+    "U2": 0.1432,
+    "U3": 0.1446,
+    "U4": 0.1583,
+    "U5": 0.1062,
+    "U6": 0.1934
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 1.6065
+  },
+  "U2": {
+   "clase": 0.8327
+  },
+  "U3": {},
+  "U4": {},
+  "U5": {
+   "clase": 0.6708
+  },
+  "U6": {
+   "biblio": 1.2214
+  }
+ }
+}

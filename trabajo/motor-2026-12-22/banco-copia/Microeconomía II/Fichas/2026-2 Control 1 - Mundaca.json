@@ -1,0 +1,156 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Mundaca",
+ "universidad": null,
+ "tipo": "Control",
+ "numero": 1,
+ "anio": 2026,
+ "semestre": 2,
+ "fecha": "2026-10-22",
+ "resumen": "Control corregido, transcrito de las fotos del original (nota 5,2; 42/60). 4 comentes de 5 puntos, 2 desarrollos de 10 y 1 matemático de 20. Corrector: ayudante Verónica Rojas; profesor Cristian Mundaca. Pautas propuestas, no oficiales.",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts",
+   "obtenido": "5",
+   "temas": [
+    "monopolio",
+    "poder de mercado"
+   ],
+   "tipo_pregunta": "verdadero falso",
+   "dificultad": "media",
+   "enunciado": "Un monopolista que enfrenta un aumento en el costo de producción de cada unidad puede mantener su cantidad óptima sin modificaciones, puesto que su poder de mercado le permite fijar libremente el precio de venta.",
+   "pauta": "Falso. Sube el CMg, y el óptimo $IMg = CMg$ se mueve a menos cantidad y más precio.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts",
+   "obtenido": "1",
+   "temas": [
+    "discriminación de precios"
+   ],
+   "tipo_pregunta": "verdadero falso",
+   "dificultad": "media",
+   "enunciado": "En el diseño de una tarifa en dos partes óptima con consumidores idénticos, la empresa fija el precio por unidad equivalente a su costo medio.",
+   "pauta": "Falso. $p = CMg$ y el cargo fijo $T$ es el excedente del consumidor a ese precio: produce la cantidad eficiente y se queda con todo el excedente.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts",
+   "obtenido": "1",
+   "temas": [
+    "discriminación de precios"
+   ],
+   "tipo_pregunta": "verdadero falso",
+   "dificultad": "alta",
+   "enunciado": "Una empresa monopolista comienza a aplicar discriminación de precios de tercer grado, cobrando un precio menor a un grupo de consumidores y uno mayor a otro. Si esta estrategia aumenta el excedente total de los consumidores, entonces constituye una mejora en el sentido de Pareto.",
+   "pauta": "Falso. Pareto exige que nadie empeore, y el grupo al que le sube el precio empeora. Que suba el EC total es una comparación agregada.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts",
+   "obtenido": "5",
+   "temas": [
+    "monopolio",
+    "pérdida irrecuperable de eficiencia"
+   ],
+   "tipo_pregunta": "verdadero falso",
+   "dificultad": "baja",
+   "enunciado": "La pérdida irrecuperable de eficiencia generada por un monopolio se debe a que este produce una cantidad inferior a la socialmente eficiente, dejando de realizar intercambios que habrían generado beneficios para la sociedad.",
+   "pauta": "Verdadero. $Q_m < Q_{CP}$: se dejan de hacer intercambios en que la disposición a pagar supera al costo marginal.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Desarrollo 1",
+   "puntaje": "10 pts",
+   "obtenido": "3",
+   "temas": [
+    "discriminación de precios",
+    "competencia perfecta"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "alta",
+   "enunciado": "Detalle la paradoja del primer grado en la teoría de la discriminación de precios en relación con la competencia perfecta. Explique el rol del poder de mercado extremo en este contexto y la consecuencia analítica que contradice la crítica habitual a la ineficiencia de las estructuras monopólicas.",
+   "pauta": "Con discriminación perfecta se vende hasta $P = CMg$ en la última unidad: $Q = Q_{CP}$, $PIE = 0$, mismo ES que en CP, pero $EC = 0$. El poder de mercado máximo da el resultado eficiente: la ineficiencia viene del precio único ($IMg < P$), no del poder de mercado en sí. Eficiencia no es equidad.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Desarrollo 2",
+   "puntaje": "10 pts",
+   "obtenido": "7",
+   "temas": [
+    "índice de Lerner",
+    "elasticidad precio de la demanda",
+    "poder de mercado"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Explique la relación entre elasticidad de demanda y poder de mercado del monopolista. (Pista: Lerner)",
+   "pauta": "$IMg = P(1 - 1/|\\varepsilon|)$ y $L = (P - CMg)/P = 1/|\\varepsilon|$. Con $|\\varepsilon| < 1$, $IMg < 0$: no se opera en el tramo inelástico. Límite: $|\\varepsilon| \\to \\infty \\Rightarrow L \\to 0$ y $P = CMg$.",
+   "pauta_origen": "ia"
+  },
+  {
+   "n": "Matemático 1",
+   "puntaje": "20 pts",
+   "obtenido": "20",
+   "temas": [
+    "monopolio",
+    "equilibrio de monopolio",
+    "pérdida irrecuperable de eficiencia",
+    "competencia perfecta"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "El único proveedor de servicios de internet de banda ancha en una localidad aislada tiene una función de costes totales igual a $c(q) = 2{,}5q^2$. La demanda por conexiones a internet en esta localidad está dada por $q(p) = 60 - \\frac{p}{5}$. a) Obtenga todos los elementos del equilibrio del monopolista. b) Calcule la pérdida eficiencia que sufre esta economía. En específico señale cómo varía el precio y cantidad de equilibrio y los excedentes de consumidor, productor y social respecto de la situación de competencia perfecta. c) Grafique ambos apartados en un mismo gráfico.",
+   "pauta": "Chequeo de cierre: $ES_{CP} - ES_m = PIE$. Resolución comentada en `datos/material/microeconomia-ii/2026-11-01-feedback-control-1.md`.",
+   "pauta_origen": "ia"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [ambos].md",
+   "sha1": "61e5506580437aba093dce6f0fa39fdd0f38c71a",
+   "contenido": "ambos",
+   "original": "2026-2 Control 1 Mundaca - matematico reconstruido.md"
+  },
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [corregido]/p1.jpg",
+   "sha1": "bccabc66910ac1405796fd498587d8b2f8cf4f8c",
+   "contenido": "ambos",
+   "original": "p1.jpg"
+  },
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [corregido]/p2.jpg",
+   "sha1": "68cdd9bce63c0acd2f28a8538261ca79796ff64c",
+   "contenido": "ambos",
+   "original": "p2.jpg"
+  },
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [corregido]/p3.jpg",
+   "sha1": "39829af5d647fe8dc3ed123b84b68c011a9b7569",
+   "contenido": "ambos",
+   "original": "p3.jpg"
+  },
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [corregido]/p4.jpg",
+   "sha1": "ad64207b9cd65a511887c9c5efe7a0f4d1bd4a12",
+   "contenido": "ambos",
+   "original": "p4.jpg"
+  },
+  {
+   "archivo": "Microeconomía II/Originales/2026-2 Control 1 - Mundaca [corregido]/p5.jpg",
+   "sha1": "752f6be7f0f4503d0e629755790912424fa57b43",
+   "contenido": "ambos",
+   "original": "p5.jpg"
+  }
+ ],
+ "dudas": [],
+ "rendida": true,
+ "ingresado": "2026-10-22",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-2-control-1-mundaca",
+ "parcial": false
+}

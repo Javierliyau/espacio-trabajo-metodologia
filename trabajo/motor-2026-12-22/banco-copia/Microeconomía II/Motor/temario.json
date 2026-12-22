@@ -1,0 +1,26 @@
+{
+  "ramo": "Microeconomía II",
+  "fuente": "C:/Proyecto Metodologia de estudio/datos/programas/microeconomia-ii-programa-oficial.md (programa genérico, sin pesos ni semanas)",
+  "nota": "peso = 1 por unidad porque el programa no trae horas; U6 vale 0,5 y es opcional (el programa dice 'dependiendo de la disponibilidad de tiempo'). 'desde' = fecha en que empieza la unidad según el calendario (null hasta tenerlo). 'biblio' = null: no se ha verificado qué capítulo obligatorio cubre cada unidad. Bloom desde el verbo del objetivo (Krathwohl 2002): analizar -> B3, aplicar/utilizar -> B2, comprender -> B1.",
+  "unidades": [
+    {"id": "U1", "nombre": "Monopolio", "peso": 1, "objetivo": "Analizar las implicancias económicas de la monopolización de la industria y el ejercicio de poder de mercado", "bloom": "B3", "desde": null, "biblio": null},
+    {"id": "U2", "nombre": "Prácticas monopólicas", "peso": 1, "objetivo": "Analizar y predecir las consecuencias de conductas monopólicas de las empresas y sus efectos sobre los consumidores y la eficiencia del mercado", "bloom": "B3", "desde": null, "biblio": null},
+    {"id": "U3", "nombre": "Teoría de juegos", "peso": 1, "objetivo": "Conocer y aplicar el instrumental de la teoría de juegos para el análisis estratégico y predecir los resultados de las acciones de los agentes económicos", "bloom": "B2", "desde": null, "biblio": null},
+    {"id": "U4", "nombre": "Competencia imperfecta", "peso": 1, "objetivo": "Utilizar el instrumental de la teoría de juegos para analizar las distintas estructuras de mercado y sus efectos sobre el bienestar", "bloom": "B2", "desde": null, "biblio": null},
+    {"id": "U5", "nombre": "Asimetrías de información", "peso": 1, "objetivo": "Comprender la importancia de la información y predecir los efectos de las asimetrías de información en las conductas de los individuos y los mercados", "bloom": "B1", "desde": null, "biblio": null},
+    {"id": "U6", "nombre": "Economía conductual", "peso": 0.5, "opcional": true, "objetivo": "Analizar la conducta de los agentes económicos en distintos escenarios bajo sesgos cognitivos", "bloom": "B3", "desde": null, "biblio": null}
+  ],
+  "transversal_por_defecto": "U1",
+  "temas": {
+    "monopolio": "U1", "equilibrio de monopolio": "U1", "elasticidad precio de la demanda": "U1", "ingreso marginal": "U1",
+    "índice de Lerner": "U1", "poder de mercado": "U1",
+    "discriminación de precios": "U2",
+    "dilema del prisionero": "U3", "juegos secuenciales": "U3", "inducción hacia atrás": "U3", "amenazas no creíbles": "U3", "juegos repetidos": "U3",
+    "competencia de Cournot": "U4", "competencia de Bertrand": "U4", "modelo de Stackelberg": "U4", "cártel": "U4",
+    "información asimétrica": "U5",
+    "bienestar social": null, "maximización de beneficios": null, "excedente del consumidor": null, "excedente del productor": null,
+    "pérdida de eficiencia": null, "pérdida irrecuperable de eficiencia": null, "costos totales": null, "competencia perfecta": null,
+    "eficiencia de Pareto": null
+  },
+  "temas_por_revisar": []
+}

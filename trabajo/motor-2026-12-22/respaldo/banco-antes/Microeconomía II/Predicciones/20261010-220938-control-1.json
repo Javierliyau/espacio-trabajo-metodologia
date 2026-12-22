@@ -1,0 +1,297 @@
+{
+ "id": "20261010-220938-control-1",
+ "emitida": "2026-10-10T22:09:38",
+ "ramo": "Microeconomía II",
+ "evaluacion": "Control 1",
+ "tipo": "Control",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-10-15",
+ "fecha_provisional": false,
+ "profesor": "Mundaca",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "b254823464ee81b020ad9d909a203aa1dab1b590",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1",
+  "U2",
+  "U4"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [
+   "microeconomia-ii/2026-1-control-1-mundaca",
+   "microeconomia-ii/2026-1-control-2-mundaca",
+   "microeconomia-ii/2026-1-pep-1-mundaca",
+   "microeconomia-ii/2026-1-examen-suficiencia-mundaca"
+  ],
+  "ramo": [
+   "microeconomia-ii/2026-1-control-1-campos",
+   "microeconomia-ii/2026-1-control-2-campos",
+   "microeconomia-ii/2026-1-control-3-campos",
+   "microeconomia-ii/2026-1-pep-1-campos",
+   "microeconomia-ii/2026-1-pep-2-campos",
+   "microeconomia-ii/2024-2-control-3-campos",
+   "microeconomia-ii/2024-2-control-4-campos"
+  ]
+ },
+ "n_clases": 4,
+ "fuerza": "media: las pruebas del profesor son enunciados reconstruidos, sin pauta",
+ "sen": {
+  "n_clases": 4,
+  "ultima_clase": "2026-10-08",
+  "tiempo": {
+   "U1": 1.9700000000000002,
+   "U2": 1.08,
+   "U4": 0.5
+  },
+  "claves": {
+   "U1": 14,
+   "U2": 4,
+   "U4": 5
+  },
+  "ultima": {
+   "U1": "2026-10-08",
+   "U2": "2026-10-08",
+   "U4": "2026-10-08"
+  },
+  "dichos": [
+   {
+    "texto": "Recordar, por favor, que en los ejercicios matemáticos es súper importante el desarrollo, para que lo vayan practicando desde ya. No importa solo el resultado al cual llegamos, que sí, es importante, pero importa mucho también el desarrollo",
+    "unidades": [],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el día de mañana cuando les toque hacer un trabajo o lo que sea y se estén generando una especie de análisis de mercado no basta solo con decir estas las cantidades, este es el precio, estos son los beneficios excedentes es necesario siempre abordar la cuestión de las barreras de entrada",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "trabajo",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "no me interesa que después se demuestre, pero sí es bueno que conozcan cuál es el camino",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "recuerden que siempre el valor es el desarrollo de los ejercicios",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "No se preocupen, no voy a preguntar ese tipo de mamarrachas en el control, ¿ok?",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": "control",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el ejercicio para ir centrado más en lo que vemos en la identidad, no voy a poner funciones tan complejas",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": "control",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el ejercicio podría, por ejemplo, pedirte que compare la situación de un monopolio y competencia perfecta",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "entra",
+    "evaluacion": null,
+    "fecha": "2026-10-08"
+   }
+  ]
+ },
+ "q_pos": null,
+ "incierto": false,
+ "hash_temario": "625131533444543fa62fc745667af5405403b6a3",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 0.9569,
+    "e": 36.9252,
+    "e_cond": 38.5884,
+    "q10": 6.4815,
+    "q90": 69.4444
+   },
+   "U2": {
+    "p": 0.8595,
+    "e": 25.0283,
+    "e_cond": 29.1196,
+    "q10": 0.0,
+    "q90": 56.25
+   },
+   "U4": {
+    "p": 0.9611,
+    "e": 38.0464,
+    "e_cond": 39.5863,
+    "q10": 6.4815,
+    "q90": 71.875
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 0.9667,
+    "e": 43.6518,
+    "e_cond": 45.1555,
+    "q10": 9.375,
+    "q90": 80.5556
+   },
+   "U2": {
+    "p": 0.7468,
+    "e": 20.3001,
+    "e_cond": 27.1827,
+    "q10": 0.0,
+    "q90": 51.8519
+   },
+   "U4": {
+    "p": 0.9335,
+    "e": 36.0481,
+    "e_cond": 38.6161,
+    "q10": 3.125,
+    "q90": 71.875
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 0.9588,
+    "e": 47.2851,
+    "e_cond": 49.317,
+    "q10": 6.4815,
+    "q90": 87.037
+   },
+   "U2": {
+    "p": 0.5806,
+    "e": 15.301,
+    "e_cond": 26.3538,
+    "q10": 0.0,
+    "q90": 46.875
+   },
+   "U4": {
+    "p": 0.9207,
+    "e": 37.4139,
+    "e_cond": 40.6364,
+    "q10": 3.125,
+    "q90": 78.125
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 0.4351,
+  "U2": 0.207,
+  "U4": 0.3579
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 0.3333,
+    "U2": 0.3333,
+    "U4": 0.3333
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 0.321,
+    "U2": 0.2752,
+    "U4": 0.4038
+   }
+  ],
+  [
+   "Mundaca",
+   {
+    "U1": 0.3053,
+    "U2": 0.1962,
+    "U4": 0.4985
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 0.4351,
+    "U2": 0.207,
+    "U4": 0.3579
+   }
+  ],
+  [
+   "cercania",
+   {
+    "U1": 0.4351,
+    "U2": 0.207,
+    "U4": 0.3579
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 2.1273,
+   "cercania": 1.3499
+  },
+  "U2": {
+   "clase": 1.5751,
+   "cercania": 1.3499
+  },
+  "U4": {
+   "clase": 1.0717,
+   "cercania": 1.3499
+  }
+ }
+}

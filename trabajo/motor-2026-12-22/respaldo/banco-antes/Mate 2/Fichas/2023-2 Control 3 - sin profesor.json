@@ -1,0 +1,74 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "Control",
+ "numero": 3,
+ "anio": 2023,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Control de cálculo diferencial que evalúa el cálculo de límites mediante la regla de L'Hôpital, aproximación lineal (linealización) y la verificación geométrica/analítica del Teorema del Valor Medio. Consta de 3 preguntas de desarrollo de 20 puntos cada una.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "regla de L'Hôpital",
+    "límites trigonométricos",
+    "aplicaciones de la derivada"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Utilizando la regla de L'Hôpital, calcule\n\n$$\\lim_{x\\to0}\\frac{\\ln(1+x)-\\operatorname{sen}(x)}{x\\operatorname{sen}(x)}$$\n\n[el OCR del enunciado viene revuelto; reconstruido a partir de la solución]",
+   "pauta": "Si evaluamos el límite, tenemos una indeterminación $\\frac{0}{0}$, es decir, que podemos aplicar L'Hôpital:\n\n$$\\lim_{x\\to0}\\frac{\\ln(1+x)-\\operatorname{sen}(x)}{x\\operatorname{sen}(x)}=\\lim_{x\\to0}\\frac{\\frac{d}{dx}\\bigl(\\ln(1+x)-\\operatorname{sen}(x)\\bigr)}{\\frac{d}{dx}\\bigl(x\\operatorname{sen}(x)\\bigr)}=\\lim_{x\\to0}\\frac{\\frac{1}{1+x}-\\cos(x)}{\\operatorname{sen}(x)+x\\cos(x)}$$\n\n$$=\\lim_{x\\to0}\\frac{-\\frac{1}{(1+x)^2}+\\operatorname{sen}(x)}{\\cos(x)+\\cos(x)-x\\operatorname{sen}(x)}=\\frac{-\\frac{1}{(1+0)^2}+\\operatorname{sen}(0)}{\\cos(0)+\\cos(0)-0\\operatorname{sen}(0)}=-\\frac{1}{2}$$\n\n[segundo paso de L'Hôpital reconstruido a partir del OCR; la pauta no lo escribe explícitamente]\n\nSe concluye que\n\n$$\\lim_{x\\to0}\\frac{\\ln(1+x)-\\operatorname{sen}(x)}{x\\operatorname{sen}(x)}=-\\frac{1}{2}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "linealización",
+    "recta tangente",
+    "aplicaciones de la derivada"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "baja",
+   "enunciado": "Dada la función $f(x)=\\sqrt[3]{3x+8}$, con $x\\ge-\\dfrac{8}{3}$. Utilice la linealización para estimar el valor de $\\sqrt[3]{8{,}3}$.",
+   "pauta": "Si tomamos $a=0$, se tiene que\n\n$$f(0)=\\sqrt[3]{3\\cdot0+8}=2$$\n\nla derivada de la función es $f'(x)=\\frac{1}{3}(3x+8)^{-2/3}\\cdot3=(3x+8)^{-2/3}$.\n\nAl reemplazar $x=0$:\n\n$$f'(0)=(8)^{-2/3}=\\frac{1}{4}$$\n\nse obtiene que $f(x)\\approx\\frac{1}{4}(x-0)+2$, es decir,\n\n$$f(x)\\approx\\frac{1}{4}x+2$$\n\nal reemplazar por $x=0{,}1$ por lo tanto, el valor aproximado $f(0{,}1)=\\sqrt[3]{8{,}3}\\approx\\frac{1}{4}\\cdot0{,}1+2\\approx2{,}025$.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "teorema del valor medio",
+    "recta tangente",
+    "aplicaciones de la derivada"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Sea $f$ la función definida por $f(x)=x^2-6x$, con $x\\in\\mathbb{R}$. Verificar el Teorema del Valor Medio para la función $f$ en el intervalo $[3,6]$. Elabore un bosquejo de lo obtenido mostrando la gráfica de la función, la recta secante utilizada y la recta tangente.",
+   "pauta": "Se tiene que\n\n$$f(3)=3^2-6\\cdot3=-9,\\qquad f(6)=6^2-6\\cdot6=0$$\n\nla pendiente de la recta secante es\n\n$$m=\\frac{f(6)-f(3)}{6-3}=\\frac{0+9}{3}=3$$\n\nla derivada de la función es $f'(x)=2x-6$; para $f'(x)=3$ se obtiene que $2x-6=3$, es decir $x=4{,}5$. Como $c=4{,}5$ pertenece al intervalo $]3,6[$, se verifica el TVM. Su gráfico es: [gráfico no transcribible; ver PDF]",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2023-2 Control 3 - sin profesor [ambos].md",
+   "sha1": "560ec13ae14d21ee9630fca6985595f9af003d0a",
+   "contenido": "ambos",
+   "original": "2023-2-Control-3.md"
+  }
+ ],
+ "dudas": [
+  "En P1 el enunciado y el segundo paso de L'Hôpital venían reconstruidos a partir de OCR defectuoso en la fuente.",
+  "En P3 el gráfico de la pauta no se encuentra transcrito en el archivo original."
+ ],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2023-2-control-3-sin-profesor"
+}

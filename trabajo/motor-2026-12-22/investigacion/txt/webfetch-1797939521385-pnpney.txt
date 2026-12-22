@@ -1,0 +1,90 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+ 
+14.30 Exam III 
+Spring 2009 
+Instructions: This exam is closed-book and closed-notes. You may use a calculator and a cheat sheet 
+consisting of 1 page of notes or formulae. Please read through the exam ﬁrst in order to ask clarifying 
+questions and to allocate your time appropriately. In order to receive partial credit in the case of 
+computational errors, please show all work. You have approximately 85 minutes to complete the exam. 
+Good luck! 
+1.(15 points) Short Questions True/false? Explain, and if false, give a correct version of the 
+statement. 
+(a) Given a single observation X, the most powerful test of the simple hypotheses H0 : θ = θ0 against 
+HA : θ = θA for ﬁxed values θ0 and θA rejects for small values of the likelihood ratio f0 (X) if 
+fA(X) 
+θA < θ0, and for large values of the likelihood ratio if θA > θ0. 
+(b) In order to construct a hypothesis test of H0 : θ = θ0 versus HA : θ = θA based on a statistic 
+T (X1, . . . , Xn), and with size α = 0.1, we only have to know the distribution of T (X1, . . . , Xn) 
+under the null hypothesis. 
+(c) An estimator θˆn is always consistent if Var(θˆn)
+0 as the sample size n →∞.
+→
+2. (25 points) Suppose you observe a random variable X ∼U[−θ, θ]. You have only this one single 
+observation. 
+(a) Find a method of moments estimator for θ. Is this estimator unbiased? 
+(b) Derive FY (y), the c.d.f. of Y := X2 . 
+(c) Use your result from part (b) to construct a 1 −α = 0.9 conﬁdence interval for θ based on Y . 
+Does it matter whether you had an unbiased estimator for θ? 
+3. (35 points) You have an i.i.d. sample X1, . . . , Xn, where Xi is exponentially distributed with 
+failure rate λ, so that the p.d.f. of Xi is given by 
+|
+λe−λx 
+if x ≥0 
+fX(x λ) = 
+0 
+otherwise 
+Suppose we observe the sample {0.37, 2.58, 2.04, 2.32, 2.88, 0.29, 2.41, 0.16} of 8 observations, which has 
+mean X¯n = 1.63 and sample variance S2 := 1 P8 
+(Xi −1.63)2 = 1.325. Recall that for an exponential 
+n 
+7 
+i=1 
+distribution with failure rate λ, Eλ[X] = λ
+1 , and Varλ(X) = λ
+1 
+2 . 
+(a) Write down the likelihood function for λ and a sample X1, . . . , Xn. 
+(b) Derive the maximum likelihood estimator and compute the estimate for the given sample. 
+(c) Is the maximum likelihood estimator for λ unbiased? If not, can you sign its bias? Hint: use 
+Jensen’s Inequality. 
+Now, suppose we are interested in testing the hypothesis H0 : λ = 0.4 against HA : λ = 0.2. Otherwise 
+the setup is the same as before. Hint: You don’t have to solve parts (a)-(c) before doing the remaining 
+questions. 
+1 
+(d) Derive a most powerful test of the hypothesis H0 : λ = 0.4 against HA : λ = 0.2 for a given 
+signiﬁcance level α. Describe the critical region in terms of the sample mean, X¯n. Hint: for this 
+part of the problem you don’t have to derive the critical level explicitly. 
+(e) It can be shown that for n i.i.d. draws X1, . . . , Xn from an exponential distribution with failure 
+rate λ, Yn := 2λ(X1 + X2 + . . . + Xn) follows a χ2 distribution with 2n degrees of freedom (this 
+result is far from obvious and the math needed to derive this is beyond the scope of this class). In 
+order to achieve a probability of a type-I error α = 0.1, how do you choose the critical value on 
+the sample mean in the test from part (d)? Do you reject the null hypothesis for the sample of 
+size 8 given above? 
+4. (15 points) You are conducting a randomized trial which is supposed to determine whether a new 
+drug lowers blood pressure. Suppose, you observe an i.i.d. sample of n1 outcomes for the treatment 
+group which gets the active ingredient, X1, . . . , Xn1, and an i.i.d. sample of n2 observations Z1, . . . , Zn2 
+for the control group which is administered a placebo. The two samples are mutually independent and 
+Xi ∼N(µX, σ2 ) and Zi ∼N(µZ, σ2 ), where σ2 and σ2 are known. 
+X
+Z
+X
+Z 
+(a) Suppose you want to test H0 : µX = µZ against HA : µZ > µX. Give the variance of the diﬀerence 
+in sample means X¯n1 −Z¯n2, and construct a test based on X¯n1 −Z¯n2 at a signiﬁcance level 
+α = 0.05. 
+(b) Derive the power of this test as a function of µX −µZ. How does the power depend on the 
+¯
+¯ 
+variance of Xn1 −Zn2? 
+(c) Suppose you can allocate a total of n subjects to a treatment group of size n1 = γn and a control 
+group of size n2 = (1 −γ)n. Depending on the ratio c := σX , what is the optimal fraction γ of 
+σZ 
+subjects you should allocate to treatment? If σ2 > σ2 , should you allocate more or less than half 
+X
+Z
+of the n subjects to the treatment group? 
+2 

@@ -1,0 +1,215 @@
+{
+ "id": "20261004-125152-control-1",
+ "emitida": "2026-10-04T12:51:52",
+ "ramo": "Macroeconomía II",
+ "evaluacion": "Control 1",
+ "tipo": "Control",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-10-07",
+ "fecha_provisional": false,
+ "profesor": "Droller",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "25248b30713ab9115de97c545e9ddd50e0ae87cd",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1",
+  "U2",
+  "U3"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [],
+  "ramo": []
+ },
+ "n_clases": 1,
+ "fuerza": "débil: sin historia",
+ "sen": {
+  "n_clases": 1,
+  "ultima_clase": null,
+  "tiempo": {
+   "U1": 0.67,
+   "U2": 0.18,
+   "U5": 0.15
+  },
+  "claves": {
+   "U1": 1,
+   "U2": 1,
+   "U5": 0
+  },
+  "ultima": {},
+  "dichos": [
+   {
+    "texto": "Después lo vamos a usar y va a quedar más práctico cuando les pongamos preguntas.",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": null
+   }
+  ]
+ },
+ "q_pos": null,
+ "incierto": false,
+ "hash_temario": "42d9d33ec489aa149d8e43dacc2e1ad8e0682302",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 0.7906,
+    "e": 39.3275,
+    "e_cond": 49.7439,
+    "q10": 0.0,
+    "q90": 75.0
+   },
+   "U2": {
+    "p": 0.6491,
+    "e": 28.0925,
+    "e_cond": 43.2792,
+    "q10": 0.0,
+    "q90": 75.0
+   },
+   "U3": {
+    "p": 0.713,
+    "e": 32.58,
+    "e_cond": 45.6942,
+    "q10": 0.0,
+    "q90": 75.0
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 0.7882,
+    "e": 44.7575,
+    "e_cond": 56.7844,
+    "q10": 0.0,
+    "q90": 100.0
+   },
+   "U2": {
+    "p": 0.5255,
+    "e": 23.5275,
+    "e_cond": 44.7716,
+    "q10": 0.0,
+    "q90": 75.0
+   },
+   "U3": {
+    "p": 0.6432,
+    "e": 31.715,
+    "e_cond": 49.3081,
+    "q10": 0.0,
+    "q90": 75.0
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 0.7408,
+    "e": 51.2775,
+    "e_cond": 69.2191,
+    "q10": 0.0,
+    "q90": 100.0
+   },
+   "U2": {
+    "p": 0.348,
+    "e": 19.0725,
+    "e_cond": 54.806,
+    "q10": 0.0,
+    "q90": 75.0
+   },
+   "U3": {
+    "p": 0.5055,
+    "e": 29.65,
+    "e_cond": 58.6548,
+    "q10": 0.0,
+    "q90": 100.0
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 0.4502,
+  "U2": 0.2334,
+  "U3": 0.3164
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 0.3333,
+    "U2": 0.3333,
+    "U3": 0.3333
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 0.3333,
+    "U2": 0.3333,
+    "U3": 0.3333
+   }
+  ],
+  [
+   "Droller",
+   {
+    "U1": 0.3333,
+    "U2": 0.3333,
+    "U3": 0.3333
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 0.4502,
+    "U2": 0.2334,
+    "U3": 0.3164
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 1.4228
+  },
+  "U2": {
+   "clase": 0.7374
+  },
+  "U3": {}
+ }
+}

@@ -1,0 +1,58 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+Problem Set #6 
+14.30 - Intro. to Statistical Methods in Economics 
+Instructor: Konrad Menzel 
+Due: Tuesday, April 7, 2009 
+Question One 
+Let X be a random variable that is uniformly distributed on [O,1] (i.e. f (x) = 1 on that 
+interval and zero elsewhere). In Problem Set #4, you use the "2-stepn/CDF technique and 
+the transformation method to determine the PDF of each of the following transformations, 
+Y = g(X). Now that you have the PDFs, compute (a) IE[g(X)], (b) g(IE[X]), (c) Var(g(X)) 
+and (d) g(Var(X)) for each of the following transformations: 
+1. Y = xi, fY(y) = 4y3 on [O, 11and zero otherwise. 
+2. Y = epX, fy(y) = on [a,l]and zero otherwise. 
+3. Y = 1- e- X , fv(y) = --
+1 on [0,l 
+1-Y  
+- !] 
+and zero otherwise. 
+4. How does (a) IE[g(X)] compare to (b) g(IE[X]) and (c) Var(g(X)) to (d) g(Var(X)) 
+for each of the above transformations? Are there any generalities that can be noted? 
+Explain. 
+Question Two 
+Compute the expectation and the variance for each of the following PDF's. 
+1. fX(x) = axa-', 0 < x < 1,a > 0. 
+1
+2. fx(x) = , 
+x = l , 2 , .. . , n, where n is an integer. 
+Question Three 
+Suppose that X , Y, and Z are independently and identically distributed with mean zero and 
+variance one. Calculate the following: 
+1. IE[3X+ 2Y + Z] 
+Question Four 
+Simplify the following expressions for random variables X and Y and scalar constants a,b E 
+R: 
+Question Five 
+(BainIEngelhardt p. 190) 
+Suppose X and Y are continuous random variables with joint PDF f (x, y) = 4(x - xy) 
+if 0 < x < 1and 0 < y < 1,and zero otherwise. 
+1. Find E[X2Y]. 
+2. Find E[X - Y]. 
+3. Find Var(X - Y). 
+4. What is the value of the correlation coefficient, pxy = 
+Cov(X,Y) , of X and Y? 
+d v a r ( ~ ) v a r ( ~ ) 
+5. What is E[Ylx]? 
+Question Six 
+(BainIEngelhardt p. 191) 
+Let X and Y have joint pdf f (x, Y) = e-Y if 0 < x < y < co and zero otherwise. Find 
+E[XIYI. 
+Question Seven 
+Let X be a uniform random variable defined over the interval (a, b), i.e. f (x) = A. The kth 
+central moment of X is defined as pk = E[(X- IEIX])k].The standardized central moment 
+is defined as 4.Find an expression for the kth standardized central moment of X. 
+( ~ 2 1 2 

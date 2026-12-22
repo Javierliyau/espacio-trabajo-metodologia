@@ -1,0 +1,75 @@
+14.01 Fall 2010 
+Problem Set 5 
+1. (24 points) You manage a factory that produces cans of peanut butter.  The current market price is 
+$10/can, and you know the following about your costs: 
+MC(5) = 10, 
+ATC(5) = 6  
+MC(4) = 4, 
+ATC(4) = 4  
+(a) (8 points) A case of food poisoning breaks out due to your peanut butter, and you lose a lawsuit 
+against your company. As punishment, Judge Judy decides to take away all of your proﬁts, and 
+considers the following two options to be equivalent: 
+i. Pay a lump sum in the amount of your proﬁts. 
+∗
+ii. Impose a tax of $[P − AT C(q ∗)] per can, since that is your current proﬁt per can, where q 
+is the proﬁt maximizing output before the lawsuit.  
+Explain brieﬂy why she is right or wrong.  
+(b) (8 points) Judge Judy gives you the option of choosing either plan. Which plan would you choose? 
+Provide intuition. Hint: a clear diagram may be helpful. 
+(c) (8 points) In the following year, you ﬁnally pay oﬀ the court ordered  amount and everything 
+returns to normal. However, an employee tells you that at current levels of production, actual 
+costs are double what you initially thought. After carefully looking at the cost information, you 
+decide to continue producing the exact same amount. Could you still be maximizing proﬁts? 
+Problem 1 courtesy of Edward Cho. Used with permission. 
+2. (32 points) Some questions about short-term and long-term costs: 
+(a) (8 points) What is the relationship between the long-run average cost curve and the short-run 
+average cost curve? Please show graphically. 
+(b) (8 points) What algebraic condition describes a ﬁrm that is at an output level that maximizes its 
+proﬁts, given its capital in the short-term? 
+(c) (8 points) What two algebraic conditions describe a ﬁrm that is at a capital level that minimizes 
+its costs in the long-term? 
+(d) (8 points) If  a ﬁrm is characterized by short-run marginal cost that is greater than long-run 
+marginal cost and short-run average cost greater than long-run average cost, how should it change 
+its capital level in the long-run to minimize costs? 
+Problem 2 by MIT OpenCourseWare. 
+3. (6 points) Suppose, in the short run, the output of widgets is supplied by 100 identical competitive 
+ﬁrms, each having a cost function: 
+cs(y) = 1 y 3 + 2 
+3 
+The demand for widgets is given by: 
+y d(p) = 6400/p 
+1 
+2 
+(a) (3 points) Obtain the short run industry supply function for widgets. 
+(b) (3 points) Obtain the short run equilibrium price of widgets, and the output of widgets supplied 
+by each ﬁrm. 
+4. (22 points) Sebastian owns a coﬀee factory in Argentina. His production function is: 
+F (K, L) = (K − 1) 
+1
+1 
+4 L 4 
+Consider the cost of capital to be r and the wage to be w. Both inputs are variable, and Sebastian 
+faces no ﬁxed costs. 
+1 
+(a) (2 points) What is the MRT S of labor for capital? 
+(b) (5 points) What  are Sebastian’s input demands, conditional on the quantity (q) he wants to 
+produce? [Hint: Treat w and r as parameters.] 
+2
+(c) (3 points) Show that Sebastian’s long run cost function is C(q) = r + 2(wr) 2
+1 q . 
+(d) (5 points) What is the supply function of Sebastian’s ﬁrm? 
+Consider now that r = 4, w = 1, and that the market demand for coﬀee is Qd = 20 − P . There are 7 
+other companies operating in this market, all with cost structures identical to Sebastian’s company. 
+(e) (6 points) What is the aggregate supply in this market? 
+(f) (6 points) Calculate the equilibrium price, aggregate quantity sold, quantity sold by each ﬁrm, 
+and economic proﬁt of each ﬁrm. 
+(g) (5 points) Can this be a long run equilibrium?  Why? How will the supply side of the market 
+adjust in the long run? 
+(h) (6 points) What is going to be the price in the long run? How many ﬁrms will be present in this 
+market in the long run? How much will each ﬁrm produce? 
+2 
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.01SC Principles of Microeconomics 
+Fall 2011 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 

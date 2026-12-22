@@ -1,0 +1,198 @@
+14.02 - Principles of Macroeconomics 
+Quiz 1 
+Spring 2023 
+. 
+EXAM RULES – READ CAREFULLY: 
+• Problem 1 A contains 10 true/false questions about various topics covered in the course so 
+far, Problem 1 B contains a short question about national accounts, and Problem 2 
+contains four parts A,B,C and D about the IS-LM model. This quiz will be graded on a 
+100-point scale, according to the breakdown specified below. 
+• Please write your answer below each question in the space provided, and do not remove 
+the staple. 
+• Please write your name on every page. 
+• Read the questions carefully and keep your answers short and to the point. Points will be 
+deducted for ambiguous or illegible answers, while partial credit will be assigned in case of 
+a mistake carried over from earlier to later parts of the same problem. 
+• For Problem 1 A, you are not required to explain your answers. Explanations will not be 
+taken into consideration when grading. 
+• You will be asked to draw a graph. Please make sure to always label axes and curves, add 
+arrows to denote shifts in the relevant curves, and mark the axes in the locations 
+corresponding to equilibrium. 
+• By signing below, you agree to comply with the MIT honor code and one additional rule 
+specific to this quiz: No discussing the quiz with anyone until after the quiz. 
+• Good luck! 
+NAME: _____________________ 
+MIT ID: _____________________ 
+SIGNATURE: _____________________ 
+NAME: _______________________________________ 
+2 
+Problem 1 [33 Points] 
+A) True or false? [30 Points] 
+(Just answer “true” or “false” – no need to provide an explanation.) 
+1. [3 points] The unemployment rate is the ratio of the total number of employed people and the 
+total population. 
+2. [3 points] All else equal, if two firms merge, GDP does not change. 
+3. [3 points] At the natural rate of unemployment, the price level equals the expected price level. 
+4. [3 points] If markups rise, then the natural rate of unemployment decreases. 
+5. [3 points] In an open market operation the central bank changes the supply of money by 
+buying or selling bonds in the bond market. 
+6. [3 points] The higher the interest rate, the higher the price of a bond today. 
+7. [3 points] Consider an economy in which there are two firms, a wheat producer that grows 
+wheat and a bread company that produces bread. In a given year, their respective input costs 
+and sales are: 
+Wheat producer 
+Bread company 
+Revenue from sales 
+$300 
+Revenue from sales 
+$500 
+Expenses 
+$250 
+Expenses 
+$450 
+Wages 
+$250 
+Wheat purchases 
+$250 
+Wages  
+$200     d 
+Profits 
+ 
+ 
+$50 
+Profits 
+$50 
+In this economy, nominal GDP is $100. 
+8. [3 points] The real interest rate is always lower than the nominal interest rate. 
+NAME: _______________________________________ 
+3 
+9. [3 points] Suppose investment is exogenously fixed. All else equal, if saving increases due to a 
+decline in autonomous consumption, then equilibrium output must decrease. 
+10. [3 points] Consider the Basic IS-LM model where investment, government spending, and taxes 
+are exogenous. If the marginal propensity to consume out of disposable income is 0.5, then a 
+one-unit increase in investment leads to a 2 unit increase in equilibrium output. 
+B) Computing Real GDP Growth [3 Points] 
+Consider an economy in which there are three goods produced: hamburgers, hand sanitizer. The 
+following table gives the prices and quantities produced of the two goods for 2021 and 2022: 
+2021 
+2022 
+Price Quantity 
+Price Quantity 
+Hand sanitizer 
+1 
+2 
+2 
+4 
+Hamburgers 
+2 
+3 
+4 
+3 
+Compute real GDP for each year, using 2021 as the base year. What’s the growth rate in real 
+GDP between 2021 and 2022? 
+NAME: _______________________________________ 
+4 
+Problem 2: IS-LM Model [67 points] 
+A) Money Demand [8 points] 
+Assume that the demand for money (𝑀), the sum of currency and transaction balances, in the US 
+can be described by 
+𝑀 = 𝛾 ⋅ ($𝑌) ⋅ (1 − 𝑖) 
+where $𝑌 is nominal GDP, 𝑖 is the nominal interest rate, and 𝛾 is a parameter which shifts the 
+money demand curve. 
+1. [4 points] Explain why this demand function depends on 𝑖, the nominal interest rate, rather 
+than 𝑟, the real interest rate. 
+2. [4 points] If the supply of money equals $5 trillion, nominal GDP is $10 trillion, 𝛾 = 1, and 
+money supply equals money demand, what will the nominal interest rate be? 
+NAME: _______________________________________ 
+5 
+B) Shock to Investment in the Basic IS-LM Model [24 points] 
+Consider the following basic IS-LM model: 
+𝑌 = 𝑍 
+𝑍 = 𝐶 + 𝐼 + 𝐺 
+𝐶 = 𝑐 + 𝑐(𝑌 − 𝑇) 
+𝐼 = 𝑏 + 𝑏 𝑌 − 𝑏𝑖 
+𝑖 = 𝑖 
+where 𝐶 is consumption, 𝐼 is investment, 𝐺 is government spending, 𝑇 is taxes and 𝑖 is the nominal 
+interest rate. Assume that the central bank sets the nominal interest rate 𝑖 = 𝑖, and that 𝑇 and 𝐺 
+are exogenous. Parameters (𝑐, 𝑐 , 𝑏, 𝑏 , 𝑏) are positive; 𝑐 , 𝑏 < 1; and 𝑐 + 𝑏 < 1. 
+1. [4 points] Solve for equilibrium output 𝑌 as a function of the policy variables 𝑖, 𝐺, 𝑇 and the 
+various parameters. 
+NAME: _______________________________________ 
+6 
+2. [8 points] Holding all else constant, how much does output change in response to a one unit 
+increase in government spending, 𝐺? Holding all else constant, how much does output change 
+in response to a one unit increase in the target interest rate, 𝑖? 
+3. [8 points] Suppose that firms become more cautious and reduce their investment spending, so 
+the intercept term in the investment equation falls from 𝑏 to 𝑏 − 𝛿, for some 𝛿 > 0. 
+NAME: _______________________________________ 
+7 
+How much does output change as a result of this shock to investment? Provide an algebraic 
+answer in terms of the various parameters of the economy. 
+Graph the IS and LM curves and equilibrium both before and after this shock. Make sure to 
+label the axes, the equilibrium level of output before the shock 𝑌
+∗ , and the equilibrium level of 
+output after the shock 𝑌
+∗ . 
+4. [4 points] Building on part 3, if the government wants to ensure output is unchanged from its 
+initial level (𝑌
+∗) even though investment has declined, how much should it adjust taxes in 
+response to this shock? 
+NAME: _______________________________________ 
+8 
+C) Taxation and Budget Balance in the Basic IS-LM Model [13 points] 
+We now suppose that the government sets a tax schedule given by 𝑇 = 𝑡 + 𝑡𝑌, where 𝑡 and 𝑡 
+are positive parameters. Moreover, assume that the government adjusts government spending 𝐺 to 
+balance the budget, i.e. the government sets 𝐺 = 𝑇. In this case our IS-LM model is given by the 
+following system of equations 
+𝑌 = 𝑍 
+𝑍 = 𝐶 + 𝐼 + 𝐺 
+𝐶 = 𝑐 + 𝑐(𝑌 − 𝑇) 
+𝐼 = 𝑏 + 𝑏 𝑌 − 𝑏𝑖 
+𝑇 = 𝑡 + 𝑡𝑌 
+𝐺 = 𝑇 
+𝑖 = 𝑖 
+where 𝐶 is consumption, 𝐼 is investment, 𝐺 is government spending, 𝑇 is taxes and 𝑖 is the nominal 
+interest rate. Assume that the central bank sets the nominal interest rate 𝑖 = 𝑖. The parameters 
+(𝑐, 𝑐 , 𝑏, 𝑏 , 𝑏, 𝑡, 𝑡) are positive and satisfy 𝑐 + 𝑏 + 𝑡 < 1 + 𝑐𝑡 . 
+1. [8 points] Solve for equilibrium output Y as a function of 𝑖 and various parameters. 
+NAME: _______________________________________ 
+9 
+2. [5 points] Suppose the government increases 𝑡 by one unit. What will be the impact on 
+equilibrium output, Y? Does equilibrium output increase? Explain your answer. 
+D) Financial Shock in the Extended IS-LM Model [22 points] 
+Consider the following extended IS-LM model: 
+𝑌 = 𝑍 
+𝑍 = 𝐶 + 𝐼 + 𝐺 
+NAME: _______________________________________ 
+10 
+𝐶 = 𝑐 + 𝑐(𝑌 − 𝑇) 
+𝐼 = 𝑏 + 𝑏 𝑌 − 𝑏(𝑖 − 𝜋 + 𝑥) 
+𝑖 = 𝑖 
+where 𝐶 is consumption, 𝐼 is investment, 𝐺 is government spending, 𝑇 is taxes, 𝑖 is the nominal 
+interest rate, 𝜋 is expected inflation and 𝑥 is the risk premium. We assume that the central bank 
+sets the nominal interest rate 𝑖 = 𝑖, and that 𝑇 and 𝐺 are exogenous. Parameters (𝑐, 𝑐 , 𝑏, 𝑏 , 𝑏) 
+are positive and satisfy 𝑐 + 𝑏 < 1. 
+1. [4 points] Solve for equilibrium output 𝑌 as a function of the policy variables 𝑖, 𝐺, 𝑇, expected 
+inflation 𝜋 , the risk premium 𝑥, and the various parameters. 
+2. [6 points] Suppose expected inflation rises by one unit. What is the impact of this change on 
+the equilibrium level of investment? What is the effect on the equilibrium level of 
+consumption? 
+NAME: _______________________________________ 
+11 
+3. [8 points] Suppose the risk premium 𝑥 increases by one unit. By how much does aggregate 
+output change? Plot aggregate demand 𝑍 as a function of 𝑌 and the equilibrium condition 𝑍 = 
+𝑌 both before and after the shock. Make sure to label the axes, the equilibrium level of output 
+before the shock 𝑌
+∗ , and the equilibrium level of output after the shock 𝑌
+∗ . 
+NAME: _______________________________________ 
+12 
+4. [4 points] Suppose the risk premium 𝑥 increased by 0.1 units and the nominal interest rate 𝑖 is 
+equal to 0.01. What problem will the central bank face if it tries to adjust the nominal interest 
+rate 𝑖 so that this shock has no effect on equilibrium output? Explain briefly why this problem 
+arises. 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.02 Principles of Macroeconomics 
+Spring 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

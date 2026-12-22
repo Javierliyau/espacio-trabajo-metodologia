@@ -1,0 +1,265 @@
+Massachusetts Institute of Technology 
+Department of Economics 
+14.01 Principles of Microeconomics 
+Final Exam 
+Last Name (Please print): 
+______________ 
+First Name: 
+______________ 
+Instructions. Please read carefully. 
+The exam has a total of 173 points. Answers should be as concise as possible. This is a 
+closed book exam. You are not allowed to use notes, equation sheets, books or any other aids. 
+You are not allowed to use calculators. You must write your answers in the space provided 
+between questions. Fractional answers are permissible in any part of this exam. DO NOT 
+attach additional sheets of paper. This exam has 22 pages (17 pages + 5 blank pages for 
+scratch work) 
+DO NOT WRITE IN THE AREA BELOW: 
+Question 1 
+__/48 
+Question 2 
+__/20 
+Question 3 
+__/45 
+Question 4 
+__/40 
+Question 5 
+__/20 
+Total 
+__/173 
+1  
+1. True/False/Uncertain and Short Questions (48 points) 
+In this section, write whether each statement is true, false or uncertain or answer the 
+question that is posed. You should fully explain your answer, including diagrams where 
+appropriate. Points will be given based on your explanation. 
+(a) (4 points) A uniform pricing monopolist has an upward sloping MC curve. Claim: a 
+price ceiling set below the monopoly price will increase welfare relative to the monopoly 
+outcome (assume the monopolist does not shut down). 
+(b) (4 points) A large box of paper towels which will last you 2 years is on deep discount 
+at Wal-Mart, saving you $1 per roll. Claim: a rational consumer who has perfectly 
+inelastic demand for paper towels should always purchase this large box instead of 
+paying a higher price for individual paper towel rolls. 
+2  
+(c) (4 points) In an oligopolistic market with identical rms, the market price is higher 
+when there are two rms in the market than when there are 100 rms in the market. 
+(d) (4 points) The government of a developing country is worried about the adverse eect 
+that the high interest rate in the economy has on investment. Claim: Since a low 
+interest rate makes more projects have positive NPV, investment in this economy will 
+increase if the government imposes an interest rate cap. 
+3  
+(e) (8 points) There are three individuals in society: Bob, Milton and Paul. There are 
+three possible social states which result in dierent utility levels for the three individ- 
+uals: 
+Bob 
+Milton 
+Paul 
+A 
+12 
+50 
+10 
+B 
+20 
+20 
+20 
+C 
+15 
+15 
+15 
+Are the following True/False/Uncertain? Explain. 
+(i) No government would choose social state C. 
+(ii) There is a government election in this society and there are two candidates: a 
+Rawlsian and an Utilitarian government candidates. Claim: In a democratic election 
+(majority win election) a Utilitarian candidate will be elected since more individuals 
+in this society prefer the Utilitarian candidate. 
+(f) (8 points) Jon spends his entire budget on espresso and gasoline. You have the fol- 
+lowing data on his choices: 
+Table 1: Jon's budget 
+Price/ 
+Price/ 
+Gallons 
+Shots 
+Total 
+gallon gasoline 
+shot espresso 
+purchased 
+purchased 
+income 
+February 
+2 
+1 
+9 
+4 
+22 
+March 
+5/2 
+3/4 
+10 
+8 
+31 
+April 
+3 
+1/2 
+8 
+14 
+31 
+4  
+Assume Jon's preferences are monotone, the same over the three months, and that he 
+has no way to save or borrow across periods. Are Jon's choices consistent with utility 
+maximization? 
+(g) (4 points) Marco's monthly income is $1000. He spends 40% of his income on food and 
+the rest on buying designer clothes. The City Council thinks it is unfair that people 
+spend more than 35% of their income for food. In order to lower the proportion of 
+income going to food, the City Council gives Marco $200. Claim: given that Marco's 
+income elasticity of food is 2, the City Council accomplishes its goal. 
+5  
+(h) (4 points) Venus Williams likes both tennis rackets and tennis shoes. She has many 
+of both. Her marginal rate of substitution (MRS) of rackets for shoes is 3, meaning 
+that given the opportunity, she is willing to trade 3 tennis rackets for 1 pair of shoes, 
+or vice versa. Unused rackets and shoes may be returned to the local sporting goods 
+store for a refund. The current price for a racket is $200 and the price for a pair of 
+shoes is $100. Claim: Venus can make herself better o by trading in some tennis 
+rackets in return for some shoes at the market rate. 
+(i) (4 points) Suppose that there are two types of drivers: speeders and slowpokes. Speed- 
+ers are more likely to have accidents, and have expected costs of $5,000 a year in car 
+repair bills. Slowpokes on the other hand have expected costs of only $100 a year. Sup- 
+pose further that speeders are risk-loving and that slowpokes are risk-averse. Claim: 
+a (risk-neutral) private car insurance company will insure only slowpokes even if there 
+are no asymmetric information or moral hazard problems in this market. 
+6  
+( 
+(j) (4 points) Please outline the pros and cons of the U.S. adopting a tax system with a  
+heavier reliance on a consumption tax.  
+2. Uncertainty (20 points)  
+An economy has two agents, Bill and Bob. Bill has $110, and Bob has $200. Utility of  
+agents in this economy is characterized by the following function of income:  
+log(y − 60)  if y < 160  
+U = u(y) =  
+1  y 
+if y ≥ 160 
+80 
+The minimum level of income possible in this economy is 60. 
+Each agent is about to choose a new business venture, and has a choice between project A 
+and project B. Neither project requires any investment up front. Project A yields revenues 
+of 20 with probability  1 and revenues of -10 with probability  1 . Project B yields revenues 
+2
+2  
+of 4 with probability one-half and revenues of 5 with probability one-half. Throughout this 
+problem, assume that fractional income is possible. 
+(a) (5 points) Which project would each agent choose? Provide intuition for your answer. 
+7  
+(b) (5 points) If Bill and Bob each choose an investment project each year and receive 
+the associated income for 20 years, will the expected gap in their incomes be larger or 
+smaller at the end of this period than it was initially? How does this relate to attitudes 
+toward risk? You do not need to calculate income over 20 years, just provide intuition. 
+8  
+(c) (10 points) Now, assume that there is a job available that provides xed wage income. 
+What salary would the job have to provide in order to induce Bill to take the job 
+rather than entering a new business venture? What salary would the job have to 
+provide in order to induce Bob to take the job? Which is higher, and why? Algebraic 
+expressions are acceptable as answers. 
+3. Costs and oligopoly (45 points) 
+A rm produces output q using capital and labor inputs according to the production func- 
+tion: 
+q = f(K, L) = 4K + 2L 
+Capital and labor are both supplied in perfectly elastic input markets at prices of r = 4 
+and w = 4. 
+(a) (5 points) Draw a representative set of isoquants for this rm. On the same graph, 
+draw and label the rm's expansion path at these prices of capital and labor. 
+9  
+(b) (5 points) Find the factor demands for capital and labor as functions of output.  
+(c) (6 points) Derive an expression for the rm's total cost as a function of q.  
+10  
+(d) (8 points) Suppose that in this market, our original rm competes with one other 
+identical rm, and that both rms set their quantities at the same time. Furthermore, 
+inverse demand for q is given by p = 7 − q. Regardless of what you found in part 
+(c), you should now assume that both rms produce at a constant marginal cost of 
+1. Find the equilibrium price as well as the quantities and prots for each of these 
+duopolists. 
+(e) (6 points) What is the maximum amount that an outside investor would be willing to 
+pay to purchase one of these rms? Explain. 
+11  
+(f) (8 points) What is the maximum amount that duopolist A would pay to acquire rm 
+B before quantities are set? Explain intuitively why rm B is worth more to its 
+competitor than to an outside investor. 
+(g) (7 points) Suppose instead that the two rms were competing on price, a la Bertrand. 
+How much would an outside investor be willing to pay for rm B? How much would 
+rm A have paid? 
+12  
+4. Labor supply and income and substitution eects (40 points) 
+There are three periods, t = 0, 1, 2. In t = 1 Mary maximizes her utility over leisure and 
+consumption given the following function: 
+1  
+1  
+2 
+U1(N1, C1) = N1
+2
+ 
+ C 1 
+subject to the following budget constraint: 
+C1 + w1N1 = 24w1 
+where w1 = 10. Note the price of the consumption good is assumed to be one in all periods. 
+After she has made this decision, in t = 2 she maximizes this utility function: 
+1  
+2  
+U2(N2, C2) = N2
+3
+ 
+ C 2 
+3 
+subject to the following budget constraint: 
+C2 + w2N2 = 24w2 
+where w2 = 20. 
+(a) (6 points) For t = 1, 2 calculate Mary's choice of leisure and consumption in each 
+period. 
+(b) (6 points) For t = 1, provide economic intuition for the income and substitution eects 
+of a wage increase on leisure. Can you say anything about the relative magnitudes of 
+these income and substitution eects? 
+13  
+(c) (7 points) Go back to your solution in part (a). If the interest rate is 10% per period, 
+what is the present value of her consumption in t = 0? Please use 0.9 and 0.8 as 
+approximations for 1/(1.1) and 1/(1.1)2 respectively. 
+(d) (7 points) Mary now has the option of obtaining additional job training in t = 0 at an 
+investment cost of $200. As a result, her wage rate increases in t = 1 to w1 = 20 and in 
+t = 2 to w2 = 30. Calculate the net present value of this investment on consumption. 
+Consider only the value of consumption (and not the value of leisure). 
+14  
+(e) (7 points) For more general utility functions, when will the net present value of the 
+investment on consumption from part (d) likely be negative? Use income and substi- 
+tution eects in your explanation. 
+(f) (7 points) Does Mary have a Laer curve for income taxes (as opposed to consumption 
+taxes)? 
+15  
+5. Trade and price discrimination (20 points) 
+A U.S. pharmaceutical rm sells its patent-protected drug Levemir in the U.S. and E.U. 
+markets. The domestic demand function is QUS = 120 − 2pUS , and the E.U. demand 
+function is QEU = 60 − pEU , where all prices are measured in U.S. dollars and quantity is 
+measured in vials. The rm's marginal cost is MC = 10 in both countries. 
+(a) (6 points) Initially, the U.S. and E.U. governments prevent resale of Levemir. What are 
+the rm's optimal pUS and pEU ? (The same price has to be charged to all consumers 
+in the U.S. market and all consumers in the E.U. market.) How many vials does it 
+sell in the U.S. and E.U. markets? 
+(b) (6 points) Now assume that the U.S. and E.U. governments permit resales and per unit 
+transportation and other transaction costs are negligible, so that the pharmaceutical 
+monopoly can no longer price discriminate. What price will the rm charge and how 
+many vials will it sell in the U.S. and in the E.U. markets? 
+16  
+(c) (8 points) Use one graph for the U.S. market and one graph for the E.U. market to 
+show the welfare impacts of the policy change in (b). What happens to consumer 
+and producer surplus in each nation? Overall, is this a social welfare improvement or 
+reduction? Please provide intuition for the overall welfare impact. 
+END OF EXAM  
+17  
+BLANK PAGE  
+18  
+BLANK PAGE  
+19  
+BLANK PAGE  
+20  
+BLANK PAGE  
+21  
+BLANK PAGE  
+22  
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.01SC Principles of Microeconomics 
+Fall 2011 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 

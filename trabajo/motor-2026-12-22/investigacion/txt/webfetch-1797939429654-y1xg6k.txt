@@ -1,0 +1,2111 @@
+Combining and Extremizing Real-Valued Forecasts
+Ville A. Satop¨a¨a and Lyle H. Ungar∗
+Abstract
+The weighted average is by far the most popular approach to combining multiple fore-
+casts of some future outcome. This paper shows that both for probability or real-valued
+forecasts, a non-trivial weighted average of different forecasts is always sub-optimal. More
+speciﬁcally, it is not consistent with any set of information about the future outcome even
+if the individual forecasts are. Furthermore, weighted averaging does not behave as if it
+collects information from the forecasters and hence needs to be extremized, that is, sys-
+tematically transformed away from the marginal mean. This paper proposes a linear ex-
+tremization technique for improving the weighted average of real-valued forecasts. The
+resulting more extreme version of the weighted average exhibits many properties of opti-
+mal aggregation. Both this and the sub-optimality of the weighted average are illustrated
+with simple examples involving synthetic and real-world data.
+Keywords: Information aggregation, Linear opinion pool, Model averaging, Partial in-
+formation, Reliability, Weighted average
+∗Ville A. Satop¨a¨a is a Doctoral Candidate, Department of Statistics, The Wharton School of the University
+of Pennsylvania, Philadelphia, PA 19104-6340 (e-mail: satopaa@wharton.upenn.edu); Lyle H. Ungar is a Com-
+puter Scientist, Department of Computer and Information Science, University of Pennsylvania, Philadelphia, PA
+19104-6309 (e-mail: ungar@cis.upenn.edu). This research was supported by a research contract to the Univer-
+sity of Pennsylvania and the University of California from the Intelligence Advanced Research Projects Activity
+(IARPA) via the Department of Interior National Business Center contract number D11PC20061. The U.S. Gov-
+ernment is authorized to reproduce and distribute reprints for Government purposes notwithstanding any copyright
+annotation thereon. Disclaimer: The views and conclusions expressed herein are those of the authors and should
+not be interpreted as necessarily representing the ofﬁcial policies or endorsements, either expressed or implied, of
+IARPA, DoI/NBC, or the U.S. Government.
+1
+arXiv:1506.06405v2  [stat.ME]  25 Sep 2015
+1. INTRODUCTION
+Policy-makers often consult human or/and machine agents for forecasts of some future out-
+come. For instance, multiple economics experts may provide quarterly predictions of gross
+domestic product (GDP). Typically it is not possible to determine ex-ante which expert will be
+the most accurate, and even if this could be done, heeding only the most accurate expert’s ad-
+vice would ignore a potentially large amount of relevant information that is being contributed
+by the rest of the experts. Therefore a better alternative is to combine the forecasts into a single
+consensus forecast that represents all the experts’ advice. The policy-makers, however, can
+choose to aggregate the forecasts in many different ways. The ﬁnal choice of the combination
+rule is crucial because it often decides how much of the experts’ total information is incorpo-
+rated and hence how well the consensus forecast performs in terms of predictive accuracy.
+Possibly because of its simplicity and intuitive appeal, the most popular approach to com-
+bining forecasts is the weighted average, sometimes also known as the linear opinion pool.
+This technique has a long tradition, with many empirical studies attesting to its beneﬁts (see,
+e.g., Bates and Granger 1969; Clemen 1989; Armstrong 2001). Even though the average fore-
+cast does not always outperform the best single forecaster (Hibon and Evgeniou, 2005), it is
+still considered state-of-the-art (Elliott and Timmermann, 2013) in many ﬁelds, including eco-
+nomics (Blix et al., 2001), weather forecasting (Raftery et al., 2005), political science (Graefea
+et al., 2014), and many others. In this paper, however, we show that non-trivial weighted av-
+eraging is suboptimal, and propose a simple transformation to improve it. A more detailed
+description of the contributions is given below.
+In practice forecasts are typically either real-valued or probabilities of binary events, such
+as rain or no rain tomorrow. Ranjan and Gneiting (2010) focus on the latter and explain how
+the quality of a probability forecast (individual or aggregate) is typically measured in terms
+of reliability and resolution (sometimes also known as calibration and sharpness, respectively).
+Reliability describes how closely the conditional event frequencies align with the forecast prob-
+2
+abilities. Resolution, on the other hand, measures how far the forecasts are from the naive
+baseline forecast, that is, the marginal event frequency. A forecast that is reliable and highly
+resolute is very useful to the policy-maker because it is both accurate and close to the most
+conﬁdent values of zero and one. Therefore a well-established goal in probability forecasting
+is to maximize resolution subject to reliability (Murphy and Winkler, 1987; Gneiting et al.,
+2007).
+Strikingly, Ranjan and Gneiting (2010) prove that any non-trivial weighted average of two
+or more different, reliable probability forecasts is unreliable and lacks resolution. In particular,
+they explain that such a weighted average is under-conﬁdent in a sense that it is overly close
+to the marginal event frequency. This result is an important contribution to the probability
+forecasting literature in part because it points out a dramatic shortcoming of methodology that
+is used widely in practice. However, the authors neither provide a principled way of addressing
+the shortcoming nor interpret potential causes of the under-conﬁdence.
+The ﬁrst step towards addressing these issues and improving the general practice of aggre-
+gation is to understand what is meant by principled aggregation. This topic was discussed by
+Satop¨a¨a et al. (2015a,b) who propose the partial information framework as a general platform
+for modeling and combining forecasts. Under this framework, the outcome and the forecasts
+share a probability space but without any restrictions on their dependence structure. Any fore-
+cast heterogeneity is assumed to stem purely from information available to the forecasters and
+how they decide to use it. For instance, forecasters studying the same (or different) articles
+about the state of the economy may use distinct parts of the information and hence report dif-
+ferent predictions of the next quarter’s GDP. Even though, to date, this framework has been
+mainly used for constructing new aggregators, it also offers an ideal environment for analyz-
+ing other, already existing, aggregation techniques. No previous work, however, has used it to
+study weighted averaging of probability or real-valued forecasts.
+The ﬁrst contribution of this paper leaves the type of forecasts unspeciﬁed and analyzes the
+3
+weighted average of any univariate forecasts under the partial information framework. The re-
+sults are general and encompass both probability and real-valued forecasts. First, the aforemen-
+tioned result in Ranjan and Gneiting (2010) is generalized to any type of univariate forecasts.
+This result shows, for instance, that any non-trivial weighted average of reliable predictions
+about the next quarter’s GDP is both unreliable and under-conﬁdent. Second, some general
+properties of optimal aggregation are enumerated. This leads to an original point of view on
+forecast aggregation, general, yet intuitive, descriptions of well-known properties such as reli-
+ability and resolution, and an introduction of a new property, called variance expansion, that
+is associated with aggregators whose variance is never less than the maximum variance among
+the individual forecasts. Such aggregators are called expanding and can be considered to col-
+lect information from the individual forecasters. Showing that a non-trivial weighted average is
+never expanding leads to a mathematically precise yet easy-to-understand explanation of why
+weighted averages tend to be under-conﬁdent. This reasoning suggests that under-conﬁdence
+is not unique to the class of weighted averages but extends to many other measures of central
+tendency, such as the median, that also tend to reduce variance.
+In probability forecasting the under-conﬁdence of a simple aggregator, such as the average
+or median, is typically alleviated by a heuristic known as extremizing, that is, by systematically
+transforming the aggregate towards its nearer extreme (at zero or one). For instance, Ranjan
+and Gneiting (2010) propose a beta transformation that extremizes the weighted average of the
+probability forecasts; Satop¨a¨a et al. (2014) use a logistic regression model to extremize the
+average log-odds of the forecasts; many others, including Shlomi and Wallsten (2010), Baron
+et al. (2014), and Mellers et al. (2014), have also discussed extremization of probability fore-
+casts. Intuitively, extremization increases conﬁdence by explicitly moving the aggregate closer
+to the most conﬁdent values of zero and one. Naturally, the same intuition applies to probability
+forecasts of any categorical outcome. However, if the outcome and forecasts are real-valued, it
+is not clear anymore what values represent the most conﬁdent forecasts. Consequently, it seems
+4
+that extremization, as described above, lacks direction and cannot be applied. Furthermore, the
+idea of extremizing may seem counter-intuitive given the large amount of literature attesting
+to the beneﬁts of shrinkage (James and Stein, 1961). These may be the main reasons why, to
+the best of our knowledge, no previous literature has discussed extremization of real-valued
+forecasts.
+Therefore it is perhaps somewhat surprising that our second contribution shows that ex-
+tremizing can improve aggregation also when the individual forecasts are real-valued. First,
+the notion of extremizing is made precise. This involves introducing a general deﬁnition that
+differs slightly from the above heuristic. In particular, extremizing is redeﬁned as a shift away
+from the least conﬁdent forecast, namely the marginal mean of the outcome, instead of towards
+the most conﬁdent (potentially undeﬁned) values. Second, our deﬁnition and theoretical anal-
+ysis motivate a convex optimization procedure that linearly extremizes the optimally weighted
+average of real-valued forecasts. The technique is illustrated on simple examples involving
+both synthetic and real-world data. In each example extremizing leads to improved aggrega-
+tion with many of the optimal properties enumerated in the beginning of the analysis.
+The rest of the paper is structured as follows. Section 2 brieﬂy introduces the general partial
+information framework and discusses some properties of the optimal aggregation within that
+framework. The class of weighted averages is then analyzed in the light of these properties.
+Section 3 describes the optimization technique for extremizing the weighted average of real-
+valued forecasts. Section 4 illustrates this technique and our theoretical results over synthetic
+data. Section 5 repeats the analysis over real-world data. The ﬁnal section concludes and
+discusses future research directions.
+5
+2. FORECAST AND AGGREGATION PROPERTIES
+2.1
+Optimal Aggregation
+Consider N forecasters and suppose forecaster j predicts Xj for some (integrable) quantity
+of interest Y . The partial information framework assumes that Y and Xj, for j = 1, . . . , N,
+are measurable random variables under some common probability space (Ω, F, P). Akin to
+Murphy and Winkler (1987), Ranjan and Gneiting (2010), Jolliffe and Stephenson (2012), and
+many others, the forecasters are assumed to be reliable, that is, conditionally unbiased such that
+E(Y |Xj) = Xj for all j = 1, . . . , N. To interpret this assumption, observe that the principal
+σ-ﬁeld F holds all possible information that can be known about Y . Each reliable forecast Xj
+then generates a sub-σ-ﬁeld σ(Xj) := Fj ⊆F such that Xj = E(Y |Fj). Conversely, suppose
+that Xj = E(Y |Fj) for some Fj ⊆F, then
+E(Y |Xj) = E[E(Y |Xj, Fj)|Xj] = E[E(Y |Fj)|Xj] = E(Xj|Xj) = Xj.
+Therefore a forecast is reliable if and only if it represents the optimal use of some information
+set, that is, it is consistent with some partial information Fj ⊆F. Given that at this level of
+speciﬁcity the framework is highly general and hence likely to be a good approximation of
+real-world prediction polling, it offers an ideal platform for analyzing different aggregators.
+In this paper an aggregator is deﬁned to be any forecast that is measurable with respect to
+F′′ := σ(X1, . . . , XN), namely the σ-ﬁeld generated by the individual forecasts. For the sake
+of notational clarity, aggregators are denoted with different versions of the script symbol X. If
+E (Y 2) < ∞, the conditional expectation X ′′ := E(Y |F′′) minimizes the expected quadratic
+loss among all aggregators (see, e.g., Durrett 2010). This forecast is called the revealed aggre-
+gator because it optimally utilizes all the information that the forecasters’ reveal through their
+forecasts. Even though X ′′ is typically too abstract to be applied in practice, it provides an
+6
+optimal baseline for aggregation efﬁciency. Therefore studying its properties gives guidance
+for improving aggregators currently used in practice. Some of these properties are summarized
+in the following theorem. The proof is deferred to the Appendix.
+Theorem 2.1. Suppose that Xj = E(Y |Xj) for all j = 1, . . . , N and denote the revealed
+aggregator with X ′′ = E(Y |F′′), where F′′ = σ(X1, . . . , XN). Let δmax := maxj{Var (Xj)}
+be the maximal variance among the individual forecast. Then the following holds.
+i) Marginal Consistency. X ′′ is marginally consistent: E(X ′′) = E(Y ) := µ0.
+ii) Reliability. X ′′ is reliable: E(Y |X ′′) = X ′′.
+iii) Variance Expansion. X ′′ is expanding: δmax ≤Var (X ′′). In words, the variance of X ′′
+is always at least as large as that of the most variable forecast.
+Marginal consistency states that the forecast and the outcome agree in expectation. If Xj
+is reliable, then E(Xj) = E[E(Y |Xj)] = E(Y ) = µ0. Consequently, all reliable forecasts
+(individual or aggregate) are marginally consistent. The converse, however, is not true. For in-
+stance, Theorem 2.2 (see Section 2.2) shows that any non-trivial weighted average is marginally
+consistent but unreliable. This is an important observation because it provides a technique for
+proving lack of reliability via marginal inconsistency – a task that is generally much easier than
+disproving reliability directly.
+Given that each reliable forecast can be associated with a sub-σ-ﬁeld and that condi-
+tional expectation is a contraction in L2 (Durrett, 2010, Theorem 5.1.4.), the variance of
+any reliable forecast (individual or aggregate) is always upper-bounded by Var (Y ). The-
+orem 2.1 further shows that the corresponding lower bound for Var (X ′′) is the maximum
+variance among the forecasters. To interpret this lower bound, consider an increasing se-
+quence of σ-ﬁelds F0 = {∅, Ω} ⊆F1 ⊆· · · ⊆FR ⊆F and the corresponding fore-
+casts Xr = E(Y |Fr) for r = 0, 1, . . . , R.
+According to Satop¨a¨a et al. (2015a, Proposi-
+tion 2.1), the variances of these forecasts respect the same order as their information sets:
+7
+Var (X0) ≤Var (X1) ≤· · · ≤Var (XR) ≤Var (Y ). This suggests that the amount of in-
+formation used in a reliable forecast is reﬂected in its variance. Naturally, if an aggregator
+collects information from a group of forecasters, it should use at least as much information as
+the most informed individual forecaster; that is, its variance should exceed that of the individ-
+ual forecasters’. Therefore any aggregator that expands variance and satisﬁes this condition is
+considered a collector of information.
+Recall that in probability forecasting a well-established goal is to maximize resolution sub-
+ject to reliability. This goal can be easily interpreted intuitively with the help of partial infor-
+mation. First, conditioning on reliability requires the forecast to be consistent with some set
+of information about Y . Maximizing the resolution of this forecast takes it as far from µ0 as
+possible. This is equivalent to increasing the variance of the forecast as close to the theoretical
+upper bound Var (Y ) as possible. Therefore the goal is equivalent to maximizing the amount of
+information that the forecast is consistent with. Intuitively, this is very reasonable and should
+be considered as the general goal in forecasting.
+2.2
+Weighted Averaging
+The rest of the paper analyzes the most commonly used aggregator, namely the weighted av-
+erage. The following theorem shows that a non-trivial weighted average is neither expanding
+nor reliable and therefore can be considered suboptimal. The proof is again deferred to the Ap-
+pendix. A similar result does not hold for all linear combinations of the individual forecasts.
+For instance, Section 4 describes a model under which the optimal aggregator X ′′ is always a
+linear combination of the individual Xj’s.
+Theorem 2.2. Suppose that Xj = E(Y |Xj) for j = 1, . . . , N. Denote the weighted average
+with Xw := PN
+j=1 wjXj, where wj ≥0, for all j = 1, . . . , N, and PN
+j=1 wj = 1. Let
+m = arg maxj{Var (Xj)} identify the forecast with the maximal variance δmax = V ar(Xm).
+Then the following holds.
+8
+i) Xw is marginally consistent.
+ii) Xw is not reliable, that is, P [E(Y |Xw)̸ = Xw] > 0 if there exists a forecast pair i̸ = j such
+that P(Xi̸ = Xj) > 0 and wi, wj > 0. In words, Xw is necessarily unreliable if it assigns
+positive weight to at least two different forecasts.
+iii) Under the conditions of item ii), Xw lacks resolution. More speciﬁcally, if X ′
+w := E(Y |Xw)
+is the reliable version of Xw, then E(Xw) = E(X ′
+w) = µ0 but Var (Xw) < Var (X ′
+w). In
+other words, Xw is under-conﬁdent in a sense that it is closer to the marginal mean µ0
+than its reliable version X ′
+w.
+iv) Xw is not expanding. In particular, Var (Xw) ≤δmax, which shows that Xw is under-
+conﬁdent in a sense that it is as close or closer to the marginal mean µ0 than the revealed
+aggregator X ′′. Furthermore, Var (Xw) = Var (X ′′) if and only if both Xw = X ′′ = Xm;
+that is, Xm provides all the information necessary for X ′′, and Xw assigns all weight to
+Xm (or to a group of forecasts all equal to Xm).
+This theorem discusses under-conﬁdence under two different baselines. Item iii) is a gen-
+eralization of Ranjan and Gneiting (2010, Theorem 2.1.). Intuitively, it states that if Xw is
+trained to use its information accurately, the resulting aggregator is more conﬁdent. Therefore
+under-conﬁdence is deﬁned relative to the reliable version of Xw. Under this kind of compar-
+ison, however, a reliable aggregator is never under-conﬁdent. For instance, an aggregator that
+ignores the individual forecasts and always returns the marginal mean µ0 is reliable and hence
+would not be considered under-conﬁdent. Intuitively, however, it is clear that no aggregate
+forecast is more under-conﬁdent than the marginal mean µ0. To address this drawback, item
+iv) deﬁnes under-conﬁdence relative to the revealed aggregator instead. Such a comparison
+estimates whether the weighted average is as conﬁdent as it should be given the information
+it received through the forecasts. Item iv) shows that this happens only if all the weight is
+assigned to a forecaster whose information set contains every other forecasters’ information.
+9
+However, even if Xw could pick out the most informed forecaster ex-ante, the chances of a
+single forecaster knowing everything that the rest of the forecasters know is extremely small
+in practice. In essentially all other cases, Xw is under-conﬁdent, unreliable, and hence not
+consistent with some set of information about Y .
+Unfortunately, this shortcoming spans across all measures of central tendency. These aggre-
+gators reduce variance and hence are separated from the revealed aggregator by the maximum
+variance among the individual forecasts. For instance, Papadatos (1995) discuss the maxi-
+mum variance of different order statistics and show that the variance of the median is upper
+bounded by the global variance of the individual forecasts. Given that such aggregators are not
+expanding, they cannot be considered to collect information. To illustrate, consider a group
+of forecasters, each independently making a probability forecast of 0.9 for the occurrence of
+some future event. If these forecasters are using different evidence, then clearly the combined
+evidence should give an aggregate forecast somewhat greater than 0.9. In this simple scenario,
+however, measures of central tendency will always aggregate to 0.9. Therefore they fail to
+account for the information heterogeneity among the forecasters. Instead, they reduce “mea-
+surement error,” which is philosophically very different to the idea of information aggregation
+discussed in this paper.
+Theorem 2.2, however, is not only negative in nature; it is also constructive in several
+different ways. First, it motivates a general and precise deﬁnition of extremizing:
+Deﬁnition 2.3. Extremization. Consider two reliable forecasts Xi and Xj. Denote their com-
+mon marginal mean with E(Xi) = E(Xj) = µ0. The forecast Xj extremizes Xi if and only if
+either Xj ≤Xi ≤µ0 or µ0 ≤Xi ≤Xj always holds.
+It is interesting to contrast this deﬁnition with the popular extremization heuristic in the con-
+text of probability forecasting. Deﬁnition 2.3 suggests that simply moving, say, the average
+probability forecast closer to zero or one improves the aggregate if and only if the marginal
+probability of success is 0.5. In other cases naively following the heuristic may end up de-
+10
+grading the aggregate. For instance, consider a geographical region where rain is known to
+occur on 20% of the days. If the average probability forecast of rain tomorrow is 0.30, in-
+stead of following the heuristic and shifting this aggregate towards zero and hence closer to
+the marginal mean of 0.20, the aggregate should be actually shifted in the opposite direction,
+namely closer to one. Second, Theorem 2.2 suggests that extremization, as deﬁned formally
+above, is likely to improve the weighted average of any type of univariate forecasts. This justi-
+ﬁes the construction of a broader class of extremizing techniques. In particular, the second part
+of item iv) states that extremizing is likely to improve the weighted average when the single
+most informed forecaster knows a lot less than all the forecasters know as a group. To illustrate
+this, the next section introduces a simple optimization procedure that extremizes the weighted
+average of real-valued forecasts.
+3. EXTREMIZING REAL-VALUED FORECASTS
+Estimating the weights and the amount of extremization requires the forecasters to address
+more than one related problems. For instance, they may participate in separate yet similar
+prediction problems or give repeated forecasts on a single recurring event. Across such prob-
+lems the weights and the resulting under-conﬁdence are likely to remain stable, allowing the
+aggregator parameters to be estimated based on multiple predictions per forecaster. Therefore,
+from now on, suppose that the forecasters address K ≥2 problems. Denote the outcome of
+the kth problem with Yk ∈R and let Xjk ∈R represent the jth forecaster’s prediction for this
+outcome.
+Extremization requires at least two parameters: the marginal mean, which acts as the pivot
+point and decides the direction of extremizing, and the amount of extremization itself. Extrem-
+ization, of course, could be performed in many different ways. However, if X ∗
+k denotes the
+extremized version of the weighted average for the kth problem, then probably the simplest
+11
+and most natural starting point is the following:
+X ∗
+k = α (w′Xk −µ0) + µ0,
+where Xk = (X1k, . . . , XNk)′ collects the forecasts for the kth outcome, w = (w1, . . . , wN)′ is
+the weight vector, and α ∈(1, ∞) (or α ∈[0, 1)) leads to extremization (or contraction towards
+µ0, respectively). If α = 1, then X ∗is equal to the weighted average Xw. This linear form
+is particularly convenient because it leads to efﬁcient parameter estimation and also maintains
+marginal consistency of Xw; that is, E(X ∗) = µ0 for all values of α. However, Var (X ∗)
+increases in α such that Var (X ∗) = α2Var (Xw) > Var (Xw) for all α > 1. Therefore, for a
+large enough α, X ∗is both marginally consistent and expanding. These properties hold even
+if the weighted average is replaced by some other marginally consistent aggregator. However,
+given that the main purpose of this procedure is to illustrate Theorem 2.2, this paper only
+considers the weighted average.
+Recall that the forecasts are assumed calibrated and hence marginally consistent with the
+outcomes. Therefore an unbiased estimator of the prior mean µ0 is given by the average of the
+forecasts
+1
+NK
+PK
+k=1
+PN
+j=1 Xjk or, alternatively, by the average of the outcomes 1
+K
+PK
+k=1 Yk. Es-
+timating µ0 in this manner, however, leads to a two-step estimation procedure. A more direct
+approach is to estimate all the parameters, namely α, µ0, and w, jointly over some criterion.
+If Yk has an explicit likelihood in terms of X ∗, then the parameters can be estimated by max-
+imizing this likelihood. Assuming an explicit parametric form, however, can be avoided by
+recalling from Section 2.2 that the revealed aggregator X ′′ utilizes the forecasters’ information
+optimally and minimizes the expected quadratic loss among all functions measurable with re-
+spect to F′′. Ideally, X ∗would behave similarly to X ′′. Therefore it makes sense to estimate its
+parameters by minimizing the average quadratic loss over some training set. Section 4 shows
+that this is likely to improve both the resolution and reliability of the weighted average.
+12
+These considerations lead to the following estimation problem:
+minimize
+K
+X
+k=1
+[α (w′Xk −µ0) + µ0 −Yk]2
+subject to wj ≥0 for j = 1, . . . , N,
+N
+X
+j=1
+wj = 1, and
+α ≥0.
+(1)
+To express this problem in a form that is more amenable to estimation, denote an N × N
+identity matrix with IN, a vector of K ones with 1K, and a vector of N zeros with 0N. If Y =
+(Y1, . . . , YK)′, X = (1K, (X1, . . . , XK)′), and A = (0N, IN), then problem (1) is equivalent
+to
+minimize 1
+2β′X′Xβ −Y′Xβ
+subject to −Aβ ≤0N,
+(2)
+where the inequality is interpreted element-wise and β is a vector of N +1 optimization param-
+eters. Given that X′X is always positive semideﬁnite, problem (2) is a convex quadratic pro-
+gram that can be solved efﬁciently with standard optimization techniques. If β∗= (β∗
+0, . . . , β∗
+N)′
+represents the solution to (2), the optimal values of the original parameters can be recovered
+by
+α∗=
+N
+X
+j=1
+β∗
+j ,
+w∗
+j = β∗
+j /α∗for j = 1, . . . , N, and
+µ∗
+0 = −β∗
+0/(1 −α∗).
+13
+The next two sections apply and evaluate this method both on simulated and real-world data.
+4. SIMULATION STUDY
+This section illustrates Theorem 2.2 on data generated from the Gaussian partial information
+model introduced in Satop¨a¨a et al. (2015a,b) as a close yet practical speciﬁcation of the general
+partial information framework. The simplest version of this model occurs when the outcome
+Y and the forecasts Xj are real-valued with mean zero. The observables for the kth problem
+are then generated jointly from the following multivariate Gaussian distribution:
+
+
+
+
+
+
+
+
+Yk
+X1k
+...
+XNk
+
+
+
+
+
+
+
+
+∼NN+1
+
+
+
+
+
+
+
+
+
+
+
+0,
+
+
+1
+diag(Σ)′
+diag(Σ)
+Σ
+
+:=
+
+
+
+
+
+
+
+
+
+
+
+1
+δ1
+δ2
+. . .
+δN
+δ1
+δ1
+ρ1,2
+. . .
+ρ1,N
+δ2
+ρ2,1
+δ2
+. . .
+ρ2,N
+...
+...
+...
+...
+...
+δN
+ρN,1
+ρN,2
+. . .
+δN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+, (3)
+where the covariance matrix describes the information structure among the forecasters. In
+particular, the maximum amount of information is 1.0. The diagonal entry δj ∈[0, 1] represents
+the amount of information used by forecaster j such that if δj = 1 (or δj = 0), the forecaster
+always reports the correct answer Yk (or the marginal mean µ0 = 0, respectively). The off-
+diagonal ρi,j, on the other hand, can be regarded as the amount of information overlap between
+forecasters i and j. Using the well-known properties of a conditional multivariate Gaussian
+distribution, Satop¨a¨a et al. (2015a,b) show that under this model the forecasts are reliable and
+that the revealed aggregator for the kth problem is X ′′
+k = E(Yk|Xk) = diag(Σ)′Σ−1Xk.
+The distribution (3) is particularly useful because it provides a realistic model for testing
+aggregation under different information structures. This section considers N = 5 forecasters
+under two different structures:
+14
+(a) No Information Overlap
+(b) High Information Overlap
+Figure 1: Information Distribution Among N = 5 Forecasters. The top bar next to Full
+Information represents all possible information that can be known about Y . The bar leveled
+horizontally with Forecaster j represents the information used by that forecaster.
+No Information Overlap. Fix δj = 0.1 + 0.02j for j = 1, . . . , 5 and let ρi,j = 0 for all
+i, j. Therefore the forecasters have independent information sources. This information
+structure is illustrated in Figure 1a. Summing up the individual variances shows that
+as a group the forecasters know 80% of the total information. The revealed aggregator
+reduces to X ′′
+k = P5
+j=1 Xjk, has variance 0.80, and therefore efﬁciently uses all the
+forecasters’ information.
+High Information Overlap. Fix δj = 0.1 + 0.02j for j = 1, . . . , 5 and let ρi,j = 0.12
+for all i, j. Therefore the forecasters have signiﬁcant information overlap and as a group
+know only 32% of the total information. This information structure is illustrated in Fig-
+ure 1b. The revealed aggregator reduces to X ′′
+k =
+P5
+j=2 Xjk
+
+−3X1k, has variance
+0.32, and therefore efﬁciently uses all the forecasters’ information.
+The competing aggregators are the equally weighted average ¯
+X, the optimally weighted
+average Xw, the extremized version of the optimally weighted average X ∗, and the revealed
+15
+Table 1: Synthetic Data. Estimated parameter values.
+Scenario
+Forecast
+µ0
+α
+w1
+w2
+w3
+w4
+w5
+No Overlap
+Xw
+0.0000
+0.1080
+0.2293
+0.3025
+0.3601
+X ∗
+0.0004
+5.0137
+0.1964
+0.2023
+0.2008
+0.2006
+0.2000
+High Overlap
+Xw
+0.0000
+0.0000
+0.0440
+0.4262
+0.5298
+X ∗
+-0.0077
+1.3048
+0.0000
+0.0000
+0.1456
+0.3959
+0.4585
+aggregator X ′′. The parameters in X ∗and Xw are ﬁrst estimated by minimizing the average
+quadratic loss over a training set of 10, 000 draws from (3). After this, all the competing aggre-
+gators are evaluated on an independent test set of another 10, 000 draws from (3). Therefore all
+the following results, apart from the parameter estimates, represent out-of-sample performance.
+In probability forecasting the quality of the predictions is typically assessed using a relia-
+bility diagram. The idea is to ﬁrst sort the outcome-forecast pairs into some number of bins
+based on the forecasts and then plot the average forecast against the average outcome within
+each bin. Figures 2 and 3 generalize this to continuous outcomes by replacing the conditional
+empirical event frequency with the conditional average outcome. The bins are chosen so that
+they all contain the same number of forecast-outcome pairs. The vertical dashed line repre-
+sents the marginal mean µ0 = 0. The plots have been scaled such that the identity function
+shows as the diagonal. Any deviation from this diagonal suggests lack of reliability. The grey
+area represents the reliability diagrams of a 1, 000 bootstrap samples of the forecast-outcome
+pairs. Therefore it serves as a visual guide for assessing uncertainty. The inset histograms help
+to assess resolution by comparing the empirical distribution of the forecasts against the prior
+distribution of Y , namely the standard Gaussian distribution represented by the red curve. In
+particular, if the forecast is reliable, then the closer its empirical distribution is to the standard
+Gaussian, the more information is being used in the forecast.
+Figures 2d and 3d present the reliability diagrams for X ′′ under no and high information
+overlap, respectively. Comparing these plots to the corresponding reliability diagrams of ¯
+X
+16
+Outcome
+Forecast
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(a) ¯
+X
+Outcome
+Forecast
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(b) Xw
+Outcome
+Forecast
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(c) X ∗
+Outcome
+Forecast
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+1.5
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(d) X ′′
+Figure 2: Synthetic Data. Out-of-sample reliability under no information overlap.
+Outcome
+Forecast
+−0.5
+0.0
+0.5
+−0.5
+0.0
+0.5
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(a) ¯
+X
+Outcome
+Forecast
+−0.5
+0.0
+0.5
+1.0
+−0.5
+0.0
+0.5
+1.0
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(b) Xw
+Outcome
+Forecast
+−0.5
+0.0
+0.5
+1.0
+−0.5
+0.0
+0.5
+1.0
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(c) X ∗
+Outcome
+Forecast
+−1.0
+−0.5
+0.0
+0.5
+1.0
+−1.0
+−0.5
+0.0
+0.5
+1.0
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(d) X ′′
+Figure 3: Synthetic Data. Out-of-sample reliability under high information overlap.
+and Xw in the same ﬁgures, reveals that ¯
+X and Xw are not only unreliable but also have smaller
+variance than X ′′. Furthermore, the manner in which the plotted points deviate from the di-
+agonal suggests that ¯
+X and Xw are under-conﬁdent in both information scenarios. The level
+of under-conﬁdence is particularly startling in Figures 2a and 2b but decreases as information
+overlap is introduced in Figures 3a and 3b. Given that averaging-like techniques do not behave
+like information aggregators, that is, they are not expanding, it is not surprising to see them
+perform better under high information overlap when aggregating information is less important
+for good performance. Table 1 shows the parameter estimates for Xw and X ∗. The weights
+in Xw increase in the forecaster’s amount of information and differ noticeably from the equal
+weights employed by ¯
+X. More importantly, however, in both information scenarios α > 1.
+17
+This reﬂects the need to correct the under-conﬁdence of Xw. The resulting X ∗is more reliable
+and conﬁdent as can be seen in Figures 2c and 3c. Furthermore, it behaves very similarly to
+the optimal aggregator X ′′ under both information structures.
+In addition to performing visual assessment, the aggregators can be compared based on
+their out-of-sample average quadratic loss. To make this speciﬁc, let Y = (Y1, . . . , YK) collect
+all the outcomes of the testing problems and X = (X1, . . . , XK) be a vector of some aggregate
+forecasts for the same problems. Then, the average quadratic loss for this aggregator is
+L (Y, X) = 1
+K
+K
+X
+k=1
+(Yk −Xk)2 .
+If the forecasts are probability estimates of binary outcomes, the above loss is known to have a
+decomposition that permits a closer analysis of reliability and resolution (Brier, 1950; Murphy,
+1973). The decomposition, however, is not limited to probability forecasts. To see this, suppose
+that the real-valued aggregate Xk ∈{f1, . . . , fI} for some ﬁnite number I. Let Ki be the
+number of times fi occurs, ¯Yi be the empirical average of {Yk : Xk = fi}, and ¯Y = 1
+K
+PK
+k=1 Yk.
+Then,
+L (Y, X) = 1
+K
+I
+X
+i=1
+Ki(fi −¯Yi)2
+|
+{z
+}
+REL
+−1
+K
+I
+X
+i=1
+Ki(¯Yi −¯Y )2
+|
+{z
+}
+RES
++ 1
+K
+K
+X
+k=1
+(Yk −¯Y )2
+|
+{z
+}
+UNC
+.
+(4)
+See the Appendix for the derivation of this decomposition. The three components of the de-
+composition are highly interpretable. In particular, low REL suggests high reliability. If the
+aggregate is reliable, then RES is approximately equal to the sample variance of the aggregate
+and is increasing in resolution. The ﬁnal term, UNC does not depend on the forecasts. This
+is the sample variance of Y and therefore gives an approximate upper bound on the variance
+of any reliable forecast. As has been mentioned before, the goal is to maximize resolution
+subject to reliability. This decomposition shows how the quadratic loss addresses reliability
+18
+Table 2: Synthetic Data. The average quadratic loss, L(Y, X) with its three additive compo-
+nents: reliability (REL), resolution (RES), and uncertainty (UNC). The ﬁnal column, s2 gives
+the estimated variance of the forecast.
+Scenario
+Forecast
+L(Y, X)
+REL
+RES
+UNC
+s2
+No Overlap
+Best Individual
+0.8024
+0.0050
+0.2108
+1.0081
+0.200
+Median
+0.7322
+0.2928
+0.5688
+1.0081
+0.046
+¯
+X
+0.7185
+0.5140
+0.8036
+1.0081
+0.032
+Xw
+0.7016
+0.2913
+0.5979
+1.0081
+0.055
+X ∗
+0.1971
+0.0022
+0.8132
+1.0081
+0.799
+X ′′
+0.1969
+0.0021
+0.8132
+1.0081
+0.807
+High Overlap
+Best Individual
+0.8141
+0.0061
+0.2195
+1.0275
+0.199
+Median
+0.8492
+0.0087
+0.1870
+1.0275
+0.125
+¯
+X
+0.8254
+0.0137
+0.2157
+1.0275
+0.128
+Xw
+0.7889
+0.0166
+0.2552
+1.0275
+0.150
+X ∗
+0.7758
+0.0056
+0.2573
+1.0275
+0.228
+X ′′
+0.6837
+0.0057
+0.3496
+1.0275
+0.318
+and resolution simultaneously and therefore provides a convenient loss function for learning
+aggregation parameters.
+Table 2 presents the quadratic loss, its additive components, and the estimated variance
+s2 for each of the different forecasts under both information scenarios. In addition to the
+aforementioned ¯
+X, Xw, X ∗, and X ′′, the table also presents scores for the median forecast and
+the individual forecaster with the lowest quadratic loss. Even though the best individual is
+reliable by construction, it is highly unresolute and hence gains an overall poor quadratic loss.
+Under no information overlap, however, this individual is better than both the median and ¯
+X
+because these aggregators assign too much importance to the individual forecasters with very
+little information. As predicted by Theorem 2.2, the median and the averaging aggregators ¯
+X
+and Xw are neither reliable nor expanding. The remaining two aggregators, namely X ∗and X ′′,
+on the other hand, are reliable and expanding. Table 1 shows that X ∗is in fact almost equivalent
+to X ′′ under no information overlap. Under high information overlap, however, X ′′ gains slight
+advantage over X ∗. In this case X ∗cannot take the same form as X ′′. Consequently, it has
+19
+an estimated variance of 0.228 which is well below the amount of information known to the
+group, namely 0.320. It fails to use information optimally because it cannot subtract off the
+shared information X1 and hence avoid double-counting of information. However, despite it
+using information less efﬁciently, it is as reliable as X ′′.
+Of course, under the Gaussian model, X ∗may seem redundant because the optimal X ′′ can
+be computed directly. In practice, however, Σ is not known and must be estimated under a
+non-trivial semideﬁnite constraint (see Satop¨a¨a et al. 2015a for more details). Given that this
+involves a total of
+ N
+2
+
++ N parameters, the estimation task is challenging even for moderately
+large N, say, greater than 100. Furthermore, accurately estimating such a large number of pa-
+rameters requires the forecasters to attend a large number of prediction problems. Applying
+X ∗instead is signiﬁcantly easier because it involves only N + 1 parameters that can be esti-
+mated via a standard quadratic program (2). Therefore this aggregator scales better to large
+groups of forecasters. On the other hand, problem (2) requires a training set with known out-
+comes whereas Σ can be learned from the forecasts alone. Therefore the two aggregators serve
+somewhat different purposes and should be considered complementary rather than competitive.
+5. CASE STUDY: CONCRETE COMPRESSIVE STRENGTH
+Concrete is the most important material in civil engineering. One of its key properties is com-
+pressive strength that depends on the water-to-cement ratio but also on several other ingre-
+dients. Yeh (1998) illustrated this by statistically predicting compressive strength based on
+age and seven mixture ingredients. The associated dataset is freely available at the UC Irvine
+Machine Learning Repository (Lichman, 2013) and consists of 1, 030 observations with the
+following information:
+20
+Y :
+Compressive Strength
+MF
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M1
+
+
+
+
+
+
+
+
+
+
+
+
+
+v1 :
+Cement (kg in a m3 mixture)
+v2 :
+Coarse Aggregate (kg in a m3 mixture)
+v3 :
+Fly Ash (kg in a m3 mixture)
+
+
+
+
+
+
+
+
+
+
+
+
+
+M3
+v4 :
+Water (kg in a m3 mixture)
+M2
+
+
+
+
+
+
+
+
+
+
+
+
+
+v5 :
+Superplasticizer (kg in a m3 mixture)
+v6 :
+Fine Aggregate (kg in a m3 mixture)
+v7 :
+Blast Furnace Slag (kg in a m3 mixture)
+v8 :
+Age (days)
+(5)
+This particular dataset is appropriate for illustrating our results because it is simple yet large
+enough to allow the computation of reliability diagrams and the individual components of the
+average quadratic loss.
+The individual forecasters are emulated with three linear regression models, M1, M2, and
+M3, that predict Y based on different sets of predictors. In particular, model M1 only uses pre-
+dictors v1, v2, v3, v4, whereas model M2 uses the remaining predictors v5, v6, v7, v8. Therefore
+their predictor sets are non-overlapping. The third model M3 uses the middle four predictors
+v3, v4, v5, v6, and hence has signiﬁcant overlap with the other two models. The results are com-
+pared against a linear regression model MF that has access to all eight predictors. This is not
+an aggregator and only represents the extent to which the predictors can explain the outcome
+Y . Therefore it provides interpretation and scale. The predictor sets corresponding to the dif-
+ferent models are summarized by the curly braces in (5). Overall, this setup can be viewed
+as a real-valued equivalent of the case study in Ranjan and Gneiting (2010) who aggregate
+probability forecasts from three different logistic regression models.
+The evaluation is based on a 10-fold cross validation. The models M1, M2, and M3 are
+ﬁrst trained on one half of the training set and then used to make predictions for the second
+21
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(a) M1
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(b) M2
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(c) M3
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(d) MF
+Figure 4: Real-World Data. Out-of-sample reliability of the individual models.
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(a) ¯
+X
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(b) Xw
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(c) X ∗
+Figure 5: Real-World Data. Out-of-sample reliability of aggregators under no information
+overlap.
+half and the entire testing set. Next, the aggregators are trained on the models’ predictions over
+the second half of the training set. Finally, the trained aggregators are tested on the models’
+predictions over the testing set. Therefore all the following results, apart from the parame-
+ter estimates, represent out-of-sample performance. Similarly to Section 4, the evaluation is
+performed separately under two different information structures: the No Information Overlap
+scenario considers only predictions from models M1 and M2, whereas the High Information
+Overlap scenario involves only predictions from models M1 and M3.
+Figures 4, 5, and 6 present the reliability diagrams of the individual models and the aggre-
+22
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G G
+G
+G
+G
+G
+G
+(a) ¯
+X
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G G
+G
+G
+G
+G
+G
+(b) Xw
+Outcome
+Forecast
+20
+30
+40
+50
+60
+20
+30
+40
+50
+60
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+(c) X ∗
+Figure 6: Real-World Data. Out-of-sample reliability of aggregators under high information
+overlap.
+gators under no and high information overlap, respectively. Unlike in Section 4, the marginal
+distribution of Y is not known. Therefore the red curve over the inlined histogram represents
+the empirical distribution of Y . Similarly, the dashed vertical line represents the sample aver-
+age of the outcomes instead of the marginal mean µ0. According to these plots, the individual
+forecasts are mostly reliable, except at extremely small or large forecasts. The averaging ag-
+gregators ¯
+X and Xw, on the other hand, are both unreliable and under-conﬁdent. Similarly to
+Section 4 and in accordance with Theorem 2.2, this under-conﬁdence decreases as the fore-
+casters’ information overlap increases from Figure 5 to Figure 6. Table 3 gives the parameter
+estimates for Xw and X ∗. These aggregators employ very similar weights. In both informa-
+tion scenarios α > 1, suggesting that Xw is under-conﬁdent and should be extremized as it
+is. Based on Figures 5c and 6c, the resulting aggregator X ∗is noticeably more reliable and
+appears to approximate the empirical distribution of Y quite closely. Simply based on visual
+assessment X ∗performs as well as MF under low information overlap but loses some resolu-
+tion once overlap is introduced. This makes sense because the models considered in the high
+information overlap scenario, namely M1 and M3 have access only to the ﬁrst six predictors
+while MF uses all eight predictors and hence should have a higher level of information.
+23
+Table 3: Real-World Data. Estimated parameter values.
+Scenario
+Forecast
+µ0
+α
+w1
+w2
+No Overlap
+Xw
+0.5327
+0.4673
+X ∗
+-36.2051
+1.6950
+0.5269
+0.4731
+High Overlap
+Xw
+0.5931
+0.4069
+X ∗
+-37.6776
+1.4382
+0.5375
+0.4625
+Table 4: Real-World Data. The average quadratic loss, L(Y, X) with its three additive compo-
+nents: reliability (REL), resolution (RES), and uncertainty (UNC). The ﬁnal column, s2 gives
+the estimated variance of the forecast.
+Scenario
+Forecast
+L(Y, X)
+REL
+RES
+UNC
+s2
+M1
+187.80
+9.70
+100.72
+278.81
+82.83
+M2
+185.74
+12.01
+105.08
+278.81
+92.51
+M3
+197.03
+12.81
+94.59
+278.81
+73.27
+MF
+110.91
+9.46
+177.36
+278.81
+157.87
+No Overlap
+¯
+X
+155.69
+30.99
+154.10
+278.81
+56.33
+Xw
+156.32
+31.45
+153.94
+278.81
+56.21
+X ∗
+133.23
+9.86
+155.45
+278.81
+161.89
+High Overlap
+¯
+X
+177.45
+16.77
+118.13
+278.81
+61.92
+Xw
+176.59
+14.37
+116.59
+278.81
+63.32
+X ∗
+169.92
+8.20
+117.09
+278.81
+128.69
+Table 4 provides a numerical comparison by presenting the average quadratic loss, its ad-
+ditive components, and the estimated variance s2 for the individual models and the competing
+aggregators. Given that all aggregators perform better than the individual forecasters, aggre-
+gation is generally beneﬁcial. However, there are large performance differences among the
+aggregators. In particular, the variances of ¯
+X and Xw do not exceed that of the individual
+forecasters’, suggesting that neither of them is expanding. Furthermore, they are much less
+reliable than the individual forecasters. In contrast, X ∗is able to maintain the forecasters’
+level of reliability. Even though this aggregator is expanding, it is less resolute and has a lower
+variance than MF under high information overlap. This can be expected because in the high
+24
+information overlap scenario X ∗has access only to a subset of the information that MF uses.
+Under no information overlap, all the predictors are used by the individual forecasters, but this
+does not mean that this information is actually revealed to X ∗through the reported forecasts.
+6. SUMMARY AND DISCUSSION
+This paper discussed forecast aggregation under a general probability model, called the partial
+information framework. The forecasts and outcomes were assumed to have a joint distribution
+but no restrictions were placed on their dependence structure. The analysis led to an enumer-
+ation (Theorem 2.1) of several properties of optimal aggregation. Even though the optimal
+aggregator is typically intractable in practice, its properties provide guidance for developing
+and understanding other aggregators that are more feasible in practice. In this paper these
+properties shed light on the class of weighted averages of any type of univariate forecasts.
+Even though these averages are marginally consistent, they fail to satisfy two of the optimal-
+ity properties, namely reliability and variance expansion (Theorem 2.2). As a result, they are
+under-conﬁdent in a sense that they are overly close to the marginal mean. This shortcoming
+can be naturally alleviated by extremizing, that is, by shifting the weighted average further
+away from the marginal mean. Section 3 introduced a simple linear procedure (Equation 1)
+that extremizes the weighted average of real-valued forecasts and maintains marginal consis-
+tency. This procedure and the theoretical results were illustrated on synthetic (Section 4) and
+real-world data (Section 5). In both cases the optimally weighted average was shown to be both
+unreliable and under-conﬁdent, especially when the forecasters used very different sets of in-
+formation. Fortunately, extremization was able to largely correct these drawbacks and provide
+transformed aggregates that were both reliable and more resolute.
+Forecast aggregation literature by and large agrees that the goal is to collect and combine
+information from different forecasters (see, e.g., Dawid et al. 1995; Armstrong 2001; Forlines
+et al. 2012). At the same time aggregation continues to be performed via weighted averaging
+25
+or perhaps some other measure of central tendency, such as the median (Levins, 1966; Arm-
+strong, 2001; Lobo and Yao, 2010). Section 2.2 explained that these popular techniques do
+not behave like aggregators of information. Instead, they are designed to reduce measurement
+error which is philosophically very different from information diversity (Satop¨a¨a et al., 2015a).
+Therefore some details of their workings seem to have been misunderstood. Unfortunately, it is
+unlikely that this paper will prevent aggregation with measures of central tendency all together.
+However, it is hoped that our contributions will at least prompt interest and provide direction
+in discovering alternative aggregation techniques.
+This paper illustrated that good information aggregation can arise from a simple linear
+transformation that extremizes the weighted average. Of course, under a large number of pre-
+diction problems, a non-linear extremizing function can lead to further improvements in ag-
+gregation. The linear function, however, is a simple and natural starting point that sufﬁces for
+illustrating the beneﬁts of extremizing. Is extremizing then guaranteed to be beneﬁcial in every
+prediction task? Probably not. Therefore, for the sake of applications, it is important to discuss
+conditions under which extremizing is likely to improve the commonly used aggregators. Item
+iv) of Theorem 2.2 and the empirical results in Sections 4 and 5 suggest that extremizing is
+likely to be more beneﬁcial under no or low information overlap. This aligns with Satop¨a¨a
+et al. (2015b) who use the Gaussian partial information model to show empirically that ex-
+tremizing probability forecasts becomes more important a) as the amount of the forecasters’
+combined information increases, and b) as the forecasters’ information sets become more di-
+verse. This means that, for instance, the average forecast of team members working in close
+collaboration require little extremizing whereas forecasts coming from widely different sources
+must be heavily extremized.
+Unfortunately, the amount and direction of extremization depends on a training set with
+known outcomes. Such a training set may not always be available. In the most extreme case
+the decision-maker may have only a set of forecasts of a single unknown outcome. How should
+26
+the forecasts be aggregated in such a low-data setting? The results in this paper suggest that
+any type of weighted average (or some other measure of central tendency) is a poor choice. A
+better alternative was discussed by Satop¨a¨a et al. (2015b). They assume that the forecasters’
+covariance matrix is compound symmetric and then aggregate the probability forecasts with the
+optimal aggregator under the corresponding Gaussian partial information model. Developing
+more general aggregators that place less constraints on the joint dependence structure while
+satisfying at least two of the optimality properties of Theorem 2.1 is certainly an interesting
+future research direction. The ﬁrst step is to develop a simple aggregator that is both marginally
+consistent and expanding. Finding an aggregator that maintains forecasters’ reliability seems
+more difﬁcult.
+A. APPENDIX
+A.1
+Proof of Theorem 2.1
+i) The law of total expectation gives:
+E(X ′′) = E[E(Y |X ′′)] = E(Y ) = µ0.
+ii) Recall that X ′′ = E(Y |F′′), X ′′ ∈F′′, and F′′ = σ(X1, . . . , XN). Then,
+E(Y |X ′′)
+= E[E(Y |X ′′, F′′)|X ′′]
+(as X ′′ ∈F′′)
+= E[E(Y |F′′)|X ′′]
+= E(X ′′|X ′′)
+= X ′′.
+27
+iii) This relies on the observation that σ(Xm) = Fm ⊆F′′ = σ(X1, . . . , XN). Then,
+δmax = Var (Xm)
+= E
+ X2
+m
+
+−µ2
+0
+= E[E(Y |Fm)Xm] −µ2
+0
+(as Xm = E(Y |Fm))
+= E{E[E(Y |F′′)|Fm]Xm} −µ2
+0
+(the smallest σ-ﬁeld wins)
+= E[E(X ′′|Fm)Xm] −µ2
+0
+= E[E(X ′′Xm|Fm)] −µ2
+0
+= E(X ′′Xm) −µ2
+0
+(reverse iterated expectation)
+= E[(X ′′ −µ0)(Xm −µ0)]
+≤
+p
+Var (X ′′)δmax
+(by the Cauchy-Schwarz inequality).
+Squaring and diving both sides by δmax gives the desired result.
+A.2
+Proof of Theorem 2.2
+Items ii) and iii) are generalizations of the proof in Ranjan and Gneiting (2010).
+i) This follows from direct computation:
+E(Xw) = E(w′X) = w′E(X) = µ0w′1N = µ0.
+ii) Consider some reliable aggregate X such that E(Y |X) = X. Then,
+E[(Y −X)2]
+= E
+
+E
+
+(Y −X)2|X
+	
+28
+= E
+
+E
+ Y 2 −2Y X + X 2|X
+
+= E
+
+E
+ Y 2|X
+
+−X 2
+= E(Y 2) −E(X 2).
+The rest of the proof shows that if X = Xw = w′X, then the above identity cannot
+hold. This gives a contradiction and hence proves the desired result. First, note that
+PN
+i=1
+PN
+j=1 wiwj = 1. Then,
+E
+
+(Y −Xw)2
+= E
+h
+(Y −w′X)2i
+= E
+
+
+
+" N
+X
+j=1
+wj(Y −Xj)
+#2
+
+
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE[(Y −Xi)(Y −Xj)]
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+ Y 2 −Y Xi −Y Xj + XjXi
+
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+E
+ Y 2|Xi
+
+−E (Y Xi|Xi) −E (Y Xj|Xj) + XjXi
+
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+E
+ Y 2|Xi
+
+−X2
+i −X2
+j + XjXi
+
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+E
+ Y 2|Xi
+
++ (XjXi −XjXi) −X2
+i −X2
+j + XjXi
+
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+E
+ Y 2|Xi
+
+−XjXi −(Xi −Xj)2
+=
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+E
+ Y 2|Xi
+
+−XjXi
+
+−
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+(Xi −Xj)2
+29
+= E
+ Y 2
+−
+N
+X
+i=1
+N
+X
+j=1
+wiwjE (XjXi) −
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+(Xi −Xj)2
+= E
+ Y 2
+−E (w′XX′w) −
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+(Xi −Xj)2
+=
+
+E
+ Y 2
+−E
+ X 2
+w
+
+−
+N
+X
+i=1
+N
+X
+j=1
+wiwjE
+
+(Xi −Xj)2
+.
+This leads to a contradiction because the double sum on the ﬁnal line is strictly positive as
+long as there exists a forecast pair i̸ = j such that P(Xi̸ = Xj) > 0 and wi, wj > 0.
+iii) The fact that E(X ′
+w) = µ0 follows similarly to the proof of item i) of Theorem 2.1. This
+item continues under the conditions of the previous item. Therefore it can be assumed that
+Xw is not calibrated, that is, P(X ′
+w̸ = Xw) > 0. Then,
+E
+
+(Y −Xw)2
+= E
+ Y 2 −2Y Xw + X 2
+w
+
+= E
+ Y 2 + 2
+ X ′2
+w −X ′2
+w
+
+−2Y Xw + X 2
+w
+
+= E
+ Y 2 −2Y X ′
+w + 2X ′2
+w −2X ′
+wXw + X 2
+w
+
+= E
+h
+(Y −X ′
+w)2i
++ E
+h
+(Xw −X ′
+w)2i
+= E(Y 2) −E(X ′2
+w ) + E
+h
+(Xw −X ′
+w)2i
+(because X ′
+w is reliable)
+> E(Y 2) −E(X ′2
+w ).
+Furthermore, from the previous item, E
+
+(Y −Xw)2
+< E(Y 2) −E(X 2
+w). Putting this all
+together gives
+E(Y 2) −E(X ′2
+w ) < E(Y 2) −E(X 2
+w)
+⇔
+E(X ′2
+w ) −µ2
+0 > E(X 2
+w) −µ2
+0
+30
+⇔
+Var (X ′
+w) > Var (X 2
+w).
+iv) The fact that Var (Xw) ≤δmax follows from direct computation:
+Var (Xw) = E[(µ0 −Xw)2]
+= E(X 2
+w) −µ2
+0
+= w′E(XX′)w −w′1Nµ2
+01′
+Nw
+= w′ 
+E(XX′) −µ2
+01N1′
+N
+
+w
+= w′E[(X −1Nµ0)(X −1Nµ0)′]w
+= w′Cov (X)w
+≤δmax1′
+Nw
+= δmax.
+To see the identity part of the statement, note that
+Var (Xw) = w′Cov (X)w = ΣN
+i=1ΣN
+j=1wijCov (Xi, Xj),
+where wij = wiwj ∈[0, 1] and PN
+i=1
+PN
+j=1 wij = 1. First, suppose that Var (Xm) =
+δmax > Var (Xi) = δi for all i̸ = m. Then, if wii > 0 for some i̸ = m, the term
+wiiCov (Xi, Xi) brings Var (Xw) below δmax. This decrease cannot be compensated by
+any other term because no element in Cov (X) is larger than δmax. Consequently, it must
+be case that wi = 0 for all i̸ = m. Now, if there exists j̸ = m such that δj = δmax and wj >
+0, then Var (Xw) = δmax only if all weight is given to Xm and Xj, and Cov (Xj, Xm) =
+δmax. This covariance implies that Corr (Xj, Xm) = 1. Thus, σ(Xj) = σ(Xm) and hence
+that Xj = E[Y |σ(Xj)] = E[Y |σ(Xm)] = Xm. Consequently, Var (Xw) = δmax only if all
+weight is distributed among Xi such that Xi = Xm.
+31
+From the Theorem 2.1, δmax ≤Var (X ′′), where the inequality arises from the Cauchy-
+Schwarz inequality. It is well-known that this reduces to an equality if and only if X ′′ and
+Xm are linearly dependent. Such a linear dependence would imply that σ(X ′′) = σ(Xm)
+and hence that Xm = E[Y |σ(Xm)] = E[Y |σ(X ′′)] = X ′′. Now, if there exists j̸ = m such
+that δj = δmax, then by the same argument σ(X ′′) = σ(Xm) = σ(Xj) and consequently
+Xj = Xm = X ′′.
+Putting this all together gives that w′X = X ′′ if and only if σ(Xm) = σ(X ′′) and wi > 0
+only for all Xi = Xm.
+A.3
+Derivation of Equation 4
+Suppose that Xk ∈{f1, . . . , fI} for some ﬁnite I. Let Ki be the number of times fi occurs, ¯Yi
+be the empirical average of {Yk : Xk = fi}, and ¯Y = 1
+K
+PK
+k=1 Yk. Then,
+1
+K
+K
+X
+k=1
+(Yk −Xk)2
+= 1
+K
+ K
+X
+k=1
+X 2
+k −2
+K
+X
+k=1
+YkXk +
+K
+X
+k=1
+Y 2
+k
+!
+= 1
+K
+"
+I
+X
+i=1
+Kif 2
+i −2
+I
+X
+i=1
+Kifi ¯Yi +
+ 
+2
+I
+X
+i=1
+Ki ¯Yi ¯Y −2
+I
+X
+i=1
+Ki ¯Yi ¯Y
+!
++
+ 
+I
+X
+i=1
+Ki ¯Y 2 −
+I
+X
+i=1
+Ki ¯Y 2
+!
++
+K
+X
+k=1
+Y 2
+k
+#
+= 1
+K
+"
+I
+X
+i=1
+Ki
+ f 2
+i −2fi ¯Yi + 2¯Yi ¯Y −¯Y 2
++
+K
+X
+k=1
+(Y 2
+k −2¯Yk ¯Y + ¯Y 2)
+#
+= 1
+K
+"
+I
+X
+i=1
+Ki
+ f 2
+i −2fi ¯Yi + (¯Y 2
+i −¯Y 2
+i ) + 2¯Yi ¯Y −¯Y 2
++
+K
+X
+k=1
+(Yk −¯Y )2
+#
+32
+= 1
+K
+"
+I
+X
+i=1
+Ki
+ f 2
+i −2fi ¯Yi + ¯Y 2
+i
+
+−
+I
+X
+i=1
+Ki
+ ¯Y 2
+i −2¯Yi ¯Y + ¯Y 2
++
+K
+X
+k=1
+(Yk −¯Y )2
+#
+= 1
+K
+I
+X
+i=1
+Ki
+ fi −¯Yi
+2 −1
+K
+I
+X
+i=1
+Ki
+ ¯Yi −¯Y
+2 + 1
+K
+K
+X
+k=1
+(Yk −¯Y )2.
+REFERENCES
+Armstrong, J. S. (2001). Combining forecasts. In Armstrong, J. S., editor, Principles of Fore-
+casting: A Handbook for Researchers and Practitioners, pages 417–439. Kluwer Academic
+Publishers, Norwell, MA.
+Baron, J., Mellers, B. A., Tetlock, P. E., Stone, E., and Ungar, L. H. (2014). Two reasons to
+make aggregated probability forecasts more extreme. Decision Analysis, 11(2):133–145.
+Bates, J. M. and Granger, C. W. (1969). The combination of forecasts. Or, pages 451–468.
+Blix, M., Wadefjord, J., Wienecke, U., and Adahl, M. (2001). How good is the forecasting
+performance of major institutions? sveriges riksbank economic review, pages 38–68.
+Brier, G. W. (1950).
+Veriﬁcation of forecasts expressed in terms of probability.
+Monthly
+Weather Review, 78:1–3.
+Clemen, R. T. (1989). Combining forecasts: A review and annotated bibliography. Interna-
+tional Journal of Forecasting, 5(4):559–583.
+Dawid, A., DeGroot, M., Mortera, J., Cooke, R., French, S., Genest, C., Schervish, M., Lindley,
+D., McConway, K., and Winkler, R. (1995). Coherent combination of experts’ opinions.
+TEST, 4(2):263–313.
+Durrett, R. (2010). Probability: theory and examples. Cambridge university press.
+33
+Elliott, G. and Timmermann, A. (2013).
+Handbook of Economic Forecasting SET 2A-2B.
+Elsevier.
+Forlines, C., Miller, S., Prakash, S., and Irvine, J. (2012). Heuristics for improving forecast
+aggregation. In AAAI Fall Symposium: Machine Aggregation of Human Judgment.
+Gneiting, T., Balabdaoui, F., and Raftery, A. E. (2007). Probabilistic forecasts, calibration
+and sharpness. Journal of the Royal Statistical Society: Series B (Statistical Methodology),
+69(2):243–268.
+Graefea, A., K¨uchenhoffb, H., Stierleb, V., and Riedlb, B. (2014). Combining forecasts: Ev-
+idence on the relative accuracy of the simple average and bayesian model averaging for
+predicting social science problems.
+Hibon, M. and Evgeniou, T. (2005). To combine or not to combine: selecting among forecasts
+and their combinations. International Journal of Forecasting, 21(1):15–24.
+James, W. and Stein, C. (1961). Estimation with quadratic loss. In Proceedings of the fourth
+Berkeley symposium on mathematical statistics and probability, volume 1, pages 361–379.
+Jolliffe, I. T. and Stephenson, D. B. (2012). Forecast veriﬁcation: a practitioner’s guide in
+atmospheric science. John Wiley & Sons.
+Levins, R. (1966). The strategy of model building in population biology. American scientist,
+pages 421–431.
+Lichman, M. (2013). UCI machine learning repository.
+Lobo, M. S. and Yao, D. (2010). Human judgement is heavy tailed: Empirical evidence and
+implications for the aggregation of estimates and forecasts. Fontainebleau: INSEAD.
+34
+Mellers, B., Ungar, L., Baron, J., Ramos, J., Gurcay, B., Fincher, K., Scott, S. E., Moore,
+D., Atanasov, P., Swift, S. A., Murray, T., Stone, E., and Tetlock, P. E. (2014). Psycho-
+logical strategies for winning a geopolitical forecasting tournament. Psychological Science,
+25(5):1106–1115.
+Murphy, A. H. (1973). A new vector partition of the probability score. Journal of Applied
+Meteorology, 12(4):595–600.
+Murphy, A. H. and Winkler, R. L. (1987).
+A general framework for forecast veriﬁcation.
+Monthly Weather Review, 115(7):1330–1338.
+Papadatos, N. (1995). Maximum variance of order statistics. Annals of the Institute of Statisti-
+cal Mathematics, 47(1):185–193.
+Raftery, A. E., Gneiting, T., Balabdaoui, F., and Polakowski, M. (2005). Using bayesian model
+averaging to calibrate forecast ensembles. Monthly Weather Review, 133(5):1155–1174.
+Ranjan, R. and Gneiting, T. (2010). Combining probability forecasts. Journal of the Royal
+Statistical Society: Series B (Statistical Methodology), 72(1):71–91.
+Satop¨a¨a, V. A., Baron, J., Foster, D. P., Mellers, B. A., Tetlock, P. E., and Ungar, L. H. (2014).
+Combining multiple probability predictions using a simple logit model. International Jour-
+nal of Forecasting, 30(2):344–356.
+Satop¨a¨a, V. A., Jensen, S. T., Pemantle, R., and Ungar, L. H. (2015a).
+Partial informa-
+tion framework: Aggregating estimates from diverse information sources. Under review
+(arXiv:1505.06472).
+Satop¨a¨a, V. A., Pemantle, R., and Ungar, L. H. (2015b).
+Modeling probability forecasts
+via information diversity. The Journal of the American Statistical Association (in press;
+arXiv:1506.06405).
+35
+Shlomi, Y. and Wallsten, T. S. (2010). Subjective recalibration of advisors’ probability esti-
+mates. Psychonomic Bulletin & Review, 17(4):492–498.
+Yeh, I.-C. (1998). Modeling of strength of high-performance concrete using artiﬁcial neural
+networks. Cement and Concrete research, 28(12):1797–1808.
+36

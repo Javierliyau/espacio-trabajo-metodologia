@@ -1,0 +1,18 @@
+{
+  "ramo": "Econometría II",
+  "fuente": "Temario tentativo de la PEP 1 (datos/material/econometria-ii/2026-10-24-temario-y-estructura-tentativa-pep1.md, actualizado 29 y 31-10) y clases 1-6 de Pfeng, 2026-2.",
+  "nota": "Creado el 2026-10-31. peso = bloques de clase aproximados dedicados a cada unidad (el programa no trae horas por unidad; es conjetura). Bloom asignado por el tipo de contenido. 'desde' aproximado por las clases; la predicción usa --alcance explícito. Sin pruebas de Econometría II en el banco: el motor corre en frío.",
+  "transversal_por_defecto": false,
+  "unidades": [
+    {"id": "U0", "nombre": "Base de Econometría I", "peso": 0.5, "objetivo": "Interpretar β, t, p, F, R² ajustado, VIF, Breusch-Pagan, errores robustos, sesgo por variable omitida", "bloom": "B2", "opcional": false, "desde": "2026-09-24", "biblio": true},
+    {"id": "U1", "nombre": "Modelo de probabilidad lineal", "peso": 1, "objetivo": "β como cambio en puntos porcentuales y los problemas del MPL", "bloom": "B2", "opcional": false, "desde": "2026-09-24", "biblio": true},
+    {"id": "U2", "nombre": "Logit y probit", "peso": 2, "objetivo": "G(z), variable latente, P̂ a mano, odds, MV, z, razón de verosimilitudes, pseudo R²", "bloom": "B3", "opcional": false, "desde": "2026-10-08", "biblio": true},
+    {"id": "U3", "nombre": "Efectos parciales", "peso": 1, "objetivo": "g(z)·β, X discreta, cuadráticos, EPeP y EPP", "bloom": "B3", "opcional": false, "desde": "2026-10-08", "biblio": true},
+    {"id": "U4", "nombre": "Clasificación y ROC", "peso": 1, "objetivo": "Matriz de confusión, métricas, punto de corte, Youden, ROC y AUC", "bloom": "B3", "opcional": false, "desde": "2026-10-08", "biblio": null},
+    {"id": "U5", "nombre": "Scoring I: WOE e IV", "peso": 2, "objetivo": "Definición de malo, ventana, exclusiones, tramificación, WOE e IV a mano, monotonía", "bloom": "B3", "opcional": false, "desde": "2026-10-15", "biblio": null},
+    {"id": "U6", "nombre": "Scoring II: scorecard y validación", "peso": 1.5, "objetivo": "Logit sobre WOE, PDO, puntos, KS, Gini, PSI, train y test, stepwise", "bloom": "B3", "opcional": false, "desde": "2026-10-22", "biblio": null},
+    {"id": "U7", "nombre": "Experimentos: ECA y amenazas", "peso": 1, "objetivo": "Resultados potenciales, estimador de diferencias, 5 amenazas internas y 3 externas, STAR", "bloom": "B2", "opcional": false, "desde": "2026-10-29", "biblio": true},
+    {"id": "U8", "nombre": "Cuasi-experimentos y diferencias en diferencias", "peso": 1.5, "objetivo": "DiD por medias, primeras diferencias e interacción, tendencias paralelas, ATT, errores agrupados, Card y Krueger, incinerador", "bloom": "B3", "opcional": false, "desde": "2026-10-29", "biblio": true}
+  ],
+  "temas": {}
+}

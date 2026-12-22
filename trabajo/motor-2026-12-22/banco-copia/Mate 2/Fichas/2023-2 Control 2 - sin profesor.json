@@ -1,0 +1,73 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "Control",
+ "numero": 2,
+ "anio": 2023,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Control de cálculo diferencial aplicado a administración y economía compuesto por 3 preguntas de desarrollo (20 puntos cada una, 60 puntos totales; 80 minutos). Evalúa aplicaciones marginales, ecuaciones diferenciales ordinarias, derivación implícita y rectas tangente y normal.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "ingreso marginal",
+    "ganancia marginal",
+    "aplicaciones de la derivada"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "baja",
+   "enunciado": "La demanda semanal de televisores para una empresa es\n\n$$p(x)=180-0{,}006x,\\qquad\\text{con } 0\\le x\\le15000$$\n\ndonde $p$ es el precio en dólares y $x$ la cantidad demandada. La función de costo total, en dólares, para una producción de $x$ televisores es\n\n$$C(x)=0{,}000002x^3-0{,}02x^2+120x+60000$$\n\na) Halle la función ingreso y la función ganancia (utilidad).\n\nb) Halle la función de ingreso marginal y ganancia marginal.\n\nc) Calcule ingreso y ganancia marginal para una venta de 2000 televisores. Interprete los resultados obtenidos.",
+   "pauta": "La función ingreso es\n\n$$I(x)=x\\cdot p(x)=180x-0{,}006x^2$$\n\ny la función ganancia\n\n$$G(x)=I(x)-C(x)=180x-0{,}006x^2-\\left(0{,}000002x^3-0{,}02x^2+120x+60000\\right)$$\n\nes decir,\n\n$$G(x)=-0{,}000002x^3+0{,}014x^2+60x-60000$$\n\nLos ingresos marginales\n\n$$I'(x)=180-0{,}012x\\ \\Rightarrow\\ I'(2000)=156$$\n\nes decir, por la producción de la unidad 2001 los ingresos se incrementan en 156 dólares.\n\nLa ganancia marginal\n\n$$G'(x)=-0{,}000006x^2+0{,}028x+60\\ \\Rightarrow\\ G'(2000)=92$$\n\npor lo tanto, la ganancia se incrementa en 92 dólares por la producción de la unidad 2001.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "ecuaciones diferenciales",
+    "derivación implícita",
+    "derivación logarítmica"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "a) (10 ptos.) Verificar si $y(x)=(3x+4)e^{-2x}$, con $x\\in\\mathbb{R}$, es solución de la ecuación diferencial\n\n$$y''(x)+4y'(x)+4y(x)=0$$\n\nb) (10 ptos.) Se define una función $y=f(x)$ de forma implícita por la ecuación:\n\n$$y^x=x^2+1$$\n\ncon $x>0$. Determine, si es que existe, el valor de $y'(1)$.",
+   "pauta": "a) La derivada se obtiene por\n\n$$y'(x)=3e^{-2x}+(3x+4)e^{-2x}\\cdot(-2)$$\n\nes decir,\n\n$$y'(x)=(-6x-5)e^{-2x}$$\n\nla segunda derivada es\n\n$$y''(x)=-6e^{-2x}+(-6x-5)e^{-2x}\\cdot(-2)$$\n\nes decir,\n\n$$y''(x)=(12x+4)e^{-2x}$$\n\nAl reemplazar en la ecuación diferencial se obtiene que\n\n$$y''(x)+4y'(x)+4y(x)=(12x+4)e^{-2x}+4(-6x-5)e^{-2x}+4(3x+4)e^{-2x}$$\n\nal factorizar por la exponencial\n\n$$y''(x)+4y'(x)+4y(x)=(12x+4-24x-20+12x+16)e^{-2x}=0$$\n\npor lo tanto, es solución de la ecuación.\n\nb) Aplicando logaritmo natural a la ecuación inicial\n\n$$\\ln(y^x)=\\ln(x^2+1)$$\n\npor propiedades de logaritmo\n\n$$x\\cdot\\ln(y)=\\ln(x^2+1)$$\n\nal derivar con respecto a $x$\n\n$$\\ln(y)+\\frac{x}{y}\\cdot y'=\\frac{2x}{x^2+1}$$\n\nLuego determinamos el valor de $y$ para calcular lo solicitado, tenemos que al reemplazar en $x=1$ se obtiene que\n\n$$y^1=1^2+1\\ \\Rightarrow\\ y=2$$\n\nReemplazamos el punto $(1,2)$:\n\n$$\\ln(2)+\\frac{1}{2}\\cdot y'=\\frac{2}{1^2+1}$$\n\nes decir, $\\frac{1}{2}y'(1)=1-\\ln(2)$, por lo tanto, $y'(1)=2-2\\ln(2)$.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "recta tangente",
+    "recta normal",
+    "reglas de derivación"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Sea la función $f(x)=\\dfrac{4x-2}{x(x^2+1)}$, con $x\\neq0$, determine la ecuación de la recta tangente y normal en el punto $x=-1$.",
+   "pauta": "Sea $f(-1)=3$. La derivada de la función se obtiene por\n\n$$f'(x)=\\frac{4(x^3+x)-(3x^2+1)(4x-2)}{(x^3+x)^2}=\\frac{4x^3+4x-12x^3+6x^2-4x+2}{(x^3+x)^2}=\\frac{-8x^3+6x^2+2}{(x^3+x)^2}$$\n\nse obtiene que $m_T=f'(-1)=4$, la ecuación de la recta tangente es\n\n$$y_T=4x+7$$\n\npor otra parte, se tiene que $m_N=-\\dfrac{1}{f'(-1)}=-\\dfrac{1}{4}$, la ecuación de la recta normal es\n\n$$y_N=-\\frac{1}{4}x+\\frac{11}{4}$$",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2023-2 Control 2 - sin profesor [ambos].md",
+   "sha1": "026517bb525c0d43d39ded5f192f6c9262e05d80",
+   "contenido": "ambos",
+   "original": "2023-2-Control-2.md"
+  }
+ ],
+ "dudas": [
+  "La facultad se indica como FAE (comúnmente USACH o UDP), pero no se especifica la universidad explícitamente."
+ ],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2023-2-control-2-sin-profesor"
+}

@@ -1,0 +1,349 @@
+{
+ "curso": "18.01",
+ "semestre": "Fall 2006",
+ "profesor": "David Jerison",
+ "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+ "area": "calculo",
+ "sesiones_total": 37,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Derivatives: definition, limits, rules",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U2",
+   "nombre": "Implicit differentiation, inverses, exp and log",
+   "orden": 2,
+   "sesion_ini": 5,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U3",
+   "nombre": "Approximation, sketching, max-min, related rates",
+   "orden": 3,
+   "sesion_ini": 9,
+   "sesion_fin": 12
+  },
+  {
+   "id": "U4",
+   "nombre": "Newton, mean value theorem, antiderivatives, differential equations",
+   "orden": 4,
+   "sesion_ini": 13,
+   "sesion_fin": 16
+  },
+  {
+   "id": "U5",
+   "nombre": "Definite integrals, fundamental theorems, log/geometry applications",
+   "orden": 5,
+   "sesion_ini": 18,
+   "sesion_fin": 21
+  },
+  {
+   "id": "U6",
+   "nombre": "Volumes, work, average, numerical integration",
+   "orden": 6,
+   "sesion_ini": 22,
+   "sesion_fin": 24
+  },
+  {
+   "id": "U7",
+   "nombre": "Techniques of integration",
+   "orden": 7,
+   "sesion_ini": 26,
+   "sesion_fin": 30
+  },
+  {
+   "id": "U8",
+   "nombre": "Parametric, arclength, surface, polar",
+   "orden": 8,
+   "sesion_ini": 31,
+   "sesion_fin": 32
+  },
+  {
+   "id": "U9",
+   "nombre": "Indeterminate forms, improper integrals, series",
+   "orden": 9,
+   "sesion_ini": 34,
+   "sesion_fin": 37
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 5,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 11,
+   "unidades": {
+    "U2": 0.37,
+    "U3": 0.63
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 14,
+   "unidades": {
+    "U3": 0.8,
+    "U4": 0.2
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 19,
+   "unidades": {
+    "U4": 0.73,
+    "U5": 0.27
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 22,
+   "unidades": {
+    "U5": 1.0
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 26,
+   "unidades": {
+    "U6": 0.9,
+    "U7": 0.1
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 30,
+   "unidades": {
+    "U7": 1.0
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 37,
+   "unidades": {
+    "U8": 0.55,
+    "U9": 0.45
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Exam 1",
+   "tipo": "parcial",
+   "sesion": 7,
+   "alcance_declarado": [
+    "U1",
+    "U2"
+   ],
+   "practica": {
+    "U1": 0.588,
+    "U2": 0.353,
+    "U3": 0.059
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 25.0,
+     "unidades": {
+      "U1": 0.6,
+      "U2": 0.4
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 15.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 15.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 15.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "practica"
+    },
+    {
+     "n": "6",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "practica"
+    },
+    {
+     "n": "7",
+     "puntos": 10.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 2",
+   "tipo": "parcial",
+   "sesion": 16,
+   "alcance_declarado": [
+    "U3",
+    "U4"
+   ],
+   "practica": {
+    "U4": 0.382,
+    "U3": 0.618
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 15.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 15.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 20.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "6",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 3",
+   "tipo": "parcial",
+   "sesion": 26,
+   "alcance_declarado": [
+    "U5",
+    "U6"
+   ],
+   "practica": {
+    "U5": 0.5,
+    "U6": 0.444,
+    "U7": 0.056
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "practica"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 20.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 20.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "analisis",
+     "origen": "practica"
+    }
+   ]
+  }
+ ],
+ "notas": "Calendario oficial OCW (alcance declarado por sesiones). Exam 3 leido desde la pauta manuscrita. Exam 4 y final real no publicados (solo practice final, no incluido). practica = promedio de las hojas de practica de cada examen; hojas sin puntaje se ponderan igual por pregunta. Fracciones de tareas estimadas con los puntos Part I/II y la etiqueta de clase de cada problema (aproximadas, +-0.1). Sesion de tarea = fecha de entrega. origen='practica' cuando hay un ejercicio de practica de la misma estructura (funcion distinta): criterio menos estricto que identico. Los PS remiten a ejercicios del course reader no leidos."
+}

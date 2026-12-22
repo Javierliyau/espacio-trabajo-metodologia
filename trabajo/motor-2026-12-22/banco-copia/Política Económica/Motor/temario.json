@@ -1,0 +1,26 @@
+{
+ "ramo": "Política Económica",
+ "fuente": "C:/Proyecto Metodologia de estudio/datos/programas/politica-economica-programa-oficial.md (Partes I-VI; profesor Víctor Salas Opazo, 2026-2)",
+ "nota": "Creado el 2026-12-14. Pesos iguales: el programa no trae horas. Cada política de las Partes V y VI es una unidad. 'desde' null: no se registró la fecha de cada parte.",
+ "unidades": [
+  {"id":"U1","nombre":"Qué es la política económica","peso":1,"objetivo":"Medios, objetivos, diseño, enfoques, mercado y regulación","bloom":"B1","desde":null,"biblio":null},
+  {"id":"U2","nombre":"Estrategias de desarrollo en Chile y América Latina","peso":1,"objetivo":"ISI, Consenso de Washington, crisis de la deuda, crecimiento con equidad, China","bloom":"B2","desde":null,"biblio":true},
+  {"id":"U3","nombre":"Política macro de los gobiernos chilenos","peso":1,"objetivo":"1958-2026","bloom":"B2","desde":null,"biblio":true},
+  {"id":"U4","nombre":"Economía mundial y crisis","peso":1,"objetivo":"Subprime, nuevos enfoques, pandemia, aranceles de Trump","bloom":"B2","desde":null,"biblio":true},
+  {"id":"U5","nombre":"Política monetaria","peso":1,"objetivo":"Dinero, instrumentos, metas y transmisión","bloom":"B2","desde":null,"biblio":true},
+  {"id":"U6","nombre":"Política fiscal","peso":1,"objetivo":"Déficit, deuda y balance estructural","bloom":"B2","desde":null,"biblio":null},
+  {"id":"U7","nombre":"Política financiera y cambiaria","peso":1,"objetivo":"Regulación financiera y régimen cambiario","bloom":"B2","desde":null,"biblio":true},
+  {"id":"U8","nombre":"Inflación y estabilización","peso":1,"objetivo":"Causas, metas de inflación, trade-off y shocks","bloom":"B3","desde":null,"biblio":true},
+  {"id":"U9","nombre":"Pobreza y políticas sociales","peso":1,"objetivo":"Pobreza, desigualdad, Gini y protección social","bloom":"B3","desde":null,"biblio":true},
+  {"id":"U10","nombre":"Apertura y comercio exterior","peso":1,"objetivo":"TLC, aranceles, cobre y política comercial","bloom":"B3","desde":null,"biblio":null},
+  {"id":"U11","nombre":"Crecimiento, producto y empleo","peso":1,"objetivo":"Factores, PTF y políticas de crecimiento","bloom":"B3","desde":null,"biblio":true}
+ ],
+ "orden": ["U1","U2","U3","U4","U5","U6","U7","U8","U9","U10","U11"],
+ "temas": {
+  "PTF":"U11","crecimiento económico":"U11","apertura comercial":"U10","política comercial":"U10","términos de intercambio":"U10",
+  "coeficiente de Gini":"U9","desigualdad":"U9","gasto social":"U9","política social":"U9","redistribución":"U9",
+  "política de estabilización":"U8","shock de oferta":"U8","trade-off inflación-desempleo":"U8","política monetaria":"U5","tipo de cambio":"U7",
+  "Chile 2026":null,"diagnóstico macroeconómico":null,"economía pequeña y abierta":null,"política económica":null
+ },
+ "transversal_por_defecto": "U8"
+}

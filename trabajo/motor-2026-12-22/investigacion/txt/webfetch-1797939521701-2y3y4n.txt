@@ -1,0 +1,183 @@
+MIT OpenCourseWare
+http://ocw.mit.edu 
+14.30 Introduction to Statistical Methods in Economics 
+Spring 2009 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 
+14.30 Exam 3 
+Spring 2008 
+Instructions: This exam is closed-book and closed-notes. You may use a calculator and a cheat sheet. 
+Please read through the exam ﬁrst in order to ask clarifying questions and to allocate your time 
+appropriately. In order to receive partial credit in the case of computational errors, please show all 
+work. You have 90 minutes to complete the exam. Good luck! 
+1. (25 points) Expectations and Variances 
+Let 
+X ∼ N(µX , σ2 ), and Y ∼ N(µY , σ2 )
+X
+Y 
+be normally distributed random variables with Cov(X, Y ) = σXY . We look at a weighted sum of the 
+two random variables, Z = wX + (1 − w)Y for some constant w. 
+(a) As a function of w, what is the expectation of Z? 
+(b) As a function of w, what is the variance of Z? 
+(c) Calculate E[Z2]. 
+(d) Suppose you want to invest your savings, and X and Y are the returns to stock 1 and 2 
+respectively. If the fraction of your savings invested in stock 1 is w, your total return will be 
+Z = wX + (1 − w)Y . Suppose both assets have the same expected return µX = µY , and you’d like 
+to chose w to keep the variation of your return as small as possible. Given your answer to (b), 
+which value of w minimizes the variance of Z? Suppose X and Y are independent. When is the 
+optimal w not between zero and one? Why shouldn’t you just invest everything in the stock with 
+the lower variance? 
+(e) (optional, extra credit): Suppose that X = −∞ with probability pX , and X ∼ N(µX , σ2 ) with 
+X 
+probability 1 − pX . Similarly, Y = −∞ with probability pY , and Y ∼ N(µY , σ2 ) with probability 
+Y 
+1 − pY . Also, X and Y are independent as before. Again, you have a combination of assets 
+wX + (1 − w)Y , and it seems reasonable that you’d want to keep the probability 
+P (wX + (1 − w)Y = −∞) as small as possible. What is the probability of such a shock given w? 
+Would you still want to diversify? Does this contradict what you found in part (d)? A short 
+answer suﬃces, no algebra needed. 
+2. (25 points) Estimation 
+You and your friend are waiting for your printing jobs in the Athena cluster. There are many other 
+students in the lab, and the number of printing jobs in a 10-minute interval follows a Poisson 
+distribution with (yet unknown) arrival rate λ. 
+Suppose that each time you run into your friend, you have already picked up your print-outs and are 
+just having a 10 minute long chat with your friend. You keep track of the number Xi of printouts 
+coming out of the printer during each of those 10-minute time intervals. For a sample X1, . . . , X12, you 
+ﬁnd that the mean is X¯ 12 = 5.17, and the mean of squares is n 
+1 P
+i
+n 
+=1 Xi 
+2 = 31.43. 
+(a) Calculate the method of moments estimator for the Poisson rate λ using the sample mean. 
+(b) Recall that for a Poisson random variable X, Var(X) = λ. Can you construct an alternative 
+method of moments estimator based on the information given above? Is that estimator diﬀerent 
+from that in (a)? If yes, do you think that this is a problem? 
+1 
+Athena is MIT's UNIX-based computing environment. OCW does not provide access to it.
+Now, instead of counting the number of printing jobs, you only keep track of the time spent waiting 
+until your friend’s printing job came out. Your statistic textbook tells you that the waiting time Ti for 
+the rth occurrence of a Poisson event has the p.d.f. 
+tr−1
+if t > 0
+½ 
+(r
+λ
+−
+r 
+1)! 
+e−λt 
+fT (t) = 
+0 
+otherwise 
+You know that your friend’s printing job is always 5 positions behind your own in the queue (i.e. r = 5) 
+and you only keep track of the time Ti you are waiting together. 
+(c) What is the likelihood and the log-likelihood function for the i.i.d. sample T1, . . . , Tn? 
+(d) Find the maximum likelihood estimator for λ. 
+(e) You lost your detailed notes on the sample T1, . . . , Tn, but you still remember that the average 
+observed waiting time was T¯ n = 3.84, and the sample variance of waiting times, Sˆn = 4.12. Will 
+you still be able to compute a consistent estimator for λ? 
+3. (15 points) Conﬁdence Intervals 
+Suppose you have an i.i.d. sample X1, . . . , X25 of 25 observations, where Xi ∼ N(µ, σ2). The mean of 
+the sample is X¯ 25 = 1.2. 
+(a) Construct a 95% conﬁdence interval for µ, assuming that σ2 = 4. 
+X¯2
+1 P25 X2 
+(b) Now suppose we didn’t know σ2, but I told you that 
+25 = 25 
+i=1 
+i = 6.38. Construct a 95% 
+conﬁdence interval for µ. 
+(c) Suppose you want to test the null hypothesis H0 : µ = 0 against HA : µ > 0 at the 5% signiﬁcance 
+level. Given X¯ 25 and X2 as before (and assuming that you don’t know the true variance σ2), do 
+25 
+you reject the null hypothesis? 
+4. (20 points) Hypothesis Tests 
+Suppose X ∼ U[−θ, θ]. You have only one single observation from that distribution, and you want to 
+test 
+H0 : θ = 1 against HA : θ = 0.1 
+(a) State the p.d.f. of X (hint: be careful about where the p.d.f. is zero and where it’s not). 
+(b) Derive the most powerful test - which result from the class are you using to show that the test is 
+indeed most powerful? 
+(c) Consider the test ”reject H0 if X < 0.1”. What is the size α of this test? What is its power 
+|
+|
+1 − β? Be sure to give the deﬁnition of size and power when you do the calculation. 
+(d) Can you construct a most powerful test of size 5%? 
+2 
+¯ 
+¯ 
+6
+5. (15 points) Hypothesis Tests 
+You are conducting a randomized experiment on telepathy in which your experimental subjects have to 
+take a test. A medium, i.e. a person with supernatural abilities, claims that she is able to inﬂuence 
+other peoples’ thoughts and feelings only through extra-sensory perception. 
+You split your N experimental subjects into two groups of m and n individuals, respectively. For the 
+ﬁrst m individuals (”treatment group”), the medium is sitting in a room next door with the solutions 
+manual to the test, thinking about the test-taker in order to help him/her on the test. The second 
+group of n individuals (”controls”) takes the test under normal conditions. In order not to boost the 
+conﬁdence of either group, participants in neither group are told whether they are helped by the 
+medium. 
+You observe the samples X1, . . . , Xm of scores for the group which received help from the medium, and 
+Y1, . . . , Yn are the scores of the control group. You know beforehand that 
+Xi ∼ N(µX , σ2), and Yi ∼ N(µY , σ2) 
+Each individual is tested separately and under identical conditions, so we assume that all observations 
+are independent. 
+(a) Give the variances of X¯ m and Y¯ n. What is the variance of X¯ m − Y¯ n? 
+(b) For a given total number of experimental subjects N = m + n, which value of m minimizes the 
+variance of the diﬀerence X¯ m − Y¯ n? 
+(c) You want to conduct a test of H0 : µX = µY against HA : µX = µY with size α = 5%. Suppose 
+σ2 = 4, m = 20 and n = 8, and you ﬁnd that Xm − Yn = 1.74. Do you reject the null hypothesis? 
+(d) Using your results from above, how many additional participants would you have to add at least 
+in order to distinguish an eﬀect of µX − µY = 1 points from µX − µY = 0 points with probability 
+95%? Hint: you can add subjects to the treatment group, the control group, or both (whichever 
+requires the smallest number of additional participants). 
+Have a great Summer! 
+3 
+4 
+Ta
+ble 
+of c
+umul
+ativ
+e ar
+eas 
+unde
+r th
+e st
+anda
+rd n
+orma
+l di
+stri
+buti
+on.
+Image by MIT OpenCourseWare. 
+5 
+Tab
+le 
+of 
+cum
+ula
+tiv
+e a
+rea
+s u
+nde
+r t
+he 
+sta
+nda
+rd 
+nor
+mal
+ di
+str
+ibu
+tio
+n.
+Image by MIT OpenCourseWare. 
+6 
+Table of upper percentiles of Student t dist
+ributions - degrees of
+ freedom 1-34.
+Image by MIT OpenCourseWare. 

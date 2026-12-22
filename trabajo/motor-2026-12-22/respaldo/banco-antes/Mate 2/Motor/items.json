@@ -1,0 +1,909 @@
+{
+ "ramo": "Mate 2",
+ "generado": "2026-11-01 13:31",
+ "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude. Se conserva al regenerar.",
+ "evaluaciones": {
+  "mate-2/2023-2-control-1-sin-profesor": {
+   "profesor": null,
+   "tipo": "Control",
+   "numero": 1,
+   "anio": 2023,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 1.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "identidades trigonométricas"
+     ],
+     "unidades": {
+      "false": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Utilizando identidades trigonométricas pruebe que $$\\bigl(\\sec(\\alpha)-\\tan(\\alpha)\\bigr)^2=\\frac{1-\\operatorname{sen}(\\alpha)}{1+\\operatorname{sen}(\\alpha)}$$",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos",
+      "racionalización"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Calcular $$\\lim_{x\\to a}\\frac{\\sqrt{x-b}-\\sqrt{a-b}}{x^2-a^2}$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites laterales",
+      "límites trigonométricos"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Dada la función $$f(x)=\\begin{cases}\\dfrac{\\operatorname{sen}(10x)-\\operatorname{sen}(mx)}{x}, & \\text{si } x<0\\\\[2mm] \\dfrac{2x^2+7}{2}, & \\text{si } x\\ge0\\end{cases}$$ Determine el valor de $m\\in\\mathbb{R}$, si existe, para que $\\lim_{x\\t",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2023-2-control-2-sin-profesor": {
+   "profesor": null,
+   "tipo": "Control",
+   "numero": 2,
+   "anio": 2023,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 2.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "ingreso marginal",
+      "ganancia marginal",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U6": 0.6666666666666666,
+      "U10": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "La demanda semanal de televisores para una empresa es $$p(x)=180-0{,}006x,\\qquad\\text{con } 0\\le x\\le15000$$ donde $p$ es el precio en dólares y $x$ la cantidad demandada. La función de costo total, en dólares, para una producción de $x$ te",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "ecuaciones diferenciales",
+      "derivación implícita",
+      "derivación logarítmica"
+     ],
+     "unidades": {
+      "U8": 0.3333333333333333,
+      "U9": 0.6666666666666666
+     },
+     "ambiguo": true,
+     "enunciado": "a) (10 ptos.) Verificar si $y(x)=(3x+4)e^{-2x}$, con $x\\in\\mathbb{R}$, es solución de la ecuación diferencial $$y''(x)+4y'(x)+4y(x)=0$$ b) (10 ptos.) Se define una función $y=f(x)$ de forma implícita por la ecuación: $$y^x=x^2+1$$ con $x>0$",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "recta tangente",
+      "recta normal",
+      "reglas de derivación"
+     ],
+     "unidades": {
+      "U5": 0.6666666666666666,
+      "U6": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Sea la función $f(x)=\\dfrac{4x-2}{x(x^2+1)}$, con $x\\neq0$, determine la ecuación de la recta tangente y normal en el punto $x=-1$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2023-2-control-3-sin-profesor": {
+   "profesor": null,
+   "tipo": "Control",
+   "numero": 3,
+   "anio": 2023,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 3.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "regla de L'Hôpital",
+      "límites trigonométricos",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U10": 0.6666666666666666,
+      "U1": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Utilizando la regla de L'Hôpital, calcule $$\\lim_{x\\to0}\\frac{\\ln(1+x)-\\operatorname{sen}(x)}{x\\operatorname{sen}(x)}$$ [el OCR del enunciado viene revuelto; reconstruido a partir de la solución]",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "linealización",
+      "recta tangente",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U10": 0.6666666666666666,
+      "U5": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Dada la función $f(x)=\\sqrt[3]{3x+8}$, con $x\\ge-\\dfrac{8}{3}$. Utilice la linealización para estimar el valor de $\\sqrt[3]{8{,}3}$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "teorema del valor medio",
+      "recta tangente",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U10": 0.6666666666666666,
+      "U5": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Sea $f$ la función definida por $f(x)=x^2-6x$, con $x\\in\\mathbb{R}$. Verificar el Teorema del Valor Medio para la función $f$ en el intervalo $[3,6]$. Elabore un bosquejo de lo obtenido mostrando la gráfica de la función, la recta secante u",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2023-2-pep-1-sin-profesor": {
+   "profesor": null,
+   "tipo": "PEP",
+   "numero": 1,
+   "anio": 2023,
+   "semestre": 2,
+   "universidad": "Universidad de Santiago de Chile",
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 2.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1a",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Calcule el valor de $L\\in\\mathbb{R}$ si se sabe que $$L=\\lim_{x\\to+\\infty}\\left(\\frac{x+4}{x+2}\\right)^{(2x+1)}$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "1b",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos",
+      "racionalización"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Si $$\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+3ax}-\\sqrt{x^2+ax}\\right)=6,\\quad\\text{con } a>0.$$ Determine el valor de $a$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites trigonométricos",
+      "identidades trigonométricas",
+      "límites laterales",
+      "continuidad"
+     ],
+     "unidades": {
+      "U1": 0.6666666666666666,
+      "U2": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Se define la función $$f(x)=\\begin{cases}\\dfrac{1-\\cos(2x)}{x^2} & \\text{si } x<0\\\\[2mm] ax+b & \\text{si } 0\\le x\\le2\\\\[2mm] \\dfrac{3-\\sqrt{x^2+5}}{x-2} & \\text{si } x>2\\end{cases}$$ Determine los valores de $a$ y $b$ en $\\mathbb{R}$, si ex",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3a",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos",
+      "asíntotas"
+     ],
+     "unidades": {
+      "U1": 0.5,
+      "U3": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Dada la función $$f(x)=\\frac{c\\cdot x^2+x-3}{6x^2-5x-1},\\quad\\text{para } x\\neq1 \\text{ y } x\\neq-\\frac{1}{6},$$ con $c$ una constante real. Si se sabe que la recta $y=\\dfrac{1}{3}$ es una asíntota horizontal de la función, determine el val",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3b",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites laterales",
+      "asíntotas"
+     ],
+     "unidades": {
+      "U1": 0.5,
+      "U3": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Dada la función $$f(x)=\\frac{c\\cdot x^2+x-3}{6x^2-5x-1},\\quad\\text{para } x\\neq1 \\text{ y } x\\neq-\\frac{1}{6},$$ con $c$ una constante real. Obtenga las asíntotas verticales de la función para el valor de $c$ obtenido. Justifique sus respue",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2023-2-pep-2-sin-profesor": {
+   "profesor": null,
+   "tipo": "PEP",
+   "numero": 2,
+   "anio": 2023,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 5.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "regla de L'Hôpital",
+      "racionalización",
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U1": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Utilizando la regla de l'Hôpital, calcule el siguiente límite $$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2-x}\\right)$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "aplicaciones de la derivada",
+      "asíntotas",
+      "reglas de derivación"
+     ],
+     "unidades": {
+      "U10": 0.3333333333333333,
+      "U3": 0.3333333333333333,
+      "U6": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Considere la función $f(x)=\\dfrac{x^2+1}{x^2-4}$. Determine: a) Dominio e intersección con los ejes. b) Puntos críticos. c) Monotonía y valores extremos. d) Intervalos de concavidad y puntos de inflexión. \\ne) Asíntotas. f) Bosquejo de la g",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "aplicaciones de la derivada",
+      "ganancia marginal"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U6": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Para el producto de un monopolista, la función de demanda y la función costo promedio, son respectivamente $$p(q)=\\frac{40}{\\sqrt{q}},\\qquad c(q)=\\frac{1}{3}-\\frac{2000}{q}$$ donde $q$ es la cantidad del producto en unidades. a) Encuentre l",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2024-2-control-1-sin-profesor": {
+   "profesor": null,
+   "tipo": "Control",
+   "numero": 1,
+   "anio": 2024,
+   "semestre": 2,
+   "universidad": "Universidad de Santiago de Chile",
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 1.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Calcular, si es que existe, el siguiente límite: $$\\lim_{x\\to+\\infty}\\left(\\frac{3x^2+x-1}{3x^2-2}\\right)^{2x+1}$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "continuidad",
+      "límites laterales",
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U2": 0.3333333333333333,
+      "U1": 0.6666666666666666
+     },
+     "ambiguo": true,
+     "enunciado": "Determine el valor de las constantes $A, B\\in\\mathbb{R}$, si existen, de modo que la función $f$ sea continua en todo $\\mathbb{R}$. Donde $f$ está definida por $$f(x)=\\begin{cases}3+\\operatorname{sen}\\left(\\dfrac{\\pi}{1-x}\\right) & \\text{si",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "teorema del valor medio",
+      "continuidad"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U2": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Demuestre que la ecuación $$\\operatorname{sen}\\left(\\frac{\\pi}{2}x\\right)+\\pi-\\frac{7}{2}=0$$ tiene al menos una raíz real en el intervalo $(0,1)$.",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2024-2-control-2-sin-profesor": {
+   "profesor": null,
+   "tipo": "Control",
+   "numero": 2,
+   "anio": 2024,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 2.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "aplicaciones de la derivada",
+      "derivación implícita"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U9": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Usted se prepara un vaso de su bebida favorita y cuando lo quiere mejorar con un poco de hielo, nota que una de las esferas de hielo comienza a derretirse de manera uniforme. Cuando la esfera de hielo tiene radio 5 [cm], ésta disminuye a un",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "linealización",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U10": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Los costos de producción $C$, en euros, de un cierto chip electrónico vienen dados por: $$C(x)=\\frac{2500}{x}-10-0{,}01x+0{,}0002x^2$$ donde $x$ es el número de chips producidos al día. Linealice los costos de producción en torno a $x=500$ ",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "teorema del valor medio",
+      "aplicaciones de la derivada",
+      "reglas de derivación"
+     ],
+     "unidades": {
+      "U10": 0.6666666666666666,
+      "U6": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Dada la función $$f(x)=\\begin{cases}\\arctan\\left(2x^2-x-1\\right) & ;\\ x\\in\\left[-\\tfrac{1}{2},1\\right]\\\\[1mm] 1-e^{x^3-4x^2+3x} & ;\\ x\\in(1,3]\\end{cases}$$ Sabiendo que la función es continua y diferenciable en el dominio dado. Verifique la",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2024-2-pep-1-sin-profesor": {
+   "profesor": null,
+   "tipo": "PEP",
+   "numero": 1,
+   "anio": 2024,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 2.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "asíntotas",
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U3": 0.5,
+      "U1": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Sea la función $f:A\\to\\mathbb{R}$, definida por $$f(x)=\\frac{x^3-x^2-2x}{x^2+x-12}$$ determine, si existen, todas las posibles asíntotas a la gráfica de la función $f$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "regla de la cadena"
+     ],
+     "unidades": {
+      "U7": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Si $f(x+3)=g(x^2)$, hallar $g'(4)$ sabiendo además que $f'(5)=8$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3a",
+     "puntos": 10.0,
+     "tipo": "analisis",
+     "temas": [
+      "ecuaciones diferenciales",
+      "reglas de derivación"
+     ],
+     "unidades": {
+      "U8": 0.5,
+      "U6": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Demuestre que $y(x)=(4x-3)e^{-2x}$ es solución de la ecuación diferencial $$y''(x)+4y'(x)+4y(x)=0$$",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "3b",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "temas": [
+      "derivación implícita"
+     ],
+     "unidades": {
+      "U9": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Se define de manera implícita $y=y(x)$, donde se cumple la siguiente ecuación: $$x\\ln(y)=e^{x+y}-x^2+y^3$$ Calcule $y'(1,1)$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2024-2-pep-2-sin-profesor": {
+   "profesor": null,
+   "tipo": "PEP",
+   "numero": 2,
+   "anio": 2024,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 5.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "regla de L'Hôpital",
+      "límites algebraicos"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U1": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Utilizando regla de l'Hôpital, calcule justificando sus pasos el siguiente límite $$\\lim_{x\\to\\infty}x\\bigl(\\ln(x+1)-\\ln(x)\\bigr)$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "aplicaciones de la derivada",
+      "asíntotas"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U3": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Dada la función $f(x)=x^2+\\dfrac{2}{x}$, con $x\\neq0$, determine: a) Intervalos de monotonía. b) Máximos y mínimos relativos de la función. c) Concavidad y puntos de inflexión. d) Asíntotas y gráfica de la función.",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "aplicaciones de la derivada",
+      "ganancia marginal"
+     ],
+     "unidades": {
+      "U10": 0.5,
+      "U6": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "A través de mercadotecnia, una empresa estima que la función de precio $p$, en USD, asociada al nivel de producción mensual $q$ de cierta figura de acción viene dada por $p(q)=45-\\sqrt{q}$. Si se estima que los costos fijos mensuales asocia",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "mate-2/2024-2-prueba-sin-profesor": {
+   "profesor": null,
+   "tipo": "Prueba",
+   "numero": null,
+   "anio": 2024,
+   "semestre": 2,
+   "universidad": "Universidad de Santiago de Chile",
+   "origen": "pauta",
+   "fecha": null,
+   "orden": 2.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1a",
+     "puntos": 12.0,
+     "tipo": "matematico",
+     "temas": [
+      "límites algebraicos",
+      "límites trigonométricos",
+      "racionalización"
+     ],
+     "unidades": {
+      "U1": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Calcule, sin usar regla de l'Hôpital, los siguientes límites $$\\lim_{x\\to0^-}\\frac{5x^3}{\\operatorname{sen}(x)\\left(\\sqrt{1+x^2}-1\\right)}\\qquad\\qquad \\lim_{x\\to2^+}\\frac{x-\\sqrt{x+2}}{\\sqrt{4x+1}-3}$$",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "1b",
+     "puntos": 8.0,
+     "tipo": "analisis",
+     "temas": [
+      "continuidad",
+      "límites laterales"
+     ],
+     "unidades": {
+      "U2": 0.5,
+      "U1": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Determine si existen valores de $a,b$ de modo que la función $f$ definida por: $$f(x)=\\begin{cases}\\dfrac{5x^3}{\\operatorname{sen}(x)\\left(\\sqrt{1+x^2}-1\\right)} & \\text{si } x<0\\\\[2mm] ax+b & \\text{si } 0\\le x\\le2\\\\[2mm] \\dfrac{x-\\sqrt{x+2",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "temas": [
+      "ingreso marginal",
+      "ganancia marginal",
+      "aplicaciones de la derivada"
+     ],
+     "unidades": {
+      "U6": 0.6666666666666666,
+      "U10": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "La demanda semanal de un cierto equipo de música para una empresa es $$p(x)=600-0{,}05x,\\qquad 0\\le x\\le12000$$ donde $p$ es el precio en dólares y $x$ la cantidad demandada. La función de costo total semanal, en dólares, para una producció",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "temas": [
+      "asíntotas",
+      "aplicaciones de la derivada",
+      "reglas de derivación"
+     ],
+     "unidades": {
+      "U3": 0.3333333333333333,
+      "U10": 0.3333333333333333,
+      "U6": 0.3333333333333333
+     },
+     "ambiguo": true,
+     "enunciado": "Considere la función $f:\\mathbb{R}\\to\\mathbb{R}$ definida por $f(x)=\\dfrac{3x^2+1}{x^2+4}$. a) Dominio e intersecciones con los ejes coordenados. b) Asíntotas, si existen. Indique las que no existen. c) Puntos críticos y monotonía. d) Valor",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    }
+   ],
+   "parcial": null
+  }
+ }
+}

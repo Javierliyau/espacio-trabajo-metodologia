@@ -1,0 +1,1806 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EJERCICIOS PROPUESTOS Y RESUELTOS DE ECONOMETRÍA 
+LEONARDO SALAZAR VERGARA 
+MANUEL ESTAY MONTECINOS 
+ 
+Registro de Propiedad Intelectual N° 2025-P-7269 año 2025 
+ 
+ISBN: 978-956-9280-60-3 
+Prohibida la reproducción total o parcial de esta obra 
+©UNIVERSIDAD DE CONCEPCION 
+Ejercicios Propuestos y Resueltos de Econometría
+Ejercicios Propuestos y Resueltos de
+Econometría
+PRIMERA EDICIÓN
+Leonardo Salazar & Manuel Estay
+DEPARTAMENTO DE ECONOMÍA
+Prefacio
+La econometría es una disciplina esencial en el análisis de fenómenos económicos, pues per-
+mite aplicar métodos cuantitativos para entender las relaciones entre variables y evaluar teorías
+económicas con base en datos reales. Su importancia se ha incrementado en las últimas décadas,
+dado el creciente volumen de información disponible y la necesidad de realizar predicciones más
+precisas para la toma de decisiones en distintos ámbitos, desde la política pública hasta las es-
+trategias empresariales.
+El presente libro de Ejercicios Propuestos y Resueltos de Econometría tiene como objetivo servir
+como una herramienta práctica para aquellas y aquellos estudiantes de pregrado que cursen las
+asignaturas iniciales de econometría. A través de una serie de problemas resueltos y propuestos, los
+lectores tendrán la oportunidad de enfrentar diferentes situaciones empíricas y poner en práctica
+los conceptos adquiridos en clase.
+El enfoque de este libro no es únicamente brindar soluciones numéricas, sino también explicar el
+razonamiento detrás de cada paso, proporcionando así una comprensión profunda de los métodos
+utilizados. Se busca, además, motivar a las y los estudiantes a pensar respecto a los supuestos
+involucrados y la interpretación de los resultados, de modo que puedan aplicar estos conocimientos
+de manera efectiva en sus investigaciones o proyectos profesionales.
+El libro aborda temas clave de la econometría dentro de la variedad de los modelos de regre-
+sión lineal simple y múltiple estimados mediante Mínimos Cuadrados Ordinarios. Las soluciones
+detalladas permitirán a las y los lectores verificar sus propios cálculos y mejorar su capacidad de
+interpretación de los resultados, mientras que los ejercicios propuestos ofrecerán la oportunidad
+de reforzar lo aprendido a través de la práctica.
+Este libro es el resultado de un proyecto docencia Escribe.DOC (2023047) de la Universidad
+de Concepción y está basado en la recopilación de ejercicios de certámenes y ejercicios de clases
+teóricas y prácticas que se han usado en los cursos de pregrado de econometría. El libro está
+diseñado para estudiantes de econometría de la carrera Ingeniería Comercial de la Universidad
+de Concepción.
+Confiamos en que el material aquí presentado contribuya al desarrollo de una comprensión
+sólida de la econometría y a la formación de analistas capaces de afrontar los desafíos económicos
+del mundo actual.
+V
+VI
+Prefacio
+Cualquier error puede ser comunicado a los autores a través de correo electrónico.
+—Leonardo Salazar (lesalaza@udec.c) & Manuel Estay (mestay@udec.cl)
+Índice general
+Prefacio
+V
+1
+Ejercicios Propuestos y Resueltos
+1
+2
+Ejercicios Propuestos
+33
+Agradecimientos
+41
+VII
+Capítulo 1
+Ejercicios Propuestos y Resueltos
+1. Analice si las siguientes proposiciones son verdaderas o falsas. Sólo justifique las falsas:
+1.1 En presencia de heteroscedasticidad es esperable que R2 del modelo sea alto y que
+sobrestime al verdadero R2.
+Respuesta: Falso: Lo anterior es cierto cuando existe autocorrelación y/o multicoli-
+nealidad.
+1.2 Se tienen dos modelos de regresión estimados mediante Mínimos Cuadrados Ordinarios.
+Modelo 1: ˆYi = 0, 8 + 2, 5Xi2 ¯R2 = 0, 7 y Modelo 2: ln ˆYi = 0, 5+ 0, 3Xi2 −1, 3Xi3 ¯R2 =
+0, 9. Entonces, se puede afirmar que el Modelo 2 es mejor que el Modelo 1 ya que ¯R2del
+Modelo 2 es mayor al ¯R2 del Modelo 1.
+Respuesta: Falso. Cuando la variable dependiente no es la misma, no se debe usar
+el ¯R2 para hacer comparaciones (Yi̸ = ln Yi).
+1.3 En presencia de multicolinealidad los estimadores de Mínimos Cuadrados Ordinarios
+son los mejores estimadores lineales e insesgados (MELI).
+Respuesta: Verdadero.
+1.4 En presencia de heteroscedasticidad es muy probable que. (i) el R2 se muy alto, (ii) exis-
+tan muy pocos βs significativos y que (iii) la hipótesis nula de la prueba de significancia
+global sea rechazada.
+Respuesta: Falso. Lo indicado es más probable que ocurra en presencia de multico-
+linealidad.
+1
+2
+Ejercicios Propuestos y Resueltos
+1.5 Se tiene el siguiente modelo estimado mediante Mínimos Cuadrados Ordinarios: ˆYt =
+0, 9 + 0, 3Xt2 −2, 5Xt3 + 0, 7Yt−1 T = 80 DW = 0, 2, donde DW es el estadístico de
+Durbin-Watson. Entonces se puede asegurar que los residuos de la regresión sufren de
+autocorrelación serial positiva.
+Respuesta: Falso. La información proporcionada no permite evaluar la existencia de
+autocorrelación serial. El estadístico de Durbin-Watson, DW, no se debe usar cuando
+el modelo incorpora como variable explicativa rezagos de la variable dependiente.
+Esto es lo que ocurre en el modelo planteado ya que en la parte derecha aparece el
+primer rezago de la variable Yt, es decir Yt−1.
+1.6 Una forma de corregir la no normalidad de los residuos es estimar el modelo mediante
+el método de la varianza de Newey-West.
+Respuesta: Falso. El Método de Newey-West sirve para corregir las varianza y
+covarianzas de los parámetros estimados ˆβs en presencia de autocorrelación y
+heteroscedasticidad. Una forma de corregir la no normalidad es mediante el
+aumento del tamaño de la muestra y/o eliminación de datos atípicos.
+1.7 El estadístico t calculado de una prueba de significancia individual no puede ser negativo
+debido a que la desviación estándar del parámetro siempre debe ser positiva.
+Respuesta: Falso. El estadístico t calculado para el parámetro βi en una prueba de
+significancia individual, se define como tcalculado =
+ˆβi/
+q
+var( ˆβi). Por lo tanto, el t
+calculado puede ser negativo si ˆβi es negativo.
+1.8 Si el Error Cuadrático Medio (ECM) de un estimador es igual 0,6 y el sesgo es igual a
+-0,2, entonces la varianza de dicho estimador debe ser igual a 0,7.
+Respuesta: Falso. La varianza debe ser igual a 0,56.
+ECM = [Sesgo]2 + V ar
+0, 6 = [−0, 2]2 + V ar
+V ar = 0, 6 −[−0, 2]2
+V ar = 0, 56
+1.9 El supuesto de no existencia de autocorrelación es necesario para demostrar que los
+estimadores de mínimos cuadrados ordinarios son insesgados.
+Ejercicios Propuestos y Resueltos
+3
+Respuesta: Falso. El supuesto de no existencia de autocorrelación es necesario para
+demostrar la eficiencia de los estimadores de mínimos cuadrados ordinarios.
+1.10 Si el modelo de regresión a estimar es Yi = β1+β2Xi2+β3Xi3 +µi, entonces la regresión
+auxiliar para efectuar la prueba de heteroscedasticidad de White es:
+ˆµ2
+i = γ1 + γ2Xi2 + γ3Xi3 + γ4X2
+i2 + γ5X2
+i3 + εi
+Respuesta: Falso, la regresión auxiliar es ˆµ2
+i = γ1 + γ2Xi2 + γ3Xi3 + γ4X2
+i2 + γ5X2
+i3 +
+γ6(Xi2 · Xi3) + εi.
+1.11 En el modelo de regresión Yi = β1 + β2Xi2 + β3Xi3 + β4Xi4 + µi, donde Yi es el ingreso
+del individuo, Xi2 = 1si el individuo es mujer (= 0 en otro caso), Xi3 = 1si el individuo
+es hombre (= 0 en otro caso) y Xi4es la escolaridad del individuo, es muy probable que
+β2 y β3 sean altamente significativos debido a que el ingreso depende en gran medida
+del sexo de la persona.
+Respuesta: Falso, el modelo no puede ser estimado debido a que existe multicoli-
+nealidad perfecta (trampa variable dicotómica).
+1.12 Si en el modelo de regresión ˆYt = ˆβ1 + ˆβ2Xi2 + ˆβ3Xi3 + ˆβ4Xi4 se quiere probar la
+hipótesis
+H0
+(
+β2
+= 0, 7
+β4 + β3
+= 1, 0
+entonces se puede aplicar una prueba t, F y/o χ2 para evaluar dicha hipótesis.
+Respuesta: Falso, en este caso el número de restricciones es igual a 2, por lo tanto,
+no se puede aplicar una prueba “t”; solo F y/o χ2se pueden aplicar.
+1.13 Suponga que el dueño de un negocio está interesado en estimar una función de demanda
+de su único producto que vende. Una empresa de estudios propone estimar la deman-
+da a través de la siguiente regresión: ln(Yt) = β1 + β2
+2 ln(Pt) + β3 ln(Mt) + µt donde
+Yt corresponde a la demanda del producto (medido en unidades), Pt es el precio del
+producto (medido en pesos) y Mt es el ingreso de los consumidores (medido en pesos).
+La empresa de estudios propone usar el método de Mínimos Cuadrados Ordinarios para
+estimar dicha función e indica que por Ley de la Demanda se espera que β2 sea negativo
+y que, por lo tanto, β2
+2 sea positivo. ¿Lo propuesto e indicado por la empresa de estudios
+es correcto?
+Respuesta: Falso. La función a estimar no es lineal en los parámetros y no pueden
+ser estimada a través de Mínimos Cuadrados Ordinarios. Adicionalmente si β2
+2 > 0,
+4
+Ejercicios Propuestos y Resueltos
+entonces β2 > 0 ó β2 < 0.
+1.14 La teoría económica, en realidad, no es muy útil cuando se debe estimar un modelo de
+regresión debido a que para calcular el valor de los parámetros se necesita una fórmula
+matemática y no una teoría económica.
+Respuesta: Falso. La teoría económica es necesaria ya que indica las variables que
+intervienen en una regresión. Además indica cual variable es la explicada y cuales
+son las explicativas.
+1.15 Si en un modelo de regresión lineal simple se verifica que ˆβ2 > 0, entonces Cov(X, Y ) <
+0.
+Respuesta. Falso: En el modelo de regresión lineal simple, Yi = β1 + β2Xi + µi,
+estimado mediante mínimos cuadrados ordinarios, se verifica que
+ˆβ2 = Cov (Y, X)
+V ar (X)
+Luego, si ˆβ2 > 0 se debe necesariamente verificar que Cov (Y, X) > 0 ya que, por
+definición, V ar (X) > 0.
+1.16 El criterio de eficiencia permite comparar cualquier tipo de estimador para evaluar el
+que posee la menor varianza.
+Respuesta: Falso. El criterio de eficiencia sólo permite comparar la varianza de
+estimadores que son insesgados.
+1.17 El modelo de regresión Yi = β1 + β2
+√Xi no puede ser estimado por mínimos cuadrados
+ordinarios ya que la variable Y no es lineal en X.
+Respuesta: Falso. El modelo debe ser lineal en los parámetros β1, β2 para ser
+estimado mediante Mínimos Cuadrados Ordinarios. En el presente caso se satisface
+dicha condición.
+1.18 El supuesto de homoscedasticidad implica que la Cov(µi, µj) = 0 para todo i̸ = j.
+Respuesta: Falso. El supuesto de homoscedasticidad implica que la varianza de las
+perturbación estocastica, µi, es contante V ar(µi) = σ2 para todo i. El enunciado
+corresponde al supuesto de no existencia de autocorrelación.
+1.19 Una empresa necesita estimar una función de ventas. Para hacer lo anterior, le propor-
+ciona datos de sus ventas anuales de su único artículo (Q), precio promedio anual de
+Ejercicios Propuestos y Resueltos
+5
+dicho artículo (PQ), ingresos promedio anual de sus consumidores (M)y del precio pro-
+medio anual de su principal sustituto (PS). Usted propone estimar la siguiente función
+de demanda Qt = β1 + β2PQ,t + β3PS,t + β4Mt + µt. Si la empresa le proporciona datos
+anuales entre 1990 y 1992 (incluyendo ambos años), entonces la función puede ser
+estimada mediante Mínimos Cuadrados Ordinarios.
+Respuesta: Falso. El tamaño de la muestra es T = N = 3 y el número de parámetros
+a estimar es K = 4. Por lo tanto se viola la condición de rango ya que N < K y el
+modelo no puede ser estimado mediante Mínimos Cuadrados Ordinarios.
+1.20 Si la función de regresión poblacional está dada por Yi = βXi+µi (no posee intercepto),
+entonces el estimador de mínimos cuadrados ordinarios β de será igual a ˆβ =
+n
+P
+i=1
+Y 2
+i
+n
+P
+i=1
+X2
+i
+.
+Respuesta: Falso.
+min
+{ˆβ}
+P ˆµ2
+i = P(Yi −ˆβXi)2
+∂P ˆµ2
+i
+∂ˆβ
+= 0 =⇒2
+X
+(Yi −ˆβXi) · −Xi = 0
+X
+(YiXi −ˆβX2
+i ) = 0
+X
+YiXi −ˆβ
+X
+X2
+i = 0
+ˆβ =
+P YiXi
+P X2
+i
+1.21 La hipótesis nula de test de Jarque-Bera (JB) indica que no existe heteroscedasticidad
+en los residuos de una regresión lineal.
+Respuesta: Falso. La hipótesis nula de la prueba JB indican que los residuos de la
+regresión de Mínimos Cuadrados Ordinarios poseen distribución Normal.
+1.22 En la regresión lineal, Y = Xβ + µ, estimada a través de Mínimos Cuadrados Ordina-
+rios, el supuesto de homoscedaticidad del error es necesario para demostrar el insesga-
+miento de ˆβ.
+Respuesta: Falso. El supuesto de homoscedasticidad es necesario para demostrar la
+eficiencia del estimador. Para demostrar el insesgamiento, se requiera E [µ] = 0.
+6
+Ejercicios Propuestos y Resueltos
+1.23 Si en un modelo de regresión lineal simple se verifica que R2 = 0, entonces se debe
+cumplir que V ar (X) = 0.
+Respuesta. Falso. Si V ar (X)
+=
+0, el R2
+se indetermina debido a que
+R2 =
+[Cov(Y,X)]2
+V ar(Y )V ar(X). Luego, si R2 = 0, se debe verificar que Cov (Y, X) = 0, lo
+cual implicaría que no existe una relación lineal entre las variables.
+1.24 Cuando el tamaño de la muestra es N = ∞entonces ¯
+R2 < R2.
+Respuesta: Falso. Cuando el tamaño de la muestra es infinito, la pérdida de grados
+de libertad no es significativa. Por lo tanto ¯
+R2 = R2.
+1.25 Se denomina autocorrelación espacial cuando se encuentra autocorrelación en una re-
+gresión que involucre el uso de datos de corte transversal.
+Respuesta: Verdadero.
+1.26 Suponga que usted estimó el siguiente modelo mediante Mínimos Cuadrados Ordinaros:
+Yt = β1 + β2Xt + µt, donde Yt es el ingreso por ventas mensual (medido en pesos) y Xt
+es el precio de venta promedio mensual (medido en pesos por unidad). Sin embargo,
+debido a un error de datos, usted olvidó agregar un monto de dinero fijo, ”F”, que se
+recibió cada mes. Esto es, la nueva variable dependiente del modelo a estimar debería
+ser Y ∗
+t = Yt + F. Entonces al usar esta nueva variable, se obtendrá un nuevo estimador
+ˆβ∗
+2 tal que ˆβ∗
+2 = ˆβ2.
+Respuesta: Falso
+Modelo original: ˆβ2 = Cov(Y,X)
+V ar(X)
+Modelo
+modificado:
+ˆβ∗
+2
+=
+Cov(Y ∗,X)
+V ar(X)
+=
+E[(Y ∗−E(Y ∗)(X−E(X))]
+V ar(X)
+=
+E[(Y +F−E(Y +F))(X−E(X))]
+V ar(X)
+ˆβ∗
+2 = E [(Y + F −E(Y ) −F)(X −E(X))]
+V ar(X)
+=
+ˆβ∗
+2 = E [(Y −E(Y ))(X −E(X))]
+V ar(X)
+ˆβ∗
+2 = Cov(Y, X)
+V ar(X)
+ˆβ∗
+2 = ˆβ2
+Si sólo a las observaciones de la variable Y se le agrega una constante, el valor ˆβ2
+estimado no experimentara cambio.
+Ejercicios Propuestos y Resueltos
+7
+1.27 En el modelo Yi = β1+β2Xi2+β3Xi3+β4Xi4+µi, estimado mediante mínimos cuadrados
+ordinarios, la hipótesis:
+H0
+(
+β2 + β3
+= 1
+β2
+4
+= −5
+puede ser evaluada mediante una prueba F y/o χ2, pero no mediante una prueba t.
+Respuesta: Verdadero, restricciones no lineales, como β2
+4
+=
+−5, pueden ser
+probadas; el requerimiento es que el modelo sea lineal en los parámetros.
+1.28 El factor inflacionario de la varianza, FIV, de la variable X en el modelo de regresión,
+estimado mediante Mínimos Cuadrados Ordinarios, Yi = β1 + β2Xi + µi, debe ser igual
+a FIV = 5 debido a que en el modelo de regresión simple , por definición, no existe
+multicolinealidad.
+Respuesta
+Si bien en el modelo de regresión lineal simple, por definición, no
+existe multicolinealidad, el FIV debe ser igual a 1.
+FIV =
+1
+1 −R2
+X
+R2
+X es el R2 del modelo auxiliar, donde la variable X se regresiona sobre una
+constante y el resto de las variables explicativas en el modelo (que en el presente
+caso no existen). Esto es, Xi = α1 + εi, lo cual implicará que R2
+X = 0. Por lo tanto,
+el FIV =
+1
+1−R2
+X =
+1
+1−0 = 1. Por lo tanto, la varianza “no se infla/amplifica”.
+2. Suponga que una empresa que se dedica a la venta de casas está interesada en estimar la
+siguiente ecuación vía Mínimos Cuadrados Ordinarios:
+PREi = β1 + β2MCi + µi
+donde PRE corresponde al precio de venta que posee la casa y MC corresponde a sus
+respectivos metros cuadrados. Sin embargo, la empresa sabe que el precio también depende
+si la casa está ubicada en un barrio de altos ingresos o uno de bajos ingresos.
+Se pide: Reescriba el modelo a estimar de forma que éste sea capaz de capturar el diferen-
+cial en el precio de la casa por estar ubicada en un sector de altos ingresos (por diferencias
+en pendientes e intercepto).
+En su nuevo modelo, interprete el significado de todos los
+parámetros (excepto β1).
+8
+Ejercicios Propuestos y Resueltos
+Solución:
+Sea Di = 1 si la casa está ubicada en un barrio de altos ingresos y 0 en otro caso (casa
+ubicada en en barrio de bajos ingresos). Luego, el modelo que captura las diferencias
+de acuerdo a la ubicación de la casa es:
+PREi = β1 + β2MCi + β3Di + β4 (Di · MCi) + εi
+La interpretación de los parámetros es como sigue:
+• β2 es el efecto marginal que ejercen los metros cuadrados de la casa en su precio de
+venta. Se espera que β2 > 0.
+• β3 es el diferencial en el precio de venta de una casa por estar ubicada en un sector
+de altos ingresos respecto a una ubicada en un sector de bajos ingresos. Se espera
+que β3 > 0.
+• β4 es el diferencial en el efecto marginal que ejercen los metros cuadrados en el
+precio de venta de una casa ubicada en un sector de altos ingresos. Se espera que
+β4 > 0.
+3. De los datos de 46 estados de la Unión Americana para 1992 se obtuvieron los siguientes
+resultados de regresión:
+ln Ci = 4, 30
+(0,91)
+−1, 34
+(0,32)
+ln Pi + 0, 17
+(0,20)
+ln Yi
+¯
+R2 = 0, 27
+donde C es el consumo total de cigarros (paquetes por año), P es el precio real por paquete
+de cigarro, Y es el ingreso disponible real per capita. Los valores en paréntesis corresponden
+a la desviación estándar del respectivo parámetro.
+3.1 ¿Cuál es la elasticidad precio de la demanda de cigarros? ¿Es estadísticamente significa-
+tiva? Si ese es el caso, ¿es estadísticamente distinta de 1 (elasticidad unitaria)? Use un
+5 % de significancia.
+La elasticidad precio estimada de la demanda es igual a −1, 34.
+Solución
+Para analizar la significancia estadística se puede plantear H0 : β2 = 0 H1 : β2̸ =
+0.
+tcalculado = −1, 34
+0, 32 = −4, 2
+tcr´ıtico = t46−3,1−0,05/2 = t43, 0,975 = 1, 96
+Ejercicios Propuestos y Resueltos
+9
+Por lo tanto, se rechaza la hipótesis nula y la elasticidad precio de la demanda es
+estadísticamente distinta de cero. Esto es, el precio de los cigarros ejerce un efecto
+significativo en la cantidad demandada de dicho producto.
+Para analizar si la elasticidad es unitaria, se puede plantear H0 : β2 = −1 H1 :
+β2̸ = −1.
+tcalculado = −1, 34 −(−1)
+0, 32
+= −1, 06
+tcr´ıtico = t46−3,1−0,05/2 = t43, 0,975 = 1, 96
+Por lo tanto, al 95% de confianza, no se puede rechazar que le elasticidad precio
+de la demanda de cigarros sea unitaria. Esto es, por ejemplo, si el precio de los
+cigarros se incrementa en un 1% entonces la cantidad consumida de cigarros dis-
+minuirá en un 1%.
+3.2 ¿Cuál es la elasticidad ingreso de la demanda de cigarros? ¿Es estadísticamente signifi-
+cativa? Si no es así, ¿cuáles serían las razones?
+Solución:
+La elasticidad ingreso estimada de la demanda es igual a 0,17.
+Para analizar la significancia estadística se puede plantear H0 : β3 = 0 H1 : β3̸ =
+0.
+tcalculado = 0, 17
+0, 20 = 0, 85
+tcr´ıtico = t46−3,1−0,05/2 = t43, 0,975 = 1, 96
+Por lo tanto, no se puede rechazar la hipótesis nula.
+Esto es, el ingreso no
+ejerce un efecto significativo en la demanda de cigarros. Desde un punto de vista
+económico, se puede decir que los cigarros son un bien neutro. Una de las razones
+principales es la forma en la cual se miden las variables. Mientras que el ingreso
+está medido en forma per capita, el consumo de cigarros es total. Para relacionar
+ambas variables, se debería usar la misma unidad de medida.
+4. Con el objetivo de medir el efecto que tiene la publicidad en las ventas, una empresa, utili-
+zando datos anuales, estima dicha relación y proporciona la siguiente información:
+ˆYt = 125
+(0,15) + 0, 8
+(0,02)
+Xt R2 = 0, 89 d = 0, 26 t = 1980, 1981, ..., 1990
+10
+Ejercicios Propuestos y Resueltos
+donde: Y corresponde a la venta de pollos, medida en miles de kilos, X corresponde
+al gasto en publicidad, medido en millones de pesos y d corresponde al estadístico de
+Durbin-Watson. El valor entre paréntesis corresponde a la desviación estándar del parámetro
+estimado.
+En base a la regresión, ¿recomendaría usted incrementar el gasto en publicidad con el
+objetivo de incrementar el nivel de ventas? Use un 5% de significancia. Justifique adecuada-
+mente su respuesta.
+Solución:
+El análisis de significancia individual indica que, con un 95% de confianza, el
+parámetro β2 es estadísticamente significativo. Esto es, la publicidad ejerce un efecto
+significativo y positivo en la venta de pollos. Sin embargo, antes de hacer cualquier
+recomendación de política se debe evaluar el cumplimiento de los supuestos clásicos y
+uno de ellos es la ausencia de autocorrelación. En base a la información se puede evaluar
+la existencia de autocorrelación serial mediante la prueba de Durbin-Watson (d).
+H0 : no existe autocorrelación positiva
+H∗
+0 : no existe autocorrelación negativa
+En el presente caso, N = T = 11, K = 2, K′ = 1 y α = 0, 05. Luego, se tienen los
+siguiente valores críticos:
+d = 0, 26 ∼d11, 0,05, 1
+(
+dL
+= 0, 927
+dU
+= 1, 324
+Así, en base a los datos, y usando un 95% de confianza, se puede rechazar H0 y
+los residuos sufren de autocorrelación positiva. Por lo tanto, no se debe recomendar
+aumentar la publicidad para incrementar las ventas de pollos sin antes corregir la auto-
+correlación en los residuos de la regresión.
+5. Con el objetivo de analizar el salario de los profesores de escuelas públicas, por zona geo-
+gráfica, (Norte – Centro – Sur) se estimó el siguiente modelo, con datos de 51 profesores (el
+valor entre paréntesis corresponde a la desviación estándar de cada parámetro):
+ˆYi = 26158, 62
+(1128,523)
+−1734, 473
+(1435,953)
+Di2 −3264, 615
+(1499,615)
+Di3
+donde:
+Ejercicios Propuestos y Resueltos
+11
+Yi = Salario (promedio) de los profesores de las escuelas publicas en la zona i (dólares)
+D2 = 1 es el profesor residente en la zona norte y 0 en otro caso
+D3 = 1 es el profesor residente en la zona sur y 0 en otro caso
+5.1 Interprete el coeficiente asociado a la variable D3. Haga referencia a su signo y valor.
+Solución:
+ˆβ3=-3264,6. Este coeficiente corresponde al diferencial de salario de un profesor
+que trabaja en la zona sur comparado con un profesor que trabaja en la zona centro.
+Luego, se puede mencionar que un profesor de la zona sur recibe $3264,6 USD
+menos que un profesor que trabaja en la zona centro. Esta diferencia significativa
+al 5% de significancia. tcalculado = −3264,615
+1499,615 = 2, 17 ∼t48, 0.975 = 1, 96.
+5.2 ¿Será recomendable implementar una política pública de forma que el salario de los
+profesores de la zona norte se iguale al de los profesores de la zona centro? Justifique
+adecuadamente su respuesta
+Solución:
+No seria recomendable en base a la información entregada, el parámetro que
+captura la diferencia mencionada es β2 es cual no es significativo al 5%
+H0 : β2 = 0 H1 : β2̸ = 0 tcalculado = −1.734, 473
+1.435, 953 = 1, 20 ∼t48, 0.975 = 1, 96
+Por lo tanto, no se puede rechazar la hipótesis nula. Desde un punto de vista
+estadístico, no existe una diferencia significativa entre el salario de un profesor de
+la zona norte y uno de la zona centro. La política no es necesaria ni recomendable.
+6. Suponga que la siguiente relación estimada representa la relación entre el gasto en investi-
+gación y desarrollo, I&D , (medido en US$) y el nivel de ventas, V , (medido en US$) de 18
+empresas del sector servicios (el valor entre paréntesis corresponde a la desviación estándar
+del parámetro respectivo):
+I&Di = 192, 9931
+(533,9317)
++ 0, 0319
+(0,0083)
+Vi
+R2 = 0, 4783
+Además, con los residuos de la regresión anterior se proporciona la siguiente estimación:
+ˆµ2
+i = −6219665 + 229, 3508Vi −0, 000537V 2
+i
+R2 = 0, 4570
+12
+Ejercicios Propuestos y Resueltos
+¿Estaría usted de acuerdo con una política de estímulo de ventas con el objetivo de aumen-
+tar el gasto en investigación y desarrollo? Justifique su respuesta.
+Solución:
+Significancia de β2 (H0 : β2 = 0, H1 : β2̸ = 0)
+tcalculado = 0, 0319
+0, 0083 = 3, 84 ∼t16,0.975 = 2, 12
+por lo tanto se rechaza la hipótesis nula, el parámetro β2 es estadísticamente significa-
+tivo al 5%. Esto es, las ventas ejercen un efecto significativo en el gasto en investigación
+y desarrollo.
+Heteroscedasticidad: Con los datos entregados se puede ejecutar la prueba de White.
+H0 : no existe Heteroscedasticidad (γ2 = γ3 = 0)
+H1 : existe heteroscedasticidad
+n·R2 = 18·0, 4570 = 8, 2 ∼χ2
+k′,1−α = χ2
+2, 0.95 = 5, 99 por lo tanto, se rechaza la hipótesis
+nula y los residuos del modelo que explican el casto en investigación y desarrollo sufren
+de heteroscedasticidad.
+Política: no se puede recomendar la aplicación de la política; a pesar que el efecto de
+las ventas en el gasto en investigación y desarrollo es significativo, la heteroscedasticidad
+presente en la regresión invalida dicha conclusión. Por lo tanto, antes de recomendar la
+aplicación de la política, se debe solucionar el problema de la heteroscedasticidad.
+7. Suponga que usted debe estimar el siguiente modelo de regresión usando Mínimos Cuadra-
+dos Ordinarios:Yi = βXi + µi. Notar que este modelo no posee intercepto. Se pide obtener ˆβ
+a través del método MCO. Muestre detalladamente el desarrollo.
+Solución:
+min
+{ˆβ}
+P ˆµ2
+i = P(Yi −ˆβXi)2
+∂P ˆµ2
+i
+∂ˆβ
+= 0 →2
+X
+(Yi −ˆβXi) · −Xi = 0
+Ejercicios Propuestos y Resueltos
+13
+X
+(YiXi −ˆβX2
+i ) = 0
+X
+YiXi −ˆβ
+X
+X2
+i = 0
+ˆβ =
+P YiXi
+P X2
+i
+8. Se sabe que en el modelo de regresión lineal Yi = β1 +β2Xi +µi , el estimador de MCO de β2
+está dador por ˆβ2 =
+N
+P
+i=1
+yixi
+N
+P
+i=1
+x2
+i
+. Demuestre que lo anterior también puede ser expresado como:
+ˆβ2 =
+N
+P
+i=1
+Yixi
+N
+P
+i=1
+X2
+i −N ¯
+X2 . Muestre detalladamente su desarrollo.
+Solución:
+ˆβ2 =
+P yixi
+P x2
+i
+=
+P(Yi −¯Y )xi
+P(Xi −¯X)2 =
+P Yixi −P ¯Y xi
+P(X2
+i −2Xi ¯X + ¯X2)
+ˆβ2 =
+P Yixi −¯Y P xi
+P X2
+i −2 ¯X P Xi + N ¯X2 =
+P YiXi −¯Y P xi
+P X2
+i −2 ¯XN ¯X + N ¯X2
+ˆβ2 =
+P Yixi
+P X2
+i −N ¯
+X2
+9. Con el objetivo de analizar la relación que existe entre el puntaje obtenido por alumnos en la
+prueba de matemática para el acceso a la universidad (psumat), medido en puntos, y el nivel
+de ingreso de la familia de donde proviene los alumnos (ingreso), medidos en miles pesos,
+se estimaron, mediante Mínimos Cuadrados Ordinarios, las siguientes regresiones usando
+información de 10 alumnos:
+Modelo 1: ln(psumati) = β1 + β2 ln(ingresoi) + µi
+Modelo 2: psumati = α1 + α2ingresoi + εi
+Modelo 3: psumati = γ1 + γ2 ln(ingresoi) + υi
+14
+Ejercicios Propuestos y Resueltos
+El resultado de los parámetros estimados fue: ˆβ2 = 0, 12; ˆα2 = 0, 001 y ˆγ2 = 61, 46. Se pide
+interpretar cada uno de los estimadores indicados.
+Solución:
+Modelo 1 [log-log]: ˆβ2 = 0, 12, si el ingreso familiar aumenta en un 1%, el puntaje
+de la prueba aumentará en un 0,12%
+Modelo 2 [lin-lin]: ˆα2 = 0, 001, si el ingreso familiar aumenta en un $1.000, entonces
+el puntaje de la prueba aumentará en 0,001 puntos
+Modelo 3[lin-log]: ˆγ2 = 61, 46, si el ingreso familiar aumenta en un 1%, entonces el
+puntaje de la prueba aumentará en 61,46/100 = 0,61 puntos.
+10. Asuma que una importante tienda comercial que se dedica a la venta de un único bien (Z) le
+pide que estime la función de demanda representativa de dicho bien (Zi = β1 + β2Pi + µi).
+Para lo anterior, le proporciona los siguientes datos asociados a las unidades demandadas
+del bien Z y a el precio de venta P (medido en $ por unidad) obtenidos durante 50 meses
+de observación:
+50
+X
+i=1
+(Zi −¯
+Z)(Pi −¯P) =
+50
+X
+i=1
+zipi = −45
+¯Z = 30
+¯P = 15
+50
+X
+i=1
+(Zi −¯
+Z)
+2 =
+50
+X
+i=1
+z2
+i = 200
+50
+X
+i=1
+(Pi −¯
+P)
+2 =
+50
+X
+i=1
+p2
+i = 80
+se pide:
+10.1 Estime la función de demanda solicitada por la empresa (determine el valor de β1 y β2).
+Interprete cuidadosamente los parámetros estimados desde un punto de vista matemá-
+tico y económico. Haga referencia a su signo.
+Solución:
+ˆβ2 =
+50
+P
+i=1
+zipi
+50
+P
+i=1
+p2
+i
+= −45
+80 = −0, 5625
+ˆβ1 = ¯Z −ˆβ2 ¯P = 30 −(−0, 5625) 15 = 38, 43
+Función de demanda estimada: ˆZi = 38, 43 −0, 5625Pi.
+Interpretación Matemática:
+Ejercicios Propuestos y Resueltos
+15
+ˆβ1 = 38, 43 es el intercepto de la función de demanda.
+ˆβ2 = −0, 56 es la pendiente de la función de demanda.
+Interpretación Económica:
+ˆβ1 = 38, 43 es el efecto medio de todas aquellas variables que afectan la demanda del
+bien Z (distintas al precio P) y que se fueron asumidas constantes durante el análisis.
+ˆβ2 = −0, 56 es el efecto marginal que ejerce el precio del bien Z en la cantidad
+demandada del mismo. El signo negativo es esperado debido a que corresponde a una
+función de demanda. El coeficiente indica que, por ejemplo, al aumentar el precio en
+$1, entonces la cantidad demandada disminuirá en 0,56 unidades.
+10.2 Calcule el R2. Interprételo.
+Solución:
+R2 = ˆβ2
+2
+V ar (P)
+V ar (Z) = (−0, 5625)2
+80
+50−1
+200
+50−1
+= 0, 1265 = 12, 65%
+Aproximadamente, un 12,65% de las variaciones que experimenta la cantidad de-
+mandada de Z es explicada por las variaciones que experimenta el precio del bien.
+10.3 Calcule la varianza de ˆβ2.
+Solución:
+V ar
+
+ˆβ2
+
+=
+ˆσ2
+µ
+50
+P
+i=1
+p2
+i
+=
+50
+P
+i=1
+ˆµ2
+i
+N−K
+50
+P
+i=1
+p2
+i
+=
+174,6875
+50−2
+80
+≈0, 04549
+50
+X
+i=1
+ˆµ2
+i =
+X 
+zi −ˆβ2xi
+2
+=
+X
+z2
+i + ˆβ2
+2
+X
+p2
+i −2ˆβ2
+X
+zipi
+50
+X
+i=1
+ˆµ2
+i = 200 + (−0, 5625)2 80 −2 · (−0, 5625) · −45
+50
+X
+i=1
+ˆµ2
+i ≈174, 6875
+10.4 Analice la significancia individual de β2 . Use un 5 % de significancia.
+Solución:
+16
+Ejercicios Propuestos y Resueltos
+H0 : β2 = 0
+H1 : β2̸ = 0
+tcalculado =
+ˆβ2
+r
+V ar
+
+ˆβ2
+ = −0, 5625
+√0, 04549 = −2, 64 ∼t48, 0.975 = 1, 96
+Entonces se puede, al 5% de significancia, rechazar la hipótesis nula. Esto es, el precio
+del bien Z ejerce un efecto significativo en la cantidad demandada del bien Z.
+11. Demuestre que si en el modelo de regresión lineal Yi = β1+β2Xi+µi se cumplen los supuestos
+clásicos, entonces el estimador de Mínimos Cuadrados Ordinarios ˆβ1 será insesgado y lineal
+en Y .
+Solución:
+Una de las formas para demostrar que E( ˆβ1) = β1 es:
+ˆβ1 = ¯Y −ˆβ2 ¯X =
+P Yi
+n
+−ˆβ2 ¯X
+, Yi = β1 + β2Xi + µi
+ˆβ1 =
+P(β1 + β2Xi + µi)
+n
+−ˆβ2 ¯X
+ˆβ1 =
+P β1
+n
++ β2
+P Xi
+n
++
+P µi
+n
+−ˆβ2 ¯X
+ˆβ1 = β1 + β2 ¯X +
+P µi
+n
+−ˆβ2 ¯X
+/E(·)
+E( ˆβ1) = E(β1) + E(β2 ¯X) + E
+P µi
+n
+
+−¯XE( ˆβ2)
+E( ˆβ1) = β1 + β2 ¯X −β2 ¯X
+E( ˆβ1) = β1
+12. Un comerciante desea estimar la función de demanda del único bien que vende. Para lo
+anterior, el comerciante proporciona información anual, para el período 1990-2018, de la
+cantidad demandada del bien (Y ) y del precio (X) de dicho bien. La cantidad se mide en
+unidades y el precio en pesos. En base a los datos se estimó la Regresión 1 (R1) y Regresión
+2 (R2) que se presentan, respectivamente, en la Figura 1.1 y Figura 1.2. Se pide:
+Ejercicios Propuestos y Resueltos
+17
+12.1 En base a R1: (i) escriba la función de demanda estimada, (ii) interprete matemática-
+mente y económicamente los coeficientes estimados ˆβ1y ˆβ2 y, finalmente, (iii) interprete
+el R2.
+Solución:
+• Función de demanda estimada: ˆYi = 1020, 58 −1, 007Xi
+• Interpretación parámetros: ˆβ1 = 1020, 58 corresponde al efecto medio de to-
+das aquellas variables, distintas al precio, que ejercen un efecto en la cantidad
+demandada pero que se asumieron constante al estimar el modelo. Matemáti-
+camente es el intercepto de la función. ˆβ2 = −1, 007 es el efecto marginal que
+ejerce el precio en la cantidad demandada, por ejemplo: si el precio aumen-
+ta en $1, la cantidad demandada disminuirá en aproximadamente 1 unidad,
+matemáticamente corresponde a la pendiente de la función de demanda.
+• Interpretación R2: R2 = 0, 5137 ≈51, 37 %. Dicho valor indica que, en el
+periodo 1990-2018, un 51,37 % de las variaciones que experimento la cantidad
+demandada pueden ser explicadas por las variaciones del precio del bien.
+12.2 En base a R2 interprete el coeficiente estimado ˆβ2 y analice su significancia individual
+al 5 %. Plantee claramente la hipótesis nula y alterna e interprete el resultado obtenido.
+Solución:
+• Interpretación ˆβ2 = −0, 109 corresponde a la elasticidad-precio de la demanda.
+Por ejemplo, si el precio aumenta en un 1 %, la cantidad demandada disminuirá
+en 0,109 %
+• Significancia (α = 0, 05)
+H0 : β2 = 0
+H1 : β2̸ = 0
+tcalculado =
+ˆβ2
+q
+V ar( ˆβ2)
+= −0, 1069
+0, 0205 = −5, 34
+tcr´ıtico = tN−K,1−α
+2 = t29−2,1−0,05
+2
+= 2, 05
+usando un 95 % de confianza, se puede rechazar H0, (lo cual confirma el
+p-valor de 0,0 % en la regresión estimada). Dado dicho resultado se puede
+afirmar que el precio ejerce un efecto significativo(distinto a cero) en la
+cantidad demandada.
+18
+Ejercicios Propuestos y Resueltos
+12.3 Si la cantidad (Y ) es ahora medida en miles de unidades y el precio (X) conserva su
+unidad de medida, ¿A cuánto sería igual el nuevo ˆβ2 si la base de comparación es R1?
+Muestre todos los pasos de su resultado.
+Solución:
+Nuevo Modelo: Y ∗
+i = β∗
+1 + β∗
+2X∗
+i , donde Y ∗
+i =
+1
+1000Yi
+, X∗
+i = Xi
+ˆβ∗
+2 = Cov(Y ∗, X∗)
+V ar(X∗)
+= Cov
+ 1
+1000Y, X
+
+V ar(X)
+=
+1
+1000 · Cov(Y, X)
+V ar(X)
+ˆβ∗
+2 =
+1
+1000 · ˆβ2 =
+1
+1000 · (−1, 007)
+ˆβ∗
+2 = −0, 001007
+12.4 En base a R2 construya un intervalo de confianza al 10 % de significancia para β2.
+Interprete el resultado.
+Solución:
+α = 10% = 0, 10 →tN−K,1−α/2 = t29−2,1−0.1/2 = t27,0.95 = 1, 70
+Luego, el intervalo de confianza está dado por:
+
+ˆβ2 −tN−K,1−α/2
+r
+V ar
+
+ˆβ2
+
+, ˆβ2 + tN−K,1−α/2
+r
+V ar
+
+ˆβ2
+
+[−0, 109 −1, 70 · 0, 020
+,
+−0, 109 + 1, 70 · 0, 020 ]
+[−0, 143
+,
+−0, 075]
+Por lo tanto, con un 90% de confianza, se puede indicar que la elasticidad precio
+de la demanda puede oscilar en un rango inelástico dado por lo valores -0,143
+y -0,075. Además, como el valor cero no pertenece al intervalo de confianza, la
+elasticidad precio de la demanda es estadísticamente distinta de cero al 10% de
+significancia.
+12.5 Suponga que el comerciante le pide asesoría para incrementar el ingreso por ventas.
+¿Qué política de precio le recomendaría usted: aumentar o disminuir el precio? Argu-
+mente estadísticamente y económicamente su decisión.
+Solución:
+Ejercicios Propuestos y Resueltos
+19
+De acuerdo a R2, la demanda es inelástica, | ˆβ2| < 1, y es significativa. En este
+caso se recomienda aumentar el precio ya que la cantidad demandada disminuirá
+en una forma menos que proporcional. Esto tendrá como efecto final un aumento
+en el ingreso por ventas.
+Figura 1.1
+Regresión R1: Yi = β1 + β2Xi + µi
+20
+Ejercicios Propuestos y Resueltos
+Figura 1.2
+Regresión R2: ln (Yi) = β1 + β2 ln (Xi) + εi
+13. Demuestre que si en el modelo de regresión lineal Yi = β1 + β2Xi + µi se cumplen los
+supuestos clásicos, entonces:
+V ar
+
+ˆβ1
+
+= σ2
+µ
+
+
+1
+n +
+¯X2
+nP
+i=1
+x2
+i
+
+
+Solución:
+E
+
+ˆβ1
+
+= E
+
+¯Y −ˆβ2 ¯X
+
+ˆβ1 =
+PN
+i=1 Yi
+N
+−ˆβ2 ¯X
+ˆβ1 = 1
+N
+hPN
+i=1 (β1 + β2Xi + µi)
+i
+−ˆβ2 ¯X
+ˆβ1 = 1
+N Nβ1 + β2
+PN
+i=1 Xi
+N
++ 1
+N
+PN
+i=1 µi −ˆβ2 ¯X
+ˆβ1 = β1 + β2 ¯X +
+PN
+i=1 µi
+N
+−ˆβ2 ¯X →ˆβ1 −β1 = −¯X
+
+ˆβ2 −β2
+
++
+PN
+i=1 µi
+N
+Luego, la varianza de del estimador ˆβ1 se puede determinar como:
+Ejercicios Propuestos y Resueltos
+21
+V ar
+
+ˆβ1
+
+= E
+h
+ˆβ1 −E
+
+ˆβ1
+i2
+V ar
+
+ˆβ1
+
+= E
+h
+ˆβ1 −β1
+i2
+V ar
+
+ˆβ1
+
+= E
+h
+−¯X
+
+ˆβ2 −β2
+
++
+PN
+i=1 µi
+N
+i2
+V ar
+
+ˆβ1
+
+= E
+
+¯X2
+ˆβ2 −β2
+2
++
+ PN
+i=1 µi
+N
+2
+−2 ¯X
+
+ˆβ2 −β2
+ PN
+i=1 µi
+N
+
+V ar
+
+ˆβ1
+
+= ¯X2 E
+
+ˆβ2 −β2
+2
+|
+{z
+}
+V ar(ˆβ2)
++ 1
+N2 E
+PN
+i=1 µi
+2
+−2 ¯X
+
+ˆβ2 −β2
+ PN
+i=1 E(µi)
+N
+V ar
+
+ˆβ1
+
+= ¯X2σ2
+µ
+1
+PN
+i=1 x2
+i +
+1
+N2 Nσ2
+µ
+V ar
+
+ˆβ1
+
+= σ2
+µ
+
+¯
+X2
+PN
+i=1 x2
+i + 1
+N
+
+14. Con el objetivo de analizar la relación que existe entre el puntaje de la prueba de aptitud
+(ACT) para el acceso a las universidades en Estados Unidos y el promedio de notas en la
+universidad (GPA), una universidad propone estimar la regresión GPAi = β1 + β2ACTi + µi
+mediante el método de Mínimos Cuadrados Ordinarios. Para hacer lo anterior, la universidad
+usa información de 8 alumnos y obtiene los siguientes resultados:
+ACT = 25, 875
+GPA = 2, 673
+8
+X
+i=1
+(ACTi −ACT)2 = 56, 875
+8
+X
+i=1
+(GAPi −GPA)2 = 6, 673
+8
+X
+i=1
+(ACTi −ACT)(GAPi −GPA) = −4, 3507
+V ar(GAP) = 0, 612
+V ar(ACT) = 8, 125
+8
+X
+i=1
+(ACTi −d
+ACT i)2 = 1, 015
+8
+X
+i=1
+(GAPi −d
+GAP i)2 = 4, 0156
+En base a los resultados se pide:
+14.1 Determinar el valor de ˆβ1y ˆβ2 . Interpretar el valor obtenido de ˆβ2.
+22
+Ejercicios Propuestos y Resueltos
+Solución
+ˆβ2 =
+8P
+i=1
+(ACTi −ACT)(GAPi −GPA)
+8P
+i=1
+(ACTi −ACT)2
+= −4, 3507
+56, 875 = −0, 0764
+ˆβ1 = GPA −ˆβ2ACT = 2, 673 −(−0, 0764) 25, 875
+ˆβ1 = 4, 6498
+ˆβ2 : corresponde al efecto marginal que ejerce el puntaje de la prueba de ingreso
+en el promedio de notas de la universidad. Como el signo es negativo, existe una
+relación negativa entre el puntaje y el promedio de notas en la universidad.
+14.2 ¿En cuánto cambiará el GPA si ACT aumenta en 5 puntos? Indique claramente si el
+cambio corresponde a un aumento o una disminución.
+Solución:
+Del resultado se tiene que ∂GPA
+∂ACT = −0, 0764. Por lo tanto, si el puntaje aumenta
+en 5 puntos (∂ACT = 5), el cambio que experimentará el promedio de notas en la
+universidad será:
+∂GPA = −0, 0764 · 5 = −0, 382
+luego, el promedio de notas en la universidad disminuirá en 0,38 puntos si el
+puntaje en la prueba de ingreso aumenta en 5 puntos.
+14.3 Determine las varianzas de ˆβ1y ˆβ2.
+Solución:
+• ˆσ2
+µ =
+P8
+i=1 ˆµ2
+i
+N−K
+=
+8P
+i=1
+(GAPi−d
+GAP i)2
+N−K
+= 4,0156
+8−2 = 0, 6692.
+• V ar
+
+ˆβ2
+
+=
+ˆσ2
+µ
+8P
+i=1
+(ACTi−ACT)2 = 0,6692
+56,875 = 0, 0117.
+• V ar
+
+ˆβ1
+
+= ˆσ2
+µ
+
+1
+N + ACT
+2
+1
+8P
+i=1
+(ACTi−ACT)2
+
+= 0, 6692
+h
+1
+8 + (25, 875)2
+1
+56,875
+i
+=
+7, 9612.
+Ejercicios Propuestos y Resueltos
+23
+15. Con el objetivo de explicar el promedi8o de notas en la universidad, se llevó a cabo un estudio
+donde se recopiló información de 141 estudiantes respecto a las siguiente variables:
+COLGPA: promedio de notas en la universidad, medido en puntos.
+PC: variable que indica si el alumno tenía computador en la universidad (su valor es 1
+si tenía computador y 0 si no lo tenía)
+HSGPA: promedio de notas de la enseñanza media, medido en puntos.
+ACT: puntaje obtenido en la prueba de ingreso a la universidad, medido en puntos.
+SKIPPED: número de clases por semana a las cuales el alumno decidió faltar, medido en
+número de clases.
+En base a los datos se estimaron tres modelos:
+Modelo 1:COLGPAi = β1 + β2HSGPAi + βACTi + µi
+Modelo 2:COLGPAi = β1 + β2HSGPAi + βACTi + β4PCi + νi
+Modelo 3:COLGPAi = β1 + β2HSGPAi + βACTi + β4PCi + β5SKIPPEDi + κi
+donde µi, νi y κison los errores de los modelos.
+El resultado de la estimación del Modelo 1, Modelo 2 y Modelo 3, se presentan, respecti-
+vamente, en la Figura 1.3, Figura 1.4 y Figura 1.5.
+24
+Ejercicios Propuestos y Resueltos
+Figura 1.3
+Modelo 1
+Ejercicios Propuestos y Resueltos
+25
+Figura 1.4
+Modelo 2
+26
+Ejercicios Propuestos y Resueltos
+Figura 1.5
+Modelo 3
+15.1 Usando el Modelo 3, interprete cada uno de los coeficientes estimados haciendo refe-
+rencia a su signo y magnitud.
+Solución:
+* ˆβ2 = 0, 41. Si el promedio de notas de la enseñanza media aumenta en 1 punto,
+entonces el promedio de notas en la universidad aumentará en 0,41 puntos. El
+efecto es positivo y es el esperado.
+* ˆβ3 = 0, 01. Si el puntaje de la prueba de acceso aumenta en 1 punto, entonces
+se espera que el promedio de notas en la universidad aumente en 0,01 puntos. El
+efecto es positivo y es el esperado.
+* ˆβ4 = 0, 12. Si el alumno tiene computador, entonces se espera que el promedio
+de notas en la universidad aumente en 0,12 puntos. El efecto es positivo y esperado.
+* ˆβ5 = −0, 07. Si el alumno decide faltar a una clase en la semana, se espera que
+su promedio de notas disminuya en 0,07 puntos. El efecto es negativo y esperado.
+Ejercicios Propuestos y Resueltos
+27
+15.2 Al comparar el Modelo 1 con el Modelo 2, ¿Es conveniente incorporar la variable PC?
+Justifique estadísticamente su respuesta.
+Solución:
+Sí es conveniente. Del resultado del Modelo 2 se puede ver que el p-value de
+PC es igual a 0,68% por lo cual la variable PC es estadísticamente significativa al
+1%. Esto es, poseer un computador ayuda a explicar el promedio de notas en la
+universidad.
+15.3 Analice la significancia global del Modelo 3. Plantee claramente la hipótesis nula a eva-
+luar. Interprete el resultado obtenido.
+Solución:
+H0 : β2 = β3 = β4 = β5 = 0
+H1 : a lo menos un βi̸ = 0
+Del resultado del Modelo 3 se tiene que Fcalculado = 11, 90 y posee un p-value
+de un 0%. Por lo tanto se rechaza la hipótesis nula y el modelo es globalmente
+significativo.
+15.4 Suponga que la universidad le solicita a usted evaluar la conveniencia de entregar un
+computador a todos los alumnos e implementar, simultáneamente, una política de asis-
+tencia obligatoria (que busca reducir el número de clases a la cuales el alumno decide
+faltar) para mejorar el promedio de notas. Evalúe estadísticamente la política, plantee
+la hipótesis a evaluar e interprete el resultado obtenido. ¿Apoyaría usted la política
+simultánea que la universidad quiere implementar?
+Respuesta:
+Para evaluar si la política posee un efecto significativo se debe evaluar la signifi-
+cancia conjunta de β4 y β5 (el número de restricciones lineales es q = 2). Esto es:
+H0 :
+(
+β4
+= 0
+β5
+= 0
+Fcalculado =
+SCRR−SCR
+q
+SCR
+N−K
+=
+15,98244−14,37467
+2
+14,37467
+141−5
+= 7, 60
+28
+Ejercicios Propuestos y Resueltos
+F[2,∞]0,95 = 3, 0
+Luego, como Fcalculado = 7, 60 > Fcr´ıtico = 3, 0, se puede rechazar la hipótesis
+nula planteada al 95% de confianza. Lo anterior implica que la política propuesta
+para la universidad será efectiva. Esto es, a través de simultáneamente implementar
+la asistencia obligatoria y entregar un computador a cada alumno, se observará un
+aumento en el promedio de notas de la universidad.
+16. Demuestre que el Fcalculado de la prueba de significancia global puede ser escrito en términos
+del R2 del modelo. Esto es, se pide demostrar que:
+Fcalculado =
+SCE
+K−1
+SCR
+N−K
+=
+R2
+K−1
+1−R2
+N−K
+Para estimar la relación ingreso-educación se encuesta a 680 personas en la región
+metropolitana y se estima la siguiente ecuación:
+ˆYi = 18361 + 2125Xi
+R2 = 0.9
+SCR = 3870
+donde Y es e nivel de ingreso del individuo ($) y X son los años de educación. Además, con
+el objetivo de evaluar un posible cambio estructural, la regresión fue estimada por sectores
+económicos. Los datos asociados a las regresiones de cada sector económico son:
+Sector Económico
+N
+SCR
+Construcción
+180
+675
+Servicios
+300
+970
+Agrícola
+200
+810
+En base a los datos entregados, y usando la prueba d de Chow, pruebe si existen diferencias
+estructurales entre los sectores económicos antes descritos. Plantee claramente la hipótesis
+nula a evaluar. Use un 5% de significancia.
+Solución:
+Paso 1: SCRR = 3870
+Ejercicios Propuestos y Resueltos
+29
+Paso 2: SCR = SCRcons + SCRserv + SCRagri = 675 + 970 + 810 = 2455
+Paso 3: H0 : βcons = βserv = βagri (estabilidad estructural; Z = 3 grupos)
+Fcalculado =
+SCRR−SCR
+K(Z−1)
+SCR
+N−ZK
+=
+3870−2455
+2(3−1)
+2455
+680−3·2
+= 97, 11
+Fcalculado ∼F(2(3−1),680−3·2)0.95 = 2, 37
+Por lo tanto, al 95% de confianza se puede rechazar la hipótesis nula de estabilidad
+estructural. Luego, la relación ingreso y años de educación es distinta para los grupos
+analizados. Se recomienda estimar la regresión base para cada sector analizado ya que
+existirán diferencia en interceptos y/o pendientes.
+17. Suponga que con el objetivo de medir la reacción que experimenta el consumo del pollo, un
+supermercado, con datos anuales que abarcan el período 1960 – 1982, estima la siguiente
+ecuación:
+ln (CPt) = 2, 51
+ˆ
+β1
+−0, 78
+ˆ
+β2
+ln (PPt) + 0, 47
+ˆ
+β3
+ln (PCt) + 0, 43
+ˆ
+β4
+ln (PVt) + ˆµt
+donde:
+CPt= Consumo de kilos de pollo en el año t
+PPt= Precio promedio del kilos de pollo en el año t, medido en pesos
+PCt= Precio promedio del kilos de cerdo en el año t, medido en pesos
+PVt= Precio promedio del kilos de vacuno en el año t, medido en pesos
+Al estimar la regresión, vía MCO, se obtuvieron los siguientes datos:
+V ar(ˆβ) =
+
+
+0, 003
+−0, 017
+0, 007
+0, 0008
+0, 013
+−0, 005
+−0, 002
+0, 006
+−0, 003
+0, 005
+
+
+R2 = 0, 965683
+17.1 Analice la significancia individual del parámetro β2 (utilice un 90 % de confianza), plan-
+tee claramente la hipótesis a evaluar e interprete su resultado. Además, analice si es
+recomendable una política de aumento o disminución de precio con el objetivo de au-
+mentar el ingreso total del supermercado por concepto de venta de pollo.
+Solución:
+30
+Ejercicios Propuestos y Resueltos
+H0 : β2 = 0
+H1 : β2̸ = 0
+En el ejercicio, α = 0, 1, N = T = 23 y K = 4. Luego:
+tcalculado =
+ˆβ2 −0
+r
+V ar
+
+ˆβ2
+ = −0, 78
+√0, 013 = −6, 84
+tc´ıtico = t1−α/2,N−K = t0.95, 19 = 1, 73
+Luego, dado que |tcalculado| > tcr´ıtico, se puede rechazar la hipótesis nula al 90%
+de confianza. Esto es, el precio del pollo tiene un efecto significativo en su canti-
+dad demandada. En este caso, como la demanda es inelástica, una políticas para
+aumentar el ingreso total es aumentar el precio del kilo de pollo.
+17.2 Analice la siguiente hipótesis e interprete su resultado (utilice un 95 % de confianza):
+H0 : β4 = 1
+H1 : β4̸ = 1
+Solución:
+En este caso, se tiene α = 0, 05, N = T = 23 y K = 4. Luego:
+tcalculado =
+ˆβ4 −1
+r
+V ar
+
+ˆβ4
+ = 0, 43 −1
+√0, 005 = −8, 06
+tc´ıtico = t1−α/2,N−K = t0.975, 19 = 2, 09
+Luego, dado que |tcalculado| > tcr´ıtico, se puede rechazar la hipótesis nula al 95%
+de confianza. Esto es, la elasticidad precio cruzada de la demanda de pollo con
+el precio del vacuno es distinta a 1. Luego, si el precio del vacuno aumenta, por
+ejemplo, en un 1%, la demanda de pollo aumentará, pero en menos que un 1%.
+17.3 Analice la significancia Global del modelo (utilice un 5 % de significancia), plantee cla-
+ramente la hipótesis a evaluar e interprete el resultado.
+Respuesta
+Ejercicios Propuestos y Resueltos
+31
+En este caso, se tiene α = 0, 05, N = T = 23 y K = 4. Luego:
+H0 : β2 = β3 = β4 = 0
+H1 : a lo menos un βi̸ = 0
+Fcalculado =
+R2
+1 −R2
+N −K
+K −1 =
+0, 965683
+1 −0, 9656873
+23 −4
+4 −1
+Fcalculado = 178, 22
+Fcr´ıtico = F(K−1,N−K)1−α = F(3,19)0,95 = 3, 10
+Luego, como Fcalculado > Fcr´ıtico, se puede rechazar la hipótesis nula al 95% de confi-
+anza. Por lo tanto, el modelo de demanda de pollo es globalmente significativo.
+18. Suponga que con el objetivo analizar los factores que determinan el tiempo que un individuo
+se demora en llegar en auto desde su casa a su trabajo, se estima el modelo timei = β1 +
+β2departi + β3redsi + β4trainsi + µi, donde time es el tiempo (minutos) que demora un
+individuo en llegar a su trabajo, depart es la hora de salida desde la casa (minutos a partir de
+las 6 am), reds es el número de semáforos en rojo de camino al trabajo y trains es el número
+de cruce de trenes donde el individuo debió detenerse. El resultado de la regresión, estimado
+a través de Mínimo Cuadrados Ordinarios, se presenta en la Figura 1.6:
+32
+Ejercicios Propuestos y Resueltos
+Figura 1.6
+Regresión Tiempo en Auto
+Se pide: Obtener los valores faltantes indicados por los rectángulos (a)-(e). Muestre todos
+sus cálculos.
+Solución:
+(a) t =
+ˆβ1
+√
+V ar(ˆβ1) = 20,87014
+1,675760 = 12, 45.
+(b) ˆβ3 = t ·
+p
+V ar( ˆ
+β3) = 8, 225030 · 0, 185038 = 1, 52.
+(c) ¯
+R2 = 1 −(1 −R2)
+
+n−1
+n−k
+
+= 1 −(1 −0, 5345661)
+
+249−1
+249−4
+
+= 0, 5288.
+(d)
+q
+ˆσ2µ =
+q
+SCR
+N−K =
+q
+9719,536
+249−4
+= 6, 298.
+Capítulo 2
+Ejercicios Propuestos
+1. Con el objetivo de medir el efecto que tiene el número de cigarros (cigarro) que fumó al día
+una madre embarazada sobre el peso del recién nacido (peso), se obtuvieron los siguientes
+datos.
+Peso recién nacido (kilos) pesos
+Cigarros (número de cigarros por día)
+3,0
+20
+3,5
+10
+4,0
+0
+3,9
+2
+En base a los datos, estime el siguiente modelo de regresión usando MCO: pesoi =
+β1 + β2cigarroi + µi e interprete, posteriormente, ˆβ1 y ˆβ2.
+2. Basado en una muestra de 10 observaciones, se obtuvieron los siguientes resultados para
+estimar el modelo de regresión
+Yi = β1 + β2Xi + µi :
+10
+P
+i=1
+Yi = 1.110
+10
+P
+i=1
+Xi = 1.700
+10
+P
+i=1
+XiYi = 205.500
+10
+P
+i=1
+X2
+i = 322.000
+10
+P
+i=1
+Y 2
+i = 132.100
+donde el coeficiente de correlación es r = 0, 9758. Al verificar por segunda vez los cálculos,
+se encontró que se habían registrado erróneamente dos pares de observaciones
+Y
+X
+en lugar de
+Y
+X
+90
+120
+80
+110
+140
+220
+150
+210
+33
+34
+Ejercicios Propuestos
+¿Cuál será el efecto de este error en r? Obtenga el coeficiente de correlación correcto.
+3. Considérese los siguientes resultados de regresión Yt = β1 + β2Xt + µt para la economía de
+los Estados Unidos durante el período 1968-1987, donde Y es el gasto de Estados Unidos
+en bienes importados y X es el ingreso personal disponible, ambos medidos en miles de
+millones de dólares de 1982:
+ˆβ1
+ˆβ2Xt
+R2
+ˆYt =
+-261,09
+0,2453Xt
+0,9388
+DS =
+31,327
+(___)
+tcalculado =
+(___)
+16,616
+3.1 Complete la información faltante. Esto es, la información que debe estar en entre parén-
+tesis.
+3.2 Interprete el parámetro estimado ˆβ2, interprete el R2y analice la significancia individual
+de β2 usando un 5 % de significancia.
+4. Demuestre que en el modelo de regresión simple se verifica que:
+n
+X
+i=1
+ˆµ2
+i
+| {z }
+SCR
+= SCT
+ 1 −R2
+5. Una economía posee información histórica de su producto interno bruto real , empleo y
+capital real para los años 1955-1974. En base a la información se estimó la siguiente función
+de producción Cobb-Douglas: log (Yt) = β1 + β2 log (X2t) + β3 log (X3t) + µt, donde log (·)
+corresponde al logaritmo natural de la variable. Los resultados de la regresión se presentan
+en la Figura 2.1 y, además, se presentan los resultados de la prueba Breusch-Godfrey en la
+Figura 2.2.
+Ejercicios Propuestos
+35
+Figura 2.1
+Regresión Cobb-Douglas
+Figura 2.2
+Prueba de Breusch-Godfrey
+5.1 Interprete el valor de los parámetros estimados ˆβ2 y ˆβ3. Además, usando 95 % de con-
+fianza, evalúe la significancia individual de β2 y la significancia global del modelo. En
+cada caso, plantee claramente la hipótesis nula y alterna
+5.2 Con el objetivo de evaluar la presencia de autocorrelación en el modelo de la Figura
+1, se aplicó la prueba de Breush-Godfrey y se usó p = 2. El resultado de la prueba se
+muestra en la Figura 2. Al respecto se pide: (i) escriba la regresión auxiliar usada en la
+prueba de Breush-Godfrey. (ii) Determine si existe autocorrelación usando el resultado
+en la Figura 2. Además, mencione dos formas para solucionar la autocorrelación.
+5.3 Con el objetivo de probar si existen rendimiento constantes a escalas y que el parámetro
+β2 = 0, 3 se estimó un modelo restringido en base a la siguiente hipótesis nula:
+36
+Ejercicios Propuestos
+H0
+(
+β2 + β3
+= 1
+β2
+= 0, 3
+Sin embargo, al momento de estimar el modelo, el programa calculó los siguientes tres
+modelos:
+Modelo 1
+Y ∗
+t = α1 + α2X∗
+t + vt
+SCR=1,4944
+donde
+Y ∗
+t = log (Yt) −0, 7 log (X2t)
+X∗
+t = 0, 3 [log (X2t) −log (X3t)]
+Modelo 2
+Y ∗
+t = γ1 + γ2X∗
+t + ϑt
+SCR=1,8666
+donde
+Y ∗
+t = log (Yt) −0, 3 log (X2t)
+X∗
+t = log (X3t) −log (X2t)
+Modelo 3
+Y ∗
+t = δ1 + υt
+SCR=2,1889
+donde
+Y ∗
+t = log (Yt) −0, 3 log (X2t) −0, 7 log (X3t)
+Determine y derive algebraicamente el modelo correcto para evaluar H0. Una vez derivado
+el modelo, use un 5% de significancia para evaluar la hipótesis.
+6. Asuma que un país, que debe importar todo el petróleo que consume, está interesado en
+llevar a cabo una política con el objetivo de disminuir el consumo de petróleo destinado
+a calefacción. Para hacer lo anterior, el gobierno dispone de datos de consumo anual de
+petróleo en miles de bidones (Y ), tasa porcentual de impuesto aplicada a la importación de
+petróleo X2 y aislamiento exigido a las viviendas en pulgadas X3. Con datos para 7 años, se
+procede a estimar la siguiente ecuación:
+lnYt = β1 + β2 ln X2t + β3 ln X3t + µt
+Los resultados de la regresión, usando Mínimos Cuadrados Ordinarios, son los siguientes:
+ˆβ =
+
+
+6, 474
+−0, 068
+−0, 586
+
+
+ˆσ2
+µ
+ X′X
+−1 =
+
+
+0, 4644
+−0, 1561
+−0, 0556
+0, 0613
+0, 0073
+0, 00221
+
+R2 = 0, 7978
+En base a dicha información, se pide:
+6.1 Escribir la función estimada e interpretar, haciendo referencia a su signo, el valor de los
+parámetros β2 y β3
+R .
+Ejercicios Propuestos
+37
+6.2 Evalúe la significancia individual del parámetro β3. Plantee claramente la hipótesis,
+utilice un 95 % de confianza e interprete su resultado.
+6.3 Analice la significancia global del modelo. Plantee claramente la hipótesis a evaluar,
+utilice un 99 % de confianza e interprete su resultado.
+6.4 Si el gobierno decide, en base a los resultados, implementar un política de reducción
+de consumo de petróleo vía aumento de la tasa de impuesto a la importación de petró-
+leo, ¿estará usted de acuerdo en la implementación de dicha política? Recuerde que el
+aumento de la tasa impositiva genera mayores ingresos a las Arcas Fiscales.
+6.5 Dada la forma del modelo, es muy probable que exista heteroscedasticidad. Comente y
+argumente su respuesta.
+7. Con el objetivo de estimar el efecto que tiene la educación (X), medida en años de escolari-
+dad, en los ingresos promedios (Y ), medidos en pesos, se procedió a tomar una muestra. Los
+resultados, obtenidos a través de Mínimos Cuadrados Ordinarios, son los siguientes (el valor
+entre paréntesis corresponde a la desviación estándar del parámetro respectivo):
+ˆYi = 5520 + 1520Xi
+R2 = 0, 8944
+ˆσ2µ = 0, 8040
+En base a la regresión, se pide:
+7.1 Interpretar los valores estimados de β1 y β2 . Hacer referencia a sus signos y magnitudes.
+7.2 Interpretar el R2 del modelo.
+8. Demuestre que si en la función de regresión poblacional Yi = β1 + β2Xi + µi el término
+de error es homoscedástico y posee un valor esperado igual a cero, µi ∼(0, σ2
+µ), entonces
+el supuesto de homoscedasticidad de la perturbación estocástica, V ar(µi|Xi) = σ2
+µ, es
+equivalente al supuesto que V ar(Yi|Xi) = σ2
+µ.
+9. Para estudiar el consumo de pollo per cápita en Estados Unidos se estima la siguiente regre-
+sión usando información anual entre 1960-1982:
+ln(Yt) = β1 + β2 ln(X2t) + β3 ln(X3t) + β4 ln(X4t) + β5 ln(X5t) + µt
+donde Y es el consumo de pollo per cápita, X2 es el ingreso real disponible per cápita, X3
+es el precio real al por mayor del pollo pollo por libra ($), X4 es precio real al por mayor de
+la carne de cerdo por libra ($) y X5 es el precio real de la carne de vacuno por libra ($). El
+resultado de la regresión se puede encontrar en la Figura 2.3. En base a la regresión, se pide
+(use un 5 % de significancia en todo el análisis):
+38
+Ejercicios Propuestos
+9.1 Analizar la significancia individual de β4 (plantee claramente la hipótesis a evaluar) e
+interprete el coeficiente estimado ˆβ4.
+9.2 Analice la significancia global del modelo (plantee claramente la hipótesis a evaluar) e
+interprete el valor del R2.
+9.3 Suponga que se quiere evaluar la hipótesis que la carne de pollo, carne de cerdo y carne
+de vacuno son bienes no relacionados. Plantee claramente, y evalúe, la hipótesis nula.
+Use los resultados proporcionados en Figura 2.4 y/o Figura 2.5.
+Figura 2.3
+Regresión Pollo per capita
+Ejercicios Propuestos
+39
+Figura 2.4
+Regresión Pollo Restringida 1
+Figura 2.5
+Regresión Pollo Restringida 2
+40
+Ejercicios Propuestos
+10. Suponga que una empresa está interesada en analizar si la evaluación del servicio al cliente
+influye en su ingreso por ventas. Para hacer lo anterior cuenta con información del ingreso por
+ventas promedio por departamento ($) (Y ), el precio promedio de ventas por departamento
+($), (X) y la calidad de atención del servicio al cliente. Respecto de esta última variable, los
+conceptos usados son Calidad Muy Buena, Calidad Buena y Calidad Mala. Se pide: plantee
+la función de regresión para estimar el ingreso por ventas promedio por departamento y que
+permita analizar el efecto de la evaluación del servicio al cliente. Una vez planteada señale
+cómo, a partir de dicha regresión, se puede medir el efecto de la atención al cliente en el
+ingreso por ventas.
+Agradecimientos
+Los autores agradecen el financiamiento al Proyecto Escribe.DOC 2023047 de la Universidad de
+Concepción.
+41

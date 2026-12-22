@@ -1,0 +1,129 @@
+{
+ "clases": {
+  "Clase 1 _Microeconomía II Mundaca 24-09.txt": {
+   "hash": "fddcb189d7de02efc3dbe62069c60d71f2793ca3",
+   "fecha": "2026-09-24",
+   "tiempo": {
+    "U1": 0.58
+   },
+   "claves": {
+    "U1": 3
+   },
+   "dichos": [
+    {
+     "texto": "Recordar, por favor, que en los ejercicios matemáticos es súper importante el desarrollo, para que lo vayan practicando desde ya. No importa solo el resultado al cual llegamos, que sí, es importante, pero importa mucho también el desarrollo",
+     "unidades": [],
+     "tipo": "enfasis",
+     "evaluacion": null
+    },
+    {
+     "texto": "el día de mañana cuando les toque hacer un trabajo o lo que sea y se estén generando una especie de análisis de mercado no basta solo con decir estas las cantidades, este es el precio, estos son los beneficios excedentes es necesario siempre abordar la cuestión de las barreras de entrada",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "trabajo"
+    },
+    {
+     "texto": "no me interesa que después se demuestre, pero sí es bueno que conozcan cuál es el camino",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "no_entra",
+     "evaluacion": null
+    }
+   ]
+  },
+  "Clase 2 _Microeconomía II Mundaca 24-09.txt": {
+   "hash": "2436e26337a11e916cd91713da0fce32a81161e5",
+   "fecha": "2026-09-24",
+   "tiempo": {
+    "U1": 1.0
+   },
+   "claves": {
+    "U1": 5
+   },
+   "dichos": [
+    {
+     "texto": "recuerden que siempre el valor es el desarrollo de los ejercicios",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": null
+    },
+    {
+     "texto": "No se preocupen, no voy a preguntar ese tipo de mamarrachas en el control, ¿ok?",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "no_entra",
+     "evaluacion": "control"
+    },
+    {
+     "texto": "el ejercicio para ir centrado más en lo que vemos en la identidad, no voy a poner funciones tan complejas",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "no_entra",
+     "evaluacion": "control"
+    }
+   ]
+  },
+  "Clase 3 _Microeconomía II Mundaca 08-10.txt": {
+   "hash": "8ba2f9703822b2a638918a2d2e85031251fc01cc",
+   "fecha": "2026-10-08",
+   "tiempo": {
+    "U1": 0.39,
+    "U2": 0.61
+   },
+   "claves": {
+    "U1": 3,
+    "U2": 1
+   },
+   "dichos": [
+    {
+     "texto": "el ejercicio podría, por ejemplo, pedirte que compare la situación de un monopolio y competencia perfecta",
+     "unidades": [
+      "U1"
+     ],
+     "tipo": "entra",
+     "evaluacion": null
+    }
+   ]
+  },
+  "Clase 4 _Microeconomía II Mundaca 08-10.txt": {
+   "hash": "03357ff5474210252348212df580780d98e4ad1c",
+   "fecha": "2026-10-08",
+   "tiempo": {
+    "U2": 0.47,
+    "U4": 0.5
+   },
+   "claves": {
+    "U2": 3,
+    "U4": 5
+   },
+   "dichos": []
+  }
+ },
+ "pistas": {
+  "hash": "74f1bdf35cb7f703417cce7c48bace802a3847a7",
+  "lista": [
+   {
+    "fecha": "2026-09-24",
+    "unidad": "U1",
+    "texto": "Índice de Lerner y elasticidad de la demanda: pregunta prueba índice Lerner y elasticidad / y elasticidades"
+   },
+   {
+    "fecha": "2026-09-24",
+    "unidad": "U1",
+    "texto": "Tarificación a costo marginal en monopolios naturales / transporte público y subsidios: costos marginales del metro, pasajes al costo marginal y subsidio estatal del resto"
+   },
+   {
+    "fecha": "2026-09-24",
+    "unidad": "U1",
+    "texto": "Elasticidades de la demanda: estudiar elasticidades"
+   }
+  ]
+ }
+}

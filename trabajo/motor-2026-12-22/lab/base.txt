@@ -1,0 +1,50 @@
+1.0 {'n_brier': 25, 'brier': 0.2281000604242424, 'n_cuad': 21, 'cuad': 0.16421641382676627, 'n_prosp': 3} 1 s
+   Macroeconomía II {'n_brier': 2, 'brier': 0.10263666666666667, 'n_cuad': 2, 'cuad': 0.31310425694444444, 'n_prosp': 2}
+   Mate 2 {'n_brier': 10, 'brier': 0.23373482499999998, 'n_cuad': 9, 'cuad': 0.15552001924554182, 'n_prosp': 0}
+   Microeconomía II {'n_brier': 12, 'brier': 0.2344501, 'n_cuad': 9, 'cuad': 0.14594583369592512, 'n_prosp': 1}
+   Política Económica {'n_brier': 1, 'brier': 0.34647872727272727, 'n_cuad': 1, 'cuad': 0.1091435, 'n_prosp': 0}
+1.1 {'n_brier': 25, 'brier': 0.2129474130909091, 'n_cuad': 21, 'cuad': 0.16421641382676627, 'n_prosp': 3} 1 s
+   Macroeconomía II {'n_brier': 2, 'brier': 0.10263666666666667, 'n_cuad': 2, 'cuad': 0.31310425694444444, 'n_prosp': 2}
+   Mate 2 {'n_brier': 10, 'brier': 0.21499886666666668, 'n_cuad': 9, 'cuad': 0.15552001924554182, 'n_prosp': 0}
+   Microeconomía II {'n_brier': 12, 'brier': 0.21849538333333332, 'n_cuad': 9, 'cuad': 0.14594583369592512, 'n_prosp': 1}
+   Política Económica {'n_brier': 1, 'brier': 0.34647872727272727, 'n_cuad': 1, 'cuad': 0.1091435, 'n_prosp': 0}
+1.4 {'n_brier': 25, 'brier': 0.21237020666666667, 'n_cuad': 21, 'cuad': 0.16625338004851492, 'n_prosp': 3} 1 s
+   Macroeconomía II {'n_brier': 2, 'brier': 0.10568283333333332, 'n_cuad': 2, 'cuad': 0.31065284027777784, 'n_prosp': 2}
+   Mate 2 {'n_brier': 10, 'brier': 0.21641055000000003, 'n_cuad': 9, 'cuad': 0.15850440875171468, 'n_prosp': 0}
+   Microeconomía II {'n_brier': 12, 'brier': 0.21713174999999998, 'n_cuad': 9, 'cuad': 0.14824887463309172, 'n_prosp': 1}
+   Política Económica {'n_brier': 1, 'brier': 0.328203, 'n_cuad': 1, 'cuad': 0.10923575, 'n_prosp': 0}
+1.6 {'n_brier': 25, 'brier': 0.209946004, 'n_cuad': 21, 'cuad': 0.16901190752394935, 'n_prosp': 3} 1 s
+   Macroeconomía II {'n_brier': 2, 'brier': 0.09870633333333334, 'n_cuad': 2, 'cuad': 0.29902692361111116, 'n_prosp': 2}
+   Mate 2 {'n_brier': 10, 'brier': 0.21819058333333335, 'n_cuad': 9, 'cuad': 0.15997135510973937, 'n_prosp': 0}
+   Microeconomía II {'n_brier': 12, 'brier': 0.21270696666666666, 'n_cuad': 9, 'cuad': 0.15554734886589555, 'n_prosp': 1}
+   Política Económica {'n_brier': 1, 'brier': 0.316848, 'n_cuad': 1, 'cuad': 0.11152787500000004, 'n_prosp': 0}
+Macroeconomía II ['U1:Hechos estilizados y herrami|2026-09-21', 'U2:Modelo de Swan-Solow|2026-09-23', 'U3:Swan-Solow: población y crec|2026-09-28', 'U4:Capital humano|2026-10-07', 'U5:Contabilidad del crecimiento|2026-10-07', 'U6:Ideas y crecimiento económic|2026-10-16', 'U7:Destrucción creadora (Schump|None', 'U8:Comercio internacional, desa|None', 'U9:Modelo de Ramsey|None', 'U10:Generaciones traslapadas y m|None', 'U11:Crecimiento endógeno (AK)|None', 'U12:Recursos naturales y su mald|None', 'U13:¿Por qué hay crecimiento eco|None']
+   macroeconomia-ii/2026-2-control-1-droller Droller Control 1  ['U2', 'U3'] {'U2': 0.93, 'U3': 0.07}
+   macroeconomia-ii/2026-2-control-2-droller Droller Control 2  ['U6'] {'U6': 1.0}
+Mate 2 ['U1:Límites|None', 'U2:Continuidad y propiedades gl|None', 'U3:Asíntotas|None', 'U4:Derivada: definición y deriv|None', 'U5:Recta tangente y normal|None', 'U6:Reglas de derivación y análi|None', 'U7:Regla de la cadena|None', 'U8:Derivadas de orden superior|None', 'U9:Derivación implícita y logar|None', 'U10:Aplicaciones de la derivada|None', 'U11:Optimización y estudio de fu|None', 'U12:Integrales|None']
+   mate-2/2023-2-control-1-sin-profesor None Control 1  ['U1'] {'false': 0.33, 'U1': 0.67}
+   mate-2/2023-2-control-2-sin-profesor None Control 2  ['U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U6': 0.33, 'U10': 0.11, 'U8': 0.11, 'U9': 0.22, 'U5': 0.22}
+   mate-2/2023-2-pep-1-sin-profesor None PEP 1  ['U1', 'U2', 'U3'] {'U1': 0.72, 'U2': 0.11, 'U3': 0.17}
+   mate-2/2023-2-control-3-sin-profesor None Control 3  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U10': 0.67, 'U1': 0.11, 'U5': 0.22}
+   mate-2/2023-2-pep-2-sin-profesor None PEP 2  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U10': 0.44, 'U1': 0.17, 'U3': 0.11, 'U6': 0.28}
+   mate-2/2024-2-control-1-sin-profesor None Control 1  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U1': 0.56, 'U2': 0.28, 'U10': 0.17}
+   mate-2/2024-2-control-2-sin-profesor None Control 2  ['U6', 'U7', 'U8', 'U9', 'U10'] {'U10': 0.72, 'U9': 0.17, 'U6': 0.11}
+   mate-2/2024-2-pep-1-sin-profesor None PEP 1  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9'] {'U3': 0.17, 'U1': 0.17, 'U7': 0.33, 'U8': 0.08, 'U6': 0.08, 'U9': 0.17}
+   mate-2/2024-2-prueba-sin-profesor None Prueba None  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U1': 0.27, 'U2': 0.07, 'U6': 0.33, 'U10': 0.22, 'U3': 0.11}
+   mate-2/2024-2-pep-2-sin-profesor None PEP 2  ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10'] {'U10': 0.5, 'U1': 0.17, 'U3': 0.17, 'U6': 0.17}
+Microeconomía II ['U1:Monopolio|None', 'U2:Prácticas monopólicas|None', 'U3:Teoría de juegos|None', 'U4:Competencia imperfecta|None', 'U5:Asimetrías de información|None', 'U6:Economía conductual|None']
+   microeconomia-ii/s-f-x-pep-1-sin-profesor None PEP 1  ['U1'] {'U1': 1.0}
+   microeconomia-ii/2024-2-control-3-campos Campos Control 3  ['U3'] {'U3': 1.0}
+   microeconomia-ii/2024-2-control-4-campos Campos Control 4  ['U4'] {'U4': 1.0}
+   microeconomia-ii/2026-1-control-1-mundaca Mundaca Control 1  ['U1', 'U2'] {'U1': 0.97, 'U2': 0.03}
+   microeconomia-ii/2026-1-control-1-campos Campos Control 1  ['U1'] {'U1': 1.0}
+   microeconomia-ii/2026-1-control-2-mundaca Mundaca Control 2  ['U1', 'U2', 'U3', 'U4'] {'U3': 0.13, 'U4': 0.81, 'U1': 0.06}
+   microeconomia-ii/2026-1-control-2-campos Campos Control 2  ['U3', 'U4'] {'U4': 0.5, 'U3': 0.5}
+   microeconomia-ii/2026-1-pep-1-mundaca Mundaca PEP 1  ['U1', 'U2', 'U3'] {'U1': 0.63, 'U3': 0.28, 'U2': 0.09}
+   microeconomia-ii/2026-1-pep-1-campos Campos PEP 1  ['U1', 'U2'] {'U1': 0.78, 'U2': 0.23}
+   microeconomia-ii/2026-1-control-3-campos Campos Control 3  ['U1', 'U2', 'U3', 'U4'] {'U4': 0.5, 'U3': 0.33, 'U1': 0.17}
+   microeconomia-ii/2026-1-pep-2-campos Campos PEP 2  ['U1', 'U2', 'U3', 'U4', 'U5'] {'U2': 0.15, 'U5': 0.15, 'U4': 0.25, 'U3': 0.36, 'U1': 0.09}
+   microeconomia-ii/2026-1-examen-suficiencia-mundaca Mundaca Examen Suficiencia  ['U1', 'U2', 'U3', 'U4', 'U5'] {'U1': 0.08, 'U5': 0.25, 'U2': 0.15, 'U3': 0.17, 'U4': 0.35}
+   microeconomia-ii/2026-2-control-1-mundaca Mundaca Control 1  ['U1', 'U2'] {'U1': 0.67, 'U2': 0.33}
+Política Económica ['U1:Qué es la política económica|None', 'U2:Estrategias de desarrollo en|None', 'U3:Política macro de los gobier|None', 'U4:Economía mundial y crisis|None', 'U5:Política monetaria|None', 'U6:Política fiscal|None', 'U7:Política financiera y cambia|None', 'U8:Inflación y estabilización|None', 'U9:Pobreza y políticas sociales|None', 'U10:Apertura y comercio exterior|None', 'U11:Crecimiento, producto y empl|None']
+   politica-economica/2026-1-pep-1-salas Salas PEP 1  ['U5', 'U6', 'U7', 'U8', 'U9', 'U10', 'U11'] {'U8': 0.25, 'U5': 0.05, 'U11': 0.1, 'U10': 0.15, 'U7': 0.05, 'U9': 0.4}

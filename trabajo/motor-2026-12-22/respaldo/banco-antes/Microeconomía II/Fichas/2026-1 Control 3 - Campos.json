@@ -1,0 +1,55 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Campos",
+ "universidad": null,
+ "tipo": "Control",
+ "numero": 3,
+ "anio": 2026,
+ "semestre": 1,
+ "fecha": null,
+ "resumen": "Control de Microeconomía II compuesto por un problema aplicado sobre disuasión de entrada, duopolio de Cournot y teoría de juegos en forma secuencial, y una pregunta conceptual sobre la paradoja de Bertrand.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "4 puntos",
+   "temas": [
+    "competencia de Cournot",
+    "juegos secuenciales",
+    "inducción hacia atrás",
+    "monopolio"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "1. La demanda de mercado de un monopolista es $P(q) = 160 - q$ y su función de costos $C(q) = 40q$, donde el precio y los costos están expresados en pesos y la cantidad $q$ en millones de unidades. El monopolista debe decidir si adopta una nueva tecnología que reduciría a solo 10 pesos el costo unitario de producción. Para adoptar esta nueva tecnología el monopolista tiene que comprar maquinaria y realizar obras de adaptación de sus fábricas cuyo costo asciende a $ 2.100 millones.\n\nExiste otra empresa que está evaluando la posibilidad de ingresar a este mercado. En caso que lo haga, ingresará con la nueva tecnología, es decir el costo variable unitario sería $10. La entrada en el mercado de la nueva empresa requeriría una inversión de $3.000 millones.\n\na) (1,5 puntos) Suponiendo que esta nueva empresa entra en el mercado, calcule el precio de equilibrio en situación de duopolio a la Cournot, además de la producción y los beneficios de cada una de las empresas en los siguientes dos casos:\n  i) La empresa instalada no adopta la nueva tecnología.\n  ii) La empresa instalada adopta la nueva tecnología.\n\nb) (1,5 puntos) Con los datos en a) representa gráficamente el juego en que el monopolista decide invertir o no en la nueva tecnología y luego, después de observar la decisión del monopolista, la posible entrante decide si entra o no.\n\nc) (1 punto) Obtenga el equilibrio por inducción hacia atrás. Interprete sus resultados.",
+   "pauta": "a) En general, en un duopolio con costos marginales constantes y demandas lineales: $q_i^C = (160 - 2c_i + c_j)/3$. Sea la empresa 1 la incumbente y la empresa 2 la entrante.\n\\ni. Caso 1: la empresa 1 no adopta la nueva tecnología.\n$(q_1^C = 30 \\text{ y } q_2^C = 60) \\Rightarrow Q^C = 90 \\text{ y } P^C = 70 \\Rightarrow \\pi_1^M = 900 \\text{ y } \\pi_2^M = 600$\n\nii. Caso 2: la empresa 1 adopta la nueva tecnología.\n$(q_1^C = q_2^C = 50) \\Rightarrow Q^C = 100 \\text{ y } P^C = 60 \\Rightarrow \\pi_1^M = 50^2 - 2.100 = 400 \\text{ y } \\pi_2^M = 50^2 - 3.000 = -500$\n\n*(Nota: en la notación de la pauta se usa superíndice M refiriéndose al beneficio neto final)*.\n\nb) Para representar el árbol completo del juego es necesario encontrar los beneficios en caso que la empresa 1 se mantenga como monopolio.\nSi la empresa es monopolio, entonces $q^M = (160 - c)/2$. Luego:\n- Si la empresa no adopta la nueva tecnología, entonces: $q^M = 60 \\Rightarrow p^M = 100 \\Rightarrow \\pi^M = 60^2 = 3.600$.\n- Si la empresa adopta la nueva tecnología, entonces: $q^M = 75 \\Rightarrow p^M = 85 \\Rightarrow \\pi^M = 75^2 - 2.100 = 3.525$.\n\nEl árbol del juego es:\n- Empresa 1 (E1) decide entre Invertir ($I$) o No Invertir ($NI$).\n- En el nodo tras $I$, Empresa 2 (E2) decide Entrar ($E$) o No Entrar ($NE$):\n  - Si $E$: Pagos $(400, -500)$\n  - Si $NE$: Pagos $(3525, 0)$\n- En el nodo tras $NI$, Empresa 2 (E2) decide Entrar ($E$) o No Entrar ($NE$):\n  - Si $E$: Pagos $(900, 600)$\n  - Si $NE$: Pagos $(3600, 0)$\n\nc) Las acciones de equilibrio obtenidas por inducción hacia atrás son: (Invierte; No entra) lo que implica pagos $(3.525; 0)$.\nEste es un caso de acción estratégica, ya que la inversión en la tecnología reductora de costos tiene por objetivo evitar el ingreso de competidores al mercado.\nDe hecho, si no hubiera amenaza de entrada, entonces al monopolista no le convendría invertir en la tecnología reductora de costos. Por otro lado, si el monopolista no invirtiera, entonces la empresa 2 entraría al mercado. Luego, debido a que la empresa 1 invierte, entonces la empresa 2 decide no entrar.",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "2 puntos",
+   "temas": [
+    "competencia de Bertrand"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "baja",
+   "enunciado": "2. Responda brevemente:\na. ¿Qué es la paradoja de Bertrand? ¿En qué sentido es una paradoja?\nb. Explique dos mecanismos que permiten a las empresas escapar de esta paradoja.",
+   "pauta": "a. En teoría de oligopolio el modelo de Bertrand con productos homogéneos predice que la competencia en precios de las empresas llevará a un equilibrio donde el precio es igual al costo marginal tal como ocurre en un mercado competitivo. Este resultado se conoce como la paradoja de Bertrand, ya que predice el mismo equilibrio que un mercado competitivo a pesar de que haya solo 2 empresas en el mercado. Este resultado se obtiene planteando una serie de supuesto muy fuertes y que, normalmente, no se verifican en el mundo real. Por lo tanto, normalmente no observamos el resultado de Bertrand en el mundo real.\n\nb. Mecanismos posibles son (mencionar y explicar dos de ellos):\na. Diferenciación de productos\nb. Colusión tácita o explícita\nc. Restricciones de capacidad\nd. Economías de escala\\ne. Empresas con diferentes costos de producción\nf. Otros.",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-1 Control 3 - Campos [ambos].pdf",
+   "sha1": "34ece7767e1054552cf29de02da8ee358b29d7d2",
+   "contenido": "ambos",
+   "original": "Control_3__Pauta_746687tt.pdf"
+  }
+ ],
+ "dudas": [
+  "En la pauta de la pregunta 1b, en el cálculo sin adopción de tecnología aparece 'p^M = 10', lo cual es una errata evidente del documento original por 'p^M = 100'."
+ ],
+ "rendida": true,
+ "ingresado": "2026-09-27",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-1-control-3-campos"
+}

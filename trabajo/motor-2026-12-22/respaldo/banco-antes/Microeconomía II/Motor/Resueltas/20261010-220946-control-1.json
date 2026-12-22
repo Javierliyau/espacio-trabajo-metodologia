@@ -1,0 +1,81 @@
+{
+ "id_registro": "20261010-220946-control-1",
+ "evaluacion_id": "microeconomia-ii/2026-2-control-1-mundaca",
+ "evaluacion": "Control 1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "resuelta": "2026-10-22T16:34:43",
+ "fecha_real": "2026-10-22",
+ "nota_fecha": "",
+ "emitida": "2026-10-10T22:09:46",
+ "version_modelo": "1.0",
+ "profesor": "Mundaca",
+ "S": [
+  "U1",
+  "U2",
+  "U4"
+ ],
+ "real": {
+  "U1": 1.0
+ },
+ "p": {
+  "U1": 0.9667,
+  "U2": 0.7468,
+  "U4": 0.9335
+ },
+ "sh": {
+  "U1": 0.436518,
+  "U2": 0.20300100000000001,
+  "U4": 0.360481
+ },
+ "metricas": {
+  "brier": 0.4767471266666667,
+  "log": 1.3726653298480072,
+  "cuad": 0.48866792168600004,
+  "top1": 1.0,
+  "top2": 1.0
+ },
+ "bases": {
+  "frecuente": {
+   "brier": 0.1961805555555555,
+   "cuad": 0.5664859602500336,
+   "top1": 0.0
+  },
+  "ultima_prueba": {
+   "brier": 0.3958333333333333,
+   "cuad": 0.8854421768707482,
+   "top1": 0.0
+  },
+  "uniforme": {
+   "brier": 0.6476363333333334,
+   "cuad": 0.6666666666666667,
+   "top1": 0.3333333333333333
+  },
+  "programa": {
+   "brier": 0.646913,
+   "cuad": 0.6666666666666667,
+   "top1": 0.3333333333333333
+  }
+ },
+ "fuera_alcance": 0,
+ "senales": {
+  "clase": [
+   2,
+   3
+  ]
+ },
+ "activas": [
+  "cercania",
+  "clase",
+  "dijo"
+ ],
+ "sorpresas": [],
+ "sin_mapa": [],
+ "causas": [],
+ "deriva": [
+  "formato: 2 preguntas, fuera del rango del profesor (7-9)"
+ ],
+ "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+}

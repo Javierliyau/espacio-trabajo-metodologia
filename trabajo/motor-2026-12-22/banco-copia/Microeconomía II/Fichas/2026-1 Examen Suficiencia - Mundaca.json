@@ -1,0 +1,110 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Mundaca",
+ "universidad": "Universidad de Santiago de Chile",
+ "tipo": "Examen",
+ "numero": "Suficiencia",
+ "anio": 2026,
+ "semestre": 1,
+ "fecha": null,
+ "resumen": "Examen de suficiencia de Microeconomía II que consta de tres secciones: comentes de verdadero o falso sobre monopolio e información asimétrica, preguntas de desarrollo conceptual sobre discriminación de precios y teoría de juegos secuenciales, y un problema matemático de duopolio comparando Cournot, Stackelberg y Cártel.",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts.",
+   "temas": [
+    "índice de Lerner",
+    "monopolio",
+    "elasticidad precio de la demanda"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "baja",
+   "enunciado": "Según la regla de Lerner, si el margen del monopolista sobre su costo marginal representa exactamente un tercio del precio (1/3), la elasticidad precio de la demanda en ese punto debe ser $-3$.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts.",
+   "temas": [
+    "información asimétrica"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Si una aseguradora cobra una prima basada en el riesgo promedio de toda la población, quienes terminan contratando el seguro necesariamente tendrán el mismo riesgo promedio utilizado para calcular la prima.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts.",
+   "temas": [
+    "información asimétrica",
+    "bienestar social"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "La existencia de información asimétrica implica que cualquier resultado de mercado observado es necesariamente ineficiente y que la intervención pública siempre permitirá alcanzar una asignación superior.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts.",
+   "temas": [
+    "información asimétrica"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Cuando quien toma una decisión recibe directamente una parte importante de los beneficios y costos marginales asociados a ella, sus incentivos tienden a estar mejor alineados con el resultado conjunto.",
+   "pauta": null
+  },
+  {
+   "n": "Desarrollo 1",
+   "puntaje": "9 pts.",
+   "temas": [
+    "discriminación de precios"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Defina la Discriminación de Precios de Tercer Grado, explique su rol y la consecuencia de variaciones en la elasticidad de los distintos grupos.",
+   "pauta": null
+  },
+  {
+   "n": "Desarrollo 2",
+   "puntaje": "10 pts.",
+   "temas": [
+    "juegos secuenciales",
+    "inducción hacia atrás",
+    "amenazas no creíbles"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Considere el siguiente juego secuencial entre una empresa entrante A y una empresa incumbente B. Primero, A decide si entrar o no entrar al mercado. Si A no entra, los pagos son $(2,6)$. Si A entra, entonces B observa esta decisión y elige entre acomodar o pelear. Los pagos son $(4,3)$ si B acomoda y $(1,1)$ si B pelea.\n\n*Descripción del gráfico impreso: Se presenta un árbol de decisión secuencial. El nodo inicial pertenece al jugador A, quien tiene dos opciones: 'No entrar', que conduce directamente a un pago de $(2,6)$, o 'Entrar', que lleva a un nodo de decisión del jugador B. Desde el nodo de B se desprenden dos opciones: 'Acomodar', que genera un pago de $(4,3)$, y 'Pelear', que genera un pago de $(1,1)$.*\n\nResuelva el juego mediante inducción hacia atrás e indique el resultado del juego. Explique brevemente por qué la amenaza de pelear puede ser considerada no creíble.",
+   "pauta": null
+  },
+  {
+   "n": "Matemático 1",
+   "puntaje": "21 pts.",
+   "temas": [
+    "competencia de Cournot",
+    "modelo de Stackelberg",
+    "cártel"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "Considere la siguiente función de demanda y de costos para cada empresa:\n\n$$Q = 200 - 2P \\quad ; \\quad Q = q_1 + q_2$$\n\n$$C_1(q_1) = 8q_1^2 \\quad ; \\quad C_2(q_2) = 4q_2$$\n\na) Calcule el equilibrio de Cournot. Esto es, cantidad total de mercado, cantidad individual producida por cada empresa y beneficio de cada empresa.\n\nb) Calcule el equilibrio de Stackelberg considerando la empresa 1 como seguidora. Esto es, cantidad total de mercado, cantidad individual producida por cada empresa y beneficio de cada empresa.\n\nc) Calcule el equilibrio si se asume que ambas empresas conforman un cártel. Esto es, cantidad total de mercado, cantidad individual producida por cada empresa y beneficio de cada empresa.\n\nd) ¿En qué situación se encuentra mejor cada empresa? ¿Cómo explica la teoría vista estos resultados?",
+   "pauta": null
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-1 Examen - Mundaca [enunciado]",
+   "sha1": "239afe0c6e5dd9ff4f0750209e2ef660a62a8296",
+   "contenido": "enunciado",
+   "original": "Suficiencia"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-09-24",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-1-examen-suficiencia-mundaca"
+}

@@ -1,0 +1,1376 @@
+Modeling Probability Forecasts via Information Diversity
+Ville A. Satop¨a¨a, Robin Pemantle, and Lyle H. Ungar∗
+Abstract
+Randomness in scientiﬁc estimation is generally assumed to arise from unmeasured or
+uncontrolled factors. However, when combining subjective probability estimates, hetero-
+geneity stemming from people’s cognitive or information diversity is often more important
+than measurement noise. This paper presents a novel framework that uses partially over-
+lapping information sources. A speciﬁc model is proposed within that framework and
+applied to the task of aggregating the probabilities given by a group of forecasters who
+predict whether an event will occur or not. Our model describes the distribution of infor-
+mation across forecasters in terms of easily interpretable parameters and shows how the
+optimal amount of extremizing of the average probability forecast (shifting it closer to its
+nearest extreme) varies as a function of the forecasters’ information overlap. Our model
+thus gives a more principled understanding of the historically ad hoc practice of extremiz-
+ing average forecasts. Supplementary material for this article is available online.
+Keywords: Expert belief; Gaussian process; Judgmental forecasting; Model averaging;
+Noise reduction
+∗Ville A. Satop¨a¨a is a Doctoral Candidate, Department of Statistics, The Wharton School of the Univer-
+sity of Pennsylvania, Philadelphia, PA 19104-6340 (e-mail: satopaa@wharton.upenn.edu); Robin Pemantle is a
+Mathematician, Department of Mathematics, University of Pennsylvania, Philadelphia, PA 19104-6395 (e-mail:
+pemantle@math.upenn.edu); Lyle H. Ungar is a Computer Scientist, Department of Computer and Information
+Science, University of Pennsylvania, Philadelphia, PA 19104-6309 (e-mail: ungar@cis.upenn.edu). This research
+was supported in part by NSF grant # DMS-1209117 and a research contract to the University of Pennsylvania
+and the University of California from the Intelligence Advanced Research Projects Activity (IARPA) via the De-
+partment of Interior National Business Center contract number D11PC20061. The U.S. Government is authorized
+to reproduce and distribute reprints for Government purposes notwithstanding any copyright annotation thereon.
+Disclaimer: The views and conclusions expressed herein are those of the authors and should not be interpreted as
+necessarily representing the ofﬁcial policies or endorsements, either expressed or implied, of IARPA, DoI/NBC, or
+the U.S. Government. The authors would like to thank Edward George and Shane Jensen for helpful discussions.
+1
+1. INTRODUCTION AND OVERVIEW
+1.1
+The Forecast Aggregation Problem
+Probability forecasting is the science of giving probability estimates for future events. Typi-
+cally more than one different forecast is available on the same event. Instead of trying to guess
+which prediction is the most accurate, the predictions should be combined into a single consen-
+sus forecast (Armstrong, 2001). Unfortunately, the forecasts can be combined in many different
+ways, and the choice of the combination rule can largely determine the predictive quality of the
+ﬁnal aggregate. This is the principal motivation for the problem of forecast aggregation that
+aims to combine multiple forecasts into a single forecast with optimal properties.
+There are two general approaches to forecast aggregation: empirical and theoretical. Given
+a training set with multiple forecasts on events with known outcomes, the empirical approach
+experiments with different aggregation techniques and chooses the one that yields the best
+performance on the training set. The theoretical approach, on the other hand, ﬁrst constructs
+a probability model and then computes the optimal aggregation procedure under the model
+assumptions. Both approaches are important. Theory-based procedures that do not perform
+well in practice are ultimately of limited use. On the other hand, an empirical approach without
+theoretical underpinnings lacks both credibility (why should we believe it?) and guidance (in
+which direction can we look for improvement?). As will be discussed below, the history of
+forecast aggregation to date is largely empirical.
+The main contribution of this paper is a plausible theoretical framework for forecast aggre-
+gation called the partial information framework. Under this framework, forecast heterogeneity
+stems from information available to the forecasters and how they decide to use it. For instance,
+forecasters studying the same (or different) articles on the presidential election may use dis-
+tinct parts of the information and hence report different predictions of a candidate winning.
+Second, the framework allows us to interpret existing aggregators and illuminate aspects that
+2
+can be improved. This paper speciﬁcally aims to clarify the practice of probability extremizing,
+i.e., shifting an average aggregate closer to its nearest extreme. Extremizing is an empirical
+technique that has been widely used to improve the predictive performance of many simple ag-
+gregators such as the average probability. Lastly, the framework is applied to a speciﬁc model
+under which the optimal aggregator can be computed.
+1.2
+Bias, Noise, and Forecast Assessment
+Consider an event A and an indicator function 1A that equals one or zero depending whether A
+happens or not, respectively. There are two common yet philosophically different approaches
+to linking A with the probability forecasts. The ﬁrst assumes 1A ∼Bernoulli(θ), where θ is
+deemed a “true” or “objective” probability for A, and then treats a probability forecast p as an
+estimator of θ (see, e.g., Lai et al. 2011, and Section 2.2 for further discussion). The second
+approach, on the other hand, treats p as an estimator of 1A. This links the observables directly
+and avoids the controversial concept of a “true” probability; for this reason it is the approach
+adopted in this paper.
+As is the case with all estimators, the forecast’s deviation from the truth can be broken into
+bias and noise. Given that these components are typically handled by different mechanisms, it
+is important, on the theoretical level, to consider them as two separate problems. This paper
+focuses on noise reduction. Therefore, each forecaster is considered calibrated (condition-
+ally unbiased given the forecast), which means that, in the long run, events associated with a
+forecast p ∈[0, 1] occur with an empirical frequency of p.
+A forecast (individual or aggregate) is typically assessed with a loss function L(p, 1A). A
+loss function is called proper or revealing if the Bayesian optimal strategy is to tell the truth. In
+other words, if the subjective probability estimate is p, then t = p should minimize the expected
+loss pL(t, 1) + (1 −p)L(t, 0). Therefore, if a group of sophisticated forecasters operates under
+a proper loss function, the assumption of calibrated forecasts is, to some degree, self-fulﬁlling.
+3
+There are, however, many different proper loss function, and an estimator that outperforms
+another under one loss function will not necessarily do so under a different one. For example,
+minimizing the quadratic loss function (p −1A)2, also known as the Brier score, gives the
+estimator with the least variance. This paper concentrates on minimizing the variance of the
+aggregators, though much of the discussion holds under general proper loss functions. See
+Hwang and Pemantle (1997) for a discussion of proper loss functions.
+1.3
+The Partial Information Framework
+The construction of the partial information framework begins with a probability space (Ω, F, P)
+and a measurable event A ∈F to be forecasted by N forecasters. In any Bayesian setup, with
+a proper loss function, it is more or less tautological that Forecaster i reports pi = E(1A | Fi),
+where Fi ⊆F is the information set used by the forecaster. This assumption is not in any way
+restrictive. To see this, recall that for a calibrated forecaster E(1A | pi) = pi. Under the given
+probability model, conditioning on pi is equivalent to conditioning on some Fi, and hence
+E(1A | pi) = E(1A | Fi) = pi. Consequently, the assumption pi = E(1A|Fi) only requires the
+existence of a probability model, together with the assumption of calibration. Note that the
+forecasters operate under the same probability model but make predictions based on different
+information sets. Therefore, given that Fi̸ = Fj if pi̸ = pj, forecast heterogeneity stems purely
+from information diversity.
+The information sets contain only information actually used by the forecasters. Therefore,
+if Forecaster i uses a simple rule, Fi may not be the full σ-ﬁeld of information available to
+the forecaster but rather a smaller σ-ﬁeld corresponding to the information used by the rule.
+For example, when forecasting the re-election of the president, a forecaster obeying the dictum
+“it’s the economy, stupid!” might utilize a σ-ﬁeld containing only economic indicators. Fur-
+thermore, if two forecasters have access to the same σ-ﬁeld, they may decide to use different
+sub-σ-ﬁelds, leading to different predictions. Therefore, information diversity does not only
+4
+arise from differences in the available information, but also from how the forecasters decide to
+use it.
+The partial information framework distinguishes two benchmarks for aggregation efﬁ-
+ciency. The ﬁrst is the oracular aggregator p′ := E(1A | F′), where F′ is the σ-ﬁeld gen-
+erated by the union of the information sets {Fi : i = 1, . . . , N}. Any information that is not
+in F′ represents randomness inherent in the outcome. Given that aggregation cannot be im-
+proved beyond using all the information of the forecasters, the oracular aggregator represents
+a theoretical optimum and is therefore a reasonable upper bound on estimation efﬁciency.
+In practice, however, information comes to the aggregator only through the forecasts {pi :
+i = 1, . . . , N}. Given that F′ generally cannot be constructed from these forecasts alone, no
+practically feasible aggregator can be expected to perform as well as p′. Therefore, a more
+achievable benchmark is the revealed aggregator p′′ := E(1A | F′′), where F′′ is the σ-ﬁeld
+generated (or revealed) by the forecasts {pi : i = 1, . . . , N}. This benchmark minimizes the
+expectation of any proper loss function (Ranjan and Gneiting, 2010) and can be potentially
+applied in practice.
+Even though the partial information framework, as speciﬁed above, is too theoretical for
+direct application, it highlights the crucial components of information aggregation and hence
+facilitates formulation of more speciﬁc models within the framework. This paper develops such
+a model and calls it the Gaussian partial information model. Under this model, the information
+among the forecasters is summarized by a covariance structure. Such a model has sufﬁcient
+ﬂexibility to allow for construction of many application speciﬁc aggregators.
+1.4
+Organization of the Paper
+The next section reviews prior work on forecast aggregation and relates it to the partial in-
+formation framework. Section 3 discusses illuminating examples and motivates the Gaussian
+partial information model. Section 4 compares the oracular aggregator with the average probit
+5
+score, thereby explaining the empirical practice of probability extremizing. Section 5 derives
+the revealed aggregator and evaluates one of its sub-cases on real-world forecasting data. The
+ﬁnal section concludes with a summary and discussion of future research.
+2. PRIOR WORK ON AGGREGATION
+2.1
+The Interpreted Signal Framework
+Hong and Page (2009) introduce the interpreted signal framework in which the forecaster’s pre-
+diction is based on a personal interpretation of (a subset of) the factors or cues that inﬂuence
+the future event to be predicted. Differences among the predictions are ascribed to differing
+interpretation procedures. For example, if two forecasters follow the same political campaign
+speech, one forecaster may focus on the content of the speech while the other may concentrate
+largely on the audience interaction. Even though the forecasters receive the same information,
+they interpret it differently and therefore are likely to report different estimates of the proba-
+bility that the candidate wins the election. Therefore forecast heterogeneity is assumed to stem
+from “cognitive diversity”.
+This is a very reasonable assumption that has been analyzed and utilized in many other
+settings. For example, Parunak et al. (2013) demonstrate that optimal aggregation of inter-
+preted forecasts is not constrained to the convex hull of the forecasts; Broomell and Budescu
+(2009) analyze inter-forecaster correlation under the assumption that the cues can be mapped
+to the individual forecasts via different linear regression functions. To the best of our knowl-
+edge, no previous work has discussed a formal framework that explicitly links the interpreted
+forecasts to their target quantity. Consequently, the interpreted signal framework, as proposed,
+has remained relatively abstract. The partial information framework, however, formalizes the
+intuition behind it and permits models with quantitative predictions.
+6
+2.2
+The Measurement Error Framework
+In the absence of a quantitative interpreted signal model, prior applications have typically relied
+on the measurement error framework that generates forecast heterogeneity from a probability
+distribution. More speciﬁcally, the framework assumes a “true” probability θ, interpreted as
+the forecast made by an ideal forecaster, for the event A. The forecasters then “measure” some
+transformation of this probability φ(θ) with mean-zero idiosyncratic error. Therefore each
+forecast is an independent draw from a common probability distribution centered at φ(θ), and
+a recipe for an aggregate forecast is given by the average
+φ−1
+(
+1
+N
+N
+X
+i=1
+φ(pi)
+)
+.
+(1)
+Common choices of φ(p) are the identity φ(p) = p, the log-odds φ(p) = log {p/(1 −p)},
+and the probit φ(p) = Φ−1(p), giving three aggregators denoted in this paper with p, plog,
+and pprobit, respectively. These averaging aggregators represents the main advantage of the
+measurement error framework: simplicity.
+Unfortunately, there are a number of disadvantages. First, given that the averaging aggre-
+gators target φ(θ) instead of 1A, important properties such as calibration cannot be expected.
+In fact, the averaging aggregators are uncalibrated and under-conﬁdent, i.e., too close to 1/2,
+even if the individual forecasts are calibrated (Ranjan and Gneiting, 2010).
+Second, the underlying model is rather implausible. Relying on a true probability θ is vul-
+nerable to many philosophical debates, and even if one eventually manages to convince one’s
+self of the existence of such a quantity, it is difﬁcult to believe that the forecasters are actually
+seeing φ(θ) with independent noise. Therefore, whereas the interpreted signal framework pro-
+poses a micro-level explanation, the measurement error model does not; at best, it forces us to
+imagine that the forecasters are all in principle trying to apply the same procedures to the same
+data but are making numerous small mistakes.
+7
+Third, the averaging aggregators do not often perform very well in practice. For one thing,
+Hong and Page (2009) demonstrate that the standard assumption of conditional independence
+poses an unrealistic structure on interpreted forecasts. Any averaging aggregator is also con-
+strained to the convex hull of the individual forecasts, which further contradicts the interpreted
+signal framework (Parunak et al., 2013) and can be far from optimal on many datasets.
+2.3
+Empirical Approaches
+If one is not concerned with theoretical justiﬁcation, an obvious approach is to perturb one of
+these estimators and observe whether the adjusted estimator performs better on some data set
+of interest. Given that the measurement error framework produces under-conﬁdent aggrega-
+tors, a popular adjustment is to extremize, that is, to shift the average aggregates closer to the
+nearest extreme (either zero or one). For instance, Ranjan and Gneiting (2010) extremize p
+with the CDF of a beta distribution; Satop¨a¨a et al. (2014a) use a logistic regression model to
+derive an aggregator that extremizes plog; Baron et al. (2014) give two intuitive justiﬁcations
+for extremizing and discuss an extremizing technique that has previously been used by a num-
+ber of investigators (Erev et al. 1994; Shlomi and Wallsten 2010; and even Karmarkar 1978);
+Mellers et al. (2014) show empirically that extremizing can improve aggregate forecasts of
+international events.
+These and many other studies represent the unwieldy position of the current state-of-the-art
+aggregators: they ﬁrst compute an average based on a model that is likely to be at odds with the
+actual process of probability forecasting, and then aim to correct the induced bias via ad hoc
+extremizing techniques. Not only does this leave something to be desired from an explanatory
+point of view, these approaches are also subject to the problems of machine learning, such
+as overﬁtting. Most importantly, these techniques provide little insight beyond the amount of
+extremizing itself and hence lack a clear direction of continued improvement. The present
+paper aims to remedy this situation by explaining extremization with the aid of a theoretically
+8
+based estimator, namely the oracular aggregator.
+3. THE GAUSSIAN PARTIAL INFORMATION MODEL
+3.1
+Motivating Examples
+A central component of the partial information models is the structure of the information over-
+lap that is assumed to hold among the individual forecasters. It therefore behooves us to begin
+with some simple examples to show that the optimal aggregate is not well deﬁned without
+assumptions on the information structure among the forecasters.
+Example 3.1. Consider a basket containing a fair coin and a two-headed coin. Two forecasters
+are asked to predict whether a coin chosen at random is in fact two-headed. Before making their
+predictions, the forecasters observe the result of a single ﬂip of the chosen coin. Suppose the
+ﬂip comes out HEADS. Based on this observation, the correct Bayesian probability estimate is
+2/3. If both forecasters see the result of the same coin ﬂip, the optimal aggregate is again 2/3.
+On the other hand, if they observe different (conditionally independent) ﬂips of the same coin,
+the optimal aggregate is 4/5.
+In this example, it is not possible to distinguish between the two different information struc-
+tures simply based on the given predictions, and neither 2/3 nor 4/5 can be said to be a better
+choice for the aggregate forecast. Therefore, we conclude that it is necessary to incorporate an
+assumption as to the structure of the information overlap, and that the details must be informed
+by the particular instance of the problem. The next example shows that even if the forecasters
+observe marginally independent events, further details in the structure of information can still
+greatly affect the optimal aggregate forecast.
+Example 3.2. Let Ω= {A, B, C, D} × {0, 1} be a probability space with eight points. Con-
+sider a measure µ that assigns probabilities µ(A, 1) = a/4, µ(A, 0) = (1 −a)/4, µ(B, 1) =
+9
+b/4, µ(B, 0) = (1 −b)/4, and so forth. Deﬁne two events
+S1 = {(A, 0), (A, 1), (B, 0), (B, 1)},
+S2 = {(A, 0), (A, 1), (C, 0), (C, 1)}.
+Therefore, S1 is the event that the ﬁrst coordinate is A or B, and S2 is the event that the
+ﬁrst coordinate is A or C. Consider two forecasters and suppose Forecaster i observes Si.
+Therefore the ith Forecaster’s information set is given by the σ-ﬁeld Fi containing Si and its
+complement. Their σ-ﬁelds are independent. Now, let G be the event that the second coordinate
+is 1. Forecaster 1 reports p1 = P(G|F1) = (a + b)/2 if S1 occurs; otherwise, p1 = (c + d)/2.
+Forecaster 2, on the other hand, reports p2 = P(G|F2) = (a + c)/2 if S2 occurs; otherwise,
+p2 = (b + d)/2. If ε is added to a and d but subtracted from b and c, the forecasts p1 and p2
+do not change, nor does it change the fact that each of the four possible pairs of forecasts has
+probability 1/4. Therefore all observables are invariant under this perturbation. If Forecasters
+1 and 2 report (a+b)/2 and (a+c)/2, respectively, then the aggregator knows, by considering
+the intersection S1 ∩S2, that the ﬁrst coordinate is A. Consequently, the optimal aggregate
+forecast is a, which is most deﬁnitely affected by the perturbation.
+This example shows that the aggregation problem can be affected by the ﬁne structure of
+information overlap. It is, however, unlikely that the structure can ever be known with the
+precision postulated in this simple example. Therefore it is necessary to make reasonable
+assumptions that yield plausible yet generic information structures.
+3.2
+Gaussian Partial Information Model
+The central component of the Gaussian model is a pool of information particles. Each particle,
+which can be interpreted as representing the smallest unit of information, is either positive or
+negative. The positive particles provide evidence in favor of the event A, while the negative
+10
+particles provide evidence against A. Therefore, if the overall sum (integral) of the positive
+particles is larger than that of the negative particles’, the event A happens; otherwise, it does
+not. Each forecaster, however, observes only the sum of some subset of the particles. Based
+on this sum, the forecaster makes a probability estimate for A. This is made concrete in the
+following model that represents the pool of information with the unit interval and generates the
+information particles from a Gaussian process.
+The Gaussian Model.
+Denote the pool of information with the unit interval
+S = [0, 1]. Consider a centered Gaussian process {XB} that is deﬁned on a
+probability space (Ω, F, P) and indexed by the Borel subsets B ⊆S such that
+Cov (XB, XB′) = |B ∩B′|. In other words, the unit interval S is endowed with
+Gaussian white noise, and XB is the total of the white noise in the Borel subset B.
+Let A denote the event that the sum of all the noise is positive: A := {XS > 0}.
+For each i = 1, . . . , N, let Bi be some Borel subset of S, and deﬁne the corre-
+sponding σ-ﬁeld as Fi := σ(XBi). Forecaster i then predicts pi := E(1A | Fi).
+The Gaussian model can be motivated by recalling the interpreted signal model of Broomell
+and Budescu (2009). They assume that Forecaster i forms an opinion based on Li(Z1, . . . , Zr),
+where each Li is a linear function of observable quantities or cues Z1, . . . , Zr that determine
+the outcome of A. If the observables (or any linear combination of them) are independent and
+have small tails, then as r →∞, the joint distribution of the linear combinations L1, . . . , LN
+will be asymptotically Gaussian. Therefore, given that the number of cues in a real-world setup
+is likely to be large, it makes sense to model the forecasters’ observations as jointly Gaussian.
+The remaining component, namely the covariance structure of the joint distribution is then
+motivated by the partial information framework. Of course, other distributions, such as the
+t-distribution, could be considered. However, given that both the multivariate and conditional
+Gaussian distributions have simple forms, the Gaussian model offers potentially the cleanest
+entry into the issues at hand.
+11
+Overall, modeling the forecasters’ predictions with a Gaussian distribution is rather com-
+mon. For instance, Di Bacco et al. (2003) consider a model of two forecasters whose estimated
+log-odds follow a joint Gaussian distribution. The predictions are assumed to be based on
+different information sets; hence, the model can be viewed as a partial information model.
+Unfortunately, as a specialization of the partial information framework, this model is a fairly
+narrow due to its detailed assumptions and extensive computations. The end result is a rather
+restricted aggregator of two probability forecasts. On the contrary, the Gaussian model sustains
+ﬂexibility by specializing the framework only as much as is necessary. The following enumer-
+ation provides further interpretation and clariﬁes which aspects of the model are essential and
+which have little or no impact.
+(i) Interpretations. It is not necessary to assume anything about the source of the infor-
+mation. For instance, the information could stem from survey research, records, books,
+interviews, or personal recollections. All these details have been abstracted away.
+(ii) Information Sets. The set Bi holds the information used by Forecaster i, and the covari-
+ance Cov (XBi, XBj) = |Bi∩Bj| represents the information overlap between Forecasters
+i and j. Consequently, the complement of Bi holds information not used by Forecaster i.
+No assumption is necessary as to whether this information was unknown to Forecaster i
+instead of known but not used in the forecast.
+(iii) Pool of Information. First, the pool of information potentially available to the forecast-
+ers is the white noise on S = [0, 1]. The role of the unit interval is for the convenient
+speciﬁcation of the sets Bi. The exact choice is not relevant, and any other set could
+have been used. The unit interval, however, is a natural starting point that provides an
+alternative interpretation of |Bj| as marginal probabilities for some N events, |Bi ∩Bj| as
+their pairwise joint probabilities, |Bi ∩Bj ∩Bk| as their three-way joint probabilities, and
+so forth. This interpretation is particularly useful in analysis as it links the information
+structure to many known results in combinatorics and geometry. See, e.g., Proposition
+12
+3.3. Second, there is no sense of time or ranking of information within the pool. In-
+stead, the pool is a collection of information, where each piece of information has an
+a priori equal chance to contribute to the ﬁnal outcome. Quantitatively, information is
+parametrized by the length measure on S.
+(iv) Invariant Transformations. From the empirical point of view, the exact identities of the
+individual sets Bi are irrelevant. All that matters are the covariances Cov
+ XBi, XBj
+
+=
+|Bi ∩Bj|. The explicit sets Bi are only useful in the analysis.
+(v) Scale Invariance. The model is invariant under rescaling, replacing S by [0, λ] and Bi
+by λBi. Therefore, the actual scale of the model (e.g., the fact that the covariances of the
+variables XB are bounded by one) is not relevant.
+(vi) Speciﬁc vs. General Model. A speciﬁc model requires a choice of an event A and Borel
+sets Bi. This might be done in several ways: a) by choosing them in advance, according
+to some criterion; b) estimating the parameters P(A), |Bi|, and |Bi ∩Bj| from data; or c)
+using a Bayesian model with a prior distribution on the unknown parameters. This paper
+focuses mostly on a) and b) but discusses c) brieﬂy in Section 6. Section 4 provides one
+result, namely Proposition 4.1 that holds for any (nonrandom) choices of the sets Bi.
+(vii) Choice of Target Event. There is one substantive assumption in this model, namely
+the choice of the half-space {XS > 0} for the event A. Changing this event results in
+a non-isomorphic model. The current choice implies a prior probability P(A) = 1/2,
+which seems as uninformative as possible and therefore provides a natural starting point.
+Note that specifying a prior distribution for A cannot be avoided as long as the model de-
+pends on a probability space. This includes essentially any probability model for forecast
+aggregation.
+13
+Figure 1: Illustration of Information Distribu-
+tion among N Forecasters. The bars leveled
+horizontally with Forecaster i represent the in-
+formation set Bi.
+Figure 2: Marginal Distribution of pi under
+Different Levels of δi. The more the forecaster
+knows, the more the forecasts are concentrated
+around the extreme points zero and one.
+3.3
+Preliminary Observations
+The Gaussian process exhibits additive behavior that aligns well with the intuition of an infor-
+mation pool. To see this, consider a partition of the full information {Cv := ∩i∈vBi \ ∪i/∈vBi :
+v ⊆{1, . . . , N}}. Each subset Cv represents information used only by the forecasters in v
+such that Bi = S
+v∋i Cv and XBi = P
+v∋i XCv. Therefore XB can be regarded as the sum
+of the information particles in the subset B ⊆S, and different XB’s relate to each other in a
+manner that is consistent with this interpretation. The relations among the relevant variables
+14
+are summarized by a multivariate Gaussian distribution:
+
+
+
+
+
+
+
+
+XS
+XB1
+...
+XBN
+
+
+
+
+
+
+
+
+∼N
+
+
+
+
+
+
+
+
+
+
+
+0,
+
+Σ11
+Σ12
+Σ21
+Σ22
+
+=
+
+
+
+
+
+
+
+
+
+
+
+1
+δ1
+δ2
+. . .
+δN
+δ1
+δ1
+ρ1,2
+. . .
+ρ1,N
+δ2
+ρ2,1
+δ2
+. . .
+ρ2,N
+...
+...
+...
+...
+...
+δN
+ρN,1
+ρN,2
+. . .
+δN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+,
+(2)
+where |Bi| = δi is the amount of information used by Forecaster i, and |Bi ∩Bj| = ρij = ρji
+is the amount of information overlap between Forecasters i and j. One possible instance of
+this setup is illustrated in Figure 1. Note that Bi does not have to be a contiguous subset of S.
+Instead, each forecaster can use any Borel measurable subset of the full information.
+Under the Gaussian model, the sub-matrix Σ22 is sufﬁcient for the information structure.
+Therefore the exact identities of the Borel sets do not matter, and learning about the information
+among the forecasters is equivalent to estimating a covariance matrix under several restrictions.
+In particular, if the information in Σ22 can be translated into a diagram such as Figure 1, the
+matrix Σ22 is called coherent. This property is made precise in the following proposition. The
+proof of this and other propositions are deferred to Appendix A of the Supplementary Material.
+Proposition 3.3. The overlap structure Σ22 is coherent if and only if Σ22 ∈COR(N) :=
+conv
+
+xx′ : x ∈{0, 1}N	
+, where conv{·} denotes the convex hull and COR(N) is known as
+the correlation polytope. It is described by 2N vertices in dimension dim(COR(N)) =
+ N+1
+2
+
+.
+The correlation polytope has a very complex description in terms of half-spaces. In fact,
+complete descriptions of the facets of COR(N) are only known for N ≤7 and conjectured for
+COR(8) and COR(9) (Ziegler, 2000). Fortunately, previous literature has introduced both lin-
+ear and semideﬁnite relaxations of COR(N) (Laurent et al., 1997). Such relaxations together
+with modern optimization techniques and sufﬁcient data can be used to estimate the informa-
+15
+tion structure very efﬁciently. This, however, is not in the scope of this paper and is therefore
+left for subsequent work.
+The multivariate Gaussian distribution (2) relates to the forecasts by
+pi = P (A|Fi) = P (XS > 0|XBi) = Φ
+
+XBi
+√1 −δi
+
+.
+(3)
+The marginal density of pi,
+m (pi|δi) =
+r
+1 −δi
+δi
+exp
+
+Φ−1(pi)2
+
+1 −1
+2δi
+
+,
+has very intuitive behavior: it is uniform on [0, 1] if δi = 1/2, but becomes unimodal with
+a minimum (maximum) at pi = 1/2 when δi > 1/2 (δi < 1/2). As δi →0, pi converges
+to a point mass at 1/2. On the other hand, as δi →1, pi converges to a correct forecast
+whose distribution has atoms of weight 1/2 at zero and one. Therefore a forecaster with no
+information “withdraws” from the problem by predicting a non-informative probability 1/2
+while a forecaster with full information always predicts the correct outcome with absolute
+certainty. Figure 2 illustrates the marginal distribution when δi is equal to 0.3, 0.5, and 0.7.
+4. PROBABILITY EXTREMIZING
+4.1
+Oracular Aggregator for the Gaussian Model
+Recall from Section 1.3 that the oracular aggregator is the conditional expectation of 1A given
+all the information used by the forecasters. Under the Gaussian model, this can be emulated
+with a hypothetical oracle forecaster whose information set is B′ := SN
+i=1 Bi. The oracular
+16
+aggregator is then nothing more than the probability forecast made by the oracle. That is,
+p′ = P(A|F′) = P(XS > 0|XB′) = Φ
+
+XB′
+√
+1 −δ′
+
+,
+where δ′ = |B′|. This construction relies on the fact that A is conditionally independent of the
+collection {XBi}N
+i=1 given XB′.
+This benchmark aggregator provides a reference point that allows us to identify information
+structures under which other aggregation techniques perform relatively well. In particular, if
+an aggregator is likely to be near p′ under a given Σ22, then that information structure reﬂects
+favorable conditions for the aggregator. This ideas is used in the following subsections to
+develop intuition about probability extremizing.
+4.2
+General Information Structure
+A probability p is said to be extremized by another probability q if and only if q is closer to
+zero when p ≤1/2 and closer to one when p ≥1/2. This translates to the probit scores as
+follows: q extremizes p if and only if Φ−1(q) is on the same side but further away from zero
+than Φ−1(p). The amount of (multiplicative) extremization can then be quantiﬁed with the
+probit extremization ratio deﬁned as α(q, p) := Φ−1(q)/Φ−1(p).
+Given that no aggregator can improve upon the oracular aggregator, it provides an ideal ref-
+erence point for analyzing extremization. This section speciﬁcally uses it to study extremizing
+of pprobit because a) it is arguably more reasonable than the simple average ¯p; and b) it is very
+similar to plog but results in cleaner analytic expressions. Therefore, of particular interest is
+the special case α(p′, pprobit) = P ′ 
+1
+N
+PN
+i=1 Pi
+
+, where P ′ = Φ−1(p′). From now on, unless
+otherwise stated, this expression is referred simply with α. Therefore, the probit opinion pool
+pprobit requires extremization if and only if α > 1, and the larger α is, the more pprobit should
+be extremized.
+17
+Note that α is a random quantity that spans the entire real line; that is, it is possible to ﬁnd
+a set of forecasts and an information structure for any possible value of α ∈R. Evidently,
+extremizing is not guaranteed to always improve pprobit. To understand when extremizing is
+likely to be beneﬁcial, the following proposition provides the probability distribution of α.
+Proposition 4.1. The law of the extremization ratio α is a Cauchy with parameters x0 and
+γ, where the location parameter x0 is at least one, equality occurring only when δi = δj for
+all i̸ = j. Consequently, if δi̸ = δj for some i̸ = j, then the probability that pprobit requires
+extremizing P (α > 1|Σ22, δ′) is strictly greater than 1/2.
+This proposition shows that, on any non-trivial problem, a small perturbation in the direction
+of extremizing is more likely to improve pprobit than to degrade it. This partially explains why
+extremizing aggregators perform well on large sets of real-world prediction problems. It may
+be unsurprising after the fact, but the forecasting literature is still full of articles that perform
+probability averaging without extremizing. The next two subsections examine special cases in
+which more detailed computations can be performed.
+4.3
+Zero and Complete Information Overlap
+If the forecasters use the same information, i.e., Bi = Bj for all i̸ = j, their forecasts are
+identical, p′ = p′′ = pprobit, and no extremization is needed. Therefore, given that the oracular
+aggregator varies smoothly over the space of information structures, averaging techniques, such
+as pprobit, can be expected to work well when the forecasts are based on very similar sources of
+information. This result is supported by the fact that the measurement error framework, which
+essentially describes the forecasters as making numerous small mistakes while applying the
+same procedure to the same data (see Section 2.2), results in averaging-based aggregators.
+If, on the other hand, the forecasters have zero information overlap, i.e., |Bi ∩Bj| = 0 for
+18
+all i̸ = j, the information structure Σ22 is diagonal and
+p′ = p′′ = Φ
+
+
+PN
+i=1 XBi
+q
+1 −PN
+i=1 δi
+
+,
+where the identities δ′ = PN
+i=1 δi and XB′ = PN
+i=1 XBi result from the additive nature of the
+Gaussian process (see Section 3.3). This aggregator can be described in two steps: First, the
+numerator conducts voting, or range voting to be more speciﬁc, where the votes are weighted
+according to the importance of the forecasters’ private information. Second, the denominator
+extremizes the consensus according to the total amount of information in the group. This
+clearly leads to very extreme forecasts. Therefore more extreme techniques can be expected to
+work well when the forecasters use widely different information sets.
+The analysis suggests a spectrum of aggregators indexed by the information overlap: the
+optimal aggregator undergoes a smooth transformation from averaging (low extremization)
+to voting (high extremization) as the information overlap decreases from complete to zero
+overlap. This observation gives qualitative guidance in real-world settings where the general
+level of overlap can be said to be high or low. For instance, predictions from forecasters
+working in close collaboration can be averaged while predictions from forecasters strategically
+accessing and studying disjoint sources of information should be aggregated via more extreme
+techniques such as voting. See Parunak et al. 2013 for a discussion of voting-like techniques.
+For a concrete illustration, recall Example 3.1 where the optimal aggregate changes from 2/3
+(high information overlap) to 4/5 (low information overlap).
+4.4
+Partial Information Overlap
+To analyze the intermediate scenarios with partial information overlap among the forecasters,
+it is helpful to reduce the number of parameters in Σ22. A natural approach is to assume
+19
+(a) log(x0)
+(b) P(α > 1|Σ22)
+Figure 3: Extremization Ratio under Symmetric Information. The amount of extremizing α
+follows a Cauchy(x0, γ), where x0 is a location parameter and γ is a scale parameter. This
+ﬁgure considers N = 2 because in this case δ′ is uniquely determined by Σ22.
+compound symmetry, where the information sets have the same size and that the amount of
+pairwise overlap is constant. More speciﬁcally, let |Bi| = δ and |Bi ∩Bj| = λδ, where δ is
+the amount of information used by each forecaster and λ is the overlapping proportion of this
+information. The resulting information structure is Σ22 = IN(δ −λδ)+JNλδ, where IN is the
+identity matrix and JN is N × N matrix of ones. It is coherent if and only if
+δ ∈[0, 1]
+and
+λ|δ ∈
+
+max
+N −δ−1
+N −1 , 0
+
+, 1
+
+.
+(4)
+See Appendix A of the Supplementary Material for the derivation of these constraints.
+Under these assumptions, the location parameter of the Cauchy distribution of α simpliﬁes
+to x0 = N/(1 + (N −1)λ)
+p
+(1 −δ)/(1 −δ′). Of particular interest is to understand how
+this changes as a function of the model parameters. The analysis is somewhat hindered by the
+20
+unknown details of the dependence between δ′ and the other parameters N, δ, and λ. However,
+given that δ′ is deﬁned as δ′ = | ∪N
+i=1 Bi|, its value increases in N and δ but decreases in
+λ. In particular, as δ →1, the value of δ′ converges to one at least as fast as δ because
+δ′ ≥δ. Therefore the term
+p
+(1 −δ)/(1 −δ′) and, consequently, x0 increase in δ. Similarly,
+x0 can be shown to increase in N but to decrease in λ. Therefore x0 and δ′ move together,
+and the amount of extremizing can be expected to increase in δ′. As the Cauchy distribution is
+symmetric around x0, the probability P(α > 1|Σ22) behaves similarly to x0 and also increases
+in δ′. Figure 3 illustrates these relations by plotting both log(x0) and P(α > 1|Σ22) for N = 2
+forecasters under all plausible combinations of δ and λ. The white space collects all pairs (δ, λ)
+that do not satisfy (4) and hence represent incoherent information structures. Note that the
+results are completely general for the two-forecaster case, apart from the assumption δ1 = δ2.
+Relaxing this assumption does not change the qualitative nature of the results.
+The total amount of information used by the forecasters δ′, however, does not provide a full
+explanation of extremizing. Information diversity is an important yet separate determinant. To
+see this, observe that ﬁxing δ′ to some constant deﬁnes a curve λ = 2 −δ′/δ on the two plots
+in Figure 3. For instance, letting δ′ = 1 gives the boundary curve on the right side of each
+plot. This curve then shifts inwards and rotates slightly counterclockwise as δ′ decreases. At
+the top end of each curve all forecasters use the total information, i.e., δ = δ′ and λ = 1.0. At
+the bottom end, on the other hand, the forecasters partition the total information and have zero
+overlap, i.e., δ = δ′/2 and λ = 0.0. Given that moving down along these curves simultaneously
+increases information diversity and x0, both information diversity and the total amount of in-
+formation used by the forecasters are important yet separate determinants of extremizing. This
+observation can guide practitioners towards proper extremization because many application
+speciﬁc aspects are linked to these two determinants. For instance, extremization can be ex-
+pected to increase in the number of forecasters, subject-matter expertise, and human diversity,
+but to decrease in collaboration, sharing of resources, and problem difﬁculty.
+21
+5. PROBABILITY AGGREGATION
+5.1
+Revealed Aggregator for the Gaussian Model
+Recall the multivariate Gaussian distribution (2) and collect all XBi = Φ−1(pi)√1 −δi into a
+column vector X = (XB1, XB2, . . . , XBN)′. If Σ22 is a coherent overlap structure and Σ−1
+22
+exists, then the revealed aggregator under the Gaussian model is
+p′′ = P (A|F′′) = P (XS > 0|X) = Φ
+ 
+Σ12Σ−1
+22 X
+p
+1 −Σ12Σ−1
+22 Σ21
+!
+.
+(5)
+Applying (5) in practice requires an estimate of Σ22. If the forecasters make predictions about
+multiple events, it may be possible to model the different prediction tasks with a hierarchical
+structure and estimate a fully general form of Σ22. This can be formulated as a constrained
+(semi-deﬁnite) optimization problem, which, as was mentioned in Section 3.3, is left for sub-
+sequent work. Such estimation, however, requires the results of a large multi-prediction exper-
+iment which may not always be possible in practice. Often only a single prediction per fore-
+caster is available. Consequently, accurate estimation of the fully general information struc-
+ture becomes difﬁcult. This motivates the development of aggregation techniques for a single
+event. Under the Gaussian model, a standard approach is to assume a covariance structure
+that involves fewer parameters. The next subsection discusses a natural and non-informative
+choice.
+5.2
+Symmetric Information
+This subsection assumes a type of exchangeability among the forecasters. While this is some-
+what idealized, it is a reasonable choice in a low-information environment where there is no
+historical or self-report data to distinguish the forecasters. The averaging aggregators described
+in Section 2, for instance, are symmetric. Therefore, to the extent that they reﬂect an under-
+22
+lying model, the model assumes exchangeability. Under the Gaussian model, exchangeability
+suggests the compound symmetric information structure discussed in Section 4.4. This struc-
+ture holds if, for example, the forecasters use information sources sampled from a common
+distribution. The resulting revealed aggregator takes the form
+p′′
+cs = Φ
+
+
+1
+(N−1)λ+1
+PN
+i=1 XBi
+q
+1 −
+Nδ
+(N−1)λ+1
+
+,
+(6)
+where XBi = Φ−1(pi)
+√
+1 −δ for all i = 1, . . . , N. Unfortunately, this version is not as good
+as the oracular aggregator; the former is in fact a conditional expectation of the latter.
+Given these interpretations, it may at ﬁrst seem surprising that the values of δ and λ can be
+estimated in practice. Intuitively, the estimation relies on two key aspects of the model: a) a
+better-informed forecast is likely to be further away from the non-informative prior (see Figure
+2); and b) two forecasters with high information overlap are likely to report very similar pre-
+dictions. This provides enough leverage to estimate the information structure via the maximum
+likelihood method. Complete details for this are provided in Appendix B of the Supplementary
+Material. Besides exchangeability, p′′
+cs is based on very different modeling assumptions than
+the averaging aggregators. The following proposition summarizes some of its key properties.
+Proposition 5.1.
+(i) The probit extremization ratio between p′′
+cs and pprobit is given by the
+non-random quantity α(p′′
+cs, pprobit) = γ
+√
+1 −δ/√1 −δγ, where γ = N/((N −1)λ+1),
+(ii) p′′
+cs extremizes pprobit as long as pi̸ = pj for some i̸ = j, and
+(iii) p′′
+cs can leave the convex hull of the individual probability forecasts.
+Proposition 5.1 suggests that p′′
+cs is appropriate for combining probability forecasts of a
+single event. This is illustrated on real-world forecasts in the next subsection. The goal is not
+to perform a thorough data analysis or model evaluation, but to demonstrate p′′
+cs on a simple
+example.
+23
+5.3
+Real-World Forecasting Data
+Probability aggregation appears in many facets of real-world applications, including weather
+forecasting, medical diagnosis, estimation of credit default, and sports betting. This section,
+however, focuses on predicting global events that are of particular interest to the Intelligence
+Advanced Research Projects Activity (IARPA). Since 2011, IARPA has posed about 100-150
+question per year as a part of its ACE forecasting tournament. Among the participating teams,
+the Good Judgment Project (GJP) (Ungar et al. 2012; Mellers et al. 2014) has emerged as the
+clear winner. The GJP has recruited thousands of forecasters to estimate probabilities of the
+events speciﬁed by IARPA. The forecasters are told that their predictions are assessed using the
+Brier score (see Section 1.2). In addition to receiving $150 for meeting minimum participation
+requirements that do not depend on prediction accuracy, the forecasters receive status rewards
+for good performance via leader-boards displaying Brier scores for the top 20 forecasters. Ev-
+ery year the top 1% of the forecasters are selected to the elite group of “super-forecasters”.
+Note that, depending on the details of the reward structure, such a competition for rank may
+eliminate the truth-revelation property of proper scoring rules (see, e.g., Lichtendahl Jr and
+Winkler 2007).
+This subsection focuses on the super-forecasters in the second year of the tournament.
+Given that these forecasters were elected to the group of super-forecasters based on the ﬁrst
+year, their forecasts are likely, but not guaranteed, to be relatively good. The group involves
+44 super-forecasters collectively making predictions about 123 events, of which 23 occurred.
+For instance, some of the questions were: “Will France withdraw at least 500 troops from Mali
+before 10 April 2013?”, and “Will a banking union be approved in the EU council before 1
+March 2013?”. Not every super-forecaster made predictions about every event. In fact, the
+number of forecasts per event ranged from 17 to 34 forecasts, with a mean of 24.2 forecasts.
+To avoid inﬁnite log-odds and probit scores, extreme forecasts pi = 0 and 1 were censored to
+pi = 0.001 and 0.999, respectively.
+24
+In this section aggregation is performed one event at a time without assuming any other
+information besides the probability forecasts themselves. This way any performance improve-
+ments reﬂect better ﬁt of the underlying model and the aggregator’s relative advantage in fore-
+casting a single event. Aggregation accuracy is measured with the mean Brier score (BS): Con-
+sider K events and collect all Nk probability forecasts for event Ak into a vector pk ∈[0, 1]Nk.
+Then, BS for aggregator g : [0, 1]Nk →[0, 1] is
+BS = 1
+K
+K
+X
+k=1
+(g(pk) −1Ak)2 .
+This score is deﬁned on the unit interval with lower values indicating higher accuracy. For a
+more detailed performance analysis, it decomposes into three additive components: reliability
+(REL), resolution (RES), and uncertainty (UNC). This assumes that the aggregate forecast
+g(pk) for all k can only take discrete values fj ∈[0, 1] with j = 1, . . . , J. Let nj be the
+number of times fj occurs, and denote the empirical frequency of the corresponding events
+with oj. Let ¯o be the overall empirical frequency of occurrence, i.e., ¯o = 1
+K
+PK
+k=1 1Ak. Then,
+BS = REL −RES + UNC
+= 1
+K
+J
+X
+j=1
+nj(fj −oj)2 −1
+K
+J
+X
+j=1
+nj(oj −¯o)2 + ¯o(1 −¯o).
+Conﬁdent aggregators exhibit high RES. The corresponding forecasts are likely to be very
+close to 0 and 1, which is more useful to the decision-maker than the naive forecast ¯o as long as
+the forecasts are also accurate, i.e., calibrated. In the decomposition, good calibration presents
+itself as low REL. Therefore both improved calibration and higher conﬁdence yield a lower
+BS. Any such improvements should be interpreted relative to UNC that equals the BS for ¯o,
+i.e., the best aggregate that does not use the forecasters’ predictions.
+Table 1 presents results for ¯p, plog, pprobit, and p′′
+cs under the super-forecaster data. Empiri-
+25
+Table 1: The Mean Brier Scores (BS) with Its Three Components, Reliability (REL), Resolu-
+tion (RES), and Uncertainty (UNC), for Different Aggregators.
+Aggregator
+BS
+REL
+RES
+UNC
+¯p
+0.132
+0.026
+0.045
+0.152
+plog
+0.128
+0.025
+0.048
+0.152
+pprobit
+0.128
+0.023
+0.047
+0.152
+p′′
+cs
+0.123
+0.020
+0.049
+0.152
+cal approaches were not considered for two reasons: a) they do not reﬂect an actual model of
+forecasts; and b) they require a training set with known outcomes and hence cannot be applied
+to a single event. Overall, ¯p presents the worst performance. Given that pprobit and plog are
+very similar, it is not surprising that they have almost identical scores. The revealed aggrega-
+tor p′′
+cs is both the most resolved and calibrated, thus achieving the lowest BS among all the
+aggregators. This is certainly an encouraging result. It is important to note that p′′
+cs is only
+the ﬁrst attempt at partial information aggregation. More elaborate information structures and
+estimation procedures, such as shrinkage estimators, are very likely to lead to many further
+improvements.
+6. SUMMARY AND DISCUSSION
+This paper introduced a probability model for predictions made by a group of forecasters.
+The model allows for interpretation of some of the existing work on forecast aggregation and
+also clariﬁes empirical approaches such as the ad hoc practice of extremization. The general
+model is more plausible on the micro-level than any other model has been to date. Under
+this model, some general results were provided. For instance, the oracular aggregator is more
+likely to give a forecast that is more extreme than one of the common benchmark aggregates,
+namely pprobit (Proposition 4.1). Even though no real world aggregator has access to all the
+information of the oracle, this result explains why extremization is almost certainly called for.
+26
+More detailed analyses were performed under several speciﬁc model speciﬁcations such as zero
+and complete information overlap (Section 4.3), and fully symmetric information (Section 4.4).
+Even though the zero and complete information overlap models are not realistic, except under
+a very narrow set of circumstances, they form logical extremes that illustrate the main drivers
+of good aggregation. The symmetric model is somewhat more realistic. It depends only on
+two parameters and therefore allows us to visualize the effect of model parameters on the
+optimal amount of extremization (Figure 3). Finally, the revealed aggregator, which is the best
+in-practice aggregation under the partial information model, was discussed. The discussion
+provided a general formula for this aggregator (Equation 5) as well as its speciﬁc formula under
+symmetric information (Equation 6). The speciﬁc form was applied to real-world forecasts of
+one-time events and shown to outperform other model-based aggregators.
+It is interesting to relate our discussion to the many empirical studies conducted by the Good
+Judgment Project (GJP) (see Section 5.3). Generally extremizing has been found to improve
+the average aggregates (Mellers et al., 2014; Satop¨a¨a et al., 2014a,b). The average forecast of
+a team of super-forecasters, however, often requires very little or no extremizing. This can be
+explained as follows. The super-forecasters are highly knowledgeable (high δ) individuals who
+work in groups (high ρ and λ). Therefore, in Figure 3 they are situated around the upper-right
+corners where almost no extremizing is required. In other words, there is very little left-over
+information that is not already used in each forecast. Their forecasts are highly convergent and
+are likely to be already very near the oracular forecast. The GJP forecast data also includes
+self-assessments of expertise. Not surprisingly, the greater the self-assessed expertise, the less
+extremizing appears to have been required. This is consistent with our interpretation that high
+values of δ and λ suggest lower extremization.
+The partial information framework offers many directions for future research. One involves
+estimation of parameters. In principle, |Bi| can be estimated from the distribution of a reason-
+ably long probability stream. Similarly, |Bi ∩Bj| can be estimated from the correlation of the
+27
+two parallel streams. Estimation of higher order intersections, however, seems more dubious.
+In some cases the higher order intersections have been found to be irrelevant to the aggregation
+procedure. For instance, DeGroot and Mortera (1991) show that it is enough to consider only
+the pairwise conditional (on the truth) distributions of the forecasts when computing the opti-
+mal weights for a linear opinion pool. Theoretical results on the signiﬁcance or insigniﬁcance
+of higher order intersections under the partial information framework would be desirable.
+Another promising avenue is the Bayesian approach. In many applications with small or
+moderately sized datasets, Bayesian methods have been found to be superior to the likelihood-
+based alternatives. Therefore, given that the number of forecasts on a single event is typically
+quite small, a Bayesian approach is likely to improve the predictions of one-time events. Cur-
+rently, we have work in progress analyzing a Bayesian model but there are many, many reason-
+able priors on the information structures. This avenue should certainly be pursued further, and
+the results tested against other high performing aggregators.
+APPENDIX A: PROOFS AND DERIVATIONS
+A.1
+Proof of Proposition 3.3.
+Denote the set of all coherent information structures with QN. Consider Σ22 ∈QN and
+its associated Borel sets {Bi : i = 1, . . . , N}. Given that Σ22 is coherent, its information
+can be represented in a diagram such as the one given by Figure 1 in the main manuscript.
+Keeping the diagram representation in mind, partition the unit interval S into 2N disjoint parts
+Cv := ∩i∈vBi \ ∪i/∈vBi, where v ⊆{1, . . . , N} denotes a subset of forecasters and each Cv
+represents information used only by the forecasters in v. Given that P
+v |Cv| = 1, it is possible
+28
+to establish a linear function L from the probability simplex
+∆N := conv{ev : v ⊆{1, . . . , N}}
+=
+n
+z ∈R2N : z ≥0, 1′z = 1
+o
+to the space of coherent information structures QN. In particular, the linear function L : z ∈
+∆N →Σ22 ∈QN is deﬁned such that ρij = P
+{i,j}⊆v zv and δi = P
+i∈v zv. Therefore
+L(∆N) = QN. Furthermore, given that ∆N is a convex polytope,
+L(∆N) = conv{L(ev) : v ⊆{1, . . . , N}}
+(6)
+= conv
+
+xx′ : x ∈{0, 1}N	
+= COR(N),
+which establishes COR(N) = QN. Equality (6) follows from the basic properties of con-
+vex polytopes (see, e.g., McMullen and Shephard 1971, pp. 16). Each Σ22 ∈COR(N) has
+N(N+1)
+2
+=
+ n+1
+2
+
+parameters and therefore exists in
+ n+1
+2
+
+dimensions.
+A.2
+Proof of Proposition 4.1.
+Given that
+P ′ ∼N
+
+0, σ2
+1 :=
+δ′
+1 −δ′
+
+1
+N
+N
+X
+i=1
+Pi ∼N
+ 
+0, σ2
+2 := 1
+N 2
+( N
+X
+i=1
+δi
+1 −δi
++ 2
+X
+i,j:i<j
+ρij
+p
+(1 −δj)(1 −δi)
+)!
+,
+29
+the amount of extremizing α is a ratio of two correlated Gaussian random variables. The
+Pearson product-moment correlation coefﬁcient for them is
+κ =
+PN
+i=1
+δi
+√1−δi
+s
+δ′
+PN
+i=1
+δi
+1−δi + 2 P
+i,j:i<j
+ρij
+√
+(1−δj)(1−δi)
+
+It follows that α has a Cauchy distribution as long as σ1̸ = 1, σ2̸ = 1, or κ ± 1 (see, e.g.,
+Cedilnik et al. 2004). These conditions are very mild under the Gaussian model. For instance,
+if no forecaster knows as much as the oracle, the conditions are satisﬁed. Consequently, the
+probability density function of α is
+f(α|x0, γ) = 1
+π
+γ
+(α −x0)2 + γ2,
+where x0 = κσ1/σ2 and γ =
+√
+1 −κ2σ1/σ2. The parameter x0 represents the location (the
+median and mode) and γ speciﬁes the scale (half the interquartile range) of the Cauchy distri-
+bution. The location parameter simpliﬁes to
+x0 = κσ1
+σ2
+=
+N PN
+i=1
+δi
+√
+(1−δi)(1−δ′)
+PN
+i=1
+δi
+1−δi + 2 P
+i,j:i<j
+ρij
+√
+(1−δj)(1−δi)
+Given that all the remaining terms are positive, the location parameter x0 is also positive.
+Compare the N terms with a given subindex i in the numerator with the corresponding terms
+in the denominator. From δ′ ≥δi ≥ρij, it follows that
+δi
+1 −δi
+=
+δi
+p
+(1 −δi)(1 −δi)
+≤
+δi
+p
+(1 −δi)(1 −δ′)
+(7)
+ρij
+p
+(1 −δj)(1 −δi)
+≤
+δi
+p
+(1 −δi)(1 −δ′)
+(8)
+30
+Therefore
+N
+N
+X
+i=1
+δi
+p
+(1 −δi)(1 −δ′)
+≥
+N
+X
+i=1
+δi
+1 −δi
++ 2
+X
+i,j:i<j
+ρij
+p
+(1 −δj)(1 −δi)
+,
+which gives that x0 ≥1. Given that the Cauchy distribution is symmetric around x0, it must
+be the case that P(α > 1|Σ22, δ′) ≥1/2. Based on (7) and (8), the location x0 = 1 only
+when all the forecasters know the same information, i.e., when δi = δj for all i̸ = j. Under
+this particular setting, the amount of extremizing α is non-random and always equal to one.
+Any deviation from this particular information structure makes α random, x0 > 1, and hence
+P(α > 1|Σ22, δ′) > 1/2.
+A.3
+Proof of Proposition 5.1.
+(i) This follows from direct computation:
+α =
+
+
+1
+(N−1)λ+1
+PN
+i=1 XBi
+q
+1 −
+Nδ
+(N−1)λ+1
+
+
+, 
+1
+N
+N
+X
+i=1
+XBi
+√
+1 −δ
+!
+=
+N
+√
+1−δ
+(N−1)λ+1
+q
+1 −
+Nδ
+(N−1)λ+1
+,
+(9)
+which simpliﬁes to the given expression after substituting in γ. Given that this quantity
+does not depend on any XBi, it is non-random.
+(ii) For a given δ, the amount of extremizing α is minimized when (N−1)λ+1 is maximized.
+This happens as λ ↑1. Plugging this into (9) gives
+α =
+N
+√
+1−δ
+(N−1)λ+1
+q
+1 −
+Nδ
+(N−1)λ+1
+↓
+√
+1 −δ
+√
+1 −δ = 1
+31
+(iii) Assume without loss of generality that ¯P > 0. If max{p1, p2, . . . , pN} < 1, then setting
+δ = 1/N and λ = 0 gives an aggregate probability p′′ = 1 that is outside the convex hull
+of the individual probabilities.
+A.4
+Derivation of Equation 3
+Clearly, any δ ∈[0, 1] is plausible. Conditional on such δ, however, the overlap parameter
+λ must be within a subinterval of [0, 1]. The upper bound of this subinterval is always one
+because the forecasters may use the same information under any δ and N. To derive the lower
+bound, note that information overlap is unavoidable when δ > 1/N, and that minimum overlap
+occurs when all information is used either by everyone or by a single forecaster. In other words,
+if δ > 1/N and Bi ∩Bj = B with |B| = λδ for all i̸ = j, the value of λ is minimized when
+λδ + N(δ −δλ) = 1. Therefore the lower bound for λ is max {(N −δ−1)/(N −1), 0}, and
+Σ22 is coherent if and only if δ ∈[0, 1] and λ|δ ∈[max {(N −δ−1)/(N −1), 0} , 1].
+APPENDIX B: PARAMETER ESTIMATION UNDER SYMMETRIC
+INFORMATION
+This section describes how the maximum likelihood estimates of δ and λ can be found accu-
+rately and efﬁciently. Denote a N ×N matrix of ones with JN. A matrix Σ is called compound
+symmetric if it can be expressed in the form Σ = INA + JNB for some constants A and B.
+The inverse matrix (if it exists) and any scalar multiple of a compound symmetric matrix Σ are
+also compound symmetric (Dobbin and Simon, 2005). More speciﬁcally, for some constant c,
+cΣ = IN(cA) + JN(cB)
+Σ−1 = IN
+1
+A −JN
+B
+A(A + NB)
+(10)
+32
+Deﬁne
+Σ22 := Cov (X) = INAX + JNBX
+ΣP := Cov (P ) = Σ22/(1 −δ) = INAP + JNBP
+(11)
+Ω:= Σ−1
+P = INAΩ+ JNBΩ
+To set up the optimization problem, observe that the Jacobian for the map P →Φ (P ) =
+(Φ(P1), Φ(P2), . . . , Φ(PN))′ is J(P ) = (2π)−N/2 exp (−P ′P /2). If h(P ) denotes the multi-
+variate Gaussian density of P ∼NN (0, ΣP), the density for p = (p1, p2, . . . , pN)′ is
+f (p|δ, λ)
+=
+h(P )J(P )−1 ∝|ΣP|−1/2 exp
+
+−1
+2P ′Σ−1
+P P
+
+,
+where P = Φ−1(p). Let SP = P P ′ be the (rank one) sample covariance matrix of P . The
+log-likelihood then reduces to
+log f (p|δ, λ) ∝−log det ΣP −tr
+ S−1
+P ΣP
+
+This log-likelihood is not concave in ΣP. It is, however, a concave function of Ω= Σ−1
+P .
+Making this change of variables gives us the following optimization problem:
+minimize −log det Ω+ tr (SPΩ)
+(12)
+subject to δ ∈[0, 1]
+λ ∈
+
+max
+N −δ−1
+N −1 , 0
+
+, 1
+
+,
+where the open upper bound on λ ensures a non-singular information structure Σ22. Unfortu-
+nately, the feasible region is not convex (see, e.g., Figure 3 in the main manuscript) but can
+be made convex by re-expressing the problem as follows: First, let ρ = δλ denote the amount
+33
+of information known by a forecaster; that is, let AX = (δ −ρ) and BX = ρ. Solving the
+problem in terms of δ and ρ is equivalent to minimizing the original objective (12) but subject
+to 0 ≤ρ ≤δ and 0 ≤ρ(N −1) −Nδ + 1. Given that this region is an intersection of four
+half-spaces, it is convex. Furthermore, it can be translated into the corresponding feasible and
+convex set of (AΩ, BΩ) via the following steps:
+Σ22 ∈{Σ22 : 0 ≤ρ ≤δ, 0 ≤ρ(N −1) −Nδ + 1}
+⇔
+Σ22 ∈{Σ22 : 0 ≤BX, 0 ≤AX, 0 ≤1 −BX + NAX, }
+⇔
+ΣP ∈{ΣP : 0 ≤AP ≤1/(N −1), 0 ≤BP}
+⇔
+Ω∈{Ω: 0 ≤AΩ−N + 1, 0 ≤AΩ+ BΩN, 0 ≤−BΩ}
+According to Rao (2009), log det(Ω) = N log AΩ+ log (1 + NBΩ/AΩ). Plugging this and
+the feasible region of (AΩ, BΩ) into the original problem (12) gives an equivalent but convex
+optimization problem:
+minimize −N log AΩ−log
+
+1 + NBΩ
+AΩ
+
++ AΩtr(SP) + BΩtr(SPJN)
+subject to 0 ≤AΩ−N + 1
+0 ≤AΩ+ BΩN
+0 ≤−BΩ
+The ﬁrst term of this objective is both convex and non-decreasing. The second term is a com-
+position of the same convex, non-decreasing function with a function that is concave over the
+feasible region. Such a composition is always convex. The last two terms are afﬁne and hence
+also convex. Therefore, given that the objective is a sum of four convex functions, it is convex,
+and globally optimal values of (AΩ, BΩ) can be found very efﬁciently with interior point al-
+gorithms such as the barrier method. There are many open software packages that implement
+34
+generic versions of these methods. For instance, our implementation uses the standard R func-
+tion constrOptim to solve the optimization problem. Denote optimal values with (A∗
+Ω, B∗
+Ω).
+They can be traced back to (δ, λ) via (10) and (11). The ﬁnal map simpliﬁes to
+δ∗=
+B∗
+Ω(N −1) + A∗
+Ω
+A∗
+Ω(1 + A∗
+Ω) + B∗
+Ω(N −1 + NA∗
+Ω)
+and
+λ∗= −
+B∗
+Ω
+B∗
+Ω(N −1) + A∗
+Ω
+REFERENCES
+Armstrong, J. S. (2001). Combining forecasts. In Armstrong, J. S., editor, Principles of Fore-
+casting: A Handbook for Researchers and Practitioners, pages 417–439. Kluwer Academic
+Publishers, Norwell, MA.
+Baron, J., Mellers, B. A., Tetlock, P. E., Stone, E., and Ungar, L. H. (2014). Two reasons to
+make aggregated probability forecasts more extreme. Decision Analysis, 11(2):133–145.
+Broomell, S. B. and Budescu, D. V. (2009). Why are experts correlated? Decomposing corre-
+lations between judges. Psychometrika, 74(3):531–553.
+Cedilnik, A., Kosmelj, K., and Blejec, A. (2004). The distribution of the ratio of jointly normal
+variables. Metodoloski Zvezki, 1(1):99–108.
+DeGroot, M. H. and Mortera, J. (1991). Optimal linear opinion pools. Management Science,
+37(5):546–558.
+Di
+Bacco,
+M.,
+Frederic,
+P.,
+and
+Lad,
+F.
+(2003).
+Learning
+from
+the
+probability
+assertions
+of
+experts.
+Research
+Report.
+Available
+at:
+http://www.math.canterbury.ac.nz/research/ucdms2003n6.pdf.
+Dobbin, K. and Simon, R. (2005). Sample size determination in microarray experiments for
+class comparison and prognostic classiﬁcation. Biostatistics, 6(1):27–38.
+35
+Erev, I., Wallsten, T. S., and Budescu, D. V. (1994). Simultaneous over- and underconﬁdence:
+The role of error in judgment processes. Psychological Review, 101(3):519–527.
+Hong, L. and Page, S. (2009). Interpreted and generated signals. Journal of Economic Theory,
+144(5):2174–2196.
+Hwang, J. and Pemantle, R. (1997). Estimating the truth of an indicator function of a statistical
+hypothesis under a class of proper loss functions. Statistics & Decisions, 15:103–128.
+Karmarkar, U. S. (1978). Subjectively weighted utility: A descriptive extension of the expected
+utility model. Organizational Behavior and Human Performance, 21(1):61–72.
+Lai, T. L., Gross, S. T., Shen, D. B., et al. (2011). Evaluating probability forecasts. The Annals
+of Statistics, 39(5):2356–2382.
+Laurent, M., Poljak, S., and Rendl, F. (1997). Connections between semideﬁnite relaxations of
+the max-cut and stable set problems. Mathematical Programming, 77(1):225–246.
+Lichtendahl Jr, K. C. and Winkler, R. L. (2007). Probability elicitation, scoring rules, and
+competition among forecasters. Management Science, 53(11):1745–1755.
+McMullen, P. and Shephard, G. C. (1971). Convex Polytopes and the Upper Bound Conjecture,
+volume 3. Cambridge University Press, Cambridge, U.K.
+Mellers, B., Ungar, L., Baron, J., Ramos, J., Gurcay, B., Fincher, K., Scott, S. E., Moore,
+D., Atanasov, P., Swift, S. A., Murray, T., Stone, E., and Tetlock, P. E. (2014). Psycho-
+logical strategies for winning a geopolitical forecasting tournament. Psychological Science,
+25(5):1106–1115.
+Parunak, H. V. D., Brueckner, S. A., Hong, L., Page, S. E., and Rohwer, R. (2013). Character-
+izing and aggregating agent estimates. In Proceedings of the 2013 International Conference
+36
+on Autonomous Agents and Multi-agent Systems, pages 1021–1028, Richland, SC. Interna-
+tional Foundation for Autonomous Agents and Multiagent Systems.
+Ranjan, R. and Gneiting, T. (2010). Combining probability forecasts. Journal of the Royal
+Statistical Society: Series B (Statistical Methodology), 72(1):71–91.
+Rao, C. R. (2009). Linear Statistical Inference and Its Applications, volume 22 of Wiley Series
+in Probability and Statistics. John Wiley & Sons, New York, New York.
+Satop¨a¨a, V. A., Baron, J., Foster, D. P., Mellers, B. A., Tetlock, P. E., and Ungar, L. H. (2014a).
+Combining multiple probability predictions using a simple logit model. International Jour-
+nal of Forecasting, 30(2):344–356.
+Satop¨a¨a, V. A., Jensen, S. T., Mellers, B. A., Tetlock, P. E., Ungar, L. H., et al. (2014b). Prob-
+ability aggregation in time-series: Dynamic hierarchical modeling of sparse expert beliefs.
+The Annals of Applied Statistics, 8(2):1256–1280.
+Shlomi, Y. and Wallsten, T. S. (2010). Subjective recalibration of advisors’ probability esti-
+mates. Psychonomic Bulletin & Review, 17(4):492–498.
+Ungar, L., Mellers, B., Satop¨a¨a, V., Tetlock, P., and Baron, J. (2012). The good judgment
+project: A large scale test of different methods of combining expert predictions. The Asso-
+ciation for the Advancement of Artiﬁcial Intelligence Technical Report FS-12-06.
+Ziegler, G. M. (2000).
+Lectures on 0/1-polytopes.
+In Kalai, G. and Ziegler, G. M., edi-
+tors, Polytopes - Combinatorics and Computation, volume 29, pages 1–41, Basel. Springer,
+Birkh¨auser.
+37

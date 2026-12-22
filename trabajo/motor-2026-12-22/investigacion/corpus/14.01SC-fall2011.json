@@ -1,0 +1,454 @@
+{
+ "curso": "14.01SC",
+ "semestre": "Fall 2011",
+ "profesor": "Jon Gruber",
+ "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/",
+ "area": "micro",
+ "sesiones_total": 26,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Supply and demand",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U2",
+   "nombre": "Consumer theory",
+   "orden": 2,
+   "sesion_ini": 4,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U3",
+   "nombre": "Producer theory",
+   "orden": 3,
+   "sesion_ini": 8,
+   "sesion_fin": 11
+  },
+  {
+   "id": "U4",
+   "nombre": "Welfare economics",
+   "orden": 4,
+   "sesion_ini": 12,
+   "sesion_fin": 13
+  },
+  {
+   "id": "U5",
+   "nombre": "Monopoly and oligopoly",
+   "orden": 5,
+   "sesion_ini": 14,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U6",
+   "nombre": "Topics in intermediate micro (factors, trade, uncertainty, capital)",
+   "orden": 6,
+   "sesion_ini": 18,
+   "sesion_fin": 22
+  },
+  {
+   "id": "U7",
+   "nombre": "Equity and efficiency",
+   "orden": 7,
+   "sesion_ini": 23,
+   "sesion_fin": 26
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 3,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 5,
+   "unidades": {
+    "U2": 1.0
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 7,
+   "unidades": {
+    "U1": 0.07,
+    "U2": 0.93
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 10,
+   "unidades": {
+    "U3": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 12,
+   "unidades": {
+    "U3": 1.0
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 14,
+   "unidades": {
+    "U4": 1.0
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 16,
+   "unidades": {
+    "U5": 0.91,
+    "U6": 0.09
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 20,
+   "unidades": {
+    "U5": 0.48,
+    "U6": 0.52
+   }
+  },
+  {
+   "nombre": "PS9",
+   "sesion": 24,
+   "unidades": {
+    "U4": 0.15,
+    "U6": 0.56,
+    "U7": 0.29
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Exam 1",
+   "tipo": "parcial",
+   "sesion": 7,
+   "alcance_declarado": [
+    "U1",
+    "U2"
+   ],
+   "practica": {
+    "U1": 0.273,
+    "U2": 0.475,
+    "U4": 0.051,
+    "U6": 0.202
+   },
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 4.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 4.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 4.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 0.5,
+      "U2": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 23.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 25.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 26.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 2",
+   "tipo": "parcial",
+   "sesion": 17,
+   "alcance_declarado": [
+    "U3",
+    "U4",
+    "U5"
+   ],
+   "practica": {
+    "U3": 0.53,
+    "U4": 0.47
+   },
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 4.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 0.6,
+      "U3": 0.4
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 22.0,
+     "unidades": {
+      "U3": 0.68,
+      "U5": 0.32
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 27.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 35.0,
+     "unidades": {
+      "U3": 0.75,
+      "U4": 0.25
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 26,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7"
+   ],
+   "practica": {
+    "U4": 0.076,
+    "U5": 0.556,
+    "U6": 0.369
+   },
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 0.6,
+      "U2": 0.4
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1e",
+     "puntos": 8.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1f",
+     "puntos": 8.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1g",
+     "puntos": 4.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1h",
+     "puntos": 4.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1i",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1j",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 45.0,
+     "unidades": {
+      "U3": 0.36,
+      "U5": 0.64
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4",
+     "puntos": 40.0,
+     "unidades": {
+      "U2": 0.55,
+      "U6": 0.45
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5",
+     "puntos": 20.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Unidades y orden de clases: estructura oficial del curso (no publica fechas); sesiones = orden de las 26 clases. Sesion de cada PS = posicion en esa estructura. Los PS son de Fall 2010 (reutilizados en SC) y los examenes parecen de 2009/2010, no de 2011. practica = reparto por puntos del examen Fall 2007 publicado como material del mismo examen (es la prueba de un ano anterior; profesor distinto: Wheaton); incluye temas fuera de alcance. Alcance declarado inferido de la posicion de cada examen en la estructura. Aranceles/comercio de politica clasificados en U4. Pregunta 'Problem removed' de PS4/6/7/8 excluida de las fracciones. Puntos verificados en el texto. origen: no se hallo ningun ejercicio casi identico."
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Guía 3 días · Control 1 Macro II</title>
+<style>
+@page { size: A4; margin: 16mm 15mm; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.42; color: #1a1a1a; }
+h1 { font-size: 18pt; margin: 0 0 2mm; }
+h2 { font-size: 13pt; margin: 7mm 0 2mm; padding: 1.5mm 3mm; background: #1f3a5f; color: #fff; border-radius: 2px; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 4mm 0 1mm; color: #1f3a5f; page-break-after: avoid; }
+.sub { color: #555; font-size: 9.5pt; margin-bottom: 4mm; }
+.box { border: 1px solid #c8d0da; border-radius: 3px; padding: 2.5mm 3.5mm; margin: 2mm 0; page-break-inside: avoid; }
+.cita { font-size: 8.5pt; color: #6b6b6b; font-style: italic; }
+.t { display: inline-block; font-size: 8.5pt; font-weight: 600; background: #e7edf5; color: #1f3a5f; padding: 0.3mm 2mm; border-radius: 2px; margin-right: 1.5mm; }
+ol, ul { margin: 1mm 0 1mm 5mm; padding-left: 3mm; }
+li { margin: 0.6mm 0; }
+.chk li { list-style: "☐  "; }
+.pb { page-break-before: always; }
+table { border-collapse: collapse; width: 100%; font-size: 9.5pt; }
+td, th { border: 1px solid #c8d0da; padding: 1.2mm 2mm; text-align: left; vertical-align: top; }
+th { background: #e7edf5; }
+.instr { border-left: 3px solid #1f3a5f; padding-left: 3mm; font-style: italic; margin: 2mm 0; }
+</style></head><body>
+
+<h1>Control 1 · Macroeconomía II · Guía de 3 días</h1>
+<div class="sub">Prof. Federico Droller · Ayudante Bastián Puntarelli · Control: miércoles 7-10-2026 · Contenido: modelo de Solow (U1-U3).<br>
+Formato esperado (molde Control III 2025): 50 min, 60 pts = ejercicio numérico encadenado (30) + gráfico (10) + 2 Verdadero/Falso (20).<br>
+Esta guía trae solo enunciados. Las soluciones están en los archivos del banco y conviene mirarlas después de intentar cada ejercicio.</div>
+
+<div class="instr">Instrucción fija de Droller: «Sea claro con los gráficos. Nombre los ejes, los puntos de equilibrio y todas las curvas. Diferencie movimientos y desplazamientos de las curvas.» En los V/F: «Según el modelo de Solow visto en clase…».</div>
+
+<table>
+<tr><th>Día</th><th>Tiempo</th><th>Qué hacer</th></tr>
+<tr><td><b>Dom 4-10</b></td><td>~1 h 30</td><td>Simulacro cronometrado (A) → corregir → V/F 1-4 en voz alta</td></tr>
+<tr><td><b>Lun 5-10</b></td><td>~1 h 30 + clase</td><td>Grabar la clase → Ayudantía 1 de memoria (B) → Gráficos G1-G4 → V/F 5-10</td></tr>
+<tr><td><b>Mar 6-10</b></td><td>~1 h 15</td><td>Control III 2025 cronometrado (C) → Shock de ahorro (D) → rehacer errores → 10 V/F contra reloj</td></tr>
+<tr><td><b>Mié 7-10</b></td><td>15 min</td><td>Escribir de memoria la hoja de fórmulas (última página)</td></tr>
+</table>
+
+<!-- ===================== DOMINGO ===================== -->
+<h2>Domingo 4-10</h2>
+
+<h3><span class="t">50 min</span>A · Simulacro (estilo Droller, 60 puntos)</h3>
+<div class="cita">Fuente: simulacro propio, construido sobre el molde del Control III de Principios de Macroeconomía 2025/1 (Droller) y la Ayudantía 1 de Macro II. Pauta en «2026-10-04 Simulacro Control 1 (estilo Droller).md».</div>
+<div class="box"><b>Pregunta 1 (30 puntos).</b> Considere el modelo de Solow visto en clase, con función de producción por trabajador y = f(k) = A·k<sup>0,5</sup>, A = 1. La tasa de ahorro/inversión es s = 0,3, la población crece a n = 0,02 y la tasa de depreciación es δ = 0,08. En el año 0 la economía tiene k₀ = 4.
+<ol type="a">
+<li>Calcule el producto y la inversión por trabajador en el año 0.</li>
+<li>Calcule la inversión de mantenimiento (δ+n)·k en el año 0.</li>
+<li>Calcule k̇ en el año 0 y el capital por trabajador del año 1.</li>
+<li>Calcule y e i en el año 1.</li>
+<li>Calcule k̇ en el año 1 y el capital del año 2.</li>
+<li>Repita para el año 2 y obtenga k del año 3.</li>
+<li>Encuentre k* e y* en función de los parámetros s, δ, n y α.</li>
+<li>Reemplace los valores y calcule k*, y* y el consumo por trabajador c* de estado estacionario.</li>
+<li>Un planificador benevolente puede elegir s. Encuentre el capital de la regla de oro k<sub>oro</sub>, la tasa de ahorro que lo sostiene y el consumo c<sub>oro</sub>.</li>
+<li>Suponga que el gobierno sube el ahorro a s = 0,6. Calcule el nuevo c* y comente si es una buena política.</li>
+</ol></div>
+<div class="box"><b>Pregunta 2 (10 puntos).</b> Grafique (no tiene que ser a escala) la dinámica de la pregunta 1, marcando k de los años 0, 1, 2 y 3 y el estado estacionario. Luego muestre en el mismo gráfico qué pasa si la tasa de crecimiento de la población sube a n = 0,07, y calcule el nuevo k*.</div>
+<div class="box"><b>Pregunta 3 (10 puntos).</b> Verdadero o Falso. Según el modelo de Solow visto en clase, un aumento de la tasa de crecimiento de la población reduce de forma permanente la tasa de crecimiento del producto por trabajador.</div>
+<div class="box"><b>Pregunta 4 (10 puntos).</b> Verdadero o Falso. Según el modelo de Solow visto en clase, un país pobre siempre crecerá más rápido que un país rico.</div>
+
+<h3><span class="t">20 min</span>Corregir el simulacro</h3>
+<ul class="chk"><li>Corregir con la pauta, inciso por inciso.</li><li>Anotar cada error como <b>fórmula</b>, <b>cuenta</b> o <b>interpretación</b>.</li><li>Puntaje: ____ / 60.</li></ul>
+
+<h3><span class="t">20 min</span>Verdadero o Falso 1-4 (en voz alta, explicando el mecanismo)</h3>
+<div class="box"><ol>
+<li>«Según el modelo de Solow visto en clase, en Estado Estacionario las variables per cápita, y, k, crecen a tasa 0, mientras que las variables agregadas, Y, K, crecen a tasa (δ + n).» <span class="cita">— Control III, Principios de Macroeconomía, Droller, 11-6-2025, pregunta 3 (literal).</span></li>
+<li>«Según el modelo de Solow visto en clase, un aumento de la tasa de ahorro/inversión, s, genera crecimiento en las variables per cápita, y, k, en el corto plazo, pero no así en el largo plazo.» <span class="cita">— Control III 2025, pregunta 4 (literal); clase 3 de Macro II (28-09).</span></li>
+<li>Ahorrar más siempre aumenta el consumo por trabajador de largo plazo. <span class="cita">— Ayudantía 1 Macro II, ej. 3 (regla de oro); Barro y Sala-i-Martin cap. 1, pp. 35-37.</span></li>
+<li>En estado estacionario, el capital y el producto por trabajador dejan de crecer. Demuéstrelo con ecuaciones. <span class="cita">— Ayudantía 1 Macro II, ej. 4.</span></li>
+</ol></div>
+
+<!-- ===================== LUNES ===================== -->
+<h2 class="pb">Lunes 5-10</h2>
+<ul class="chk"><li><b>Grabar la clase</b>: puede haber pistas sobre el control.</li></ul>
+
+<h3><span class="t">45 min</span>B · Ayudantía 1 (Bastián Puntarelli) — de memoria, sin mirar la pauta</h3>
+<div class="cita">Fuente: Ayudantía I, Macroeconomía II, Prof. Federico Droller, Ayudante Bastián Puntarelli (Drive: ayudantia-1-pauta.pdf). En la pauta la tasa de ahorro se llama γ.</div>
+<div class="box"><b>Ejercicio 1.</b> Para la función de producción Cobb-Douglas Y = F(K, L) = K<sup>α</sup>(AL)<sup>β</sup>, con α y β entre 0 y 1:
+<ol type="a"><li>Calcule las productividades marginales del capital y del trabajo. Demuestre que son positivas y decrecientes.</li>
+<li>Demuestre que la función tiene retornos constantes a escala solo si α + β = 1.</li>
+<li>Muestre qué sucede con los retornos a escala cuando α + β &gt; 1.</li></ol></div>
+<div class="box"><b>Ejercicio 2.</b> Asuma una función de producción y = f(k) = A·k<sup>0,3</sup>, con A = 1, n = 0,15, γ = 0,20 (tasa de ahorro) y δ = 0,08. La ecuación de movimiento es k̇ = γ·f(k) − (n+δ)·k.
+<ol type="a"><li>Calcule el capital k de estado estacionario.</li><li>Calcule el producto per cápita y de estado estacionario.</li><li>Calcule el consumo c de estado estacionario.</li></ol></div>
+<div class="box"><b>Ejercicio 3.</b> Continuando con el ejercicio anterior, suponga que un planificador benevolente puede cambiar la tasa de ahorro. ¿Qué nivel de capital por trabajador maximiza el consumo por trabajador? Llámelo k<sub>oro</sub> y calcule la tasa de inversión que lleva a un estado estacionario con ese capital.<br>
+<i>Extensión pedida por Bastián:</i> calcule k*, y*, (n+δ)k* y c* para γ = 0,20, 0,30 y 0,40, y explique por qué ahorrar más puede reducir el consumo.</div>
+<div class="box"><b>Ejercicio 4.</b> Demuestre utilizando ecuaciones que el capital y el producto por trabajador dejan de crecer en estado estacionario.</div>
+
+<h3><span class="t">25 min</span>Gráficos (nombrar ejes, equilibrios y curvas; distinguir movimiento de desplazamiento)</h3>
+<div class="box"><ol>
+<li><b>G1.</b> Diagrama de Solow: f(k), s·f(k) y (δ+n)·k, con k₀ &lt; k*, flechas de la dinámica y los años 1, 2 y 3. <span class="cita">— Control III 2025, pregunta 2.</span></li>
+<li><b>G2.</b> Aumento de s: el nuevo estado estacionario y, al lado, ln y contra el tiempo. <span class="cita">— Slides clase 2 (estática comparativa); Jones-Vollrath cap. 2, slides 23-28.</span></li>
+<li><b>G3.</b> Aumento de n: qué curva se desplaza y cómo cambia k*. <span class="cita">— Slides clase 2; Jones-Vollrath cap. 2, slide 15.</span></li>
+<li><b>G4.</b> Regla de oro: f(k) y (n+δ)·k, ubicando el k que maximiza el consumo de estado estacionario. <span class="cita">— Ayudantía 1, ej. 3; Phelps (1961).</span></li>
+</ol></div>
+
+<h3><span class="t">15 min</span>Verdadero o Falso 5-10</h3>
+<div class="box"><ol start="5">
+<li>Un aumento de la tasa de crecimiento de la población, n, reduce permanentemente la tasa de crecimiento del PIB per cápita. <span class="cita">— Barro y Sala-i-Martin cap. 1, pp. 34 y 42; Jones-Vollrath cap. 2, slide 15.</span></li>
+<li>El término n·k de la ecuación de Solow es depreciación física del capital. <span class="cita">— Clase 3 de Macro II (28-09); Barro y Sala-i-Martin p. 30.</span></li>
+<li>Según el modelo de Solow, los países pobres siempre crecen más rápido que los ricos. <span class="cita">— Barro y Sala-i-Martin pp. 44-49; Jones (2015) pp. 39-43; clase 3.</span></li>
+<li>Con progreso técnico exógeno, en la senda de crecimiento balanceado el capital por trabajador k = K/L es constante. <span class="cita">— Slides clase 2; Jones-Vollrath cap. 2, slide 20.</span></li>
+<li>En una función Cobb-Douglas, la tasa de ahorro de la regla de oro es igual a α. <span class="cita">— Ayudantía 1, ej. 3; Phelps (1961) p. 643.</span></li>
+<li>La tasa de crecimiento de una variable es la derivada de su logaritmo respecto al tiempo. Úselo para obtener la tasa de crecimiento de y = Y/L y de c = (1−s)·y. <span class="cita">— Clase 2 de Macro II (herramientas matemáticas); Jones-Vollrath cap. 2, slide 5.</span></li>
+</ol></div>
+
+<!-- ===================== MARTES ===================== -->
+<h2 class="pb">Martes 6-10</h2>
+
+<h3><span class="t">25 min</span>C · Control III de Principios de Macroeconomía (Droller, 11-6-2025) — cronometrado</h3>
+<div class="cita">Fuente: Control III, Principios de Macroeconomía 2025/1, Droller (50 min, 60 pts), pregunta 1 (30 pts). Enunciado reconstruido a partir de datos/material/principios-macro-2025-droller/ANALISIS-EVALUACIONES.md §d.1. Los parámetros y la secuencia son los originales; la redacción no es literal.</div>
+<div class="box">Asuma una función de producción Cobb-Douglas y = f(k) = A·k<sup>0,5</sup>, con A = 1, tasa de ahorro/inversión s = 0,25, crecimiento de la población n = 0,02 y depreciación δ = 0,08. En el año 0, k₀ = 4.
+<ol type="a">
+<li>Calcule el producto por trabajador en el año 0.</li>
+<li>Calcule la inversión por trabajador en el año 0.</li>
+<li>Calcule el cambio en el capital por trabajador, k̇, en el año 0.</li>
+<li>Calcule el capital, el producto y la inversión por trabajador en el año 1.</li>
+<li>Calcule k̇ en el año 1.</li>
+<li>Calcule k, y e i en el año 2.</li>
+<li>Calcule k̇ en el año 2.</li>
+<li>Calcule k, y e i en el año 3.</li>
+<li>Encuentre el capital y el producto por trabajador de estado estacionario en función de los parámetros s, δ, n y α.</li>
+<li>Reemplace los valores de los parámetros y calcule k* e y*.</li>
+</ol>
+<i>Extensión:</i> calcule además c*, k<sub>oro</sub>, s<sub>oro</sub> y c<sub>oro</sub> para esta economía.</div>
+
+<h3><span class="t">20 min</span>D · Shock de ahorro y trayectoria del consumo</h3>
+<div class="cita">Fuente: ejercicio propio basado en la estática comparativa de las slides de la clase 2 y en el «efecto directo» de la Ayudantía 1, ej. 3.</div>
+<div class="box">Una economía con y = k<sup>0,5</sup>, n = 0,02 y δ = 0,08 está en estado estacionario con s = 0,2. En t = 0 la tasa de ahorro sube permanentemente a s = 0,3.
+<ol type="a"><li>Calcule k*, y* y c* iniciales.</li>
+<li>Calcule el consumo por trabajador en t = 0, justo después del cambio.</li>
+<li>Calcule k, y, c y la tasa k̇/k para t = 0, 1, 2, 3 y 4.</li>
+<li>Calcule el nuevo k*, y* y c*.</li>
+<li>Grafique c contra t y explique por qué cae primero y después sube. ¿Habría pasado lo mismo con s = 0,6?</li></ol></div>
+
+<h3><span class="t">20 min</span>Rehacer errores</h3>
+<ul class="chk"><li>Rehacer solo los incisos que fallaste en el simulacro (A) y en la Ayudantía 1 (B).</li></ul>
+
+<h3><span class="t">10 min</span>Los 10 Verdadero o Falso contra reloj</h3>
+<ul class="chk"><li>V/F 1 a 10 de este documento, 1 minuto cada uno, en voz alta y con el mecanismo.</li></ul>
+
+<h3>Solo si te sobra tiempo (para la nota máxima)</h3>
+<div class="box"><ol start="11">
+<li>Si el producto por trabajador crece a 2 % anual, ¿en cuántos años se duplica? ¿Y a 5,8 %? <span class="cita">— Jones-Vollrath cap. 1, slide 3 («years to double»).</span></li>
+<li>Si y = k<sup>1/3</sup>·A<sup>2/3</sup>, k crece a 3 % y A a 2 %, ¿a qué tasa crece y? <span class="cita">— Jones-Vollrath cap. 2, slide 5.</span></li>
+<li>A partir de K̇ = sY − δK y L̇/L = n, derive la ecuación de movimiento de k = K/L. <span class="cita">— Clase 3 de Macro II (28-09); Ayudantía 1, ej. 4.</span></li>
+<li>Y = K<sup>1/3</sup>(AL)<sup>2/3</sup>, s = 0,2, n = 0,01, g = 0,02, δ = 0,05. Calcule K/AL y Y/AL de estado estacionario y diga a qué tasa crecen y, k, c, Y y K en la senda balanceada. <span class="cita">— Slides clase 2 (crecimiento de tendencia); Jones-Vollrath cap. 2, slides 14-21.</span></li>
+<li>V/F: La regla de oro maximiza el producto per cápita de estado estacionario. <span class="cita">— Barro y Sala-i-Martin p. 35; Phelps (1961).</span></li>
+<li>V/F: Si la tasa de ahorro supera la de la regla de oro, bajarla aumenta el consumo en todo momento. <span class="cita">— Barro y Sala-i-Martin pp. 36-37.</span></li>
+<li>V/F: Al subir s, el producto por trabajador salta de inmediato a un nivel mayor. <span class="cita">— Jones-Vollrath cap. 2, slides 25-27.</span></li>
+</ol></div>
+
+<!-- ===================== MIÉRCOLES ===================== -->
+<h2 class="pb">Miércoles 7-10 · 15 minutos antes del control</h2>
+<h3>Hoja de fórmulas para escribir de memoria (marca cada una cuando la escribas bien)</h3>
+<div class="box"><ul class="chk">
+<li>Ecuación de movimiento de k</li>
+<li>k* en función de s, n, δ y α</li>
+<li>y* en función de s, n, δ y α</li>
+<li>Consumo por trabajador</li>
+<li>Condición de la regla de oro y tasa de ahorro de la regla de oro en Cobb-Douglas</li>
+<li>Relación entre k̇/k, K̇/K y n</li>
+<li>Relación entre ẏ/y y k̇/k en Cobb-Douglas</li>
+<li>Tasas de crecimiento de y, Y, k y K en estado estacionario (sin y con progreso técnico)</li>
+<li>Tasa de crecimiento de un producto, un cociente y una potencia</li>
+</ul></div>
+<div class="instr">En la prueba: nombra ejes, equilibrios y curvas; distingue movimiento de desplazamiento; en cada V/F di primero V o F y después el mecanismo.</div>
+
+<div class="sub" style="margin-top:8mm">Fuentes citadas: Ayudantía I Macro II (Puntarelli, 2026); Control III Principios de Macroeconomía (Droller, 11-6-2025); slides clase 2 «Modelo de Swan-Solow» (23-09-2026); apuntes clase 3 (28-09-2026); Barro y Sala-i-Martin, <i>Economic Growth</i>, cap. 1 (págs. del libro); Jones y Vollrath, <i>Economic Growth</i>, slides cap. 1-2; Jones, «The Facts of Economic Growth», NBER WP 21142 (2015); Phelps, «The Golden Rule of Accumulation», AER (1961).</div>
+</body></html>

@@ -1,0 +1,451 @@
+\documentclass[11pt]{article}
+
+% --- Idioma y fuentes ------------------------------------------------
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% --- Geometría y encabezado ------------------------------------------
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\setlength{\headheight}{38.22325pt}
+\addtolength{\topmargin}{-6.22325pt}
+
+% --- Matemáticas ------------------------------------------------------
+\usepackage{amsmath,amssymb}
+
+% --- Colores, tablas, listas, figuras ---------------------------------
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{needspace}
+\renewcommand{\arraystretch}{1.5}
+\graphicspath{{salidas/}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textbf{Econometría II}\\ Trabajo práctico --- Etapa 3}
+\fancyhead[C]{Universidad de Santiago de Chile}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+\sloppy
+
+% =====================================================================
+%  PORTADA
+% =====================================================================
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\large Universidad de Santiago de Chile}\\[6pt]
+{\large Econometría II}\\[2cm]
+{\LARGE \textbf{Etapa 3: Modelo de regresión logística}}\\[10pt]
+{\large Trabajo Práctico --- Admisión Universidad 2026}\\[3cm]
+
+\textbf{Integrantes:}\quad
+David Cuevas $\bullet$ Javier Li-Yau $\bullet$ Benjamín Lizana $\bullet$ Ana Nacif
+
+\vspace{0.6cm}
+
+\textbf{Profesor:}\quad Brian Pfeng Ibacache
+\qquad
+\textbf{Fecha:}\quad 23 de diciembre de 2026
+\end{titlepage}
+
+% =====================================================================
+\subsection*{1 \; Introducción}
+% =====================================================================
+
+En la Etapa 2 dejamos la base en \textbf{168.714 estudiantes}, de los
+cuales \textbf{60.234 (35,7\,\%)} se matricularon por vía regular en una de
+sus tres primeras preferencias, y llegamos a \textbf{8 variables
+definitivas} tramificadas en WOE. En esta etapa usamos esas variables
+para estimar un modelo de regresión logística que entrega la probabilidad
+de que un estudiante quede en ese grupo, es decir, de que
+\texttt{PREF\_TOP3\_DUMMY} sea 1.
+
+Partimos la base en una muestra de entrenamiento y una de test, estimamos
+tres modelos candidatos con la de entrenamiento y elegimos uno con un
+criterio fijado antes de comparar. Después lo validamos en test con el KS,
+el Gini, la curva ROC y la matriz de confusión, y lo interpretamos en
+probabilidades. El modelo elegido es \textbf{M3}, con 5 variables:
+Competencia Lectora, Matemática 1, el promedio de notas, si el colegio es
+técnico profesional y la edad. En test tiene un KS de 35,6\,\% y un Gini
+de 0,479.
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{2 \; Datos y partición}
+% =====================================================================
+
+\subsubsection*{2.1 \; Entrenamiento y test}
+
+Partimos la base con \texttt{split\_df} de \texttt{scorecard}, como en el
+\textit{script} de German Credit: 70\,\% para entrenamiento y 30\,\% para
+test, con semilla 2026 para que la partición se pueda repetir. La tasa de
+$Y=1$ queda casi igual en las dos muestras (35,8\,\% y 35,6\,\%), así que
+ambas representan bien a la base. Los modelos se estiman solo con
+entrenamiento; la muestra de test queda guardada para la validación de la
+sección 5.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Muestra} & \textbf{Observaciones} & \textbf{$Y=1$} & \textbf{Tasa $Y=1$} \\
+\midrule
+Entrenamiento (70\,\%) & 117.838 & 42.139 & 35,8\,\% \\
+Test (30\,\%)          &  50.876 & 18.095 & 35,6\,\% \\
+\midrule
+Total                  & 168.714 & 60.234 & 35,7\,\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsubsection*{2.2 \; Variables en WOE}
+
+Cada variable entra al modelo con el WOE de sus tramos definitivos de la
+Etapa 2, aplicado con \texttt{woebin\_ply}. En \texttt{scorecard} el WOE de
+un tramo es $\ln(\%\,Y{=}1 / \%\,Y{=}0)$, de modo que es mayor en los
+tramos con más matriculados en sus primeras preferencias. Por eso el signo
+esperado de cada $\hat\beta$ es \textbf{positivo en todas las variables},
+incluso en las que tienen signo esperado negativo en su escala original,
+como la edad o el colegio técnico profesional: ese signo ya va dentro del
+WOE. Un $\hat\beta$ negativo en WOE es, entonces, un signo contrario al
+esperado. La tabla recuerda el IV de cada variable y su signo esperado en
+la escala original.
+
+\begin{center}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.2cm}rl
+                >{\centering\arraybackslash}p{2.6cm}}
+\toprule
+\textbf{Variable} & \textbf{IV} & \textbf{Poder predictivo} & \textbf{Signo esperado (original)} \\
+\midrule
+\texttt{CLEC\_REG\_ACTUAL}  & 0,734 & Sospechoso & $+$ \\
+\texttt{MATE1\_REG\_ACTUAL} & 0,627 & Sospechoso & $+$ \\
+\texttt{PROMEDIO\_NOTAS}    & 0,395 & Fuerte     & $+$ \\
+\texttt{TP\_DUMMY}          & 0,106 & Medio      & $-$ \\
+\texttt{DEPENDENCIA\_3}     & 0,104 & Medio      & pagado $+$ \\
+\texttt{EDAD\_MESES}        & 0,049 & Débil      & $-$ \\
+\texttt{BEA}                & 0,033 & Débil      & $+$ \\
+\texttt{RINDE\_M2}          & 0,024 & Débil      & $+$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{3 \; Tres modelos candidatos}
+% =====================================================================
+
+\subsubsection*{3.1 \; M1, M2 y M3}
+
+Estimamos tres modelos logit con \texttt{glm} y familia binomial sobre las
+variables en WOE. \textbf{M1} incluye las 8 variables. \textbf{M2} parte
+de M1 y aplica \texttt{step()} por AIC en ambas direcciones; saca
+\texttt{DEPENDENCIA\_3} y \texttt{BEA} y deja 6 variables. \textbf{M3} lo
+armamos por juicio experto: conserva las 5 variables que siguen con el
+signo esperado y son significativas cuando los puntajes están en el
+modelo, y deja fuera las otras tres (sección 3.2). La receta del \textit{script} de
+clase para el modelo parsimonioso, las 6 variables de mayor IV, la
+estimamos como referencia (columna ``Top 6''): mantiene
+\texttt{DEPENDENCIA\_3} con signo contrario y no significativa.
+
+\begin{center}
+\small
+\begin{tabular}{l rr rr rr rr}
+\toprule
+ & \multicolumn{2}{c}{\textbf{M1}} & \multicolumn{2}{c}{\textbf{M2 (step)}}
+ & \multicolumn{2}{c}{\textbf{Top 6 (ref.)}} & \multicolumn{2}{c}{\textbf{M3}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+\textbf{Variable (WOE)} & $\hat\beta$ & $p$ & $\hat\beta$ & $p$ & $\hat\beta$ & $p$ & $\hat\beta$ & $p$ \\
+\midrule
+Intercepto & $-$0,578 & $<$0,001 & $-$0,578 & $<$0,001 & $-$0,578 & $<$0,001 & $-$0,578 & $<$0,001 \\
+\texttt{CLEC\_REG\_ACTUAL} & 0,539 & $<$0,001 & 0,539 & $<$0,001 & 0,541 & $<$0,001 & 0,540 & $<$0,001 \\
+\texttt{MATE1\_REG\_ACTUAL} & 0,467 & $<$0,001 & 0,464 & $<$0,001 & 0,462 & $<$0,001 & 0,458 & $<$0,001 \\
+\texttt{PROMEDIO\_NOTAS} & 0,420 & $<$0,001 & 0,423 & $<$0,001 & 0,421 & $<$0,001 & 0,421 & $<$0,001 \\
+\texttt{TP\_DUMMY} & 0,352 & $<$0,001 & 0,345 & $<$0,001 & 0,355 & $<$0,001 & 0,349 & $<$0,001 \\
+\texttt{DEPENDENCIA\_3} & \cellcolor{gray!15}$-$0,025 & \cellcolor{gray!15}0,265 & --- & --- & \cellcolor{gray!15}$-$0,026 & \cellcolor{gray!15}0,241 & --- & --- \\
+\texttt{EDAD\_MESES} & 0,130 & $<$0,001 & 0,130 & $<$0,001 & 0,130 & $<$0,001 & 0,130 & $<$0,001 \\
+\texttt{BEA} & 0,019 & \cellcolor{gray!15}0,615 & --- & --- & --- & --- & --- & --- \\
+\texttt{RINDE\_M2} & \cellcolor{gray!15}$-$0,085 & \cellcolor{gray!15}0,060 & \cellcolor{gray!15}$-$0,083 & \cellcolor{gray!15}0,066 & --- & --- & --- & --- \\
+\midrule
+N.° de variables & \multicolumn{2}{c}{8} & \multicolumn{2}{c}{6} & \multicolumn{2}{c}{6} & \multicolumn{2}{c}{5} \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Celdas en gris: signo contrario al esperado o $p>0{,}05$. ``---'': la variable no entra.}
+
+\subsubsection*{3.2 \; Por qué salen tres variables}
+
+Cuando entran solas al logit, las tres variables tienen un $\hat\beta$
+cercano a 1, que es lo esperable con variables en WOE. Al agregar los
+puntajes de Competencia Lectora y Matemática 1, el $\hat\beta$ cae:
+\texttt{DEPENDENCIA\_3} y \texttt{RINDE\_M2} terminan con signo contrario,
+y \texttt{BEA} sigue positiva, pero cerca de cero y no significativa. Lo
+que estas variables dicen sobre la matrícula ya está, en buena parte, en
+los puntajes. No es un problema de
+multicolinealidad fuerte, porque en la Etapa 2 todos los VIF quedaron bajo
+2 (el mayor, 1,73). Lo que pasa es que, con los puntajes en el modelo,
+estas variables casi no aportan información propia.
+
+\begin{center}
+\begin{tabular}{l rrrr}
+\toprule
+\textbf{Variable (WOE)} & \textbf{Sola} & \textbf{+ CLEC} & \textbf{+ CLEC + M1} & \textbf{+ las 5 de M3} \\
+\midrule
+\texttt{DEPENDENCIA\_3} & 0,999 & 0,271 & 0,013 & $-$0,026 \\
+\texttt{BEA} & 1,019 & 0,366 & 0,271 & 0,025 \\
+\texttt{RINDE\_M2} & 0,991 & 0,539 & $-$0,073 & $-$0,083 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Por eso M3 deja fuera \texttt{DEPENDENCIA\_3}, \texttt{BEA} y
+\texttt{RINDE\_M2}. Es una decisión de juicio experto, que el profesor
+aceptó en la clase 5 como alternativa a elegir por IV, y la sección 4
+muestra que sacarlas no le cuesta poder predictivo al modelo.
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{4 \; Selección del modelo}
+% =====================================================================
+
+Antes de comparar los modelos fijamos un criterio propio, como pidió el
+profesor. Gana el modelo con mayor KS y Gini en entrenamiento; si el Gini
+de dos modelos difiere en menos de 2 puntos (en escala de 0 a 100), los
+tratamos como empatados y gana el que tiene menos variables, todas con el
+signo esperado y significativas al 5\,\%. El AIC y el BIC sirven de
+apoyo. El KS, el AUC y el Gini los calculamos con \texttt{perf\_eva} de
+\texttt{scorecard}, como en la clase 5, y comprobamos el AUC con
+\texttt{roc()} y \texttt{auc()} de \texttt{pROC}, como en la ayudantía 2:
+la diferencia es cero en los cuatro modelos.
+
+\begin{center}
+\begin{tabular}{l c rr rrr cc}
+\toprule
+\textbf{Modelo} & \textbf{Var.} & \textbf{AIC} & \textbf{BIC} & \textbf{KS} & \textbf{AUC} & \textbf{Gini}
+ & \textbf{Signo $-$} & \textbf{$p>0{,}05$} \\
+\midrule
+M1 & 8 & 132.275 & 132.362 & 0,357 & 0,740 & 0,480 & 2 & 3 \\
+M2 (step) & 6 & \textbf{132.273} & 132.341 & 0,357 & 0,740 & 0,480 & 1 & 1 \\
+Top 6 (ref.) & 6 & 132.275 & 132.343 & 0,357 & 0,740 & 0,480 & 1 & 1 \\
+\rowcolor{yellow!30}M3 & 5 & 132.274 & \textbf{132.332} & 0,357 & 0,740 & 0,480 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Métricas en la muestra de entrenamiento. ``Signo $-$'': variables con signo contrario al esperado. En amarillo, el modelo elegido.}
+
+Los cuatro modelos discriminan prácticamente igual: el Gini va de 0,4796
+a 0,4798, una diferencia de 0,02 puntos, y el KS de 0,3567 a 0,3569. Con
+el empate decide la segunda parte del criterio. M2 tiene el menor AIC,
+pero solo por 1,4 puntos frente a M3, y mantiene \texttt{RINDE\_M2} con
+signo contrario y $p=0{,}066$. El Top 6 conserva \texttt{DEPENDENCIA\_3}
+con signo contrario. M3 es el único sin signos contrarios ni variables no
+significativas, usa menos variables y tiene el menor BIC.
+\textbf{Elegimos M3.}
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{5 \; Validación en test}
+% =====================================================================
+
+\subsubsection*{5.1 \; Sobreajuste}
+
+\begin{center}
+\begin{tabular}{l rr rr r}
+\toprule
+ & \multicolumn{2}{c}{\textbf{KS}} & \multicolumn{2}{c}{\textbf{Gini}} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Modelo} & \textbf{Train} & \textbf{Test} & \textbf{Train} & \textbf{Test} & \textbf{Caída Gini (pts)} \\
+\midrule
+M1 & 0,3569 & 0,3559 & 0,4797 & 0,4791 & 0,07 \\
+M2 (step) & 0,3567 & 0,3559 & 0,4796 & 0,4790 & 0,06 \\
+Top 6 (ref.) & 0,3569 & 0,3565 & 0,4798 & 0,4794 & 0,04 \\
+\rowcolor{yellow!30}M3 & 0,3567 & 0,3562 & 0,4798 & 0,4793 & 0,05 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Ningún modelo muestra sobreajuste. Entre entrenamiento y test el Gini cae
+entre 0,04 y 0,07 puntos, muy lejos de los 10 puntos que el profesor dio
+en la clase 5 como señal de sobreajuste. Era esperable: M3 estima 6
+coeficientes con más de 117 mil observaciones. El KS de M3 en test es
+\textbf{35,6\,\%}: supera el 35\,\% de referencia, pero por poco, así que
+el modelo cumple sin holgura.
+
+\subsubsection*{5.2 \; Curva ROC}
+
+\noindent
+\begin{minipage}[c]{0.42\textwidth}
+\centering
+\includegraphics[width=\linewidth]{roc_test}
+\captionof{figure}{Curva ROC de M3 en la muestra de test.}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.54\textwidth}
+La curva ROC muestra, para cada punto de corte posible, la tasa de
+verdaderos positivos (sensibilidad) contra la de falsos positivos
+(1~$-$~especificidad). La de M3 queda claramente sobre la diagonal, que
+es lo que daría un modelo al azar, y el área bajo ella es \textbf{0,740}
+en test: si se toma al azar un estudiante que se matriculó en sus
+primeras preferencias y uno que no, en 74\,\% de los casos el modelo le
+asigna una probabilidad más alta al primero. No dibujamos M1 y M2 porque
+sus Gini en test difieren del de M3 en menos de 0,05 puntos y las curvas
+quedarían una encima de la otra.
+\end{minipage}
+
+\subsubsection*{5.3 \; Matriz de confusión}
+
+Para pasar de probabilidades a clases usamos como punto de corte la tasa
+de $Y=1$ en entrenamiento, \textbf{0,358}, como en la clase 5: un
+estudiante se clasifica como $\hat Y=1$ si su probabilidad predicha es
+mayor o igual que ese valor. No usamos 0,5 porque las clases no están
+equilibradas: solo 35,8\,\% de los estudiantes tiene $Y=1$. Con el corte
+en la tasa de la muestra, el modelo marca como $\hat Y=1$ a quien tiene
+una probabilidad mayor que la de un estudiante promedio.
+
+\begin{center}
+\begin{tabular}{l rr r}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Predicho}} & \\
+\cmidrule(lr){2-3}
+\textbf{Real} & $\hat Y=0$ & $\hat Y=1$ & \textbf{Total} \\
+\midrule
+$Y=0$ & 20.761 & 12.020 & 32.781 \\
+$Y=1$ & 5.128 & 12.967 & 18.095 \\
+\midrule
+Total & 25.889 & 24.987 & 50.876 \\
+\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{lr}
+\toprule
+\textbf{Indicador (M3, test)} & \textbf{Valor} \\
+\midrule
+Exactitud & 66,3\,\% \\
+Sensibilidad & 71,7\,\% \\
+Especificidad & 63,3\,\% \\
+Precisión & 51,9\,\% \\
+F1 & 0,602 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Un modelo que dijera siempre $\hat Y=0$ acertaría en 64,4\,\% de los
+casos de test, así que en exactitud M3 (66,3\,\%) gana por poco. Lo que
+aporta el modelo está en la sensibilidad: detecta a \textbf{71,7\,\%} de
+los estudiantes que se matriculan en sus primeras preferencias (12.967 de
+18.095), algo que la regla de decir siempre 0 no hace nunca. El costo está
+en la precisión: de los 24.987 que el modelo marca como $\hat Y=1$, el
+51,9\,\% lo es de verdad. La especificidad es 63,3\,\% y el F1, 0,602. Con
+el mismo corte, M1, M2 y el Top 6 dan en test casi los mismos resultados:
+exactitud de 66,3\,\%, sensibilidad entre 71,7\,\% y 71,9\,\% y
+especificidad entre 63,2\,\% y 63,3\,\%.
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{6 \; Interpretación}
+% =====================================================================
+
+\subsubsection*{6.1 \; Probabilidad por tramo}
+
+El $\hat\beta$ de una variable en WOE está en las unidades del WOE y no en
+las de la variable, así que no se puede leer directamente como el efecto
+de tener más puntaje o mejores notas. Para llevarlo a probabilidades
+hicimos lo siguiente con cada variable de M3: pusimos a todos los
+estudiantes de entrenamiento en un mismo tramo, dejamos las demás
+variables en sus valores observados y promediamos la probabilidad
+predicha por el modelo. El gráfico muestra ese promedio en cada tramo; la
+línea roja es la tasa de $Y=1$ en entrenamiento (35,8\,\%).
+
+\begin{center}
+\includegraphics[width=0.8\textwidth]{prob_por_tramo_m3}
+\captionof{figure}{Probabilidad media predicha por M3 según el tramo de
+cada variable, con las demás variables en sus valores observados.}
+\end{center}
+
+Los puntajes son los que más mueven la probabilidad. Pasar del tramo más
+bajo al más alto de Competencia Lectora la lleva de 11,6\,\% a 46,7\,\%,
+y en Matemática 1, de 17,2\,\% a 50,1\,\%. Con el promedio de notas va de
+25,1\,\% (bajo 5,5) a 40,7\,\% (6,3 o más). Egresar de un colegio técnico
+profesional la baja de 36,8\,\% a 31,5\,\%, y tener 228 meses (19 años) o
+más, de 35,9\,\% a 33,9\,\%. Los rangos son más estrechos que los de la
+tasa observada en cada tramo (en Competencia Lectora, de 3,3\,\% a
+59,1\,\%) porque aquí las demás variables quedan fijas: parte de lo que
+separaba a los tramos venía de las otras variables.
+
+\subsubsection*{6.2 \; Odds ratios y efectos marginales}
+
+Para leer los efectos en las unidades de cada variable estimamos el mismo
+M3 con las variables originales, como en la sección 7 del \textit{script}
+de German Credit: los puntajes en cientos de puntos, el promedio de notas
+en puntos, la edad en años y el colegio técnico profesional como dummy.
+El odds ratio es $e^{\hat\beta}$, con su intervalo de confianza al
+95\,\%. El efecto marginal promedio lo calculamos con
+\texttt{avg\_slopes()} de \texttt{marginaleffects}, como en la ayudantía
+2, y lo comprobamos a mano con $\hat\beta \cdot \overline{p(1-p)}$. En
+\texttt{TP\_DUMMY}, \texttt{avg\_slopes()} reconoce que es 0/1 y calcula
+la diferencia entre la probabilidad con TP $=1$ y con TP $=0$.
+
+\begin{center}
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.6cm} r r c r}
+\toprule
+\textbf{Variable (unidad)} & $\hat\beta$ & \textbf{OR} & \textbf{IC 95\,\% OR} & \textbf{Ef. marginal (pp)} \\
+\midrule
+CLEC (100 puntos) & 0,373 & 1,452 & [1,428 ; 1,476] & $+$7,2 \\
+Matemática 1 (100 puntos) & 0,185 & 1,203 & [1,188 ; 1,219] & $+$3,6 \\
+Promedio de notas (1 punto) & 0,566 & 1,761 & [1,703 ; 1,821] & $+$10,9 \\
+Técnico-profesional (sí vs. no) & $-$0,299 & 0,741 & [0,717 ; 0,767] & $-$5,7 \\
+Edad (1 año) & $-$0,066 & 0,936 & [0,927 ; 0,946] & $-$1,3 \\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Todas con $p<0{,}001$. $n=117.838$ (entrenamiento).}
+
+Cada fila se lee \textit{ceteris paribus}. Cien puntos más en Competencia
+Lectora multiplican las odds de matricularse en una de las tres primeras
+preferencias por 1,45 y suben la probabilidad en 7,2 puntos porcentuales
+en promedio. Cien puntos más en Matemática 1 las multiplican por 1,20
+($+$3,6 pp). Un punto más de promedio de notas, que es un salto grande en
+la escala de 1 a 7, las multiplica por 1,76 ($+$10,9 pp). Egresar de un
+colegio técnico profesional las multiplica por 0,74, es decir, las reduce
+en 26\,\% ($-$5,7 pp), y cada año más de edad las reduce en 6,4\,\%
+($-$1,3 pp). Ningún intervalo de confianza incluye el 1. Son asociaciones
+y no efectos causales: el modelo no dice que subir el puntaje cause la
+matrícula, sino que, con lo demás igual, quienes tienen más puntaje se
+matriculan más en sus primeras preferencias.
+
+\medskip\hrule\medskip
+
+% =====================================================================
+\subsection*{7 \; Conclusión y límites}
+% =====================================================================
+
+Elegimos \textbf{M3}, un logit sobre el WOE de 5 variables: Competencia
+Lectora, Matemática 1, promedio de notas, colegio técnico profesional y
+edad. Los cuatro modelos estimados discriminan casi igual, y M3 es el único
+con todas sus variables significativas y con el signo esperado; además
+usa menos variables y tiene el menor BIC. En test alcanza un KS de
+35,6\,\%, un Gini de 0,479 y un AUC de 0,740, sin señales de sobreajuste,
+y con el corte en la tasa de entrenamiento detecta a 71,7\,\% de quienes
+se matriculan en sus primeras preferencias. Lo que más pesa son los
+puntajes PAES, sobre todo Competencia Lectora, y el promedio de notas.
+
+El modelo tiene límites. El KS supera la referencia de 35\,\% por muy
+poco, y con una precisión de 51,9\,\% casi la mitad de los que marca como
+$\hat Y=1$ no lo son. La variable de respuesta mezcla situaciones
+distintas: vale 0 tanto para quien postuló y no quedó matriculado en sus
+tres primeras preferencias como para quien ni siquiera postuló, así que
+parte de lo que el modelo distingue es si el estudiante postula o no.
+Por último, los coeficientes son asociaciones: el modelo sirve para
+estimar la probabilidad, no para decir qué la causa.
+
+\end{document}

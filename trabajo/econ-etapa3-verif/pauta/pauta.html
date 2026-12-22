@@ -1,0 +1,1005 @@
+<!doctype html><meta charset='utf-8'><style>@page{size:A4;margin:16mm 15mm}body{font-family:Calibri,Arial,sans-serif;font-size:10.5pt;line-height:1.35;color:#111}
+h1{font-size:15pt;color:#0b3d6e;border-bottom:2px solid #0b3d6e;margin:14px 0 8px}h2{font-size:12pt;color:#0b3d6e;margin:12px 0 5px}
+h1,h2{page-break-after:avoid}table{border-collapse:collapse;width:100%;margin:6px 0;font-size:9pt}
+th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8eef5}tr{page-break-inside:avoid}hr{border:0;border-top:1px solid #ccc}</style><h1>Pauta de corrección y defensa: Etapas 2 y 3</h1>
+<p>Econometría II, trabajo PAES, admisión 2026. Material de estudio del grupo; no es parte de la entrega.</p>
+<p><strong>Cómo leerla.</strong> El profesor no publicó una pauta escrita. Lo que se exige sale del encargo, de las clases 4 y 5 y de las ayudantías. <strong>Los puntajes son una propuesta para autoevaluarse, no la ponderación real.</strong> En «Estado»: ✔ cumple · ⚠ se puede objetar.</p>
+<h2>0. Condiciones que valen para todo</h2>
+<table>
+<thead>
+<tr>
+<th>Condición</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Informe en LaTeX</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Solo datos reales del proceso 2026</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Presentación de 10 minutos como máximo (etapas 2 y 3 juntas en un solo video)</td>
+<td>El guion está armado para unos 9,5 min; falta medirlo grabando</td>
+</tr>
+<tr>
+<td>«Si se descubre copia o uso de IA en el trabajo, se califica con la nota mínima»</td>
+<td>Condición del encargo</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1>Parte A. Etapa 2: relación de cada variable con la respuesta (100 pts)</h1>
+<h2>A1. Base y variable de respuesta (15 pts)</h2>
+<p><strong>Una respuesta completa debe:</strong> definir Y, decir qué filtros dejan la base, mostrar el N y la tasa de éxito, y explicar qué pasa con los que no postularon.</p>
+<ul>
+<li>Base maestra: archivo de rendición, uniendo lo demás por <code>ID_aux</code> sin perder estudiantes (<code>all.x = TRUE</code>).</li>
+<li>Filtros: 317.700 → promoción 2025: 218.066 → primera vez: 217.449 → CLEC y M1 ≥ 100: 179.347 → al menos una electiva ≥ 100: 170.056 → promedio de notas distinto de 0: <strong>168.714</strong>.</li>
+<li>Y = <code>PREF_TOP3_DUMMY</code> = 1 si quedó matriculado por vía regular en su 1.ª, 2.ª o 3.ª preferencia.</li>
+<li>Y = 1: <strong>60.234 (35,7 %)</strong>, de ellos 39.958 en 1.ª, 13.257 en 2.ª y 7.019 en 3.ª.</li>
+<li>Y = 0: <strong>108.480 (64,3 %)</strong>: 8.391 en 4.ª o más y 100.089 sin matrícula regular (incluye 55.361 que no postularon).</li>
+</ul>
+<p><strong>Descuenta:</strong> filtrar solo a matriculados (sube la tasa cerca de 87 %), usar <code>distinct()</code> sobre postulaciones, no decir qué es el 0.
+<strong>Estado:</strong> ✔ N, tasa y filtros coinciden con los de clase. No crean <code>flag_postula</code> como variable, porque separaría Y casi solo.</p>
+<h2>A2. Análisis univariado (20 pts)</h2>
+<p><strong>Debe:</strong> listar candidatas, excluir las que se conocen después del resultado, tratar perdidos, mirar atípicos con criterio y revisar consistencia.</p>
+<ul>
+<li>Fuera por ser posterior al resultado: número de matriculados del colegio.</li>
+<li>Perdidos, regla de clase (más de 5 % no se usa): ingreso per cápita del hogar, <strong>27,66 %</strong> (46.668 casos, código 99): sale. Ingreso del colegio, 61 casos (0,04 %): se queda.</li>
+<li>Atípicos con Tukey (1,5 × rango intercuartil), informados y <strong>no eliminados</strong>: son valores posibles.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Mín</th>
+<th>Mediana</th>
+<th>Promedio</th>
+<th>Máx</th>
+<th>Atípicos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PROMEDIO_NOTAS</td>
+<td>4,18</td>
+<td>6,13</td>
+<td>6,09</td>
+<td>7,00</td>
+<td>61</td>
+</tr>
+<tr>
+<td>PTJE_NEM</td>
+<td>157</td>
+<td>751</td>
+<td>738</td>
+<td>1000</td>
+<td>116</td>
+</tr>
+<tr>
+<td>PTJE_RANKING</td>
+<td>157</td>
+<td>759</td>
+<td>751</td>
+<td>1000</td>
+<td>77</td>
+</tr>
+<tr>
+<td>CLEC</td>
+<td>100</td>
+<td>590</td>
+<td>605</td>
+<td>1000</td>
+<td>101</td>
+</tr>
+<tr>
+<td>M1</td>
+<td>100</td>
+<td>601</td>
+<td>629</td>
+<td>1000</td>
+<td>17</td>
+</tr>
+<tr>
+<td>EDAD (meses)</td>
+<td>181</td>
+<td>218</td>
+<td>223</td>
+<td>860</td>
+<td>8.513</td>
+</tr>
+<tr>
+<td>N_ALUMNOS</td>
+<td>8</td>
+<td>128</td>
+<td>161</td>
+<td>947</td>
+<td>8.947</td>
+</tr>
+<tr>
+<td>INGRESO_COLEGIO (tramo)</td>
+<td>1</td>
+<td>4</td>
+<td>4,5</td>
+<td>10</td>
+<td>12.849</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Consistencia: 0 <code>ID_aux</code> duplicados; 0 notas fuera de 4 a 7; 0 NEM fuera de 100 a 1000; 5 menores de 16 años; 4.439 de 20 o más; 1.898 de 30 o más (máximo 71 años).</li>
+</ul>
+<p><strong>Descuenta:</strong> borrar atípicos sin justificar, dejar variables posteriores al resultado, usar una variable con más de 5 % de perdidos.
+<strong>Estado:</strong> ✔.</p>
+<h2>A3. Análisis bivariado: tramos, WOE e IV (25 pts)</h2>
+<p><strong>Debe:</strong> cruzar Y con cada X, tramificar (tramos de 5 % o más), calcular WOE e IV, ordenar por IV y cortar en 0,02.</p>
+<p>Fórmulas:</p>
+<ul>
+<li>WOE del tramo j = ln( % de los Y=1 que caen en j / % de los Y=0 que caen en j )</li>
+<li>IV = Σ (%1 − %0) × WOE</li>
+<li>Escala: menos de 0,02 inútil; 0,02 a 0,1 débil; 0,1 a 0,3 medio; 0,3 a 0,5 fuerte; más de 0,5 sospechoso.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>IV</th>
+<th>Lectura</th>
+<th></th>
+<th>Variable</th>
+<th>IV</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLEC</td>
+<td>0,734</td>
+<td>sospechoso</td>
+<td></td>
+<td>EDAD_MESES</td>
+<td>0,049</td>
+<td>débil</td>
+</tr>
+<tr>
+<td>M1</td>
+<td>0,627</td>
+<td>sospechoso</td>
+<td></td>
+<td>BEA</td>
+<td>0,033</td>
+<td>débil</td>
+</tr>
+<tr>
+<td>PROMEDIO_NOTAS</td>
+<td>0,395</td>
+<td>fuerte</td>
+<td></td>
+<td>RINDE_M2</td>
+<td>0,024</td>
+<td>débil</td>
+</tr>
+<tr>
+<td>PTJE_NEM</td>
+<td>0,394</td>
+<td>fuerte</td>
+<td></td>
+<td>CODIGO_REGION</td>
+<td>0,018</td>
+<td>inútil</td>
+</tr>
+<tr>
+<td>PTJE_RANKING</td>
+<td>0,376</td>
+<td>fuerte</td>
+<td></td>
+<td>RINDE_HCSOC</td>
+<td>0,007</td>
+<td>inútil</td>
+</tr>
+<tr>
+<td>PORC_SUP_NOTAS</td>
+<td>0,193</td>
+<td>medio</td>
+<td></td>
+<td>N_ALUMNOS</td>
+<td>0,006</td>
+<td>inútil</td>
+</tr>
+<tr>
+<td>TP_DUMMY</td>
+<td>0,106</td>
+<td>medio</td>
+<td></td>
+<td>RINDE_CIEN</td>
+<td>0,002</td>
+<td>inútil</td>
+</tr>
+<tr>
+<td>INGRESO_COLEGIO</td>
+<td>0,106</td>
+<td>medio</td>
+<td></td>
+<td>PACE</td>
+<td>0,001</td>
+<td>inútil</td>
+</tr>
+<tr>
+<td>DEPENDENCIA_3</td>
+<td>0,104</td>
+<td>medio</td>
+<td></td>
+<td>SEXO</td>
+<td>0,000</td>
+<td>inútil</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ejemplo a mano (TP_DUMMY), por si piden calcular un WOE.</strong> Cifras reconstruidas desde las tasas del informe.</p>
+<table>
+<thead>
+<tr>
+<th>Tramo</th>
+<th>Total</th>
+<th>Y=1</th>
+<th>Y=0</th>
+<th>% de los 1</th>
+<th>% de los 0</th>
+<th>WOE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TP = sí</td>
+<td>39.882</td>
+<td>9.088</td>
+<td>30.794</td>
+<td>15,1 %</td>
+<td>28,4 %</td>
+<td>ln(15,1/28,4) = −0,63</td>
+</tr>
+<tr>
+<td>TP = no</td>
+<td>128.832</td>
+<td>51.146</td>
+<td>77.686</td>
+<td>84,9 %</td>
+<td>71,6 %</td>
+<td>ln(84,9/71,6) = +0,17</td>
+</tr>
+</tbody>
+</table>
+<p>IV = (0,151 − 0,284)(−0,63) + (0,849 − 0,716)(0,17) = 0,084 + 0,023 = <strong>0,107</strong> (el informe da 0,106; la diferencia es de redondeo).</p>
+<p><strong>Descuenta:</strong> no justificar los IV sobre 0,5, confundir WOE (del tramo) con IV (de la variable), tramos bajo 5 %.
+<strong>Estado:</strong> ✔. ⚠ CLEC y M1 pasan de 0,5: se justifican porque se conocen antes de postular y se usan para seleccionar.</p>
+<h2>A4. Monotonía y retramificación (15 pts)</h2>
+<p><strong>Debe:</strong> revisar que la tasa suba o baje siempre; si no, retramificar o usar juicio experto.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Tasa de Y=1 por tramo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 (menos de 460 a 920 o más)</td>
+<td>5,5 → 21,5 → 38,9 → 53,2 → 71,4 %</td>
+</tr>
+<tr>
+<td>Notas (menos de 5,5 a 6,3 o más)</td>
+<td>13,0 → 21,9 → 28,7 → 37,3 → 50,6 %</td>
+</tr>
+<tr>
+<td>% superior de notas (menos de 30 a 80 o más)</td>
+<td>48,2 → 40,1 → 31,0 → 21,0 %</td>
+</tr>
+<tr>
+<td>Ingreso del colegio</td>
+<td>24,5 → 33,9 → 38,4 → 56,3 %</td>
+</tr>
+<tr>
+<td>TP (no / sí)</td>
+<td>39,7 / 22,8 %</td>
+</tr>
+<tr>
+<td>BEA (no / sí)</td>
+<td>34,5 / 50,1 %</td>
+</tr>
+<tr>
+<td>Edad, antes (no monótona)</td>
+<td>35,5 → 38,1 → 20,6 %</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Edad: un solo corte en 228 meses (19 años): 37,2 % (91 % de la base) y 20,6 %. El IV pasa de 0,051 a 0,049.</li>
+<li>Dependencia, por juicio experto: público (municipal y SLEP) 28,6 %, subvencionado 36,0 %, pagado 53,1 %. IV 0,104.</li>
+</ul>
+<p><strong>Descuenta:</strong> dejar una variable no monótona sin explicar, o juntar categorías solo porque el algoritmo lo sugiere.
+<strong>Estado:</strong> ✔.</p>
+<h2>A5. Multicolinealidad y selección final (15 pts)</h2>
+<p><strong>Debe:</strong> correr el logit con los WOE, calcular VIF, sacar las de VIF sobre 2 con una regla explícita y repetir.</p>
+<p>Regla del grupo: entre las de VIF &gt; 2, sale la de mayor VIF/IV (mucho traslape por poco aporte) y se recalcula.</p>
+<table>
+<thead>
+<tr>
+<th>Paso</th>
+<th>Variable</th>
+<th>VIF</th>
+<th>IV</th>
+<th>VIF/IV</th>
+<th>Qué pasó</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>PTJE_NEM</td>
+<td>17,76</td>
+<td>0,394</td>
+<td>45,1</td>
+<td>sale (correlación 0,96 con notas)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>PTJE_RANKING</td>
+<td>10,16</td>
+<td>0,376</td>
+<td>27,0</td>
+<td>sale (0,95)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>DEPENDENCIA_3</td>
+<td>2,38</td>
+<td>0,104</td>
+<td>22,9</td>
+<td><strong>se mantiene por juicio experto</strong> y sale INGRESO_COLEGIO (VIF 2,33, IV 0,106)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>PORC_SUP_NOTAS</td>
+<td>3,10</td>
+<td>0,193</td>
+<td>16,0</td>
+<td>sale (0,79)</td>
+</tr>
+</tbody>
+</table>
+<p>Argumento del paso 3: las dos están casi empatadas y correlacionadas 0,72; la dependencia es un dato observado y el ingreso del colegio es un promedio de autorreportes con muchos faltantes.</p>
+<p>Quedan 8, todas con VIF bajo 2 (máximo 1,73, M1).</p>
+<p><strong>Descuenta:</strong> sacar todas las de VIF &gt; 2 de una vez, o romper la regla sin decirlo.
+<strong>Estado:</strong> ✔. ⚠ El paso 3 es una excepción a la regla: está declarada, pero hay que saber defenderla.</p>
+<h2>A6. Signos esperados y conclusión (10 pts)</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Signo</th>
+<th>Por qué</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLEC</td>
+<td>+</td>
+<td>más puntaje, más opciones de quedar</td>
+</tr>
+<tr>
+<td>M1</td>
+<td>+</td>
+<td>igual</td>
+</tr>
+<tr>
+<td>PROMEDIO_NOTAS</td>
+<td>+</td>
+<td>mejor trayectoria</td>
+</tr>
+<tr>
+<td>TP_DUMMY</td>
+<td>−</td>
+<td>orientada al trabajo y a la educación técnica</td>
+</tr>
+<tr>
+<td>DEPENDENCIA_3</td>
+<td>+ (pagado)</td>
+<td>más recursos y preparación</td>
+</tr>
+<tr>
+<td>EDAD_MESES</td>
+<td>−</td>
+<td>egreso atrasado</td>
+</tr>
+<tr>
+<td>BEA</td>
+<td>+</td>
+<td>beca al mejor 10 % de cada colegio</td>
+</tr>
+<tr>
+<td>RINDE_M2</td>
+<td>+</td>
+<td>apunta a carreras selectivas</td>
+</tr>
+</tbody>
+</table>
+<p>Balance: 19 candidatas; 1 sale por perdidos, 6 por IV bajo 0,02 y 4 por VIF; quedan <strong>8</strong>.</p>
+<p><strong>Estado:</strong> ✔.</p>
+<hr />
+<h1>Parte B. Etapa 3: modelo logit (100 pts)</h1>
+<p>El encargo pide: estimar en R tres logit alternativos, elegir el mejor según el criterio del grupo, presentar e interpretar.</p>
+<h2>B1. Datos y partición (10 pts)</h2>
+<p><code>split_df</code>, 70/30, semilla 2026. Los modelos se estiman solo con entrenamiento.</p>
+<table>
+<thead>
+<tr>
+<th>Muestra</th>
+<th>N</th>
+<th>Y=1</th>
+<th>Tasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entrenamiento</td>
+<td>117.838</td>
+<td>42.139</td>
+<td>35,8 %</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>50.876</td>
+<td>18.095</td>
+<td>35,6 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Descuenta:</strong> estimar con toda la base, no fijar semilla. <strong>Estado:</strong> ✔.</p>
+<h2>B2. Variables en WOE y modelo (10 pts)</h2>
+<p><strong>Debe:</strong> decir que las X entran como WOE, qué signo se espera y escribir el modelo.</p>
+<ul>
+<li>Con WOE = ln(%1/%0), <strong>todos los coeficientes deben ser positivos</strong>, también TP y edad: la dirección ya va dentro del WOE.</li>
+<li>Modelo: P(Y=1 | X) = 1 / (1 + e^−z), con z = β0 + Σ βk × WOEk.</li>
+<li>M3: z = −0,578 + 0,540 CLEC + 0,458 M1 + 0,421 NOTAS + 0,349 TP + 0,130 EDAD (cada una en WOE).</li>
+</ul>
+<p><strong>Estado:</strong> ✔ el signo está bien explicado. ⚠ <strong>El informe no escribe la ecuación.</strong></p>
+<h2>B3. Tres modelos alternativos (20 pts)</h2>
+<ul>
+<li><strong>M1:</strong> las 8 variables.</li>
+<li><strong>M2:</strong> <code>step()</code> por AIC en ambas direcciones; saca DEPENDENCIA_3 y BEA (6).</li>
+<li><strong>M3:</strong> juicio experto, 5 variables con signo correcto y significativas.</li>
+<li><strong>Top 6 (referencia):</strong> la receta del script de clase (6 mayores IV). No cuenta como cuarto candidato.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>M1</th>
+<th>M2</th>
+<th>Top 6</th>
+<th>M3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intercepto</td>
+<td>−0,578</td>
+<td>−0,578</td>
+<td>−0,578</td>
+<td>−0,578</td>
+</tr>
+<tr>
+<td>CLEC</td>
+<td>0,539</td>
+<td>0,539</td>
+<td>0,541</td>
+<td>0,540</td>
+</tr>
+<tr>
+<td>M1</td>
+<td>0,467</td>
+<td>0,464</td>
+<td>0,462</td>
+<td>0,458</td>
+</tr>
+<tr>
+<td>NOTAS</td>
+<td>0,420</td>
+<td>0,423</td>
+<td>0,421</td>
+<td>0,421</td>
+</tr>
+<tr>
+<td>TP</td>
+<td>0,352</td>
+<td>0,345</td>
+<td>0,355</td>
+<td>0,349</td>
+</tr>
+<tr>
+<td>DEPENDENCIA_3</td>
+<td>−0,025 (p 0,265)</td>
+<td>no entra</td>
+<td>−0,026 (p 0,241)</td>
+<td>no entra</td>
+</tr>
+<tr>
+<td>EDAD</td>
+<td>0,130</td>
+<td>0,130</td>
+<td>0,130</td>
+<td>0,130</td>
+</tr>
+<tr>
+<td>BEA</td>
+<td>0,019 (p 0,615)</td>
+<td>no entra</td>
+<td>no entra</td>
+<td>no entra</td>
+</tr>
+<tr>
+<td>RINDE_M2</td>
+<td>−0,085 (p 0,060)</td>
+<td>−0,083 (p 0,066)</td>
+<td>no entra</td>
+<td>no entra</td>
+</tr>
+</tbody>
+</table>
+<p>Los demás coeficientes tienen p &lt; 0,001.</p>
+<p>Por qué salen tres variables (β según qué más está en el modelo):</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Sola</th>
+<th>+ CLEC</th>
+<th>+ CLEC + M1</th>
+<th>+ las 5 de M3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DEPENDENCIA_3</td>
+<td>0,999</td>
+<td>0,271</td>
+<td>0,013</td>
+<td>−0,026</td>
+</tr>
+<tr>
+<td>BEA</td>
+<td>1,019</td>
+<td>0,366</td>
+<td>0,271</td>
+<td>0,025</td>
+</tr>
+<tr>
+<td>RINDE_M2</td>
+<td>0,991</td>
+<td>0,539</td>
+<td>−0,073</td>
+<td>−0,083</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Descuenta:</strong> tres modelos casi iguales sin lógica, no explicar el signo contrario. <strong>Estado:</strong> ✔.</p>
+<h2>B4. Criterio y elección (20 pts)</h2>
+<p><strong>Debe:</strong> un criterio objetivo, dicho antes de elegir y aplicado igual a todos.</p>
+<p>Criterio: mayor KS y Gini en entrenamiento; si el Gini difiere en menos de 2 puntos hay empate y gana el de menos variables, todas con signo esperado y significativas al 5 %. AIC y BIC apoyan.</p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Var.</th>
+<th>AIC</th>
+<th>BIC</th>
+<th>KS</th>
+<th>AUC</th>
+<th>Gini</th>
+<th>Signo contrario</th>
+<th>p &gt; 0,05</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>8</td>
+<td>132.275</td>
+<td>132.362</td>
+<td>0,357</td>
+<td>0,740</td>
+<td>0,480</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>6</td>
+<td><strong>132.273</strong></td>
+<td>132.341</td>
+<td>0,357</td>
+<td>0,740</td>
+<td>0,480</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Top 6</td>
+<td>6</td>
+<td>132.275</td>
+<td>132.343</td>
+<td>0,357</td>
+<td>0,740</td>
+<td>0,480</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>M3</strong></td>
+<td>5</td>
+<td>132.274</td>
+<td><strong>132.332</strong></td>
+<td>0,357</td>
+<td>0,740</td>
+<td>0,480</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Elegido: M3.</strong> Empata en discriminación, es el único sin signos contrarios ni variables no significativas, usa menos variables y tiene el menor BIC.</p>
+<p><strong>Descuenta:</strong> elegir «porque sí», o decir que M3 tiene el menor AIC (es M2). <strong>Estado:</strong> ✔. ⚠ El umbral de 2 puntos y la exigencia de significancia son del grupo.</p>
+<h2>B5. Validación (20 pts)</h2>
+<p><strong>Sobreajuste</strong></p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>KS train</th>
+<th>KS test</th>
+<th>Gini train</th>
+<th>Gini test</th>
+<th>Caída (pts)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>0,3569</td>
+<td>0,3559</td>
+<td>0,4797</td>
+<td>0,4791</td>
+<td>0,07</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>0,3567</td>
+<td>0,3559</td>
+<td>0,4796</td>
+<td>0,4790</td>
+<td>0,06</td>
+</tr>
+<tr>
+<td>Top 6</td>
+<td>0,3569</td>
+<td>0,3565</td>
+<td>0,4798</td>
+<td>0,4794</td>
+<td>0,04</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>0,3567</td>
+<td>0,3562</td>
+<td>0,4798</td>
+<td>0,4793</td>
+<td>0,05</td>
+</tr>
+</tbody>
+</table>
+<p>Referencias de clase 5: KS sobre 35 % (M3: 35,6 %) y caída del Gini bajo 10 puntos.</p>
+<p><strong>AUC 0,740:</strong> «aceptable» según la escala de la clase 3 (0,7 a 0,8).</p>
+<p><strong>Matriz de confusión de M3</strong>, corte 0,358 (tasa de entrenamiento):</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Train Ŷ=0</th>
+<th>Train Ŷ=1</th>
+<th>Test Ŷ=0</th>
+<th>Test Ŷ=1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Y = 0</td>
+<td>48.111</td>
+<td>27.588</td>
+<td>20.761</td>
+<td>12.020</td>
+</tr>
+<tr>
+<td>Y = 1</td>
+<td>12.077</td>
+<td>30.062</td>
+<td>5.128</td>
+<td>12.967</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Indicador (test)</th>
+<th>Cálculo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exactitud</td>
+<td>(20.761 + 12.967) / 50.876</td>
+<td>66,3 %</td>
+</tr>
+<tr>
+<td>Sensibilidad</td>
+<td>12.967 / 18.095</td>
+<td>71,7 %</td>
+</tr>
+<tr>
+<td>Especificidad</td>
+<td>20.761 / 32.781</td>
+<td>63,3 %</td>
+</tr>
+<tr>
+<td>Precisión</td>
+<td>12.967 / 24.987</td>
+<td>51,9 %</td>
+</tr>
+<tr>
+<td>F1</td>
+<td>2 × precisión × sensibilidad / (suma)</td>
+<td>0,602</td>
+</tr>
+</tbody>
+</table>
+<p>Decir siempre 0 acierta 64,4 %: en exactitud el modelo gana por poco; su aporte es la sensibilidad.</p>
+<p><strong>Descuenta:</strong> usar 0,5 sin pensarlo, no comparar train con test. <strong>Estado:</strong> ✔.</p>
+<h2>B6. Interpretación (15 pts)</h2>
+<p><strong>Debe:</strong> llevar los coeficientes a probabilidades u odds, con unidades, <em>ceteris paribus</em> y sin hablar de causa.</p>
+<p><strong>Efecto parcial promedio entre el primer y el último tramo (modelo en WOE)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Cambio</th>
+<th>Desde</th>
+<th>Hasta</th>
+<th>EPP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLEC</td>
+<td>menos de 440 → 700 o más</td>
+<td>11,6 %</td>
+<td>46,7 %</td>
+<td>+35,1 pp</td>
+</tr>
+<tr>
+<td>M1</td>
+<td>menos de 460 → 920 o más</td>
+<td>17,2 %</td>
+<td>50,1 %</td>
+<td>+32,9 pp</td>
+</tr>
+<tr>
+<td>Notas</td>
+<td>menos de 5,5 → 6,3 o más</td>
+<td>25,1 %</td>
+<td>40,7 %</td>
+<td>+15,6 pp</td>
+</tr>
+<tr>
+<td>TP</td>
+<td>no → sí</td>
+<td>36,8 %</td>
+<td>31,5 %</td>
+<td>−5,3 pp</td>
+</tr>
+<tr>
+<td>Edad</td>
+<td>menos de 228 → 228 o más meses</td>
+<td>35,9 %</td>
+<td>33,9 %</td>
+<td>−2,0 pp</td>
+</tr>
+</tbody>
+</table>
+<p><strong>M3 con las variables originales</strong></p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>β</th>
+<th>Odds ratio (IC 95 %)</th>
+<th>Efecto marginal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLEC, 100 puntos</td>
+<td>0,373</td>
+<td>1,452 (1,428 a 1,476)</td>
+<td>+7,2 pp</td>
+</tr>
+<tr>
+<td>M1, 100 puntos</td>
+<td>0,185</td>
+<td>1,203 (1,188 a 1,219)</td>
+<td>+3,6 pp</td>
+</tr>
+<tr>
+<td>Notas, 1 punto</td>
+<td>0,566</td>
+<td>1,761 (1,703 a 1,821)</td>
+<td>+10,9 pp</td>
+</tr>
+<tr>
+<td>TP (sí vs. no)</td>
+<td>−0,299</td>
+<td>0,741 (0,717 a 0,767)</td>
+<td>−5,7 pp</td>
+</tr>
+<tr>
+<td>Edad, 1 año</td>
+<td>−0,066</td>
+<td>0,936 (0,927 a 0,946)</td>
+<td>−1,3 pp</td>
+</tr>
+</tbody>
+</table>
+<p>Frase modelo: «Con lo demás igual, 100 puntos más en Competencia Lectora multiplican las odds por 1,45 y suben la probabilidad en 7,2 puntos porcentuales en promedio. Es una asociación, no un efecto causal».</p>
+<p><strong>Descuenta:</strong> decir que la probabilidad sube 45 %; leer el β en WOE como si fuera por punto. <strong>Estado:</strong> ✔.</p>
+<h2>B7. Conclusión y límites (5 pts)</h2>
+<p>M3, 5 variables; test: KS 35,6 %, Gini 0,479, AUC 0,740, sensibilidad 71,7 %. Límites: KS apenas sobre 35 %; precisión 51,9 %; Y = 0 mezcla a quien postuló sin lograrlo con quien no postuló; son asociaciones. <strong>Estado:</strong> ✔.</p>
+<hr />
+<h1>Parte C. Presentación (se evalúa con cada etapa)</h1>
+<table>
+<thead>
+<tr>
+<th>Criterio propuesto</th>
+<th>Pts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dentro de 10 minutos</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Se entiende el problema, Y y la base</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Se ven los signos esperados, el criterio y el test</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Láminas legibles, sin tablas cortadas (reclamo de clase 4)</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Los cuatro hablan y cada uno domina su parte</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Conclusión y límites</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>Reparto del guion: Ana 0:00–1:00 y 4:00–5:15; Benjamín 1:00–2:00 y 6:45–8:15; David 2:00–3:00 y 8:15–10:00; Javier 3:00–4:00 y 5:15–6:45.</p>
+<hr />
+<h1>Parte D. Por dónde les pueden descontar</h1>
+<table>
+<thead>
+<tr>
+<th>Punto débil</th>
+<th>Qué responder</th>
+<th>¿Se puede arreglar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El informe 3 no escribe la ecuación del logit</td>
+<td>La de B2</td>
+<td>Sí, si aún no se entrega (3 líneas)</td>
+</tr>
+<tr>
+<td>No se reporta el pseudo R² de McFadden</td>
+<td>M3 ≈ <strong>0,139</strong> (calculado desde el AIC), bajo el 0,20 que la ayudantía 2 da como ajuste sólido. El criterio fue discriminación (KS y Gini), como en scoring</td>
+<td>Sí, agregando una línea</td>
+</tr>
+<tr>
+<td>El WOE se calculó con toda la base, antes de separar train y test</td>
+<td>Se siguió el orden del script de clase. Con 168 mil casos y pocos tramos se espera un efecto mínimo, pero no se probó</td>
+<td>No sin rehacer todo; saber explicarlo</td>
+</tr>
+<tr>
+<td>KS 35,6 %, apenas sobre 35 %</td>
+<td>Cumple sin holgura; está escrito en los límites</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Y = 0 incluye a 55.361 que no postularon</td>
+<td>Es la definición del trabajo; parte de lo que se distingue es postular o no</td>
+<td>No</td>
+</tr>
+<tr>
+<td>IV sobre 0,5 en CLEC y M1</td>
+<td>Se conocen antes de postular; no son información del resultado</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Dependencia: defendida en la Etapa 2 y sacada en la 3</td>
+<td>En la 2 competía con el ingreso del colegio; en la 3, con los puntajes, queda en −0,026 y no significativa</td>
+<td>No</td>
+</tr>
+<tr>
+<td>M2 tiene menor AIC que M3</td>
+<td>Solo 1,4 puntos, y conserva RINDE_M2 con signo contrario</td>
+<td>No</td>
+</tr>
+<tr>
+<td>El gráfico 6.1 del informe es de barras y el script dibuja líneas</td>
+<td>Son las mismas cifras</td>
+<td>Sí, si les importa</td>
+</tr>
+</tbody>
+</table>
+<p>La Etapa 2 ya se envió: lo de esa etapa es solo para la defensa.</p>
+<hr />
+<h1>Parte E. Preguntas probables con respuesta</h1>
+<h2>Etapa 2</h2>
+<ol>
+<li><strong>¿Qué es el WOE?</strong> El logaritmo de la proporción de los 1 sobre la de los 0 en un tramo. Positivo: en ese tramo hay más éxito que el promedio.</li>
+<li><strong>¿Y el IV?</strong> El poder predictivo de toda la variable: suma por tramo de (%1 − %0) × WOE.</li>
+<li><strong>¿Por qué cortan en 0,02?</strong> Es el umbral de clase; bajo eso la variable casi no separa.</li>
+<li><strong>¿Por qué tramificar?</strong> Capta relaciones no lineales, trata perdidos y atípicos, y deja un β por variable en vez de varias dummies.</li>
+<li><strong>¿Por qué 5 % mínimo por tramo?</strong> Tramos chicos dan WOE inestables.</li>
+<li><strong>¿Sacaron los atípicos?</strong> No: son valores posibles, y con tramos pesan poco.</li>
+<li><strong>¿Por qué el ingreso familiar quedó fuera?</strong> 27,66 % de no respuesta, sobre el límite de 5 %.</li>
+<li><strong>¿Por qué sexo quedó fuera?</strong> IV 0,000: la tasa es casi igual.</li>
+<li><strong>¿Qué mide el VIF?</strong> Cuánto infla la varianza de un coeficiente su relación con las otras X: 1 / (1 − R²).</li>
+<li><strong>¿Por qué el límite 2?</strong> Es el del script de clase, más exigente que el 5 o 10 de los libros.</li>
+<li><strong>¿Por qué salieron NEM y ranking y quedaron las notas?</strong> Miden casi lo mismo (0,96 y 0,95) y tienen mayor VIF/IV.</li>
+<li><strong>¿Qué significa IV sospechoso?</strong> Que hay que revisar que no traiga información del resultado.</li>
+<li><strong>¿Por qué partir la edad en 19 años?</strong> La tasa no era monótona con más tramos; con dos, baja de 37,2 a 20,6 %.</li>
+</ol>
+<h2>Etapa 3</h2>
+<ol start="14">
+<li><strong>¿Por qué logit y no MCO?</strong> Y es 0/1: MCO puede dar probabilidades bajo 0 o sobre 1 y tiene errores heterocedásticos.</li>
+<li><strong>¿Cómo se estima?</strong> Por máxima verosimilitud (<code>glm</code>, familia binomial).</li>
+<li><strong>¿Qué significa el intercepto −0,578?</strong> Con todos los WOE en 0, la probabilidad es 1 / (1 + e^0,578) ≈ 36 %, cerca de la tasa de la muestra.</li>
+<li><strong>¿Por qué los β en WOE son menores que 1?</strong> Sola, una variable en WOE da β ≈ 1; juntas comparten información y cada una pesa menos.</li>
+<li><strong>¿Qué hace <code>step()</code>?</strong> Agrega o saca variables mientras baje el AIC.</li>
+<li><strong>¿AIC contra BIC?</strong> AIC = −2 ln L + 2k; BIC = −2 ln L + k ln n. El BIC castiga más cada variable.</li>
+<li><strong>¿Qué es el KS?</strong> La distancia máxima entre las distribuciones acumuladas de la probabilidad predicha de los 1 y de los 0.</li>
+<li><strong>¿Y el AUC?</strong> La probabilidad de que un 1 al azar tenga una predicción mayor que un 0 al azar.</li>
+<li><strong>¿Y el Gini?</strong> 2 × AUC − 1 = 0,48.</li>
+<li><strong>¿Por qué el corte 0,358 y no 0,5?</strong> Las clases no están equilibradas; con 0,5 se detectarían menos 1.</li>
+<li><strong>¿Qué pasa si suben el corte?</strong> Baja la sensibilidad y sube la especificidad.</li>
+<li><strong>¿Cómo saben que no hay sobreajuste?</strong> El Gini casi no cae de train a test (0,05 puntos en M3).</li>
+<li><strong>¿Qué es un odds ratio de 1,45?</strong> Las odds p / (1 − p) se multiplican por 1,45; la probabilidad no sube 45 %.</li>
+<li><strong>¿Cómo calculan el EPP?</strong> Ponen a todos en un tramo, dejan el resto como está, promedian la probabilidad y restan entre tramos.</li>
+<li><strong>¿Por qué TP da −5,3 y −5,7?</strong> Uno sale del modelo en WOE con tramos y el otro del modelo con variables originales.</li>
+<li><strong>¿Es causal?</strong> No. Hay variables omitidas, como motivación o preparación.</li>
+<li><strong>¿Qué agregarían?</strong> Ingreso bien medido, carrera y universidad de preferencia; y separar la decisión de postular de la de quedar.</li>
+</ol>
+<hr />
+<h2>Cifras para saber de memoria</h2>
+<p>168.714 · 35,7 % de éxito · 8 variables que llegan a la Etapa 3 · 5 en M3 · partición 70/30 · KS 35,6 % · AUC 0,740 · Gini 0,479 · corte 0,358 · sensibilidad 71,7 % · exactitud 66,3 % · precisión 51,9 %.</p>

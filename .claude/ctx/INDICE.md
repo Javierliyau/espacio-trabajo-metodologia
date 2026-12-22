@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 21:37. 1516 archivos, ~142139.6k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 22:19. 1517 archivos, ~142140.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -1006,6 +1006,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-21 21:37. 1516 archivos, ~14
 | 372 | 18 | `trabajo/w23.py` |  |
 | 370 | 27 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/manifest.json` |  |
 | 370 | 27 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/manifest.json` |  |
+| 364 | 30 | `trabajo/econ-etapa3-verif/pptx/hacer.py` | quien expone cada lamina (guion: lamina  L11; hoja de contacto para revisar L22 |
 | 360 | 12 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/shared_proto_db/metadata/000003.log` |  |
 | 358 | 16 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_opt_in_toast.html` |  |
 | 358 | 16 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/balloon_message/esd_enrolled_opt_in_toast.html` |  |

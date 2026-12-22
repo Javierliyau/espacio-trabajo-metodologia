@@ -1,7 +1,7 @@
 ---
 tema: malla-magister
-fecha: 2026-12-21 (actualizado tras analizar Programación)
-resumen: Malla y plan para adelantar el magíster de Droller guardados; la vía aún no es oficial y se decide con las notas de 2026-2.
+fecha: 2026-12-21 (actualizado con la fecha de la toma de ramos)
+resumen: Malla y plan para adelantar el magíster de Droller guardados; nada decidido; se decide el 15-01, antes de la toma de ramos (16 al 22-01, por confirmar).
 ---
 ## Objetivo
 Magíster en Ciencias Económicas USACH (director: Droller) → PhD, idealmente en EE.UU. → académico. Ordenar los electivos con esa meta.
@@ -21,13 +21,14 @@ Magíster en Ciencias Económicas USACH (director: Droller) → PhD, idealmente 
 - Escenarios A/B/C, ruta de un año y caso «vale por un electivo»: en el archivo de carrera, «Escenarios para 2027-1». Dificultad por ramo: «Dificultad comparada».
 
 ## Próximo paso exacto
-Confirmar con el estudiante el plan de verano (25-01 al 26-02, tabla en el archivo de carrera, «Análisis de Lenguajes de Programación») y agendarlo. Preguntarle por qué reprobó y cómo terminó la suficiencia de septiembre.
+- Antes del 5-01: nada obligatorio. El 5-01: redactar con el estudiante el correo a Droller (ayudantía + preguntas del archivo), con respuesta antes del 15-01.
+- El 15-01: llenar la tabla de «Cómo decidir 2027-1» y elegir A, B o C.
 
 ## Pendientes
-- 5-01: redactar con el estudiante el correo a Droller (ayudantía + preguntas del archivo).
+- Confirmar la fecha oficial de la toma de ramos y si hay período de modificación.
+- Plan de verano de Programación (25-01 al 26-02): ofrecido, sin respuesta; no está en la agenda. Preguntar por qué reprobó y cómo terminó la suficiencia de septiembre.
 - Droller mandará la nueva resolución cuando sea oficial: confirmar SCT, requisitos y semestres.
-- Fines de enero: decidir con las notas cuántos ramos del magíster tomar.
 - Aclarar si lo que falta aprobar es tomar los ramos como electivos o que valgan por dos.
 
 ## Leer primero (máx. 5 rutas, con rango de líneas o encabezado)
-- El archivo de `datos/carrera/`: «Situación en la intranet», «Reunión con Droller», «Plan con ramos del magíster», «Ajuste por Programación» y «Preguntas para Droller».
+- El archivo de `datos/carrera/`: primero «Cómo decidir 2027-1» y «Escenarios para 2027-1»; si hace falta, «Situación en la intranet», «Reunión con Droller», «Plan con ramos del magíster», «Ajuste por Programación» y «Preguntas para Droller».

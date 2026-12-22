@@ -1,0 +1,59 @@
+\documentclass[14pt]{extarticle}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{needspace}
+\definecolor{azul}{HTML}{13213F}
+\definecolor{naranjo}{HTML}{E07B28}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+\linespread{1.25}
+\begin{document}
+\raggedright
+{\LARGE\bfseries\color{azul} Guion Etapa 2}\par
+{\small\color{gray} PPT que se abre: \texttt{PPT etapa 2 Econometria.pdf}. Todo el texto negro se lee tal cual. Duración aprox.: 4:24.}\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 1 \ --- \ ANA}\hfill{\small Portada}\end{tcolorbox}
+Hola, somos Ana, David, Javier y Benjamín, y esta es la segunda etapa de nuestro trabajo de Econometría 2.\par
+Queremos saber de qué depende quedar matriculado en una de las tres primeras preferencias, en la admisión 2026.\par
+En esta parte, David y yo mostramos cómo elegimos las variables.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 2 \ --- \ ANA}\hfill{\small Base y variable dependiente}\end{tcolorbox}
+Primero corregimos la base: ahora incluye a todos los que rindieron la PAES, aunque no hayan postulado. Por eso subimos a 168.714 estudiantes.\par
+La variable dependiente vale 1 si la persona se matriculó en su preferencia 1, 2 o 3, y 0 en cualquier otro caso: si quedó más abajo, si no se matriculó o si no postuló.\par
+Los unos son 60.234, un 35,7 por ciento, y los ceros son el 64,3 restante.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 3 \ --- \ ANA}\hfill{\small Embudo de filtrado}\end{tcolorbox}
+Este es el embudo de filtros. Nos quedamos con la promoción 2025 que rinde por primera vez, con Lectora, Matemática 1, una electiva y promedio de notas.\par
+Así pasamos de 317.700 registros a 168.714 personas, y cada estudiante aparece una sola vez.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 4 \ --- \ ANA}\hfill{\small Análisis univariado}\end{tcolorbox}
+Armamos 19 variables candidatas.\par
+Si a una variable le falta más del 5 por ciento de los datos, no se usa. Por eso sale el ingreso per cápita, que tiene un 27,66 por ciento de faltantes.\par
+También sacamos el número de matriculados, porque se conoce después del resultado.\par
+No hay duplicados ni notas fuera de rango. Las edades altas son casos reales, así que no eliminamos a nadie.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 5 \ --- \ ANA}\hfill{\small WOE e Information Value}\end{tcolorbox}
+Para medir cuánto predice cada variable usamos el WOE y el Information Value.\par
+El WOE compara, en cada tramo, cuántos unos y cuántos ceros hay, y el Information Value lo resume en un solo número.\par
+Las que tienen un valor menor que 0,02 se descartan: son las seis en gris.\par
+Lectora y Matemática 1 tienen valores sospechosamente altos, pero se conocen antes de postular, así que se quedan.\par
+Ahora sigue David.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 6 \ --- \ DAVID}\hfill{\small Monotonía}\end{tcolorbox}
+Gracias, Ana. Después revisamos la monotonía, o sea, que la proporción de unos suba o baje ordenadamente entre tramos.\par
+En Matemática 1, por ejemplo, parte en 5,5 por ciento en el tramo más bajo y llega a 71,4 en el más alto. Con las notas va de 13 a 50,6.\par
+Todas son monótonas, menos la edad, que primero sube y después baja.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 7 \ --- \ DAVID}\hfill{\small Retramificación}\end{tcolorbox}
+Por eso dejamos la edad con un solo corte, en 19 años. Bajo esa edad hay un 37,2 por ciento de unos, y sobre ella, un 20,6. Con ese corte, la variable casi no pierde poder.\par
+En la dependencia usamos juicio experto, con tres grupos: público, subvencionado y particular pagado. La proporción va subiendo, de 28,6 a 53,1 por ciento.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 8 \ --- \ DAVID}\hfill{\small Multicolinealidad}\end{tcolorbox}
+Luego revisamos la multicolinealidad con el VIF, sobre las 12 variables que quedaban. Mientras alguna pasara de 2, sacábamos la más colineal en relación con lo que aportaba.\par
+Salieron el puntaje NEM, el ranking y el porcentaje superior, que repiten la información de las notas.\par
+En el tercer paso, la regla sacaba la dependencia, casi empatada con el ingreso del colegio. Por juicio experto dejamos la dependencia, que es un dato observado, y sacamos el ingreso, que sale de lo que declaran los inscritos.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 9 \ --- \ DAVID}\hfill{\small Variables definitivas}\end{tcolorbox}
+Así pasamos de 19 a 8 variables, con un VIF máximo de 1,73.\par
+Esperamos signo positivo en los puntajes, las notas, el particular pagado, la beca BEA y rendir Matemática 2; y negativo en el técnico profesional y la edad.\par
+Con estas ocho variables estimamos los modelos de la Etapa 3.\par
+\needspace{7\baselineskip}\begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,top=1mm,bottom=1mm]\textbf{LÁMINA 10 \ --- \ DAVID}\hfill{\small Gracias}\end{tcolorbox}
+Con esto cerramos la Etapa 2. Ahora Javier y Benjamín siguen con el modelo.\par
+{\color{naranjo}\bfseries [Fin de la Etapa 2: cerrar este PPT y abrir el de la Etapa 3]}
+\end{document}

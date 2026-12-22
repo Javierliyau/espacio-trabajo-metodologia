@@ -42,7 +42,7 @@ put(b[8],'Los trabajos se dividen en «interesantes» y «aburridos», según la
 b=by(sl[7]); put(b[5],'La pobreza es carencia material y también quedar fuera de la «vida normal».')
 put(b[13],'Antes, pobre era quien no tenía trabajo; hoy, quien no puede consumir.')
 fill(sl[8],'Un ejemplo: las compras de Navidad',[
- ('Culpa','Compras «ilógicas y culposas»: el regalo compensa a personas con quienes no fuimos cariñosos (clase del 16-12).'),
+ ('Culpa','Compras «ilógicas y culposas»: el regalo compensa a personas con quienes no fuimos cariñosos.'),
  ('Seducción','La fecha vuelve obligatorio regalar, pero cada compra se vive como una elección libre.'),
  ('Exclusión','Quien no puede comprar siente vergüenza y queda fuera de la celebración «normal».')],
  'El mercado ofrece un objeto para saldar una deuda que es afectiva.')
@@ -50,7 +50,7 @@ fill(sl[9],'Bauman en diálogo con el curso',[
  ('Durkheim','«Mal del infinito»: sin un límite externo, el deseo no se sacia. En Bauman, el mercado vive de ese deseo.'),
  ('Veblen','Se consume para mostrar posición. En Bauman, consumir es además la condición para pertenecer.'),
  ('Rosa','La aceleración acorta la relación con las cosas y las identidades, que en Bauman son provisorias.')],
- 'Buscar sentido «colgándose cosas encima»: la compra pierde la gracia al cruzar la puerta (clase del 21-10).')
+ 'Buscar sentido «colgándose cosas encima»: la compra pierde la gracia al cruzar la puerta.')
 # Síntesis: tabla comparativa con las mismas piezas
 s=sl[10]; b=by(s); put(b[2],'Síntesis: dos formas de integrar')
 put(b[13],'Conclusión: el consumismo integra mediante la seducción, pero excluye a quien no puede consumir.')

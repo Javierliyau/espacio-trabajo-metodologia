@@ -1,0 +1,421 @@
+\documentclass[aspectratio=169,10pt,xcolor=table]{beamer}
+
+% --- Idioma y fuentes ------------------------------------------------
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% --- Paquetes ----------------------------------------------------------
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[most]{tcolorbox}
+\graphicspath{{figuras/}}
+
+% --- Colores (mismos de la Etapa 1) ------------------------------------
+\definecolor{azul}{HTML}{13213F}
+\definecolor{naranjo}{HTML}{E07B28}
+\definecolor{celeste}{HTML}{1A9BC9}
+\definecolor{celestefondo}{HTML}{E3F4FB}
+\definecolor{durazno}{HTML}{FBEDE3}
+\definecolor{grisfondo}{HTML}{F2F4F7}
+\definecolor{grisfila}{HTML}{E6E6E6}
+
+\newcommand{\signomenos}{\textcolor{naranjo}{\large\boldmath$-$}}
+\newcommand{\dest}[1]{\textcolor{naranjo}{\textbf{#1}}}
+\newcommand{\var}[1]{\texttt{\small #1}}
+
+% --- Tema ------------------------------------------------------------------
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{structure}{fg=azul}
+\setbeamercolor{normal text}{fg=black}
+\setbeamercolor{alerted text}{fg=naranjo}
+\setbeamertemplate{itemize item}{\color{azul}\rule[0.15ex]{0.6ex}{0.6ex}}
+\setbeamertemplate{enumerate item}{%
+  \colorbox{azul}{\color{white}\scriptsize\bfseries\insertenumlabel}}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.6ex,dp=1.3ex,leftskip=0.8em]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}}
+\setbeamercolor{frametitle}{bg=azul,fg=white}
+\setbeamerfont{frametitle}{size=\Large}
+
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{\tiny\color{gray}%
+    \hspace*{0.8em}\parbox[b]{0.33\paperwidth}{\raggedright Cuevas, Li-Yau, Lizana, Nacif}%
+    \parbox[b]{0.33\paperwidth}{\centering Econometría II -- Etapa 2}%
+    \parbox[b]{0.30\paperwidth}{\raggedleft \insertframenumber{} / 20}}%
+  \vspace{1.2ex}}
+
+\setbeamercolor{block title}{bg=azul,fg=white}
+\setbeamercolor{block body}{bg=grisfondo}
+
+% Cajas de números grandes (como la Etapa 1)
+\newtcolorbox{cajaceleste}{colback=celestefondo,colframe=celeste,arc=3mm,
+  boxrule=0.8pt,halign=center,valign=center}
+\newtcolorbox{cajanaranja}{colback=durazno,colframe=naranjo,arc=3mm,
+  boxrule=0.8pt,halign=center,valign=center}
+
+\renewcommand{\arraystretch}{1.15}
+
+\begin{document}
+
+% =====================================================================
+%  1. PORTADA
+% =====================================================================
+\begin{frame}[plain]
+\vspace*{1.2cm}
+\begin{tcolorbox}[colback=azul,colframe=azul,arc=3mm,halign=center]
+  {\color{white}\fontsize{26}{30}\selectfont\bfseries Econometría II}\\[4pt]
+  {\color{white}\large Etapa 2: Análisis Univariado y Bivariado}\\[4pt]
+  {\color{naranjo}\small\bfseries Admisión Universidad 2026}
+\end{tcolorbox}
+\vspace{0.9cm}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\small\textbf{\color{azul}Integrantes:}\\
+David Cuevas $\cdot$ Javier Li-Yau\\
+Benjamín Lizana $\cdot$ Ana Nacif
+\column{0.48\textwidth}
+\raggedleft\small\textbf{\color{azul}Institución:}\\
+Universidad de Santiago de Chile\\
+\textbf{\color{azul}Profesor:} Brian Pfeng I.
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  2. BASE CORREGIDA Y VARIABLE Y
+% =====================================================================
+\begin{frame}{Base Corregida y Variable Dependiente ($Y$)}
+\begin{columns}[c]
+\column{0.5\textwidth}
+\begin{block}{Nueva base maestra}
+\small Partimos del archivo C (los que \dest{rinden la PAES}), no de las
+postulaciones: entran también quienes rindieron y no postularon.
+Etapa 1: 108.251 $\rightarrow$ Etapa 2: \dest{168.714} estudiantes.
+\end{block}
+\vspace{0.3em}
+\begin{block}{\var{PREF\_TOP3\_DUMMY}}
+\small
+$Y_i = 1$ si se matriculó por vía regular en su preferencia 1, 2 o 3;
+$Y_i = 0$ si quedó en la 4 o más abajo, no se matriculó o no postuló.
+\end{block}
+\vspace{0.3em}
+{\footnotesize \var{FLAG\_POSTULA} \dest{no} es una $X$: quien no postula no
+puede tener $Y=1$ y separaría la muestra de forma trivial.}
+\column{0.44\textwidth}
+\begin{cajaceleste}
+  {\Large\bfseries 60.234 en el Top 3}\\[2pt]
+  {\color{celeste}\large\bfseries 35,7\,\%} $\rightarrow$ {\small $Y=1$}\\[2pt]
+  {\footnotesize Pref. 1: 39.958 $\cdot$ Pref. 2: 13.257 $\cdot$ Pref. 3: 7.019}
+\end{cajaceleste}
+\vspace{0.3cm}
+\begin{cajanaranja}
+  {\Large\bfseries 108.480 Restantes}\\[2pt]
+  {\color{naranjo}\large\bfseries 64,3\,\%} $\rightarrow$ {\small $Y=0$}\\[2pt]
+  {\footnotesize Pref. $\geq 4$: 8.391 $\cdot$ Sin matrícula: 100.089\\
+  (de ellos, 55.361 no postularon)}
+\end{cajanaranja}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  3. EMBUDO
+% =====================================================================
+\begin{frame}{Embudo de Filtrado (Archivo C)}
+\begin{columns}[c]
+\column{0.42\textwidth}
+\begin{enumerate}\small
+  \item \textbf{Promoción 2025:} egresados en 2025.
+  \item \textbf{Primera vez:} sin rendiciones anteriores ni de invierno.
+  \item \textbf{Obligatorias:} Lectora y Matemática 1 con 100 o más.
+  \item \textbf{Una electiva:} Ciencias o Historia con 100 o más.
+  \item \textbf{Con notas:} promedio de notas distinto de 0.
+\end{enumerate}
+\vspace{0.3em}
+{\footnotesize Los demás archivos se pegan con \var{merge}
+(\var{all.x = TRUE}): no sale nadie y cada \var{ID\_aux} aparece una
+sola vez.}
+\column{0.56\textwidth}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \def\h{0.62}
+  \foreach \i/\a/\b/\c/\t in {
+      0/3.0/2.6/blue!80!black/317.700,
+      1/2.6/2.2/blue!65!black/218.066,
+      2/2.2/1.8/blue!45!cyan!80!black/217.449,
+      3/1.8/1.4/cyan!70!blue/179.347,
+      4/1.4/1.0/cyan!35/170.056}{
+    \pgfmathsetmacro{\yt}{-\i*\h}
+    \pgfmathsetmacro{\yb}{-(\i+1)*\h}
+    \fill[\c] (-\a,\yt) -- (\a,\yt) -- (\b,\yb) -- (-\b,\yb) -- cycle;
+    \draw[dotted,gray] (\a-0.2,\yt-0.3) -- (3.6,\yt-0.3)
+      node[right,black,font=\scriptsize\bfseries]{\t};
+  }
+  \fill[naranjo] (-0.9,-5*\h) -- (0.9,-5*\h) -- (0.6,-6*\h) -- (-0.6,-6*\h) -- cycle;
+  \draw[->,thick,naranjo] (1.0,-5.5*\h) -- (2.6,-5.5*\h)
+    node[right,font=\large\bfseries]{168.714};
+  \node[font=\tiny\bfseries,azul] at (3.45,-5.95*\h) {Base Final};
+\end{tikzpicture}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  4. UNIVARIADO
+% =====================================================================
+\begin{frame}{Análisis Univariado: 19 Candidatas}
+\begin{columns}[T]
+\column{0.47\textwidth}
+\begin{block}{Regla del 5\,\% (clase 5)}
+Una variable con más de 5\,\% de datos faltantes \dest{no se usa}: dejaría
+un tramo de faltantes demasiado grande.
+\end{block}
+\vspace{0.2em}
+{\small
+\begin{tabular}{lrr}
+\toprule
+\textbf{Variable} & \textbf{NA} & \textbf{\%} \\
+\midrule
+\var{INGRESO\_PERCAPITA} & 46.668 & \dest{27,66} \\
+\var{INGRESO\_COLEGIO} & 61 & 0,04 \\
+\var{GRUPO\_DEPENDENCIA} y otras & 3 & 0,00 \\
+\bottomrule
+\end{tabular}}
+
+\vspace{0.3em}
+{\footnotesize El 99 («prefiero no responder») se pasa a NA. Sale el ingreso
+per cápita; el resto queda en un tramo \var{missing} de \var{woebin}.
+Sacamos \var{N\_MATRICULADOS} por ser \textit{ex post}.}
+\column{0.49\textwidth}
+\textbf{\color{azul}Reglas de consistencia}\\[2pt]
+{\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.1cm}r}
+\toprule
+\textbf{Regla} & \textbf{Casos} \\
+\midrule
+\var{ID\_aux} duplicado & 0 \\
+Promedio fuera de 4,0--7,0 & 0 \\
+NEM fuera de 100--1.000 & 0 \\
+Edad menor de 16 años & 5 \\
+Edad de 20 años o más & 4.439 \\
+Edad de 30 o más (máx. 71) & 1.898 \\
+\bottomrule
+\end{tabular}}
+
+\vspace{0.3em}
+{\footnotesize \dest{Ninguno se elimina}. Los atípicos (Tukey,
+$1{,}5 \times$ RIC) se informan pero no se borran: son casos reales y
+quedan en el tramo extremo de su variable.}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  5. WOE E IV
+% =====================================================================
+\begin{frame}{Análisis Bivariado: WOE e \textit{Information Value}}
+\begin{columns}[c]
+\column{0.42\textwidth}
+\begin{block}{Para cada tramo $j$}
+\[
+\text{WOE}_j = \ln\!\left(\frac{\%\,Y{=}1_j}{\%\,Y{=}0_j}\right)
+\]
+\[
+\text{IV} = \sum_j \left(\%\,Y{=}1_j - \%\,Y{=}0_j\right)\text{WOE}_j
+\]
+\end{block}
+{\small
+\begin{itemize}
+  \item \var{woebin} (\var{scorecard}), tramos de al menos 5\,\%.
+  \item Se descarta con IV $< 0{,}02$.
+  \item CLEC y MATE1 tienen IV $> 0{,}5$ (sospechoso), pero se conocen
+        \dest{antes} de postular: se quedan.
+\end{itemize}}
+\column{0.55\textwidth}
+\scriptsize
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{rlrl}
+\toprule
+& \textbf{Variable} & \textbf{IV} & \textbf{Poder} \\
+\midrule
+1  & \texttt{CLEC\_REG\_ACTUAL}  & 0,734 & Sospechoso \\
+2  & \texttt{MATE1\_REG\_ACTUAL} & 0,627 & Sospechoso \\
+3  & \texttt{PROMEDIO\_NOTAS}    & 0,395 & Fuerte \\
+4  & \texttt{PTJE\_NEM}          & 0,394 & Fuerte \\
+5  & \texttt{PTJE\_RANKING}      & 0,376 & Fuerte \\
+6  & \texttt{PORC\_SUP\_NOTAS}   & 0,193 & Medio \\
+7  & \texttt{TP\_DUMMY}          & 0,106 & Medio \\
+8  & \texttt{INGRESO\_COLEGIO}   & 0,106 & Medio \\
+9  & \texttt{DEPENDENCIA\_3}     & 0,104 & Medio \\
+10 & \texttt{EDAD\_MESES}        & 0,049 & Débil \\
+11 & \texttt{BEA}                & 0,033 & Débil \\
+12 & \texttt{RINDE\_M2}          & 0,024 & Débil \\
+\midrule
+\rowcolor{grisfila} 13 & \texttt{CODIGO\_REGION} & 0,018 & Inútil \\
+\rowcolor{grisfila} 14 & \texttt{RINDE\_HCSOC}   & 0,007 & Inútil \\
+\rowcolor{grisfila} 15 & \texttt{N\_ALUMNOS}     & 0,006 & Inútil \\
+\rowcolor{grisfila} 16 & \texttt{RINDE\_CIEN}    & 0,002 & Inútil \\
+\rowcolor{grisfila} 17 & \texttt{PACE}           & 0,001 & Inútil \\
+\rowcolor{grisfila} 18 & \texttt{SEXO}           & 0,000 & Inútil \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  6. MONOTONÍA
+% =====================================================================
+\begin{frame}{Monotonía: Tasa de $Y=1$ por Tramo}
+\begin{columns}[c]
+\column{0.55\textwidth}
+\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{5cm}}
+\toprule
+\textbf{Variable} & \textbf{Tasa de $Y=1$ de un tramo al siguiente} \\
+\midrule
+\texttt{MATE1\_REG\_ACTUAL} & 5,5 → 21,5 → 38,9 → 53,2 → 71,4\,\% \\
+\texttt{PROMEDIO\_NOTAS}    & 13,0 → 21,9 → 28,7 → 37,3 → 50,6\,\% \\
+\texttt{PORC\_SUP\_NOTAS}   & 48,2 → 40,1 → 31,0 → 21,0\,\% \\
+\texttt{INGRESO\_COLEGIO}   & 24,5 → 33,9 → 38,4 → 56,3\,\% \\
+\texttt{TP\_DUMMY}          & 39,7\,\% (no TP) y 22,8\,\% (TP) \\
+\texttt{BEA}                & 34,5\,\% (no) y 50,1\,\% (sí) \\
+\texttt{EDAD\_MESES}        & 35,5 → 38,1 → 20,6\,\% \dest{(sube y baja)} \\
+\bottomrule
+\end{tabular}
+\column{0.42\textwidth}
+\centering
+\includegraphics[width=\linewidth]{MATE1_REG_ACTUAL}\\[2pt]
+{\scriptsize Barras: \% de la base por tramo. Línea: tasa de $Y=1$.}
+\end{columns}
+\vspace{0.8em}
+\begin{cajanaranja}
+\small Todas las variables que pasan el corte de IV son \textbf{\mbox{monótonas}},
+\dest{salvo la edad}: hay que retramificarla.
+\end{cajanaranja}
+\end{frame}
+
+% =====================================================================
+%  7. RETRAMIFICACIÓN
+% =====================================================================
+\begin{frame}{Retramificación: Edad y Dependencia}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{\color{azul}Edad:} un solo corte en \dest{228 meses (19 años)}\\[3pt]
+\includegraphics[width=0.49\linewidth]{EDAD_MESES}\hfill
+\includegraphics[width=0.49\linewidth]{EDAD_MESES_retramificada}\\[2pt]
+{\small
+\begin{itemize}
+  \item Antes: 35,5\,\% → 38,1\,\% → 20,6\,\%.
+  \item Después: 37,2\,\% (menores de 19, 91\,\% de la base) → 20,6\,\%.
+  \item IV: 0,051 → 0,049. Casi no pierde poder.
+\end{itemize}}
+\column{0.47\textwidth}
+\textbf{\color{azul}Dependencia:} juicio experto\\[3pt]
+{\small
+\var{woebin} juntó a los municipales con los faltantes y separó a los SLEP,
+con tasas casi iguales (28,4\,\% y 29,2\,\%). Agrupamos en tres:}
+
+\vspace{0.4em}
+{\small
+\begin{tabular}{lr}
+\toprule
+\textbf{\var{DEPENDENCIA\_3}} & \textbf{Tasa $Y=1$} \\
+\midrule
+Público (municipal y SLEP) & 28,6\,\% \\
+Subvencionado              & 36,0\,\% \\
+Pagado                     & 53,1\,\% \\
+\bottomrule
+\end{tabular}}
+
+\vspace{0.4em}
+{\small IV 0,104 y monótona. \var{CODIGO\_REGION} no se retramifica: su IV
+(0,018) ya la deja fuera.}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  8. VIF
+% =====================================================================
+\begin{frame}{Multicolinealidad: VIF}
+\noindent{\small Logit con los WOE de las \dest{12 variables} que pasan el IV y la
+regla de faltantes. Mientras algún VIF supere \textbf{2}, sale, entre ellas,
+la de mayor cociente \textbf{VIF/IV}: la más colineal y la que menos aporta.}
+
+\vspace{0.5em}
+\centering\small
+\begin{tabular}{c>{\raggedright\arraybackslash}p{3cm}rrr>{\raggedright\arraybackslash}p{5.2cm}}
+\toprule
+\textbf{Paso} & \textbf{Sale} & \textbf{VIF} & \textbf{IV} & \textbf{VIF/IV} & \textbf{Motivo} \\
+\midrule
+1 & \var{PTJE\_NEM}       & 17,76 & 0,394 & 45,1 & Se calcula con las notas (cor. 0,96) \\
+2 & \var{PTJE\_RANKING}   & 10,16 & 0,376 & 27,0 & También sale de las notas (0,95) \\
+3 & \var{DEPENDENCIA\_3}  & 2,38  & 0,104 & 22,9 & Se pisa con el ingreso del colegio (0,72) \\
+4 & \var{PORC\_SUP\_NOTAS} & 3,10 & 0,193 & 16,0 & Otra medida de las notas (0,79) \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.6em}
+\raggedright
+\begin{block}{Juicio experto en el paso 3}
+\small Dependencia e ingreso del colegio quedan casi empatados (VIF 2,38 y 2,33;
+IV 0,104 y 0,106). Nos quedamos con \var{DEPENDENCIA\_3}: es un rasgo
+\dest{observado} del colegio, mientras que el ingreso del colegio sale de lo
+que declaran sus inscritos (27,7\,\% no responde).
+\end{block}
+\end{frame}
+
+% =====================================================================
+%  9. VARIABLES DEFINITIVAS Y CONCLUSIÓN
+% =====================================================================
+\begin{frame}{8 Variables Definitivas y Próximos Pasos}
+\centering\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.4cm}
+                >{\centering\arraybackslash}p{1.8cm}
+                >{\raggedright\arraybackslash}p{7.3cm}}
+\toprule
+\textbf{Variable} & \textbf{Signo} & \textbf{Por qué} \\
+\midrule
+\var{CLEC\_REG\_ACTUAL}  & \textcolor{celeste}{$+$} & Más puntaje abre más carreras de las primeras preferencias \\
+\var{MATE1\_REG\_ACTUAL} & \textcolor{celeste}{$+$} & Igual que Competencia Lectora \\
+\var{PROMEDIO\_NOTAS}    & \textcolor{celeste}{$+$} & Las notas entran por NEM y ranking \\
+\var{TP\_DUMMY}          & \signomenos & Menos preparación PAES; más salida a otras vías \\
+\var{DEPENDENCIA\_3}     & \textcolor{celeste}{pagado $+$} & Más recursos y más capacidad de pago \\
+\var{EDAD\_MESES}        & \signomenos & 19 años o más: repitencia o educación de adultos \\
+\var{BEA}                & \textcolor{celeste}{$+$} & Beca al mejor 10\,\% del colegio: rendimiento y financiamiento \\
+\var{RINDE\_M2}          & \textcolor{celeste}{$+$} & Rendir Matemática 2 permite postular a más carreras \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\raggedright
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{cajaceleste}
+\small\textbf{De 19 a 8 variables:} 1 sale por faltantes, 6 por IV y 4 por
+VIF. VIF máximo final: \textbf{1,73}.
+\end{cajaceleste}
+\column{0.46\textwidth}
+\begin{cajanaranja}
+\small\textbf{Etapa 3:} logits candidatos con las 8 en WOE, muestras de
+entrenamiento y prueba, y revisar los signos.
+\end{cajanaranja}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+%  10. CIERRE
+% =====================================================================
+\begin{frame}[plain]
+\vspace*{2.2cm}
+\begin{tcolorbox}[colback=azul,colframe=azul,arc=3mm,halign=center]
+  {\color{white}\fontsize{24}{28}\selectfont\bfseries ¡Muchas Gracias!}\\[4pt]
+  {\color{naranjo}\large ¿Preguntas o Comentarios?}
+\end{tcolorbox}
+\vspace{0.6cm}
+\centering\small\color{gray} Econometría II -- Universidad de Santiago de Chile
+\end{frame}
+
+\end{document}

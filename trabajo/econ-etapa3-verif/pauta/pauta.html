@@ -2,7 +2,7 @@
 h1{font-size:15pt;color:#0b3d6e;border-bottom:2px solid #0b3d6e;margin:14px 0 8px}h2{font-size:12pt;color:#0b3d6e;margin:12px 0 5px}
 h1,h2{page-break-after:avoid}table{border-collapse:collapse;width:100%;margin:6px 0;font-size:9pt}
 th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8eef5}tr{page-break-inside:avoid}hr{border:0;border-top:1px solid #ccc}</style><h1>Pauta de corrección y defensa: Etapas 2 y 3</h1>
-<p>Econometría II, trabajo PAES, admisión 2026. Material de estudio del grupo; no es parte de la entrega.</p>
+<p>Econometría II, trabajo PAES, admisión 2026. Material de estudio del grupo; no es parte de la entrega. Las cifras de la Etapa 3 son las de la versión corregida (<code>entrega-v2-jorge/</code>).</p>
 <p><strong>Cómo leerla.</strong> El profesor no publicó una pauta escrita. Lo que se exige sale del encargo, de las clases 4 y 5 y de las ayudantías. <strong>Los puntajes son una propuesta para autoevaluarse, no la ponderación real.</strong> En «Estado»: ✔ cumple · ⚠ se puede objetar.</p>
 <h2>0. Condiciones que valen para todo</h2>
 <table>
@@ -238,7 +238,7 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 </tr>
 </tbody>
 </table>
-<p><strong>Ejemplo a mano (TP_DUMMY), por si piden calcular un WOE.</strong> Cifras reconstruidas desde las tasas del informe.</p>
+<p><strong>Ejemplo a mano (TP_DUMMY), por si piden calcular un WOE.</strong> Cifras exactas de la tramificación de la Etapa 2 (<code>bins_adj</code>, base completa).</p>
 <table>
 <thead>
 <tr>
@@ -249,30 +249,43 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <th>% de los 1</th>
 <th>% de los 0</th>
 <th>WOE</th>
+<th>IV del tramo</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>TP = sí</td>
 <td>39.882</td>
-<td>9.088</td>
-<td>30.794</td>
-<td>15,1 %</td>
-<td>28,4 %</td>
-<td>ln(15,1/28,4) = −0,63</td>
+<td>9.103</td>
+<td>30.779</td>
+<td>15,11 %</td>
+<td>28,37 %</td>
+<td>ln(15,11/28,37) = −0,630</td>
+<td>0,0835</td>
 </tr>
 <tr>
 <td>TP = no</td>
 <td>128.832</td>
-<td>51.146</td>
-<td>77.686</td>
-<td>84,9 %</td>
-<td>71,6 %</td>
-<td>ln(84,9/71,6) = +0,17</td>
+<td>51.131</td>
+<td>77.701</td>
+<td>84,89 %</td>
+<td>71,63 %</td>
+<td>ln(84,89/71,63) = +0,170</td>
+<td>0,0225</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>168.714</td>
+<td>60.234</td>
+<td>108.480</td>
+<td>100 %</td>
+<td>100 %</td>
+<td></td>
+<td><strong>0,106</strong></td>
 </tr>
 </tbody>
 </table>
-<p>IV = (0,151 − 0,284)(−0,63) + (0,849 − 0,716)(0,17) = 0,084 + 0,023 = <strong>0,107</strong> (el informe da 0,106; la diferencia es de redondeo).</p>
+<p>IV = (0,1511 − 0,2837)(−0,630) + (0,8489 − 0,7163)(0,170) = 0,0835 + 0,0225 = <strong>0,106</strong>.</p>
 <p><strong>Descuenta:</strong> no justificar los IV sobre 0,5, confundir WOE (del tramo) con IV (de la variable), tramos bajo 5 %.
 <strong>Estado:</strong> ✔. ⚠ CLEC y M1 pasan de 0,5: se justifican porque se conocen antes de postular y se usan para seleccionar.</p>
 <h2>A4. Monotonía y retramificación (15 pts)</h2>
@@ -432,7 +445,7 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <h1>Parte B. Etapa 3: modelo logit (100 pts)</h1>
 <p>El encargo pide: estimar en R tres logit alternativos, elegir el mejor según el criterio del grupo, presentar e interpretar.</p>
 <h2>B1. Datos y partición (10 pts)</h2>
-<p><code>split_df</code>, 70/30, semilla 2026. Los modelos se estiman solo con entrenamiento.</p>
+<p><code>split_df</code>, 70/30, semilla 2026, <strong>antes</strong> de tramificar: <code>woebin</code> se calcula solo con entrenamiento y se lleva al test con <code>woebin_ply</code>.</p>
 <table>
 <thead>
 <tr>
@@ -457,19 +470,21 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 </tr>
 </tbody>
 </table>
-<p><strong>Descuenta:</strong> estimar con toda la base, no fijar semilla. <strong>Estado:</strong> ✔.</p>
+<p>Al calcular solo con entrenamiento, algunos cortes difieren de los de la Etapa 2: CLEC 440, 520, 640 y 760 (antes 440, 540, 600 y 700) y notas 5,35, 5,55, 6,0 y 6,35 (antes 5,5, 5,8, 6,0 y 6,3). M1, TP y edad no cambian.</p>
+<p>IV en entrenamiento: CLEC 0,743 · M1 0,636 · Notas 0,394 · TP 0,109 · DEPENDENCIA_3 0,104 · Edad 0,049 · BEA 0,033 · RINDE_M2 0,023.</p>
+<p><strong>Descuenta:</strong> estimar con toda la base, tramificar antes de separar, no fijar semilla. <strong>Estado:</strong> ✔.</p>
 <h2>B2. Variables en WOE y modelo (10 pts)</h2>
 <p><strong>Debe:</strong> decir que las X entran como WOE, qué signo se espera y escribir el modelo.</p>
 <ul>
 <li>Con WOE = ln(%1/%0), <strong>todos los coeficientes deben ser positivos</strong>, también TP y edad: la dirección ya va dentro del WOE.</li>
 <li>Modelo: P(Y=1 | X) = 1 / (1 + e^−z), con z = β0 + Σ βk × WOEk.</li>
-<li>M3: z = −0,578 + 0,540 CLEC + 0,458 M1 + 0,421 NOTAS + 0,349 TP + 0,130 EDAD (cada una en WOE).</li>
+<li>M3: z = −0,577 + 0,550 CLEC + 0,449 M1 + 0,416 NOTAS + 0,345 TP + 0,131 EDAD (cada una en WOE).</li>
 </ul>
-<p><strong>Estado:</strong> ✔ el signo está bien explicado. ⚠ <strong>El informe no escribe la ecuación.</strong></p>
+<p><strong>Estado:</strong> ✔ el signo está explicado y el informe escribe la ecuación.</p>
 <h2>B3. Tres modelos alternativos (20 pts)</h2>
 <ul>
 <li><strong>M1:</strong> las 8 variables.</li>
-<li><strong>M2:</strong> <code>step()</code> por AIC en ambas direcciones; saca DEPENDENCIA_3 y BEA (6).</li>
+<li><strong>M2:</strong> <code>step()</code> por AIC en ambas direcciones; saca solo BEA (7). Por AIC se queda una variable si su p es menor que 0,157, por eso conserva RINDE_M2.</li>
 <li><strong>M3:</strong> juicio experto, 5 variables con signo correcto y significativas.</li>
 <li><strong>Top 6 (referencia):</strong> la receta del script de clase (6 mayores IV). No cuenta como cuarto candidato.</li>
 </ul>
@@ -488,62 +503,62 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <td>Intercepto</td>
 <td>−0,578</td>
 <td>−0,578</td>
-<td>−0,578</td>
-<td>−0,578</td>
+<td>−0,577</td>
+<td>−0,577</td>
 </tr>
 <tr>
 <td>CLEC</td>
-<td>0,539</td>
-<td>0,539</td>
-<td>0,541</td>
-<td>0,540</td>
+<td>0,551</td>
+<td>0,551</td>
+<td>0,552</td>
+<td>0,550</td>
 </tr>
 <tr>
 <td>M1</td>
-<td>0,467</td>
-<td>0,464</td>
-<td>0,462</td>
 <td>0,458</td>
+<td>0,458</td>
+<td>0,453</td>
+<td>0,449</td>
 </tr>
 <tr>
 <td>NOTAS</td>
-<td>0,420</td>
-<td>0,423</td>
-<td>0,421</td>
-<td>0,421</td>
+<td>0,417</td>
+<td>0,417</td>
+<td>0,415</td>
+<td>0,416</td>
 </tr>
 <tr>
 <td>TP</td>
-<td>0,352</td>
-<td>0,345</td>
-<td>0,355</td>
 <td>0,349</td>
+<td>0,349</td>
+<td>0,353</td>
+<td>0,345</td>
 </tr>
 <tr>
 <td>DEPENDENCIA_3</td>
-<td>−0,025 (p 0,265)</td>
-<td>no entra</td>
-<td>−0,026 (p 0,241)</td>
+<td>−0,037 (p 0,102)</td>
+<td>−0,037 (p 0,097)</td>
+<td>−0,036 (p 0,105)</td>
 <td>no entra</td>
 </tr>
 <tr>
 <td>EDAD</td>
-<td>0,130</td>
-<td>0,130</td>
-<td>0,130</td>
-<td>0,130</td>
+<td>0,131</td>
+<td>0,131</td>
+<td>0,131</td>
+<td>0,131</td>
 </tr>
 <tr>
 <td>BEA</td>
-<td>0,019 (p 0,615)</td>
+<td>0,000 (p 0,995)</td>
 <td>no entra</td>
 <td>no entra</td>
 <td>no entra</td>
 </tr>
 <tr>
 <td>RINDE_M2</td>
-<td>−0,085 (p 0,060)</td>
-<td>−0,083 (p 0,066)</td>
+<td>−0,077 (p 0,091)</td>
+<td>−0,077 (p 0,091)</td>
 <td>no entra</td>
 <td>no entra</td>
 </tr>
@@ -564,24 +579,24 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tbody>
 <tr>
 <td>DEPENDENCIA_3</td>
-<td>0,999</td>
-<td>0,271</td>
-<td>0,013</td>
-<td>−0,026</td>
+<td>1,000</td>
+<td>0,253</td>
+<td>0,003</td>
+<td>−0,036</td>
 </tr>
 <tr>
 <td>BEA</td>
-<td>1,019</td>
-<td>0,366</td>
-<td>0,271</td>
-<td>0,025</td>
+<td>1,000</td>
+<td>0,361</td>
+<td>0,267</td>
+<td>0,010</td>
 </tr>
 <tr>
 <td>RINDE_M2</td>
-<td>0,991</td>
+<td>1,000</td>
 <td>0,539</td>
-<td>−0,073</td>
-<td>−0,083</td>
+<td>−0,067</td>
+<td>−0,075</td>
 </tr>
 </tbody>
 </table>
@@ -596,6 +611,7 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <th>Var.</th>
 <th>AIC</th>
 <th>BIC</th>
+<th>McFadden</th>
 <th>KS</th>
 <th>AUC</th>
 <th>Gini</th>
@@ -607,49 +623,54 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tr>
 <td>M1</td>
 <td>8</td>
-<td>132.275</td>
-<td>132.362</td>
-<td>0,357</td>
+<td>132.193</td>
+<td>132.280</td>
+<td>0,1399</td>
+<td>0,3530</td>
 <td>0,740</td>
-<td>0,480</td>
+<td>0,4796</td>
 <td>2</td>
 <td>3</td>
 </tr>
 <tr>
 <td>M2</td>
-<td>6</td>
-<td><strong>132.273</strong></td>
-<td>132.341</td>
-<td>0,357</td>
+<td>7</td>
+<td><strong>132.191</strong></td>
+<td>132.268</td>
+<td>0,1399</td>
+<td>0,3530</td>
 <td>0,740</td>
-<td>0,480</td>
-<td>1</td>
-<td>1</td>
+<td>0,4795</td>
+<td>2</td>
+<td>2</td>
 </tr>
 <tr>
 <td>Top 6</td>
 <td>6</td>
-<td>132.275</td>
-<td>132.343</td>
-<td>0,357</td>
+<td>132.191</td>
+<td>132.259</td>
+<td>0,1398</td>
+<td>0,3526</td>
 <td>0,740</td>
-<td>0,480</td>
+<td>0,4794</td>
 <td>1</td>
 <td>1</td>
 </tr>
 <tr>
 <td><strong>M3</strong></td>
 <td>5</td>
-<td>132.274</td>
-<td><strong>132.332</strong></td>
-<td>0,357</td>
+<td>132.192</td>
+<td><strong>132.250</strong></td>
+<td>0,1398</td>
+<td>0,3525</td>
 <td>0,740</td>
-<td>0,480</td>
+<td>0,4795</td>
 <td>0</td>
 <td>0</td>
 </tr>
 </tbody>
 </table>
+<p>McFadden = 1 − ln L(modelo) / ln L(solo intercepto). Es casi igual en los cuatro, así que no desempata.</p>
 <p><strong>Elegido: M3.</strong> Empata en discriminación, es el único sin signos contrarios ni variables no significativas, usa menos variables y tiene el menor BIC.</p>
 <p><strong>Descuenta:</strong> elegir «porque sí», o decir que M3 tiene el menor AIC (es M2). <strong>Estado:</strong> ✔. ⚠ El umbral de 2 puntos y la exigencia de significancia son del grupo.</p>
 <h2>B5. Validación (20 pts)</h2>
@@ -668,40 +689,40 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tbody>
 <tr>
 <td>M1</td>
-<td>0,3569</td>
-<td>0,3559</td>
-<td>0,4797</td>
-<td>0,4791</td>
-<td>0,07</td>
+<td>0,3530</td>
+<td>0,3506</td>
+<td>0,4796</td>
+<td>0,4770</td>
+<td>0,25</td>
 </tr>
 <tr>
 <td>M2</td>
-<td>0,3567</td>
-<td>0,3559</td>
-<td>0,4796</td>
-<td>0,4790</td>
-<td>0,06</td>
+<td>0,3530</td>
+<td>0,3506</td>
+<td>0,4795</td>
+<td>0,4770</td>
+<td>0,25</td>
 </tr>
 <tr>
 <td>Top 6</td>
-<td>0,3569</td>
-<td>0,3565</td>
-<td>0,4798</td>
+<td>0,3526</td>
+<td>0,3505</td>
 <td>0,4794</td>
-<td>0,04</td>
+<td>0,4770</td>
+<td>0,24</td>
 </tr>
 <tr>
 <td>M3</td>
-<td>0,3567</td>
-<td>0,3562</td>
-<td>0,4798</td>
-<td>0,4793</td>
-<td>0,05</td>
+<td>0,3525</td>
+<td>0,3506</td>
+<td>0,4795</td>
+<td>0,4770</td>
+<td>0,25</td>
 </tr>
 </tbody>
 </table>
-<p>Referencias de clase 5: KS sobre 35 % (M3: 35,6 %) y caída del Gini bajo 10 puntos.</p>
-<p><strong>AUC 0,740:</strong> «aceptable» según la escala de la clase 3 (0,7 a 0,8).</p>
+<p>Referencias de clase 5: KS sobre 35 % (M3: 0,3525 en train y 35,1 % en test) y caída del Gini bajo 10 puntos.</p>
+<p><strong>AUC 0,739 en test (0,740 en train):</strong> «aceptable» según la escala de la clase 3 (0,7 a 0,8).</p>
 <p><strong>Matriz de confusión de M3</strong>, corte 0,358 (tasa de entrenamiento):</p>
 <table>
 <thead>
@@ -716,17 +737,17 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tbody>
 <tr>
 <td>Y = 0</td>
-<td>48.111</td>
-<td>27.588</td>
-<td>20.761</td>
-<td>12.020</td>
+<td>47.762</td>
+<td>27.937</td>
+<td>20.630</td>
+<td>12.151</td>
 </tr>
 <tr>
 <td>Y = 1</td>
-<td>12.077</td>
-<td>30.062</td>
-<td>5.128</td>
-<td>12.967</td>
+<td>11.838</td>
+<td>30.301</td>
+<td>5.078</td>
+<td>13.017</td>
 </tr>
 </tbody>
 </table>
@@ -741,23 +762,23 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tbody>
 <tr>
 <td>Exactitud</td>
-<td>(20.761 + 12.967) / 50.876</td>
-<td>66,3 %</td>
+<td>(20.630 + 13.017) / 50.876</td>
+<td>66,1 %</td>
 </tr>
 <tr>
 <td>Sensibilidad</td>
-<td>12.967 / 18.095</td>
-<td>71,7 %</td>
+<td>13.017 / 18.095</td>
+<td>71,9 %</td>
 </tr>
 <tr>
 <td>Especificidad</td>
-<td>20.761 / 32.781</td>
-<td>63,3 %</td>
+<td>20.630 / 32.781</td>
+<td>62,9 %</td>
 </tr>
 <tr>
 <td>Precisión</td>
-<td>12.967 / 24.987</td>
-<td>51,9 %</td>
+<td>13.017 / 25.168</td>
+<td>51,7 %</td>
 </tr>
 <tr>
 <td>F1</td>
@@ -767,6 +788,39 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 </tbody>
 </table>
 <p>Decir siempre 0 acierta 64,4 %: en exactitud el modelo gana por poco; su aporte es la sensibilidad.</p>
+<p><strong>Corte que maximiza el KS:</strong> 0,31 en train y 0,32 en test. Con 0,32 en test: sensibilidad 78,2 %, especificidad 56,8 %, precisión 50,0 %, exactitud 64,4 %. Se mantiene 0,358 porque se fijó de antemano y no se ajusta mirando test.</p>
+<p><strong>Calibración en test (quintiles de la probabilidad predicha):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Quintil</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Predicha (%)</td>
+<td>9,1</td>
+<td>22,7</td>
+<td>35,5</td>
+<td>47,8</td>
+<td>63,8</td>
+</tr>
+<tr>
+<td>Observada (%)</td>
+<td>6,9</td>
+<td>24,4</td>
+<td>38,1</td>
+<td>48,3</td>
+<td>60,2</td>
+</tr>
+</tbody>
+</table>
+<p>La observada sube en el mismo orden y la diferencia máxima es 3,6 puntos.</p>
 <p><strong>Descuenta:</strong> usar 0,5 sin pensarlo, no comparar train con test. <strong>Estado:</strong> ✔.</p>
 <h2>B6. Interpretación (15 pts)</h2>
 <p><strong>Debe:</strong> llevar los coeficientes a probabilidades u odds, con unidades, <em>ceteris paribus</em> y sin hablar de causa.</p>
@@ -784,24 +838,24 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <tbody>
 <tr>
 <td>CLEC</td>
-<td>menos de 440 → 700 o más</td>
-<td>11,6 %</td>
-<td>46,7 %</td>
-<td>+35,1 pp</td>
+<td>menos de 440 → 760 o más</td>
+<td>11,1 %</td>
+<td>49,2 %</td>
+<td>+38,2 pp</td>
 </tr>
 <tr>
 <td>M1</td>
 <td>menos de 460 → 920 o más</td>
-<td>17,2 %</td>
-<td>50,1 %</td>
-<td>+32,9 pp</td>
+<td>17,4 %</td>
+<td>49,8 %</td>
+<td>+32,3 pp</td>
 </tr>
 <tr>
 <td>Notas</td>
-<td>menos de 5,5 → 6,3 o más</td>
-<td>25,1 %</td>
-<td>40,7 %</td>
-<td>+15,6 pp</td>
+<td>menos de 5,35 → 6,35 o más</td>
+<td>23,7 %</td>
+<td>40,9 %</td>
+<td>+17,2 pp</td>
 </tr>
 <tr>
 <td>TP</td>
@@ -814,8 +868,8 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <td>Edad</td>
 <td>menos de 228 → 228 o más meses</td>
 <td>35,9 %</td>
-<td>33,9 %</td>
-<td>−2,0 pp</td>
+<td>33,8 %</td>
+<td>−2,1 pp</td>
 </tr>
 </tbody>
 </table>
@@ -865,7 +919,7 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <p>Frase modelo: «Con lo demás igual, 100 puntos más en Competencia Lectora multiplican las odds por 1,45 y suben la probabilidad en 7,2 puntos porcentuales en promedio. Es una asociación, no un efecto causal».</p>
 <p><strong>Descuenta:</strong> decir que la probabilidad sube 45 %; leer el β en WOE como si fuera por punto. <strong>Estado:</strong> ✔.</p>
 <h2>B7. Conclusión y límites (5 pts)</h2>
-<p>M3, 5 variables; test: KS 35,6 %, Gini 0,479, AUC 0,740, sensibilidad 71,7 %. Límites: KS apenas sobre 35 %; precisión 51,9 %; Y = 0 mezcla a quien postuló sin lograrlo con quien no postuló; son asociaciones. <strong>Estado:</strong> ✔.</p>
+<p>M3, 5 variables; test: KS 35,1 %, Gini 0,477, AUC 0,739, sensibilidad 71,9 %. Límites: KS apenas sobre 35 %; precisión 51,7 %; Y = 0 mezcla a quien postuló sin lograrlo con quien no postuló; son asociaciones. <strong>Estado:</strong> ✔.</p>
 <hr />
 <h1>Parte C. Presentación (se evalúa con cada etapa)</h1>
 <table>
@@ -915,24 +969,29 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 </thead>
 <tbody>
 <tr>
-<td>El informe 3 no escribe la ecuación del logit</td>
-<td>La de B2</td>
-<td>Sí, si aún no se entrega (3 líneas)</td>
+<td>McFadden ≈ 0,140, bajo el 0,20 que la ayudantía 2 da como ajuste sólido</td>
+<td>Está en la tabla. El criterio fue discriminación (KS y Gini), como en scoring</td>
+<td>No</td>
 </tr>
 <tr>
-<td>No se reporta el pseudo R² de McFadden</td>
-<td>M3 ≈ <strong>0,139</strong> (calculado desde el AIC), bajo el 0,20 que la ayudantía 2 da como ajuste sólido. El criterio fue discriminación (KS y Gini), como en scoring</td>
-<td>Sí, agregando una línea</td>
-</tr>
-<tr>
-<td>El WOE se calculó con toda la base, antes de separar train y test</td>
-<td>Se siguió el orden del script de clase. Con 168 mil casos y pocos tramos se espera un efecto mínimo, pero no se probó</td>
-<td>No sin rehacer todo; saber explicarlo</td>
-</tr>
-<tr>
-<td>KS 35,6 %, apenas sobre 35 %</td>
+<td>KS 35,1 % en test, apenas sobre 35 %</td>
 <td>Cumple sin holgura; está escrito en los límites</td>
 <td>No</td>
+</tr>
+<tr>
+<td>El corte 0,358 no es el que maximiza el KS (0,32)</td>
+<td>Se fijó antes de mirar test; el informe muestra qué cambia con 0,32</td>
+<td>No</td>
+</tr>
+<tr>
+<td>El modelo auxiliar (sin tramos) discrimina un poco más: KS 35,8 % y Gini 0,485 en test</td>
+<td>Se usa solo para interpretar; el elegido es M3 en WOE, la metodología de clase, que trata no linealidad, perdidos y atípicos. La diferencia es chica</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Los tramos de la Etapa 3 no son los de la Etapa 2</td>
+<td>En la 3 se tramifica solo con entrenamiento, para que el test no participe</td>
+<td>No; es la corrección pedida</td>
 </tr>
 <tr>
 <td>Y = 0 incluye a 55.361 que no postularon</td>
@@ -946,18 +1005,13 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 </tr>
 <tr>
 <td>Dependencia: defendida en la Etapa 2 y sacada en la 3</td>
-<td>En la 2 competía con el ingreso del colegio; en la 3, con los puntajes, queda en −0,026 y no significativa</td>
+<td>En la 2 competía con el ingreso del colegio; en la 3, con los puntajes, queda en −0,036 (p 0,105)</td>
 <td>No</td>
 </tr>
 <tr>
 <td>M2 tiene menor AIC que M3</td>
-<td>Solo 1,4 puntos, y conserva RINDE_M2 con signo contrario</td>
+<td>Solo 1,5 puntos, y conserva dos variables con signo contrario y no significativas al 5 %</td>
 <td>No</td>
-</tr>
-<tr>
-<td>El gráfico 6.1 del informe es de barras y el script dibuja líneas</td>
-<td>Son las mismas cifras</td>
-<td>Sí, si les importa</td>
 </tr>
 </tbody>
 </table>
@@ -984,7 +1038,7 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <ol start="14">
 <li><strong>¿Por qué logit y no MCO?</strong> Y es 0/1: MCO puede dar probabilidades bajo 0 o sobre 1 y tiene errores heterocedásticos.</li>
 <li><strong>¿Cómo se estima?</strong> Por máxima verosimilitud (<code>glm</code>, familia binomial).</li>
-<li><strong>¿Qué significa el intercepto −0,578?</strong> Con todos los WOE en 0, la probabilidad es 1 / (1 + e^0,578) ≈ 36 %, cerca de la tasa de la muestra.</li>
+<li><strong>¿Qué significa el intercepto −0,577?</strong> Con todos los WOE en 0, la probabilidad es 1 / (1 + e^0,577) ≈ 36 %, cerca de la tasa de la muestra.</li>
 <li><strong>¿Por qué los β en WOE son menores que 1?</strong> Sola, una variable en WOE da β ≈ 1; juntas comparten información y cada una pesa menos.</li>
 <li><strong>¿Qué hace <code>step()</code>?</strong> Agrega o saca variables mientras baje el AIC.</li>
 <li><strong>¿AIC contra BIC?</strong> AIC = −2 ln L + 2k; BIC = −2 ln L + k ln n. El BIC castiga más cada variable.</li>
@@ -993,13 +1047,16 @@ th,td{border:1px solid #999;padding:2px 5px;vertical-align:top}th{background:#e8
 <li><strong>¿Y el Gini?</strong> 2 × AUC − 1 = 0,48.</li>
 <li><strong>¿Por qué el corte 0,358 y no 0,5?</strong> Las clases no están equilibradas; con 0,5 se detectarían menos 1.</li>
 <li><strong>¿Qué pasa si suben el corte?</strong> Baja la sensibilidad y sube la especificidad.</li>
-<li><strong>¿Cómo saben que no hay sobreajuste?</strong> El Gini casi no cae de train a test (0,05 puntos en M3).</li>
+<li><strong>¿Cómo saben que no hay sobreajuste?</strong> El Gini casi no cae de train a test (0,25 puntos en M3).</li>
 <li><strong>¿Qué es un odds ratio de 1,45?</strong> Las odds p / (1 − p) se multiplican por 1,45; la probabilidad no sube 45 %.</li>
 <li><strong>¿Cómo calculan el EPP?</strong> Ponen a todos en un tramo, dejan el resto como está, promedian la probabilidad y restan entre tramos.</li>
 <li><strong>¿Por qué TP da −5,3 y −5,7?</strong> Uno sale del modelo en WOE con tramos y el otro del modelo con variables originales.</li>
 <li><strong>¿Es causal?</strong> No. Hay variables omitidas, como motivación o preparación.</li>
 <li><strong>¿Qué agregarían?</strong> Ingreso bien medido, carrera y universidad de preferencia; y separar la decisión de postular de la de quedar.</li>
+<li><strong>¿Por qué tramificaron después de separar?</strong> Para que los cortes y los WOE no usen información del test.</li>
+<li><strong>¿Qué es la calibración?</strong> Comparar la probabilidad que predice el modelo con la tasa observada, por grupos (aquí, quintiles).</li>
+<li><strong>¿Qué es el R² de McFadden?</strong> Cuánto mejora la log verosimilitud frente al modelo solo con intercepto: 0,140 aquí. No es un porcentaje de varianza explicada.</li>
 </ol>
 <hr />
 <h2>Cifras para saber de memoria</h2>
-<p>168.714 · 35,7 % de éxito · 8 variables que llegan a la Etapa 3 · 5 en M3 · partición 70/30 · KS 35,6 % · AUC 0,740 · Gini 0,479 · corte 0,358 · sensibilidad 71,7 % · exactitud 66,3 % · precisión 51,9 %.</p>
+<p>168.714 · 35,7 % de éxito · 8 variables que llegan a la Etapa 3 · 5 en M3 · partición 70/30 · en test: KS 35,1 % · AUC 0,739 · Gini 0,477 · corte 0,358 · sensibilidad 71,9 % · exactitud 66,1 % · precisión 51,7 %.</p>

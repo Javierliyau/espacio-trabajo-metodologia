@@ -1,0 +1,300 @@
+\documentclass[11pt]{article}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage{booktabs,array,enumitem,longtable,amssymb}
+\usepackage[most]{tcolorbox}
+\usepackage{needspace}
+\definecolor{azul}{HTML}{13213F}
+\definecolor{naranjo}{HTML}{E07B28}
+\definecolor{grisfondo}{HTML}{F2F4F7}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+% Bloque de un integrante: #1 quién, #2 minutos, #3 tema
+\newcommand{\bloque}[3]{%
+  \needspace{10\baselineskip}%
+  \begin{tcolorbox}[colback=azul,colframe=azul,coltext=white,boxrule=0pt,arc=2mm,
+    left=3mm,right=3mm,top=1.5mm,bottom=1.5mm]
+  \textbf{\large #1}\hfill #2\\ #3
+  \end{tcolorbox}}
+% #1 número de lámina, #2 qué señalar con el cursor
+\newcommand{\lamina}[2]{\par\smallskip\needspace{4\baselineskip}%
+  {\color{naranjo}\bfseries [Lámina #1]}\quad{\small\itshape\color{gray}Señalar: #2}\par}
+
+\newenvironment{puntos}{\begin{itemize}[noitemsep,topsep=2pt,leftmargin=1.4em]}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{azul} Guion del video: Etapas 2 y 3}\\[4pt]
+Econometría II --- David Cuevas, Javier Li-Yau, Benjamín Lizana, Ana Nacif
+\end{center}
+
+Máximo \textbf{10 minutos}. Se comparte en pantalla
+\texttt{laminas\_video\_etapas\_2\_y\_3.pdf} (20 láminas, numeradas al pie).
+Aquí van solo las ideas de cada lámina: cada uno las dice \textbf{con sus
+palabras}. Las cifras no se cambian.
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+\textbf{Minuto} & \textbf{Quién} & \textbf{Qué} & \textbf{Láminas} \\
+\midrule
+\rowcolor{grisfondo}\multicolumn{4}{l}{\textbf{Parte 1: Etapa 2 --- Ana y David (4:30)}} \\
+0:00--2:15 & Ana      & Problema, base, filtros, WOE e IV & 1--5 \\
+2:15--4:30 & David    & Monotonía, retramificación y VIF & 6--9 \\
+\rowcolor{grisfondo}\multicolumn{4}{l}{\textbf{Parte 2: Etapa 3 --- Javier y Benjamín (5:30)}} \\
+4:30--7:15  & Javier   & Partición, modelos, signos y selección & 10--14 \\
+7:15--10:00 & Benjamín & Test, interpretación, límites y cierre & 15--20 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Tiempo total por persona: Ana 2:15, David 2:15, Javier 2:45, Benjamín 2:45.
+Es \textbf{un solo video}: si las dos parejas graban por separado, hay que
+unir las partes en este orden.
+
+\section*{Parte 1: Etapa 2 (Ana y David)}
+
+\bloque{Ana}{0:00 -- 2:15}{Problema, base, filtros, WOE e IV}
+\lamina{1}{los cuatro nombres.}
+\begin{puntos}
+  \item Quiénes somos; el video cubre las etapas 2 y 3.
+  \item Pregunta: probabilidad de quedar matriculado en una de las tres primeras preferencias, y de qué depende.
+\end{puntos}
+\lamina{2}{el 168.714 y los recuadros de $Y=1$ e $Y=0$.}
+\begin{puntos}
+  \item Corregimos la base: entran quienes rindieron la PAES y no postularon (108.251 $\rightarrow$ \textbf{168.714}).
+  \item $Y=1$: matriculado por vía regular en preferencia 1, 2 o 3.
+  \item \textbf{60.234 unos (35,7\,\%)}; el resto es 0.
+\end{puntos}
+\lamina{3}{el embudo, de arriba hacia abajo.}
+\begin{puntos}
+  \item De 317.700 registros a 168.714.
+  \item Promoción 2025, primera vez, Lectora y M1, una electiva y notas.
+\end{puntos}
+\lamina{4}{la tabla de faltantes.}
+\begin{puntos}
+  \item 19 variables candidatas.
+  \item Más de 5\,\% de faltantes: fuera (ingreso per cápita, 27,66\,\%).
+  \item Los atípicos se quedan: son casos reales.
+\end{puntos}
+\lamina{5}{las fórmulas y las seis filas grises.}
+\begin{puntos}
+  \item WOE e IV miden cuánto predice cada variable.
+  \item IV menor que 0,02: fuera (seis).
+  \item Lectora y M1 superan 0,5, pero se conocen antes de postular: se quedan.
+\end{puntos}
+
+\bloque{David}{2:15 -- 4:30}{Monotonía, retramificación, VIF y signos}
+\lamina{6}{la fila de Matemática 1 y el gráfico.}
+\begin{puntos}
+  \item Buscamos que la tasa suba o baje ordenada entre tramos.
+  \item M1: de 5,5 a 71,4\,\%; notas: de 13 a 50,6\,\%.
+  \item Todas monótonas salvo la edad.
+\end{puntos}
+\lamina{7}{primero la edad; después la dependencia.}
+\begin{puntos}
+  \item Edad: un corte en 228 meses (19 años): 37,2\,\% y 20,6\,\%.
+  \item Dependencia en tres grupos (juicio experto): 28,6, 36,0 y 53,1\,\%.
+\end{puntos}
+\lamina{8}{las filas 1 a 4 y el recuadro.}
+\begin{puntos}
+  \item 12 variables; límite de VIF: 2.
+  \item Salen NEM, ranking y porcentaje superior (repiten las notas).
+  \item Paso 3: empate con ingreso del colegio; dejamos dependencia porque es un rasgo observado.
+\end{puntos}
+\lamina{9}{la columna de signos.}
+\begin{puntos}
+  \item \textbf{8 variables}, VIF máximo 1,73.
+  \item Positivos: puntajes, notas, particular pagado, BEA y rendir M2.
+  \item Negativos: técnico-profesional y edad.
+\end{puntos}
+
+\needspace{16\baselineskip}
+\section*{Parte 2: Etapa 3 (Javier y Benjamín)}
+
+\bloque{Javier}{4:30 -- 7:15}{Partición, modelos, signos y selección}
+\lamina{10}{el título.}
+\begin{puntos}
+  \item Etapa 3: regresión logística, entrega la probabilidad de $Y=1$.
+\end{puntos}
+\lamina{11}{la tabla de partición y los puntos del WOE.}
+\begin{puntos}
+  \item 70/30 con semilla 2026; tasa de unos 35,8 y 35,6\,\%.
+  \item Tramos y WOE calculados \textbf{solo con entrenamiento}, y aplicados a test.
+  \item Con WOE, todos los coeficientes deberían salir positivos.
+\end{puntos}
+\lamina{12}{una columna por modelo.}
+\begin{puntos}
+  \item M1: las ocho.
+  \item M2: stepwise por AIC; saca solo la Beca y deja siete.
+  \item M3: juicio experto, cinco (Lectora, M1, notas, técnico-profesional, edad).
+  \item Top 6: referencia por IV.
+\end{puntos}
+\lamina{13}{una fila, desde «Sola» hasta la columna naranja.}
+\begin{puntos}
+  \item Solas, las tres valen 1; con los puntajes caen a cero o cambian de signo.
+  \item La dependencia la defendimos en la Etapa 2; aquí ya no aporta.
+  \item M2 se queda con Rinde M2 porque step() decide por AIC, no por el valor $p$.
+\end{puntos}
+\lamina{14}{el criterio y la fila de M3.}
+\begin{puntos}
+  \item Empate: KS 0,353 y Gini 0,480 en los cuatro.
+  \item McFadden 0,14 en todos: mismo mensaje.
+  \item M3: sin signos contrarios, todo significativo, menor BIC. \textbf{Lo elegimos.}
+\end{puntos}
+
+\bloque{Benjamín}{7:15 -- 10:00}{Test, curvas, interpretación y cierre}
+\lamina{15}{la fila de M3 y los tres recuadros.}
+\begin{puntos}
+  \item Test: \textbf{KS 35,1\,\%} (referencia 35: pasa por poco).
+  \item El Gini cae 0,25 puntos: sin sobreajuste.
+  \item Por quintiles, predicho y observado difieren 3,6 puntos como máximo.
+\end{puntos}
+\lamina{16}{el máximo del KS y el área bajo la ROC.}
+\begin{puntos}
+  \item Los cuatro modelos quedan encimados.
+  \item KS: mayor distancia entre las acumuladas de unos y ceros.
+  \item AUC 0,739, sobre la diagonal del azar; Gini 0,477.
+\end{puntos}
+\lamina{17}{la fila $Y=1$ de test y la columna Test.}
+\begin{puntos}
+  \item Corte: tasa de unos en entrenamiento, 0,358.
+  \item Exactitud 66,1\,\%, contra 64,4 de decir siempre 0.
+  \item Detecta \textbf{71,9\,\%} de los unos; precisión 51,7\,\%.
+  \item Con 0,32 subiría la sensibilidad (78,2) y bajaría la precisión (50,0).
+\end{puntos}
+\lamina{18}{las columnas naranjas de la fila EPP.}
+\begin{puntos}
+  \item EPP: todos en un tramo, lo demás como está, se promedia y se compara.
+  \item Lectora: de 11,1 a 49,2\,\% (+38,2 puntos).
+  \item Notas: de 23,7 a 40,9\,\%; M1: de 17,4 a 49,8\,\%.
+  \item Técnico-profesional y edad pesan mucho menos.
+\end{puntos}
+\lamina{19}{la última columna.}
+\begin{puntos}
+  \item Modelo auxiliar sin tramos, solo para leer en unidades.
+  \item Por 100 puntos: Lectora +7,2 y M1 +3,6; un punto de notas, +10,9.
+  \item Técnico-profesional $-$5,7; un año más, $-$1,3.
+\end{puntos}
+\lamina{20}{modelo elegido y límites.}
+\begin{puntos}
+  \item M3 discrimina igual que los demás, con signos correctos.
+  \item Límites: KS justo, precisión baja, el 0 mezcla a quienes no postularon.
+  \item Asociaciones, no causas. Gracias.
+\end{puntos}
+
+\section*{Si se pasan de tiempo}
+
+Recorten en este orden: el detalle de los filtros (lámina 3), las cifras de
+la dependencia (lámina 7), el Top 6 (lámina 12) y los efectos de M1 y edad
+(lámina 19). No recorten signos esperados, criterio, test ni límites.
+
+\section*{Antes de grabar}
+
+\begin{itemize}[label=$\square$,noitemsep,topsep=2pt]
+  \item Cada uno ensaya su bloque una vez con reloj.
+  \item En cada pareja, uno comparte pantalla en modo presentación y pasa las láminas.
+  \item En cada cambio de turno, el que entra parte nombrando lo que sigue.
+  \item Probar que los cuatro se escuchen igual.
+  \item Grabar de corrido y revisar que no pase de 10 minutos.
+  \item El enlace abre sin pedir permiso (probarlo en una ventana privada).
+  \item Guardar el comprobante de envío.
+\end{itemize}
+
+\section*{Cuatro decisiones que los cuatro deben saber explicar}
+
+\textbf{1. La dependencia entra en la Etapa 2 y sale en la 3.} En la Etapa 2 la
+pregunta era si quedarse con ella o con el ingreso del colegio, que casi
+empataban; elegimos el dato observado. En la Etapa 3 se la mira junto a los
+puntajes: su coeficiente pasa a $-0{,}036$ ($p=0{,}105$). Lo que aportaba ya
+está en los puntajes.
+
+\textbf{2. Por qué step() deja Rinde M2.} Compara AIC: saca una variable solo
+si el estadístico de razón de verosimilitud es menor que 2 ($p$ mayor que
+0,157 aprox.). Rinde M2 tiene $p=0{,}091$, así que se queda, aunque no sea
+significativa al 5\,\% y su signo sea contrario.
+
+\textbf{3. Cómo se calcula el EPP.} Se toma la base de entrenamiento, se pone a
+todos en un mismo tramo de una variable, el resto queda como está, se predice
+y se promedia. El EPP es la resta entre los promedios de dos tramos.
+
+\textbf{4. El 0 mezcla dos cosas.} De los 108.480 ceros, 55.361 no
+postularon. Por eso el modelo distingue en parte entre postular y no postular,
+no solo entre quedar y no quedar.
+
+\section*{Preguntas que pueden hacer}
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{5.8cm}>{\raggedright\arraybackslash}p{9.7cm}}
+\toprule
+\textbf{Pregunta} & \textbf{Respuesta corta} \\
+\midrule
+\endhead
+¿Por qué los cortes de la Etapa 3 no son iguales a los de la 2? &
+En la Etapa 3 los tramos se calculan solo con entrenamiento, para que test no
+influya. Las 8 variables son las mismas. \\
+¿Por qué un signo sale contrario si el VIF es bajo? &
+Un signo contrario avisa traslape o mala tramificación. Sola, cada variable
+tiene el signo correcto; se da vuelta al entrar los puntajes. \\
+¿Por qué no usaron las 6 de mayor IV? &
+Deja la dependencia con signo contrario y no significativa. \\
+¿Qué es el KS? &
+La distancia máxima entre las distribuciones acumuladas de la probabilidad
+predicha de los unos y de los ceros. \\
+¿Qué es el Gini? & $2\times\text{AUC}-1$. \\
+¿Qué es McFadden? &
+$1-\ln L_{\text{modelo}}/\ln L_{\text{sin variables}}$. Mide ajuste, no
+cuánto ordena el modelo. \\
+¿Por qué el corte es 0,358 y no 0,32? &
+0,358 es la tasa de unos en entrenamiento, fijada de antemano. 0,32 maximiza el
+KS y daría más sensibilidad con menos precisión. \\
+¿Por qué no 0,5? &
+La tasa de unos es 35,8\,\%; con 0,5 se detectarían bastantes menos unos. \\
+¿Qué es un odds ratio de 1,45? &
+Las \emph{odds} se multiplican por 1,45; no es que la probabilidad suba
+45\,\%. \\
+¿Por qué técnico-profesional da $-5{,}3$ y $-5{,}7$? &
+La lámina 18 usa WOE con tramos; la 19, el modelo auxiliar sin tramos. \\
+¿Por qué TP y edad son positivas en WOE y negativas en la lámina 19? &
+El WOE ya trae la dirección del tramo. En unidades originales se ve que bajan
+la probabilidad. \\
+El modelo auxiliar tiene mejor Gini, ¿por qué no usarlo? &
+La ventaja es pequeña (0,485 contra 0,477) y M3 mantiene la tramificación de la
+Etapa 2. \\
+¿Es causal? & No. Son asociaciones: sirven para estimar la probabilidad. \\
+\bottomrule
+\end{longtable}
+
+\needspace{20\baselineskip}
+\section*{De dónde sale cada herramienta}
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{6.6cm}>{\raggedright\arraybackslash}p{8.9cm}}
+\toprule
+\textbf{Herramienta} & \textbf{Dónde se vio} \\
+\midrule
+\endhead
+WOE, IV y retramificación (\texttt{woebin}) &
+Clase de métodos de \emph{scoring}, clase 5 y \emph{script} German Credit. \\
+VIF con límite 2 y cociente VIF/IV & \emph{Script} German Credit. \\
+Partición 70/30 (\texttt{split\_df}) & Clase 5 y \emph{script} German Credit. \\
+Logit (\texttt{glm}) y odds ratios & Clases de respuesta binaria y ayudantía 2. \\
+Tres modelos, stepwise por AIC, BIC & Clase 5 y \emph{script} German Credit. \\
+Juicio experto para M3 & Clase 5. \\
+Control de signos & Clase de métodos de \emph{scoring} (diap. 55). \\
+KS, ROC, AUC y Gini (\texttt{perf\_eva}) &
+Clase de \emph{scoring}, clase 5 y \emph{script}. \\
+Pseudo $R^2$ de McFadden & Ayudantía 2. \\
+Calibración por quintiles & La pidió el ayudante. \\
+Matriz de confusión y corte en la tasa media &
+Respuesta binaria (diap. 52) y \emph{script} German Credit. \\
+Efecto parcial promedio & Clase de respuesta binaria (diap. 45). \\
+Efecto marginal promedio (\texttt{avg\_slopes}) & Ayudantía 2. \\
+\bottomrule
+\end{longtable}
+
+\end{document}

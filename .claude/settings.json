@@ -4,7 +4,11 @@
       "C:/Proyecto Metodologia de estudio"
     ],
     "deny": [
-      "mcp__computer-use"
+      "mcp__computer-use",
+      "mcp__Claude_Browser",
+      "mcp__claude-in-chrome",
+      "mcp__217d8f9e-038b-40b6-b40e-2c5871c08d3e",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c"
     ]
   },
   "model": "sonnet",

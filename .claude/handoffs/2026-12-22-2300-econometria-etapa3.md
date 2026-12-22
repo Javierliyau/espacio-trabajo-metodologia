@@ -8,7 +8,7 @@ Entregar Etapa 3 de Econometría II y un video de las etapas 2+3. Sesión hija d
 
 ## Hecho en esta sesión
 - Script sin `#` salvo 3 líneas de encabezado, `econometria_etapa3_codigo.R`; corre solo y da los mismos resultados.
-- PPT Etapa 3 renumerado 1-11; guiones para leer tal cual, uno por etapa (Ana 1-5 y David 6-10; Javier 1-5 y Benjamín 6-11); 4:24 + 4:50 estimado.
+- PPT Etapa 3 renumerado 1-11; guiones para leer tal cual, uno por etapa (Ana 1-5 y David 6-10; Javier 1-5 y Benjamín 6-11); 4:24 + 5:22 estimado.
 - Zip y carpeta de entrega actualizados.
 
 ## Decisiones tomadas (no re-litigar)
@@ -18,10 +18,13 @@ Entregar Etapa 3 de Econometría II y un video de las etapas 2+3. Sesión hija d
 - No subir, enviar ni contactar a nadie; no editar CLAUDE.md, .claude/ ni datos/agenda del PROYECTO.
 
 ## Próximo paso exacto
-Esperar si el usuario quiere dejar el PPT como está (recomendado) o agregar una frase de conclusión en las láminas 3, 8, 9 y 10 (fuente `laminas_etapa3.tex`; luego rehacer pptx, PDFs y zip).
+Nada pendiente de este lado. PPT final: conclusiones en láminas 3, 9 y 10; se arregló que 5, 8 y 10 ocultaban una frase (beamer la tomaba como subtítulo; va \relax antes). Guiones 4:24 + 5:22 = 9:46.
+
+Script rehecho solo con funciones de clase/LPE/Etapa 2 (lapply, sapply, do.call, cut, plot); mismos números; gráfico ahora es plot base (informe y láminas conservan el de barras). Zip actualizado.
 
 ## Pendientes
-- Usuario: borrar `guion_video.pdf` del Drive, subir los archivos del zip (sin `para grabar`), ensayar con reloj, grabar y entregar.
+- Drive revisado el 22-12 ~20:30 (comparado por tamaño): usuario debe reemplazar econometria_etapa3_codigo.R, mover laminas_video_etapas_2_y_3.pdf de la carpeta Etapa 2 a la principal, sacar los dos guion_*.pdf (recomendado) y subir econometria.Rproj.
+- Usuario: ensayar con reloj, grabar y entregar (mié 23-12).
 - Sesión madre: anotar en la agenda.
 
 ## Leer primero

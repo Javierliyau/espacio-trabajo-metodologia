@@ -44,12 +44,12 @@ Como usamos WOE, todos los coeficientes deberían salir positivos."""),
 ("Javier", "Tres modelos", """Comparamos tres modelos.
 M1 tiene las 8 variables. M2 sale de un stepwise, por AIC, que saca solamente la beca BEA y deja siete. Y M3 lo armamos con juicio experto, con cinco: Lectora, Matemática 1, notas, técnico profesional y edad.
 El de las seis con mayor Information Value es solo una referencia.
-En naranjo están los problemas: signos al revés o variables no significativas."""),
+En naranjo están los problemas: signos al revés o variables no significativas. M3 es el único que no tiene ninguno."""),
 ("Javier", "Por qué salen tres variables", """¿Por qué dejamos fuera la dependencia, la beca BEA y Matemática 2?
 Solas funcionan bien, pero al agregar los puntajes caen casi a cero o quedan negativas. O sea, lo que aportaban ya está en los puntajes.
 La dependencia la defendimos en la Etapa 2, pero con los puntajes dentro del modelo ya no suma.
 El stepwise mantiene Matemática 2 porque decide por AIC y no por el valor p. Una posible explicación de su signo es que quienes la rinden postulan a carreras más selectivas, pero es una hipótesis."""),
-("Javier", "Selección del modelo", """Para elegir miramos ajuste, capacidad de ordenar y signos.
+("Javier", "Selección del modelo", """El criterio fue mayor KS y Gini. Si el Gini difiere en menos de 2 puntos, gana el que tiene menos variables, con signos correctos y significativas.
 En KS y en Gini los cuatro modelos empatan, y el pseudo R cuadrado de McFadden también es casi igual, cerca de 0,14.
 Pero M3 tiene el menor BIC y es el único sin signos contrarios y con todas sus variables significativas. Por eso lo elegimos.
 Ahora Benjamín muestra cómo funciona en test."""),
@@ -58,15 +58,16 @@ El Gini cae solo 0,25 puntos respecto del entrenamiento, así que no hay sobreaj
 Y por quintiles, lo predicho y lo observado difieren como máximo 3,6 puntos."""),
 ("Benjamín", "Curvas KS y ROC", """En las curvas, los modelos quedan uno encima del otro.
 El KS es la mayor distancia entre las acumuladas de los unos y de los ceros. Y en la curva ROC, el área es 0,739, bastante mejor que elegir al azar. Eso equivale a un Gini de 0,477."""),
-("Benjamín", "Matriz de confusión", """En la matriz de confusión, el corte es la proporción de unos en entrenamiento, 0,358.
+("Benjamín", "Matriz de confusión", """En la matriz de confusión, el corte es la proporción de unos en entrenamiento, 0,358, en vez de 0,5.
 Acertamos el 66,1 por ciento de los casos y detectamos al 71,9 por ciento de quienes sí quedan, con una precisión de 51,7.
 Predecir siempre un cero acertaría un 64,4, pero no encontraría a nadie.
 Bajar el corte a 0,32 detectaría más, pero con menos precisión."""),
 ("Benjamín", "Efecto parcial promedio", """¿Cuánto pesa cada variable? Ponemos a todos en un mismo tramo y promediamos la probabilidad.
 En Lectora, pasar del primer al último tramo la sube 38,2 puntos; en Matemática 1, 32,3; y en notas, 17,2.
-El técnico profesional y la edad la bajan bastante menos."""),
+El técnico profesional y la edad la bajan bastante menos. O sea, lo que más mueve la probabilidad son Lectora y Matemática 1."""),
 ("Benjamín", "Odds ratios y efectos marginales", """En unidades normales, con un modelo auxiliar, 100 puntos más en Lectora suben la probabilidad en 7,2 puntos, y en Matemática 1, en 3,6. Un punto más de promedio de notas la sube 10,9.
-Venir de un técnico profesional la baja 5,7, y un año más de edad, 1,3."""),
+Venir de un técnico profesional la baja 5,7, y un año más de edad, 1,3.
+En odds ratio, 100 puntos más en Lectora multiplican las chances por 1,45. En resumen, puntajes y notas las suben; técnico profesional y edad las bajan."""),
 ("Benjamín", "Conclusión y límites", """Para cerrar, elegimos M3, con un KS de 35,1 por ciento y un Gini de 0,477.
 Sus límites: el KS pasa por poco, la precisión es moderada y entre los ceros hay personas que ni postularon. Además, son asociaciones, no causas.
 Muchas gracias."""),

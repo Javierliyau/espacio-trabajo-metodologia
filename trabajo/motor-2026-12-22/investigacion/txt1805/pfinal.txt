@@ -1,0 +1,728 @@
+Practice Final 
+18.05, Spring 2022 
+The test is divided into two parts. The first part is a series of concept questions. You don’t 
+need to show any work on this part. The second part consists of standard problems. You 
+need to show your work on these. 
+Concept Problem 1. Which of the following represents a valid probability table? 
+(i) 
+outcomes 
+1
+2
+3
+4
+5 
+probability 
+1/5 
+1/5 
+1/5 
+1/5 
+1/5 
+(ii) 
+outcomes 
+1
+2
+3 
+4 
+5 
+probability 
+1/2 
+1/5 
+1/10 
+1/10 
+1/10 
+Circle the best choice: 
+A. (i) 
+B. (ii) 
+C. (i) and (ii) 
+D. Not enough information 
+Concept Problem 2. 
+True or false: Setting the prior probability of a hypothesis to 0 
+means that no amount of data will make the posterior probability of that hypothesis the 
+maximum over all hypotheses. 
+Circle one: True 
+False 
+Concept Problem 3. 
+True or false: It is okay to have a prior that depends on more 
+than one unknown parameter. 
+Circle one: True 
+False 
+Concept Problem 4. Data is drawn from a normal distribution with unknown mean 𝜇. 
+We make the following hypotheses: 
+𝐻0: 𝜇 = 1 
+and 
+𝐻𝐴: 𝜇 > 1. 
+For (i)-(iii) circle the correct answers: 
+(i) Is 𝐻0 a simple or composite hypothesis? 
+Simple 
+Composite 
+(ii) Is 𝐻𝐴 a simple or composite hypothesis? 
+Simple 
+Composite 
+(iii) Is 𝐻𝐴 a one or two-sided? 
+One-sided 
+Two-sided 
+Concept Problem 5. 
+If the original data has 𝑛 points then a bootstrap sample should 
+have 
+A. Fewer points than the original because there is less information in the sample than in 
+the underlying distribution. 
+B. The same number of points as the original because we want the bootstrap statistic to 
+mimic the statistic on the original data. 
+C. Many more points than the original because we have the computing power to handle a 
+lot of data. 
+Circle the best answer: 
+A
+B
+C. 
+Concept Problem 6. 
+In 3 tosses of a coin which of following equals the event “exactly 
+two heads”? 
+1 
+Practice Final, Spring 2022 
+2 
+𝐴 = {𝑇𝐻𝐻, 𝐻𝑇𝐻, 𝐻𝐻𝑇, 𝐻𝐻𝐻} 
+𝐵 = {𝑇𝐻𝐻, 𝐻𝑇𝐻, 𝐻𝐻𝑇} 
+𝐶 = {𝐻𝑇𝐻, 𝑇𝐻𝐻} 
+Circle the best answer: 
+A 
+B 
+C 
+B and C 
+Concept Problem 7. 
+These questions all refer to the following figure. For each one 
+circle the best answer. 
+𝐴1
+𝐴2
+𝐵1
+𝐵2
+𝐵1
+𝐵2
+𝐶1
+𝐶2
+𝐶1
+𝐶2
+𝐶1
+𝐶2
+𝐶1
+𝐶2
+𝑥
+𝑦
+𝑧
+(i) The probability 𝑥 represents 
+A. 𝑃 (𝐴1) B. 𝑃 (𝐴1|𝐵2) C. 𝑃 (𝐵2|𝐴1) D. 𝑃 (𝐶1|𝐵2 ∩ 𝐴1). 
+(ii) The probability 𝑦 represents 
+A. 𝑃 (𝐵2) B. 𝑃 (𝐴1|𝐵2) C. 𝑃 (𝐵2|𝐴1) D. 𝑃 (𝐶1|𝐵2 ∩ 𝐴1). 
+(iii) The probability 𝑧 represents 
+A. 𝑃 (𝐶1) B. 𝑃 (𝐵2|𝐶1) C. 𝑃 (𝐶1|𝐵2) D. 𝑃 (𝐶1|𝐵2 ∩ 𝐴1). 
+(iv) The circled node represents the event 
+A. 𝐶1 
+B. 𝐵2 ∩ 𝐶1 
+C. 𝐴1 ∩ 𝐵2 ∩ 𝐶1 
+D. 𝐶1|𝐵2 ∩ 𝐴1. 
+Concept Problem 8. The graphs below give the pmf for 3 random variables. 
+𝑥
+1
+2
+3
+4
+5
+(A)
+𝑥
+1
+2
+3
+4
+5
+(B)
+𝑥
+1
+2
+3
+4
+5
+(C)
+Circle the answer that orders the graphs from smallest to biggest standard deviation. 
+ABC 
+ACB 
+BAC 
+BCA 
+CAB 
+CBA 
+Concept Problem 9. Suppose you have $100 and you need $1000 by tomorrow morning. 
+Your only way to get the money you need is to gamble. If you bet $k, you either win $k 
+with probability 𝑝 or lose $k with probability 1 − 𝑝. Here are two strategies: 
+Maximal strategy: Bet as much as you can, up to what you need, each time. 
+Minimal strategy: Make a small bet, say $10, each time. 
+Suppose 𝑝 = 0.8. 
+Circle the better strategy: 
+Maximal 
+2. Minimal 
+Concept Problem 10. 
+Consider the following joint pdf’s for the random variables 𝑋 
+Practice Final, Spring 2022 
+3 
+and 𝑌 . Circle the ones where 𝑋 and 𝑌 are independent and cross out the other ones. 
+A. 𝑓(𝑥, 𝑦) = 4𝑥2𝑦3 
+B. 𝑓(𝑥, 𝑦) = 1
+2(𝑥3𝑦+ 𝑥𝑦3). 
+C. 𝑓(𝑥, 𝑦) = 6𝑒−3𝑥−2𝑦 
+Concept Problem 11. 
+Suppose 𝑋 ∼ Bernoulli(𝜃) where 𝜃 is unknown. Which of the 
+following is the correct statement? 
+A. The random variable is discrete, the space of hypotheses is discrete. 
+B. The random variable is discrete, the space of hypotheses is continuous. 
+C. The random variable is continuous, the space of hypotheses is discrete. 
+D. The random variable is continuous, the space of hypotheses is continuous. 
+Circle the letter of the correct statement: 
+A
+B
+C
+D 
+Concept Problem 12. Let 𝜃 be the probability of heads for a bent coin. Suppose your 
+prior 𝑓(𝜃) is Beta(6, 8). Also suppose you flip the coin 7 times, getting 2 heads and 5 tails. 
+What is the posterior pdf 𝑓(𝜃|𝑥)? Circle the best answer. 
+A. Beta(2,5) 
+B. Beta(3,6) 
+C. Beta(6,8) 
+D. Beta(8,13) 
+E. Not enough information to say 
+Concept Problem 13. 
+Suppose the prior has been set. Let 𝑥1 and 𝑥2 be two sets of 
+data. Circle true or false for each of the following statements. 
+A. If 𝑥1 and 𝑥2 have the same likelihood function then they result in the same posterior. True 
+False 
+B. If 𝑥1 and 𝑥2 result in the same posterior then they have the same likelihood function. True 
+False 
+C. If 𝑥1 and 𝑥2 have proportional likelihood functions then they result in the same True 
+False 
+posterior. 
+Concept Problem 14. 
+Each day Jane arrives 𝑋 hours late to class, with 𝑋 ∼ 
+uniform(0, 𝜃). Jon models his initial belief about 𝜃 by a prior pdf 𝑓(𝜃). After Jane ar­
+rives 𝑥 hours late to the next class, Jon computes the likelihood function 𝑓(𝑥|𝜃) and the 
+posterior pdf 𝑓(𝜃|𝑥). 
+Circle the probability computations a frequentist would consider valid. Cross out the others. 
+A. prior 
+B. posterior 
+C. likelihood 
+Concept Problem 15. 
+Suppose we run a two-sample 𝑡-test for equal means with 
+significance level 𝛼 = 0.05. If the data implies we should reject the null hypothesis, then 
+the odds that the two samples come from distributions with the same mean are (circle the 
+best answer) 
+A. 19/1 
+B. 1/19 
+C. 20/1 
+D. 1/20 
+E. unknown 
+Concept Problem 16. 
+Consider the following statements about a 95% confidence 
+interval for a parameter 𝜃. 
+{
+{
+{
+{
+4 
+Practice Final, Spring 2022 
+A. 𝑃 (𝜃0 is in the CI | 𝜃 = 𝜃0) ≥ 0.95 
+B. 𝑃 (𝜃0 is in the CI ) ≥ 0.95 
+C. An experiment produces the CI [−1, 1.5]: 𝑃 (𝜃 is in [−1, 1.5] | 𝜃 = 0) ≥ 0.95 
+Circle the letter of each correct statement and cross out the others: 
+A
+B
+C 
+Problem 17. (a) Let 𝐴 and 𝐵 be two events. Suppose that the probability that neither 
+event occurs is 3/8. What is the probability that at least one of the events occurs? 
+(b) Let 𝐶 and 𝐷 be two events. Suppose 𝑃(𝐶) = 0.5, 𝑃 (𝐶∩𝐷) = 0.2 and 𝑃((𝐶∪𝐷)𝑐) = 0.4. 
+What is 𝑃 (𝐷)? 
+Problem 18. An urn contains 3 orange balls and 2 blue balls. A ball is drawn. If the ball 
+is orange, it is kept out of the urn and a second ball is drawn from the urn. If the ball is 
+blue, then it is put back in the urn and an orange ball is added to the urn. Then a second 
+ball is drawn from the urn. 
+(a) What is the probability that both balls drawn are orange? 
+(b) If the second drawn ball is orange, what is the probability that the first drawn ball was 
+blue? 
+Problem 19. You roll a fair six sided die repeatedly until the sum of all numbers rolled 
+is greater than 6. Let 𝑋 be the number of times you roll the die. Let 𝐹 be the cumulative 
+distribution function for 𝑋. Compute 𝐹 (1), 𝐹 (2), and 𝐹 (7). 
+Problem 20. A test is graded on the scale 0 to 1, with 0.55 needed to pass. 
+Student scores are modeled by the following density: 
+⎧4𝑥 
+for 0 ≤ 𝑥 ≤ 1/2
+{
+𝑓(𝑥) = 
+4 − 4𝑥 
+for 1/2 ≤ 𝑥 ≤ 1
+⎨
+{0 
+otherwise
+⎩ 
+(a) What is the probability that a random student passes the exam? 
+(b) What score is the 87.5 percentile of the distribution? 
+Problem 21. Suppose 𝑋 is a random variable with cdf 
+⎧0 
+for 𝑥 < 0
+{
+𝐹 (𝑥) = 
+𝑥(2 − 𝑥) 
+for 0 ≤ 𝑥 ≤ 1
+⎨
+{
+⎩1 
+for 𝑥 > 1 
+(a) Find 𝐸[𝑋]. 
+(b) Find 𝑃 (𝑋 < 0.4). 
+5 
+Practice Final, Spring 2022 
+Problem 22. 
+Compute the mean and variance of a random variable whose distribution 
+is uniform on the interval [𝑎, 𝑏]. 
+It is not enough to simply state these values. You must give the details of the computation. 
+Problem 23. Defaulting on a loan means failing to pay it back on time. The default rate 
+among MIT students on their student loans is 1%. As a project you develop a test to predict 
+which students will default. Your test is good but not perfect. It gives 4% false positives, 
+i.e. prediciting a student will default who in fact will not. If has a 0% false negative rate, 
+i.e. prediciting a student won’t default who in fact will. 
+(a) Solution: Suppose a random student tests positive. What is the probability that he 
+will truly default. 
+(b) Solution: Someone offers to bet me the student in part (a) won’t default. They want 
+me to pay them $100 if the student doesn’t default and they’ll pay me $400 if the student 
+does default. Is this a good bet for me to take? 
+Problem 24. 
+Data was taken on height and weight from the entire population of 700 
+mountain gorillas living in the Democratic Republic of Congo: 
+ht\wt 
+light 
+average 
+heavy 
+short 
+170 
+70 
+30 
+tall 
+85 
+190 
+155 
+Let 𝑋 encode the weight, taking the values of a randomly chosen gorilla: 0, 1, 2 for light, 
+average, and heavy respectively. 
+Likewise, let 𝑌 encode the height, taking values 0 and 1 for short and tall respectively. 
+(a) Determine the joint pmf of 𝑋 and 𝑌 and the marginal pmf’s of 𝑋 and of 𝑌 . 
+(b) Are 𝑋 and 𝑌 independent? 
+(c) Find the covariance of 𝑋 and 𝑌 . 
+For this part, you need a numerical (no variables) expression, but you can leave it uneval­
+uated. 
+(d) Find the correlation of 𝑋 and 𝑌 . 
+For this part, you need a numerical (no variables) expression, but you can leave it uneval­
+uated. 
+Problem 25. A political poll is taken to determine the fraction 𝑝 of the population that 
+would support a referendum requiring all citizens to be fluent in the language of probability 
+and statistics. 
+(a) Assume 𝑝 = 0.5. Use the central limit theorem to estimate the probability that in a 
+poll of 25 people, at least 14 people support the referendum. 
+Your answer to this problem should be a decimal. 
+(b) With 𝑝 unknown and 𝑛 the number of random people polled, let 𝑋𝑛 be the fraction 
+of the polled people who support the referendum. 
+What is the smallest sample size 𝑛 in order to have a 90% confidence that 𝑋𝑛 is within 
+0.01 of the true value of 𝑝? 
+6 
+Practice Final, Spring 2022 
+Your answer to this problem should be an integer. 
+Problem 26. 
+Suppose a researcher collects 𝑥1, … , 𝑥𝑛 i.i.d. measurements of the back­
+ground radiation in Boston. Suppose also that these observations follow a Rayleigh distri­
+bution with parameter 𝜏, with pdf given by 
+𝑓(𝑥) = 𝑥𝜏e− 1
+2 𝜏𝑥2. 
+Find the maximum likelihood estimate for 𝜏. 
+Problem 27. 
+Bivariate data (4, 10), (−1, 3), (0, 2) is assumed to arise from the model 
+𝑦𝑖 = 𝑏|𝑥𝑖 − 3| + 𝑒𝑖, where 𝑏 is a constant and 𝑒𝑖 are independent random variables. 
+(a) What assumptions are needed on 𝑒𝑖 so that it makes sense to do a least squares fit of 
+a curve 𝑦 = 𝑏|𝑥−3| to the data? 
+(b) Given the above data, determine the least squares estimate for 𝑏. 
+For this problem we want you to calculate all the way to a fraction 𝑏 = 𝑠
+𝑟 , where 𝑟 and 𝑠 
+are integers. 
+Problem 28. Taxi problem Data is collected on the time between arrivals of consecutive 
+taxis at a downtown hotel. We collect a data set of size 45 with sample mean 𝑥 = 5.0 and 
+sample standard deviation 𝑠 = 4.0. 
+(a) Assume the data follows a normal random variable. 
+(i) Find an 80% confidence interval for the mean 𝜇 of 𝑋. 
+(ii) Find an 80% 𝜒2-confidence interval for the variance? 
+(b) Now make no assumptions about the distribution of of the data. By bootstrapping, we 
+generate 500 values for the average inter-arrival time 𝑥∗ . The smallest and largest 150 are 
+written in non-decreasing order on the next page. 
+Use this data to find an 80% percentile bootstrap confidence interval for 𝜇. 
+(c) We suspect that the time between taxis is modeled by an exponential distribution, not 
+a normal distribution. In this case, are the approaches in the earlier parts justified? 
+(d) When might method (b) be preferable to method (a)? 
+The 150 smallest and 150 largest values of 𝑥∗ for taxi problem are given in the following 
+table. 
+7 
+Practice Final, Spring 2022 
+1- 10 
+4.466 
+4.506 
+4.509 
+4.515 
+4.578 
+4.597 
+4.618 
+4.635 
+4.653 
+4.664 
+11- 20 
+4.670 
+4.672 
+4.685 
+4.696 
+4.703 
+4.707 
+4.713 
+4.721 
+4.727 
+4.727 
+21- 30 
+4.729 
+4.731 
+4.738 
+4.738 
+4.740 
+4.743 
+4.744 
+4.745 
+4.751 
+4.752 
+31- 40 
+4.759 
+4.760 
+4.768 
+4.774 
+4.775 
+4.777 
+4.778 
+4.780 
+4.784 
+4.784 
+41- 50 
+4.787 
+4.789 
+4.789 
+4.790 
+4.791 
+4.791 
+4.792 
+4.796 
+4.800 
+4.800 
+51- 60 
+4.800 
+4.802 
+4.805 
+4.807 
+4.808 
+4.808 
+4.811 
+4.812 
+4.812 
+4.817 
+61- 70 
+4.818 
+4.818 
+4.819 
+4.821 
+4.821 
+4.822 
+4.824 
+4.825 
+4.826 
+4.830 
+71- 80 
+4.830 
+4.834 
+4.836 
+4.837 
+4.837 
+4.838 
+4.838 
+4.840 
+4.840 
+4.841 
+81- 90 
+4.841 
+4.841 
+4.842 
+4.843 
+4.844 
+4.844 
+4.845 
+4.845 
+4.846 
+4.846 
+91- 100 
+4.847 
+4.848 
+4.849 
+4.849 
+4.850 
+4.852 
+4.852 
+4.854 
+4.855 
+4.855 
+101- 110 
+4.856 
+4.858 
+4.858 
+4.858 
+4.862 
+4.863 
+4.865 
+4.865 
+4.866 
+4.866 
+111- 120 
+4.867 
+4.869 
+4.871 
+4.872 
+4.876 
+4.876 
+4.876 
+4.877 
+4.877 
+4.881 
+121- 130 
+4.882 
+4.886 
+4.886 
+4.886 
+4.888 
+4.889 
+4.891 
+4.892 
+4.892 
+4.893 
+131- 140 
+4.895 
+4.897 
+4.897 
+4.897 
+4.898 
+4.899 
+4.901 
+4.902 
+4.902 
+4.903 
+141- 150 
+4.903 
+4.904 
+4.905 
+4.905 
+4.905 
+4.907 
+4.907 
+4.907 
+4.907 
+4.907 
+351-360 
+5.073 
+5.074 
+5.075 
+5.075 
+5.077 
+5.077 
+5.077 
+5.077 
+5.078 
+5.079 
+361-370 
+5.079 
+5.079 
+5.080 
+5.081 
+5.081 
+5.082 
+5.083 
+5.084 
+5.085 
+5.085 
+371-380 
+5.087 
+5.087 
+5.088 
+5.091 
+5.091 
+5.091 
+5.092 
+5.092 
+5.093 
+5.093 
+381-390 
+5.094 
+5.094 
+5.096 
+5.097 
+5.100 
+5.100 
+5.101 
+5.101 
+5.102 
+5.103 
+391-400 
+5.104 
+5.104 
+5.106 
+5.106 
+5.108 
+5.108 
+5.108 
+5.108 
+5.108 
+5.110 
+401-410 
+5.110 
+5.111 
+5.112 
+5.112 
+5.112 
+5.112 
+5.113 
+5.114 
+5.114 
+5.115 
+411-420 
+5.118 
+5.122 
+5.122 
+5.123 
+5.127 
+5.129 
+5.129 
+5.132 
+5.134 
+5.134 
+421-430 
+5.134 
+5.135 
+5.136 
+5.136 
+5.137 
+5.140 
+5.141 
+5.142 
+5.142 
+5.143 
+431-440 
+5.143 
+5.145 
+5.146 
+5.147 
+5.147 
+5.148 
+5.151 
+5.151 
+5.154 
+5.155 
+441-450 
+5.156 
+5.162 
+5.163 
+5.164 
+5.164 
+5.165 
+5.166 
+5.168 
+5.169 
+5.169 
+451-460 
+5.170 
+5.172 
+5.172 
+5.175 
+5.178 
+5.179 
+5.180 
+5.181 
+5.182 
+5.182 
+461-470 
+5.182 
+5.186 
+5.195 
+5.202 
+5.202 
+5.205 
+5.206 
+5.210 
+5.216 
+5.219 
+471-480 
+5.220 
+5.220 
+5.221 
+5.222 
+5.224 
+5.225 
+5.232 
+5.232 
+5.236 
+5.236 
+481-490 
+5.243 
+5.244 
+5.245 
+5.251 
+5.253 
+5.258 
+5.261 
+5.263 
+5.266 
+5.273 
+491-500 
+5.274 
+5.288 
+5.288 
+5.291 
+5.307 
+5.312 
+5.314 
+5.316 
+5.348 
+5.488 
+Problem 29. 
+Note. In this problem the geometric(𝑝) distribution is defined as the 
+total number of trials to the first failure (the value includes the failure), where 𝑝 is the 
+probabilitiy of success. 
+(a) What sample statistic would you use to estimate 𝑝? 
+(b) Describe how you would use the parametric bootstrap to estimate a 95% basic confidence 
+interval for 𝑝. You can be brief, but you should give careful step-by-step instructions. 
+Problem 30. You independently draw 100 data points from a normal distribution. 
+(a) Suppose you know the distribution is N(𝜇, 4) (4 = 𝜎2) and you want to test the null 
+hypothesis 𝐻0 ∶𝜇= 3 against the alternative hypothesis 𝐻𝐴 ∶𝜇≠3. 
+If you want a significance level of 𝛼 = 0.05. What is your rejection region? 
+You must clearly state what test statistic you are using. 
+(b) Suppose the 100 data points have sample mean 5. What is the 𝑝-value for this data? 
+8 
+Practice Final, Spring 2022 
+Should you reject 𝐻0? 
+(c) Determine the power of the test using the alternative 𝐻𝐴 ∶𝜇= 4. 
+Problem 31. Suppose that you have molecular type with unknown atomic mass 𝜃. You 
+have an atomic scale with normally-distributed error of mean 0 and variance 0.5. 
+(a) Suppose your prior on the atomic mass is N(80, 4). If the scale reads 85, what is your 
+posterior pdf for the atomic mass? 
+(b) With the same prior as in part (a), compute the smallest number of measurements 
+needed so that the posterior variance is less than 0.01. 
+Problem 32. 
+Your friend grabs a die at random from a drawer containing two 6-sided 
+dice, one 8-sided die, and one 12-sided die. She rolls the die once and reports that the result 
+is 7. 
+(a) Make a discrete Bayes table showing the prior, likelihood, and posterior for the type of 
+die rolled given the data. 
+(b) What are your posterior odds that the die has 12 sides? 
+(c) Given the data of the first roll, what is your probability that the next roll will be a 7? 
+MIT OpenCourseWare 
+https://ocw.mit.edu 
+18.05 Introduction to Probability and Statistics 
+Spring 2022 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

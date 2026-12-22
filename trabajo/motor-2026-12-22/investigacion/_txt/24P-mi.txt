@@ -1,0 +1,786 @@
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 1 of 14 
+INGENIERÍA COMERCIAL 
+PAUTA MICROECONOMÍA 
+ 
+Sección I     Verdadero y Falso    30 minutos 
+Sección II Ensayo        30 minutos 
+Sección III   Modelo              30 minutos 
+Total                100 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Marque su selección únicamente en la Hoja de Respuestas.  
+Cada respuesta correcta vale 1 punto y cada respuesta incorrecta resta 1 
+punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+PREGUNTA 1                                                                                                       
+ 
+Un individuo tiene preferencias por los bienes 𝑋 e 𝑌  del tipo Cobb-Douglas 𝑈 = 𝑋𝛼𝑌𝛽, 
+y un ingreso 𝐼 disponible para comprar los bienes cuyos precios son 𝑃𝑋 y 𝑃𝑌  
+respectivamente. A partir del análisis del comportamiento óptimo del consumidor, 
+evalúe la veracidad de las siguientes afirmaciones estableciendo si son verdaderas o 
+falsas: 
+ 
+1.1  El gasto en los bienes 𝑋 e 𝑌 será igual solo si 𝛼 = 𝛽. 
+ 
+1.2  A través de las expresiones algebraicas de las demandas marshallianas se observa 
+claramente que ambos bienes son normales. 
+ 
+1.3  Si sube el precio del bien 𝑌 en 10%, la cantidad demandada del bien 𝑋 aumenta en 
+más del 10%. 
+ 
+1.4  La relación de consumo de 𝑋 e 𝑌 (es decir X/Y),  será constante cuando aumente el 
+ingreso solo si 𝛼 = 𝛽. 
+ 
+SOLUCIÓN: 
+ 
+1.1  Verdadero. La búsqueda de maximización de bienestar lleva al individuo a 
+maximizar su utilidad sujeto a su restricción presupuestaria: 𝑀𝑎𝑥 𝐿 = 𝑋𝛼𝑌𝛽 −
+ 𝜆(𝐼 − 𝑃𝑋𝑋 − 𝑃𝑌𝑌). 
+Las CPO de ejercicio llevan a que 𝑃𝑋𝑋 ∙
+𝛼
+𝛽 = 𝑃𝑌𝑌. 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 2 of 14 
+Con esta información se obtiene que si 𝛼 = 𝛽 el gasto en ambos bienes será el 
+mismo. 
+ 
+1.2  Verdadero. Un bien normal se define como aquel que al aumentar el ingreso 
+disponible aumenta su consumo. Las demandas marshallianas de los bienes son  
+𝑋 =
+𝛽
+𝛼+𝛽 ∙
+𝐼
+𝑃𝑋
+, y 𝑌 =
+𝛼
+𝛼+𝛽 ∙
+𝐼
+𝑃𝑌
+. En ambos casos se observa que al aumentar el ingreso 
+el consumo del bien aumentará. Por lo tanto, ambos bienes son normales. 
+ 
+1.3  Falso. Dado que la demanda marshalliana del bien 𝑋  es 𝑋 =
+𝛽
+𝛼+𝛽 ∙
+𝐼
+𝑃𝑋
+, se observa 
+que esta NO depende del precio del 𝑌, de modo que al cambiar el precio del bien 𝑌, 
+el consumo del bien 𝑋 no se ve alterado. 
+ 
+1.4  Falso. Dadas las demandas marshallianas de los bienes, se tendrá que la razón de 
+consumo será  
+𝑋
+𝑌 =
+𝛽
+𝛼+𝛽∙ 𝐼
+𝑃𝑋
+𝛼
+𝛼+𝛽∙ 𝐼
+𝑃𝑌
+=
+𝛽
+𝛼 ∙
+𝑃𝑌
+𝑃𝑋
+ , lo cual NO depende del ingreso.  
+ 
+PREGUNTA 2                                                                                                                
+ 
+Galletas y Cookies son dos e mpresas que venden productos homogéneos y compiten en 
+precios. La demanda viene dada por 𝐷(𝑝) = 1000 − 𝑝, y los consumidores comprarán a la 
+firma que vende al menor precio. En el caso que ambas empresas vendan al mismo precio, 
+asumiremos que la mitad de los consumidores comprarán a cada firma. Suponga que el costo 
+marginal de cada firma es constante e igual a $20. 
+ 
+Evalúe la veracidad de las siguientes afirmaciones estableciendo si son verdaderas o falsas: 
+ 
+2.1 El equilibrio de Bertrand en precios, si las firmas eligen precios de forma 
+simultánea y juegan solo una vez, es 𝑝 = 20. 
+ 
+2.2 Suponga que el juego se repite y se juega dos veces. Sea 0 < 𝛿 < 1, el factor de 
+descuento de las firmas. El equilibrio se este juego repetido es 𝑝 = 20. 
+ 
+2.3 Suponga que el juego se repite infinitas veces y los jugadores utilizan una estrategia 
+de castigo tipo gatillo. El factor de descuento que hace sostenible un equilibrio 
+colusivo es 𝛿 < 1/2. 
+ 
+2.4 Suponga ahora que Galletas y Cookies producen galletas de navidad, un producto 
+que se vende solo durante los últimos 3 meses del año . Si definimos un periodo 
+como un trimestre, las empresas interactúan cada 4 periodos, lo que haría que la 
+colusión sea más difícil.  
+ 
+SOLUCIÓN: 
+ 
+2.1  Verdadero. Es un equilibrio de Nash fijar el precio igual al costo marginal 
+(P=CMg=20). Es un equilibrio de Nash porque, en esta situación, ninguna empresa 
+tiene incentivos para desviarse. Si una empresa intentara bajar el precio para 
+capturar todo el mercado, incurriría en pérdidas, lo que la disuade de hacerlo. 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 3 of 14 
+2.2  Verdadero. Aunque el juego se repite, al jugarse un número finito de veces, el 
+equilibrio sigue siendo fijar el precio en p = 20. Utilizando un razonamiento de 
+inducción hacia atrás, se concluye que no hay incentivos para desviarse en ninguna 
+de las etapas del juego. 
+ 
+2.3  Falso. El factor de descuento debe cumplir: 
+𝛿 > 𝜋𝐷 − 𝜋𝐶
+𝜋𝐷 − 𝜋𝐵 
+En este caso sabemos que, si ambas firmas se coluden, actuarán como un monopolio 
+y se repartirán equitativamente las ganancias, por lo que 𝜋𝐶 =
+𝜋𝑚
+2 . Por otra parte, 
+si una de las firmas se desvía se comportará como un monopolio, por lo tanto, el 
+beneficio de desviarse corresponde a 𝜋𝐷 = 𝜋𝑚. Si las firmas compiten estarán 
+compitiendo a la Bertrand, por lo que su precio será igual al costo marginal, y sus 
+beneficios serán 0, lo que corresponde a 𝜋𝐵 = 0. Por último, si las firmas cooperar, 
+se podrán repartir el beneficio monopólico entre ambas, por lo que 𝜋𝐶 =
+𝜋𝑚
+2 . 
+ 
+Reemplazando los valores en la fórmula tendremos: 
+𝛿 >
+𝜋𝑚 −
+𝜋𝑚
+2
+𝜋𝑚 − 0  
+𝛿 > 1
+2 
+ 
+Por lo tanto, el factor de descuento que permite el acuerdo colusivo a través del 
+tiempo es aquel que satisface  𝛿 > 1/2. 
+ 
+2.4 Verdadero. Debido a que el producto solo se vende durante los últimos 3 meses del 
+año, y las empresas interactúan cada 4 periodos (un año completo), la colusión se 
+vuelve más difícil. Esto se debe a que, en lugar de tener interacciones continuas y 
+frecuentes, las em presas solo tienen la oportunidad de coludir en un periodo 
+específico del año. La menor frecuencia de interacciones reduce los incentivos para 
+mantener un acuerdo colusivo, ya que el castigo por desviarse se diluye en el tiempo, 
+y la posibilidad de detectar y penalizar una desviación se retrasa hasta el siguiente 
+periodo de interacción, lo que desincentiva la cooperación sostenida. 
+ 
+PREGUNTA 3 
+ 
+Suponga que usted está interesado en estimar el efecto de asistir a un programa de 
+capacitación laboral en los resultados laborales. Para ello usted escribe el siguiente 
+modelo econométrico a estimar: 
+ 
+𝑌𝑖 = 𝛼0 + 𝛼1𝐶𝑖 + 𝛼2𝑀𝑖 + 𝛼3𝑆𝑖 + 𝛼4𝐼𝑖 + 𝜀𝑖 
+ 
+Donde 𝑌𝑖 corresponde la variable de resultado laboral del trabajador 𝑖 (salario o 
+empleo), 𝐶𝑖 es una variable binaria igual a 1 si el trabajador asistió a la capacitación y 0 
+en caso contrario, 𝑀𝑖 corresponde al género del trabajador y es igual a 1 si es mujer, 𝑆𝑖 
+corresponde a los años de escolaridad del trabajador, 𝐼𝑖 corresponde al ingreso del 
+hogar del trabajador, y 𝜀𝑖 es el término de error. 
+ 
+Evalúe la veracidad de las siguientes afirmaciones estableciendo si son verdaderas o 
+falsas: 
+  
+3.1 El signo esperado del coeficiente 𝛼4 puede ser incierto. 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 4 of 14 
+ 
+3.2 Dado que hay poca variabilidad en el nivel de escolaridad de los trabajadores que 
+podrían participar de la capacitación (todos tienen educación media completa o 
+incompleta), es bastante probable que 𝛼3 sea poco o nada significativa 
+estadísticamente. 
+ 
+3.3 Si solamente algunas mujeres y ningún hombre asistieron a la capacitación el 
+modelo está mal definido y se generará multicolinealidad. 
+ 
+3.4 Dado que la variable de resultado laboral es una variable binaria igual a 1 si la 
+persona está empleada y 0 si no, usted decide estimar el modelo a través de un 
+modelo Probit. Entonces, el efecto marginal de la capacitación dependerá también 
+del género del trabajador. 
+ 
+ 
+SOLUCIÓN: 
+ 
+3.1 Verdadero. Por un lado, un bajo ingreso del hogar puede llevar al individuo a 
+esforzarse más en buscar empleo y un mayor salario, con lo cual se podría esperar 
+que  𝛼4 sea negativo. Sin embargo, un mayor ingreso del hogar puede también 
+representar mayor capital humano y redes en el hogar que faciliten acceder a 
+empleo y a un salario mayor, de modo que se podría esperar que  𝛼4 sea positivo. 
+En suma, el signo esperado puede ser incierto.  
+ 
+3.2 Verdadero. En efecto si todos los trabajadores son similares en su nivel 
+educacional, se tendrá poca varianza en dicha variable. Así, es poco probable que 
+esa pequeña varianza contribuya de manera relevante a explicar las diferencias de 
+salario entre los trabajadore s y se debería esperar poca o nula significancia 
+estadística.  
+ 
+3.3 Falso. Si solo las mujeres participaron, es posible que haya una correlación alta 
+entre mujeres y capacitación, pero eso dependerá de la proporción de dichas 
+mujeres que participaron. Si ocurre que no todas las mujeres participaron, el 
+modelo está bien especificado y no se generará multicolinealidad.  
+ 
+3.4 Verdadero. Si la variable del lado izquierdo es binaria, la estimación binaria a 
+través de un modelo Probit llevará a que el efecto marginal sea una función de las 
+otras variables del modelo. En particular, el modelo a estimar sería Pr(𝑌𝑖 = 1) =
+𝐹(𝛼0 + 𝛼1𝐶𝑖 + 𝛼2𝑀𝑖 + 𝛼3𝑆𝑖 + 𝛼4𝐼𝑖), de modo que el efecto marginal de la 
+capacitación será: 
+ 
+  
+𝜕 Pr(𝑌𝑖=1)
+𝜕𝐶𝑖
+= 𝐹′(𝛼0 + 𝛼1𝐶𝑖 + 𝛼2𝑀𝑖 + 𝛼3𝑆𝑖 + 𝛼4𝐼𝑖) × 𝛼_𝑖  
+Lo cual depende del género 𝑀𝑖 . 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 5 of 14 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+TEMA 1:  
+ 
+El 20 de Noviembre de 2023, l a Compañía de Acero del Pacífico (CAP) , una de las 
+empresas más importantes en la producción de acero en Chile ubicada en la Región del 
+Bíobío, presentó una denuncia ante la Comisión Antidistorsiones acusando a la 
+competencia China de estar incurriendo en dumping. (Nota: El dumping describe la 
+práctica de vender un bien en un mercado internacional a un precio más bajo que los 
+costos de producción de dicho bien.)  
+ 
+El 19 de Marzo de 2024 la Comisión entregó su primer veredicto, sin embargo, CAP 
+anunció la suspensión indefinida de Huachipato por tres meses.  
+ 
+a) En un pequeño ensayo, responda lo siguiente:  
+i. ¿Cuáles podrían ser las motivaciones económicas de algunas empresas 
+para incurrir en la práctica del dumping? 
+ii. Grafique el efecto del dumping en el mercado de acero en Chile y 
+mencione quiénes en el mercado local ganan y pierden con esta práctica.   
+ 
+Después de un mes de conocida la primera resolución de la Comisión Antidistorsiones, 
+ésta finalmente definió tasas arancelarias del 24,9% y 33.5% para las barras de acero y 
+bolas de molienda provenientes de China. Luego de esta resolución, CAP informó que el 
+directorio de la Siderúrgica decidió dar pie atrás a la suspensión de operaciones de 
+Huachipato.  
+ 
+b) ¿Cuáles serían las consecuencias económicas de corto y largo plazo de la 
+resolución final de la Comisión? ¿Qué puedes decir de la eficiencia económica de 
+esta medida?  
+ 
+SOLUCIÓN: 
+ 
+a)  
+ 
+i. Dumping es un término que describe la práctica de vender un bien en un 
+mercado internacional a un precio más bajo que los costos de producción de 
+dicho bien. Entre las potenciales motivaciones económicas destacan: i) 
+expansión de mercado, ii) eliminar comp etidores del mercado, iii) entrada 
+estratégica a nuevos mercados, entre otros (aquí también se podrían 
+mencionar subsidios desde el gobierno local, o eventuales economías de 
+escala).  
+ 
+ii. Para esta pregunta se esperaría que el alumno hiciera un gráfico similar al 
+siguiente señalando que 𝑃𝑖 sería el precio cobrado por las empresas chinas.  
+Los demandantes son los principales ganadores, mientras que los 
+productores locales son los principales afectados.  
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 6 of 14 
+ 
+ 
+b) 
+ 
+Los estudiantes podrían mencionar varios efectos aquí, pero se esperaría que al 
+menos destacaran: 
+ 
+a. En el corto plazo, se evita el cierre del a empresa, y con ello la pérdida de 
+puestos de trabajo directos e indirectos (esto último dependiendo de los 
+encadenamientos productivos de CAP y su cadena de valor en la 
+economía local). Eventualmente, también se evitaría una reducción en el 
+PIB regional.  
+b. En el corto -mediano plazo, también se esperaría un aumento en los 
+precios del acero, y con ello en los productos que utilizan acero como 
+insumo, por ejemplo, las viviendas. Dependiendo de cuán masivo sea el 
+uso del acero en la economía local, podrían exist ir también presiones 
+inflacionarias.  
+c. En el largo plazo, se esperan efectos mucho más marcados en los precios 
+en el mercado doméstico. Además, podría haber varias ineficiencias, 
+distorsiones, y bajos incentivos a innovar de parte de las empresas 
+locales. Una ineficiencia clara es la sobreprodu cción de acero local, a 
+pesar de las externalidades negativas de que su producción genera en la 
+calidad del aire.   
+ 
+En base a los efectos esperados en el mediano-largo plazo, se puede concluir que, 
+si bien la resolución de la Comisión permite aliviar temporal mente a la empresa 
+y su entorno, ésta probablemente traerá costos e ineficiencias económicas 
+mucho más significativas en el largo plazo.  
+ 
+ 
+  
+
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 7 of 14 
+TEMA 2:   
+ 
+El año 2009 el gobierno de turno buscaba fomentar el empleo formal a través de la 
+creación por Ley del Subsidio al Empleo Joven (SEJ). Este subsidio aún está en uso y se 
+rige por la circular de reglamento del 2019. El SEJ funciona más o menos de la siguiente 
+manera: 
+ 
+El SEJ  está dirigido a trabajadores y trabajadoras dependientes e 
+independientes, que tengan cotizaciones al día, pertenezcan al 40% más 
+vulnerable de la población según Registro Social de Hogares, y que se encuentren 
+entre las edades de 18 y menos de 25 años. El  SEJ lo puede recibir además el/la 
+empleador que le contrata, incentivand o así su incorporación laboral (recibe 1/3 
+de lo que recibe el beneficiario). 
+  
+Por simplicidad, asuma que el beneficio se recibe de manera mensual. 
+ 
+Según las rentas totales de los trabajadores, el monto del subsidio será: 
+ 
+Rentas Subsidio 
+Renta < $3.000.000 20% de la renta 
+$3.000.000 < renta < $4.500.000 $600.000 (20% de $3.000.000) 
+$4.500.000 < renta < $6.000.000 $600.000 -  20%*(renta-$4.500.000) 
+$6.000.000 0 
+ 
+ 
+Describa los efectos que podría tener un subsidio de esta naturaleza sobre los 
+trabajadores, las empresas, y el empleo formal. En particular, considere los siguientes 
+temas: 
+ 
+a) Explique el razonamiento económico detrás de la introducción de un subsidio al 
+empleo para trabajadores vulnerables. ¿Qué resultado se debiera esperar y por qué? 
+ 
+b) ¿Por qué cree usted que el subsidio también se les entrega a las empresas? 
+ 
+c) Analice la estructura de pagos del subsidio y explique cuál podría ser el objetivo de 
+tal diseño y sus resultados esperados. Considere que el salario mínimo por jornada 
+completa es de $500.000. ¿Podría ocurrir algún tipo de comportamiento indeseado 
+por parte de los agentes involucrados? ¿Por qué? 
+ 
+d) Dada la existencia de mercados laborales informales, explique cómo podría haber 
+afectado este subsidio esta política pública. 
+ 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 8 of 14 
+ 
+SOLUCIÓN: 
+ 
+a) b) 
+Los trabajadores vulnerables obtienen salarios o relativamente bajos en actividades 
+formales, por lo que muchas veces participan de actividades laborales informales con 
+ingresos bajos y condiciones laborales precarias. La introducción de un subsidio para 
+trabajadores vulnerables busca aumentar el nivel de empleo de los trabajadores. En 
+primer lugar, desde el lado de la oferta los trabajadores recibirán un ingreso mayor al 
+que reciben solamente desde sus empleadores, lo cual debiera hacer más probable que 
+acepten una oferta de trabajo formal, en vez de un empleo informal. En segundo lugar, 
+las empresas suelen no contratar mucho a trabajadores jóvenes vulnerables porque 
+tienen niveles de calificación bajos y por lo tanto baja productividad. De esta forma, con 
+el subsidio los empleadores recibirán un subsidio por parte del Estado si contratan a 
+un trabajador joven de manera formal, lo que genera incentivos para que lo lleven a 
+cabo.  
+ 
+c) 
+ 
+La estructura del subsidio genera un monto de transferencia monetaria creciente en el 
+salario (aunque proporcionalmente constante) para los salarios particularmente bajos 
+(inferiores al equivalente a media jornada a salario mínimo). Luego el monto del 
+subsidio es constante, aunque proporcionalmente decreciente, para finalmente 
+disminuir en términos absolutos a medida que aumenta el salario, hasta llegar a 
+$480.000 para alguien con salario mínimo jornada completa anual. Finalmente si el 
+salario supera los $6 millones anuales (equivalente a salario mínimo jornada completa 
+anual), el subsidio pasa a ser cero. Entonces, es posibles que se genera un incentivo a 
+no declarar ingresos levemente mayores al salario mínimo con el fin de acceder al 
+subsidio. 
+ 
+d) 
+ 
+La existencia de mercados laborales informales representa una alternativa laboral 
+relevante para trabajadores vulnerables. Los beneficios y costos del trabajo informal 
+son comparados por las personas con sus alternativas formales. En general, el empleo 
+informal presenta peores condiciones laborales desde el punto de vista de la seguridad 
+social (pago de imposiciones para la jubilación), regulación laboral (ausencia de 
+contrato laboral), seguridad (peores condiciones riesgo), etc. Sin embargo, el empleo 
+formal impone, en el margen, un salario líquido menor dados los de scuentos 
+correspondientes de previsión social, salud y seguridad laboral. Entonces, el subsidio 
+de alguna manera facilita la incorporación de los trabajadores jóvenes al mercado 
+laboral formal al hacer que esta brecha de salario disminuya. 
+ 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 9 of 14 
+SECCIÓN III: MODELO (40 MINUTOS)  
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo.  
+ 
+Modelo 1:  
+ 
+Considere una economía con dos bienes privados, 𝑥 e 𝑦, y dos individuos, María y Bruno. 
+Cuando María consume 𝑥𝑚 genera una externalidad negativa en Bruno, y cuando Bruno 
+consume 𝑥𝑏 genera una externalidad negativa en María. Las preferencias están 
+descritas por las siguientes funciones de utilidad: 
+ 
+𝑈𝑚(𝑥𝑚, 𝑦𝑚, 𝑥𝑏) = 𝑦𝑚 +  𝛼𝑚 𝑙𝑛 𝑥𝑚 − 𝛽𝑚 𝑙𝑛 𝑥𝑏 
+ 
+y  
+ 
+𝑈𝑏(𝑥𝑏, 𝑦𝑏, 𝑥𝑚) = 𝑦𝑏 + 𝛼𝑏 𝑙𝑛 𝑥𝑏 − 𝛽𝑏 𝑙𝑛 𝑥𝑚 
+ 
+donde los subíndices 𝑏 y 𝑚 se refieren a Bruno y María, respectivamente. Cada 
+individuo tiene una dotación de 𝑅 unidades del bien 𝑦, el cual es además un insumo en 
+la producción de 𝑥. Una unidad de 𝑦 produce una unidad de 𝑥.  
+ 
+a) Encuentra el equilibrio competitivo de 𝑥 e 𝑦 para María y Bruno . Es decir, 
+resuelva el problema de maximización de cada uno de los agentes sujeto a la 
+dotación de unidades de 𝑥 e 𝑦, definida como 𝑦𝑚 + 𝑥𝑚 = 𝑅 para el caso de María, 
+y definida como 𝑦𝑏 + 𝑥𝑏 = 𝑅 para el caso de Bruno. ¿Es este equilibrio Pareto 
+Eficiente? (Nota: no se necesita de álgebra para responder sí es que el equilibrio 
+es Pareto Eficiente).  
+ 
+b) Suponga que 𝑥𝑚 y 𝑥𝑏 son observadas por el gobierno y pueden ser gravadas con 
+un impuesto diferenciado para cada individuo. En presencia de este impuesto 
+diferenciado, la dotación inicial 𝑅 se debe repartir ahora entre 𝑦, 𝑥 y entre el 
+pago del impuesto por unidades de 𝑥 producidas, lo que implica que la nueva 
+restricción presupuestaria se define como: 𝑦𝑚 + (1 + 𝜏𝑚)𝑥𝑚 = 𝑅 para el caso de 
+María, y como 𝑦𝑏 + (1 + 𝜏𝑏)𝑥𝑏 = 𝑅 para el caso de Bruno. Demuestre que las 
+tasas de impuesto óptimas, 𝜏𝑚
+∗  y 𝜏𝑏
+∗, son iguales a: 
+ 
+𝜏𝑚
+∗ = 𝛽𝑏
+𝛼𝑚 − 𝛽𝑏
+   ;      𝜏𝑏
+∗ = 𝛽𝑚
+𝛼𝑏 − 𝛽𝑚
+.  
+ 
+c) Suponga ahora que el gobierno no puede observar 𝑥𝑚 ni tampoco 𝑥𝑏 pero puede 
+aplicar un impuesto T sobre la producción del bien 𝑥 a una tasa constante. Esto 
+significa que la nueva restricción presupuestaria es igual a: 𝑦𝑚 + (1 + T)𝑥𝑚 = 𝑅 
+para el caso de María, e igual a 𝑦𝑏 + (1 + T)𝑥𝑏 = 𝑅 para el caso de Bruno. 
+Encuentre la tasa de impuesto óptima. (Nota: para esta pregunta quizás sea útil 
+recordar una condición de equilibrio general, y que indica que la suma de las 
+cantidades de equilibrio de mercado privado debe ser igual a la suma de las 
+cantidades de equilibrio óptimo sociales. Es decir: 𝑥𝑚
+∗ + 𝑥𝑏
+∗ = 𝑥𝑚
+𝑃𝑂 + 𝑥𝑏
+𝑃𝑂. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 10 of 14 
+SOLUCIÓN: 
+ 
+a) 
+ 
+Definimos el problema de optimización para María de la siguiente forma considerando 
+que existe una relación 1 a 1 entre los bienes 𝑥 e 𝑦.  
+ 
+𝑀𝑎𝑥𝑦𝑚, 𝑥𝑚  𝑈𝑚     s.t.       𝑦𝑚 + 𝑥𝑚 = 𝑅 
+ 
+⇒     𝑀𝑎𝑥𝑥𝑚(𝑅 − 𝑥𝑚) +  𝛼𝑚 𝑙𝑛 𝑥𝑚 − 𝛽𝑚 𝑙𝑛 𝑥𝑏  
+ 
+C.P.O (F.O.C) con respecto a 𝑥𝑚:  
+−1 + 𝛼𝑚
+𝑥𝑚
+= 0. 
+ 
+Resolviendo para 𝑥𝑚: 
+ 
+𝑥𝑚
+∗ = 𝛼𝑚 
+ 
+⇒ 𝑦𝑚
+∗ = 𝑅 −  𝛼𝑚. 
+ 
+El problema de optimización de Bruno es similar, obteniendo unas cantidades de 
+equilibrio: 
+ 
+𝑥𝑏
+∗ = 𝛼𝑏 
+ 
+⇒ 𝑦𝑏
+∗ = 𝑅 −  𝛼𝑏. 
+ 
+Para responder si este equilibrio es Pareto eficiente el estudiante podría resolver el 
+problema de optimización del planificador social, pero no es necesario. Esto porque 
+sabemos el resultado teórico: en presencia de externalidades, el equilibrio de mercado 
+sin intervención no es Pareto eficiente.   
+ 
+De cualquier forma, el problema del planificador social puede ser representado de la 
+siguiente manera: 
+ 
+𝑀𝑎𝑥𝑦𝑚, 𝑥𝑚, 𝑦𝑏,𝑥𝑏    𝑈𝑚 + 𝑈𝑏     s.t.       𝑦𝑚 + 𝑥𝑚 = 𝑅 
+                                                                   𝑦𝑏 + 𝑥𝑏 = 𝑅 
+ 
+⇒  𝑀𝑎𝑥𝑦𝑚, 𝑥𝑚, 𝑦𝑏,𝑥𝑏  (𝑅 − 𝑥𝑚) + 𝛼𝑚 𝑙𝑛 𝑥𝑚 − 𝛽𝑚 𝑙𝑛 𝑥𝑏 + (𝑅 − 𝑥𝑏) +  𝛼𝑏 𝑙𝑛 𝑥𝑏 − 𝛽𝑏 𝑙𝑛 𝑥𝑚 
+  
+ 
+C.P.O (F.O.C) con respecto a xi:  
+ 
+−1 + (αi − β−i)
+xi
+= 0 
+ 
+⇒ 𝒙𝒊
+𝑷𝑶 = 𝜶𝒊 − 𝜷−𝒊     ∀𝒊 = {𝒎, 𝒃}.      
+ 
+⇒ 𝒚𝒊
+𝑷𝑶 = 𝑹 − 𝜶𝒊 + 𝜷−𝒊     ∀𝒊 = {𝒎, 𝒃}.      
+ 
+El resultado para 𝑥𝑖
+𝑃𝑂 y 𝑦𝑖
+𝑃𝑂 nos demuestra que el equilibrio competitivo no es Pareto 
+Óptimo.  
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 11 of 14 
+ 
+b) 
+ 
+La clave está en entender que ahora la dotación inicial de 𝑦, es decir, 𝑅, se debe repartir 
+entre 𝑦, 𝑥 y entre el pago del impuesto por unidades de 𝑥 producidas. Por lo tanto, la 
+restricción cambia a: 
+ 
+𝑦𝑖 + (1 + 𝜏𝑖)𝑥𝑖 = 𝑅    ∀𝑖 = {𝑚, 𝑏}. 
+ 
+Por lo tanto, el problema de optimización del individuo 𝑖 se convierte en: 
+ 
+⇒     𝑀𝑎𝑥𝑥𝑖𝑅 − (1 + 𝜏𝑖)𝑥𝑖 +  𝛼𝑖 ln 𝑥𝑖 − 𝛽𝑖 ln 𝑥−𝑖         ∀𝑖 = {𝑚, 𝑏} 
+ 
+C.P.O (F.O.C) con respecto a 𝑥𝑖:  
+ 
+−(1 + 𝜏𝑖) + 𝛼𝑖
+𝑥𝑖
+= 0 
+ 
+ 
+⇒ 𝒙𝒊
+∗ =
+𝜶𝒊
+(𝟏+𝝉𝒊)  ∀𝑖 = {𝑚, 𝑏}.  
+ 
+⇒ 𝒚𝒊
+∗ = 𝑹 −
+𝜶𝒊
+(𝟏+𝝉𝒊) ∀𝑖 = {𝑚, 𝑏}. 
+ 
+ 
+Para encontrar la tasa de impuesto óptima, igualamos el equilibrio competitivo con 
+impuesto con el resultado Pareto óptimo encontrado en a).  
+ 
+Para el caso de María: 
+ 
+𝜶𝒎
+(𝟏 + 𝝉𝒎) = 𝜶𝒎 − 𝜷𝒃      
+ 
+⇒ 𝝉𝒎
+∗ = 𝜷𝒃
+𝜶𝒎 − 𝜷𝒃
+ . 
+ 
+Y para Bruno: 
+ 
+𝜶𝒃
+(𝟏 + 𝝉𝒃) = 𝜶𝒃 − 𝜷𝒎      
+ 
+⇒ 𝝉𝒃
+∗ = 𝜷𝒎
+𝜶𝒃 − 𝜷𝒎
+.  
+ 
+c)  
+ 
+Con una tasa de impuesto genérica, el problema es mucho más sencillo que en la parte 
+b), ahora existe una única tasa de impuesto 𝑇. El problema de maximización en 
+equilibrio competitivo queda definido como: 
+ 
+𝑀𝑎𝑥𝑥𝑖𝑅 − (1 + 𝑇)𝑥𝑖 +  𝛼𝑖 ln 𝑥𝑖 − 𝛽𝑖 ln 𝑥−𝑖         ∀𝑖 = {𝑚, 𝑏} 
+ 
+C.P.O (F.O.C) con respecto a 𝑥𝑖:  
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 12 of 14 
+−(1 + 𝑇) + 𝛼𝑖
+𝑥𝑖
+= 0 
+ 
+⇒ 𝒙𝒊
+∗ =
+𝜶𝒊
+(𝟏+𝑻)  ∀𝒊 = {𝒎, 𝒃}.  
+ 
+⇒ 𝒚𝒊
+∗ = 𝑹 −
+𝜶𝒊
+(𝟏+𝑻) ∀𝒊 = {𝒎, 𝒃}. 
+ 
+Para la tasa óptima de 𝑇, volvemos a igualar la solución anterior con la solución Pareto 
+óptima encontrada en a). Sin embargo, como ahora tenemos una tasa única, usamos la 
+condición de equilibrio general que sugiere que la suma de unidades del bien 𝑥 entre 
+María y Bruno deben ser iguales a la misma suma en el equilibrio de Pareto. En otras 
+palabras: 
+ 
+  
+𝛼𝑚
+(1 + 𝑇) + 𝛼𝑏
+(1 + 𝑇) = 𝛼𝑚 − 𝛽𝑏 + 𝛼𝑏 − 𝛽𝑚. 
+ 
+Resolviendo para 𝑇 y luego de algo de álgebra: 
+ 
+𝑻∗ = 𝜷𝒎 + 𝜷𝒃
+(𝜶𝒎 + 𝜶𝒃) − (𝜷𝒎 + 𝜷𝒃). 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 13 of 14 
+Modelo 2:  
+ 
+Suponga que quiere estudiar los retornos de la educación. Para lo anterior, usted estima 
+la siguiente ecuación de Mincer: 
+ 
+𝑙𝑛𝑤𝑎𝑔𝑒𝑖 = 𝛽0 + 𝛽1𝑒𝑑𝑢𝑐𝑖 + 𝛽2𝑒𝑥𝑝𝑒𝑟𝑖 + 𝛽3𝑒𝑥𝑝𝑒𝑟𝑖
+2 + 𝜀𝑖 
+ 
+Donde 𝑙𝑛𝑤𝑎𝑔𝑒 es el logaritmo del salario por hora, 𝑒𝑑𝑢𝑐 son los años de escolaridad, 
+𝑒𝑥𝑝𝑒𝑟 son los años de experiencia laboral, y 𝑒𝑥𝑝𝑒𝑟2 son los años de experiencia al 
+cuadrado. Los resultados de la regresión los puede encontrar en la Columna 1 del 
+Cuadro 1. 
+ 
+a) (5 puntos) Interprete el coeficiente asociado a la educación 
+b) (7 puntos) ¿Cuál es el efecto marginal de un año adicional de experiencia 
+laboral? 
+Suponga que para controlar por el hecho que los retornos a la educación pueden ser 
+distintos para hombres y mujeres, usted corre la siguiente regresión:  
+ 
+𝑙𝑛𝑤𝑎𝑔𝑒𝑖 = 𝛽0 + 𝛽1𝑒𝑑𝑢𝑐𝑖 + 𝛽2𝑒𝑥𝑝𝑒𝑟𝑖 + 𝛽3𝑒𝑥𝑝𝑒𝑟𝑖
+2 + 𝛽4𝑀𝑎𝑙𝑒𝑖
++ 𝛽5𝐸𝑑𝑢𝑐𝑖 × 𝑀𝑎𝑙𝑒𝑖 + 𝜀𝑖 
+ 
+Donde 𝑀𝑎𝑙𝑒 es una variable dicotómica que toma el valor 1 si el individuo es hombre y 
+0 si es mujer. Los resultados de esta nueva regresión se presentan en la columna 2 del 
+Cuadro 1.  
+ 
+c) (7 puntos) ¿Cuál es el retorno de la educación para los hombres? 
+d) (7 puntos) ¿Es el retorno a la educación para los hombres el mismo que para las 
+mujeres? 
+e)  (7 puntos) Un compañero dice que su estimación de los retornos a la educación 
+podría estar sesgada. Discuta por qué ello podría ser así e indique la dirección 
+del sesgo. 
+f) (7 puntos) Su compañero le propone que utilice una estimación por variables 
+instrumentales, donde el instrumento a utilizar es la educación promedio de los 
+padres de la persona i. Señale si este es un instrumento válido, indicando 
+claramente cuáles son los supuestos que debe cumplir.  
+ 
+  (1) (2) 
+Educación 0,160 0,179 
+ (0,006) (0,011) 
+Experiencia 0,035 0,038 
+ (0,003) (0,004) 
+Experiencia2 -0,001 -0,001 
+ (0,000) (0,000) 
+Male  0,176 
+  (0,070) 
+Educación X 
+Male  -0,021 
+  (0,020) 
+   
+Constante 5,084 4,959 
+  (0,034) (0,056) 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 14 of 14 
+N 1,472 1,472 
+R2 0,376 0,406 
+Notas: Errores estándar se muestran 
+en paréntesis.  
+SOLUCIÓN: 
+ 
+a) Un año de educación aumenta el salario en un 16% 
+ 
+b) El efecto marginal de la experiencia no es constante, sino que depende en los 
+niveles de experiencia: 0,035-2* 0,001*Experiencia 
+ 
+c) El retorno de la educación para los hombres es 0,179-0,021 
+ 
+d) Para responder esta pregunta, debemos testear la siguiente hipótesis nula: 
+𝐻0: 𝛽5 = 0. Hacemos el siguiente test t:  𝑡 = −
+0,021
+0,20 ≈ −1 . No se puede rechazar 
+la hipótesis nula a los niveles convencionales de significancia estadística.  
+ 
+e) Puede existir sesgo por variable omitida. En este caso, una variable omitida 
+relevante puede ser la habilidad de la persona. Habilidad correlaciona 
+positivamente con salarios y con educación (disminuye el costo de educarse), y 
+por lo tanto se sobre estimarían los retornos a la educación. 
+ 
+f) Para que un instrumento sea válido debe cumplir con las condiciones de 
+relevancia y exclusión. Relevancia probablemente se cumpla, ya que la 
+educación promedio de los padres debería correlacionar positivamente con la 
+educación promedio de la persona. Exclusión en cambio, es difícil que se cumpla, 
+ya que la educación de los padres podría correlacionar con el término de error, 
+por ejemplo, si padres con mayores niveles de educación tienen mejores 
+contactos que permiten a sus hijos obtener mejores salarios.  
+ 

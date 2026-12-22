@@ -1,7 +1,7 @@
 {
  "ramo": "Macroeconomía II",
- "generado": "2026-12-06 17:06",
- "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude. Se conserva al regenerar.",
+ "generado": "2026-12-22 08:47",
+ "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude, unidades_manual (por item). Se conserva al regenerar.",
  "evaluaciones": {
   "macroeconomia-ii/2026-2-control-2-droller": {
    "profesor": "Droller",

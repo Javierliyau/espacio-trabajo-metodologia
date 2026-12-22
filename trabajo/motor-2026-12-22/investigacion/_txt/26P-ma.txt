@@ -1,0 +1,877 @@
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 1 of 14 
+ 
+INGENIERÍA COMERCIAL 
+MACROECONOMÍA 
+ 
+Sección I Verdadero y Falso 30 minutos 
+Sección II Ensayo 30 minutos 
+Sección III Modelo 40 minutos 
+Total  100 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Cada respuesta correcta vale 1 punto y cada respuesta 
+incorrecta resta 1 punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+ 
+PREGUNTA 1  
+Evalúe la veracidad de las siguientes afirmaciones:  
+a) Considere dos bienes: software, que es intensivo en trabajo calificado, y tex-
+tiles, que es intensivo en trabajo no calificado. Una economía es relativa-
+mente abundante en trabajo calificado respecto del resto del mundo. Según 
+el teorema de Heckscher-Ohlin, esta economía tiene ventaja comparativa en 
+software y, al abrirse al comercio, tenderá a exportar software e importar 
+textiles. 
+ 
+b) A diferencia del capital físico, las ideas o el conocimiento son bienes no riva-
+les, lo que permite que en los modelos de crecimiento endógeno el ingreso 
+per cápita crezca de forma sostenida en el largo plazo, escapando de los ren-
+dimientos decrecientes que en el modelo de Solow eliminan el crecimiento 
+de largo plazo. 
+ 
+c) Considere el modelo de Solow con crecimiento tecnológico (productividad) 
+exógeno igual a la  tasa 𝑔. El capital por unidad de trabajo efectivo ( 𝑘 =
+ 𝐾/𝐴𝐿) evoluciona según la ley de movimiento: 𝑘̇  =  𝑠 · 𝑘𝛼  −  (𝑛 +  𝑔 +
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 2 of 14 
+ 𝛿) · 𝑘, con parámetros 𝛼 =  1/2, 𝑛 =  0,02, 𝑔 =  0,02 y 𝛿 =  0,08. Si la 
+economía duplica su tasa de ahorro ( asuma que  pasa de 𝑠 =  0,20 a 𝑠 =
+ 0,40), entonces el capital por unidad de trabajo efectivo de estado 
+estacionario (𝑘∗) también se duplica. 
+ 
+d) Considere el contexto del modelo de Solow de la letra anterior. Una caída por 
+una sola vez en el número de trabajadores (que no altera la tasa de creci-
+miento de la población 𝑛) reduce de manera permanente la tasa de creci-
+miento del producto per cápita de largo plazo (de estado estacionario). 
+ 
+SOLUCIÓN: 
+ 
+a) Verdadero. El teorema de Heckscher -Ohlin establece que un país tiene 
+ventaja comparativa en la producción del bien que utiliza intensivamente el 
+factor productivo relativamente más abundante en el país . Como esta 
+economía es relativamente abundante en trabajo calificado, su ventaja 
+comparativa está en el bien intensivo en ese factor, el software. Al integrarse 
+al comercio se especializa en producir y exportar software, e importa el bien 
+intensivo en su factor escaso (textiles, intensivo en trabajo no calificado). 
+ 
+b) Verdadero. En Solow los factores de producción son rivales y están sujetos 
+a rendimientos marginales decrecientes, por lo que no hay crecimiento del 
+ingreso per cápita de largo plazo sin progreso tecnológico exógeno. Las ideas, 
+al ser no rivales, pueden ser usadas simultáneamente por muchos 
+agentes/empresas y una vez producidas se reutilizan a costo marginal 
+cercano a cero. Todo lo anterior permite sostener retornos que no se agotan 
+y, por tanto, crecimiento endógeno del ingreso per cápita.  
+ 
+c) Falso. En estado estacionario 𝑘̇  = 0, en consecuencia: 𝑠 · 𝑘∗𝛼  =  (𝑛 +  𝑔 +
+ 𝛿) · 𝑘∗. Lo anterior implica que 𝑘∗ = [ 𝑠 / (𝑛 +  𝑔 +  𝛿) ]1/(1−𝛼). El capital 
+por unidad de trabajo efectivo de estado estacionario pasa de 𝑘∗ =
+0,22
+(𝑛 + 𝑔 + 𝛿)2 
+a 𝑘∗∗ =
+0,42
+(𝑛 + 𝑔 + 𝛿)2 =
+4∗0,22
+(𝑛 + 𝑔 + 𝛿)2. Es decir, se cuadruplica.  
+ 
+d) Falso. En el modelo de Solow, la tasa de crecimiento del producto per cápita 
+de largo plazo depende únicamente del crecimiento tecnológico 𝑔, que es 
+exógeno. Una caída de una sola vez en 𝐿 es un shock de nivel: cambia cuántos 
+trabajadores hay, pero no la tasa a la que crece la población (𝑛) ni 𝑔. Como el 
+estado estacionario 𝑘∗ = [ 𝑠 / (𝑛 +  𝑔 +  𝛿) ]1/(1−𝛼) depende de la tasa 𝑛 y 
+no del nivel de 𝐿, ni el estado estacionario ni la tasa de crecimiento de largo 
+plazo se modifican.  
+ 
+ 
+PREGUNTA 2  
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 3 of 14 
+a) Bajo la hipótesis pura de las expectativas, una curva de rendimiento con 
+pendiente positiva implica necesariamente que el mercado espera que las 
+tasas de interés de corto plazo suban en el futuro. 
+ 
+b) Según la hipótesis aceleracionista de Friedman, el banco central puede man-
+tener la tasa de desempleo permanentemente por debajo de su tasa natural 
+siempre que sostenga una inflación alta pero constante. 
+ 
+c) Considere el modelo IS -LM de una economía cerrada en el corto plazo con 
+precios fijos, en la que: la inversión es exógena (no depende de la tasa de in-
+terés), los impuestos son de suma fija, es decir, no dependen del ingreso, y la 
+propensión marginal a cons umir a partir del ingreso disponible es c = 0,8. 
+Bajo estos supuestos, el multiplicador del gasto público sobre el ingreso de 
+equilibrio es igual a 5. 
+ 
+d) Si las expectativas de inflación suben, un banco central que quiere controlar 
+la inflación sólo debe subir la tasa de interés nominal para lograr este obje-
+tivo, sin ninguna restricción sobre la magnitud de esta alza. 
+ 
+SOLUCIÓN:  
+ 
+a) Verdadero. Bajo la hipótesis pura  de las expectativas , la tasa larga es 
+simplemente el promedio de las tasas cortas esperadas a lo largo del 
+horizonte del bono, y los bonos de distintos plazos se suponen sustitutos 
+perfectos (no hay prima por plazo). En consecuencia, si la tasa larga supera a 
+la tasa corta actual , pendiente positiva , esto solo puede ocurrir porque  el 
+promedio de las tasas cortas esperadas es mayor que la corta de hoy, es decir, 
+a que el mercado anticipa alzas de la tasa de corto plazo hacia adelante.  
+ 
+b) Falso. Bajo la lógica aceleracionista , una vez que los trabajadores 
+internalizan la inflación en sus contratos (expectativas adaptativas), una 
+inflación alta pero estable ya no reduce el salario real, de modo que el 
+desempleo regresa a su nivel natural. Para sostener el desempleo por debajo 
+de la tasa natural se necesita que la inflación acelere continuamente 
+(sorprender siempre al alza), lo que eventualmente la hace explotar.  
+ 
+c) Verdadero. Como la inversión es exógena, la tasa de interés no afecta a la 
+demanda de bienes y no hay efecto desplazamiento (crowding out): la curva 
+LM no interviene en la determinación del ingreso de equilibrio, que queda 
+fijado únicamente por el equilibrio del merc ado de bienes. En consecuencia, 
+el multiplicador de IS -LM coincide exactamente con el del aspa keynesiana.  
+Con impuestos de suma fija (T constante) y consumo 𝐶 =  𝑐 (𝑌 −  𝑇), la 
+condición de equilibrio 𝑌 =  𝐶 +  𝐼 +  𝐺 da: 𝑌 =   1/(1 −  𝑐)  (−𝑐𝑇 +  𝐼 +
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 4 of 14 
+ 𝐺) de donde el multiplicador del gasto público es: 𝛥𝑌/𝛥𝐺  =   1/(1 −  𝑐)   =
+  1/(1 −  0,8)   =   1/0,2  =  5 
+ 
+d) Falso. En este caso para que efectivamente el banco central pueda controlar 
+la inflación debe incrementar la tasa de interés real. Lo anterior requiere que 
+suba la tasa de interés nominal más que el aumento en las expectativas de 
+inflación de forma tal de que aum ente la tasa de interés real (principio de 
+Taylor). 
+ 
+ 
+PREGUNTA 3 
+Evalúe la veracidad de las siguientes afirmaciones:  
+a) Considere el modelo de consumo bajo incertidumbre con utilidad cuadrática 
+y 𝑟 = 𝜌 (camino aleatorio de Hall). Un aumento transitorio del ingreso en el 
+período actual eleva el consumo de ese período en la misma magnitud que 
+un aumento permanente del ingreso de igual tamaño.  
+ 
+b) Si se cumple la paridad descubierta de tasas de interés (UIP), entonces los 
+retornos esperados de los bonos (depósitos) extranjeros y locales —medidos 
+en una moneda común — son iguales y, por lo tanto, las tasas de interés no-
+minales local (𝑖) y extranjera (𝑖∗) deben ser iguales. 
+ 
+c) La tasa de interés real siempre es menor que la tasa de interés nominal.  
+ 
+d) Considere una economía en la que operan dos empresas: un productor de 
+trigo que cultiva trigo y una empresa panificadora que produce pan. En un 
+año determinado, sus respectivos costos de insumos y ventas son: 
+ 
+ 
+ 
+En esta economía, el PIB nominal es de $100. 
+ 
+SOLUCIÓN:   
+ 
+a) Falso. Los hogares suavizan el consumo, de modo que reparte n cualquier 
+ingreso extra a lo largo de toda su vida. Lo clave es cuántos períodos se 
+Ingresos por ventas $300 Ingresos por ventas $500
+Gastos $250 Gastos $450
+   Salarios $250    Compras de trigo $250
+   Salarios $200
+Beneficios $50 Beneficios $50
+Productor de trigo Empresa panificadora
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 5 of 14 
+beneficia de ese ingreso adicional. Un aumento transitorio de Δ es un ingreso 
+que se recibe una sola vez  o por pocos períodos . El individuo lo distribuye 
+entre todos los períodos que le quedan de vida, de modo que el consumo sube 
+solo una fracción: en el modelo de T+1períodos, el consumo aumenta (1/𝑇) 𝛥 
+si asumimos que el aumento del ingreso es por una vez.  Un aumento 
+permanente de Δ es un ingreso que se recibe en cada período restante. Como 
+aumenta la riqueza en todos los períodos por igual, el consumo sube en l la 
+misma magnitud  Δ. Por lo tanto, el aumento permanente tiene un efecto 
+mucho mayor sobre el consumo presente que el transitorio de igual tamaño. 
+El transitorio se ahorra en gran parte (para suavizar consumo hacia el 
+futuro), mientras que el permanente se consume casi por completo.   
+ 
+b) Falso. La primera parte es correcta, pero la conclusión no es correcta . UIP 
+iguala los retornos esperados expresados en una moneda común, no las tasas 
+de interés en sí mismas. La condición es  (1 +  𝑖)  =  (1 + 𝑖∗)  (
+𝐸1[𝑆2]
+𝑆1
+) donde 
+𝑆𝑡 es el tipo de cambio en el período 𝑡 (moneda local que se requiere para 
+comprar una unidad de moneda extranjera). La tasa de interés local iguala a 
+la tasa de interés extranjera más la depreciación esperada de la moneda local. 
+Las tasas solo serían iguales en el caso particular en que no se espera 
+variación del tipo de cambio ( 𝐸1[𝑆2] = 𝑆1. Por lo tanto, la afirmación de que 
+“las tasas nominales deben ser iguales” es falsa.   
+ 
+c) Falso. La ecuación de Fisher  implica que la tasa de interés real es igual a la 
+tasa de interés nominal menos la inflación esperada,  𝑟 ≈ 𝑖 − 𝜋𝑒. La tasa real 
+es menor que la nominal solo cuando la inflación esperada es positiva. Si la 
+inflación esperada es negativa (es decir, hay deflación), entonces la tasa real 
+resulta ser mayor que la nominal.  
+ 
+d) Falso. El PIB nominal de esta economía es de $550, no de $100. Los $100 
+corresponden únicamente a la suma de los beneficios de ambas empresas 
+($50 + $50), que es solo uno de los componentes del ingreso, no el producto 
+total. Esto puede verificarse por los tres mé todos de cálculo del PIB, que 
+deben coincidir: 
+ 
+Método del valor agregado 
+Productor de trigo: $300 - $0=$300 (no utiliza insumos intermedios). 
+Empresa panificadora: $500 - $250 = $250 (resta las compras de trigo, que 
+son un insumo intermedio). 
+Total: $300 + $250 = $550 
+ 
+Método del gasto (bienes finales) 
+Pan vendido al consumidor final: $500. 
+Trigo vendido al consumidor final: $50 (el productor vende trigo por 
+$300,pero la panificadora solo compra $250; los $50 restantes van a 
+consumo final). 
+Total: $500 + $50 = $550 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 6 of 14 
+Método del ingreso 
+Salarios: $250 + $200 = $450. 
+Beneficios: $50 + $50 = $100. 
+Total: $450 + $100 = $550 
+ 
+ 
+ 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+3,000 caracteres (aproximadamente 600 palabras).  
+ 
+TEMA 1: Adopción masiva de IA y economía chilena 
+ 
+Los banqueros centrales y académicos están discutiendo sobre los posibles efectos de la 
+adopción masiva de la inteligencia artificial  en la economía . Escriba un ensayo donde 
+discuta lo siguiente: 
+ 
+i. Los efectos esperados  de la adopción masiva de IA en las principales variables 
+económicas en Chile . Utilizando el modelo de oferta y demanda agregada y la 
+Curva de Phillips, describa qué ocurre con el nivel de actividad y la inflación de 
+equilibrio, indicando cómo se representa este shock en la Curva de Phillips.  
+Mencione también los efectos esperados sobre el empleo. 
+ 
+ii. Los mecanismos, por el lado de los costos y por el lado de la inversión de las 
+firmas, a través de los cuales un mayor uso de IA podría afectar a la economía 
+chilena. A partir de estos mecanismos, argumente si este evento se asemeja más a 
+un shock de oferta o a uno de demanda. 
+ 
+iii. Usando la regla de Taylor, m encione por qué la respuesta óptima de política 
+monetaria ante un shock de oferta difiere de la respuesta ante un shock de 
+demanda, y discuta, a partir de esa distinción, cómo debería reaccionar la TPM 
+ante el shock de IA descrito. 
+ 
+iv. Por último, discuta si un shock de IA transitorio o permanente cambia la respuesta 
+del banco central, refiriéndose al consumo, la inversión y las estimaciones de 
+producto potencial. 
+ 
+ 
+ 
+SOLUCIÓN:   
+ 
+(25%) El shock positivo del uso de IA puede elevar de manera persistente la 
+productividad agregada, abaratando la producción de bienes y servicios. Como 
+consecuencia, aumenta la producción potencial de la economía y se desplaza la oferta 
+agregada hacia la derecha, mayor producto con menor inflación en equilibrio. En la curva 
+de Phillips el shock entra como ε positivo que la desplaza hacia abajo. 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 7 of 14 
+ 
+(15%) Por el lado de los costos: mayor productividad reduce el costo marginal y 
+eventualmente los precios. Usando la Curva de Phillips, este evento se refleja como un 
+shock positivo de oferta que permite combinar una menor inflación con un mayor nivel 
+de actividad, a diferencia de los shocks de demanda que normalmente generan aumentos 
+simultáneos del producto y la inflación. Por el lado de la inversión: si el shock es 
+permanente, las firmas quieren tener más capital, lo que eleva la inversión y la demanda 
+agregada. 
+ 
+(15%) Empleo. El efecto de largo plazo en el empleo de la adopción masiva de IA es 
+ambiguo. La IA puede reducir la demanda por empleo repetitivo/rutinario, pero también 
+puede generar nuevos empleos que ocupen IA. Por otro lado, el aumento de la 
+productividad y del ingreso puede aumentar la Demanda Agregada, y con ello la actividad 
+y el empleo.  
+ 
+(20%) La respuesta a los shocks de demanda debería ser más agresiva que a shocks de 
+oferta. Los shocks de demanda mueven inflación y producto en la misma dirección, por 
+lo que subir la tasa ayuda a combatir la inflación sin agravar la brecha. Los shocks de 
+oferta mueven inflación y producto en direcciones opuestas. Así, subir la tasa perjudica 
+la actividad sin que haya exceso de demanda que lo justifique. En el caso de la IA, subir 
+la tasa trataría el aumento del producto potencial como sobrecalentamiento. Bajo una 
+regla de Taylor, la caída de inflación y el aumento del potencial apuntan a una respuesta 
+moderada o incluso a una reducción de la TPM. 
+ 
+(25%) La respuesta del Banco Central depende de si el shock es transitorio o permanente. 
+Un shock transitorio eleva el ingreso solo hoy, entonces los hogares que desean suavizar 
+el consumo a lo largo del tiempo aumentaran el ahorro hoy. Por otra parte, el shock  
+transitorio no tiene efecto sobre la inversión ya que las firmas no aumentarían el capital 
+como respuesta a un shock temporario. En ese caso, probablemente el Banco Central no 
+responda a este shock. Ante un shock permanente, en cambio, el consumo sube y l a 
+inversión se expande fuertemente porque las firmas desean más capital, lo que puede 
+generar presiones de demanda que compensen parcialmente el efecto desinflacionario. En 
+ese caso, el Banco Central debe actualizar sus estimaciones del producto potencial y de 
+la tasa neutral al tomar la decisión de política monetaria. 
+ 
+ 
+ 
+TEMA 2: Deuda pública y rebaja tributaria 
+ 
+El Plan de Reconstrucción Nacional rebajará el impuesto corporativo del 27% al 23%, 
+con un costo anual en recaudación de 1.5% del PIB. Esta rebaja incluye un compromiso 
+de invariabilidad tributaria por 25 años.  
+ 
+La deuda pública chilena hoy es de 43% del PIB y se financia a una tasa real del 4% 
+anual. Las proyecciones de crecimiento anual del PIB están en torno al 1.5% para este 
+año. Considerando las métricas del Plan de Reconstrucción y los datos proporcionados, 
+escriba un ensayo donde se discutan los siguientes puntos (suponga que no hay inflación): 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 8 of 14 
+i. Evolución de la deuda pública como porcentaje del PIB en los próximos años. 
+ 
+ii. Un efecto esperado de la reforma que podría contribuir a mantener la deuda 
+pública en el nivel prudente de 45% del PIB. Evalué qué tan probable es este 
+escenario. 
+ 
+iii. Una medida adicional que podría implementarse para mantener la deuda pública 
+en el nivel prudente de 45% del PIB. Refiérase a los desafíos que significan la 
+implementación de dicha medida. 
+ 
+Puede cuantificar y apoyar sus respuestas en base a la restricción presupuestaria del 
+gobierno. 
+ 
+ 
+SOLUCIÓN: 
+ 
+(33.3%) Sin un ajuste del gasto, la reducción en la recaudación genera un déficit. Si el 
+crecimiento y tasa de interés se mantienen, la reforma inevitablemente requerirá un 
+aumento de la deuda pública en los próximos años para poder cubrir el déficit por la baja 
+en la recaudación. 
+ 
+Más concretamente, el proyecto significa una reducción en recaudación de 1.5% del PIB. 
+Por lo tanto, el déficit primario es: 𝑑𝑡 = 0.015. Para evaluar la evolución de la deuda, 
+utilizamos la restricción presupuestaria del Gobierno: 
+𝑏𝑡+1 = 1 + 𝑟
+1 + 𝑔 𝑏𝑡 + 𝑑𝑡 = 1.04
+1.015 ⋅ 0.43 + 0.015 = 0.456 
+ 
+(33.3%)  El Plan de Reconstrucción espera compensar la baja en recaudación impulsando 
+el crecimiento. En otras palabras, se espera que el crecimiento adicional generado por la 
+rebaja tributaria compense completamente la caída en la recaudación. Dado el déficit 
+significativo que se generará, el aumento del crecimiento requerido tendría que ser 
+considerable y muy superior al 1,5% proyectado. Este escenario parece poco probable. 
+ 
+Más concretamente, para que la deuda se mantenga en 45% del PIB en el largo plazo, se 
+requiere que el crecimiento sea igual a: 
+𝑔 = 1.04
+0.45 − 0.015 ⋅ 0.45 − 1 = 0.076 
+Es decir, la rebaja de impuesto debería generar un crecimiento del 7.6%, que corresponde 
+a un escenario muy por encima de lo esperado y poco probable. 
+ 
+(33.3%) Una medida adicional para contrarrestar la rebaja tributaria sería reducir el gasto 
+público para generar un superávit. Sin realizar ningún cálculo, esta medida requería una 
+reducción superior al 1.5% del PIB en el gasto público. Una parte de la reducción debería 
+compensar la rebaja tributaria, que genera un déficit de 1.5% del PIB, mientras que la otra 
+parte debería cubrir los pagos de intereses de la deuda existente y futura. Un recorte 
+importante del gasto público sería políticamente complejo de implemen tar, pues podría 
+requerir eliminar o recortar ciertos programas sociales o la provisión de bienes públicos 
+a la población.   
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 9 of 14 
+ 
+El déficit primario consistente con el nivel de deuda prudente de 45% es: 
+𝑑 = 0.45 ⋅ (1 − 1.04
+1.025) = −0.0066 
+Es decir, la reforma requeriría una rebaja en el gasto igual a −0.0066 − 0.015 =
+−0.0216 (2.2% del PIB). 
+ 
+ 
+ 
+SECCIÓN III: MODELO (40 MINUTOS) 
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo. 
+ 
+MODELO 1: Política monetaria en Estados Unidos 
+Una investigadora estudia el paper de Clarida, Galí y Gertler, "Monetary Policy Rules 
+and Macroeconomic Stability: Evidence and Some Theory" (QJE, 2000). La 
+investigadora estima la siguiente regla de política monetaria forward-looking (una regla 
+que considera la inflación esperada) para la Reserva Federal de Estados Unidos (FED): 
+rt = (1 − ρ) [r* + β (E{πt+k} − π*) + γ xt] + ρ rt−1 + εt 
+ 
+donde rt es la tasa de la FED, π* es la meta de inflación (estimada), β es la respuesta a la 
+inflación esperada por sobre la meta, γ es la respuesta a la brecha de producto xt, ρ 
+captura el suavizamiento de tasas (lo que refleja que hay inercia en las tasas), y εt es un 
+shock de política monetaria.  
+La Tabla II del paper reporta los siguientes resultados: 
+Periodo de análisis: π* β γ ρ 
+Pre-Volcker  4,24 (1,09) 0,83 (0,07) 0,27 (0,08) 0,68 (0,05) 
+Volcker-Greenspan  3,58 (0,50) 2,15 (0,40) 0,93 (0,42) 0,79 (0,04) 
+Errores estándar entre paréntesis. 
+ 
+Responda las siguientes preguntas (cada pregunta tiene el mismo puntaje): 
+ 
+1. El hallazgo central del paper es que β = 0,83 en el período pre -Volcker y β = 2,15 en 
+el período Volcker-Greenspan. ¿Cuál es la implicancia de este cambio para la estabilidad 
+macroeconómica? (Elige solamente una de las siguientes opciones): 
+ 
+A.  β > 1 implica que la Fed respondía al nivel absoluto de la inflación observada y no a 
+su desviación respecto de la meta π*, lo que equivale a una regla de nivel que no 
+distingue entre inflación alta persistente e inflación transitoriamente elevada. 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 10 of 14 
+B. Con β > 1 post-Volcker, la Fed se volvió más agresiva con el desempleo, 
+respondiendo con mayor intensidad a la brecha de producto y sacrificando el objetivo de 
+inflación cuando la economía se desaceleraba. 
+C. El cambio en β refleja que la inflación objetivo implícita π* bajó de 4,24% a 3,58% 
+entre períodos, lo que señalizó un mayor compromiso antiinflacionario y llevó a que la 
+FED fijara tasas sistemáticamente más altas para converger a esa nueva meta más baja. 
+D. Con β < 1 pre-Volcker, la Fed subía la tasa nominal menos que el aumento en la 
+inflación esperada, por lo que la tasa real caía. Con β > 1 post-Volcker, la tasa real subía 
+ante mayor inflación esperada, estabilizando la economía. 
+ 
+2. Un colega propone estimar la regla usando la inflación del trimestre anterior como 
+medida de la inflación esperada. ¿Qué problema introduce esto (considerando que la 
+regla estimada por la investigadora es la correcta)? 
+ 
+A.  Ninguno, porque la inflación pasada predice bien la inflación futura y la estimación 
+sería equivalente. 
+B.  Sesgo, porque la Fed puede reaccionar a información que no está capturada en la 
+inflación pasada (por ej: expectativas), por lo que los coeficientes estimados no 
+reflejarían la verdadera función de reacción forward-looking. 
+C.  El modelo deja de ser estimable porque la inflación rezagada no varía suficiente para 
+identificar β. 
+D.  Los errores estándar quedan subestimados pero los coeficientes son correctos. 
+ 
+3. El parámetro ρ = 0,79 en el período Volcker-Greenspan indica un alto grado de 
+suavizamiento de tasas. Un colega argumenta que esto significa que la FED no 
+respondía a los fundamentos sino que simplemente seguía el rezago de la tasa. ¿Está de 
+acuerdo? 
+A.  Sí, porque ρ alto implica que la tasa actual depende casi completamente de su valor 
+pasado, dejando poco espacio para responder a inflación o brecha. 
+B.  No necesariamente. ρ alto captura el ajuste gradual hacia el objetivo r*t, que sí 
+responde a fundamentos a través de β y γ. La Fed ajustaba en dirección correcta pero de 
+forma paulatina, no de golpe. 
+C. Sí, porque si ρ > 0,5 la Fed no cumplía el principio de Taylor, ya que la mayor parte 
+del movimiento de la tasa venía determinada por su valor pasado y no por la respuesta a 
+la inflación esperada. 
+D.  No, porque ρ solo está presente en la especificación forward-looking y desaparece 
+en la backward-looking. 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 11 of 14 
+4. La investigadora quiere testear formalmente si los coeficientes β y γ cambiaron entre 
+el período pre-Volcker y el período Volcker-Greenspan. ¿Cuál es la forma correcta de 
+realizar un test estadístico formal de este cambio estructural? 
+A.  Estimar la regla por separado para cada subperíodo usando la misma especificación 
+y comparar los coeficientes visualmente. 
+B.  Agregar una dummy de período como regresor adicional sin interacciones. 
+C.  Usar un test de Dickey-Fuller para verificar si la tasa de fondos federales tiene raíz 
+unitaria en cada subperíodo. 
+D.  Incluir dummies de período interactuadas con π esperada y la brecha de producto, y 
+testear si los coeficientes de las interacciones son conjuntamente significativos.  
+ 
+SOLUCIÓN: 
+ 
+1. D. La condición β > 1 es el "principio de Taylor": si la inflación esperada 
+supera a la inflación meta, el banco central debe subir la tasa de interés real 
+(subir la nominal más que uno a uno ante aumentos en la inflación), de 
+modo que se enfríe la demanda. Con β = 0,83 pre-Volcker, la tasa real caía 
+cuando subía la inflación esperada. Con β = 2,15 post-Volcker, la tasa real 
+subía en aproximadamente 1,15 puntos por cada punto de inflación 
+esperada adicional, estabilizando la economía. 
+ 
+2. B. Usar inflación pasada en lugar de inflación esperada convierte la regla en 
+backward-looking. El problema no es de eficiencia sino de representación: 
+la Fed toma decisiones mirando hacia adelante, usando un amplio conjunto 
+de información. Si se usa solo la inflación del trimestre anterior, los 
+coeficientes estimados capturan la correlación entre la tasa y la inflación 
+pasada, no la respuesta de la Fed a sus propias proyecciones. Eso puede 
+subestimar β y distorsionar la interpretación, una Fed que responde 
+agresivamente a la inflación esperada puede aparecer como pasiva si la 
+inflación rezagada no es un buen predictor. Esto es exactamente lo que el 
+paper busca evitar al especificar la regla en términos de inflación esperada 
+E{π t+k}. 
+ 
+3. B. El suavizamiento ρ y la respuesta a fundamentos β y γ operan en 
+simultáneo: la tasa objetivo r*t responde activamente a inflación y brecha, 
+pero el ajuste hacia ese objetivo es gradual. Que ρ sea alto (0,79) significa 
+que solo el 21% del gap entre la tasa actual y el objetivo se cierra cada 
+trimestre, lo que es consistente con evidencia de que la Fed prefiere 
+cambios suaves para no generar volatilidad en mercados financieros. No 
+implica que ignore los fundamentos, sino que los incorpora de forma 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 12 of 14 
+inercial. La tasa sigue tendiendo al objetivo correcto, solo que más 
+lentamente. 
+ 
+4. D. Para testear formalmente el cambio estructural en β y γ, se interactúa 
+una dummy Dpost79 (= 1 desde 1979:3) con la inflación esperada y con la 
+brecha de producto. La especificación aumentada estima βpre, βpost, γpre y 
+γpost dentro de una sola regresión, y un test de Wald sobre los coeficientes 
+de las interacciones permite concluir si el cambio es estadísticamente 
+significativo. La opción A no provee un test formal de la diferencia. La 
+opción C es irrelevante: la estacionariedad de la tasa no dice nada sobre el 
+cambio en la función de reacción. La opción B agrega un nivel diferente pero 
+no permite que los coeficientes de respuesta cambien. 
+ 
+ 
+MODELO 2: Modelo Inter temporal 
+ 
+Considere un individuo que vive por dos periodos 𝑡 = 1,2 y que está dotado con una 
+unidad de trabajo. En el primer periodo, el agente no recibe ingresos, mientras que en el 
+segundo periodo recibe un salario 𝑤 > 0. El factor de descuento intertemporal es 𝛽 ∈
+(0,1) y la tasa de interés 𝑟 > 0. La función de utilidad de consumo es 𝑢(𝑐) = ln(𝑐). En 
+𝑡 = 1, los agentes deciden sus planes de consumo 𝑐1 y 𝑐2, junto con el ahorro o deuda 𝑠, 
+para maximizar su utilidad del consumo descontada. 
+ 
+1. (5 puntos) Las decisiones óptimas de consumo y de ahorro o deuda están dadas por 
+(Elige solamente una de las siguientes opciones): 
+ 
+A. 𝑐1 =
+𝑤
+(1+𝛽)(1+𝑟), 𝑐2 =
+𝛽𝑤
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟). 
+B. 𝑐1 =
+𝑤
+1+𝛽, 𝑐2 =
+𝛽(1+𝑟)𝑤
+1+𝛽  y 𝑠 =
+𝛽𝑤
+1+𝛽. 
+C. 𝑐1 =
+𝑤
+(1+𝛽)(1+𝑟), 𝑐2 =
+𝛽𝑤
+1+𝛽 y 𝑠 =
+𝑤
+(1+𝛽)(1+𝑟). 
+D. 𝑐1 =
+𝑤
+1+𝑟+𝛽, 𝑐2 =
+𝛽𝑤
+1+𝑟+𝛽 y 𝑠 = −
+𝑤
+1+𝑟+𝛽. 
+ 
+2. (10 puntos) Suponga que la tasa de interés sube en 𝛿 > 0, es decir la nueva tasa de 
+interés es 𝑟′ = 𝑟 + 𝛿. El cambio del consumo en 𝑡 = 1 (𝛥𝑐1) y el cambio del consumo en 
+𝑡 = 2 (𝛥𝑐2) están dados por (Elige solamente una de las siguientes opciones): 
+ 
+A. 𝛥𝑐1 = 0 y 𝛥𝑐2 =
+𝛽𝑤𝛿
+1+𝛽 > 0. 
+B. 𝛥𝑐1 = −
+𝑤
+1+𝛽 (
+𝛿
+(1+𝑟)(1+𝑟+𝛿)) y 𝛥𝑐2 = 0. 
+C. 𝛥𝑐1 =
+𝑤
+1+𝛽 (
+𝛿
+(1+𝑟)(1+𝑟+𝛿)) y 𝛥𝑐2 = 0. 
+D. 𝛥𝑐1 = −
+𝑤𝛿
+(1+𝛽)(1+𝑟)(1+𝑟+𝛿) y 𝛥𝑐2 = −
+𝑤𝛿
+(1+𝛽)(1+𝑟). 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 13 of 14 
+3. (10 puntos) Suponga que el agente enfrenta restricciones de endeudamiento en el 
+primer periodo. En particular, la deuda máxima a la que puede acceder en el periodo 1 es 
+una fracción 𝜙 ∈ (0,1) de su ingreso descontado. La decisión de ahorro o deuda está dada 
+por (Elige solamente una de las siguientes opciones): 
+ 
+A. 𝑠 = −𝜙𝑤 si 𝜙 ≤
+1
+(1+𝛽)(1+𝑟) y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+(1+𝛽)(1+𝑟). 
+B. 𝑠 = 𝜙
+𝑤
+1+𝑟 si 𝜙 ≤
+1
+1+𝛽 y 𝑠 =
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+1+𝛽. 
+C. 𝑠 = −𝜙
+𝑤
+1+𝑟 si 𝜙 ≤
+1
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+1+𝛽. 
+D. 𝑠 = 𝜙𝑤 si 𝜙 ≤
+1
+(1+𝛽)(1+𝑟) y 𝑠 =
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+(1+𝛽)(1+𝑟). 
+ 
+4. (5 puntos) Suponga que el agente sigue enfrentando la restricción de endeudamiento 
+del punto 3 . Sin embargo, ahora el individuo recibe un salario 𝑤 en el primer periodo, 
+mientras que no recibe ingreso en el segundo periodo. La decisión de ahorro o deuda está 
+dada por (Elige solamente una de las siguientes opciones): 
+ 
+A. 𝑠 = −
+𝛽𝑤
+(1+𝛽) si 𝜙 <
+𝛽
+1+𝛽 y 𝑠 = −𝜙𝑤 si 𝜙 ≥
+𝛽
+1+𝛽. 
+B. 𝑠 =
+𝛽𝑤
+(1+𝛽) si 𝜙 <
+𝛽
+1+𝛽 y 𝑠 = 𝜙𝑤 si 𝜙 ≥
+𝛽
+1+𝛽. 
+C. 𝑠 = −𝜙
+𝑤
+1+𝑟 si 𝜙 ≤
+1
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+1+𝛽. 
+D. 𝑠 =
+𝛽𝑤
+1+𝛽. 
+ 
+5. (10 puntos) Considere una economía cerrada como la descrita el punto anterior. En el 
+periodo 2, una firma representativa produce un único bien de consumo utilizando la 
+tecnología: 𝑌 = 𝐿1−𝛼𝐾𝛼, donde 𝐾 es el capital que arrienda de los hogares a la tasa 𝑟 (no 
+hay depreciación), 𝐿 es el trabajo que contrata de los hogares y 𝛼 ∈ (0,1). La tasa de 
+interés de equilibrio 𝑟 y el salario de equilibrio 𝑤 están dados por (Elige solamente una 
+de las siguientes opciones): 
+A. 𝑟 =
+𝛼(1+𝛽)
+(1−𝛼)  y 𝑤 = (
+𝛽(1−𝛼)
+1+𝛽 )
+𝛼
+1−𝛼
+. 
+B. 𝑟 =
+𝛼(1+𝛽)
+(1−𝛼)𝛽 y 𝑤 = (1 − 𝛼)
+1
+1−𝛼 (
+𝛽
+1+𝛽)
+𝛼
+1−𝛼
+. 
+C. 𝑟 =
+𝛼𝛽(1−𝛼)
+1+𝛽  y 𝑤 = (1 − 𝛼)
+1
+1−𝛼 (
+𝛽(1−𝛼)
+1+𝛽 )
+𝛼
+1−𝛼
+. 
+D. 𝑟 =
+𝛼(1+𝛽)
+𝛽  y 𝑤 = (1 − 𝛼) (
+𝛽
+1+𝛽)
+𝛼
+1−𝛼
+. 
+ 
+SOLUCIÓN: 
+ 
+1. A. 𝑐1 =
+𝑤
+(1+𝛽)(1+𝑟), 𝑐2 =
+𝛽𝑤
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟). 
+Las restricciones intra -temporales son: 𝑐1 = −𝑠 y 𝑐2 = 𝑤 + (1 + 𝑟)𝑠. Por lo tanto, la 
+restricción inter-temporal es: 𝑐1 +
+𝑐2
+1+𝑟 =
+𝑤
+1+𝑟. La ecuación de Euler es 𝑐2 = 𝛽(1 + 𝑟)𝑐1. 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+ 
+Page 14 of 14 
+Sustituyendo en la restricción inter-temporal se obtiene: 𝑐1 =
+𝑤
+(1+𝛽)(1+𝑟). Las restricciones 
+intra-temporales implican: 𝑐2 =
+𝛽𝑤
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) < 0. 
+ 
+2. B. 𝛥𝑐1 = −
+𝑤
+1+𝛽 (
+𝛿
+(1+𝑟)(1+𝑟+𝛿)) y 𝛥𝑐2 = 0. 
+Evaluando 𝑟′ = 𝑟 + 𝛿 en 𝑐1(𝑟) =
+𝑤
+(1+𝛽)(1+𝑟): 𝛥𝑐1 =
+𝑤
+1+𝛽 [
+1
+1+𝑟+𝛿 −
+1
+1+𝑟] =
+−
+𝑤𝛿
+(1+𝛽)(1+𝑟)(1+𝑟+𝛿). Dado que 𝑐2 =
+𝛽𝑤
+1+𝛽 no depende de 𝑟, obtenemos 𝛥𝑐2 = 0. 
+ 
+3. C. 𝑠 = −𝜙
+𝑤
+1+𝑟 si 𝜙 ≤
+1
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+1+𝛽. 
+El ingreso descontado en 𝑡 = 1 es 
+𝑤
+1+𝑟, de modo que la deuda máxima es 𝜙
+𝑤
+1+𝑟 y la 
+restricción es 𝑠 ≥ −𝜙
+𝑤
+1+𝑟. Combinando el óptimo interior de a) con este límite 
+obtenemos: 𝑠 = −min {
+1
+1+𝛽 ,  𝜙}
+𝑤
+1+𝑟 ⇔ 𝑠 = −𝜙
+𝑤
+1+𝑟 si 𝜙 ≤
+1
+1+𝛽 y 𝑠 = −
+𝑤
+(1+𝛽)(1+𝑟) si 𝜙 >
+1
+1+𝛽. 
+ 
+4. D. 𝑠 =
+𝛽𝑤
+1+𝛽 
+Las restricciones presupuestarias intra -temporales son: 𝑐1 = 𝑤 − 𝑠 y 𝑐2 = (1 + 𝑟)𝑠. La 
+ecuación de Euler no cambia, reemplazando 𝑐1(𝑠) y 𝑐2(𝑠) y resolviendo obtenemos: 𝑠 =
+𝛽𝑤
+1+𝛽. Como el agente ahorra, la restricción de endeudamiento nunca es activa. 
+ 
+5. B. 𝑟 =
+𝛼(1+𝛽)
+(1−𝛼)𝛽 y 𝑤 = (1 − 𝛼)
+1
+1−𝛼 (
+𝛽
+1+𝛽)
+𝛼
+1−𝛼
+. 
+La maximización de la firma representativa implica: 
+𝑟 = 𝛼𝐿1−𝛼𝐾𝛼−1,   𝑤 = (1 − 𝛼)𝐿−𝛼𝐾𝛼. 
+El vaciamiento de mercados impone 𝐿 = 1 y 𝐾 = 𝑠 =
+𝛽𝑤
+1+𝛽. Combinando la demanda de 
+trabajo con el vaciamiento de capital, 
+𝐾 = 𝛽(1 − 𝛼)
+1 + 𝛽 𝐾𝛼   ⇒  𝐾 = [𝛽(1 − 𝛼)
+1 + 𝛽 ]
+1
+1−𝛼
+. 
+Sustituyendo en 𝑟 = 𝛼𝐾𝛼−1 y 𝑤 = (1 − 𝛼)𝐾𝛼 se obtiene: 𝑟 =
+𝛼(1+𝛽)
+(1−𝛼)𝛽 y 𝑤 =
+(1 − 𝛼)
+1
+1−𝛼 (
+𝛽
+1+𝛽)
+𝛼
+1−𝛼
+. 
+ 

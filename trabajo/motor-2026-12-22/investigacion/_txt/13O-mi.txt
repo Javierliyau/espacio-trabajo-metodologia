@@ -1,0 +1,537 @@
+EXAMEN DE GRADO: MICRECOONOMÍA 
+ 
+SECCIÓN DE VERDADERO Y FALSO (45 MINUTOS) 
+(Instrucciones: Todas las preguntas son obligatorias , cada r espuesta 
+correcta vale 1 punto y cada respuesta incorrecta resta 1/2 punto) 
+ 
+PREGUNTA 1 
+ 
+En el mercado de “purple berries” sólo se conoce la curva de demanda, que 
+es: 
+QD = 220 − P + ϕG 
+ 
+donde P es el precio de los “purple berries” medido en miles de pesos por 
+kilogramo, ϕ = 10, y G son los gustos y preferencias medidos en escala de 1 
+a 10, con G = 8. 
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de las siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso 
+1.1 Cuando el precio de mercado de los “purple 
+berries” sea mayor o igual a 100, los ingresos de 
+los productores/vendedores aumentarán cuando 
+el precio de mercado baje. 
+Respuesta:  
+IT ↑ cuando P ↓ ⇒ ηε𝐷
+𝑃 > 1 ⇒ P >150 (para 
+QD = 220 − P + ϕG ) 
+∴ Enunciado es FALSO 
+  
+ 
+1.2 Si en este mercado “Total Berries SA” es el 
+único productor y vendedor y la estructura de 
+costos con la que produce y vende es 𝐶𝑇 =
+450 + 0.5𝑄2, el mercado está en equilibrio con 
+𝑃 = 200. 
+Respuesta:  
+Para que este monopolio esté en equlibrio ⇒ 
+CMa = IMa ; es decir, Q = 300 – 2Q ⇒ Q = 
+100 ⇒ P = 200 
+∴ Enunciado es VERDADERO 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+F 
+V 
+  
+1.3 Cuando el mercado opera sin regulación la 
+pérdida social por la menor producción de 
+“Total Berries SA” respecto de una solución 
+competitiva es 11250. 
+Respuesta:  
+Pérdida social = área ∆ABC = (AB*ΩC)/2 = 
+(100*150)/2 = 1500/2 = 750 
+∴ Enunciado es FALSO 
+ 
+ 
+ 
+1.4  Si la autoridad regula de modo de emular la 
+solución que tendría un mercado competitivo 
+“Total Berries SA” no operará pues tendría 
+utilidades negativas. 
+Respuesta:  
+IT = 150*150 = 22.500 
+CT = 450 + 0,5*1502 = 450 + (0,5*22.500) = 
+      = 450 + 11.250 = 11.700 
+π = 22.500 – 11.700 = 10.800 
+∴ Enunciado es FALSO 
+ 
+ 
+ 
+ 
+  
+F 
+F 
+PREGUNTA 2 
+ 
+El mercado de un producto altamente contaminante está caracterizado por el 
+gráfico adjunto, en el que D = Demanda, O = Oferta y CEMaS = Costos 
+Externos Marginales Sociales (que incluye todos los costos generados por la 
+contaminación en la producción de este bien): 
+ 
+ 
+ 
+donde P = 400 − 0.2Q
+D, P = 100 + 0.1QS, y CEMaS = 0.1Q.  
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de las siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso 
+2.1 La producción socialmente óptima de este 
+producto es 𝑄∗ = 1.333,33. 
+Respuesta:  
+Equilibrio⇒ BMaS = CMaS = CMaP + CEMaS 
+400 − 0,2 Q = 100 + 0,1 Q + 0,1 Q 
+0,4 Q = 300 
+Q = 300/0,4 = 750 
+∴ Enunciado es FALSO 
+  
+ 
+ 
+2.2 El costo social total de la contaminación en este 
+mercado es 28.125. 
+Respuesta:  
+CEMaS(Q=750)= 0,1*750 = 75 
+ 
+F 
+V 
+CSTCont = área ∆ 0ab = (750*75)/2 = 
+ =56.250/2 =  28.125 
+∴ Enunciado es VERDADERO 
+ 
+ 
+2.3 La autoridad regulatoria podría alcanzar el 
+óptimo social en este mercado imponiendo un 
+impuesto de t=75/unidad producida. 
+Respuesta:  
+Efectivamente, con: t = 75 = CEMaS(Q óptima) 
+se alcanzaría el equilibrio socialmente óptimo 
+pues productores tendrían incentivo para 
+producir Q = 750. 
+ 
+ 
+ 
+   
+ 
+  
+V 
+PREGUNTA 3 
+ 
+Considere un consumidor con preferencias sobre consumo presente y futuro 
+dadas por la siguiente función de utilidad: 
+ 
+U(c1, c2) = (c1)1/2(c2)1/2 
+ 
+donde c1 denota el consumo en el periodo 1 y c2 denota el consumo en el 
+periodo 2. Suponga que el ingreso en el primer periodo es 10 y el ingreso del 
+segundo periodo es 44. Sean p1 y p2 los precios en el periodo 1 y 2 
+respectivamente, y r la tasa de interés. 
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de las siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso 
+  
+3.1 Si 𝑟 = 0.1 y 𝑝1 = 𝑝2 = 1, el valor presente del consumo intertemporal 
+es igual a 50. 
+Respuesta:  
+Verdadero. 𝑐1 +
+𝑐2
+1+𝑟 = 10 +
+44
+1+𝑟 = 10 +
+44
+1.1 = 50 
+ 
+3.2 Si 𝑟 = 0.1 y 𝑝1 = 𝑝2 = 1, el consumidor es un acreedor neto en el 
+primer periodo. 
+ 
+Respuesta:  
+Falso. Si igualamos la tasa marginal de substitución a la relación de precios, 
+𝑐2
+𝑐1
+= 1 + 𝑟 ⇒ 𝑐2 = (1 + 𝑟)𝑐1. Reemplazando esto en la restricción 
+presupuestaria, obtenemos que 𝑐1 +
+𝑐2
+1+𝑟 = 𝑐1 + 𝑐1 = 50, por lo que el 
+consumo en el primer periodo es 25. Dado que el consumo es mayor al 
+ingreso en el primer periodo, el consumidor es un deudor neto. 
+ 
+3.3 Si la tasa de interés sube, el signo del efecto substitución para 𝑐1 es 
+negativo. 
+Respuesta:  
+Verdadero. Si la tasa de interés sube, 𝑐1 se vuelve relativamente más caro y c2 
+se vuelve relativamente más barato, por lo tanto el signo del efecto 
+substitución para 𝑐1 es negativo. 
+ 
+ 
+3.4 Si la tasa de interés sube, el signo del efecto total para 𝑐1 es ambiguo. 
+Respuesta:  
+Falso. El primer término de la ecuación de Slutzky es negativo ya que efecto 
+substitución es negativo, y el segundo término de la ecuación de Slutzky es 
+negativo ya que el efecto ingreso es negativo, por lo que el efecto total es 
+inambiguamente negativo. 
+ 
+ 
+  
+PREGUNTA 4 
+ 
+Considere que en el país LAYAF (la Larga y Angosta Faja) hay dos individuos, 
+A y B, donde las asignaciones posibles que definen sus respectivos ingresos 
+son I: (81, 9), II: (49, 36) y III: (35, 35). Las funciones de utilidad de A y B 
+están definidas por U = I^0,5 donde I es el ingreso.  
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de las siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso 
+4.1 El Coeficiente de Gini de la asignación que 
+maximiza el Ingreso Nacional es G = 0.5. 
+Respuesta:  
+La asignación corresponde a la I. Dibujando la 
+Curva de Lorenz, un habitante posee 9/90 = 
+10% del ingreso nacional y el otro habitante el 
+90% restante.  Por consiguiente, el coeficiente de 
+Gini corresponde a 0.4. 
+ 
+ 
+4.2 La asignación preferida por el Utilitarismo 
+Clásico es la que maximiza el Ingreso Nacional. 
+Respuesta: 
+El Utilitarismo clásico prefiere la asignación que 
+maximiza la suma de las utilidades, es decir 
+asignación II: W= 7+6 = 13. 
+ 
+ 
+ 
+4.3 La asignación  preferida por el Principio de la 
+Diferencia de Rawls es la asignación igualitaria 
+III. 
+Respuesta: 
+Criterio Maximin (o Principio de la Diferencia) 
+de Rawls escoge asignación II. El “minimo” 
+obtiene 36, el valor más alto entre todos los 
+mínimos de las tres asignaciones.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+F 
+F 
+F 
+ 
+Suponga ahora que deben jerarquizarse  las asignaciones por medio de 
+votaciones, usando  la regla de la mayoría. Suponga además que un tercer 
+individuo C  es ciudadano de LAYAF con derecho a voto, pero reside en el 
+extranjero (y no es por tanto parte de la economía).  C se autodefine como un 
+“Igualitarista acérrimo”, de modo que sus preferencias están determinadas 
+inversamente por el Coeficiente de Gini.  
+ 
+  Verdadero/Falso 
+4.4 Suponiendo que las preferencias de A y B vienen 
+dadas por su propio bienestar, la preferencia 
+social resultante es transitiva. 
+Respuesta: 
+Preferencias individuales: 
+A: I > II > III 
+B: II > III > I 
+C: III > II > I 
+Las preferencias sociales consistentes con la 
+regla de votación de la mayoría implica n:  II > I, 
+II > III y III > I, y es transitiva . 
+ 
+ 
+4.5 El votante mediano de esta democracia es B. 
+Respuesta: 
+Las preferencias individuales son “single 
+peaked” de modo que el Teorema del Votante 
+Mediano aplica. El Votante Mediano es B, pues 
+sus preferencias coinciden con la preferencia 
+social, y tiene preferencias “intermedias” entre A 
+y C. 
+ 
+ 
+  
+V 
+V 
+SECCIÓN DE ENSAYO (45 MINUTOS) 
+Instrucciones: Elija uno  de los siguientes temas y desarróllelo en 
+máximo una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+1. En Chile ha habido desde hace años una discusión respecto del cobro de 
+un impuesto tipo “royalty” a las empresas mineras del país. Explique en 
+qué consiste técnicamente un impuesto a las rentas económicas del sector 
+minero y cuál es la justificación de su cobro. Explique si el royalty afecta 
+las decisiones de producción de una empresa minera y por qué. Explique 
+además si este impuesto afecta o no la inversión minera del país y por qué. 
+ 
+Pauta de Corrección 
+ 
+Técnicamente, un impuesto a las rentas económicas del sector minero consiste 
+en el gravamen, o extracción por parte del estado, de las rentas económicas 
+generadas por la actividad, es decir de las ganancias por encima de las 
+‘ganancias normales’ de la indu stria (en competencia perfecta estas últimas 
+deberían ser una y la misma para cualquier industria). Su cobro se justifica 
+porque estas rentas corresponden al valor ‘in situ’ del recurso minero extraído 
+que debe ir a su propietario. Por ello, originalmente iba a los reyes, de allí su 
+nombre de ‘royalty’. En el caso de Chile, en el que los recursos mineros son 
+de propiedad de todos los chilenos, estas rentas deberían ser apropiadas 
+finalmente por todos los chilenos, por lo que su cobro por el estado se 
+justifica si este las retorna a los chilenos.  
+  
+La decisiones de producción de una empresa minera no deberían verse 
+afectadas por la imposición de un royalty, toda vez que la empresa seguiría, 
+después de aplicado el impuesto y extraídas las rentas, obteniendo l as 
+‘ganancias normales’, que en el caso del mundo real, debería ser la utilidad en 
+la mejor alternativa posible. 
+  
+Este impuesto no debería afectar a la inversión minera en el país, siempre y 
+cuando el mismo no extraiga a la industria más allá de las rentas económicas 
+(extra-normales) y, por lo tanto, permita a la industria obtener las ‘ganancias 
+normales’; es decir, siempre y cuando el royalty le permita a la industria tener 
+utilidades similares a las que tendría en la mejor actividad alternativa posible. 
+Especial interés en este sentido tiene la competencia con otros países mineros 
+por atraer inversión extranjera, que puede llevar a que el país deba ceder parte 
+de la renta económica a la industria si quiere atraer inversión extranjera.   
+ 
+ 
+ 
+ 
+2. En Chile el mercado de los productos farmacéuticos tiene tres grandes 
+cadenas de farmacias que controlan cerca del 90 por ciento de mercado 
+nacional. Hace algunos años, cerca de 200 productos farmacéuticos 
+exhibieron durante un lapso de varios meses un singular patrón d e precios 
+que se describe a grandes rasgos en la siguiente figura: 
+ 
+ 
+                   I                                    IV 
+Precio                               III 
+                        II 
+ 
+ 
+ 
+                       
+                                                                      Tiempo 
+ 
+Escriba un ensayo en torno a distintas posibles hipótesis vinculadas a 
+teorías de Organización Industrial que pudieran explicar o dar sentido a 
+esta evidencia. Luego, refiérase al  tipo de información ó antecedentes 
+adicionales que Ud . requeriría para poder evaluar los méritos de cada una 
+de sus explicaciones. 
+ 
+Pauta de Corrección  
+ 
+El patrón de evolución de precios es compatible con diversas teorías de 
+Organización Industrial: 
+ 
+1) Shocks de costos de las farmacias, por ejemplo el precio al que los 
+laboratorios  farmacéuticos venden medicamentos a las farmacias.  
+2) Colusión de precios que se interrumpe en fase II, pero se restablece en 
+fase III y se mantiene en la  IV . La interrupci ón puede haber ocurrido 
+como consecuencia de un “desvío” efectivo de la colusión  por parte de 
+algún competidor (como en el teorema de folk), o como una guerra de 
+precios “colusiva” gatilladas por shocks de demanda, como en los modelos 
+de Rotemberg y Saloner , ó Green and Porter.  
+ 
+ 
+ 
+3) Precios predatorios, cobrar un precio bajo costo marginal con el 
+propósito de sacar competidores del mercado. Este argumento requiere 
+que quien ejerce esa estrategia posee alguna ventaja (acceso a 
+financiamiento) para resist ir pérdidas económicas por más tiempo que las 
+competidoras. El alza en precio en III puede ocurrir luego de observar la 
+salida de parte de los competidores, o bien,  abandonar la estrategia si ésta 
+fracasa. 
+ 
+4) Limit pricing, es decir señalización de bajos costos para disuadir la 
+entrada de algún entrante potencial , estrategia que es más  plausible en un 
+mercado monopólico, pero es discutible en un mercado oligopólico como 
+el farmacéutico y que de todos modos requiere un grado considerable de 
+coordinación entre los incumbentes. 
+ 
+5) Loss leading: estrategia de precios para atraer clientes a las farmacias, 
+sufriendo pérdidas en algunos productos, pero ganancias en otros 
+productos (bajo el supuesto que los clientes tienen costos de detenerse a 
+comprar en distintos puntos y concentran varias compras  en un mismo 
+local). Sin embargo, es discutible que las empresas establezcan esta 
+estrategia de precios de manera temporal en un período breve, en vez de 
+una estrategia permanente de precios.  
+ 
+Si existiera información sobre el nivel y evolución de los costos marginales 
+(difícil de estimar e imperfecta), se pudiera analizar de mejor manera los 
+méritos de cada explicación, adicionalmente a los antecedentes señalados 
+anteriormente. 
+ 
+  
+SECCIÓN DE MODELOS (60 MINUTOS) 
+Responda las dos siguientes preguntas.  
+ 
+1. Usando la información de una encuesta general a la población de 
+mujeres, se estimo el siguiente modelo utilizando los métodos de Tobit 
+II por Máxima Verosimilitud y Heckman en dos etapas: 
+ 
+lny = b0 + b1esc + b2edad + u 
+ 
+donde lny es el logaritmo natural del salario por hora trabajada (wage), 
+esc es años de escolaridad (education), edad es edad en años cumplidos 
+(age) y casada es una variable dummy que toma el valor 1 si la mujer 
+está casada (married). Los resultados de ambas estimaciones aparecen 
+en la Tabla 1. 
+ 
+TABLA 1: ESTIMACION TOBIT II Y HECKMAN EN DOS 
+ETAPAS 
+ 
+ 
+ 
+                                                                              
+LR test of indep. eqns. (rho = 0):   chi2(1) =     9.85   Prob > chi2 = 0.0017
+                                                                              
+      lambda     4.187072   .6187475                       2.97435    5.399795
+       sigma     6.181637   .2455063                      5.718704    6.682044
+         rho     .6773404    .075776                      .5003437    .7999964
+                                                                              
+    /lnsigma     1.821583   .0397154    45.87   0.000     1.743742    1.899424
+     /athrho     .8241835   .1400122     5.89   0.000     .5497646    1.098602
+                                                                              
+       _cons    -1.638297   .1721976    -9.51   0.000    -1.975798   -1.300796
+         age     .0364328   .0039926     9.13   0.000     .0286075    .0442581
+   education     .0517934   .0104743     4.94   0.000     .0312642    .0723226
+     married     .1828097   .0612376     2.99   0.003     .0627862    .3028332
+select        
+                                                                              
+       _cons    -.5568739   1.370278    -0.41   0.684    -3.242569    2.128821
+         age     .2248181   .0232202     9.68   0.000     .1793073    .2703289
+   education     1.015944   .0569114    17.85   0.000     .9043993    1.127488
+wage          
+                                                                              
+        wage        Coef.   Std. Err.      z    P>|z|     [95% Conf. Interval]
+                                                                              
+Log likelihood = -5353.308                      Prob > chi2        =    0.0000
+                                                Wald chi2(2)       =    413.42
+                                                Uncensored obs     =      1343
+(regression model with sample selection)        Censored obs       =       657
+Heckman selection model                         Number of obs      =      2000
+Iteration 3:   log likelihood = -5353.3076  
+Iteration 2:   log likelihood =  -5353.308  
+Iteration 1:   log likelihood = -5353.4945  
+Iteration 0:   log likelihood =  -5360.284  
+ 
+ 
+i. ¿Por qué cree usted que se estimó el modelo por los métodos 
+econométricos mencionados? 
+Respuesta:  
+Se estimó el modelo por los métodos mencionados porque se 
+sospecha que existe un problema de auto selección. 
+ 
+ii. ¿Cuál es la variable de exclusión utilizada? ¿Le parece correcta? 
+Justifique su respuesta. 
+Respuesta:  
+La variable de exclusión es si la mujer está casada. La variable de 
+exclusión es correcta en la medida que estar casada determine la 
+participación en el mercado laboral pero no determine el salario. 
+ 
+ 
+iii. Usando los resultados de la Tabla 1, testeé  la presencia del 
+problema que usted describió en i. 
+Respuesta:  
+En la primera Tabla, el test LR rechaza que las ecuaciones sean 
+independientes, por lo que hay que hacerse cargo del problema de 
+autoselección. 
+ 
+iv. Interprete el coeficiente de escolaridad estimado por el método 
+de MV en la Tabla 1. 
+Respuesta:  
+Aumentar la educación de las mujeres en 1 año aumenta el salario 
+100% en promedio. 
+ 
+ 
+ 
+                                                                              
+      lambda    5.7263058   3.295578
+       sigma    6.7579233
+         rho      0.84735
+                                                                              
+      lambda     5.726306   3.295578     1.74   0.082    -.7329082    12.18552
+mills         
+                                                                              
+       _cons    -1.607623   .1728399    -9.30   0.000    -1.946383   -1.268863
+         age     .0353986   .0040167     8.81   0.000     .0275261    .0432711
+   education     .0523707   .0105444     4.97   0.000     .0317041    .0730373
+     married     .1795113   .0673504     2.67   0.008      .047507    .3115156
+select        
+                                                                              
+       _cons    -3.069625   5.398758    -0.57   0.570      -13.651    7.511747
+         age     .2556306    .066817     3.83   0.000     .1246716    .3865896
+   education     1.059232   .1105966     9.58   0.000     .8424661    1.275997
+wage          
+                                                                              
+        wage        Coef.   Std. Err.      z    P>|z|     [95% Conf. Interval]
+                                                                              
+                                                Prob > chi2        =    0.0000
+                                                Wald chi2(2)       =    124.69
+                                                Uncensored obs     =      1343
+(regression model with sample selection)        Censored obs       =       657
+Heckman selection model -- two-step estimates   Number of obs      =      2000
+2. Suponga un duopolio de un bien homogéneo, donde la demanda de 
+mercado es 𝑃 = 100 − 2𝑄, y P y Q son el precio y la cantidad de 
+mercado, respectivamente. Ambas firmas tienen un costo marginal de 
+10. No hay costos fijos. Se pide lo siguiente: 
+ 
+i. Caracterice la asignación de mercado bajo el supuesto que la 
+firma 2 puede definir antes que la firma 1 su capacidad de 
+producción, y que dicha capacidad de producción es irreversible. 
+Respuesta: 
+Modelo de Stackelberg (requiere irreversibilidad de la capacidad escogida por  
+el líder). Líder maximiza anticipando la función de reacción del seguidor.  q 
+líder= 90/4, q seguidor= 45/4. P = 100-2(90/4+45/4). 
+ 
+ii. Asuma ahora que ambas firmas interactúan de manera 
+simultánea en cantidades, y asuma adicionalmente que ellas 
+interactúan de manera repetida indefinidamente. Obtenga 
+condiciones bajo las cuales ambas firmas pueden coludirse de 
+manera óptima y simétrica bajo un Equilibrio de Nash Perfecto 
+en Subjuegos. Asuma que ambas firmas son igualmente 
+impacientes intertemporalmente. Explique su respuesta. 
+Respuesta: 
+Usando la condición del Teorema de Folk se puede obtener el factor de 
+descuento crítico (delta) cuando es igual a (d -c)/(d-n), donde d es la utilidad 
+del “desvío óptimo”, c corresponde a las utilidades en el equilibrio colusivo , y 
+n corresponde a las utilidades bajo el equilibrio de Cournot (es decir la utilidad 
+en la fase de castigo ante un eventual desvío). Si el factor de descuento es 
+mayor al factor de descuento crítico, entonces se puede sustentar colusión 
+como un equilibrio de Nash perfecto en subjuegos del juego repetido.  Los 
+valores en la parte b) permiten calcular n trivialmente. Asumiendo que la 
+colusión es óptima y simétrica, el valor de c es la mitad de las rentas 
+monopólicas, que se obtiene de la situación cuando am bas firmas producen la 
+mitad de la cantidad monopólica, es decir q1=q2=90/8.  El valor de d debe 
+obtenerse de las utilidades provenientes de escoger qi óptimamente para  
+maximizar la expresión:  
+Max (100-2(90/8 + qi))qi -10qi. 
+Sea qi* el valor que maximiza la expresión anterior. Entonces: 
+d= (100-2(90/8+qi*))*qi* - 10qi*  
+ 

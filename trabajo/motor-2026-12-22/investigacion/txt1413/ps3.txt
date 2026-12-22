@@ -1,0 +1,487 @@
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+MIT 14.13 – Problem Set 3 
+Please make sure to explain your answers carefully and concisely, i.e. do not simply write a numeric answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+Part 1: Shoe Shopping (25 points) 
+Gordon has reference-dependent preferences over pairs of shoes (cs) and money (cm). His utility takes the form: 
+u(cs −rs) + v(cm −rm), 
+where rs is Gordon’s reference point for pairs of shoes and rm is his reference point for money. The function u is 
+defned by 
+(
+10px 
+if x ≥ 0 
+u(x) = 
+p
+−20
+|x| if x < 0 
+and the function v is defned by 
+(px 
+if x ≥ 0 
+v(x) = 
+p
+−2
+|x| if x < 0 
+Gordon currently has 7 pairs of shoes (1 pair for each day of the week) and $100 in cash. 
+1. (3 points) Provide a brief interpretation of Gordon’s preferences. In the gain domain (i.e., for cs ≥ rs and 
+cm ≥ rm), is he risk-averse, risk-neutral, or risk-loving? In the loss domain (i.e., for cs < rs and cm < rm), is he 
+risk-averse, risk-neutral, or risk-loving? Does he exhibit increasing or diminishing sensitivity? 
+2. (4 points) Suppose frst that Gordon’s reference points refect the status quo, so that rs = 7 and rm = $100. 
+Gordon is walking down the street when he sees an ad for a pair of Nike shoes priced at p = $20. Is Gordon 
+willing to buy the pair of shoes at this price? 
+3. (4 points) Gordon continues walking down the street and runs into his friend Kemba. They begin discussing 
+shoes, and Gordon learns that Kemba only owns 6 pairs of shoes (1 pair for each weekday and 1 pair for the 
+weekend). Now self-conscious about how many shoes he owns, Gordon updates his shoe reference point to rs = 6. 
+Is Gordon still willing to buy the advertised Nike shoes at p = $20? 
+4. (2 points) Compare your answers to questions 2 and 3. If your answers to questions 2 and 3 di er, explain why 
+Gordon’s decision about shoe buying changed. 
+5. (4 points) Gordon walks some more and runs into his other friend Jaylen. They begin discussing shoes, and 
+Gordon learns that Jaylen also owns 7 pairs. No longer self-conscious about his shoe consumption, Gordon 
+updates his shoe reference point back to rs = 7. Gordon and Jaylen decide to go to the Nike store to check out 
+the advertised shoes. When Gordon walks into the store, what is his maximum willingness to pay for the pair of 
+shoes? 
+6. (6 points) Gordon enters the Nike store and grabs the pair of shoes o the shelf. He’s pleased about his impending 
+shoe purchase and is excited to go home and try them out, so he updates his reference points to refect the new 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+status quo: rs = 8 and rm = $100 −p = $80. Once at the register, Gordon is informed by the cashier that an 
+additional $20 sur-“charging” fee applies to his purchase, so that the total price is now p + $20 = $40. 
+(a) Is the new total price of $40 less than, equal to, or greater than the maximum willingness to pay that you 
+found when Gordon entered the store in question 5? 
+(b) Is Gordon willing to pay the new total price of $40, or does he prefer to leave the store without buying the 
+shoes? 
+7. (2 points) Firms often impose unanticipated fees at the end of a transaction – e.g., service fees and small-order 
+fees from food-delivery companies, booking fees on travel websites, and processing fees on secondary ticket 
+exchanges like Ticketmaster and StubHub (including for Celtics tickets!). Use your answer to question 6 to 
+explain why frms often fnd it optimal to charge such fees. 
+Part 2: Social Preferences and Random Acts of Kindness (15 points) 
+1. We’re lucky to be studying social preferences during MIT’s Random Acts of Kindness Week. The idea of a 
+random act of kindness is to perform a selfless act to either help or cheer up a random other person (possibly 
+a stranger), for no reason other than making that person happier. To better understand how random acts of 
+kindness might a 
+ect you and others, please do the following (in this order!): 
+(a) Pick a random act of kindness (RAK) and a person to whom you might want to perform it. Such random 
+acts might include a wide range of actions, including 
+(i) sending an encouraging note; 
+(ii) expressing your appreciation; or 
+(iii) expressing your gratitude to a friend, colleague, former teacher, or family member.
+Try to put some thought into your RAK and try to come up with something that you think could make the 
+other person’s day. To address any concerns about the coronavirus, try to avoid random acts that require 
+physical contact. 
+(b) Predict, on a scale from -5 to 5, how good you would feel after performing a random act of kindness for 
+someone. On this scale, let -5 correspond to feeling much worse than normal, 0 correspond to feeling no 
+di 
+erent than normal, and 5 correspond to feeling much better than normal. 
+(c) Predict, on a scale from -5 to 5, how the other person will react. On this scale, let -5 correspond to feeling 
+much worse than normal, 0 correspond to feeling no di 
+erent than normal, and 5 correspond to feeling much better than normal. 
+(d) Perform the random act of kindness to the person you picked. 
+(e) Think about how good you actually felt after performing the random act of kindness, and place this feeling 
+on the same scale as in part (b). 
+(f) What is your best guess of the other person’s reaction after you performed the random act of kindness? 
+Place this reaction on the same scale as in part (c). 
+(g) As your written answer to this question, report 
+(i) the random act of kindness that you performed, 
+(ii) whether your answer to part (e) was greater than, equal to, or less than your answer to part (b), 
+(iii) whether your answer to part (f) was greater than, equal to, or less than your answer to part (c). 
+(h) 
+Page 2 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu 
+14.13 Psychology and Economics 
+Spring 2021 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

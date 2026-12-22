@@ -1,0 +1,431 @@
+{
+ "curso": "PSYC 110",
+ "semestre": "Spring 2007",
+ "profesor": "Paul Bloom",
+ "url": "https://oyc.yale.edu/introduction-psychology/psyc-110",
+ "area": "sociales",
+ "sesiones_total": 23,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Introduccion y cerebro",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 2
+  },
+  {
+   "id": "U2",
+   "nombre": "Freud y conductismo",
+   "orden": 2,
+   "sesion_ini": 3,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U3",
+   "nombre": "Desarrollo cognitivo",
+   "orden": 3,
+   "sesion_ini": 5,
+   "sesion_fin": 5
+  },
+  {
+   "id": "U4",
+   "nombre": "Lenguaje",
+   "orden": 4,
+   "sesion_ini": 6,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U5",
+   "nombre": "Vision y memoria",
+   "orden": 5,
+   "sesion_ini": 7,
+   "sesion_fin": 8
+  },
+  {
+   "id": "U6",
+   "nombre": "Amor, evolucion, racionalidad y emociones",
+   "orden": 6,
+   "sesion_ini": 9,
+   "sesion_fin": 12
+  },
+  {
+   "id": "U7",
+   "nombre": "Diferencias individuales",
+   "orden": 7,
+   "sesion_ini": 14,
+   "sesion_fin": 15
+  },
+  {
+   "id": "U8",
+   "nombre": "Sexo y comida",
+   "orden": 8,
+   "sesion_ini": 16,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U9",
+   "nombre": "Moralidad y yo social",
+   "orden": 9,
+   "sesion_ini": 18,
+   "sesion_fin": 20
+  },
+  {
+   "id": "U10",
+   "nombre": "Sueno y risa",
+   "orden": 10,
+   "sesion_ini": 20,
+   "sesion_fin": 20
+  },
+  {
+   "id": "U11",
+   "nombre": "Trastornos mentales",
+   "orden": 11,
+   "sesion_ini": 21,
+   "sesion_fin": 22
+  },
+  {
+   "id": "U12",
+   "nombre": "Felicidad",
+   "orden": 12,
+   "sesion_ini": 23,
+   "sesion_fin": 23
+  }
+ ],
+ "tareas": [],
+ "pruebas": [
+  {
+   "nombre": "Midterm",
+   "tipo": "parcial",
+   "sesion": 12,
+   "alcance_declarado": null,
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "Intro",
+     "puntos": 4.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "DesarrolloCognitivo",
+     "puntos": 9.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Lenguaje",
+     "puntos": 9.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Vision",
+     "puntos": 9.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Freud",
+     "puntos": 10.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Amor",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Emocion",
+     "puntos": 18.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Conductismo",
+     "puntos": 10.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Memoria",
+     "puntos": 10.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Cerebro",
+     "puntos": 8.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Racionalidad1",
+     "puntos": 1.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Racionalidad2",
+     "puntos": 1.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Racionalidad3",
+     "puntos": 2.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Evolucion",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 23,
+   "alcance_declarado": null,
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "YoYOtros",
+     "puntos": 7.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Comida",
+     "puntos": 4.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso1a",
+     "puntos": 4.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso1b",
+     "puntos": 2.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Clinica",
+     "puntos": 13.0,
+     "unidades": {
+      "U11": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso2a",
+     "puntos": 3.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso2b",
+     "puntos": 2.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "CogNeuroA",
+     "puntos": 3.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "CogNeuroB",
+     "puntos": 2.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Moralidad",
+     "puntos": 7.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso3a",
+     "puntos": 2.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso3b",
+     "puntos": 3.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Diferencias",
+     "puntos": 9.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso4a",
+     "puntos": 2.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso4b",
+     "puntos": 3.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "YoYOtrosII",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Felicidad",
+     "puntos": 6.0,
+     "unidades": {
+      "U12": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso5",
+     "puntos": 5.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Sexo",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Sueno",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    },
+    {
+     "n": "Repaso6",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "alternativas",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Sin problem sets. Cada 'pregunta' es un bloque tematico de la prueba con la suma de sus items (no items individuales); formato 'alternativas' es el predominante, hay algunos vf/cortas. Midterm declara 100 pts y los bloques suman 99; final declara 92 y suman 94. Numeracion de sesiones aproximada (incluye clases invitadas). Alcance no declarado en lo leido."
+}

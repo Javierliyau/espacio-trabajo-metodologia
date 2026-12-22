@@ -1,0 +1,461 @@
+{
+ "curso": "ECON 159",
+ "semestre": "Fall 2007",
+ "profesor": "Ben Polak",
+ "url": "https://oyc.yale.edu/economics/econ-159",
+ "area": "juegos",
+ "sesiones_total": 24,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Dominancia y mejores respuestas",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U2",
+   "nombre": "Equilibrio de Nash",
+   "orden": 2,
+   "sesion_ini": 5,
+   "sesion_fin": 8
+  },
+  {
+   "id": "U3",
+   "nombre": "Estrategias mixtas",
+   "orden": 3,
+   "sesion_ini": 9,
+   "sesion_fin": 10
+  },
+  {
+   "id": "U4",
+   "nombre": "Estabilidad evolutiva",
+   "orden": 4,
+   "sesion_ini": 11,
+   "sesion_fin": 12
+  },
+  {
+   "id": "U5",
+   "nombre": "Juegos secuenciales e induccion hacia atras",
+   "orden": 5,
+   "sesion_ini": 13,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U6",
+   "nombre": "Informacion imperfecta y perfeccion en subjuegos",
+   "orden": 6,
+   "sesion_ini": 18,
+   "sesion_fin": 20
+  },
+  {
+   "id": "U7",
+   "nombre": "Juegos repetidos",
+   "orden": 7,
+   "sesion_ini": 21,
+   "sesion_fin": 22
+  },
+  {
+   "id": "U8",
+   "nombre": "Informacion asimetrica y senalizacion",
+   "orden": 8,
+   "sesion_ini": 23,
+   "sesion_fin": 24
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 5,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 7,
+   "unidades": {
+    "U1": 0.5,
+    "U2": 0.5
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 9,
+   "unidades": {
+    "U2": 1.0
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 11,
+   "unidades": {
+    "U3": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 14,
+   "unidades": {
+    "U4": 1.0
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 16,
+   "unidades": {
+    "U5": 1.0
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 18,
+   "unidades": {
+    "U5": 1.0
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 20,
+   "unidades": {
+    "U5": 0.34,
+    "U6": 0.33,
+    "U2": 0.33
+   }
+  },
+  {
+   "nombre": "PS9",
+   "sesion": 22,
+   "unidades": {
+    "U6": 1.0
+   }
+  },
+  {
+   "nombre": "PS10",
+   "sesion": 24,
+   "unidades": {
+    "U7": 1.0
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Midterm",
+   "tipo": "parcial",
+   "sesion": 12,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 5.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 5.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 6.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 6.0,
+     "unidades": {
+      "U2": 0.6,
+      "U1": 0.4
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2c",
+     "puntos": 6.0,
+     "unidades": {
+      "U2": 0.6,
+      "U1": 0.4
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2d",
+     "puntos": 6.0,
+     "unidades": {
+      "U2": 0.6,
+      "U1": 0.4
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2e",
+     "puntos": 6.0,
+     "unidades": {
+      "U2": 0.6,
+      "U1": 0.4
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3a",
+     "puntos": 8.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3b",
+     "puntos": 8.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3c",
+     "puntos": 6.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3d",
+     "puntos": 4.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3e",
+     "puntos": 4.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 24,
+   "alcance_declarado": null,
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 5.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 10.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3a",
+     "puntos": 5.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3b",
+     "puntos": 12.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3c",
+     "puntos": 8.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3d",
+     "puntos": 8.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3e",
+     "puntos": 7.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4a",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4b",
+     "puntos": 25.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5a",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 0.5,
+      "U8": 0.5
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5b",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5c",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5d",
+     "puntos": 7.0,
+     "unidades": {
+      "U5": 0.5,
+      "U6": 0.5
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5e",
+     "puntos": 10.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5f",
+     "puntos": 8.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Unidades armadas con los titulos de las 24 clases. Sesion de entrega de tareas estimada desde la fecha impresa (PS10: 5-dic). Fracciones por unidad estimadas hojeando enunciados (PS7 dice 2005 en el encabezado, probable errata). Midterm 2b-e: reparto Nash/dominancia estimado. Origen de preguntas no comprobado."
+}

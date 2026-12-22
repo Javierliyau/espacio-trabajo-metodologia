@@ -110,7 +110,7 @@
  "dudas": [],
  "rendida": false,
  "ingresado": "2026-12-16",
- "parcial": false,
- "revisar": true,
+ "parcial": true,
+ "revisar": false,
  "id": "microeconomia-ii/s-f-x-pep-1-sin-profesor"
 }

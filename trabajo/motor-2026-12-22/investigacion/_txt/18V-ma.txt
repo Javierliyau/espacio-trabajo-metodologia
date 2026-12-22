@@ -1,0 +1,732 @@
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 1 of 14 
+INGENIERÍA COMERCIAL 
+MACROECONOMÍA 
+ 
+Sección I Verdadero y Falso 45 minutos 
+Sección II Ensayo 45 minutos 
+Sección III Modelo 1 30 minutos 
+Sección IV Modelo 2 30 minutos 
+Total  150 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS  A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (45 MINUTOS) 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Marque su selección únicamente en la Hoja de Respuestas. 
+Todas las preguntas son obligatorias, cada respuesta correcta vale 1 punto 
+y cada respuesta incorrecta resta 1/2 punto.  
+ 
+ 
+PREGUNTA 1: Economía Real 
+ 
+1.1 Empíricamente, se ha observado que  el financiamiento del gasto del 
+gobierno a través de deuda o a través de impuestos es indiferente para los 
+agentes privados.  Esto ocurre porque los agentes privados anticipan 
+aumentos en los impuestos o disminuciones de gastos en el futuro. 
+Respuesta: 
+Falso. Toda la evidencia indica que la e quivalencia Ri cardiana no se cumple 
+empíricamente, y que solo es válida teóricamente. 
+ 
+1.2 Una baja en la tasa de interés siempre conlleva un aumento en el consumo 
+y una disminución en el ahorro. 
+Respuesta: 
+Falso. Los cambios en las tasas de interés suelen no explicar los c ambios en el ahorro y 
+el consumo. 
+ 
+1.3 La teoría del ingreso permanente de Friedman indica que un aumento en 
+la riqueza de las personas tenderá siempre a ahorrarse íntegramente. 
+Respuesta: 
+Falso. Un aumento en la riqueza llevará a consumir sólo el flujo de aumento en el 
+ingreso que conlleva el aumento en la riqueza. 
+ 
+ 
+1.4 Suponga que repentinamente se genera una pérdida de valor del capital de 
+las empresas porque el precio del capital cae, esto aumentará el costo de 
+uso del capital y reducirá la inversión. 
+Respuesta: 
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 2 of 14 
+Falso. Si bien se genera una pérdida de valor del capital, el costo de uso del capital se 
+reduce. Esto llevará a más inversión. 
+Costo uso = Pk δ + Pk i - ∆Pk = R 
+ 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 3 of 14 
+PREGUNTA 2: Series de tiempo 
+ 
+2.1 Uno de los supuestos necesario en un modelo de series de tiempo, al igual 
+que en el caso de un análisis de corte transversal, es que el error del modelo 
+de estimación para y(t) es independiente de y(t+1). 
+Respuesta: 
+Falso, una de las características de las series de tiempo es que sus errores están auto -
+correlacionados. 
+ 
+2.2 Mirando la función de auto -correlación siguiente, se puede deducir que 
+proviene de un proceso MA(N). 
+ 
+Respuesta: 
+Falso, se observa un modelo Auto regresivo. Además, la auto -correlación d e un 
+MA(N) mueren en el lag N+1. 
+ 
+Para el siguiente modelo MA(3) : 
+yt=a+e(t)+b e(t-1)+c e(t-2) + d e(t-3)    
+e(t)=N(0,2)  iid 
+ 
+2.3 Su Varianza es: 2*(2+2*b*b+2*c*c+2*d*d). 
+Respuesta: 
+Verdaero. 
+ 
+2.4 Su autocorrelation de orden 2 es: 2*c. 
+Respuesta: 
+Falso. 
+ 
+  
+
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 4 of 14 
+PREGUNTA 3: Modelo IS-LM 
+ 
+ 
+3.1 En una economía abierta con tipo de cambio flexible e imperfecta movilidad 
+de capitales, una política monetaria  expansiva aprecia el tipo de cambio 
+inequívocamente. 
+Respuesta: 
+Falso. En una economía abierta con tipo de cambio flexible e imperfecta movilidad de 
+capitales, una política monetaria expansiva aumenta el producto y hace caer la tasa de 
+interés. El aumento del producto aumenta la demanda por importaciones lo que reduce 
+las exportaciones netas y presiona la Balanza de Pagos hacia un déficit. Por otro lado, 
+la caída de la tasa de interés genera una salida de capitales lo que también presiona la 
+Balanza de Pagos hacia un déficit. En este contexto, una depreciación del tipo de 
+cambio aumenta las exportaciones netas, llevando a un superávit que anula el déficit de 
+Balanza de Pagos, por lo que ésta se mantiene en equilibrio. 
+ 
+ 
+3.2 En un régimen de flotación cambiaria, mientras mayor es la movilidad de 
+capitales menor es la efectividad de la política fiscal. 
+Respuesta: 
+Verdadero. En una economía abierta con tipo de cambio flexible e imperfecta movilidad 
+de capitales, una expansión fiscal aumenta el producto nacional, y la tasa de interés real 
+interna. La efectividad de la política fiscal dependerá de lo que suceda finalmente con el 
+tipo de cambio. En principio, el efecto sobre el t ipo de cambio es ambiguo. Por un lado, 
+una tasa de interés real más alta hace que los activos domésticos sean más atractivos, lo 
+cual aprecia el tipo de cambio. Pero por otro lado, el aumento de la producción (ingreso) 
+aumenta la demanda por bienes importados, lo que requiere una depreciación del tipo de 
+cambio para financiar el déficit. Este último escenario es altamente probable cuando la 
+movilidad de capitales es muy baja, ya que el movimiento de tasas de interés no sería 
+suficiente para atraer capitales que financien el déficit. En este escenario la política fiscal 
+seria efectiva. Mientras que el primer escenario es más probable cuando mayor es la 
+movilidad de capitales. En el extremo, con perfecta movilidad de capitales, se aprecia el 
+tipo de cambio, ca en las exportaciones netas y la IS se vuelve a desplazar pero a la 
+izquierda, volviendo a su posición inicial. Con lo cual la política fiscal es completamente 
+inefectiva. 
+ 
+3.3 En una economía cerrada una política monetaria expansiva es más efectiva 
+mientras más plana es la IS y más inclinada es la LM. 
+Respuesta: 
+Verdadero. Intuición: Una LM inclinada implica que la elasticidad de la demanda 
+por dinero con respecto a la tasa de interés es baja. Por tanto, para que el mercado 
+monetario se equilibre tiene que haber un gran cambio en la tasa de interés.  IS plana 
+implica que la inversión es altamente sensible a la tasa de interés. Por tanto, la caída de 
+la tasa de interés aumentara el producto de manera significativa. 
+ 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 5 of 14 
+3.4 En un contexto de perfecta movilidad de cap itales y tipo de cambio fijo, es 
+recomendable implementar una política monetaria e xpansiva cuando la 
+economía está desacelerada. 
+Respuesta: 
+Falso. Esto se puede inferir de la trinidad imposible, donde el Banco Central no puede 
+hacer política monetaria, pues si aumenta la masa monetaria bajando la tasa de interés, 
+la salida de divisas lo obligar a vender dólares para mantener fijo el tipo de cambio y 
+por tanto deshacer el aumento inicial de la masa monetaria. 
+ 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 6 of 14 
+PREGUNTA 4: Mercados financieros, política monetaria y política fiscal 
+ 
+4.1 Considere dos países, A y B, que reportan persistentemente altas tasas de 
+crecimiento de su producto. Estas economías solo difieren en la elasticidad 
+de su demanda por dinero con respecto al ingreso, siendo la economía A la 
+que reporta la menor elasticidad . Por tanto, se puede establecer que la 
+economía B es capaz de recaudar más “señoreaje” con menos inflación que 
+la economía A. 
+Respuesta: 
+Verdadero. Si una economía está creciendo, la demanda por dinero también lo hace con 
+lo cual la emisión de dinero adicional producto del aumento de la demanda es señoreaje. 
+Y mientras mayor es la elasticidad de la demanda por dinero con respecto al ingreso, 
+mayor es la cantidad de dinero que se va a demandar frente a un alto crecimiento del 
+producto por lo que más señoreaje podría recaudar la entidad emisora. 
+      𝑆 =
+Δ𝑀
+𝑃 = 𝑚𝜋 + 𝜀𝑦𝑚
+Δy
+𝑦  
+ 
+4.2 Si los bancos comerciales pagaran una tasa de interés por los saldos que el 
+público mantiene en su cuenta corriente, aumentaría tanto el multiplicador 
+del dinero como la oferta monetaria. 
+Respuesta: 
+Verdadero. Un aumento de la tasa de interés a los depósitos en cuenta corriente 
+aumenta los recursos que el sector bancario tiene para prestar. Es decir, aumenta el 
+multiplicador del dinero M1 (cae la razón circulante a depósitos) y p or tanto, la oferta 
+monetaria. 
+ 
+4.3 A principios del 2017 el Banco Central de Japón introdujo una tasa de 
+interés negativa para el exceso marginal de reservas que el sector bancario 
+mantuviera en el Banco Central. El objetivo de esta medida es reactivar la 
+economía y vencer la deflación. 
+Respuesta: 
+Verdadero. Una tasa de interés negativa para el exceso marginal de reservas 
+desincentiva la tenencia de reservas que el sector bancario mantiene en el Banco Central 
+por sobre el mínimo legal. Con esta medida aumentan  los fondos disponibles para 
+prestar al público por lo que el multiplicador monetario sube (y se evita que sea menor 
+que uno). Luego, solo si el público gasta este dinero será posible reactivar la economía y 
+vencer la deflación. 
+ 
+4.4 Es siempre mejor que un Ba nco Central se comprometa exclusiva y 
+estrictamente a una regla de inflación a que éste establezca su política 
+monetaria en forma discrecional (i.e. que tenga algún objetivo relacionado 
+con el producto). 
+Respuesta: 
+Falso. Esto sería cierto solo si no existiesen los shocks de producto. Cuando las 
+economías enfrentan shocks con varianzas muy altas, puede ser preferible la discreción, 
+ya que permite estabilizar el producto. Y minimizar la brecha de producto es parte del 
+objetivo de la sociedad. 
+ 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 7 of 14 
+PREGUNTA 5: Sector Externo 
+ 
+5.1 Ante un alza del precio del cobre, es posible que la balanza comercial en 
+Chile aumente más que la cuenta corriente. 
+Respuesta: 
+Verdadero. Dado que parte de los productores de cobre son empresas extranjeras, parte 
+de los mayores ingresos generados por el alza del cobre serán pago a factores externos (el 
+retorno al capital: factor extranjero). Esto resultara en una mejora de la balanza 
+comercial mayor que la de la cuenta corriente. En otras palabras, el producto (PIB) 
+crece más que el ingreso (PNB). 
+ 
+5.2 En un país donde se imponen controles de capital , s e debería observar 
+una depreciación del tipo de cambio real de equilibrio. 
+        Respuesta: 
+Verdadero. Los controles de capital elevan y por lo tanto reducen el déficit en cuenta 
+corriente (entrada de capitales) lo que elevaría el tipo de cambio real de equilibrio. Una 
+reducción en el ahorro externo eleva el tipo de cambio real. 
+ 
+5.3 La tasa de interés en Chile es bastante superior a la tasa de interés en 
+Estados Unidos. Esto significa  que el peso chileno deberá depreciarse en 
+el futuro.  
+Respuesta: 
+Falso. La prima de riesgo país para Chile le pone una cuña a las tasas de interés Chile  
+sobre la de Estados Unidos. 
+ 
+5.4 Lo más probable es que los bonos de Colombia, que se transan en los 
+mercados internacionales, aumente n su precio, es decir caiga su tasa, 
+cuando existen turbulencias políticas en Perú y Ecuador. 
+Respuesta: 
+Falso: Por efecto contagio se espera que el riesgo país de Colombia aumente, con lo cual 
+suba su tasa. 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 8 of 14 
+SECCIÓN II: ENSAYO (45 MINUTOS) 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+TEMA 1.  
+ 
+El Congreso de Estados Unidos está a punto de aprobar una rebaja en impuestos 
+a la renta de aproximadamente 1,5 trillones de dólares en 10 años 
+(aproximadamente 7,5% del PIB anual de Estados Unidos). Una buena parte de 
+la reducción se concentrará en el impuesto a las utilidades de las empresas, cuya 
+tasa bajará de casi 40% a 20%. 
+ 
+1. ¿Qué espera que  suceda en Estados Unidos con la inversión, la tasa de 
+interés, la inflación y el valor internacional del dólar? 
+2. ¿Qué impactos podría tener esta reforma tributaria sobre una economía 
+pequeña como la chilena?  
+ 
+Respuesta: 
+1. La inversión tenderá a aumentar, al  aumentar la tasa de retorno (después de 
+impuestos). Es probable que la tasa de interés aumente, ya que Estados Unidos se 
+encuentra cerca del pleno empleo. También lo hará la inflación, que la Fed va a tratar 
+de controlar con aumentos de la tasa de interés  de política monetaria. Se apreciará el 
+dólar con respecto a casi todas las otras monedas. En un plazo más largo, si las 
+presiones inflacionarias resultan difíciles de controlar, los efectos son difíciles de predecir: 
+Tasas de interés más altas, más inflación, fuga del dólar, más desempleo.  
+2. Chile tendrá un mejor mercado para los commodities, un shock real positivo y una 
+depreciación de su moneda con respecto al dólar. Probablemente, más entradas de 
+capitales que podrían contrarrestar la depreciación del dólar. Grandes entradas netas de 
+capital, con inestabilidad internacional, las que se prestan para sudden stops futuros. 
+ 
+ 
+  
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 9 of 14 
+TEMA 2.  
+ 
+Los británicos han votado por una salida de la Unión Europea (Brexit). Una vez 
+que se concrete, ella tendrá importantes efectos sobre el propio Reino Unido, 
+sobre la Unión Europea y sobre el resto del mundo. 
+ 
+1. Si, como parte del acuerdo de divorcio, el Reino Unido no obtiene algún 
+acuerdo sustitutivo que le permita acceso al mercado europeo libre de 
+aranceles y al mercado de servicios, ¿qué efectos puede tener el Brexit 
+sobre el Reino Unido? Aborde los efectos e státicos (sin cambios en los 
+patrones de inversión) y dinámicos.  
+2. ¿Qué espera que sucederá con el tipo de cambio de la libra por el euro?  
+3. ¿Pueden los efectos cambiarios revertir los efectos que tendrá el Brexit 
+sobre los flujos de comercio en bienes y servicios? 
+ 
+Ayuda: Considere que los países europeos desarrollados comercian bienes intra -
+industriales y mucho menos inter -industriales. Asimismo, el comercio en 
+servicios y la libertad de movimiento del trabajo y del capital son tan importantes 
+como las transacciones en bienes. 
+ 
+Respuesta: 
+1. El intercambio del Reino Unido con el resto de la UE es intensivo en comercio intra 
+industrial y en servicios, particularmente servicios financieros. El efecto de corto plazo 
+será que el Reino Unido verá una reducción en la  demanda por sus bienes de 
+exportación (automóviles, químicos) y una fuerte pérdida de competitividad en los 
+mercados de la UE. Los costos medios aumentarán, dado que los bienes que exporta el 
+Reino Unido están sujetos a economías de escala en la producció n. Reducción en el 
+empleo en manufacturas. Londres podría dejar de ser el mercado financiero en el cual se 
+transan instrumentos en euros, disminuyendo el empleo. Hasta ahora, Londres ha 
+atraído una fuerte inmigración de talento en servicios financieros y o tros, lo que se 
+revertirá, con una importante pérdida de productividad y una disminución en los 
+salarios. En el más largo plazo, podría esperarse una deslocalización de industrias de 
+manufacturas y servicios desde el Reino Unido a Europa Continental, con u na 
+consiguiente disminución en la inversión.  
+2. La libra se depreciará. De hecho, esto ya ha ocurrido, puesto que los mercados 
+cambiarios son forward looking.  
+3. Es poco probable que la depreciación compense todos los efectos del Brexit, puesto que la 
+competitividad británica con respecto a la zona euro se verá fuertemente afectada y en 
+forma permanente. 
+   
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 10 of 14 
+SECCIÓN III: MODELO I (30 MINUTOS)  
+ 
+Crecimiento económico, consumo e inversión (30 puntos) 
+ 
+Supongamos una economía con las siguientes características.  La producción está 
+dada por: 
+
+ttt KALY
+
+
+1
+ 
+ 
+Donde el capital se deprecia completamente año a año  a una tasa  ∂=1 
+(depreciación del 100%), y asuma  que A es constante. La producción se usa 
+solamente para inversión y consumo  (economía cerrada sin gobierno) . El precio 
+del producto Y es siempre igual a 1. Es decir, siempre tenemos todas las 
+variables en términos reales (incluyendo la tasa de interés). 
+ 
+Los individuos viven dos periodos, sólo puede n trabajar durante el primer 
+periodo. La oferta de trabajo es completamente inelástica igual a 1, por lo que se 
+recibe un salario w(t). Sin embargo, la población crece a una tasa n, tal que: 
+Lt = (1+ n)t L0
+ 
+ 
+Los individuos viven solamente 2 periodos: en el periodo 1 son activos (trabajan) 
+y en el periodo 2 son pasivos (no trabajan). 
+ 
+El agente representativo tiene la siguiente utilidad: 
+U (C1,C2) = ln(C1) + b lnC2
+ 
+ 
+Donde β es la tasa de descuento percibida por la población (la que usa para sus 
+decisiones intertemporales). 
+ 
+Al final del periodo 1, el ingreso del individuo se div ide entre consumo del 
+periodo Ct y ahorro para el segundo periodo St. Este ahorro se invierte en capital 
+que se arrienda a una tasa bruta R t+1 ; esto es, el dinero  invertido al final del 
+periodo t, renta en función de la situación de K en t+1. Recordar que R tiene una 
+componente neta más la depreciación.  
+ 
+No existe herencia, pues la gente es desconsiderada y no cree en las futuras 
+generaciones. 
+ 
+Existe competencia perfecta en los mercados de bienes y financieros.  Suponga 
+que el precio del capital (PK) es igual a 1 y que es constante en el tiempo. 
+ 
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 11 of 14 
+1.1 (6 puntos) Indique cuáles son los costos de uso del capital e indique cómo 
+se relaciona con la tasa bruta a la cual se arrienda el capital Rt+1.  
+ 
+1.2 (6 puntos) Resuelva el problema de optimización de la firma. Obtenga la 
+tasa de retorno bruta (R ) del capital y del salario (W) en la situación de 
+equilibrio. Deje todo en función del capital por trabajador k=K/L.  
+ 
+1.3 (6 puntos) Resuelva el problema de optimización del consumidor y 
+determine cuánto del salario se ahorra en el periodo 1. [Recuerde que todo 
+el capital es de la generación pasada que lo usa para ahorra r y  tener 
+consumo en su período 2].  
+ 
+1.4 (6 puntos) Determine la ecuación de acumulación de K (hágalo en función 
+de k=K/L). Determine además el nivel de capital K de equilibrio de largo 
+plazo (estado estacionario).  
+ 
+1.5 (6 puntos) ¿En esta economía, cree usted que sería necesario establecer un 
+sistema previsional que permita a los individuos disponer de recursos para 
+consumir en el segundo periodo de sus vidas? Respuesta cualitativa.  
+ 
+ 
+Pauta: 
+1.1: 
+ 
+Costo uso = Pk δ + Pk r - ∆Pk = R 
+ 
+ 
+1.2:  
+)(
+1
+tt
+tttt
+kfL
+AkLKALY
+
+
+ 
+ 
+ 
+ 
+  )()1()/()1()( kALKAtW 
+ 
+1))(()()(1  AktkftRtr k
+ 
+11 ))(())(/)(())(),(()()(1     tkAtLtKtLtKFtRtr k
+ 
+ 
+1.3:  
+)())1(1()1(
+)()()(
+)1()())1(),((
+2
+1
+2121
+tStrtC
+tWtStC
+sa
+tctctCtCMaxU t
+
+
+ 
+ 
+)1()´()(/)´()()( 12     AkkkAAkkkfkfLKkLfkftW a
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 12 of 14 
+)()1(
+)1()(
+)1()())1(),((
+1
+2
+1
+2121
+tWr
+tCtC
+sa
+tctctCtCMaxU
+t
+t
+
+
+
+
+
+=> 
+)1(
+1)()1(
+)()(
+1
+12
+1
+
+
+trttC
+ttC
+
+
+=>
+)1()(
+)1(
+1
+1
+2
+
+trtC
+tC   
+ 
+)1()(
+)1(
+1
+2  tRtC
+tC 
+ 
+ 1
+1
+)(
+)()(1
+tP
+tWtC
+ 
+Luego 
+)(1)( tWtS 
+
+
+ 
+ 
+ 
+ 
+1.4:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+K(t)=k*(1+n)t L(0) 
+No, no hay ninguna distorsión que un sistema de pensiones pueda arreglar. La gente ahorra el 
+óptimo.  
+ 
+1.5: No es necesario el sistema previsional porque los individuos ya ahorran de manera óptima 
+al maximizar su función de utilidad intertemporal. 
+ 
+Eso hace que la fracción que se ahorra será:  
+)(1)( tWtS r
+r
+f
+
+
+
+ 
+Por ende, el capital llegará a: 
+ 
+ 
+ 
+ 
+El capital es mayor, el salario real es mayor, el consumo total es mayor.  
+ 
+ 
+ 
+ 
+ 
+
+
+
+ )()1(1
+1
+1)(1
+1
+1)1/()()1(/)()()1( tAkntWnntStLtLtStk 
+tLtStK )()1( 
+)1/(1
+1
+1
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Ank
+)1/(1
+1
+1
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Ank r
+r
+f
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 13 of 14 
+SECCIÓN IV: MODELO II (30 MINUTOS)  
+ 
+Inconsistencia Dinámica (30 puntos) 
+ 
+Suponga que la función de pérdida del Banco Central es la siguiente: 
+𝐿 = 𝜋2 + 𝜆(𝑦 − 𝑦̅ − 𝑘)2 
+ 
+Y que la curva de Phillips es: 
+𝑦 = 𝑦̅ + 𝜃(𝜋 − 𝜋𝑒) 
+ 
+Donde 𝜋 es la inflación efectiva, 𝜋𝑒 la inflación esperada, y es el producto 
+corriente, 𝑦̅ el producto potencial, y k captura la presencia de distorsiones en la 
+economía. 
+ 
+La función de p érdida es igual a la función de p érdida social (todos los agentes 
+son iguales).  
+ 
+La inflación óptima es igual a 0 (por normalización). 
+ 
+El producto óptimo es mayor al de pleno empleo (debido a la presencia de 
+distorsiones, k).  
+ 
+Las autoridades de política pueden elegir un nivel de inflación en cada período. 
+ 
+El Banco Central fija la inflación en reacción a las expectativas que se forma el 
+público. 
+ 
+2.1 (7.5 puntos) Calcule la inflación, la pérdida social y el producto en el 
+equilibrio usando la notación: 𝜋𝑞, 𝐿𝑞, 𝑦𝑞. 
+    
+Respuesta. 
+Primero los agentes determinan sus expectativas de inflación y luego el BC decide el nivel de 
+inflación. Por inducción hacia atrás, el BC resuelve: 
+𝑀𝑖𝑛{𝜋} 𝜋2 + 𝜆[𝜃(𝜋 − 𝜋𝑒) − 𝑘]2 
+ 
+    CPO: 
+𝜋 + 𝜆𝜃2(𝜋 − 𝜋𝑒) − 𝜆𝜃𝑘 = 0 
+𝜋 = 𝜆𝜃𝑘
+1 + 𝜆𝜃2 + 𝜆𝜃2
+1 + 𝜆𝜃2 𝜋𝑒 
+ 
+   
+Para calcular las expectativas se aplica esperanza a la expresión anterior obteniendo: 
+𝜋𝑒 = 𝜆𝜃𝑘 
+     
+Para encontrar la inflación de equilibrio se reemplaza a expectativa de inflación en la función 
+de reacción obteniendo: 
+𝜋𝑞 = 𝜋𝑒 = 𝜆𝜃𝑘 
+  
+ EXAME N DE TITULO  
+Temporada Verano 2018 
+ 
+ 
+ Page 14 of 14 
+ 
+Por lo tanto el producto será 𝑦 = 𝑦̅ y la pérdida será: 
+𝐿𝑞 = 𝜆2𝜃2𝑘2 + 𝜆𝑘2 
+ 
+2.2 (7.5 puntos) Calcule la inflación, la pérdida social y el producto en el 
+equilibrio cuando el Banco Central se compromete a una inflación igual a 
+cero y esto es creíble para los agentes. Use la notación: 𝜋𝑐, 𝐿𝑐, 𝑦𝑐.  
+     
+Respuesta. 
+Si el compromiso es creíble:  
+𝜋𝑒 = 𝜋𝑐 = 0 
+ por lo tanto el producto será 𝑦 = 𝑦̅. Con esto la pérdida será: 
+𝐿𝑐 = 𝜆𝑘2 
+ 
+2.3 (7.5 puntos) Calcule la inflación, la pérdida social y el producto en el 
+equilibrio cuando el Banco Central anuncia que se compromete a una 
+inflación igual a cero, los agentes le creen, pero luego el BC decide 
+desviarse de lo anunciado. Use la notación: 𝜋𝑑, 𝐿𝑑, 𝑦𝑑. 
+ 
+Respuesta. 
+En este caso, 𝜋𝑒 = 0 , pero la reacción óptima del BC será: 
+𝜋 = 𝜆𝜃𝑘
+1 + 𝜆𝜃2 + 𝜆𝜃2
+1 + 𝜆𝜃2 𝜋𝑒 = 𝜆𝜃𝑘
+1 + 𝜆𝜃2 
+ 
+ 
+Con esta inflación el producto será: 
+𝑦 = 𝑦̅ +
+𝜆𝜃2𝑘
+1+𝜆𝜃2 
+    Con esto la pérdida será: 
+𝐿𝑑 = 𝜆𝑘2
+1 + 𝜆𝜃2 
+     
+2.4 (7.5 puntos) Haga un ranking con los valores de las pérdidas e indique por 
+qué el Banco Central tiene incentivos a desviarse del compromiso. 
+ 
+Respuesta: 
+Se puede ver que L d<Lc<Lq. Como al BC le importa un nivel de producto sobre el pleno 
+empleo querrá inflación mayor a la esperada con lo que se genera una pérdida menor a la del 
+equilibrio en el que existe un compromiso. 
+ 
+No se alcanza el óptimo social porque el BC tiene la discrecionalidad de cumplir o incumplir 
+sus promesas, y tiene incentivos a desviarse de la meta óptima  (en este caso, inflación cero). El 
+BC anuncia una política de inflación cero. Si los agentes le creen, el BC tiene un incentivo a 
+desviarse ya que a través de una sorpresa inflacionaria puede aumentar el producto corriente. 
+Dado que los agentes son racion ales, estos anticipan dichos incentivos, los incorporan en sus 
+expectativas y no creen en el anuncio. Para compensar, los bancos centrales deben realizar 
+aumentos aún mayores. Por lo que, en equilibrio la inflación resultara mayor que la óptima. 
+ 

@@ -1,0 +1,224 @@
+{
+ "id": "20261004-114859-pep-1",
+ "emitida": "2026-10-04T11:48:59",
+ "ramo": "Microeconomía II",
+ "evaluacion": "PEP 1",
+ "tipo": "PEP",
+ "numero": "1",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-11-12",
+ "fecha_provisional": true,
+ "profesor": "Mundaca",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "7e576b0e48eea06257a02a37a757977e9ba55920",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1",
+  "U2",
+  "U3",
+  "U4"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [
+   "microeconomia-ii/2026-1-control-1-mundaca",
+   "microeconomia-ii/2026-1-control-2-mundaca",
+   "microeconomia-ii/2026-1-pep-1-mundaca",
+   "microeconomia-ii/2026-1-examen-suficiencia-mundaca"
+  ],
+  "ramo": [
+   "microeconomia-ii/2026-1-control-1-campos",
+   "microeconomia-ii/2026-1-control-2-campos",
+   "microeconomia-ii/2026-1-control-3-campos",
+   "microeconomia-ii/2026-1-pep-1-campos",
+   "microeconomia-ii/2026-1-pep-2-campos",
+   "microeconomia-ii/2024-2-control-3-campos",
+   "microeconomia-ii/2024-2-control-4-campos"
+  ]
+ },
+ "n_clases": 2,
+ "fuerza": "media: las pruebas del profesor son enunciados reconstruidos, sin pauta",
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 0.9057,
+    "e": 28.4737,
+    "e_cond": 31.4384,
+    "q10": 4.6875,
+    "q90": 57.8125
+   },
+   "U2": {
+    "p": 0.7475,
+    "e": 17.4033,
+    "e_cond": 23.282,
+    "q10": 0.0,
+    "q90": 42.1875
+   },
+   "U3": {
+    "p": 0.852,
+    "e": 23.5923,
+    "e_cond": 27.6905,
+    "q10": 0.0,
+    "q90": 51.5625
+   },
+   "U4": {
+    "p": 0.9279,
+    "e": 30.5306,
+    "e_cond": 32.9029,
+    "q10": 4.6875,
+    "q90": 60.9375
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 0.9174,
+    "e": 32.9984,
+    "e_cond": 35.9695,
+    "q10": 4.6875,
+    "q90": 67.1875
+   },
+   "U2": {
+    "p": 0.5924,
+    "e": 13.1789,
+    "e_cond": 22.2466,
+    "q10": 0.0,
+    "q90": 39.0625
+   },
+   "U3": {
+    "p": 0.7826,
+    "e": 21.4019,
+    "e_cond": 27.3471,
+    "q10": 0.0,
+    "q90": 51.5625
+   },
+   "U4": {
+    "p": 0.9179,
+    "e": 32.4208,
+    "e_cond": 35.3206,
+    "q10": 4.6875,
+    "q90": 65.625
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 0.917,
+    "e": 37.3247,
+    "e_cond": 40.703,
+    "q10": 4.6875,
+    "q90": 73.4375
+   },
+   "U2": {
+    "p": 0.3942,
+    "e": 8.8386,
+    "e_cond": 22.4216,
+    "q10": 0.0,
+    "q90": 31.25
+   },
+   "U3": {
+    "p": 0.6854,
+    "e": 18.882,
+    "e_cond": 27.5489,
+    "q10": 0.0,
+    "q90": 51.5625
+   },
+   "U4": {
+    "p": 0.9038,
+    "e": 34.9547,
+    "e_cond": 38.6752,
+    "q10": 4.6875,
+    "q90": 70.3125
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 0.328,
+  "U2": 0.1305,
+  "U3": 0.2125,
+  "U4": 0.3289
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 0.25,
+    "U2": 0.25,
+    "U3": 0.25,
+    "U4": 0.25
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 0.2323,
+    "U2": 0.2047,
+    "U3": 0.2794,
+    "U4": 0.2836
+   }
+  ],
+  [
+   "Mundaca",
+   {
+    "U1": 0.2284,
+    "U2": 0.1499,
+    "U3": 0.244,
+    "U4": 0.3777
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 0.328,
+    "U2": 0.1305,
+    "U3": 0.2125,
+    "U4": 0.3289
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 1.6487
+  },
+  "U2": {},
+  "U3": {},
+  "U4": {}
+ }
+}

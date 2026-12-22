@@ -1,0 +1,444 @@
+14.01 Problem Set 7 
+SOLUTIONS 
+November 30, 2023 
+1 
+True or False? (12 Points) 
+True or False? Justify your answer 
+1. (4 Points) Imagine an economy with two countries, Argentina and Brazil, and two goods, meat and wine. 
+Argentina’s cost of producing meat and wine is lower than Brazil’s. Then, Argentina can never gain from 
+opening to trade with Brazil. 
+Solution: False. It is possible that Argentina can gain from opening trade with Brazil if Brazil has a product 
+that has a lower relative production cost. It is possible that Argentina has a lower absolute cost of producing 
+meat and wine, but Brazil has a comparative advantage for one of the goods, and it would be beneﬁcial for 
+Argentina to trade with Brazil for that product. 
+2. (4 Points) Suppose there are two goods: computers and clothes. In Canada, producing a computer requires 
+100 units of labor and producing cars requires 1000 units of labor. Then, if the price of a car is 1000 price 
+and the price of a computer is 200 Canada will export computers. 
+Solution: True. The relative price of computers in autarky is equal to 100/1000 = 1/10 cars, where as the 
+relative price of computers in the international market is equal to 200/1000 = 1/5 cars. Since the relative price 
+of computers in autarky is less than the relative price on international markets, Canada has a comparative 
+advantage in producing computers rather than cars realtive to the rest of the world and will export computers. 
+3. (4 Points) Consider a gamble that pays 10 dollars with probability p and 0 dollars with probability 1 − p. 
+Then, if this individual does not like risk he is willing to accept a certain payment of less than 5 dollars to 
+this gamble. 
+Solution: False. Suppose p = 0.99. This would mean that the expected value of the gamble is $9.90. It is 
+possible that someone who does not like risk will not accept any payment less than 5 dollars. In other words, 
+an individual who does not like risk may be indiﬀerent to a gamble where their payoﬀ is $10 with p = 0.99 
+and $0 with 1 − p = 0.01 at an amount that is greater than $5 and less than $9.90. 
+2 
+Portfolio Diversiﬁcation (25 Points) 
+Pedro has wealth M = 1 that he wants to invest. He can either invest in 
+• A risk-free bond, which yields a return of r with no uncertainty. 
+• The stock market, which is has an uncertain return. 
+The price of both the risk free bond and the stock is equal to one. With probability p, the price of the stock 
+becomes 1 + θ and becomes 1 − θ with probability 1 − p. We assume that θ > r. Finally, assume Pedro only 
+consumes next year, and his utility function is 
+−σc 
+U (c) = −e 
+where c = W , and W is Pedro’s wealth in the second period.. 
+1 
+−1 
+c 
+U(c) 
+1. (5 Points) Plot U(c) for diﬀerent values of σ. How does U(c) depend on σ? How is σ related to Pedro’s dislike 
+for risk? 
+Solution: Below we plot U(c) for three values of σ, σ1 > σ2 > σ3: 
+Notice that the higher the value of σ, the more concave the utility function. This implies that Pedro is more 
+risk averse (i.e., he dislikes risk more) as σ increases. 
+2. (5 Points) Let x ∈ (0, 1) denote the fraction of Pedro’s wealth that he puts on Tesla stocks (Pedro is not 
+allowed to short the stock market nor take leverage, which is why x is between zero and one). Write down 
+Pedro’s budget constraint on the second period. 
+Solution: Let x denote the fraction of wealth invested in the stock market, and 1 − x is the fraction invested 
+in the risk-free bond. In the second period, Pedro’s wealth W will depend on whether the stock price increases 
+or decreases. Pedro’s budget constraint in the second period is: 
+• If the stock price increases: Wup = x(1 + θ) + (1 − x)(1 + r) 
+• If the stock price decreases: Wdown = x(1 − θ) + (1 − x)(1 + r) 
+3. (5 Points) Write down Pedro’s (expected) utility maximiation problem. Solve for Pedro’s optimal allocation 
+∗
+of wealth on the stock market x . Hint: replace W in both states using the budget constraint. 
+Solution: Pedro’s expected utility maximization problem is to choose x to maximize: 
+−σ(x(1+θ)+(1−x)(1+r)) − (1 − p)e −σ(x(1−θ)+(1−x)(1+r))
+E[U(W )] = pU(Wup) + (1 − p)U(Wdown) = −pe 
+where Wup and Wdown are the wealth levels in the two states described in question 2. 
+The ﬁrst-order condition is: 
+−σ(x(1+θ)+(1−x)(1+r)) − σ(θ + r)(1 − p)e −σ(x(1−θ)+(1−x)(1+r))
+σ(θ − r)pe 
+= 0 
+∗
+We can solve for x as: 
+1
+(θ − r)p
+∗ 
+x = 
+log
+2σθ 
+(θ + r)(1 − p) 
+4. (5 Points) How would your answer change if θ < r? Provide an economic intuition. 
+Solution: If θ < r, the expected return on the stock market is less than the return on the risk-free bond. This 
+means that, on average, investing in the stock market is expected to yield less wealth in the second period 
+compared to the guaranteed return of 1 + r from the risk-free bond. Consequently, there is no economic 
+incentive for Pedro to invest in the stock market, as it would lead to a lower expected utility. The rational 
+choice, in this case, would be to allocate all wealth to the risk-free bond, maximizing the expected utility by 
+avoiding the lower returns and higher risk associated with the stock market. 
+2 
+∗
+5. (5 Points) How does x depend on p and σ? Provide an economic intuition. 
+∗
+Solution: The optimal fraction of wealth to invest in stocks, x , is positively related to p. Intuitively, as 
+p increases, the potential for higher returns on the stock market becomes more likely, prompting Pedro to 
+∗
+allocate a larger portion of his wealth to stocks. Conversely, x is inversely related to σ, which measures 
+Pedro’s risk aversion. As σ increases, indicating that Pedro is more risk-averse, he is less likely to invest a 
+large fraction of his wealth in the riskier stock market and will favor the safer risk-free bond instead. 
+3 
+Insurance (30 Points) 
+Andrew has just bought a car, and has wealth W . He crashes his car with probability θ. If he crashes his car, the 
+total costs of repairing his car are r. Andrew is looking to purchase insurance for his car. Cambridge Insurance 
+oﬀers coverage of x dollars in case of a crash for a price of p independente of whether Andrew crashes his car or 
+not. Andrew’s utility function is equal 
+U(W ) = log W 
+1. (5 Points) Let I denote the amount of insurance Andrew purchases. Write down Andrew’s budget constraint 
+both when he crashes his car and when he does not. 
+Solution: If Andrew does not crash his car, he simply pays the insurance premium and does not receive any 
+insurance payout. His budget constraint in this case is: 
+Wno crash = W − pI 
+If Andrew crashes his car, he pays for the repair cost but receives the insurance coverage. His budget constraint 
+in this case is: 
+Wcrash = W − pI − r + xI 
+2. (5 Points) Solve for Andrew’s optimal amount of insurance. 
+Solution: Andrew’s expected utility maximization problem is to choose I, subject to I being non-negative, 
+to maximize: 
+E[U(W )] = (1 − θ)U(Wno crash) + θU (Wcrash) = (1 − θ) log(W − pI) + θ log(W − pI − r + xI) 
+The ﬁrst order condition for maximization is given by: 
+1
+1 
+(1 − θ)
+(−p) + θ 
+(x − p) = 0 
+W − pI 
+W − pI + xI − r 
+After solving the equation, the optimal amount of insurance I∗ is: 
+W θx − Wp + pr − pθr 
+I ∗ = 
+p(x − p) 
+3. (5 Points) How does Andrew’s choice of insurance change with θ, r and p? Provide an economic intuition. 
+Solution: 
+• Change with θ: As θ increases, Andrew would be more inclined to buy insurance because the expected 
+cost of not being insured rises. Economically, as the risk of an adverse event increases, the demand for 
+insurance to hedge against that risk also increases. 
+• Change with r: If the cost of repairs r increases, the potential loss from a crash becomes greater, making 
+insurance more valuable. Thus, Andrew would want to buy more insurance to protect himself against 
+the higher potential loss. 
+• Change with p: As the price p of insurance increases, the cost of buying insurance goes up. This could 
+lead to Andrew buying less insurance because it becomes more expensive to get the same coverage. 
+There’s a trade-oﬀ here between the cost of insurance and the beneﬁt of being protected against a crash. 
+3 
+4. (5 Points) Write down an expression for Cambridge Insurance’s expected proﬁts from Andrew’s contract. 
+Solution: The expected proﬁt for Cambridge Insurance can be expressed as: 
+pI − θ(xI) = I(p − θx) 
+5. (5 Points) Find the price of the contract such that Cambridge Insurance makes zero expected proﬁts from 
+Andrew’s contract. How does it depend on θ? Provide an economic intuition. This price is called the 
+actuarially fair price. 
+Solution: The actuarially fair price p is found by setting the expected proﬁts of Cambridge Insurance to 
+zero: 
+p = θx 
+It reﬂects the insurer’s expected cost per dollar of coverage, without any proﬁt margin. As θ increases, the fair 
+price p increases proportionally. This is because a higher probability of a crash means there’s a greater chance 
+the insurance company will have to pay out, so the price charged for insurance must increase to compensate 
+for this higher expected cost. 
+6. (5 Points) Show that, when the price is the actuarially fair price then Andrew purchases full coverage of 
+insurance. That is, his wealth when he crashes is equal to his wealth when he does not crash. 
+Solution: At the actuarially fair price where p = θx, Andrew’s optimal insurance purchase I∗ simpliﬁes to: 
+W θx − W θx + θxr − θxθr 
+r − θr 
+r 
+I ∗ = 
+=
+= 
+θx(x − θx) 
+x − θx 
+x 
+This result shows that Andrew will purchase full insurance coverage such that the insurance payout exactly 
+equals the repair cost r, thereby ensuring his wealth is the same whether he crashes his car or not. 
+4 
+Trade and Welfare (35 Points) 
+Listenbourg is a ﬁctional country located in an extension of the Iberian Peninsula. Listenbourg’s market for wine 
+consist in the following aggregate demand and supply 
+QD = 1 − p 
+QS = p 
+1. (5 Points) Suppose Listerbourg does not trade with the rest of the world. Find the equilibrium price and 
+quantity, pA and QA . 
+Solution: The equilibrium price and quantity are 
+Now suppose the Prime Minister of Listenbourg decides to open up to trade. The international price of wine is 
+∗ 
+p = 1 
+4. 
+2. (5 Points) How does consumption and domestic production change in response to to Listenbourg opening to 
+trade? Calculate the consumption, production and imports of wine. 
+∗
+Solution: If the price is p = 1 
+4 then 
+1
+A 
+p = 2 
+1 
+QA = 2 
+3 
+Q ∗ = 
+D 
+4 
+1 
+Q ∗ = 
+S 
+4 
+M = QD 
+∗ − Q ∗ = 1 
+S 
+2 
+where M is imports 
+4 
+3. (10 Points) In labeled axes, plot the demand and supply curves for wine. Show the equilibrium price and 
+quantity under autarky and under trade, as well as the old and new consumer and producer surplus (For this 
+part, follow the method used in class: label the diﬀerent areas of the graph and then show in a separate table 
+which areas correspond to consumer and producer surplus both before and after). 
+Solution: 
+Q 
+p 
+D 
+S 
+p ∗ 
+QA 
+pA 
+Q∗ 
+S 
+Q∗ 
+D 
+a 
+b 
+c 
+d 
+e 
+CSA = a 
+P SA = bc 
+CS ∗ = abde 
+P S ∗ = c 
+4. (5 Points) What is the consumer and domestic producer surplus before and after Listerbourg opens up to 
+trade? Are both consumer and producers better oﬀ? Provide an economic intuition. 
+Solution: The consumer and producer surplus before Listenbourg opens up to trade are 
+
+ 
+ 
+1
+1 
+1
+1 
+CSA = 
+×
+× 1 − 
+= 
+2
+2 
+2
+8 
+
+ 
+1
+1
+1 
+1 
+PSA = 
+×
+× 
+= 
+2
+2
+2 
+8 
+After Listebourg opens up to trade 
+
+ 
+ 
+1
+3 
+1
+9 
+CS ∗ = 
+×
+× 1 − 
+= 
+2
+4 
+4
+32 
+
+ 
+1
+1
+1 
+1 
+PS ∗ = 
+×
+× 
+= 
+2 
+4
+4 
+32 
+Then consumers are better oﬀ but producers are worse oﬀ. Intuitively, a decrease in the price beneﬁts 
+consumers, who now can consumer their desired amount at a lower price, and makes producers worse oﬀ. 
+This is diﬀerent from a price control, because now supply is unlimited at this lower price. 
+5 
+Opening to trade has brought protests from the local wine producers. They argue that since the international 
+price is lower than the price under autarky then many workers were laid oﬀ because they could not compete with 
+the foreign producers. In response, the Prime Minister concedes them a tariﬀ of t = 1 
+8, so that now the local price 
+∗
+of wine becomes p + t = 3 
+8. To compensate consumers for the increase in prices, the government announced that 
+it will redistribute any proceedings from the tariﬀ directly to the consumer’s pockets. 
+5. (10 Points) In labeled axes, plot the demand and supply curves for wine. Show the equilibrium quantities 
+before and after the implementation of the tariﬀ, as well as the old and new consumer and producer surplus 
+and the revenue from the tariﬀ. Suppose the revenue for the tariﬀ goes back to consumers, is it enough to 
+compensate them for the tariﬀ? Provide an economic intuition. You don’t need to provide exact calculations 
+of the magnitudes. A correct qualitative graph and explanation is enough. 
+Solution: 
+p 
+S 
+a 
+A
+p 
+j
+b
+i
+∗ 
+p + t 
+∗ 
+p 
+c 
+e 
+f 
+g 
+h 
+d 
+Q∗ Qt 
+QA Qt 
+Q∗ 
+D
+Q
+S
+D
+S
+D 
+An tariﬀ increases the price domestic consumers and producers face, thus the quantity demanded decreases to 
+Qt
+D < Q∗ and the quantity supplies increases to Qt
+S > Q∗ and imports decrease. The consumer and producer 
+D
+S 
+surplus before the tariﬀ are 
+CS ∗ = abcefghij 
+PS ∗ = d 
+After the tariﬀ 
+CSt = abij 
+PSt = cd 
+The revenue from the tariﬀ is 
+R = fg 
+If the tariﬀ is rebated directly to the consumers then their welfare is equal to 
+CSt + R = abijfg 
+Thus, their welfare is lower after the tariﬀ: 
+CS ∗ − CSt = −eh 
+So the rebate is not enough to compensate them for the tariﬀ. Intuitively, the tariﬀ has two eﬀects. First, 
+it encourages more ineﬃcient domestic producers to enter the market (e) and it precludes some consumers 
+who would like to consume at the international price (h). The tax revenue helps the consumers who are 
+still consuming to oﬀset the decrease in their welfare due to the increase in prices (fg) but is not enough to 
+compensate those who are not consuming anymore. 
+6 
+5 
+Trade and the Production Possibilities Frontier (28 Points) 
+Consider the production of rice and wheat from India and Ukraine. Labor is the only input for production. The 
+table below gives the number of necessary hours to produce a ton of each 
+India 
+Ukraine 
+Rice 
+10 
+20 
+Wheat 
+20 
+10 
+1. (5 Points) For each good, which country has an absolute advantage? Which country has a comparative 
+advantage? 
+Solution: For rice, India has the absolute advantage because it takes less hours to produce the same output 
+of rice. Likewise, for wheat, Ukraine has the absolute advantage. India has the comparative advantage for 
+rice, and Ukraine has the comparative advantage for wheat. This can be seen by looking at the ratios of 
+necessary hours to produce a ton of each good. 
+2. (5 Points) For each country, what is the relative price such if they were in autarky? Assume all markets are 
+perfectly competitive. 
+Solution: For India, the price of rice satisﬁes 
+1 
+w = pRMPLR = pR ∗ (
+)
+10 
+pR = 10w 
+The price of wheat satisﬁes 
+1 
+w = pW MPLW = pW ∗ (
+)
+20 
+pW = 20w 
+10w 
+1
+Therefore, the relative price in India of rice to wheat is 
+= . By similar reasoning, the relative price of
+20w 
+2 
+rice in Ukraine is 20w = 2.
+10w 
+3. (5 Points) If India and Ukraine fully specialized, which country would export which good? What is the range 
+of price ratios at which both countries are willing to trade with each other. 
+Solution: Because India has the comparative advantage in rice and Ukraine has the comparative advantage 
+in wheat, India would export rice and Ukraine would export wheat. As long as the trading rate of rice to 
+wheat is below the autarky relative price of rice to wheat in Ukraine, then Ukraine is willing to send wheat 
+and receive rice. This means that as long at the trading rate is at least 10/20 = 1/2 tons of rice per ton of 
+wheat, then Ukraine is willing to trade. By similar reasoning, India is willing to send rice in exchange for 
+wheat as long as the rate is at most 20/10 = 2 tons of rice per ton of wheat. 
+4. (5 Points) Suppose both countries are still in autarky. Draw the production possibility frontier for each 
+country for a one-hour period. That is, the combinations of quantities of each good they could produce in 
+one hour. Draw your graph with rice on the x axis and wheat on the y axis. 
+Solution: 
+7 
+Rice 
+W heat 
+India 
+Ukraine 
+5. (8 Points) Suppose India and Ukraine agree to trade at a rate of one ton of wheat for one ton of rice. Are 
+both countries better oﬀ? Provide an economic intuition. Draw the old production possibility frontier and 
+the new consumption set for each country. 
+Solution: Both countries are better oﬀ because the relative price of rice is between their opportunity costs. 
+Intuitively, India can specialize in the production of rice and trade it more wheat than it is foregoing by 
+producing rice; and Ukraine can specialize in the production of wheat and trade it for more rice than it is 
+foregoing by producing wheat. Graphically, this implies their consumption set is larger then the production 
+possibility frontier. In this particular case, the consumption set (in red) is equal for both countries. 
+W heat 
+India 
+Ukraine 
+Rice 
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.01 Principles of Microeconomics 
+Fall 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

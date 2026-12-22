@@ -1,0 +1,618 @@
+{
+ "curso": "14.01",
+ "semestre": "Fall 2023",
+ "profesor": "Jonathan Gruber",
+ "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+ "area": "micro",
+ "sesiones_total": 26,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Supply and demand introduction",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 1
+  },
+  {
+   "id": "U2",
+   "nombre": "Preferences and budget constraints",
+   "orden": 2,
+   "sesion_ini": 2,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U3",
+   "nombre": "Deriving demand",
+   "orden": 3,
+   "sesion_ini": 4,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U4",
+   "nombre": "Producer theory and costs",
+   "orden": 4,
+   "sesion_ini": 5,
+   "sesion_fin": 6
+  },
+  {
+   "id": "U5",
+   "nombre": "Competition, surplus and welfare",
+   "orden": 5,
+   "sesion_ini": 7,
+   "sesion_fin": 10
+  },
+  {
+   "id": "U6",
+   "nombre": "Monopoly and oligopoly",
+   "orden": 6,
+   "sesion_ini": 11,
+   "sesion_fin": 14
+  },
+  {
+   "id": "U7",
+   "nombre": "Input markets and intertemporal choice",
+   "orden": 7,
+   "sesion_ini": 15,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U8",
+   "nombre": "International trade",
+   "orden": 8,
+   "sesion_ini": 18,
+   "sesion_fin": 19
+  },
+  {
+   "id": "U9",
+   "nombre": "Uncertainty and social insurance",
+   "orden": 9,
+   "sesion_ini": 20,
+   "sesion_fin": 21
+  },
+  {
+   "id": "U10",
+   "nombre": "Efficiency, equity, taxation and externalities",
+   "orden": 10,
+   "sesion_ini": 22,
+   "sesion_fin": 24
+  },
+  {
+   "id": "U11",
+   "nombre": "Behavioral economics and health care",
+   "orden": 11,
+   "sesion_ini": 25,
+   "sesion_fin": 26
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 7,
+   "unidades": {
+    "U1": 0.35,
+    "U2": 0.65
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 9,
+   "unidades": {
+    "U3": 0.35,
+    "U4": 0.65
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 10,
+   "unidades": {
+    "U4": 0.3,
+    "U5": 0.7
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 12,
+   "unidades": {
+    "U5": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 16,
+   "unidades": {
+    "U6": 1.0
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 20,
+   "unidades": {
+    "U7": 1.0
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 22,
+   "unidades": {
+    "U8": 0.65,
+    "U9": 0.35
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 24,
+   "unidades": {
+    "U10": 0.55,
+    "U11": 0.45
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Midterm",
+   "tipo": "parcial",
+   "sesion": 12,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "TF1",
+     "puntos": 5.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF2",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C1",
+     "puntos": 3.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C2",
+     "puntos": 5.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C3",
+     "puntos": 5.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C4",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C5",
+     "puntos": 5.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C6",
+     "puntos": 2.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "C7",
+     "puntos": 5.0,
+     "unidades": {
+      "U2": 0.5,
+      "U3": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "S1",
+     "puntos": 3.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "S2",
+     "puntos": 5.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "S3",
+     "puntos": 7.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L1",
+     "puntos": 3.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L2",
+     "puntos": 2.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L3",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L4",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L5",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 0.7,
+      "U5": 0.3
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L6",
+     "puntos": 7.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "L7",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 26,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "J1",
+     "puntos": 2.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "J2",
+     "puntos": 11.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "J3",
+     "puntos": 8.0,
+     "unidades": {
+      "U3": 0.5,
+      "U2": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "J4",
+     "puntos": 14.0,
+     "unidades": {
+      "U3": 0.5,
+      "U5": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "J5",
+     "puntos": 20.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F1",
+     "puntos": 3.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F2",
+     "puntos": 8.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F3a",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F3b",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F4a",
+     "puntos": 6.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F4b",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F4c",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F5a",
+     "puntos": 7.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F5b",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "F5c",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P1",
+     "puntos": 3.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P2",
+     "puntos": 6.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P3",
+     "puntos": 8.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P4",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P5",
+     "puntos": 6.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P6",
+     "puntos": 2.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "P7",
+     "puntos": 6.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF1",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF2",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF3",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF4",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF5",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "SH",
+     "puntos": 12.0,
+     "unidades": {
+      "U10": 0.5,
+      "U11": 0.5
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Unidades segun calendario oficial. alcance_declarado deducido del calendario (sin aviso propio). Mezcla por unidad de las tareas estimada por titulos de secciones (+-0.15). Midterm suma 90 puntos en el texto extraido. Final: la pregunta corta y algunos repartos son aproximados. Sin practice exams. origen sin comprobar."
+}

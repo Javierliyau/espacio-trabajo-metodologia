@@ -1,0 +1,139 @@
+{
+ "ramo": "Política Económica",
+ "generado": "2026-12-20 20:00",
+ "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude. Se conserva al regenerar.",
+ "evaluaciones": {
+  "politica-economica/2026-1-pep-1-salas": {
+   "profesor": "Salas",
+   "tipo": "PEP",
+   "numero": 1,
+   "anio": 2026,
+   "semestre": 1,
+   "universidad": null,
+   "origen": "reconstruido",
+   "fecha": null,
+   "orden": 2.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "shock de oferta",
+      "economía pequeña y abierta",
+      "política de estabilización"
+     ],
+     "unidades": {
+      "U8": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Explique cómo un shock de oferta externo (alza del precio del petróleo, por ejemplo) puede afectar simultáneamente el crecimiento económico, la inflación y el tipo de cambio en una economía pequeña y abierta como la chilena. Señale si en es",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "2",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "trade-off inflación-desempleo",
+      "política monetaria",
+      "crecimiento económico",
+      "PTF"
+     ],
+     "unidades": {
+      "U8": 0.25,
+      "U5": 0.25,
+      "U11": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Discuta el trade-off de corto plazo entre estabilización de precios (política monetaria contractiva) y actividad/empleo, explicando por qué en el largo plazo la inflación es fundamentalmente un fenómeno de política, mientras que el crecimie",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "3",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "apertura comercial",
+      "tipo de cambio",
+      "términos de intercambio",
+      "política comercial"
+     ],
+     "unidades": {
+      "U10": 0.75,
+      "U7": 0.25
+     },
+     "ambiguo": true,
+     "enunciado": "Analice cómo la apertura comercial (TLC, reducción arancelaria, exposición al precio del cobre) puede contribuir tanto al crecimiento de largo plazo como a la volatilidad de corto plazo del tipo de cambio y la actividad. Señale las política",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "4",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "gasto social",
+      "redistribución",
+      "coeficiente de Gini",
+      "política social"
+     ],
+     "unidades": {
+      "U9": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Evalúe el rol del gasto social y la protección social como amortiguador frente a shocks macroeconómicos (bajo crecimiento, inflación, deterioro del empleo), fundamentando con evidencia sobre su efecto redistributivo (Gini) revisada en el cu",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "5",
+     "puntos": 20.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "diagnóstico macroeconómico",
+      "política económica",
+      "desigualdad",
+      "Chile 2026"
+     ],
+     "unidades": {
+      "U9": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considerando la existencia simultanea de problemas de inestabilidad de precios, bajo crecimiento y alto desempleo, alta apertura comercial y potenciales conflictos sociales por la alta desigualdad de ingresos e inequidad existentes. Se pide",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    }
+   ],
+   "parcial": null
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "id": "20261222-085222-pep-2",
+ "emitida": "2026-12-22T08:52:22",
+ "ramo": "Microeconomía II",
+ "evaluacion": "PEP 2",
+ "tipo": "PEP",
+ "numero": "2",
+ "periodo": [
+  2027,
+  1
+ ],
+ "fecha_prueba": "2027-01-08",
+ "fecha_provisional": true,
+ "profesor": "Mundaca",
+ "version_modelo": "2.0",
+ "parametros": {
+  "version": "2.0",
+  "fecha": "2026-12-22",
+  "origen": "Fase 9",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14,
+  "padre": "1.1",
+  "alcance_posicion": {
+   "activo": true,
+   "a": 1.0
+  },
+  "homologa": {
+   "rho": 0.5,
+   "rho_otro": 0.29,
+   "peso": 2
+  },
+  "evaluada": {
+   "lam": 0.6,
+   "lamf": 0.6
+  },
+  "posicion_prior": {
+   "s": 0.1,
+   "piso": 0.05
+  },
+  "practica": {
+   "w": 0.5
+  }
+ },
+ "hash_datos": "b3a7c32f6a7045769ea5dd317456639298d9533f",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5"
+ ],
+ "origen_alcance": "provisional: todo el programa sin opcionales (sin calendario ni clases cerca de la fecha)",
+ "entra": [],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [
+   "microeconomia-ii/2026-1-control-1-mundaca",
+   "microeconomia-ii/2026-1-control-2-mundaca",
+   "microeconomia-ii/2026-1-pep-1-mundaca",
+   "microeconomia-ii/2026-1-examen-suficiencia-mundaca",
+   "microeconomia-ii/2026-2-control-1-mundaca"
+  ],
+  "ramo": [
+   "microeconomia-ii/2026-1-control-1-campos",
+   "microeconomia-ii/2026-1-control-2-campos",
+   "microeconomia-ii/2026-1-control-3-campos",
+   "microeconomia-ii/2026-1-pep-1-campos",
+   "microeconomia-ii/2026-1-pep-2-campos",
+   "microeconomia-ii/2024-2-control-3-campos",
+   "microeconomia-ii/2024-2-control-4-campos"
+  ]
+ },
+ "n_clases": 4,
+ "fuerza": "media: las pruebas del profesor son enunciados reconstruidos, sin pauta",
+ "sen": {
+  "n_clases": 4,
+  "ultima_clase": "2026-10-08",
+  "tiempo": {
+   "U1": 1.9700000000000002,
+   "U2": 1.08,
+   "U4": 0.5
+  },
+  "claves": {
+   "U1": 14,
+   "U2": 4,
+   "U4": 5
+  },
+  "ultima": {
+   "U1": "2026-10-08",
+   "U2": "2026-10-08",
+   "U4": "2026-10-08"
+  },
+  "dichos": [
+   {
+    "texto": "Recordar, por favor, que en los ejercicios matemáticos es súper importante el desarrollo, para que lo vayan practicando desde ya. No importa solo el resultado al cual llegamos, que sí, es importante, pero importa mucho también el desarrollo",
+    "unidades": [],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el día de mañana cuando les toque hacer un trabajo o lo que sea y se estén generando una especie de análisis de mercado no basta solo con decir estas las cantidades, este es el precio, estos son los beneficios excedentes es necesario siempre abordar la cuestión de las barreras de entrada",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": "trabajo",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "no me interesa que después se demuestre, pero sí es bueno que conozcan cuál es el camino",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "recuerden que siempre el valor es el desarrollo de los ejercicios",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "No se preocupen, no voy a preguntar ese tipo de mamarrachas en el control, ¿ok?",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": "control",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el ejercicio para ir centrado más en lo que vemos en la identidad, no voy a poner funciones tan complejas",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "no_entra",
+    "evaluacion": "control",
+    "fecha": "2026-09-24"
+   },
+   {
+    "texto": "el ejercicio podría, por ejemplo, pedirte que compare la situación de un monopolio y competencia perfecta",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "entra",
+    "evaluacion": null,
+    "fecha": "2026-10-08"
+   }
+  ]
+ },
+ "q_pos": {
+  "U1": 0.9999644480419325,
+  "U2": 0.9998118309942189,
+  "U3": 0.999005433070062,
+  "U4": 0.9947812022504683,
+  "U5": 0.9736141014251344
+ },
+ "incierto": true,
+ "hash_temario": "625131533444543fa62fc745667af5405403b6a3",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U1": {
+    "p": 0.4931,
+    "e": 9.207,
+    "e_cond": 18.6717,
+    "q10": 0.0,
+    "q90": 28.125
+   },
+   "U2": {
+    "p": 0.3955,
+    "e": 6.9908,
+    "e_cond": 17.6758,
+    "q10": 0.0,
+    "q90": 23.4375
+   },
+   "U3": {
+    "p": 0.9582,
+    "e": 35.4211,
+    "e_cond": 36.9663,
+    "q10": 6.25,
+    "q90": 65.625
+   },
+   "U4": {
+    "p": 0.9666,
+    "e": 37.3861,
+    "e_cond": 38.6779,
+    "q10": 9.375,
+    "q90": 67.1875
+   },
+   "U5": {
+    "p": 0.5626,
+    "e": 10.995,
+    "e_cond": 19.5432,
+    "q10": 0.0,
+    "q90": 31.25
+   }
+  },
+  "central": {
+   "U1": {
+    "p": 0.5398,
+    "e": 12.0848,
+    "e_cond": 22.3876,
+    "q10": 0.0,
+    "q90": 35.9375
+   },
+   "U2": {
+    "p": 0.3398,
+    "e": 6.6572,
+    "e_cond": 19.5915,
+    "q10": 0.0,
+    "q90": 23.4375
+   },
+   "U3": {
+    "p": 0.922,
+    "e": 34.2125,
+    "e_cond": 37.1068,
+    "q10": 4.6875,
+    "q90": 70.3125
+   },
+   "U4": {
+    "p": 0.9457,
+    "e": 37.5289,
+    "e_cond": 39.6837,
+    "q10": 6.25,
+    "q90": 70.3125
+   },
+   "U5": {
+    "p": 0.45,
+    "e": 9.5166,
+    "e_cond": 21.1479,
+    "q10": 0.0,
+    "q90": 31.25
+   }
+  },
+  "audaz": {
+   "U1": {
+    "p": 0.5378,
+    "e": 14.4161,
+    "e_cond": 26.8057,
+    "q10": 0.0,
+    "q90": 46.875
+   },
+   "U2": {
+    "p": 0.246,
+    "e": 5.485,
+    "e_cond": 22.2967,
+    "q10": 0.0,
+    "q90": 20.3125
+   },
+   "U3": {
+    "p": 0.8743,
+    "e": 33.0414,
+    "e_cond": 37.7918,
+    "q10": 0.0,
+    "q90": 70.3125
+   },
+   "U4": {
+    "p": 0.9087,
+    "e": 38.1975,
+    "e_cond": 42.0353,
+    "q10": 4.6875,
+    "q90": 76.5625
+   },
+   "U5": {
+    "p": 0.3693,
+    "e": 8.86,
+    "e_cond": 23.9913,
+    "q10": 0.0,
+    "q90": 32.8125
+   }
+  }
+ },
+ "pi_central": {
+  "U1": 0.1135,
+  "U2": 0.0626,
+  "U3": 0.345,
+  "U4": 0.3863,
+  "U5": 0.0927
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U1": 0.2,
+    "U2": 0.2,
+    "U3": 0.2,
+    "U4": 0.2,
+    "U5": 0.2
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U1": 0.1892,
+    "U2": 0.176,
+    "U3": 0.22,
+    "U4": 0.2195,
+    "U5": 0.1953
+   }
+  ],
+  [
+   "Mundaca",
+   {
+    "U1": 0.188,
+    "U2": 0.14,
+    "U3": 0.2008,
+    "U4": 0.2701,
+    "U5": 0.2011
+   }
+  ],
+  [
+   "posicion",
+   {
+    "U1": 0.1893,
+    "U2": 0.1409,
+    "U3": 0.2021,
+    "U4": 0.2706,
+    "U5": 0.1972
+   }
+  ],
+  [
+   "evaluada",
+   {
+    "U1": 0.1309,
+    "U2": 0.0974,
+    "U3": 0.2328,
+    "U4": 0.3117,
+    "U5": 0.2272
+   }
+  ],
+  [
+   "clase",
+   {
+    "U1": 0.2271,
+    "U2": 0.1252,
+    "U3": 0.1899,
+    "U4": 0.2725,
+    "U5": 0.1853
+   }
+  ],
+  [
+   "practica",
+   {
+    "U1": 0.1135,
+    "U2": 0.0626,
+    "U3": 0.345,
+    "U4": 0.3863,
+    "U5": 0.0927
+   }
+  ]
+ ],
+ "factores_central": {
+  "U1": {
+   "clase": 2.1273
+  },
+  "U2": {
+   "clase": 1.5751
+  },
+  "U3": {},
+  "U4": {
+   "clase": 1.0717
+  },
+  "U5": {}
+ },
+ "practica": {
+  "U3": 0.5,
+  "U4": 0.5
+ },
+ "evaluadas": [
+  "U1",
+  "U2"
+ ]
+}

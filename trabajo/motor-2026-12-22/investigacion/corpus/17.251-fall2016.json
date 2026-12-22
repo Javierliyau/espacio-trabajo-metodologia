@@ -1,0 +1,210 @@
+{
+ "curso": "17.251",
+ "semestre": "Fall 2016",
+ "profesor": "No verificado",
+ "url": "https://ocw.mit.edu/courses/17-251-congress-and-the-american-political-system-i-fall-2016/",
+ "area": "sociales",
+ "sesiones_total": 28,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Modelo espacial unidimensional",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U2",
+   "nombre": "Origenes constitucionales y desarrollo",
+   "orden": 2,
+   "sesion_ini": 4,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U3",
+   "nombre": "Candidatos",
+   "orden": 3,
+   "sesion_ini": 9,
+   "sesion_fin": 11
+  },
+  {
+   "id": "U4",
+   "nombre": "Votantes",
+   "orden": 4,
+   "sesion_ini": 12,
+   "sesion_fin": 13
+  },
+  {
+   "id": "U5",
+   "nombre": "Regulacion electoral (distritos y financiamiento)",
+   "orden": 5,
+   "sesion_ini": 14,
+   "sesion_fin": 15
+  },
+  {
+   "id": "U6",
+   "nombre": "Modelo espacial multidimensional",
+   "orden": 6,
+   "sesion_ini": 17,
+   "sesion_fin": 19
+  },
+  {
+   "id": "U7",
+   "nombre": "Partidos y liderazgo",
+   "orden": 7,
+   "sesion_ini": 20,
+   "sesion_fin": 22
+  },
+  {
+   "id": "U8",
+   "nombre": "Comites",
+   "orden": 8,
+   "sesion_ini": 23,
+   "sesion_fin": 24
+  },
+  {
+   "id": "U9",
+   "nombre": "Reglas y votacion en sala",
+   "orden": 9,
+   "sesion_ini": 25,
+   "sesion_fin": 28
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 6,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 20,
+   "unidades": {
+    "U1": 0.67,
+    "U6": 0.33
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Midterm",
+   "tipo": "parcial",
+   "sesion": 15,
+   "alcance_declarado": null,
+   "practica": {
+    "U1": 0.248,
+    "U2": 0.048,
+    "U9": 0.048,
+    "U3": 0.552,
+    "U5": 0.048,
+    "U4": 0.056
+   },
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": 20.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 4.8,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 4.8,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2c",
+     "puntos": 4.8,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2d",
+     "puntos": 4.8,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2e",
+     "puntos": 4.8,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": 56.0,
+     "unidades": {
+      "U3": 0.5,
+      "U4": 0.5
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 28,
+   "alcance_declarado": null,
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1",
+     "puntos": null,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2",
+     "puntos": null,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3",
+     "puntos": null,
+     "unidades": {
+      "U7": 0.5,
+      "U9": 0.5
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Midterm: respuestas cortas se eligen 3 de 5 (24% total; cada opcion anotada 4.8, por eso la suma excede 100) y el ensayo es eleccion entre opciones. practica = reparto del midterm 2015 publicado (con todas las opciones). Final sin puntajes."
+}

@@ -1,0 +1,131 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Mundaca",
+ "universidad": "Universidad de Santiago de Chile",
+ "tipo": "Control",
+ "numero": 1,
+ "anio": 2026,
+ "semestre": 1,
+ "fecha": null,
+ "resumen": "Evaluación escrita de Microeconomía II sobre teoría del monopolio. Incluye preguntas conceptuales de tipo verdadero/falso (comentes), preguntas de desarrollo analítico sobre elasticidad y eficiencia de Pareto, y un ejercicio matemático práctico de cálculo de equilibrio, excedentes y pérdida irrecuperable de eficiencia.",
+ "preguntas": [
+  {
+   "n": "Comente 1",
+   "puntaje": "5 pts.",
+   "temas": [
+    "monopolio",
+    "elasticidad precio de la demanda",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Un monopolista maximizador de beneficios puede elegir operar en el tramo inelástico de la demanda si allí el precio es suficientemente alto.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 2",
+   "puntaje": "5 pts.",
+   "temas": [
+    "monopolio",
+    "ingreso marginal",
+    "equilibrio de monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "baja",
+   "enunciado": "Una vez que el monopolista encuentra el precio óptimo usando $Img = Cmg$, la cantidad óptima se obtiene desde la curva de ingreso marginal.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 3",
+   "puntaje": "5 pts.",
+   "temas": [
+    "monopolio",
+    "pérdida irrecuperable de eficiencia",
+    "excedente del consumidor"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "La pérdida irrecuperable de eficiencia del monopolio corresponde a toda la pérdida de excedente del consumidor.",
+   "pauta": null
+  },
+  {
+   "n": "Comente 4",
+   "puntaje": "5 pts.",
+   "temas": [
+    "discriminación de precios",
+    "pérdida de eficiencia",
+    "monopolio"
+   ],
+   "tipo_pregunta": "verdadero-falso",
+   "dificultad": "media",
+   "enunciado": "Cuando el monopolista puede aplicar discriminación perfecta se tiene que la perdida de eficiencia respecto de mercado competitivo es mayor en comparación con monopolio de precio único.",
+   "pauta": null
+  },
+  {
+   "n": "Desarrollo 1",
+   "puntaje": "10 pts.",
+   "temas": [
+    "índice de Lerner",
+    "elasticidad precio de la demanda",
+    "poder de mercado"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Explique la relación entre elasticidad de demanda y poder de mercado del monopolista. (Pista: Lerner)",
+   "pauta": null
+  },
+  {
+   "n": "Desarrollo 2",
+   "puntaje": "10 pts.",
+   "temas": [
+    "monopolio",
+    "eficiencia de Pareto",
+    "bienestar social"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "media",
+   "enunciado": "Explique por qué el monopolio no es eficiente en sentido de Pareto.",
+   "pauta": null
+  },
+  {
+   "n": "Matemático 1a",
+   "puntaje": "20 pts.",
+   "temas": [
+    "monopolio",
+    "equilibrio de monopolio",
+    "costos totales"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Un monopolista posee una función de costes totales de la forma $c(q) = 2q^2$ y abastece a un mercado cuya función de demanda es $q(p) = 75 - \\frac{p}{8}$.\n\na) Obtenga todos los elementos del equilibrio del monopolista.",
+   "pauta": null
+  },
+  {
+   "n": "Matemático 1b",
+   "puntaje": "20 pts.",
+   "temas": [
+    "pérdida irrecuperable de eficiencia",
+    "competencia perfecta",
+    "excedente del consumidor",
+    "excedente del productor"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "alta",
+   "enunciado": "Un monopolista posee una función de costes totales de la forma $c(q) = 2q^2$ y abastece a un mercado cuya función de demanda es $q(p) = 75 - \\frac{p}{8}$.\n\nb) Calcule la pérdida eficiencia que sufre esta economía. En específico señale como varía el precio y la cantidad de equilibrio y los excedentes de consumidor, productor y social respecto de la situación de competencia perfecta. Grafique ambos apartados.",
+   "pauta": null
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2026-1 Control 1 - Mundaca [enunciado]",
+   "sha1": "16c8c4352b1be0286073d910d2e79f600fa2302b",
+   "contenido": "enunciado",
+   "original": "Control 1"
+  }
+ ],
+ "dudas": [],
+ "rendida": false,
+ "ingresado": "2026-09-24",
+ "revisar": false,
+ "id": "microeconomia-ii/2026-1-control-1-mundaca"
+}

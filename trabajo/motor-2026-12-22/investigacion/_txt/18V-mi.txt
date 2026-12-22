@@ -1,0 +1,752 @@
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 1 of 16 
+INGENIERÍA COMERCIAL 
+MICROECONOMÍA 
+ 
+Sección I Verdadero y Falso 45 minutos 
+Sección II Ensayo 45 minutos 
+Sección III Modelo 1 30 minutos 
+Sección IV Modelo 2 30 minutos 
+Total  150 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS  A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (45 MINUTOS) 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Marque su selección únicamente en la Hoja de Respuestas. 
+Todas las preguntas son obligatorias, cada respuesta correcta vale 1 punto 
+y cada respuesta incorrecta resta 1/2 punto.  
+ 
+PREGUNTA 1 
+ 
+Un mercado tiene una curva de demanda dada por P = 100 – Q, donde P=precio 
+del bien homogéneo y Q=cant idad demandada. Suponga que hay muchas firmas 
+iguales compitiendo en el mercado con costos marginales C=20. 
+1.1 El equilibrio del mercado en el corto plazo será con P* = 40 y Q* = 60. 
+Respuesta: 
+Falso. P* = 20 y Q* = 80. 
+ 
+Suponga ahora que solo hay una firma en el mercado con la misma estructura de 
+costos. 
+ 
+1.2 El problema fundamental del monopolio es que genera una transferencia 
+de excedentes desde los más pobres hacia los más ricos. 
+Respuesta: 
+Falso. El problema fundamental del monopolio es que se genera una pérdida de eficiencia 
+económica porque se producen menos unidades que en situación de competencia perfecta, donde 
+estas unidades tienen una mayor valoración que su costo de producción. Se produce también una 
+transferencia de excedentes desde los consumidor es a los productores, pero esto es indistinto de si 
+los consumidores/productores son más ricos o más pobres. A modo de contraejemplo: en San 
+Pedro de Atacama existen reservas nacionales administradas por comunidades locales (de bajos 
+ingresos), las cuales actúan como monopolio hacia los turistas (consumidores de altos ingresos). 
+ 
+1.3 La pérdida de eficiencia económica  que se produce  sería menor que las 
+utilidades del monopolio. 
+Respuesta: 
+Verdadero. Pérdida de Eficiencia = 800 < Utilidades Monopolio = 1600. 
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 2 of 16 
+ 
+Suponga ahora que hay solo 2 empresas, con los mismos costos antes 
+mencionados, que compiten “a la Bertrand”. 
+ 
+1.4 La pérdida de e ficiencia económica sería menor que en el caso de un solo 
+monopolista. 
+Respuesta: 
+Verdadero. En Bertrand compiten por precio, de modo que Pérdida de Eficiencia = 0. 
+ 
+Suponga ahora que hay solo 2 empresas, con los mismos costos antes 
+mencionados, pero que compiten “a la Cournot”. 
+ 
+1.5 La pérdida de eficiencia económica sería menor que en el caso de un solo 
+monopolista. 
+Respuesta: 
+Verdadero. En Cournot los duopolistas deciden cuánto producir de acuerdo considerando sus 
+“funciones” de reacción respectivas, de modo que la cantidad producida en el mercado será mayor 
+que en el caso de monopolio, por lo que la Pérdida de Eficiencia será menor. 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 3 of 16 
+PREGUNTA 2 
+ 
+El mercado de las vacunas tiene una curva de demanda dada por: 
+P = 100 – ½ * Q, 
+donde P = precio del bien y Q  = cantidad demandada. El consumo de  vacunas 
+genera una externalidad positiva de monto fijo igual a 20. La oferta es 
+completamente elástica con precio igual a 40. 
+ 
+2.1 Si no se resuelve la externalidad positiva, se tendrá una pérdida de 
+eficiencia económica de tamaño 200. 
+Respuesta: 
+Verdadero. P* = 40 y Q* = 160. Considerando externalidad Q=180, por lo que Pérdida de 
+Eficiencia = 20 * 20 (tamaño externalidad) / 2 = 200. 
+ 
+2.2 Parar corregir la externalidad positiva, teóricamente se debería subsidiar la 
+demanda y no la oferta, porque solo así la pérdida de eficiencia económica 
+será menor. 
+Respuesta: 
+Falso. Subsidio de tamaño 20 a la oferta o a la demanda generarán el mismo resultado 
+corrigiendo la pérdida de eficiencia. 
+ 
+2.3 El problema fundamental de intentar corregir una externalidad positiva a 
+través de impuestos o subsidios , es poder medir los beneficios para 
+terceros que no están internalizados por quienes toman  la decisión de 
+consumo/producción. 
+Respuesta: 
+Verdadero. En efecto las externalidades positivas (negativas) son aquellas actividades de 
+producción o consumo que generan beneficios (costos) para terceros que no están involucrados en 
+la decisión de producción o consumo. Ante al ausencia de derechos de propiedad bien definidos se 
+carece de información acerca de la valoración de dichas externalidades. 
+ 
+2.4 Las externalidades negativas asociadas al consumo llevan a que se consuma 
+una cantidad mayor que la socialmente óptima, pero las externalidades 
+negativas en la producción no. 
+Respuesta: 
+Falso. Las externalidades negativas, tanto en la producción como en el consumo, llevan a que se 
+transen en el mercado más unidades de las socialmente óptimas, produciéndose así una pérdida 
+de eficiencia económica. 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 4 of 16 
+PREGUNTA 3 
+ 
+Corea del Norte (CN) y Corea del Sur (CS) están enfrentados a un problema de 
+estrategias de guerra. El juego secuencial para Corea del Norte de lanzamiento de 
+misiles y posibles respuestas del oponente puede representarse de la siguiente 
+manera: 
+ 
+ 
+Si CN decide lanzar un ataque y CS decide responder, entonces los resultados 
+serán -100 para ambos (primera fila). Pero, si CN decide lanzar un ataque y CS 
+decide no responder, entonces los resultados serán -50 para CS y 100 para CN 
+(segunda fila). 
+ 
+Si CN decide no lanzar un ataque y CS decide sí lanzar misiles, entonces los 
+resultados serán -50 para ambos (tercera fila). Pero, si CN decide no lanzar un 
+ataque y CS también decide no lanzar el ataque, entonces los resultados serán 0 
+para ambos (cuarta fila). 
+ 
+3.1 Este esquema de juego resulta en que lo mejor para Corea del Norte es 
+lanzar un ataque . La única forma para detener un ataque de Corea del 
+Norte es que Corea del Sur amenace de manera creíble con responder con 
+misiles a un ataque de su oponente aún sabiendo que si lanza los misiles 
+como respuesta su resultado será peor que si se abstiene de responder. 
+Respuesta: 
+Verdadero. Dado lo que le conviene a CS, los resultados posibles para CN son 100 si lanza el 
+ataque y 0 si no lanza, por lo tanto, le conviene lanzar el ataque. Sin embargo, una amenaza 
+creíble de CS cambia los resultados para CN a -100 si lanza el ataque y -50 si no lo lanza, 
+por lo que en ese caso a CN le conviene no lanzar el ataque. 
+ 
+  
+(A)
+C Norte
+Lanza Misiles a 
+C Sur
+(B)
+C Sur
+Lanza Misiles a C 
+Norte
+(D) 
+-100 para C Sur
+-100 para C Norte
+No Lanza Misiles 
+a C Norte
+(E)
+-50 para C Sur 
++100 para C Norte
+No lanza Misiles 
+a C Sur
+(C)
+C Sur
+Lanza Misiles a C 
+Norte
+(F)
+-50 para C Sur 
+-50 para C Norte
+No Lanza Misiles 
+a C Norte
+(G)
+0 para C Sur
+0 para C Norte
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 5 of 16 
+3.2 El juego del esquema anterior también puede usarse para entender por qué 
+una firma podría sobre -invertir en capacidad instalada sabiendo que 
+realmente no la usará. En efecto, la ame naza de aumentar la producción a 
+un costo marginal bajo puede ser una estrategia útil para evitar que un 
+competidor entrante se atreva a invertir en entrar al mercado. Esa 
+estrategia puede funcionar aunque los costos marginales no sean bajos, lo 
+que importa es el tamaño de la inversión. 
+Respuesta: 
+Falso. El tamaño de la inversion importa en la medida que determina que los costos marginales 
+sean bajos. La amenaza de aumentar la producción solo tiene sentido si los costos marginales 
+son altos. 
+ 
+En la premiada película chilena “Mi mejor enemigo” de 2005, se narra la historia 
+de trincheras del conflicto bélico entre Chile y Argentina de 1978. “En medio de los 
+parajes desolados, su grupo de soldados se pierden y encuentran a un grupo argentino. Ambos 
+grupos están  perdidos y no saben a qué lado de la frontera se encuentran, lo que podría 
+desencadenar finalmente la invasión de uno de los países. En este ambiente hostil, ambos bandos 
+notan que una lucha entre ellos, por el momento, es innecesaria.” 
+ 
+3.3 La situación anterior se puede plantear como un juego en el cual ambos 
+bandos presumiblemente están en equilibrio aplicando la estrategia “ojo -
+por-ojo” o “tit -for-tat”, donde ninguno quiere atacar. Esto porque sabe 
+que la estrategia del oponente es la mism a; es decir, si ataca primero 
+recibirá todo el fuego de vuelta del oponente, lo que en definitiva será muy 
+costoso para sus tropas. Sin embargo, este tipo de estrategia no funciona si 
+el juego se repite solo un número finito (y relativamente pequeño) de 
+veces. 
+Respuesta: 
+Verdadero. En efecto este tipo de estrategia no funciona cuando el juego se juega un número 
+finito de veces por cuanto se puede podría hacer inducción reversa desde la última jugada. En 
+particular, si juega una sola vez, convendría atacar p rimero. Si se juega dos veces, dado que en 
+la última jugada conviene atacar, también convendría atacar en la primera jugada. 
+ 
+WOM y Entel, dos empresas que compiten en el mercado de telecomunicaciones 
+(teléfonos móviles), están enfrascados en una guerra publicitaria.   
+ 
+3.4 Esto se debe a que ambas empresas están en un equilibrio de Nash que es 
+el más conveniente para ambos, porque así maximizan sus probabilidades 
+de atraer clientes desde la otra compañía. 
+Respuesta: 
+Falso. En efecto probablemente se encuentran en un equilibrio de Nash, pero no en uno que 
+favorezca a ambas compañías. De hecho, si ambas gastaran menos en publicidad las 
+probabilidades de atraer clientes podrían ser las mismas y los costos publicitarios serían menores. 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 6 of 16 
+PREGUNTA 4 
+ 
+4.1 Un óptimo de Pareto es deseable socialmente porque garantiza una 
+correcta asignación de l os recursos, generando así una maximización de 
+bienestar de todos los individuos. 
+Respuesta: 
+Falso. Un óptimo de Pareto efectivamente genera un asignación eficiente de recursos en el sentido 
+que no se puede mejorar el bienestar el uno sin disminuir el de otro. Sin embargo, en el análisis 
+de optimalidad de Pareto no están presentes consideraciones redistributivas o normativas 
+asociadas al bienestar de todos los individuos. Por ejemplo, una situación de desigualdad 
+extrema podría ser un óptimo de Pareto, de la misma manera que una situación de igualdad 
+extrema podría serlo. 
+ 
+4.2 Algunas estaciones de servicios (gasolineras) han instalado surtidores de 
+gasolina de autoservicio, sin que haya un empleado (bombero) que atienda 
+al cliente. Sin embargo, siguen co-existiendo los surtidores de auto servicio 
+con aquellos atendidos por personal de la empresa. Esto da cuenta que el 
+costo marginal de vender a través de empleados es lo suficientemente bajo 
+en relación al costo marginal de vender a través de auto servicio. 
+Respuesta: 
+Verdadero. En efecto el costo de la mano de obra es un componente importante del costo de las 
+empresas, con riesgos asociados a enfermedades, huelgas y otros. Las preferencias reveladas por 
+la empresa dan cuenta que efectivamente es más barato ir reemplazando trabajadores a medida 
+que el costo de la tecnología necesaria para ello se abarata y el costo de contratación de mano 
+obra sube. En el caso de las gasolineras probablemente el costo marginal de la mano de obra es 
+efectivamente muy bajo por cuanto no se requiere mucha capacitación para desempeñar la labor. 
+ 
+4.3 Se ha estimado en EEUU y otros países desarrollados que hacer 
+transferencias monetarias a los más pobres cuesta aproximadamente US$2 
+de recaudación  por cada US$1 transferido . Entonces, un pro grama de 
+empleo que cuesta $600.000 por trabajador (incluyendo costos 
+administrativos) y que según la evaluación de impacto logra un aumento 
+en el flujo de ingresos de los beneficiarios del programa de $50.000 por 12 
+meses, es un programa claramente ineficiente que debiera cerrarse. 
+Respuesta: 
+Falso. El contrafactual de algún programa social podría justamente ser el costo de transferencia 
+de recursos de los ricos a los más pobres, en cuyo caso la rentabilidad del programa podría ser 
+cero y aún así ser mejor que hacer transferencias monetarias directas. En cualquier caso, una 
+evaluación negativa de un programa es información relevante que debe ser contrastada con las 
+preferencias sociales en la elaboración de políticas públicas. 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 7 of 16 
+4.4 El Economista chileno Sebas tián Edwards escribió en Abril pasado que 
+“en los próximos 84 meses la mitad de los chilenos perderá su empleo y serán 
+reemplazados por máquinas. Ese es el desafío que nadie quiere enfrentar ”. Esta 
+afirmación podría tener sentido en actividades productoras de bienes, pero 
+en actividades de servicios la necesidad de trabajadores es 
+consistentemente más importante. 
+Respuesta: 
+Falso. En actividades productoras de bienes parece bastante evidente que los procesos 
+automatizados están llevando a reemplazar trabaja dores por máquinas. Sin embargo, en 
+actividades relacionadas con servicios esto también ha estado ocurriendo de manera consistente: 
+cajeros de supermercados reemplazados por cajas de autoservicio, banca por internet, compras 
+online versus compras en tienda s, trámites online en servicios como Isapres, AFPs y otros. En 
+suma, los cambios en los precios relativos de los factores productivos, asociados principalmente a 
+la reducción de costos por uso intensivo de tecnologías de información, están llevando también a 
+un cambio en la intensidad de uso relativo de factores capital y trabajo. 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 8 of 16 
+SECCIÓN II: ENSAYO (45 MINUTOS) 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+TEMA 1.  
+ 
+La necesidad de reformular la Ley de Pesca actualmente vigente se ha instalado 
+en el debate presidencial. Escriba un ensayo explicando cuáles son los problemas 
+(económicos y de otra índole) que una Ley de Pesca debe abordar, y señale las 
+principales formas de regulación disponibles, destacando sus virtudes y 
+limitaciones, y sus efectos tanto desde una perspectiva de eficiencia económica 
+como distributivas. 
+ 
+Respuesta: 
+Los recursos marinos son recursos de propiedad común, sobre los cuales existe rivalidad en su 
+uso, extracción y consumo, pero sin mecanismos de exclusión (en ausencia de una regulación 
+pesquera). Como consecuencia de lo anterior, surgen dos problemas. Desd e el punto de vista 
+económico existe una ineficiente disipación de la renta asociada al recurso asociada a un exceso 
+de esfuerzo pesquero y exceso de inversión en los sectores pesqueros con el propósito de capturar 
+parte de esa renta común que general el recurso. Desde el punto de vista biológico, existe el riesgo 
+de reducción de las biomasas y eventual extinción de especies marinas.  
+ 
+Algunas regulaciones incluyen i) regulación del esfuerzo pesquero y de la inversión en las 
+pesquerías. Dadas que las renta continua siendo común, este tipo de regulaciones son a menudo 
+fáciles de evadir, y difíciles de hacer cumplir. Otra forma de regulación son las Cuotas Globales 
+de pesca. Aun cuando estas pueden reducir la captura y lograr objetivos biológicos, no 
+necesariamente evita la disipación de la renta (el problema económico) pues existen incentivos 
+para distorsionar (y encarecer) la función de producción con el único propósito de adelantarse a 
+otros pescadores y lograr así una mayor fracción de la renta común. Las c uotas individuales 
+(una cuota global dividida y asignada a pescadores individuales) tiene la virtud de lograr 
+objetivos biológicos, pero además evitar la disipación de la renta al asignar un derecho de 
+propiedad individual (con lo cual la renta ya no es co mún). Las cuotas individuales pueden 
+asignarse a los actores “históricos” (quienes así capturan la renta) o bien licitarse públicamente, 
+con lo cual la renta del recurso pasa al Estado si la licitación de las cuotas individuales de pesca 
+es competitivas. Por último, las cuotas pueden ser transables, con lo cual se promueve eficiencia 
+en términos dinámicos porque dichas cuotas con el paso del tiempo deben traspasarse desde 
+pescadores menos eficientes a más eficientes.  
+ 
+ 
+TEMA 2.  
+ 
+Los Bienes Públicos son una parte importante de la asignación de recursos de un 
+país y un determinante relevante del bienestar de la población. Escriba un ensayo 
+explicando qué son los Bienes Públicos, qué desafíos se enfrentan para proveer 
+eficientemente dichos bienes, y cuáles son  las principales opciones de política 
+pública disponibles para proveerlos, destacando sus ventajas y limitaciones. 
+Ilustre su respuesta con ejemplos reales. 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 9 of 16 
+Respuesta: 
+Los Bienes Públicos no tienen rivalidad en su consumo, ni existen mecanismos de exclusión. 
+Ambas características implican que el valor marginal social de un bien público es la suma 
+vertical de las valoraciones individuales. La provisión privada de los bienes públicos es en 
+general ineficiente (se provee menos que lo socialmente óptimo ) por el conocido problema del free 
+rider: Los individuos no internalizan los beneficios en otros de los bienes públicos que proveen, 
+mientras esperan que sean los demás quienes hacen un esfuerzo de proveer los bienes públicos, 
+para entonces disfrutarlos sin asumir costos ni ser excluidos. 
+ 
+Una primera solución es considerar imponer mecanismos de exclusión en el consumo de los 
+bienes públicos, lo que genera incentivos a los consumidores a revelar su valoración y comprar el 
+bien por un precio, en el espíritu  del Equilibrio de Lindhal. Si bien el bien deja de tener una 
+naturaleza de bien púbico puro, tiene la virtud de que genera incentivos para que el bien se 
+provea. Algunos ejemplos incluyen las licencias de software, patentes, carreteras pagadas. 
+ 
+Ahora, si no es posible, o no se desea aplicar mecanismos de excusión, se propone que el Estado 
+o gobierno asuma el rol de proveer el bien público, aportando centralmente recursos para su 
+provisión. Sin embargo, la producción del bien público puede ser pública o Es tatal (ejemplo 
+FFAA, Carabineros), o Privada (obras de infraestructura, carreteras, concesiones). La decisión 
+de producción privada vs, Estatal o Pública en general depende de la severidad del problema de 
+agencia en un contexto de contratos incompletos que  enfrenta el Estado con los privados. Por 
+ejemplo, probablemente los problemas de agencia y contratos incompletos son menores en la 
+construcción de una carretera que la defensa de un país ante posibles conflictos bélicos con países 
+vecinos, por ejemplo, re comendándose que las carreteras sean producidas por privados, pero la 
+defensa sea asumida directamente por el Estado. Algunas modalidades de asignación de bienes 
+públicos con provisión pública y producción privada incluyen: licitaciones, concursos (como fondos 
+de fomento a actividad científica y cultural), contratos directos, y premios a quien resuelva de 
+mejor manera la solución a un problema con características de bien público..  
+ 
+ 
+TEMA 3.  
+ 
+Diversos modelos, teorías y estudios empíricos han destacado que  los distintos 
+agentes económicos no se comportan racionalmente como muchos modelos 
+económicos suponen. Esto ha llevado a cuestionar la validez del análisis 
+económico tradicional y a cuestionar el rol de los economistas  en la sociedad. 
+Escriba un ensayo en  torno a la racionalidad económica y a la importancia de la 
+economía en la sociedad actual. 
+ 
+Respuesta: 
+En efecto el supuesto de racionalidad económica es ampliamente utilizado en economía. 
+Asimismo, desde hace varias décadas se ha cuestionado la racionali dad económica de los agentes 
+que toman decisiones. El supuesto tradicional de racionalidad económica sugiere que los agentes 
+buscan maximizar su bienestar individual de una manera racional, donde sus preferencias se 
+establecen entre diversas alternativas q ue ellos pueden ordenar bajo ciertos axiomas básicos que 
+determinan el ordenamiento y la elección. Para ello se asume que también que los agentes tienen 
+información completa acerca de sus posibilidades de elección y lo que ellas conllevan. 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 10 of 16 
+Los desarrollos económicos más recientes han dado cuenta que los agentes económicos muestran 
+comportamientos que distan del enfoque tradicional. Es así como se han propuesta teorías 
+alternativas como racionalidad limitada, información imperfecta, incertidumbre y se han 
+incorporado otros aspectos asociados a la psicología para poder entender de mejor manera el 
+comportamiento de los agentes económicos. 
+ 
+Con estos elementos, el análisis económico tradicional basado en agentes racionales pierde 
+generalidad en el sentido de qu e es capaz de predecir ciertos comportamientos para un conjunto 
+limitado de situaciones en las cuales se cumple la racionalidad económica. Sin embargo, aunque 
+haya pérdida de racionalidad, esta capacidad predictiva sigue siendo útil para la predicción en la 
+medida que se toma en cuenta sus limitaciones. 
+ 
+De esta manera, en la sociedad actual, con los avances en el conocimiento de la ciencia 
+económica, el supuesto de racionalidad económica debe ser utilizado con cautela. Es así entonces 
+como efectivamente pu ede usarse como una herramienta de predicción, pero considerando su 
+alcance limitado, e incorporando en el análisis distintas innovaciones en la comprensión de la 
+manera de tomar decisiones de los agentes. 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 11 of 16 
+SECCIÓN III: MODELO I (30 MINUTOS)  
+ 
+Decisiones inter-temporales. (30 puntos) 
+ 
+Un individuo tiene una función de utilidad entre consumo presente (C1) y futuro 
+(C2) del siguiente tipo: 
+ 
+ U (C1, C2) = 90 * C10.2 * C20.8 
+ 
+El agente vive sólo dos periodos. Sus ingresos correspondientes son: Y1 = 1000 
+e Y2= 1100. El individuo puede prestar o pedir prestado a una tasa de interés de 
+10% entre los dos periodos. 
+ 
+1.1 (3 puntos) Dibuje la restricción presupuestaria del individuo. 
+Respuesta: 
+ 
+ 
+       C2 
+ 
+    2200 
+ 
+ 
+    1100 
+ 
+ 
+ 
+ 
+                        1000           2000         C1 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 12 of 16 
+1.2 (4 puntos) Grafique la elección óptima del consumidor cualitativamente 
+(no es necesario calcular nada en esta parte). Explique por qué el punto de 
+elección del consumidor es preferido al punto de dotación de ingresos 
+presente y futuro. 
+Respuesta: 
+El individuo consumirá a la izquierda del punto de dotación por cuanto sus preferencias son 
+marcadas hacia el consumo futuro al tener un coeficiente más alto que el consumo presente en la 
+función de utilidad. 
+ 
+ 
+ 
+ 
+       C2 
+ 
+    2200 
+ 
+ 
+    1100 
+ 
+ 
+ 
+ 
+                        1000             2000        C1 
+ 
+ 
+ 
+Adicionalmente, el individuo enfrenta las siguientes oportunidades productivas 
+de proyectos de inversión independientes entre sí: 
+ 
+ 
+Proyecto Inversión  Flujo Neto 
+Periodo 2 
+   
+A 500 660 
+B 300 315 
+C 1000 1060 
+D 100 111 
+ 
+ 
+1.3 (4 puntos) Explique en que consiste el Teorema de Separación de Fisher. 
+Respuesta: 
+El Teorema consiste en que, bajo mercados perfectos y completos, para maximizar el bienestar 
+se debe separar las decisiones de  inversión de las preferencias de consumo. Así, primero se debe 
+llevar a cabo todos los proyectos que sean rentables para así maximizar las posibilidades de 
+consumo, y luego decidir cuánto consumir. 
+ 
+  
+
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 13 of 16 
+1.4 (4 puntos) ¿Cómo ordenaría Ud. los proyectos por VAN o TIR? 
+Respuesta: 
+El VAN de un proyecto entrega la rentabilidad en dinero del mismo, mientras que la TIR 
+entrega la tasa interna de retorno del proyecto. Si se ordenan por VAN, de deben llevar a cabo 
+todos aquellos proyectos que tengan VAN>0. Si se ordenan por TIR, se deben llevar a cabo 
+todos aquellos proyectos con TIR > tasa de interés de mercado. En general se prefiere el VAN 
+por dos motivos. En primer lugar porque la TIR presenta eventualmente problemas cuando 
+existen no monoticidades en los flujos de in gresos/costos futuros de los proyectos. En segundo 
+lugar, la TIR refleja rentabilidad, pero el VAN agrega el tamaño absoluto del valor adicional. 
+Dos proyectos podrían tener la misma TIR, pero uno tener un VAN mayor que el otro, de 
+manera que debiera ser priorizado. 
+ 
+1.5 (4 puntos) ¿Qué proyecto (s) Ud. recomendaría realizar? 
+Respuesta: 
+Se deben llevar a cabo todos aquellos proyectos que tengan VAN>0. El VAN del proyecto se 
+calcula como VAN = -Inversión + Flujo Neto Período 2 /(1+r), donde r es la tasa de 
+interés. Luego: 
+VAN (A) = -500 + 660/1.1 = -500 + 600 = 100. 
+VAN (B) = -300 + 329/1.1 = -300 + 299 = -1. 
+VAN (C) = -1000 + 1060/1.1 = -1000 + 964 = -36. 
+VAN (D) = -100 + 111/1.1 = -100 + 101 = 1. 
+ 
+Por lo tanto, se recomienda realizar los proyectos A y D. 
+ 
+1.6 (4 puntos) Calcule el efecto riqueza de llevar a cabo los proyectos 
+recomendados en 1.5 en términos del ingreso presente. 
+Respuesta: 
+El efecto riqueza corresponde al aumento en las posibilidades de consumo de haber llevado a 
+cabo los proyectos de inversión. En este caso, dado que el consumidor hará los proyectos A y D, 
+y dado que el valor presente neto de ambos es 101, su riqueza presente aumentará en 101. 
+ 
+ 
+1.7 (4 puntos) Es la función de utilidad homotética. Comente. 
+Respuesta: 
+Verdadero. Dado que la suma de los exponentes asociados a los consumes presentes y futuros es 
+igual a 1, se desprende que la función es homogénea de grado 1, por lo tanto, es una función de 
+retornos constantes a la escala. Toda función homogénea es homotética (no necesariamente 
+siempre a la inversa). La función es homotética en la medida que la proporción de los consumos 
+(en esta caso presentes y futuros), se mantiene constante ante cambios en la restricción 
+presupuestaria que no afecten la relación de precios de los bienes. 
+ 
+1.8 (3 puntos) ¿Qué puede usted decir respecto al consumo presente y futuro 
+del individuo luego de realizar sus proyectos de inversión? 
+Respuesta: 
+Dado que las preferencias son homotéticas , ante proyectos de inversión que desplazan la 
+restricción presupuestaria de manera  paralela hacia arriba, la relación de consumo presente y 
+futuro no cambiará, aumentando ambas.  
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 14 of 16 
+SECCIÓN IV: MODELO II (30 MINUTOS)  
+ 
+Análisis empírico sobre violencia y desarrollo infantil. (30 puntos) 
+ 
+Un investigador está interesado en examinar la relación entre violencia en el 
+hogar y desarrollo de los niños. Para ello usa la base de datos longitudinales ELPI 
+2010 – 2012. El investigador cuenta como variable dependiente con dos 
+variables: una medición habilidades cognitivas y otra habilidades no cognitivas. 
+La variable cognitiva corresponde al desarrollo infantil en lenguaje (PPVT). 
+Mientras mayor este indicador mayor es el desarrollo de lenguaje del niño. 
+Adicionalmente cuenta con información respecto al desarrollo socio emocional 
+del niño (variable no cognitiva) medido por la variable CBCL. Mientras mayor el 
+valor de esta variable menor es el desarrollo del niño. Adicionalmente, el 
+investigador cuenta con información sobre violencia verbal, física, o a lguna 
+violencia. Se cuenta con información a nivel individual para ambos periodos. 
+ 
+El investigador está interesado en recoger efectos causales, para lo cual estima un 
+modelo que tiene la siguiente especificación general: 
+ 
+Yi,t = β0 + β1 Yi,t-1 + β2 Vi,t + β3 Ci,t-1 + β4 Mi,t-1 + β5 Hi,t-1 + εi,t 
+ 
+Donde  Yi,t corresponde a la medida contemporánea del test cognitivo y no 
+cognitivo respectivamente. Vi,t corresponde a la variable de interés que mide la 
+exposición a la violencia  en el periodo t. Esta medida es reportada por un 
+sicólogo durante la entrevista. El sicólogo debe reportar  si la madre t uvo algún 
+episodio de violencia en contra del niño durante la visita al hogar. Los episodios 
+de violencia pueden ser verbales, físicos o alguna manifestación de vio lencia 
+reportada por el sicólogo. La variable de violencia es siempre binaria (igual a 1 si 
+se observó violencia), y cambia de acuerdo a la especificación utilizada en la 
+estimación. Por último Ci,t-1, Mi,t-1 y Hi,t-1 son características predeterminadas de l 
+niño (child), madre (mother) y familia (household). Dichas variables se describen 
+en el pie de la tabla. 
+ 
+2.1 (7 puntos) Explique por qué podría existir error de medida en la variable 
+Vi,t y las consecuencias que esto tendría. ¿Cómo interpretaría entonces los 
+resultados? 
+Respuesta: 
+Hay alguien que observa si hay violencia durante la entrevista. Además, podría haber episodios 
+de violencia que no se manifiestan durante la entrevista.  Se podría tener una sub estimación de 
+la violencia. 
+ 
+2.2 (7 puntos) ¿Por qué razón el investigador incluye la variable dependiente 
+rezagada? ¿Qué efectos tendría la inclusión o no inclusión de dicha 
+variable sobre el parámetro de interés β2? 
+Respuesta: 
+El valor esperado de la violencia puede estar correlacionado con el término de error a través de 
+componente no observables , lo que puede generar sesgo en la estimación . Al incluir la variable 
+rezagada error, de alguna manera se está “controlando” por la eventu al existencia de no 
+observables y así evitando el sesgo. 
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 15 of 16 
+ 
+Los resultados de las estimaciones se presentan en la Tabla 1 a continuación. Los 
+modelos en las columnas 1 a 4 presentan  los resultado s con la var iable 
+dependiente habilidad cognitiva, mientras que los modelos en las columnas 5 a 8 
+presentan las estimaciones con la variable de habilidad no cognitiva. Las variables 
+de los tests de habilidades cognitivas y no cognitivas se encuentran 
+estandarizadas, de modo que están medidas en “unidades de desviación 
+estándar”. 
+ 
+ 
+Table 1. Effect of violence toward children on cognitive and non-cognitive outcomes (T-scores, 2012). 
+Variables: Cognitive Outcome: PPVT Test Non Cognitive Outcome: CBCL Test 
+ (1) (2) (3) (4) (5) (6) (7) (8) 
+         
+Verbal violence -2.160***    3.306***    
+ (0.765)    (0.385)    
+Physical violence  -0.909    2.016***   
+  (0.909)    (0.462)   
+Some violence   -2.444***    3.798***  
+   (0.737)    (0.368)  
+Both forms of violence    -0.449    1.498*** 
+    (0.944)    (0.496) 
+PPVT 2010 0.401*** 0.403*** 0.402*** 0.403***     
+ (0.0212) (0.0212) (0.0212) (0.0212)     
+CBCL 2010     0.388*** 0.393*** 0.387*** 0.394*** 
+     (0.0193) (0.0194) (0.0192) (0.0194) 
+Constant 9.065 9.196 8.854 9.479 49.66*** 49.25*** 49.23*** 49.34*** 
+ (14.18) (14.19) (14.17) (14.19) (7.963) (8.027) (7.929) (8.039) 
+Observations 3,686 3,686 3,686 3,686 4,525 4,525 4,525 4,525 
+R-squared 0.240 0.239 0.241 0.238 0.234 0.224 0.239 0.222 
+Mean Violence 0.21 0.135 0.235 0.117 0.213 0.135 0.239 0.118 
+Source: estimates using ELPI survey data from 2010 and 2012. Notes: PPVT and CBCL tests are measured as T -scores using 
+reported data by ELPI. Other control variables measured in 2010 that are not reported here include, child’s weight and height  
+at birth, w eight, height, and cranial circumference of the child, child’s age (in months), whether the child is of indigenous 
+descent, mother’s number of children, whether the mother has a partner, whether she is the head of the household, age and 
+age squared, and years of education. Also whether the mother had problems during pregnancy: mental problems, postpartum 
+depression, fetus diagnosed with medical problems, and preterm delivery. Whether during pregnancy the mother consumed 
+tobacco, alcohol, or drugs, and the n umber of health problems she had during pregnancy and during delivery. Household 
+variables include whether the household is located in an urban area, household income, a series of categorical variables for 
+region of residency. Robust standard errors in parentheses *** p<0.01, ** p<0.05, * p<0.1. 
+ 
+ 
+2.3 (7 puntos) En la especificación de habilidades cognitivas (columnas 1 y 2), 
+¿cómo interpretaría los parámetro s asociados a violencia verbal y  física? 
+¿Cuál es el Test-T del parámetro de “alguna violencia” en la especificación 
+(3)? Compare con los resultados de las estimaciones con las variables no 
+cognitivas de las columnas 5 a 8. 
+Respuesta: 
+El signo de los respectivos coeficientes es negativo, indicando que la presencia de violencia verbal 
+y física está asociada  a un menor desarrollo de habilidades cognitivas . Si bien el coeficiente de 
+violencia verbal es estadísticamente significativo, el de violencia física no lo es. Finalmente, el 
+test-t del coeficiente asociado a “alguna violencia” es igual a -2.444/0.737 = -3.316. En el 
+caso de los respectivos coefici entes en los modelos con la variable dependiente de habilidades no 
+cognitivas ocurre que todos tienen signos positivos, indicando menores habilidades no cognitivas . 
+En este caso, todos los coeficientes son estadísticamente significativos. Finalmente, cabe consignar 
+que los tamaños de los coeficientes son importantes por cuanto alcanzan entre 1 y 2 desviaciones 
+estándar (en una distribución normal, con +/ - 2 desviaciones estándar se alcanza el percentil 
+97.5). 
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Verano 2018 
+ 
+Page 16 of 16 
+Una colega argumenta que una mejor solución para estimar el modelo de interés 
+sería estimar modelo con datos de panel y usando efectos fijos. Para ello 
+recomienda estimar el siguiente modelo: 
+ 
+Yi,t = β0 + β1 Vi,t + β2 Ci,t-1 + β3 Mi,t-1 + β5 Hi,t-1 + ρi + ωt + εi,t 
+ 
+Donde, ρi es un efecto fijo niño-madre, ωt es un “time fixed effect”.  
+ 
+2.4 (5 puntos) ¿Por qué razón se hace esta recomendación? ¿Qué rol juegan ρi 
+y ωt en esta especificación? 
+Respuesta: 
+Se busca controlar por factores invariantes en el tiempo que corresponden características no 
+observables de los individuos contenidas en ρi , lo cual se lleva a cabo estimando en diferencias 
+(el efecto desaparece de la estimación en primeras diferencias) . Asimismo, se busca controlar por 
+características temporales comunes a todos los individuos (tendencias) a través de ωt  . 
+ 
+ 
+Table 2: Panel estimates of the effect of violence toward children on cognitive and non-cognitive outcomes. 
+Variables: Cognitive: PPVT test Non-Cognitive: CBCL test 
+ (1) (2) (3) (4) (5) (6) (7) (8) 
+Verbal violence -0.462    1.987***    
+ (0.488)    (0.274)    
+Physical violence  -0.505    1.496***   
+  (0.570)    (0.321)   
+Some violence   -0.977**    2.239***  
+   (0.468)    (0.261)  
+Both forms of 
+violence 
+   0.158    1.207*** 
+    (0.594)    (0.335) 
+Observations 10,584 10,585 10,585 10,585 12,910 12,911 12,911 12,911 
+R-squared 0.20 0.20 0.21 0.20 0.211 0.207 0.214 0.206 
+Number of folio 5,665 5,666 5,666 5,666 6,914 6,915 6,915 6,915 
+Mean violence 0.197 0.12 0.226 0.113 0.197 0.124 0.227 0.112 
+Source: estimates using ELPI survey data from 2010 and 2012. Notes: PPVT and CBCL tests are measured as T -scores using 
+reported data by ELPI. Other control variables not reported here include: child’s age (in months), mother’s number of 
+children, whether the mother has a partner, whether she is the head of the household, age and age squared, and years of 
+education. Household variables include whether the household is located in an urban area and household income. Also 
+includes a year fixed effect. Robust standard errors in parentheses *** p<0.01, ** p<0.05, * p<0.1. 
+ 
+ 
+2.5 (4 puntos) Compare y discuta los resultados MCO y fixed -effect en las 
+variables asociadas a violencia. 
+Respuesta: 
+En primer lugar, se observa que los signos de los respectivos coeficientes se mantiene. En segundo 
+lugar, se aprecia que los coeficientes asociados a violencia verbal y física no son significativos 
+para el test cognitivo, mientras que el coeficiente de “alguna violencia” sí lo es, aunque su 
+tamaño es menos de la mitad que en la estimación son efectos fijos . Paralelamente, los modelos 
+que consideran la estimación sobre las habilidades no cognitivas conservan tanto el signo, como 
+la significancia, aunque nuevamente el tamaño del coeficiente se reduce de manera importante. 
+ 

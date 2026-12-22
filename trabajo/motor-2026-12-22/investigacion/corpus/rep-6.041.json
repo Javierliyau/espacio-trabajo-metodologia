@@ -1,0 +1,1212 @@
+{
+ "curso": "6.041",
+ "area": "proba",
+ "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+ "unidades": {
+  "U1": "Probability models, conditioning and independence",
+  "U2": "Counting",
+  "U3": "Discrete random variables",
+  "U4": "Continuous random variables",
+  "U5": "Derived distributions, covariance, iterated expectation",
+  "U6": "Bernoulli and Poisson processes",
+  "U7": "Markov chains",
+  "U8": "Limit theorems",
+  "U9": "Bayesian inference",
+  "U10": "Classical statistics"
+ },
+ "pruebas": [
+  {
+   "anio": 2009,
+   "semestre": "Spring 2009",
+   "numero": "Exam 1",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "propiedades-de-eventos",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1b",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-urnas",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1c",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "independencia-condicional-verificar",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1d",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "binomial-condicional",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1e",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "conteo-reparto",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1f",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "independencia-verificar",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1g",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "geometrica-sin-memoria",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1h",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-conjunta-independencia",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1i",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "esperanza-por-indicadores",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1j",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "suma-de-bernoulli",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "verificar-independencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "conteo",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "conteo",
+     "formato": "matematico"
+    },
+    {
+     "n": "2e",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "valor-esperado",
+     "formato": "matematico"
+    },
+    {
+     "n": "2f",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-derivar",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-marginal",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-marginal",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "independencia-verificar",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "esperanza-geometrica",
+     "formato": "matematico"
+    },
+    {
+     "n": "3f",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "binomial-negativa-esperanza",
+     "formato": "matematico"
+    },
+    {
+     "n": "3g",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "3h",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-tiempo-de-parada",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2009,
+   "semestre": "Fall 2009",
+   "numero": "Exam 1",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "B1",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-conjunta",
+     "formato": "matematico"
+    },
+    {
+     "n": "B2a",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "binomial-pmf",
+     "formato": "matematico"
+    },
+    {
+     "n": "B2bi",
+     "puntos": 12,
+     "unidad": "U1",
+     "tipo_ejercicio": "bayes",
+     "formato": "matematico"
+    },
+    {
+     "n": "B2bii",
+     "puntos": 12,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "B2c",
+     "puntos": 10,
+     "unidad": "U2",
+     "tipo_ejercicio": "conteo",
+     "formato": "matematico"
+    },
+    {
+     "n": "B3a",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "geometrica-pmf",
+     "formato": "matematico"
+    },
+    {
+     "n": "B3b",
+     "puntos": 12,
+     "unidad": "U3",
+     "tipo_ejercicio": "geometrica-esperanza-varianza",
+     "formato": "matematico"
+    },
+    {
+     "n": "B3c",
+     "puntos": 12,
+     "unidad": "U3",
+     "tipo_ejercicio": "suma-de-geometricas",
+     "formato": "matematico"
+    },
+    {
+     "n": "B3di",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-conjunta",
+     "formato": "matematico"
+    },
+    {
+     "n": "B3dii",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "independencia-verificar",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "Fall 2010",
+   "numero": "Exam 1",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "pmf-media-varianza-binomial",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.2",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "esperanza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.3",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "varianza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.4",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "conteo-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.5",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "uniforme-discreta-pmf",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.6",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "bayes",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.7",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "comparar-dos-va",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.8",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "prob-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.1",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "probar-o-contraejemplo-independencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.2",
+     "puntos": 10,
+     "unidad": "U1",
+     "tipo_ejercicio": "independencia-condicional-verificar",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.3",
+     "puntos": 10,
+     "unidad": "U3",
+     "tipo_ejercicio": "varianza-de-suma",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2008,
+   "semestre": "Spring 2008",
+   "numero": "Exam 2",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "estadisticos-de-orden-comparar",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1b",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "propiedades-de-esperanza",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1c",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "convolucion",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1d",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "maximo-de-uniformes",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1e",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-por-indicadores",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1f",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "suma-de-poisson",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1g",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "transformada",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1h",
+     "puntos": 4,
+     "unidad": "U8",
+     "tipo_ejercicio": "tcl-aproximar",
+     "formato": "alternativas"
+    },
+    {
+     "n": "1i",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "varianza-de-producto",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2a",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-primera-ocurrencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "sin-memoria-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "verificar-independencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": 8,
+     "unidad": "U5",
+     "tipo_ejercicio": "convolucion",
+     "formato": "matematico"
+    },
+    {
+     "n": "2e",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "aproximar-probabilidad-pequena",
+     "formato": "matematico"
+    },
+    {
+     "n": "2f",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "tcl-aproximar",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "prob-total-mixta",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "varianza-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 6,
+     "unidad": "U9",
+     "tipo_ejercicio": "densidad-posterior",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "valor-esperado",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "densidad-derivada",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2009,
+   "semestre": "Fall 2009",
+   "numero": "Exam 2",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "2a",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-conjunta-constante",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-marginal",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "esperanza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2e",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-condicional-dado-evento",
+     "formato": "matematico"
+    },
+    {
+     "n": "2f",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "densidad-derivada",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-condicional-como-va",
+     "formato": "alternativas"
+    },
+    {
+     "n": "3b",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-iterada",
+     "formato": "alternativas"
+    },
+    {
+     "n": "4ai",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "media-varianza-iterada",
+     "formato": "matematico"
+    },
+    {
+     "n": "4aii",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "media-varianza-iterada",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "covarianza",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 8,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-posterior",
+     "formato": "matematico"
+    },
+    {
+     "n": "5a",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "normal-derivada-probabilidad",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "max-min-cdf",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "estadisticos-de-orden-densidad",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "Fall 2010",
+   "numero": "Exam 2",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "media-varianza-combinacion-lineal",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.2",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "prob-comparacion-va",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.3",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.4",
+     "puntos": 10,
+     "unidad": "U5",
+     "tipo_ejercicio": "convolucion",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.5",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-condicional-grafico",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.6",
+     "puntos": 10,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-iterada",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.7",
+     "puntos": 10,
+     "unidad": "U5",
+     "tipo_ejercicio": "densidad-conjunta",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.8",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "bayes-mixto",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.1",
+     "puntos": 10,
+     "unidad": "U4",
+     "tipo_ejercicio": "normal-intervalo",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.2",
+     "puntos": 10,
+     "unidad": "U5",
+     "tipo_ejercicio": "varianza-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.3",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "no-correlacion-verificar",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.4",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "independencia-verificar",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2009,
+   "semestre": "Spring 2009",
+   "numero": "Final",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "vf-convergencia",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "vf-estimadores",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "vf-estimadores",
+     "formato": "vf"
+    },
+    {
+     "n": "2a",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-llegadas-condicional",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2b",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "ctmc-estado-estacionario",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2c",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-estado-estacionario",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2d",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "varianza-condicional",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2e",
+     "puntos": 4,
+     "unidad": "U10",
+     "tipo_ejercicio": "intervalo-confianza-t",
+     "formato": "alternativas"
+    },
+    {
+     "n": "2f",
+     "puntos": 4,
+     "unidad": "U10",
+     "tipo_ejercicio": "razon-de-verosimilitud",
+     "formato": "alternativas"
+    },
+    {
+     "n": "3a",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "carreras-poisson-tiempo",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "carreras-poisson-quien-primero",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "carreras-poisson-tiempo",
+     "formato": "matematico"
+    },
+    {
+     "n": "4a",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "ley-grandes-numeros-limite",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "chebyshev-tamano-muestra",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "tcl-aproximar",
+     "formato": "matematico"
+    },
+    {
+     "n": "5a",
+     "puntos": 6,
+     "unidad": "U10",
+     "tipo_ejercicio": "intervalo-confianza",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 6,
+     "unidad": "U10",
+     "tipo_ejercicio": "maxima-verosimilitud",
+     "formato": "matematico"
+    },
+    {
+     "n": "6a",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-clasificar-estados",
+     "formato": "matematico"
+    },
+    {
+     "n": "6b",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-n-pasos",
+     "formato": "matematico"
+    },
+    {
+     "n": "6c",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-convergencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "6d",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-absorcion",
+     "formato": "matematico"
+    },
+    {
+     "n": "6e",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-tiempo-esperado",
+     "formato": "matematico"
+    },
+    {
+     "n": "7a",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "estimador-limite",
+     "formato": "matematico"
+    },
+    {
+     "n": "7b",
+     "puntos": 6,
+     "unidad": "U8",
+     "tipo_ejercicio": "estimador-limite",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2009,
+   "semestre": "Fall 2009",
+   "numero": "Final",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "2a",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-conjunta-constante",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "densidad-marginal",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "esperanza-varianza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "covarianza",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-clasificar-estados",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-n-pasos",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-existencia-estacionario",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-absorcion",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-absorcion",
+     "formato": "matematico"
+    },
+    {
+     "n": "4a",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-fusion",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "suma-aleatoria",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 5,
+     "unidad": "U8",
+     "tipo_ejercicio": "tcl-aproximar",
+     "formato": "matematico"
+    },
+    {
+     "n": "4d",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "carreras-poisson-quien-primero",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "incidencia-aleatoria",
+     "formato": "matematico"
+    },
+    {
+     "n": "4f",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "incidencia-aleatoria",
+     "formato": "matematico"
+    },
+    {
+     "n": "5a",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-iterada",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "varianza-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 5,
+     "unidad": "U9",
+     "tipo_ejercicio": "llse",
+     "formato": "matematico"
+    },
+    {
+     "n": "5d",
+     "puntos": 5,
+     "unidad": "U9",
+     "tipo_ejercicio": "map",
+     "formato": "matematico"
+    },
+    {
+     "n": "5e",
+     "puntos": 5,
+     "unidad": "U9",
+     "tipo_ejercicio": "prueba-de-hipotesis",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "Fall 2010",
+   "numero": "Final",
+   "profesor": null,
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-n-pasos",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.2",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-estado-estacionario",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.3",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-nueva-cadena",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.4",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-propiedad-verificar",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.5",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "bayes-en-transicion",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.6",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-primer-paso",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.7",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-convergencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "1.8",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "markov-convergencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.1",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-conteo",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.2a",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-esperanza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.2b",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "densidad-tiempo-llegada",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.2c",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "densidad-conjunta",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.3a",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-esperanza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.3b",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-esperanza-condicional",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.4a",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-fusion",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.4b",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-tiempo-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.4c",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-al-menos-uno",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.4d",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "poisson-dado-total",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.5",
+     "puntos": 5,
+     "unidad": "U8",
+     "tipo_ejercicio": "chebyshev-markov-cota",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.6",
+     "puntos": 5,
+     "unidad": "U10",
+     "tipo_ejercicio": "maxima-verosimilitud",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.7",
+     "puntos": 5,
+     "unidad": "U8",
+     "tipo_ejercicio": "tcl-enunciar",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.8",
+     "puntos": 5,
+     "unidad": "U10",
+     "tipo_ejercicio": "intervalo-confianza",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.9a",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "esperanza-valor",
+     "formato": "matematico"
+    },
+    {
+     "n": "2.9b",
+     "puntos": 5,
+     "unidad": "U9",
+     "tipo_ejercicio": "llse",
+     "formato": "matematico"
+    }
+   ]
+  }
+ ],
+ "notas": "profesor=null: los enunciados no dicen quien dicto ni redacto cada semestre, asi que no separa mismo/distinto profesor. Semestres anteriores son los publicados como practica en Fall 2010. unidad = la de mayor fraccion (empates: la primera). Falta la pregunta 1 del final Fall 2009; puntos null en Exam 1 Spring 2009 Q2/Q3. Etiquetas de un solo codificador."
+}

@@ -1,0 +1,416 @@
+Exam Solutions
+Problem 1
+(a) Do Gram-Schmidt orthogonalization for the vectors a1 =
+
+
+1
+0
+1
+
+, a2 =
+
+
+0
+1
+0
+
+, a3 =
+
+
+1
+2
+3
+
+.
+(b) Find the A = QR decomposition for the matrix
+0
+−1
+1
+2
+
+.
+(c) Find the projection of the vector (1, 0, 0)T onto the line spanned by the vector (1, 1, 1)T .
+(d) Find the projection of the vector (1, −1, 0)T onto the plane x + y + z = 0 in R3.
+(e) Find the least squares solution ˆx for the system
+
+
+
+
+1
+−1
+1
+0
+1
+1
+1
+2
+
+
+
+x =
+
+
+
+
+0
+0
+10
+0
+
+
+
+.
+Solutions:
+(a) a1 and a2 are already orthogonal so b1 = a1 and b2 = a2.
+b3 = a3 −a3 · b1
+b1 · b1
+b1 −a3 · b2
+b2 · b2
+b2 = a3 −2a1 −2a2 =
+
+
+−1
+0
+1
+
+.
+(b) Gram-Schmidt orthogonalization on a1 =
+0
+1
+
+and a2 =
+−1
+2
+
+gives b1 = a1 and b2 =
+−1
+0
+
+so Q =
+0
+−1
+1
+0
+
+. Inspection gives R =
+1
+2
+0
+1
+
+.
+(c)
+
+
+
+
+1
+1
+1
+
+
+
+
+
+1
+1
+1
+
+
+1
+1
+1
+
+
+
+
+
+1
+1
+1
+
+
+
+
+
+
+1
+0
+0
+
+=
+
+
+1
+1
+1
+
+/3.
+(d) The vector already lies in the plane so projection does nothing: (1, −1, 0)T .
+(e) We must solve
+ 1
+1
+1
+1
+−1
+0
+1
+2
+
+
+
+
+
+1
+−1
+1
+0
+1
+1
+1
+2
+
+
+
+ˆx =
+ 1
+1
+1
+1
+−1
+0
+1
+2
+
+
+
+
+
+0
+0
+10
+0
+
+
+
+, i.e.
+4
+2
+2
+6
+
+ˆx =
+10
+10
+
+.
+So ˆx =
+4
+2
+2
+6
+−1 10
+10
+
+=
+2
+1
+
+.
+1
+Problem 2
+Let A =
+
+
+1
+1
+2
+1
+2
+1
+2
+1
+1
+
+.
+(a) Calculate det(A).
+(b) Explain why A is an invertible matrix. Find the (2, 3) entry of the inverse matrix A−1.
+(c) Notice that all sums of entries in rows of A are the same. Explain why this implies that (1, 1, 1)T
+is an eigenvector of A. What is the corresponding eigenvalue λ1.
+(d) Find two other eigenvalues λ2 and λ3 of A.
+(e) Find the projection matrix P for the projection onto the column space of A.
+Solutions:
+(a) Using row operations we see that det(A) = det
+
+
+1
+1
+2
+0
+1
+−1
+0
+−1
+−3
+
+. Moreover, using the cofactor
+formula, det
+
+
+1
+1
+2
+0
+1
+−1
+0
+−1
+−3
+
+= det
+ 1
+−1
+−1
+−3
+
+= −3 −1 = −4.
+(b) det(A) = −4̸ = 0. Matrices with non-zero determinants are invertible. The (2, 3) entry of A−1
+is given by
+C3,2
+det A = 1
+4 det
+1
+2
+1
+1
+
+= −1/4.
+(c) A(1, 1, 1)T = 4(1, 1, 1)T shows directly that (1, 1, 1)T is an eigenvector for A with eigenvalue
+λ1 = 4.
+(d) We have λ1 + λ2 + λ3 = tr(A) = 4 and λ1λ2λ3 = det(A) = −4. Remembering that λ1 = 4
+this gives λ2 + λ3 = 0 and λ2λ3 = −1. Up to reordering, this system of equations has a unique
+solution, λ2 = 1, λ3 = −1.
+(e) Since det(A)̸ = 0, A is invertible and so the column space of A is all of R3. The projection
+matrix onto R3 is the identity I.
+2
+Problem 3
+(a) Calculate the area of a triangle on the plane R2 with the vertices (1, 0), (0, 1), (3, 3) using the
+determinant.
+(b) Find all values of x for which the matrix A =
+1
+x
+1
+1
+
+has an eigenvlue equal to 2.
+(c) Diagonalize the matrix B =
+1
+2
+0
+−1
+
+.
+(d) Calculate the power B2014 of the matrix B =
+1
+2
+0
+−1
+
+.
+(e) Let Q be any matrix which is symmetric and orthogonal. Find Q2014. Explain your answer.
+Solutions:
+(a) Translation by (−1, 0) is an isometry and so it is equivalent to ﬁnd the area of a triangle with
+the vertices (0, 0), (−1, 1), (2, 3). This is given by
+1
+2
+ det
+−1
+1
+2
+3
+  = 5
+2.
+(b) A has an eigenvalue equal to 2 if and only if the matrix A −2I is singular. Thus, A has an
+eigenvalue equal to 2 if and only if det(A −2I) = 0. But
+det(A −2I) = det
+−1
+x
+1
+−1
+
+= 1 −x.
+So det(A −2I) = 0 if and only if 1 −x = 0, i.e. x = 1.
+(c) Since B is diagonal its eigenvalues can be read oﬀfrom the diagonal λ1 = 1 and λ2 = −1. We
+ﬁnd corresponding eigenvectors (1, 0)T and (1, −1)T . So B = SΛS−1, where
+Λ =
+1
+0
+0
+−1
+
+and S =
+1
+1
+0
+−1
+
+.
+By chance we have S = S−1.
+(d) B2 = SΛ2S−1 = SIS−1 = I, so B2014 = (B2)1007 = I.
+(e) Since Q is orthogonal we have QT Q = I. Since Q is symmetric we have QT = Q. Thus
+Q2 = QQ = QT Q = I and Q2014 = (Q2)1007 = I.
+3
+Problem 4
+Consider the Markov matrix A =
+
+
+
+
+0
+1/3
+1/3
+0
+1/2
+0
+1/3
+1/2
+1/2
+1/3
+0
+1/2
+0
+1/3
+1/3
+0
+
+
+
+.
+(a) Three of the eigenvalues are 1, 0, −1/3. Find the fourth eigenvalue of A.
+(b) Find the determinant det(A).
+(c) Find the eigenvector of the transposed matrix AT with eigenvalue λ1 = 1.
+(d) Find the eigenvector of the matrix A with the eigenvalue λ1 = 1. (Hint: notice that the nonzero
+entries in each column of A are the same.)
+(e) Find the limit of Ak(1, 0, 0, 0)T as k −→+∞.
+Solutions:
+(a) Since tr(A) = 0 the sum of the eigenvalues are 0. Thus, the fourth eigenvalue must be −2/3.
+(b) The determinant is the product of the eigenvalues, which is 0.
+(c) (1, 1, 1, 1)A = (1, 1, 1, 1) and so the eigenvector of AT with eigenvalue λ1 = 1 is (1, 1, 1, 1)T .
+(d) The Markov matrix A corresponds to a random walk on the graph with four nodes 1, 2, 3, 4
+connected by the edges (1, 2), (1, 3), (2, 3), (2, 4), (3, 4). The degrees of the nodes are 2, 3, 3,
+2. Thus the vector (2, 3, 3, 2)T is an eigenvector with eigenvalue λ1 = 1.
+(e) Let v1 = (2, 3, 3, 2)T and let v2, v3 and v4 be eigenvectors for 0, −1/3, −2/3, respectively. Then
+there exist c1, . . . , c4 ∈R with
+(1, 0, 0, 0)T = c1v1 + c2v2 + c3v3 + c4v4.
+Thus
+Ak(1, 0, 0, 0)T = c1v1 + (−1)kc3
+3k
+v3 + (−2)kc4
+3k
+v4 −→c1v1, as k −→+∞
+To ﬁnd c1 we recall that (1, 1, 1, 1)A = (1, 1, 1, 1). By induction we obtain
+(1, 1, 1, 1)Ak = (1, 1, 1, 1)
+and so (1, 1, 1, 1)Ak(1, 0, 0, 0)T = (1, 1, 1, 1)(1, 0, 0, 0)T = 1. Letting k −→+∞we obtain
+(1, 1, 1, 1)c1v1 = 1
+so that c1 = 1/((1, 1, 1, 1)v1) = 1/10. The answer to the question is (2, 3, 3, 2)T /10.
+4

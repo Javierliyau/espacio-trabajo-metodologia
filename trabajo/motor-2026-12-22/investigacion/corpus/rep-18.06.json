@@ -1,0 +1,856 @@
+{
+ "curso": "18.06",
+ "area": "otro",
+ "url": "https://web.mit.edu/18.06/www/old.shtml",
+ "unidades": {
+  "U1": "Eliminacion, LU, inversas y sistemas cuadrados",
+  "U2": "Nucleo, columna, rango y solucion de Ax=b",
+  "U3": "Independencia, base, dimension, cuatro subespacios y espacios vectoriales",
+  "U4": "Ortogonalidad, proyecciones y minimos cuadrados",
+  "U5": "Determinantes",
+  "U6": "Autovalores y autovectores"
+ },
+ "pruebas": [
+  {
+   "anio": 2013,
+   "semestre": "Spring 2013",
+   "numero": "Exam 1",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "reconstruir-A-desde-eliminacion",
+     "formato": "corta",
+     "puntos_problema": 30
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-nucleo",
+     "formato": "corta",
+     "puntos_problema": 30
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-columna",
+     "formato": "corta",
+     "puntos_problema": 30
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "reconstruir-R-desde-soluciones",
+     "formato": "analisis",
+     "puntos_problema": 40
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-columna",
+     "formato": "corta",
+     "puntos_problema": 40
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "solucion-completa",
+     "formato": "corta",
+     "puntos_problema": 40
+    },
+    {
+     "n": "2d",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "combinacion-de-columnas",
+     "formato": "corta",
+     "puntos_problema": 40
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "base-espacio-de-matrices",
+     "formato": "analisis",
+     "puntos_problema": 30
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "ecuacion-matricial",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "solucion-completa",
+     "formato": "matematico",
+     "puntos_problema": 30
+    }
+   ]
+  },
+  {
+   "anio": 2014,
+   "semestre": "Spring 2014",
+   "numero": "Exam 1",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 11,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-nucleo",
+     "formato": "corta"
+    },
+    {
+     "n": "1b",
+     "puntos": 11,
+     "unidad": "U3",
+     "tipo_ejercicio": "base-nucleo-izquierdo",
+     "formato": "corta"
+    },
+    {
+     "n": "1c",
+     "puntos": 11,
+     "unidad": "U3",
+     "tipo_ejercicio": "dimensiones-subespacios",
+     "formato": "analisis"
+    },
+    {
+     "n": "2a",
+     "puntos": 11,
+     "unidad": "U2",
+     "tipo_ejercicio": "rango-con-parametro",
+     "formato": "corta"
+    },
+    {
+     "n": "2b",
+     "puntos": 11,
+     "unidad": "U2",
+     "tipo_ejercicio": "condicion-solubilidad-b",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 11,
+     "unidad": "U2",
+     "tipo_ejercicio": "solucion-completa",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 11,
+     "unidad": "U2",
+     "tipo_ejercicio": "reconstruir-R-desde-soluciones",
+     "formato": "analisis"
+    },
+    {
+     "n": "3b",
+     "puntos": 11,
+     "unidad": "U3",
+     "tipo_ejercicio": "dimensiones-subespacios",
+     "formato": "analisis"
+    },
+    {
+     "n": "3c",
+     "puntos": 1,
+     "unidad": "U3",
+     "tipo_ejercicio": "base-espacio-de-matrices",
+     "formato": "corta"
+    },
+    {
+     "n": "3d",
+     "puntos": 11,
+     "unidad": "U3",
+     "tipo_ejercicio": "argumento-columna-rango",
+     "formato": "analisis"
+    }
+   ]
+  },
+  {
+   "anio": 2014,
+   "semestre": "Fall 2014",
+   "numero": "Exam 1",
+   "profesor": "Alan Edelman",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "factorizar-LU",
+     "formato": "matematico"
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "resolver-sistema",
+     "formato": "matematico"
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U1",
+     "tipo_ejercicio": "singularidad-con-parametro",
+     "formato": "corta"
+    },
+    {
+     "n": "1d",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "numero-soluciones-con-parametro",
+     "formato": "analisis"
+    },
+    {
+     "n": "1e",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "numero-soluciones-con-parametro",
+     "formato": "analisis"
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis"
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis"
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis"
+    },
+    {
+     "n": "2d",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis"
+    },
+    {
+     "n": "2e",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis"
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-nucleo",
+     "formato": "corta"
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "solucion-completa",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "condicion-solubilidad-b",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "dimensiones-subespacios",
+     "formato": "corta"
+    },
+    {
+     "n": "3e",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "base-cuatro-subespacios",
+     "formato": "corta"
+    },
+    {
+     "n": "4a",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf"
+    },
+    {
+     "n": "4b",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf"
+    },
+    {
+     "n": "4c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf"
+    },
+    {
+     "n": "4d",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf"
+    },
+    {
+     "n": "4e",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf"
+    }
+   ]
+  },
+  {
+   "anio": 2015,
+   "semestre": "Spring 2015",
+   "numero": "Exam 1",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-columna",
+     "formato": "corta",
+     "puntos_problema": 36
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "base-nucleo",
+     "formato": "corta",
+     "puntos_problema": 36
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "base-fila",
+     "formato": "corta",
+     "puntos_problema": 36
+    },
+    {
+     "n": "1d",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "solucion-completa",
+     "formato": "matematico",
+     "puntos_problema": 36
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "ejemplo-o-imposible",
+     "formato": "analisis",
+     "puntos_problema": 32
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "ejemplo-o-imposible",
+     "formato": "analisis",
+     "puntos_problema": 32
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "vf-subespacios",
+     "formato": "vf",
+     "puntos_problema": 32
+    },
+    {
+     "n": "2d",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "argumento-independencia",
+     "formato": "corta",
+     "puntos_problema": 32
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "construir-matriz-con-subespacio",
+     "formato": "analisis",
+     "puntos_problema": 32
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "argumento-columna-rango",
+     "formato": "analisis",
+     "puntos_problema": 32
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "ejemplo-o-imposible",
+     "formato": "analisis",
+     "puntos_problema": 32
+    },
+    {
+     "n": "3d",
+     "puntos": null,
+     "unidad": "U3",
+     "tipo_ejercicio": "subespacio-si-no",
+     "formato": "analisis",
+     "puntos_problema": 32
+    }
+   ]
+  },
+  {
+   "anio": 2013,
+   "semestre": "Spring 2013",
+   "numero": "Exam 2",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "rango-de-proyeccion",
+     "formato": "analisis",
+     "puntos_problema": 30
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "nucleo-de-proyeccion",
+     "formato": "analisis",
+     "puntos_problema": 30
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "gram-schmidt",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "1d",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "mostrar-propiedad-ortogonal",
+     "formato": "analisis",
+     "puntos_problema": 30
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-numerico",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-volumen",
+     "formato": "corta",
+     "puntos_problema": 30
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "inversa-por-cofactores",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "matriz-proyeccion",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "matriz-proyeccion",
+     "formato": "matematico",
+     "puntos_problema": 30
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "minimos-cuadrados",
+     "formato": "matematico",
+     "puntos_problema": 30
+    }
+   ]
+  },
+  {
+   "anio": 2014,
+   "semestre": "Spring 2014",
+   "numero": "Exam 2",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "matriz-proyeccion",
+     "formato": "matematico"
+    },
+    {
+     "n": "1b",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "nucleo-de-proyeccion",
+     "formato": "corta"
+    },
+    {
+     "n": "1c",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "espacio-fila-de-proyeccion",
+     "formato": "corta"
+    },
+    {
+     "n": "1d",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-de-proyeccion",
+     "formato": "corta"
+    },
+    {
+     "n": "2a",
+     "puntos": 11,
+     "unidad": "U4",
+     "tipo_ejercicio": "propiedad-minimos-cuadrados",
+     "formato": "analisis"
+    },
+    {
+     "n": "2b",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "mc-con-Q-ortonormal",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "mc-con-Q-ortonormal",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 17,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-con-parametro-por-cofactores",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-con-parametro-por-cofactores",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 3,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-derivada",
+     "formato": "matematico"
+    },
+    {
+     "n": "4a",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "proyectar-vector",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "gram-schmidt",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "proyectar-vector",
+     "formato": "matematico"
+    },
+    {
+     "n": "4d",
+     "puntos": 7,
+     "unidad": "U4",
+     "tipo_ejercicio": "vf-minimos-cuadrados",
+     "formato": "vf"
+    }
+   ]
+  },
+  {
+   "anio": 2014,
+   "semestre": "Fall 2014",
+   "numero": "Exam 2",
+   "profesor": "Alan Edelman",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "gram-schmidt",
+     "formato": "matematico"
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "factorizar-QR",
+     "formato": "matematico"
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "proyectar-vector",
+     "formato": "matematico"
+    },
+    {
+     "n": "1d",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "proyectar-vector",
+     "formato": "corta"
+    },
+    {
+     "n": "1e",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "minimos-cuadrados",
+     "formato": "matematico"
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-numerico",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "inversa-por-cofactores",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "autovector-por-estructura",
+     "formato": "analisis"
+    },
+    {
+     "n": "2d",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "calcular-autovalores",
+     "formato": "matematico"
+    },
+    {
+     "n": "2e",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "matriz-proyeccion",
+     "formato": "corta"
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-area",
+     "formato": "corta"
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "autovalor-con-parametro",
+     "formato": "corta"
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "diagonalizar",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "potencia-de-matriz",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "potencia-de-matriz",
+     "formato": "analisis"
+    },
+    {
+     "n": "4a",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "calcular-autovalores",
+     "formato": "corta"
+    },
+    {
+     "n": "4b",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-desde-autovalores",
+     "formato": "corta"
+    },
+    {
+     "n": "4c",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "calcular-autovectores",
+     "formato": "matematico"
+    },
+    {
+     "n": "4d",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "calcular-autovectores",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "limite-markov",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2015,
+   "semestre": "Spring 2015",
+   "numero": "Exam 2",
+   "profesor": "Gilbert Strang",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "ajuste-recta-mc",
+     "formato": "corta",
+     "puntos_problema": 33
+    },
+    {
+     "n": "1b",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "minimos-cuadrados",
+     "formato": "matematico",
+     "puntos_problema": 33
+    },
+    {
+     "n": "1c",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "proyectar-vector",
+     "formato": "matematico",
+     "puntos_problema": 33
+    },
+    {
+     "n": "2a",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "matriz-proyeccion",
+     "formato": "matematico",
+     "puntos_problema": 34
+    },
+    {
+     "n": "2b",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "autovectores-de-proyeccion",
+     "formato": "analisis",
+     "puntos_problema": 34
+    },
+    {
+     "n": "2c",
+     "puntos": null,
+     "unidad": "U4",
+     "tipo_ejercicio": "gram-schmidt",
+     "formato": "analisis",
+     "puntos_problema": 34
+    },
+    {
+     "n": "3a",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "det-con-columnas-ortonormales",
+     "formato": "analisis",
+     "puntos_problema": 34
+    },
+    {
+     "n": "3b",
+     "puntos": null,
+     "unidad": "U5",
+     "tipo_ejercicio": "inversa-por-cofactores",
+     "formato": "analisis",
+     "puntos_problema": 34
+    },
+    {
+     "n": "3c",
+     "puntos": null,
+     "unidad": "U6",
+     "tipo_ejercicio": "calcular-autovectores",
+     "formato": "matematico",
+     "puntos_problema": 34
+    }
+   ]
+  }
+ ],
+ "notas": "Algebra lineal. Solo Exam 1 y 2 (Exam 3 y final no leidos). Profesor tomado del encabezado o del indice del curso (Spring 2013 y Fall 2014 no traen nombre en el PDF). puntos=null donde el PDF solo da el total del problema (puntos_problema). Texto leido desde las pautas. Etiquetas de un solo codificador, asignadas viendo los 8 examenes a la vez."
+}

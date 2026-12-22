@@ -1,0 +1,712 @@
+EXAMEN DE GRADO: MICRECOONOMÍA 
+ 
+SECCIÓN DE VERDADERO Y FALSO (45 MINUTOS) 
+(Instrucciones: Todas las preguntas son obligatorias, cada respuesta 
+correcta vale 1 punto y cada respuesta incorrecta resta 1/2 punto) 
+ 
+PREGUNTA 1 
+ 
+Suponga que la demanda por dos bienes diferenciados está dada por: 
+ 
+Q
+/gpve9= 168−2P /gpve9+P/gpv70 
+Q/gpv70= 168−2P /gpv70+P/gpve9 
+ 
+ 
+Suponga además que el costo marginal de ambas empresas es igual a cero. 
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de l as siguientes 
+afirmaciones: 
+ 
+ 
+  Verdadero/Falso  
+1.1  Cuando ambas  firmas eligen sus precios de 
+manera simultánea, la cantidad de equilibrio 
+producida por la empresa 1 es igual a 56. 
+ 
+Respuesta: La empresa 1 maximiza sus 
+beneficios de la siguiente manera: 
+ 
+/gRv39/gRvE3/gRv7eΠ
+/gpve9≡/gRvVp/gpve9/gRvV3/gpve9≡ /gRvVp/gpve9(168−2/gRvVp/gpve9+/gRvVp/gpv70) 
+ 
+La condición de primer orden es la siguiente: 
+168−4/gRvVp
+/gpve9+/gRvVp/gpv70= 0 
+Con lo que obtenemos que la función de 
+reacción de la empresa 1 es: 
+/gRvVp
+/gpve9=168+/gRvVp/gpv70
+4  
+Haciendo lo mismo para la empresa 2, 
+obtenemos que: 
+/gRvVp
+/gpv70=168+/gRvVp/gpve9
+4  
+ Resolviendo el sistema de ecuaciones, tenemos 
+que: 
+/gRvVp/gpve9=/gRvVp/gpv70=56  
+ 
+F 
+Con lo que la c antidad producida por la empresa 
+1 es  
+/gRvV3/gpve9=168 −2∗56 +56 =112  
+ 
+1.2  Si la empresa 1 elige su precio antes que la 
+empresa 2 y esta decisión es irreversible, 
+entonces la cantidad producida por la empresa 1 
+es igual a 108. 
+Respuesta: Ahora la empresa 1 sabe que la 
+empresa 2 reaccionará a su cantidad producida 
+de acuerdo a su función de reacción, por lo que 
+la maximización de la empresa 1 es la siguiente: 
+ 
+/gRv39/gRvE3/gRv7eΠ
+/gpve9≡ /gRvVp/gpve9/gRvV3/gpve9≡ /gRvVp/gpve9(168−2/gRvVp/gpve9+168+/gRvVp/gpve9
+4 ) 
+ 
+La condición de primer orden es la siguiente: 
+ 
+168−4/gRvVp
+/gpve9+168 
+4 +/gRvVp/gpve9
+2 = 0 
+ 
+Con lo que obtenemos que el precio elegido por 
+la empresa 1 es : 
+/gRvVp
+/gpve9=420 
+7 = 60  
+El precio elegido por la empresa 2 es: 
+ 
+/gRvVp
+/gpv70=168+60 
+4 = 57  
+La cantidad producida por la empresa 1 es  
+/gRvV3/gpve9=168 −2∗60 +57 =105  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1.3  La empresa 1 prefiere elegir  precios primero a 
+elegir después de que la empresa 2 elija. 
+Respuesta: Falso. Los beneficios de la empresa 1 
+cuando la elección es secuencial y la empresa 1 
+elige primero son iguales a Π
+/gpve9= /gRvVp/gpve9/gRvV3/gpve9= 60∙
+105 =6,300 ,	mientras que la cantidad 
+producida por la empresa 2 es igual a  
+ 
+F 
+F 
+/gRvV3/gpv70=168 −2∙57 +60 =114  
+Por lo que sus beneficios son  Π/gpv70=/gRvVp/gpv70/gRvV3/gpv70=
+57∙114= 6,498 , los que son mayores a los 
+beneficios obtenidos por la empresa 1. 
+ 
+ 
+ 
+1.4   Si los productos no fueran diferenciados, 
+entonces el precio de equilibrio en este mercado 
+seria igual a cero. 
+Respuesta: Verdadero. Cuando los productos no 
+son diferenciados y ambas firmas tienen el 
+mismo costo marginal, el único equilibrio de 
+mercado es que ambas elijan precio igual a costo 
+marginal, que en este caso es cero. 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+PREGUNTA 2 
+ 
+Un monopolista enfrenta una demanda de mercado de Q = 30 – P y tiene una 
+función de costos igual a   
+ 
+C(Q)= 1
+2
+Q/gpv70 
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de l as siguientes 
+afirmaciones: 
+ 
+ 
+  Verdadero/Falso  
+1.1  La cantidad que maximiza las utilidades del 
+monopolista es igual a Q = 10 
+Respuesta: Verdadero. El monopolio iguala 
+utilidad marginal (UM = 30 – 2Q) a costo 
+marginal (CM = Q), y produce una cantidad 
+igual a Q = 10.  
+ 
+ 
+V 
+V 
+1.2  La perdida social causada por el monopolio es 
+igual a 50. 
+Respuesta: Falso. Primero calculamos la 
+cantidad socialmente optima igualando el costo 
+marginal (CM = Q) a la demanda (P = 30 0 Q) y 
+obtenemos Q = 15. La perdida social es el area 
+entre las curvas de demanda y oferta entre las 
+cantidades producidas por el monopolista (10) y 
+la socialmente optima (15). Esta se calcula como 
+ 
+(20 −10 )(15 −10 )
+2 =25  
+ 
+ 
+ 
+ 
+ 
+1.3  Suponga que el gobierno fija un precio máximo 
+igual a 18. La perdida social causada por el 
+monopolio es igual a 9. 
+Respuesta: Verdadero. Ahora el monopolista no 
+puede cobrar un precio igual a 20, y por lo tanto 
+cobra P = 18, con lo que produce Q = 30 – 18 
+= 12. La perdida social es el area entre las curvas 
+de demanda y oferta entre las cantidades 
+producidas por el monopolista (12) y la 
+socialmente optima (15). Esta se calcula como  
+ 
+(18−12 )(15−12 )
+2 = 9 
+ 
+ 
+ 
+1.4   Suponga que el gobierno desea maximizar el 
+excedente total. El precio máximo que el 
+gobierno debería fijar es igual a 12. 
+Respuesta: Falso. El precio máximo que el 
+gobierno debería fijar el 15, ya que es el precio 
+socialmente optimo, donde no hay perdida 
+social. 
+ 
+ 
+ 
+ 
+ 
+ 
+F 
+V 
+F 
+PREGUNTA 3 
+ 
+Considere un consumidor cuya preferencia por dos bienes está dada por: 
+  
+   /gRv73(/gRv7e
+/gpve9,/gRv7e/gpv70)= /gRv7e/gpve9+/gRv7e/gpv70
+/g30v0, 
+ 
+donde /gp009 > 0 es un parámetro dado. El precio del bien uno  es 	/gRvev
+/gpve9= 1, aquel 
+del bien dos es 	/gRvev/gpv70= /gRvev > 0 , y la renta (exógena) es R>0 .   
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de l as siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso  
+3.1  Si /gp009<1, las curvas de indiferencia son 
+estrictamente convexas  
+ 
+Respuesta: Dado un nivel de utilidad u0, la curva 
+de indiferencia correspondiente es x/gpv70=
+/g3V93u/gpvev−x /gpve9
+/g3p09 , cuya derivada es −
+/gpve9
+/gp9eR(u/gpvev−x /gpve9)
+/g3RR7
+/g3p09/gpv79/gpve9, 
+siendo entonces la segunda derivada  
+1
+α/g3V3e1
+α−1/g3VV0(u/gpvev−x /gpve9)
+/gpve9
+/gp9eR/gpv79/gpv70 
+Como α < 1, se tiene que lo anterior es positivo, 
+es decir, la curva de indiferencia es estrictamente 
+convexa. La respuesta es entonces V. 
+ 
+ 
+ 
+3.2  Si /gp009<1, entonces la demanda Marshalliana  del 
+bien dos  no depende de la renta. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Respuesta: Para encontrar la demanda 
+Marshaliana, el problema es maximizar x/gpve9+x/gpv70
+/gp9eR 
+sujeto a x1 + p x2 = R. Luego, reemplazando x1 
+en la función objetivo, el problema consiste en 
+maximizar, sobre x2, la función R−px
+/gpv70+x /gpv70
+/gp9eR, 
+cuya solución, al derivar, no depende de R. La 
+respuesta es entonces V. 
+ 
+ 
+ 
+ 
+3.3  Si /gp009>1, entonces la demanda Marshalliana  por el 
+bien uno siempre es cero.  
+ 
+ 
+V 
+V 
+ 
+F 
+ 
+ 
+Respuesta: Cuando α es mayor que uno, la curva 
+de indiferencia deja de ser estrictamente 
+convexa, pues su segunda derivada es negativa. 
+En este caso, el problema tiene solución esquina 
+(es decir, la demanda es todo en bien uno y nada 
+en bien dos, o viceversa). La esquina óptima 
+(solución del problema) dependerá de los 
+precios relativos. Por lo tanto, no es 
+necesariamente cierto que la solución sea aquella 
+con todo bien dos y nada bien uno, pues si el 
+precio del bien del bien dos (p) es 
+suficientemente alto, puede perfectamente 
+ocurrir que la demanda sea sólo con bien uno. 
+La respuesta es entonces F.  
+ 
+ 
+3.4 Para cualquier /gp009>0, si aumenta el precio del 
+bien dos entonces la variación equivalente es 
+negativa. 
+ 
+Respuesta: Recordemos que la Variación 
+Equivalente es una medida del cambio en 
+satisfacción según términos monetarios a los 
+precios iniciales, medido sobre la base la del 
+gasto que se requiere para lograr, a los precios 
+iniciales, el nivel de satisfacción que se tiene en 
+la situación final respecto de la inicial. Para el 
+caso del problema en análisis, si los precios 
+iniciales son P = (1,p) y los finales P
+/gVE93= (1,p/gVE93) 
+con p’> p, y las renta inicial y final es R, 
+entonces la VE es igual a  
+VE =e/g3V3EP,v(P/gVE93,R)/g3V39−R, 
+donde e es la función de gasto a los precios P, 
+con utilidad indirecta v(P’,R). Como la utilidad 
+indirecta en el escenario final es menor que en el 
+inicial (aumenta precio de bien dos), entonces el 
+gasto para lograr 
+e/g3V3EP,v(P/gVE93,R)/g3V39 a los precios P es 
+menor que aquel para lograr la satisfacción 
+inicial a los mismos precios (R). Luego, 
+necesariamente la VE debe ser negativa. La 
+respuesta es entonces V. 
+ 
+ 
+ V 
+ 
+PREGUNTA 4 
+ 
+Si el consumo de un individuo en cada instante de tiempo t =0,1, es C
+/gp930≥0 , la 
+utilidad que obtiene es U(C/gpvev,C/gpve9)= C/gpvev
+/gpve9//gpv70+β∙C /gpve9
+/gpve9//gpv70, con β ∈]0,1[ la tasa de 
+descuento intertemporal. El precio del consumo en el p eriodo t=0 es p/gpvev= 1, 
+mientras que en el periodo t=1 es p/gpve9= p > 0. 
+ 
+En t = 0,1, el individuo recibe ingresos exógenos dados por I
+/gp930>0 . Se asume, 
+además, que existe un mercado financiero, de modo que entre periodos puede 
+ahorrar o endeudarse, digamos por un monto S. La tas a de interés en el 
+mercado financiero es r>0.   
+ 
+Evalúe como Verdadera (V) o Falsa (F) cada una de l as siguientes 
+afirmaciones: 
+ 
+  Verdadero/Falso  
+4.1  En este modelo, siempre se cumple que, en el 
+óptimo, el valor del consumo debe ser igual al 
+total de los ingresos que dispone, es decir,  
+C/gpvev
+∗ +p∙C /gpve9
+∗ = I/gpvev+I/gpve9 
+ 
+Respuesta: Si el individuo decide ahorrar (o 
+deuda si es negativo) S, en el periodo t = 0 su 
+ingreso neto para consumo es  I/gpvev−S, mientras 
+que en el periodo t = 1 es I/gpve9+(1+r )∙S  . Luego, 
+lo que consume en t = 0 y t = 1 debe cumplir 
+(i) C/gpvev= I/gpvev−S y (ii) p∙C /gpve9= I/gpve9+(1+r )∙S 00 
+precio del consumo en periodo cero es uno, y es 
+p en periodo uno 00. Sumando ambas igualdades, 
+se tiene que la restricción del problema es: 
+C/gpvev+p∙C /gpve9= I/gpvev−S+I /gpve9+(1+r )∙S⇔ C/gpvev+p∙
+C/gpve9=I /gpvev+I /gpve9+r∙S , 
+que coincide con lo indicado solamente cuando 
+el ahorro óptimo es cero . Para valores generales 
+de S se tiene que de (i),  
+S = I/gpvev−C /gpvev, que reemplazando en (ii) implica que:  
+(1+r )C/gpvev+p∙C /gpve9= I/gpve9+(1+r )I/gpvev 
+  
+que no corresponde con lo indicado en el 
+comente. La respuesta es entonces F. 
+ 
+ 
+ 
+ 
+ F 
+ 
+4.2  Si la tasa de descuento intertemporal   cumple 
+que  
+(1+r )∙β =/g3V9E
+/gp9pe∙/gpv93/g3RR7
+/gpv93/g3RRe
+, 
+entonces el individuo no ahorra ni se endeuda. 
+  
+Respuesta: Según lo anterior, del hecho que 
+	
+C/gpvev= I/gpvev−S y p∙C /gpve9= I/gpve9+(1+r )∙S, visto por el 
+lado del ahorro,  el problema del individuo es 
+maximizar  
+(I/gpvev−S)/gpve9//gpv70+β⋅/gVe7vI/gpve9+(1+r )⋅S
+p /gVe79
+/gpve9//gpv70
+ 
+Derivando, se tiene que el ahorro óptimo 
+cumple que   
+−1
+2
+⋅(I/gpvev−S)/gpv79/gpve9//gpv70+1
+2
+⋅β
+⋅
+(1+r )
+p /gVe7vI/gpve9+(1+r )⋅S
+p /gVe79
+/gpv79/gpve9//gpv70
+= 0												[Ec.1] 
+Luego, si el ahorro óptimo es cero, se tiene que  
+β⋅
+(1+r )
+p /g3V3eI/gpve9
+p/g3VV0
+/gpv79/gpve9//gpv70
+=(I/gpvev)/gpv79/gpve9//gpv70⇒	(1+r )∙β
+=/g3V9ep∙I /gpve9
+I/gpvev
+ 
+El comente es V.  
+ 
+ 
+ 
+ 
+4.3  Si aumenta el precio del bien en el periodo uno, 
+entonces el ahorro disminuye. 
+ 
+Respuesta: Despejando S de la ecuación [Ec.1] 
+anterior, se tiene que  
+S∗ = γI/gpvev−p⋅I /gpve9
+γ+p⋅(1+r)  
+Con  γ = β/gpv70∙(1+r )/gpv70. Luego, derivando lo 
+anterior con respecto a p, se tiene que   
+∂S∗
+∂p =−I/gpve9⋅/g3V3Eγ+p⋅(1+r )/g3V39−(γI/gpvev−p⋅I /gpve9)⋅(1+r )
+[γ+p⋅ (1+r )]/gpv70
+=−I/gpve9⋅γ−γI/gpvev⋅(1+r)
+[γ+p⋅(1+r)]/gpv70<0 
+ 
+V 
+ 
+V 
+ 
+El comente es entonces V. 
+ 
+ 
+4.4  Si adicional al mercado financiero, el individuo 
+puede acceder a un mercado de capitales, 
+entonces su bienestar podría aumentar (nunca 
+disminuir).  
+ 
+Respuesta: Si hay más opciones para modificar 
+las trayectorias de consumo, el nivel de bienestar 
+que puede lograr ciertamente mejora respecto 
+con la situación donde dichas opciones no 
+existen: en el peor caso, el individuo puede 
+seguir haciendo lo mismo que antes. El comente 
+es V.   
+ 
+ 
+  
+V 
+SECCIÓN DE ENSAYO (45 MINUTOS) 
+Instrucciones: Elija uno de los siguientes temas y desarróllelo en 
+máximo una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+1.
+ En febrero de este año entró en vigencia una nueva ley de pesca en el país. 
+Desde la perspectiva del uso de un recurso natural re novable explique  
+cuáles son los desafíos de política económica que en frenta Chile al diseñar 
+una ley como ésta y, además, explique  qué instrumentos de política 
+(económicos y/o de otro tipo) podrían incorporarse en la ley para enfrenar 
+dichos desafíos. 
+ 
+Respuesta:  
+ 
+Entre los desafíos que el país enfrenta están: 
+a) 
+ el de todo recurso natural renovable (RNR) de propied ad común y acceso 
+libre (PCAL) que implica cómo evitar la sobreexplota ción del mismo y el 
+agotamiento de la renta económica e, incluso, su eventual colapso. En general, 
+la política debería asegurar un nivel de captura que  permita la reposición del 
+recurso de acuerdo con sus tasas de reposición, de manera que la 
+sobrexplotación no reduzca de manera continua los stocks del recurso.  
+b)  relacionado con los anterior, cómo evitar la sobrein versión en el sector 
+debido a la carrera por capturar las rentas económica . Evitar en las etapas 
+tempranas de la explotación del recurso la inversión por sobre los niveles de 
+óptimo económico y social que provoca el libre acceso del recurso y las rentas 
+económicas disponibles; 
+c) 
+ cómo distribuir la captura sustentable entre los difer entes agentes 
+económicos. Determinar una manera eficiente y equita tiva de asignar los 
+derechos de captura entre los distintos agentes interesados; 
+d)  cómo asegurar la posibilidad de participar en la acti vidad del recurso a 
+sectores socialmente importantes, como el de la pesca artesanal, de modo que 
+tengan acceso al recurso y, además, que su actividad no ponga en peligro la 
+sustentabilidad del sector.   
+ 
+Los instrumentos de política que pueden considerarse en una ley para 
+enfrentar los desafíos señalados son; 
+1) 
+ determinación de los montos de capturas sustentables po r alguna entidad 
+científica y técnicamente capacitada, dotada de los r ecursos necesarios y 
+socialmente confiable; 
+2) 
+ asignar cuotas de capturas anuales que aseguren no so brepasar los niveles 
+socialmente óptimos (que maximicen la renta económic a y garanticen la 
+mantención del recurso en el tiempo; 
+3) 
+ definir formas de asignación socialmente aceptables y  económicamente 
+eficientes. En este sentido, las subastas públicas de d erechos de pesca 
+permiten asignar el recurso a los agentes más efici entes, a la vez que capturar 
+las rentas económicas; las cuotas transferibles asegurarán que en el largo plazo 
+la asignación tienda a ser eficiente. 
+4) 
+ establecer cuotas específicas y/o áreas específicas de pesca para la pesca 
+artesanal, de modo de permitir la mantención de este sector y su contribución 
+al empleo; 
+5) 
+ fomentar el establecimiento, mantención y administració n de áreas de 
+protección de algunos recursos por parte del sector a rtesanal, que permitan 
+explotaciones controladas y sostenibles de ciertos recursos. 
+ 
+ 
+ 
+2.
+ Señale dos ejemplos de impuestos que distorsionen la  asignación de 
+recursos y dos ejemplos que no distorsiones la asign ación de recurso; en 
+cada caso explique  por qué es así. Además, en el caso de los impuesto s 
+distorsionadores explique cuál es usualmente la racionalidad para 
+aplicarlos. 
+ 
+Respuesta:  
+ 
+Impuestos distorsionadores: 
+impuesto a la exportación de un bien en una industria  competitiva. El 
+impuesto distorsiona la asignación de recursos pues para los productores de la 
+industria competitiva el impuesto disminuye los ingres os netos haciendo 
+menos atractiva la producción del bien. 
+ 
+Generalmente los impuestos a las exportaciones tienen  fines netamente 
+recaudatorios, adicionados  o no de fines redistributivos, lo que muchas veces 
+se justifica porque los sectores exportadores son d e propiedad altamente 
+concentrada en los estratos de muy altos ingresos. 
+  
+impuesto a la importación de un bien en una industria  competitiva. El 
+impuesto crea una barrera a la entrada de bienes imp ortados y aumenta 
+artificialmente los ingresos netos a los productores na cionales incentivando la 
+producción del bien en el país. 
+ 
+Estos impuestos tienen la justificación general de prot eger la industria 
+nacional emergente o, cuando ella no es recién nacid a, para proveerla de 
+tiempo que le permita ajustarse a la competencia internacional debido a que su 
+contracción puede tener efectos severos de corto plazo en el empleo.   
+ 
+ 
+Impuestos no0distorsionadores: 
+1. impuesto a la renta económica de un recurso natura l. El impuesto extrae 
+una sobre ganancia y, ´por lo tanto, en una economía competitiva este 
+impuesto no debería alterar la asignación respecto de  la que existiría en 
+competencia y sin renta; 
+2. impuesto pigouviano que corrige una externalidad (positiva o negativa). 
+Este impuesto no sería distorsionador respecto de una  situación competitiva 
+que maximiza el óptimo social, pues sólo beneficios  (externalidad positiva) o 
+costos (externalidad negativa) que no eran debidamente  considerados en el 
+mercado desregulado (sin el impuesto).  
+ 
+  
+SECCIÓN DE MODELO (60 MINUTOS) 
+Responda las siguientes preguntas.  
+ 
+1. Suponga que Ud. Quiere estimar el siguiente modelo: 
+ 
+/gRveV/gRvee/gRv77
+/g303e= /gp0R0/gpvev+/gp0R0/gpve9/gRv39/gRv73/gRvep/gRvE7/gRv70/g303e+/gp0R0/gpv70/gRv3R/gRvEe/gRv73/gRvEE/g303e+/gp0R0/gpv7R/gRv39/gRv73/gRvep/gRvE7/gRv70/g303e×/gRv3R/gRvEe/gRv73/gRvEE/g303e+/gp0R3/g303e  
+  
+donde lny es el logaritmo natural del salario por hora trabajada, Educ es 
+años de escolaridad y Mujer es una variable dummy que toma el valor 1 
+si el trabajador es mujer. 
+ 
+ 
+i.
+ ¿Cuál es la interpretación del coeficiente /gp0R0/gpvev? ¿Cuál es el retorno 
+de la educación para las mujeres? 
+ 
+Respuesta: /gp0R0/gpvev es el logaritmo natural del salario por hora trabajada 
+esperado para los hombres con 0 años de escolaridad en esta 
+muestra. El retorno a la educación para las mujeres es /gp0R0/gpv70+/gp0R0/gpv7R (/gp0R0/gpv70 
+es el retorno para los hombres).  
+ 
+ 
+ii.
+ Suponga que quiere testear la hipótesis que existe un premio por 
+título universitario que para los hombres es el doble que para las 
+mujeres, mientras que el retorno a los años de educación es el 
+mismo para hombres que para mujeres. Explique cómo testearía 
+la hipótesis anterior, señalando claramente cómo cambiaria el 
+modelo, cuál es la hipótesis nula, y que test utilizaría. 
+ 
+Respuesta: Para incorporar el premio al título universitario modificamos 
+el modelo anterior de la siguiente manera: 
+ 
+/gRveV/gRvee/gRv77/g303e= /gp0R0/gpvev+/gp0R0/gpve9/gRv39/gRv73/gRvep/gRvE7/gRv70/g303e+/gp0R0/gpv70/gRv3R/gRvEe/gRv73/gRvEE/g303e+/gp0R0/gpv7R/gRv39/gRv73/gRvep/gRvE7/gRv70/g303e×/gRv3R/gRvEe/gRv73/gRvEE/g303e+
+/gp0R0/gpv7p/gRvVe/gRveR/gRv7p/gRv73/gRveV/gRve7/g303e+/gp0R0/gpv73/gRvVe/gRveR/gRv7p/gRv73/gRveV/gRve7/g303e×/gRv39/gRv73/gRvep/gRvE7/gRv70/g303e+/gp0R3/g303e  
+ 
+Donde la variable Titulo es una variable dicotómica que toma el valor 1 
+si la persona obtuvo un título universitario. Las hipótesis a testear son 
+las siguientes: 
+/gRv3V/gRve7:/gp0R0/gpv7R= 0
+/gp0R0/gpv7p= 2(/gp0R0/gpv7p+/gp0R0/gpv73) 
+ 
+Para testear las hipótesis anteriores se realiza un test F. 
+ 
+iii. Suponga ahora que /gp0R0/gpve9= /gp0R0/gpv7R= 0. Un amigo le señala que los 
+coeficientes estimados del modelo anterior estarán sesgados, ya 
+que no se controla por el efecto de la habilidad en el ingreso. 
+¿Tiene razón su amigo? ¿Cuál es el signo esperado del sesgo? 
+ 
+Respuesta: En la medida que la variable omitida esté correlacionada con 
+las variables incluidas en el modelo, va a existir un sesgo por omisión de 
+variable relevante. La relación de habilidad con educación se sospecha 
+que es positiva, por lo tanto existiría un sesgo positivo en la estimación 
+de /gp0R0/gpv70. 
+ 
+iv. Explique cómo resolvería el problema de sesgo anterior, 
+asumiendo que no dispone de mediciones de habilidad en su 
+base de datos. Sea específico. Señale cuál es el método 
+econométrico que utilizaría y qué tipo de variables adicionales o 
+tipo de datos serían necesarios para su implementación.  
+ 
+Respuesta: Una posible solución es el uso de variables instrumentales. 
+Se necesita un instrumento que esté correlacionado con educación pero 
+no con salarios. Un posible instrumento es la cantidad de 
+escuelas/Universidades cercanas a la vivienda del trabajador cuando 
+éste estaba en edad de estudiar. 
+ 
+Otra solución posible es el uso de datos de panel. El modelo estimado 
+sería  /gRveV/gRvee/gRv77/g303e/g30V7 = /gp009/g303e+/gRv3R/gRvEe/gRv73/gRvEE/g303e/g30V7 +/gp0R3/g303e/g30V7  . Para esto es necesario disponer de 
+observaciones para el mismo trabajador a través del tiempo, y que haya 
+variación en la educación del trabajador a través del tiempo. 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+2. Considere una economía de intercambio de 2 x 2 , donde las 
+preferencias de cada individuo son /gRv73/g303e(/gRv7e,/gRv77)=	/gRv7e/g30v0/g3pvV∙/gRv77/g30vR/g3pvV, i=1,2 , con 
+dotaciones iniciales de recursos dadas por /gRv7E/gpve9=(/gRvE3,0),/gRv7E/gpv70= (0,/gRvEV), 
+respectivamente. Se asume que a>0, b>0  y que los exponentes de las 
+utilidades son positivos, sumando estrictamente menos que uno.  
+ 
+i. Determine el precio de equilibrio de esta economía, y  la 
+correspondiente  asignación de equilibrio. Asuma el bien uno 
+como numerario. 
+ 
+Respuesta: Se asume que p1 =1 y que p2 = p. Luego, como se trata 
+de funciones de utilidad C0B, la demanda de cada individuo a los 
+precios indicados es, directamente,  
+x/gpve9/gpve9 = γ/gpve9(a+p⋅0 )= γ/gpve9a, x /gpve9/gpv70 = (1−γ/gpve9)⋅
+(a+p⋅0 )
+p =(1−γ /gpve9)⋅a
+p  
+x/gpv70/gpve9 = γ/gpv70(p⋅b ), x /gpv70/gpv70 = (1−γ/gpv70)⋅
+(p⋅b )
+p =(1−γ /gpv70)⋅b  
+donde  
+γ/gp9R9= α/gp9R9
+α/gp9R9+β /gp9R9
+,i = 1,2	
+Para determinar el precio de equilibrio, se debe cumplir que:  
+x/gpve9/gpve9 +x /gpv70/gpve9 = a ⇒	γ/gpve9a+γ /gpv70(p⋅b ) = a	⇒ p∗ =
+(1−γ /gpve9)⋅a
+γ/gpv70⋅b .	
+Por ley de Walras, basta con equilibrar el mercado del bien uno para 
+que al precio obtenido se equilibre aquel del bien dos. Luego, las 
+asignaciones de equilibrio vienen de evaluar las demandas anteriores al 
+precio ya determinado.  
+ 
+ 
+ 
+ii.
+ Suponiendo que /gp009/gpve9= /gp009/gpv70 y que /gp0R0/gpve9= /gp0R0/gpv70, determine la curva de 
+contrato de  la economía. Muestre además que, para es te caso, la 
+asignación igualitaria es un óptimo de Pareto. 
+ 
+Respuesta: La curva de contrato viene de maximizar la utilidad  social 
+(suma de utilidades individuales) sujeto a restricción de factibilidad de 
+recursos. Denotando por xij el consumo del bien j=1,2 por parte del 
+individuo i=1,2, y denotando α = α1 = α2 y β = β1 = β2, el problema 
+para determinar la curva de contrato es maximizar x/gpve9/gpve9 
+/gp9eR⋅x /gpve9/gpv70 
+/gp9ep+x /gpv70/gpve9 
+/gp9eR⋅x /gpv70/gpv70 
+/gp9ep 
+sujeto a x/gpve9/gpve9 +x /gpv70/gpve9 = a		y	x/gpve9/gpv70 +x /gpv70/gpv70 = b. Luego, internalizando la 
+restricción en la función objetivo, el problema es maximizar  
+x/gpve9/gpve9 
+/gp9eR⋅x /gpve9/gpv70 
+/gp9ep+(a−x /gpve9/gpve9 )/gp9eR⋅(b−x /gpve9/gpv70 )/gp9ep	
+De lo cual se tiene que, en el óptimo (igualdad de tasas marginales de 
+sustitución) 
+α⋅x /gpve9/gpv70 
+β⋅x /gpve9/gpve9 
+=α⋅(b−x /gpve9/gpv70 )
+β⋅(a−x /gpve9/gpve9 )	
+   Despejando en función de x11, se tiene que la curva de contrato es  
+x/gpve9/gpv70 =b
+a⋅x /gpve9/gpve9 	
+Es decir, que la curva de contrato es la diagonal de la caja de 
+Edgeworth. Con esto, es fácil ver que la asignación igualitaria, /gVe7p
+/gp9RR
+/gpv70,
+/gp9Rp
+/gpv70/gVe73 
+para cada uno, está en la curva anterior, de modo que es un óptimo de 
+Pareto.  
+ 

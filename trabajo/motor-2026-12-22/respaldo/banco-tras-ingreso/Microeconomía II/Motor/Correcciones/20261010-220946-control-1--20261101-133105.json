@@ -1,0 +1,126 @@
+{
+ "corrige": "20261010-220946-control-1",
+ "evaluacion_id": "microeconomia-ii/2026-2-control-1-mundaca",
+ "fecha": "2026-11-01T13:31:05",
+ "motivo": "La ficha era una reconstrucción de memoria e incompleta; se reemplazó por el original corregido (fotos, 7 preguntas, 60 puntos).",
+ "corregida": {
+  "id_registro": "20261010-220946-control-1",
+  "evaluacion_id": "microeconomia-ii/2026-2-control-1-mundaca",
+  "evaluacion": "Control 1",
+  "periodo": [
+   2026,
+   2
+  ],
+  "resuelta": "2026-10-22T16:34:43",
+  "fecha_real": "2026-10-22",
+  "nota_fecha": "",
+  "emitida": "2026-10-10T22:09:46",
+  "version_modelo": "1.0",
+  "profesor": "Mundaca",
+  "S": [
+   "U1",
+   "U2",
+   "U4"
+  ],
+  "real": {
+   "U1": 0.6667,
+   "U2": 0.3333
+  },
+  "p": {
+   "U1": 0.9667,
+   "U2": 0.7468,
+   "U4": 0.9335
+  },
+  "sh": {
+   "U1": 0.436518,
+   "U2": 0.20300100000000001,
+   "U4": 0.360481
+  },
+  "metricas": {
+   "brier": 0.3122137933333333,
+   "log": 1.0121260893821584,
+   "cuad": 0.19990147724155552,
+   "top1": 0.6666666666666666,
+   "top2": 0.6666666666666666
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.22395833333333334,
+    "cuad": 0.32436340725673946,
+    "top1": 0.0
+   },
+   "ultima_prueba": {
+    "brier": 0.22916666666666666,
+    "cuad": 0.40290249433106573,
+    "top1": 0.0
+   },
+   "uniforme": {
+    "brier": 0.32496966666666666,
+    "cuad": 0.2222222222222222,
+    "top1": 0.3333333333333333
+   },
+   "programa": {
+    "brier": 0.32357966666666665,
+    "cuad": 0.2222222222222222,
+    "top1": 0.3333333333333333
+   }
+  },
+  "fuera_alcance": 0,
+  "senales": {
+   "clase": [
+    3,
+    3
+   ]
+  },
+  "activas": [
+   "cercania",
+   "clase",
+   "dijo"
+  ],
+  "sorpresas": [],
+  "sin_mapa": [],
+  "causas": [],
+  "deriva": [],
+  "dominio": "actualizado (logrado/posible por unidad, en preguntas equivalentes)"
+ },
+ "original": {
+  "resuelta": "2026-10-22T16:34:43",
+  "fecha_real": "2026-10-22",
+  "real": {
+   "U1": 1.0
+  },
+  "metricas": {
+   "brier": 0.4767471266666667,
+   "log": 1.3726653298480072,
+   "cuad": 0.48866792168600004,
+   "top1": 1.0,
+   "top2": 1.0
+  },
+  "bases": {
+   "frecuente": {
+    "brier": 0.1961805555555555,
+    "cuad": 0.5664859602500336,
+    "top1": 0.0
+   },
+   "ultima_prueba": {
+    "brier": 0.3958333333333333,
+    "cuad": 0.8854421768707482,
+    "top1": 0.0
+   },
+   "uniforme": {
+    "brier": 0.6476363333333334,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   },
+   "programa": {
+    "brier": 0.646913,
+    "cuad": 0.6666666666666667,
+    "top1": 0.3333333333333333
+   }
+  },
+  "deriva": [
+   "formato: 2 preguntas, fuera del rango del profesor (7-9)"
+  ],
+  "dominio": "sin cambios (la ficha no trae el puntaje obtenido por pregunta)"
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "curso": "6.041",
+ "semestre": "Fall 2010",
+ "profesor": null,
+ "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+ "area": "proba",
+ "sesiones_total": 25,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Probability models, conditioning and independence",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U2",
+   "nombre": "Counting",
+   "orden": 2,
+   "sesion_ini": 4,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U3",
+   "nombre": "Discrete random variables",
+   "orden": 3,
+   "sesion_ini": 5,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U4",
+   "nombre": "Continuous random variables",
+   "orden": 4,
+   "sesion_ini": 8,
+   "sesion_fin": 9
+  },
+  {
+   "id": "U5",
+   "nombre": "Derived distributions, covariance, iterated expectation",
+   "orden": 5,
+   "sesion_ini": 10,
+   "sesion_fin": 12
+  },
+  {
+   "id": "U6",
+   "nombre": "Bernoulli and Poisson processes",
+   "orden": 6,
+   "sesion_ini": 13,
+   "sesion_fin": 15
+  },
+  {
+   "id": "U7",
+   "nombre": "Markov chains",
+   "orden": 7,
+   "sesion_ini": 16,
+   "sesion_fin": 18
+  },
+  {
+   "id": "U8",
+   "nombre": "Limit theorems",
+   "orden": 8,
+   "sesion_ini": 19,
+   "sesion_fin": 20
+  },
+  {
+   "id": "U9",
+   "nombre": "Bayesian inference",
+   "orden": 9,
+   "sesion_ini": 21,
+   "sesion_fin": 22
+  },
+  {
+   "id": "U10",
+   "nombre": "Classical statistics",
+   "orden": 10,
+   "sesion_ini": 23,
+   "sesion_fin": 25
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 3,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 5,
+   "unidades": {
+    "U1": 1.0
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 7,
+   "unidades": {
+    "U2": 0.5,
+    "U3": 0.5
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 9,
+   "unidades": {
+    "U3": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 11,
+   "unidades": {
+    "U4": 1.0
+   }
+  },
+  {
+   "nombre": "PS6",
+   "sesion": 14,
+   "unidades": {
+    "U5": 1.0
+   }
+  },
+  {
+   "nombre": "PS7",
+   "sesion": 16,
+   "unidades": {
+    "U6": 1.0
+   }
+  },
+  {
+   "nombre": "PS8",
+   "sesion": 18,
+   "unidades": {
+    "U7": 1.0
+   }
+  },
+  {
+   "nombre": "PS9",
+   "sesion": 20,
+   "unidades": {
+    "U7": 0.5,
+    "U8": 0.5
+   }
+  },
+  {
+   "nombre": "PS10",
+   "sesion": 23,
+   "unidades": {
+    "U8": 0.5,
+    "U9": 0.5
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Quiz 1",
+   "tipo": "quiz",
+   "sesion": 9,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "practica": {
+    "U1": 0.362,
+    "U2": 0.101,
+    "U3": 0.536
+   },
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.2",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.3",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.4",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 0.5,
+      "U2": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.5",
+     "puntos": 5.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.6",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.7",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.8",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 0.5,
+      "U3": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.1",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.2",
+     "puntos": 10.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.3",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Quiz 2",
+   "tipo": "quiz",
+   "sesion": 14,
+   "alcance_declarado": [
+    "U4",
+    "U5"
+   ],
+   "practica": {
+    "U4": 0.392,
+    "U5": 0.497,
+    "U6": 0.044,
+    "U8": 0.051,
+    "U9": 0.015
+   },
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.2",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.3",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.4",
+     "puntos": 10.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.5",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 0.5,
+      "U5": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.6",
+     "puntos": 10.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.7",
+     "puntos": 10.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.8",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.1",
+     "puntos": 10.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.2",
+     "puntos": 10.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.3",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.4",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 25,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "practica": {
+    "U10": 0.092,
+    "U4": 0.087,
+    "U5": 0.08,
+    "U6": 0.177,
+    "U7": 0.252,
+    "U8": 0.243,
+    "U9": 0.069
+   },
+   "preguntas": [
+    {
+     "n": "1.1",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.2",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.3",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.4",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.5",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.6",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.7",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 0.5,
+      "U8": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1.8",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 0.5,
+      "U8": 0.5
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.1",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.2a",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.2b",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.2c",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.3a",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.3b",
+     "puntos": 3.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.4a",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.4b",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.4c",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.4d",
+     "puntos": 5.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.5",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.6",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.7",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.8",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.9a",
+     "puntos": 5.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2.9b",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Unidades segun calendario oficial (25 lecturas). alcance_declarado deducido del calendario. practica = reparto por puntos de examenes de semestres anteriores publicados para la misma prueba (Q1: F09 y la parte con puntaje de S09; Q2: F09 y S08; final: F09 y S09; la P1 del final F09 no estaba en el archivo). Sesiones de entrega de PS aproximadas; mezcla de PS estimada por enunciados truncados. origen sin comprobar. Profesor no confirmado en la pagina leida."
+}

@@ -1,0 +1,281 @@
+{
+ "clases": {
+  "Ayudantía 2 _Econometría II Riquelme 09-10.txt": {
+   "hash": "a173eb56d66ed12b0191953a0a1128cc5f9d9f6f",
+   "fecha": "2026-10-09",
+   "tiempo": {
+    "U1": 0.07,
+    "U2": 0.21,
+    "U3": 0.51,
+    "U4": 0.21
+   },
+   "claves": {},
+   "dichos": []
+  },
+  "Ayudantía 3 _Econometría II Riquelme 16-10.txt": {
+   "hash": "98724fbba737b5a86afd4ba7262a0e91ce258743",
+   "fecha": "2026-10-16",
+   "tiempo": {
+    "U5": 1.0
+   },
+   "claves": {
+    "U5": 5
+   },
+   "dichos": []
+  },
+  "Clase 1 _Econometría II Pfeng 24-09.txt": {
+   "hash": "df4c142251510cd28959c3a9c6e7359af0648c6b",
+   "fecha": "2026-09-24",
+   "tiempo": {
+    "U0": 0.35,
+    "U7": 0.05
+   },
+   "claves": {
+    "U0": 3
+   },
+   "dichos": [
+    {
+     "texto": "No voy a hacer cosas que en la primera prueba algo salga de esto",
+     "unidades": [
+      "U0"
+     ],
+     "tipo": "entra",
+     "evaluacion": "PEP 1"
+    }
+   ]
+  },
+  "Clase 2 _Econometría II Pfeng 24-09.txt": {
+   "hash": "c7a6f61ec12d84e27c5f1100d69e5f3cff15c280",
+   "fecha": "2026-09-24",
+   "tiempo": {
+    "U1": 0.35,
+    "U2": 0.1,
+    "U3": 0.08
+   },
+   "claves": {
+    "U1": 2,
+    "U2": 0,
+    "U3": 0
+   },
+   "dichos": [
+    {
+     "texto": "Con esto vamos a conseguir de las 4 o 5 notas que les dije que iban a estar en los controles, ahí vamos a tener 3 altivos",
+     "unidades": [
+      "U2"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "control"
+    },
+    {
+     "texto": "Aquí hay alta distancia porque también están las P2, ¿ya? O sea, la entrega va a ser antes de la P2",
+     "unidades": [
+      "U2"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "PEP 2"
+    }
+   ]
+  },
+  "Clase 3 _Econometría II Pfeng 08-10.txt": {
+   "hash": "78e9a4ded32ee14de10f75338aff50507756cef7",
+   "fecha": "2026-10-08",
+   "tiempo": {
+    "U1": 0.16,
+    "U2": 0.2,
+    "U3": 0.32,
+    "U4": 0.16
+   },
+   "claves": {
+    "U2": 2,
+    "U3": 2,
+    "U4": 2
+   },
+   "dichos": [
+    {
+     "texto": "por si es más corta para la prueba cuando tenga que desarrollar algún ejercicio.",
+     "unidades": [
+      "U2"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "prueba"
+    },
+    {
+     "texto": "chiquillos, esto va a entrar en la prueba, por si acaso, ya, porque después no me digan que no hago el ejercicio",
+     "unidades": [
+      "U2",
+      "U3"
+     ],
+     "tipo": "entra",
+     "evaluacion": "prueba"
+    },
+    {
+     "texto": "Háganlo ahora, el primero que lo consiga va a tener un punto adicional en la P1.",
+     "unidades": [
+      "U2",
+      "U3"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "PEP 1"
+    },
+    {
+     "texto": "Cuando le evalúe la parte de la regresión logística, como va a cachar yo le voy a pasar fusión, usted va a tener que probar puntos, calcular efectos parciales, efectos promedios.",
+     "unidades": [
+      "U2",
+      "U3"
+     ],
+     "tipo": "entra",
+     "evaluacion": "prueba"
+    },
+    {
+     "texto": "arma la matriz de confusión y calcula lo indicado. Entonces esas cosas tienen que aprendérselas de aquí a la PEP, ¿ya?",
+     "unidades": [
+      "U4"
+     ],
+     "tipo": "entra",
+     "evaluacion": "PEP 1"
+    }
+   ]
+  },
+  "Clase 4 _Econometría II Pfeng 15-10.txt": {
+   "hash": "dbbcb8c03d8f239a07e7944c9f99e0aaa618b22c",
+   "fecha": "2026-10-15",
+   "tiempo": {
+    "U5": 0.38
+   },
+   "claves": {
+    "U5": 3
+   },
+   "dichos": [
+    {
+     "texto": "ojalá se la graben porque en el fondo es lo que se basa todo modelamiento el desempeño futuro refleja el comportamiento pasado",
+     "unidades": [
+      "U5"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": null
+    },
+    {
+     "texto": "Esto es un punto importante que usted va a tener que utilizar en su trabajo",
+     "unidades": [
+      "U5"
+     ],
+     "tipo": "entra",
+     "evaluacion": "trabajo práctico"
+    }
+   ]
+  },
+  "Clase 5 _Econometría II Pfeng 22-10 bloque 1.txt": {
+   "hash": "c04e1c5af7cd61aca7d86f577b353a12f1e899f6",
+   "fecha": "2026-10-22",
+   "tiempo": {
+    "U5": 0.31,
+    "U6": 0.39
+   },
+   "claves": {
+    "U5": 3,
+    "U6": 1
+   },
+   "dichos": [
+    {
+     "texto": "Tienen que entregarlo el próximo jueves y presentarlo el próximo jueves.",
+     "unidades": [
+      "U5",
+      "U6"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "etapa II taller"
+    }
+   ]
+  },
+  "Clase 5 _Econometría II Pfeng 22-10 bloque 2.txt": {
+   "hash": "20548eff819bc54b9b0481d58351afa89f44d0fe",
+   "fecha": "2026-10-22",
+   "tiempo": {
+    "U0": 0.05,
+    "U4": 0.07,
+    "U5": 0.55,
+    "U6": 0.33
+   },
+   "claves": {
+    "U5": 3,
+    "U6": 2
+   },
+   "dichos": [
+    {
+     "texto": "en la PEP, yo le voy a preguntar cosas de este estilo, pero con los datos ahí. Usted tiene que traer su calculadora, quizá va a tener que calcular algún bobe",
+     "unidades": [
+      "U5"
+     ],
+     "tipo": "entra",
+     "evaluacion": "PEP"
+    },
+    {
+     "texto": "En el trabajo de la PAES no es necesario que lleguen a SportCard. ¡Ojo! No es necesario que llegue a la Scorca",
+     "unidades": [
+      "U6"
+     ],
+     "tipo": "no_entra",
+     "evaluacion": "trabajo PAES"
+    }
+   ]
+  },
+  "Clase 6 _Econometría II Pfeng 29-10 bloque 1.txt": {
+   "hash": "5d48fc4d042bdbd7f12a623f616c2d34fcd4d39c",
+   "fecha": "2026-10-29",
+   "tiempo": {
+    "U7": 0.78,
+    "U8": 0.05
+   },
+   "claves": {
+    "U7": 2
+   },
+   "dichos": [
+    {
+     "texto": "pero es voluntaria, no se lo voy a evaluar",
+     "unidades": [
+      "U7"
+     ],
+     "tipo": "no_entra",
+     "evaluacion": null
+    }
+   ]
+  },
+  "Clase 6 _Econometría II Pfeng 29-10 bloque 2.txt": {
+   "hash": "53a67713cc8ebaa267899b6445a95ce1f8c4f33a",
+   "fecha": "2026-10-29",
+   "tiempo": {
+    "U8": 0.9
+   },
+   "claves": {
+    "U8": 3
+   },
+   "dichos": [
+    {
+     "texto": "yo les podría poner la prueba, las medias, y ustedes podían calcular automáticamente el DIT",
+     "unidades": [
+      "U8"
+     ],
+     "tipo": "enfasis",
+     "evaluacion": "prueba"
+    },
+    {
+     "texto": "Yo les voy a mandar ese ejercicio para que lo hagan, o capaz que le aparezcan la prueba",
+     "unidades": [
+      "U8"
+     ],
+     "tipo": "entra",
+     "evaluacion": "prueba"
+    },
+    {
+     "texto": "hasta DIT entra en la prueba, en la próxima semana",
+     "unidades": [
+      "U8"
+     ],
+     "tipo": "entra",
+     "evaluacion": "prueba"
+    }
+   ]
+  }
+ },
+ "pistas": null
+}

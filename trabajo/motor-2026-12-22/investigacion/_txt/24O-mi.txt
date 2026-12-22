@@ -1,0 +1,582 @@
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 1 of 10 
+INGENIERÍA COMERCIAL 
+MICROECONOMÍA 
+ 
+Sección I Verdadero y Falso 30 minutos 
+Sección II Ensayo 30 minutos 
+Sección III Modelo 40 minutos 
+Total  100 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS  A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Marque su selección únicamente en la Hoja de Respuestas. 
+Cada respuesta correcta vale 1 punto y cada respuesta incorrecta resta 1 
+punto. Preguntas omitidas no descuentan puntaje. 
+ 
+ 
+PREGUNTA 1                                                                                                                
+ 
+En una economía de 2 × 2, la función de utilidad del agente 𝑖 = 1,2 es dada por (Leontiev) 
+ 
+𝑢1(𝑥11, 𝑥12) = min{𝑥11, 𝛽1𝑥12},      𝑢2(𝑥21, 𝑥22) = min{𝑥21, 𝛽2𝑥22},        
+ 
+donde 𝛽1 y 𝛽2 con constantes positivas. El vector de recursos iniciales del agente 𝑖 = 1 es dado 
+por (1,0) ∈ ℝ2, mientras que para el agente 𝑖 = 2 dicho vector es (0,1) ∈ ℝ2. Dado todo esto, 
+si el bien uno es el numerario  se puede mostrar que el precio de equilibrio (Walras) del bien 2 
+estaría dado por  
+𝑝∗ = 𝛽2(1 − 𝛽1)
+𝛽2 − 1 . 
+ 
+1.1 La satisfacción que ambos individuos logran en las dotaciones iniciales es igual a cero.  
+ 
+Verdadero. Evaluando las utilidades del agente 1 y 2 en (1,0) y en (0,1), 
+respectivamente, se tiene que 𝑢1(1,0) = min{1, 𝛽1 ⋅ 0} = min{1,0} = 0 y que 
+𝑢2(0,1) = min{0, 𝛽2 ⋅ 1} = min{0, 𝛽2} = 0. 
+ 
+1.2 La demanda por el bien dos que el individuo uno tiene en el equilibrio, denotada 𝑥12
+∗ , 
+es dada por 
+𝑥12
+∗ = 𝛽2 − 1
+𝛽2 − 𝛽1
+ 
+ 
+Verdadero. Con la Leontiev, la demanda del individuo uno cumple que 𝑥11 = 𝛽1𝑥12 y 
+que 𝑥11 + 𝑝∗𝑥12 = 1 + 𝑝∗ ⋅ 0, por lo que  𝛽1𝑥12 + 𝑝∗𝑥12 = 1, implicando que la 
+demanda de equilibrio por el bien dos es 𝑥12
+∗ =
+1
+𝛽1+𝑝∗ . Reemplazando en lo anterior el 
+precio de equilibrio indicado tenemos que 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 2 of 10 
+𝑥12 
+∗ = 1
+𝛽1 + 𝑝∗ = 1
+𝛽1 +
+𝛽2(1−𝛽1)
+𝛽2−1
+= 𝛽2 − 1
+𝛽2𝛽1 − 𝛽1 + 𝛽2 − 𝛽2𝛽1
+= 𝛽2 − 1
+𝛽2 − 𝛽1
+  
+ 
+1.3 No existe equilibrio de Walras cuando los individuos tienen las mismas preferencias 
+(utilidad). 
+ 
+Verdadero. Que los individuos tengan las mismas preferencias corresponde a decir que 
+𝛽1 = 𝛽2 = 𝛽. Usando esto en la expresión del precio de equilibrio ocurre que 𝑝∗ = −𝛽, 
+valor negativo, por lo que no hay precio de equilibrio. 
+ 
+1.4 La asignación de equilibrio de Walras, cuando existe, es un óptimo de Pareto de esta 
+economía. 
+ 
+Verdadero. Sin externalidades, la asignación de equilibrio es un óptimo de Pareto 
+(primer teorema de bienestar). 
+ 
+PREGUNTA 2                                                                                                        
+ 
+Hay dos firmas en el mercado que producen el mismo bien de consumo. Los costos respectivos 
+de estas firmas son 𝐶1(𝑞) = 𝑞2 y 𝐶2(𝑞) = 𝛽𝑞2, donde 𝑞 es la cantidad del bien y 𝛽 > 1 un 
+parámetro conocido. La demanda por el bien que produce la industria conformada por esas dos 
+firmas es 𝑋(𝑝) = 𝑝−𝛿, donde 𝛿 es un parámetro positivo. Para todo lo que sigue, asuma que 
+estas firmas actúan como tomadoras de precio (competencia perfecta).   
+2.1 El precio de equilibrio bajo competencia perfecta, denotado 𝑝∗, es dado por  
+𝑝∗ = ( 2𝛽
+1 + 𝛽)
+1
+1+𝛿
+ 
+ 
+Verdadero. La oferta de cada firma viene igual precio con costo marginal, de modo que si el 
+precio es 𝑝 entonces, de manera respectiva, se cumple que 𝑝 = 2𝑞1 y 𝑝 = 2𝛽𝑞2. Igualando la 
+oferta de la industria, al precio 𝑝, con la demanda a ese precio se tiene que 
+ 
+𝑝
+2 + 𝑝
+2𝛽 = 𝑝−𝛿 ⇒ 𝑝 𝛽 + 1
+2𝛽 = 𝑝−𝛿 ⇒ 𝑝1+𝛿 = 2𝛽
+1 + 𝛽 ⇒  𝑝∗ = ( 2𝛽
+1 + 𝛽)
+1
+1+𝛿
+ 
+ 
+2.2 Teniendo presente que 𝛽 > 1, ocurre que, si la elasticidad precio de la demanda 
+aumenta en valor absoluto  (es decir, la demanda se hace más elástica) , entonces el 
+precio de equilibrio disminuye.  
+Verdadero. Como 𝛽 > 1 ocurre que 
+2𝛽
+1+𝛽 > 1. Luego, cuando aumenta 𝛿, valor absoluto de la 
+elasticidad precio de la demanda, entonces disminuye el exponente que hay en la expresión del 
+precio de equilibrio, haciendo que dicho precio disminuya.  
+ 
+2.3 En el equilibrio bajo competencia perfecta ocurre que la firma 2 obtiene más beneficio 
+que la firma 1. 
+ 
+Falso. Como 𝛽 > 1 ocurre que la firma uno es más eficiente que la firma dos (condicional a un 
+nivel de producción, la firma uno tiene costos menores que la firma dos), por lo que, en equilibrio, 
+ocurre que la firma uno obtiene más beneficio que la firma dos, contrario a lo que dice el 
+enunciado. De manera complementaria, dado el precio 𝑝∗ ocurre que el beneficio de las firmas 
+uno y dos es 
+𝜋1
+∗ = 𝑝∗ ⋅ 𝑝∗
+2 − 𝐶1 (𝑝∗
+2 ) = (𝑝∗)2
+4 ,   𝜋2
+∗ = 𝑝∗ ⋅ 𝑝∗
+2𝛽 − 𝐶2 ( 𝑝∗
+2𝛽) = (𝑝∗)2
+4𝛽    
+Como 𝛽 > 1 tenemos que 𝜋2
+∗ < 𝜋1
+∗. 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 3 of 10 
+2.4 Bajo competencia perfecta, si al mercado entrase una firma como la 1 ocurre que la caída 
+en el precio de equilibrio sería mayor que si entrase una firma como la 2.  
+ 
+Verdadero. La entrada de firma al mercado implica una caída en precio de equilibrio, pues la 
+curva de oferta se desplaza hacia la derecha. Si entra una firma del tipo 1 ocurre que el efecto en 
+oferta (desplazamiento de la curva de oferta) es mayor que si entra una f irma del tipo 2, 
+implicando que el precio de equilibrio disminuye más cuando entra una firma de tipo 1 que una 
+firma de tipo 2. 
+ 
+ 
+PREGUNTA 3 
+ 
+Suponga que usted está interesado en estimar el efecto de asistir a salas cunas en los resultados 
+del SIMCE de 4to básico. Para ello escribe el siguiente modelo econométrico: 
+ 
+𝑌𝑖 = 𝛼0 + 𝛼1𝑆𝐶𝑖 + 𝛼2𝑆𝑖 + 𝛼3𝐼𝑖 + 𝜀𝑖 
+ 
+Donde 𝑌𝑖 corresponde al puntaje SIMCE del niño 𝑖 , 𝑆𝐶𝑖 es una variable discreta (dummy) 
+igual a 1 si el niño asistió a la sala cuna y 0 en caso contrario, 𝑆𝑖 corresponde a los años de 
+escolaridad de la madre del niño, 𝐼𝑖 corresponde al ingreso del hogar del niño y 𝜀𝑖 es el término 
+de error. 
+Responda lo siguiente: 
+  
+3.1 Si existe una variable omitida relevante en esta ecuación , entonces el estimador de 𝛼1 
+estará subestimando el verdadero valor de 𝛼1.  
+ 
+Falso. Si está subestimado o sobre estimado depende de la correlación entra la variable 
+omitida y 𝑆𝐶𝑖 y del efecto de la variable omitida en 𝑌𝑖. 
+ 
+3.2 Si estimo el modelo por MCO y el estimador de 𝛼1 no es significativo estadísticamente, 
+entonces esto indicaría que no hay problemas de endogeneidad en la ecuación.  
+ 
+Falso. Si existe endogeneidad, el estimador estará sesgado, por lo que no tiene 
+relevancia saber si es o no significativo 
+ 
+3.3 Una manera de resolver el problema de variable omitida es utilizar variables 
+instrumentales válidas, lo que además permite solucionar un potencial problema de error 
+de medida en 𝑆𝐶𝑖 . 
+ 
+Verdadero. El uso de variables instrumentales permite solucionar ambos problemas.  
+ 
+3.4 Para saber si existen diferencias por sexo de los niños en el efecto de asistir a una sala 
+cuna en el puntaje SIMCE obtenido, puedo estimar la siguiente ecuación (asuma que no 
+hay problemas de endogeneidad):  
+ 
+𝑌𝑖 = 𝛼0 + 𝛿0𝑀𝑖 + 𝛼1𝑆𝐶𝑖 + 𝛿1𝑆𝐶𝑖𝑀𝑖 + 𝛼2𝑆𝑖 + 𝛼3𝐼𝑖 + 𝜀𝑖 
+ 
+Donde 𝑀𝑖 es una variable discreta (dummy) igual a 1 si el estudiante 𝑖 es una niña y 0 
+en caso contrario.  
+ 
+Verdadero. Ese modelo permite diferenciar la asociación entre asistir a sala cuna para 
+niños y niñas.  
+ 
+ 
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 4 of 10 
+ 
+ 
+ 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+TEMA 1:  
+  
+En los últimos años se han incrementado el número de denuncias por delitos en Chile, es decir, 
+ha aumentado la criminalidad en el país.  
+A nivel promedio nacional ocurre que cerca del 10% de las denuncias son formalizadas, es decir, 
+siguen un proceso judicial que pretende sancionar a los responsables de los delitos.  
+Las unidades regionales a cargo de formalizar las denuncias son las Fiscalías Regionales (FR), 
+las que disponen de abogados que realizan dicho proceso (fiscales). 
+El porcentaje de denuncias formalizadas varía grandemente entre las FR, dependiendo, entre 
+otros, (i) del número de fiscales que tiene la FR, y (ii) del número de denuncias que cada fiscal 
+es capaz de formalizar (productividad del fiscal). En la práctica la productividad de los fiscales 
+dentro de cierta FR resulta ser constante, y dicha productividad varía de manera sustantiva entre 
+las Fiscalías Regionales (en algunas FR los fiscales son más productivos que en otras). Cabe 
+destacar también que el número de fiscales en cada FR es constante desde hace más de 5 años, 
+esto a pesar del aumento de denuncias observado en cada región del país.  
+Con el fin de aumentar la tasa de formalización de las denuncias a nivel nacional es que el 
+Gobierno considera implementar un programa, incrementando la planta de fiscales de las FR . 
+Su problema es decidir cómo asigna cierto número fijo de nuevos fiscales dentro de las FR, sin 
+disminuir la planta existente.  
+Para lo que sigue, asuma que (1) el aporte marginal en nuevas de formalizaciones que hace un 
+fiscal que se contrata en una FR es el mismo que tienen los fiscales existentes en dicha FR, y (2) 
+que el objetivo del programa es aumentar lo más posible la tasa de formalización a nivel país.  
+a. Basado solo en un criterio que usa la productividad de los fiscales para maximizar la tasa 
+de formalización a nivel nacional, ¿cómo asignaría los fiscales dentro de cada FR? 
+Fundamente su respuesta.  
+ 
+b. Además de la productividad, ¿cree Ud. que es relevante considerar algún criterio 
+adicional para asignar los fiscales  dentro de las FR ? Si lo considera adecuado explique 
+cómo introduciría un criterio extra para implementar la asignación; caso contrario 
+fundamente por qué solo le basta con la productividad.  
+ 
+c. Si aumenta el número de fiscales dentro de una región, ¿acaso no debería aumentar la 
+criminalidad?  Fundamente su respuesta. Por otro lado, si el aumento de la criminalidad 
+que se indica fuese cierto, ¿cómo haría la asignación de los fiscales a las FR? Explique.  
+ 
+Respuesta.  
+a. Se asignarían todos los fiscales a la FR más eficiente, es decir, aquella que tiene la mayor 
+cantidad de nuevas formalizaciones por fiscal (solución esquina). Con esto aumenta al 
+máximo la tasa de formalización a nivel nacional. 
+b. Lo anterior puede conllevar un problema de inequidad respecto de, por ejemplo, el 
+número de fiscales por habitante que hay en cada región. Una forma de superar este 
+problema es que, bajo el criterio de eficiencia, la asignación mantenga, por ejemplo, la 
+varianza de fiscales por habitante que hay antes de la asignación (o la reduzca en cierto 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 5 of 10 
+margen). El problema de aplicar un criterio de equidad es que disminuye el número de 
+nuevas formalizaciones (máximo) que se podría alcanzar. La equidad puede ir en contra 
+de la eficiencia, pero la eficiencia puede resultar inequitativa. 
+c. Efectivamente puede haber un  problema de endogeneidad entre más fiscales y más 
+denuncias, ya que el costo de denunciar disminuye con el aumento de fiscales. Esto 
+podría hacer que la tasa de formalización disminuya a pesar del aumento de fiscales. 
+En todo caso, se puede argumentar que este problema de endogeneidad podría ser 
+irrelevante ya que las tasas actuales de formalización son muy bajas, de modo que el 
+cambio porcentual de esta puede ser insignificante. En la práctica la cuestión relevante 
+es aumentar el número de formalizaciones per ser, cosa que depende del marginal de 
+cada fiscal. 
+ 
+ 
+TEMA 2:   
+ 
+A partir del año 2024 Chile comenzará la reducción gradual de las jornada laboral de 45 a 40 
+horas semanales. La reducción laboral se lleva a cabo manteniendo el salario mensual de los 
+trabajadores.  
+ 
+Describa los efectos esperados de esta disminución en la jornada laboral en las empresas, 
+trabajadores y el empleo, en particular considere los siguientes temas:  
+ 
+a) ¿Es esperable que a medida que aumenta el salario por hora disminuya la jornada laboral? 
+Justifique. 
+ 
+b) ¿Cómo impactaría a las empresas una disminución en la jornada laboral, y cuál es el 
+potencial impacto en la demanda por trabajo? Incluya en su respuesta una discusión entre 
+contratos por hora y personas contratadas. 
+ 
+c) Comente sobre algún modelo que explique por qué algunas empresas redujeron su 
+jornada laboral a 40 horas (antes de la entrada en vigencia de la ley). 
+ 
+d) ¿Cómo esta disminución en la jornada laboral impacta a los trabajadores? ¿Podría 
+disminuir su nivel de utilidad con este cambio?  
+ 
+a) A medida que los países crecen y los salarios por hora aumenta se presentan dos efetos 
+que se contraponen. El efecto sustitución hace más caro el ocio, por lo que tiende a 
+aumentar las horas trabajadas. El efecto ingreso, donde un salario mayor hace crecer el 
+ingreso y si ocio es un bien normal, las horas de trabajo tienden a disminuir. Cuando 
+los salarios son bajos, se espera que el efecto sustitución domine al efecto ingreso, pero 
+cuando los salarios son más altos, se espera que el efecto ingreso domine.  
+b) Para las empresas, estos cambios en la jornada laboral implican un alza en el salario por 
+hora, por lo que las empresas tienden a contratar menos horas de trabajo. 
+Eventualmente, algunas empresas que tienen que cubrir turnos mayores a la jornada 
+laboral tiene que contratar más trabajadores, pero elevando los costos de producción. 
+c) Bajo el modelo de mercados de eficiencia, un aumento en el salario puede aumentar la 
+productividad de los trabajadores. Esto puede ocurrir porqué existe menor rotación 
+laboral, mayor satisfacción con el trabajo y es más fácil atraer a los trabajadores más 
+calificados. Estos motivos podrían llevar a algunas empresas a adoptar jornadas más 
+cortas a las legales..  
+d) Para las trabajadoras existe un aumento en el salario por hora y al mismo tiempo una 
+restricción de horas trabajadas. Dado que pueden comprar la misma canasta que antes 
+del cambio en la restricción de la jornada, no puede existir una caída en la utilidad de 
+los trabajadores que siguen trabajando. Pero aquellos que eventualmente puedan 
+quedar desempleados sí sufren una caída en su utilidad.   
+ 
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 6 of 10 
+ 
+SECCIÓN III: MODELO (40 MINUTOS)  
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo.  
+ 
+Modelo 1: (40 puntos)  
+ 
+Los economistas están interesados en conocer el efecto que tiene la infraestructura de transporte 
+(caminos, puentes, etc.) en el desarrollo económico. Para contestar esta pregunta, Volpe 
+Martincus y Blyde (2013) utilizan el terremoto de febrero 2010 para d eterminar el efecto que 
+tiene la infraestructura sobre el valor de las exportaciones en Chile. Utilizaron datos de 
+exportación a nivel de firmas e información geo -referenciada para determinar si el terremoto 
+afectó la infraestructura de caminos que usaba c ada firma para transportar los bienes desde su 
+planta a los aeropuertos o puertos de embarque.  
+ 
+Los autores definen el siguiente modelo general: 
+ 
+𝑙𝑛(𝑋𝑓𝑝𝑐𝑡) = 𝛼 ∙ 𝐷𝑓𝑝𝑐𝑡 + 𝜆𝑓𝑝𝑐 + 𝛿𝑓𝑡 + 𝜌𝑝𝑐𝑡 + 𝜖𝑓𝑝𝑐𝑡                                              (1) 
+ 
+donde 𝑋𝑓𝑝𝑐𝑡 son las exportaciones (en volumen o valor, dependiendo de la estimación) de la 
+firma f del producto p al país c en el período t, 𝐷𝑓𝑝𝑐𝑡 es una variable dicotómica que toma el valor 
+de 1 si la ruta que habitualmente usa la firma f para exportar el producto p al país c sufrió un daño 
+para el período post terremoto y 0 en caso contrario, 𝜆𝑓𝑝𝑐, 𝛿𝑓𝑡, 𝑦 𝜌𝑝𝑐𝑡 son distintos efectos fijos 
+y 𝜖𝑓𝑝𝑐𝑡 es un término de error. 
+ 
+a)  (10 puntos) ¿Por qué cree usted que los autores utilizan el terremoto como fuente de 
+variación de la infraestructura? En otras palabras, ¿por qué no estimar simplemente una 
+ecuación como la siguiente?: 
+ 
+𝑙𝑛(𝑋𝑓𝑝𝑐𝑡) = 𝛼 ∙ 𝐼𝑓𝑝𝑐𝑡 + 𝜆𝑓𝑝𝑐 + 𝛿𝑓𝑡 + 𝜌𝑝𝑐𝑡 + 𝜖𝑓𝑝𝑐𝑡                                               
+ 
+donde Ifpct es el tiempo que enfrenta la firma f en exportar el producto p al país c en el 
+período t (variable que los autores también calcularon y que usa n como proxy de la 
+calidad de la infraestructura disponible).  
+ 
+Respuesta: el problema de esta aproximación alternativa es la calidad de la 
+infraestructura puede ser endógena, generando un sesgo en el parámetro estimado. Por 
+ejemplo, puede que el estado invierta en mejorar la infraestructura en aquellas zonas  
+donde están instaladas las  firmas con mayor potencial de exportación, generando una 
+causalidad inversa entre las variables de interés. La correlación entre exportaciones e 
+infraestructura no sería porque las firmas exportan más donde hay mejor infraestructura, 
+sino que hay mejor infraestructura donde las firmas pueden exportar más.  
+ 
+Formalmente, el término de error, 𝜖𝑓𝑝𝑐𝑡, podría estar correlacionado con la variable Ifpct 
+generando un sesgo clásico de endogeneidad.  
+ 
+b) (6 puntos) ¿Cómo resuelve el problema anterior el uso del terremoto como experimento 
+natural? ¿Cuáles son los supuestos tras esta aproximación? 
+ 
+Respuesta: el terremoto fue un shock exógeno que afectó la infraestructura de algunas 
+empresas exportadoras y no otras. Por lo tanto, se puede identificar el efecto de la 
+infraestructura en las exportaciones midiendo el desempeño exportador antes y después 
+del terre moto de las firmas afectadas por la infraestructura, y comparándolo con el 
+desempeño antes y después de las firmas que no fueron afectas por el terremoto. Esta 
+es una metodología de diferencia en diferencias que utiliza las firmas no afectadas como 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 7 of 10 
+grupo de control. Est e estimador requiere varios supuestos para que sea consistente. 
+Primero, que se cumpla el supuesto de tendencias paralelas. Segundo, que no exista 
+alguna otra variable excluida. Por ejemplo, puede que, en las zonas más afectadas por el 
+terremoto, las firmas exportadoras también sufrieron daños físicos a sus instalaciones (o 
+de otros servicios públicos como la electricidad) y las estimaciones atribuyan , 
+erróneamente, a la infraestructura los efectos de estos otros impactos en las 
+exportaciones.  
+ 
+c) (6 puntos) Para cada efecto fijo de la ecuación (1), de un ejemplo de un shock o 
+fenómeno económico que podría justificar incluir estas variables en el modelo.  
+ 
+Respuesta: 𝜆𝑓𝑝𝑐 es un efecto fijo por firma, producto y país, que es constante en el 
+tiempo. Esta variable controla por factores que son específicos a la firma-producto-país. 
+Por ejemplo, el conocimiento que tiene la firma del mercado para ese producto en ese 
+país. 𝛿𝑓𝑡 es un efecto fijo por firma en el tiempo, por ejemplo, un shock a su 
+productividad que afecta a todos los productos que exporta esa firma en el año t. 𝜌𝑝𝑐𝑡 
+es un efecto fijo por producto -país-período y controla por shocks que pueden haber 
+pasado en el país c, en el período t para todos los productores (firmas) que producen p, 
+por ejemplo, una caída (o aumento) general de la demanda del producto p en el país c. 
+ 
+d) (6 puntos) Los autores estiman el modelo de la ecuación (1) en primeras diferencias (o 
+sea, al valor de cada variable se le resta el valor del período anterior, siendo que hay solo 
+dos períodos en la muestra). ¿Qué variable eliminan con esto? 
+ 
+Respuesta: al tomar las primeras diferencias se elimina la variable que es específica a 
+cada firma y que no varía en el tiempo, 𝜆𝑓𝑝𝑐. Esto se puede demostrar como:  
+𝑙𝑛(𝑋𝑓𝑝𝑐𝑡) − 𝑙𝑛(𝑋𝑓𝑝𝑐𝑡−1)
+= 𝛼 ∙ 𝐷𝑓𝑝𝑐𝑡 + 𝜆𝑓𝑝𝑐 + 𝛿𝑓𝑡 + 𝜌𝑝𝑐𝑡 + 𝜖𝑓𝑝𝑐𝑡 − 𝜆𝑓𝑝𝑐 − 𝛿𝑓𝑡−1 + 𝜌𝑝𝑐𝑡−1
+− 𝜖𝑓𝑝𝑐𝑡−1 
+ 
+𝑙𝑛(𝑋𝑓𝑝𝑐𝑡) − 𝑙𝑛(𝑋𝑓𝑝𝑐𝑡−1)
+= 𝛼 ∙ 𝐷𝑓𝑝𝑐𝑡 + 𝜆𝑓𝑝𝑐 − 𝜆𝑓𝑝𝑐 + 𝛿𝑓𝑡 − 𝛿𝑓𝑡−1 + 𝜌𝑝𝑐𝑡 − 𝜌𝑝𝑐𝑡−1 + 𝜖𝑓𝑝𝑐𝑡
+− 𝜖𝑓𝑝𝑐𝑡−1 
+ 
+𝑙𝑛(𝑋𝑓𝑝𝑐𝑡) − 𝑙𝑛(𝑋𝑓𝑝𝑐𝑡−1)
+= 𝛼 ∙ 𝐷𝑓𝑝𝑐𝑡 + ( 𝛿𝑓𝑡 − 𝛿𝑓𝑡−1) + (𝜌𝑝𝑐𝑡 − 𝜌𝑝𝑐𝑡−1) + (𝜖𝑓𝑝𝑐𝑡 − 𝜖𝑓𝑝𝑐𝑡−1) 
+ 
+e) (6 puntos) La tabla principal de resultados se presenta a continuación para tres formas 
+alternativas de definir la variable D. Interprete el signo, significado estadístico y 
+consistencia de los resultados de esta tabla.  
+ 
+ D1 D2 D3 
+Coeficiente  −0,411*** −0,474*** −0,417*** 
+Error estándar (0,071) (0,131) (0,143) 
+    
+Observaciones 20,171 19,042 18,823 
+Nota: D1 es una variable dicotómica que toma el valor de 1 si al menos una ruta de la 
+firma-producto-país fue afectada por el terremoto; D2 es una variable dicotómica que 
+toma el valor de 1 si al menos el 50% de las rutas de la firma-producto-país fue afectada 
+por el terremoto; D3 es una variable dicotómica que toma el valor de 1 si todas las rutas 
+de la firma -producto-país fue afectada por el terremoto. Error estándar robusto a 
+heterogeneidad entre paréntesis. *** Significativo a un nivel de confianza de 1%. 
+ 
+Respuesta: el signo negativo implica que las exportaciones -destino de una firma cuya 
+ruta de transporte fue afectada por el terremoto disminuyeron. Este efecto es 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 8 of 10 
+significativo estadísticamente, en el sentido que se puede rechazar la hipótesis nula de 
+que el efecto de la infraestructura en las exportaciones es cero. Las estimaciones son 
+bastante consistentes entre sí, por lo que el resultado es robusto a distintas a lternativas 
+para definir la afectación de la infraestructura con el terremoto. 
+ 
+ 
+f) (6 puntos) Los autores también hacen un análisis de heterogeneidad en los impactos, 
+estimando el modelo separando los impactos según el tipo de producto exportado, tipo 
+de empresa, y otras dimensiones, y probando distintas variables dependientes. Algunos 
+de los resultados se presentan en la siguiente tabla. ¿Cómo interpretaría usted estos 
+resultados y que explicación económica podría ofrecer para racionalizarlos? 
+ 
+Variable dependiente Productos livianos Productos pesados 
+Valor de exportaciones  −0,507 −0,403*** 
+ (0,318) (0,123) 
+Valor unitario de exportaciones 0,025 0,063*** 
+ (0,075) (0,020) 
+ 
+Nota: Productos livianos se definen como aquellos que tenían una razón de peso físico 
+por valor menor a la mediana de todos los productos exportados y los productos pesados 
+como aquellos que tenía una razón mayor a la mediana. *** Significativo a un nivel de 
+confianza de 1%. 
+ 
+Respuesta: los resultados indican que los bienes más pesados (con una razón entre el 
+peso físico sobre el valor de los productos mayor a la mediana) fueron los que sufrieron 
+un impacto del deterioro de la infraestructura. El coeficiente para productos livianos no 
+es estadísticamente significativo. Una posible explicación es que los costos de transporte 
+de los bienes pesados representan una proporción más alta del valor final, por lo que 
+aumentos en los costos de transporte, como consecuencia de los efectos del terremoto 
+sobre la infraestructura, son más importante para estos bienes. Esta hipótesis es 
+respaldada por los resulta dos usando el valor unitario de los bienes. Se puede ver que 
+éstos precios aumentaron significativamente para los bienes pesados, posiblemente por 
+el aumento en los costos de transporte, o también por un efecto en la demanda si es que 
+la oferta chilena de estos productos afecta el precio de mercado.   
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 9 of 10 
+Modelo 2: (40 puntos)   
+ 
+ 
+Considere dos firmas que compiten en el mercado de un producto homogéneo, sin que exista 
+amenaza de entrada. Cada firma tiene una función de costos de 𝐶𝑖(𝑞𝑖) = 𝑐𝑖 ∙ 𝑞𝑖 + 𝐹, donde para 
+cada firma 𝑖 ∈ 1,2 se tiene que  𝑞𝑖 es la producción, 𝑐𝑖 es el costo marginal (constante) y 𝐹 es 
+un costo fijo (igual para ambas firmas). La demanda inversa del mercado es 𝑃 = 10 − 𝑄, donde 
+𝑄 es la suma de la producción de ambas firmas (𝑄 = 𝑞1 + 𝑞2). 
+ 
+a) (10 puntos) Suponga que las firmas compiten en producción de modo que el precio se 
+ajusta hasta vender la producción (competencia en cantidades). Suponga además que 
+𝑐1 = 𝑐2 = 1 y que 𝐹 = 0. ¿Cuál sería el precio de equilibrio  en un contexto estático 
+(competencia solo un período)? 
+ 
+La función de beneficio de la firma 𝑖 = 1,2 es πi = (10 − qi − qj) ∙ qi − qi. La 
+condición de primer orden para maximizar beneficio (y así obtener la función de 
+reacción) es qi =
+9−qj
+2 . Resolviendo ambas condiciones de primer orden (o usando un 
+argumento de simetría), se tiene que qi = qj = 3. Luego, la oferta agregada es Q = 6, 
+por lo que el precio de equilibrio es P = 10 − Q = 4.    
+ 
+b) (10 puntos) Considere los mismos parámetros que en la pregunta anterior , pero ahora 
+las firmas compiten fijando sus precios. Asuma que los consumidores compran a la firma 
+que ofrece el menor precio (si ambas firmas fijan el mismo precio la demanda se divide 
+en partes iguales para cada firma). ¿Cuál sería el precio de equilibrio en un contexto 
+estático (competencia solo un período)? 
+ 
+En competencia en precios (a la Bertrand) el único equilibrio de Nash es donde P = c = 
+1, ya que si una empresa fija un precio superior a ese nivel la otra empresa tiene incentivos 
+a fijar el precio un poco por debajo, por lo que la primera empresa tiene in centivos de 
+fijar un precio algo por debajo de la segunda, etc. El único precio en que ambas empresas 
+fijan un precio que es la mejor reacción al precio de la otra es cuando P = 1.   
+ 
+c) (10 puntos) Asuma ahora que las firmas compiten en precio, pero que c1 = c2 = 1 y F 
+= 2. Asuma también que cada firma tiene la opción de no producir y ahorrarse el costo 
+fijo F. En un contexto estático, hay dos equilibrios de Nash (en estrategias puras) 
+posibles en este juego ¿Cuál sería el precio resultante en cada uno de estos dos 
+equilibrios? 
+ 
+En este caso, la competencia en precios sigue implicando que P = 1, pero entonces cada 
+empresa obtiene ganancias negativas πi = −F y preferiría no producir. Hay dos 
+equilibrios asimétricos posibles, que la empresa 1 no produzca nada y la firma dos se 
+comporte como monopolista, o que la firma 2 no produzca nada y la firma 1 se comporte 
+como monopolista. En ambos casos, la firma que produce fija el precio monopólico que 
+en este caso es igual a P = 5,5.   
+ 
+d) (10 puntos) Asuma que c1 = c2 = 1 y F = 0, pero suponga que las firmas compiten en 
+precios repetida e indefinidamente  y ambas tienen una tasa de descuento igual a r. En 
+este caso, hay infinitos precios de equilibrio, pero uno de ellos (cuando cada firma juega 
+una estrategia “gatillo”) podría ser que ambas firmas fijan el precio monopólico en cada 
+período. ¿Qué valores puede tomar la tasa de descuento para que se sostenga este 
+equilibrio de colusión tácita perfecta? 
+ 
+Si hay competencia dinámica, cada firma podría usar una estrategia de gatillo, consistente 
+en partir fijando el precio monopólico y seguir cobrando el precio monopólico si el rival 
+también cobró el precio monopólico el período pasado. Si el rival cobró otro  precio en 
+  
+ EXAMEN DE TITULO  
+Temporada Otoño 2023 
+ 
+Page 10 of 10 
+el período pasado, entonces la firma revierte al equilibrio de Nash estático con P = 1 
+para siempre. En cada período, la firma debe decidir si seguir con su estrategia de gatillo 
+o desviarse. Si sigue con la estrategia de gatillo obtiene una ganancia de: 
+ 
+πG = πM
+2 + πM
+2 ∙ (1 + r) + πM
+2 ∙ (1 + r)2 + πM
+2 ∙ (1 + r)3 + ⋯ =
+(1 + r) ∙ πM
+2 ∙ r  
+ 
+Donde πM son las ganancias de un monopolista y r es la tasa de descuento.  Si la firma 
+decide desviarse, su mejor acción es cobrar un poco menos que el precio monopólico y 
+se lleva toda la ganancia monopólica en un período, pero después la otra firma reacciona 
+cobrando P = 1 para siempre y no hay ganancias. En este caso, las ganancias de desviarse 
+son: 
+πD = πM + 0 + 0 + 0 + ⋯ = πM 
+ 
+Entonces, cada firma decidirá continuar con su estrategia gatillo y cobrar el precio 
+monopólico en cada período cuando πG > πD o: 
+ 
+(1 + r) ∙ πM
+2 ∙ r > πM ⇒ r < 1 
+ 
+ 
+ 
+ 

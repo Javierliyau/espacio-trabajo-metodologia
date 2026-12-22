@@ -1,0 +1,113 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Ayudant´ ıa #4
+1) De acuerdo a la contabilidad del desarrollo, encuentre una expresi´ on que relaciones los niveles de
+productividad de dos pa´ ıses.
+Respuesta: Asumiremos una funci´ on de producci´ on del tipo :
+yi =Aikα
+ih1−α
+i
+Por lo cual simplemente podemos proceder creando un ratio de los productos per c´ apita y luego
+despejando el ratio de productividad:
+yi
+yj
+=
+(Ai
+Aj
+)(
+kα
+ih1−α
+i
+kα
+jh1−α
+j
+)
+(Ai
+Aj
+)
+=
+(
+yi
+yj
+)
+(
+kα
+i h1−α
+i
+kα
+jh1−α
+j
+)
+2) Considere dos pa´ ıses, el pa´ ıs A y el pa´ ıs B. Sabemos queα = 0.5 para ambos pa´ ıses. La renta del
+pa´ ıs A es de 10 y la renta del pa´ ıs B es el doble. Si el capital y el capital humano por trabajador
+son iguales en ambos pa´ ıses ¿Cu´ al es pa´ ıs es m´ as pruductivo?
+Respuesta: Aplicamos la f´ ormula del apartado anterior y tenemos:
+(AA
+AB
+)
+=
+(
+yA
+yB
+)
+(kα
+Ah1−α
+A
+kα
+Bh1−α
+B
+)
+(AA
+AB
+)
+=
+(
+yA
+yB
+)
+(
+kαh1−α
+kαh1−α
+)
+(AA
+AB
+)
+=
+(yA
+yB
+)
+(AA
+AB
+)
+=
+(10
+20
+)
+(AA
+AB
+)
+= 0.5
+Concluimos que el pa´ ıs A es la mitad de productivo que el pa´ ıs B, o lo que es lo mismo, el pa´ ıs B
+es el doble de productivo que el pa´ ıs A.
+3) Desarrolle una expresi´ on que relacione las tasas de crecimiento de la renta, el capital f´ ısico y el
+capital humano por trabajador para explicar una tasa de crecimiento de la productividad.
+Respuesta: Comenzamos desde la funci´ on de producci´ on
+y =Akαh1−α/ ln()
+ln(y) = ln(A) +α ln(k) + (1−α) ln(h)/d
+dt()
+∆y
+y =∆A
+A +α∆k
+k + (1−α)∆h
+h
+ˆy = ˆA +αˆk + (1−α)ˆh
+ˆA = ˆy−αˆk− (1−α)ˆh
+4) Una econom´ ıa registr´ o una tasa de crecimiento de producci´ on pc del 3 %. Por otro lado, su tasa
+de crecimiento de capital f´ ısico y humano pc fue de 2 % y 3 % respectivamente. ¿Cu´ anto creci´ o la
+productividad si el α estimado es de 0.5?
+Respuesta:
+ˆA = ˆy−αˆk− (1−α)ˆh
+ˆA = 2 %− 0.5· 2 %− (1− 0.5)· 3 %
+ˆA = 0.5 %
+La productividad creci´ o un 0.5 %.

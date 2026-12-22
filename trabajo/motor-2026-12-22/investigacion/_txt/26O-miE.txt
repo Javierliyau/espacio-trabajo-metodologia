@@ -1,0 +1,428 @@
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 1 of 10 
+INGENIERÍA COMERCIAL 
+MICROECONOMÍA 
+ 
+Sección I Verdadero y Falso 30 minutos 
+Sección II Ensayo 30 minutos 
+Sección III Modelo 40 minutos 
+Total  100 minutos 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Cada respuesta correcta vale 1 punto y cada respuesta in-
+correcta resta 1 punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+PREGUNTA 1  
+ 
+Considere una economía de intercambio puro con dos consumidores (1 y 2) y dos bienes 
+𝑥 e 𝑦. Las dotaciones iniciales son  𝑤1 = (4,0) y 𝑤2 = (0,4). Las funciones de utilidad 
+son: 
+𝑈1(𝑥1, 𝑦1) = 𝑥1
+1/3𝑦1
+1/3 
+𝑈2(𝑥2, 𝑦2) = 𝑥2
+1/3𝑦2
+1/3 − 𝛾𝑥1 
+ 
+donde γ > 0 representa una externalidad negativa: el consumo de bien x por parte del 
+consumidor 1 perjudica al consumidor 2. Cada consumidor maximiza su utilidad tomando 
+precios y el consumo del otro como dados. 
+Evalúe la veracidad de las siguientes afirmaciones:  
+a) En las dotaciones iniciales, la utilidad del consumidor 2 es igual a cero. 
+b) En el equilibrio de Walras, con   𝑃𝑦 = 1 como numerario, el precio de equilibrio 
+es 𝑃𝑥 = 1 y la asignación es (x₁, y₁) = (2, 2) y (x₂, y₂) = (2, 2). 
+c) El equilibrio de Walras de esta economía es Pareto eficiente. 
+d) Si la externalidad desapareciera ( γ = 0), la asignación de equilibrio walrasiano 
+no cambiaría, pero ahora sí sería Pareto eficiente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 2 of 10 
+PREGUNTA 2 
+ 
+Dos empresas producen un bien homogéneo y compiten en cantidades (modelo de Cour-
+not). La demanda del mercado está dada por: 
+ 
+𝑃 = 110 − 𝑄 
+donde 𝑄 = 𝑞1 + 𝑞2. 
+ 
+El costo marginal de ambas empresas es constante e igual a 𝑐 = 20. 
+ 
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+a) En el equilibrio de Cournot, cada empresa produce 30 unidades y obtiene un be-
+neficio de 900. 
+b) Si una empresa cree que su rival producirá 25 unidades, su mejor respuesta es 
+producir 25 unidades. 
+c) Si las empresas deciden coludirse, el precio de equilibrio será 65. 
+d) Suponga ahora que el juego se repite infinitamente y que las empresas usan una 
+estrategia gatillo, es decir, si alguna empresa se desvía una vez, ambas juegan el 
+equilibrio de Cournot para siempre. Luego, la colusión nunca es sostenible. 
+ 
+PREGUNTA 3 
+ 
+Un monopolista vende su producto en dos mercados distintos y puede observar a qué 
+mercado pertenece cada consumidor. 
+ 
+Las demandas inversas son: 
+𝑃1 = 100 − 𝑄1 
+𝑃2 = 60 − 𝑄2 
+ 
+El costo marginal es constante e igual a: 
+𝑐 = 20 
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+a) Si el monopolista puede practicar discriminación de precios de tercer grado, el 
+precio será mayor en el mercado 1. 
+b) Si el gobierno prohíbe la discriminación de precios y obliga a cobrar un precio 
+uniforme, el monopolista obtendrá beneficios menores o iguales a los obtenidos 
+bajo discriminación. 
+c) En este caso, la discriminación de precios reduce la cantidad total producida. 
+d) Si el costo marginal fuera igual a cero, el monopolista que discrimina precios 
+produciría la cantidad socialmente eficiente. 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 3 of 10 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+3,000 caracteres (aproximadamente 600 palabras).  
+ 
+TEMA 1: Elecciones y Teorema del Votante Mediano 
+ 
+En los últimos años se ha debatido si Chile se ha vuelto un país más polarizado. A 
+continuación, se presenta la tabla con los resultados oficiales de los cinco principales 
+candidatos de las elecciones presidenciales de Chile el 2025: 
+ 
+Candidato Partido / Coalición Ideología 
+Partido 
+% Primera 
+Vuelta (Nov) 
+% Segunda 
+Vuelta (Dic) 
+José Antonio Kast Partido Republicano 0.95 23,93% 58,17% 
+Jeannette Jara PCCh / Unidad por Chile -0,96 26,85% 41,83% 
+Franco Parisi Partido de la Gente -0.07 19,71% - 
+Johannes Kaiser Partido Nacional Libertario S/I 13,94% - 
+Evelyn Matthei UDI / Chile Vamos 0.57 12,47% - 
+ 
+La columna “Ideología Partido” corresponde al indicador W -nominate, que entrega 
+la posición del partido en el espectro político, calculado a partir de las votaciones de 
+los parlamentarios de ese partido en el congreso. El indicador toma valores extre-
+mos de -1 si está en la extrema izquierda y 1 si está en la extrema derecha. El Partido 
+Nacional Libertario no tenía parlamentarios en el congreso durante el año de la elec-
+ción, por lo que no es posible calcular su ideología (puede considerar que su ideolo-
+gía es cercana a 1 para efectos de este ensayo). 
+ 
+A partir de estos datos, elabore un ensayo discutiendo la aplicabilidad del Teorema 
+del Votante Mediano (TVM) a los resultados electorales de primera y segunda 
+vuelta. Se espera que su ensayo discuta los siguientes elementos: 
+ 
+i) Qué dice el TVM respecto a la convergencia de plataformas políticas.  
+ii) Si la predicción del TVM se observa en las elecciones de primera y segunda 
+vuelta. 
+iii) Cómo afectan a la aplicabilidad del TVM los siguientes elementos: 
+a) Preferencias de los votantes. 
+b) Voto obligatorio. 
+c) Número de candidatos participando en la elección. 
+d) La existencia de contribuciones públicas y privadas a las campañas polí-
+ticas de los candidatos. 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 4 of 10 
+TEMA 2: Inteligencia Artificial y Mercado Laboral 
+ 
+La irrupción de la inteligencia artificial generativa (como ChatGPT, Claude, Copilot, y 
+similares) ha generado un debate global sobre sus efectos en el mercado laboral. Un es-
+tudio reciente del FMI (2024) estimó que cerca del 40% de los empleos a nivel mundial 
+están expuestos a la IA, porcentaje que supera el 60% en economías avanzadas. En Chile, 
+sectores como servicios financieros, administración pública, educación y servicios profe-
+sionales podrían verse significativamente afectados. 
+ 
+A diferencia de la automatización industrial clásica —que sustituyó principalmente tra-
+bajo manual rutinario—, la IA generativa afecta tareas cognitivas: redacción, análisis de 
+datos, programación, atención al cliente y diagnóstico. 
+ 
+Considerando los modelos de oferta y demanda de trabajo, desarrolle un ensayo que 
+aborde: 
+ 
+i) Si la IA sustituye trabajo en ciertos sectores, ¿cómo se afecta el equilibrio en el 
+mercado laboral de los trabajadores sustituidos? Analice los efectos sobre sala-
+rio y empleo usando un modelo de oferta y demanda de trabajo. 
+ii) Si la IA complementa al trabajador (lo hace más productivo), ¿cómo cambia el 
+análisis? Usando un modelo de ocio-consumo, discuta si es esperable que el tra-
+bajador “complementado” trabaje más o menos horas. 
+iii) Discuta los efectos distributivos: ¿qué tipo de trabajadores ganan y cuáles pier-
+den con la adopción de IA? ¿Podría la IA reducir o ampliar la brecha salarial entre 
+trabajadores? 
+iv) Proponga una política pública que mitigue los efectos negativos de la IA en el 
+empleo, fundamentando su propuesta desde la teoría económica. 
+  
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 5 of 10 
+SECCIÓN III: MODELO (40 MINUTOS)  
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo. 
+ 
+Modelo 1: Teórico 
+ 
+Estados Unidos (US) y México (MEX) quieren construir un muro que separe la fron-
+tera entre ambos países. El muro es financiado por ambos países con contribuciones 
+𝑤𝑈𝑆 y 𝑤𝑀𝐸𝑋, tal que 𝑊 = 𝑤𝑈𝑆 + 𝑤𝑀𝐸𝑋. La función de utilidad de cada país es: 
+ 
+𝑈𝑖(𝑥𝑖, 𝑊) = 𝑥𝑖 ∙ 𝑊 
+ 
+Con 𝑥𝑈𝑆 y 𝑥𝑀𝐸𝑋 los consumos de bienes privados de Estados Unidos y México, res-
+pectivamente. Ambos países tienen ingresos 𝑌𝑖 = 100, y el precio de los bienes pri-
+vados y público es igual a uno. 
+ 
+Responda las siguientes preguntas (cada pregunta tiene el mismo puntaje): 
+ 
+1. Calcule el tamaño socialmente óptimo del muro ( 𝑊∗) y la contribución de cada 
+país (Elija solamente una de las siguientes opciones) 
+ 
+A. 𝑤𝑈𝑆 =
+100
+6 , 𝑤𝑀𝐸𝑋 =
+100
+6 , 𝑊∗ =
+100
+3  
+B. 𝑤𝑈𝑆 =
+100
+3 , 𝑤𝑀𝐸𝑋 =
+100
+3 , 𝑊∗ =
+200
+3  
+C. 𝑤𝑈𝑆 = 50, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 100 
+D. 𝑤𝑈𝑆 = 100, 𝑤𝑀𝐸𝑋 = 100, 𝑊∗ = 200 
+ 
+2. Ahora considere que cada país elige cuánto contribuir al muro de manera simul-
+tánea e independiente. Encuentre las contribuciones de cada país y calcule el ta-
+maño del muro en este caso. (Elija solamente una de las siguientes opciones) 
+ 
+A. 𝑤𝑈𝑆 =
+100
+6 , 𝑤𝑀𝐸𝑋 =
+100
+6 , 𝑊∗ =
+100
+3  
+B. 𝑤𝑈𝑆 =
+100
+3 , 𝑤𝑀𝐸𝑋 =
+100
+3 , 𝑊∗ =
+200
+3  
+C. 𝑤𝑈𝑆 = 50, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 100 
+D. 𝑤𝑈𝑆 = 100, 𝑤𝑀𝐸𝑋 = 100, 𝑊∗ = 200 
+ 
+3. Cuál sería la contribución óptima de cada país y el tamaño del muro suponiendo 
+que ambos países deciden secuencialmente: Estados Unidos  (líder) decide su 
+contribución 𝑤𝑈𝑆 y luego, observando 𝑤𝑈𝑆, México (seguidor) elige 𝑤𝑀𝐸𝑋.  (Elija 
+solamente una de las siguientes opciones) 
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 6 of 10 
+A. 𝑤𝑈𝑆 = 0, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 50 
+B. 𝑤𝑈𝑆 = 25, 𝑤𝑀𝐸𝑋 = 75, 𝑊∗ = 100 
+C. 𝑤𝑈𝑆 = 75, 𝑤𝑀𝐸𝑋 = 25, 𝑊∗ = 100 
+D. 𝑤𝑈𝑆 = 50, 𝑤𝑀𝐸𝑋 = 0, 𝑊∗ = 50 
+ 
+4. Asumir que ambos países tienen el mismo ingreso es poco realista. Asuma ahora 
+que 𝑌𝑈𝑆 = 1000 y 𝑌𝑀𝐸𝑋 = 100. Si ambos países deciden simultánea e indepen-
+dientemente su contribución, calcúlela, así como el tamaño del nuevo muro  
+(Elija solamente una de las siguientes opciones) 
+ 
+A. 𝑤𝑈𝑆 = 50, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 100 
+B. 𝑤𝑈𝑆 = 100, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 150 
+C. 𝑤𝑈𝑆 = 500, 𝑤𝑀𝐸𝑋 = 0, 𝑊∗ = 500 
+D. 𝑤𝑈𝑆 = 500, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 550 
+ 
+5. Estados Unidos logra que la ONU obligue a México a contribuir 50 a la construc-
+ción del muro. Considerando los mismos ingresos de la parte anterior ( 𝑌𝑈𝑆 =
+1000 y 𝑌𝑀𝐸𝑋 = 100), calcule la contribución óptima de cada país (incluya en su 
+cálculo la contribución de 50 obligatoria de México), así como el tamaño del 
+muro (Elija solamente una de las siguientes opciones) 
+ 
+A. 𝑤𝑈𝑆 = 50, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 100 
+B. 𝑤𝑈𝑆 = 100, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 150 
+C. 𝑤𝑈𝑆 = 475, 𝑤𝑀𝐸𝑋 = 50, 𝑊∗ = 525 
+D. 𝑤𝑈𝑆 = 500, 𝑤𝑀𝐸𝑋 = 100, 𝑊∗ = 600 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 7 of 10 
+Modelo 2: Empírico 
+ 
+El paper MacLeod, Riehl, Saavedra y Urquiola (2017) estudia cómo la reputación de 
+la universidad afecta los salarios de los graduados en Colombia. 
+ 
+La reputación universitaria se define como el puntaje promedio de admisión de los 
+estudiantes de una universidad. Los empleadores observan la universidad de origen 
+del trabajador, pero no observan perfectamente su habilidad individual al momento 
+de la contratación, es decir, no observan el puntaje de admisión. En este contexto, la 
+reputación universitaria puede funcionar como una señal de habilidad. 
+ 
+Durante el período de estudio se introdujo gradualmente un examen nacional de 
+egreso universitario en distintos programas académicos. Este examen entrega a los 
+empleadores una nueva señal de habilidad individual. 
+ 
+Para estudiar este fenómeno, los autores estiman regresiones que relacionan sala-
+rios con: i) reputación universitaria, ii) habilidad individual (medida con el puntaje 
+de admisión, llamado Icfes), y iii) disponibilidad del examen de egreso universitario. 
+ 
+La especificación estimada por los autores es la siguiente: 
+ 
+𝑙 n(𝑤𝑎𝑔𝑒𝑖𝑠𝑐𝑡) = 𝛼 + 𝛽1𝑅𝑒𝑝𝑢𝑡𝑎𝑡𝑖𝑜𝑛𝑠 + 𝛽2𝐼𝑐𝑓𝑒𝑠𝑖 + 𝛽3(𝑅𝑒𝑝𝑢𝑡𝑎𝑡𝑖𝑜𝑛𝑠 × 𝛿𝑝𝑐)
++ 𝛽4(𝐼𝑐𝑓𝑒𝑠𝑖 × 𝛿𝑝𝑐) + 𝑋𝑖 𝛾 + 𝜀𝑖𝑠𝑐𝑡 
+ 
+Donde 𝑤𝑎𝑔𝑒𝑖𝑠𝑐𝑡 es el salario diario del trabajador i de la universidad s, cohorte c en 
+el año t (en logaritmo natural). 𝑅𝑒𝑝𝑢𝑡𝑎𝑡𝑖𝑜𝑛𝑠 es la reputación de la universidad  s 
+(medida en una escala de 0 -10), 𝐼𝑐𝑓𝑒𝑠𝑖es el puntaje individual del estudiante i en el 
+proceso de admisión universitaria (estandarizado con media 0 y varianza 1) , y 𝛿𝑝𝑐 
+es un indicador de si estudiantes de la y cohorte c  que se graduaron del programa p 
+estuvieron expuestos al examen nacional de egreso.  
+ 
+A continuación, se muestran los resultados presentados por los autores: 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 8 of 10 
+ 
+ 
+Responda las siguientes preguntas (cada pregunta tiene el mismo puntaje): 
+ 
+1. En base a la Tabla de resultados, ¿Cuál es la interpretación correcta del coefi-
+ciente 𝛽3? (Elija solamente una de las siguientes opciones) 
+A. La introducción del examen reduce el retorno a la reputación universitaria 
+en aproximadamente 4.1%. 
+B. El examen reduce el salario promedio en 4.1%. 
+C. El examen elimina completamente el efecto de reputación. 
+D. El examen reduce la reputación de las universidades en 4.1%. 
+2. El coeficiente 𝐼𝑐𝑓𝑒𝑠 × 𝛿𝑝𝑐 = 0.017 implica que: (Elija solamente una de las si-
+guientes opciones): 
+A. El retorno a habilidad individual aumenta después del examen. 
+B. El retorno a habilidad individual disminuye después del examen. 
+C. La habilidad deja de afectar salarios. 
+D. El examen aumenta los salarios en 1,7%. 
+ 
+3. El coeficiente 𝛽3es estadísticamente significativo puesto que el estadístico t aso-
+ciado es aproximadamente (Elija solamente una de las siguientes opciones): 
+ 
+A. 2,8 
+B. 1,2 
+C. 2,4 
+D. 1,5 
+ 
+
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 9 of 10 
+4. Los resultados de la tabla sugieren que, cuando aparece el examen  (Elija sola-
+mente una de las siguientes opciones): 
+A. La eleccio  n de los empleadores depende ma  s de la reputacio  n universitaria 
+B. La eleccio  n de los empleadores depende ma  s de la habilidad individual 
+C. Los salarios dejan de depender de educacio  n 
+D. Las universidades se vuelven irrelevantes 
+5. Suponga que la habilidad (Ability) está positivamente correlacionada con Repu-
+tación. ¿Qué sesgo se esperaría en  el coeficiente 𝛽1estimado con una regresión 
+que omite Ability? (Elija solamente una de las siguientes opciones): 
+ 
+A. Sesgo positivo 
+B. Sesgo negativo 
+C. No hay sesgo ya que reputación captura la habilidad 
+D. Multicolinealidad perfecta 
+ 
+6. ¿Cuál de las siguientes afirmaciones es más consistente con el mecanismo pro-
+puesto por los autores? (Elija solamente una de las siguientes opciones): 
+ 
+A. El examen aumenta la importancia de la reputación universitaria en la de-
+terminación de salarios. 
+B. El examen entrega información adicional sobre la habilidad individual, re-
+duciendo el uso de la reputación universitaria como señal en el mercado la-
+boral. 
+C. El examen elimina completamente la relación entre reputación universitaria 
+y salarios. 
+D. El examen afecta únicamente los salarios de graduados de universidades pú-
+blicas. 
+ 
+7. Suponga que, después de la introducción del examen de egreso, un estudiante 
+asiste a una universidad cuya reputación aumenta de 6 a 7 (manteniendo cons-
+tante su habilidad individual). ¿Qué parámetros necesitaría estimar para evaluar 
+la magnitud de este efecto? (Elija solamente una de las siguientes opciones): 
+ 
+A. 𝛽1 y 𝛽2 
+B. 𝛽2 
+C. 𝛽1 y 𝛽3 
+D. 𝛽4 
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+Page 10 of 10 
+8. El paper explota la introducción gradual del examen para estimar el efecto sobre 
+los retornos a reputación y habilidad. Este diseño empírico corresponde a  (Elija 
+solamente una de las siguientes opciones): 
+A. Regresio  n Discontinua 
+B. Diferencias en Diferencias 
+C. Matching 
+D. Estimacio  n con efectos aleatorios 
+ 
+ 
+ 
+ 

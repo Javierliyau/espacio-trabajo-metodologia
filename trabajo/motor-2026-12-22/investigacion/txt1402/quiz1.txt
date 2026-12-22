@@ -1,0 +1,330 @@
+14.02 - Principles of Macroeconomics 
+Quiz 1 
+Spring 2023 
+ 
+EXAM RULES – READ CAREFULLY: 
+•
+Problem 1 A contains 10 true/false questions about various topics covered in the course so 
+far, Problem 1 B contains a short question about national accounts, and Problem 2 
+contains four parts A,B,C and D about the IS-LM model. This quiz will be graded on a
+100-point scale, according to the breakdown specified below.
+•
+Please write your answer below each question in the space provided, and do not remove 
+the staple.
+•
+Please write your name on every page.
+•
+Read the questions carefully and keep your answers short and to the point. Points will be 
+deducted for ambiguous or illegible answers, while partial credit will be assigned in case of a 
+mistake carried over from earlier to later parts of the same problem.
+•
+For Problem 1 A, you are not required to explain your answers. Explanations will not be 
+taken into consideration when grading.
+•
+You will be asked to draw a graph. Please make sure to always label axes and curves, add 
+arrows to denote shifts in the relevant curves, and mark the axes in the locations 
+corresponding to equilibrium.
+•
+By signing below, you agree to comply with the MIT honor code and one additional rule 
+specific to this quiz: No discussing the quiz with anyone until after the quiz. 
+•
+Good luck!
+NAME: _____________________ 
+MIT ID: _____________________ 
+SIGNATURE: _____________________ 
+NAME: _______________________________________ 
+2 
+Problem 1 [33 Points] 
+A) True or false? [30 Points]
+(Just answer “true” or “false” – no need to provide an explanation.)
+1. [3 points] The unemployment rate is the ratio of the total number of employed people and the
+total population.
+False: The employment rate is the ratio of employed and labor force. 
+2. [3 points] All else equal, if two firms merge, GDP does not change.
+True.
+3. [3 points] At the natural rate of unemployment, the price level equals the expected price level.
+True. 
+4. [3 points] All else equal, if markups rise, then the natural rate of unemployment decreases.
+False: The natural rate rises. 
+5. [3 points] In an open market operation the central bank changes the supply of money by
+buying or selling bonds in the bond market.
+True. 
+6. [3 points] The higher the interest rate, the higher the price of a bond today.
+False: price is lower. 
+7. [3 points] Consider an economy in which there are two firms, a wheat producer that grows
+wheat and a bread company that produces bread. In a given year, their respective input costs
+and sales are:
+Wheat producer 
+Bread company 
+Revenue from sales 
+$300 
+Revenue from sales 
+$500 
+Expenses 
+$250 
+Expenses 
+$450 
+Wages 
+$250 
+Wheat purchases 
+$250 
+Wages  
+$200 
+  d 
+ Profits 
+ 
+ 
+$50 
+Profits 
+$50 
+In this economy, nominal GDP is $100. 
+NAME: _______________________________________ 
+3 
+False. Using e.g. the sum of incomes, GDP is 250 + 200 + 50 + 50 = 550. 
+8. [3 points] The real interest rate is always lower than the nominal interest rate.
+False. Recall the Fisher equation: the real rate equals the nominal rate minus expected inflation.
+The real rate is lower than the nominal rate if expected inflation is positive, but if expected
+inflation is negative (i.e. deflation) then the real rate is higher.
+9. [3 points] Suppose investment is exogenously fixed. All else equal, if saving increases due to a
+decline in autonomous consumption, then equilibrium output must decrease.
+True. 
+10. [3 points] Consider the Basic IS-LM model where investment is exogenously fixed. If the
+marginal propensity to consume out of disposable income is 0.5, then the multiplier is 2.0.
+True. 
+B) Computing Real GDP Growth [3 Points]
+Consider an economy in which there are three goods produced: hamburgers, hand sanitizer. The 
+following table gives the prices and quantities produced of the three goods for 2021 and 2022: 
+2021 
+2022 
+Price Quantity 
+Price Quantity 
+Hand sanitizer 
+1 
+2 
+2 
+4 
+Hamburgers 
+2 
+3 
+4 
+3 
+Compute real GDP for each year, using 2021 as the base year. What’s the growth rate in real 
+GDP between 2021 and 2022? 
+𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃2021(2021) = 1 ∗2 + 2 ∗3 = 2 + 6 = 8
+𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃2022(2021) = 1 ∗4 + 2 ∗3 = 4 + 6 = 10
+The growth rate is 
+𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃2022(2019) −𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃2021(2019)
+𝑅𝑅𝑅𝑅𝑅𝑅𝑃𝑃2021(2019)
+= 10 −8
+8
+= 1/4 
+Problem 2: IS-LM Model [67 points] 
+NAME: _______________________________________ 
+4 
+A) Money Demand [8 points]
+Assume that the demand for money (𝑀𝑀), the sum of currency and transaction balances, in the US 
+can be described by 
+𝑀𝑀= 𝛾𝛾⋅($𝑌𝑌) ⋅(1 −𝑖𝑖) 
+where $𝑌𝑌 is nominal GDP, 𝑖𝑖 is the nominal interest rate, and 𝛾𝛾 is a parameter which shifts the 
+money demand curve. 
+1. [4 points] Explain why this demand function depends on 𝑖𝑖, the nominal interest rate, rather
+than 𝑟𝑟, the real interest rate.
+Money demand depends on the nominal interest rate, because this is the opportunity cost of 
+holding money. 
+2. [4 points] If the supply of money equals $5 trillion, nominal GDP is $10 trillion, 𝛾𝛾= 1, and
+money supply equals money demand, what will the nominal interest rate be?
+5 = 1 ⋅(10) ⋅(1 −𝑖𝑖) 
+⟹0.5 = 1 −𝑖𝑖 
+⟹𝑖𝑖= 0.5 
+B) Shock to Investment in the Basic IS-LM Model [24 points]
+Consider the following IS-LM model: 
+𝑌𝑌= 𝑍𝑍 
+𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺 
+𝐶𝐶= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇)
+𝐼𝐼= 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2𝑟𝑟 
+𝑟𝑟= 𝑖𝑖 
+𝑖𝑖= 𝑖𝑖 
+where 𝐶𝐶 is consumption, 𝐼𝐼 is investment, 𝐺𝐺 is government spending, 𝑇𝑇 is taxes, 𝑖𝑖 is the nominal 
+interest rate, and 𝑟𝑟 is the real interest rate. Initially assume that the central bank sets the nominal 
+interest rate 𝑖𝑖= 𝑖𝑖, and that 𝑇𝑇 and 𝐺𝐺 are exogenous. Note the inflation rate is assumed to be zero, 
+so that the real interest rate equals the nominal interest rate, so 𝑟𝑟= 𝑖𝑖. Parameters (𝑐𝑐0, 𝑐𝑐1, 𝑏𝑏0, 𝑏𝑏1, 𝑏𝑏2) 
+are positive; 𝑐𝑐1, 𝑏𝑏1 < 1; and 𝑐𝑐1 + 𝑏𝑏1 < 1. 
+NAME: _______________________________________ 
+5 
+1. [4 points] Solve for equilibrium output 𝑌𝑌 as a function of the policy variables 𝑖𝑖, 𝐺𝐺, 𝑇𝑇 and the
+various parameters.
+𝑌𝑌= 𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇) + 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2𝑖𝑖+ 𝐺𝐺 
+⟹𝑌𝑌=
+1
+1−𝑐𝑐1−𝑏𝑏1ൣ𝑐𝑐0 + 𝑏𝑏0 −𝑐𝑐1𝑇𝑇−𝑏𝑏2𝑖𝑖+ 𝐺𝐺൧ 
+2. [8 points] Holding all else constant, how much does output change in response to a one unit
+increase in government spending, 𝐺𝐺? Holding all else constant, how much does output change in
+response to a one unit increase in the target interest rate, 𝑖𝑖?
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑑𝑑=
+1
+1−𝑐𝑐1−𝑏𝑏1
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑖𝑖=
+−𝑏𝑏2
+1−𝑐𝑐1−𝑏𝑏1
+3. [8 points] Suppose that investors become more cautious and reduce their investment spending,
+so the intercept term in the investment equation falls from 𝑏𝑏0 to 𝑏𝑏0 −𝛿𝛿, for some 𝛿𝛿> 0.
+How much does output change as a result of this shock to investment? Provide an algebraic answer
+in terms of the various parameters of the economy.
+Graph the IS and LM curves and equilibrium both before and after this shock. Make sure to label
+the axes, the equilibrium level of output before the shock 𝑌𝑌1
+∗, and the equilibrium level of output
+after the shock 𝑌𝑌2
+∗.
+NAME: _______________________________________ 
+6 
+Output changes by −
+𝛿𝛿
+1−𝑐𝑐1−𝑏𝑏1. 
+4. [4 points] Building on part 3, if the government wants to ensure output is unchanged from its
+initial level (𝑌𝑌1
+∗) even though investment has declined, how much should it adjust taxes in response
+to this shock?
+Using our answer to part 1, taxes need to fall by 
+𝛿𝛿
+𝑐𝑐1 to offset the investor caution. 
+C) Taxation and Budget Balance in the Basic IS-LM Model [13 points]
+We now suppose that the government sets a tax schedule given by 𝑇𝑇= 𝑡𝑡0 + 𝑡𝑡1𝑌𝑌, where 𝑡𝑡0 and 𝑡𝑡1 
+are positive parameters. Moreover, assume that the government adjusts government spending 𝐺𝐺 to 
+balance the budget, i.e. the government sets 𝐺𝐺= 𝑇𝑇. In this case our IS-LM model is given by the 
+following system of equations  
+𝑌𝑌= 𝑍𝑍 
+𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺 
+𝐶𝐶= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇)
+NAME: _______________________________________ 
+7 
+𝐼𝐼= 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2𝑖𝑖 
+𝑇𝑇= 𝑡𝑡0 + 𝑡𝑡1𝑌𝑌 
+𝐺𝐺= 𝑇𝑇 
+𝑖𝑖= 𝑖𝑖 
+where 𝐶𝐶 is consumption, 𝐼𝐼 is investment, 𝐺𝐺 is government spending, 𝑇𝑇 is taxes and 𝑖𝑖 is the nominal 
+interest rate. Assume that the central bank sets the nominal interest rate 𝑖𝑖= 𝑖𝑖. The parameters 
+(𝑐𝑐0, 𝑐𝑐1, 𝑏𝑏0, 𝑏𝑏1, 𝑏𝑏2, 𝑡𝑡0, 𝑡𝑡1) are positive, satisfy 𝑐𝑐1, 𝑏𝑏1, 𝑡𝑡1 < 1  and 𝑐𝑐1 + 𝑏𝑏1 + 𝑡𝑡1 < 1 + 𝑐𝑐1𝑡𝑡1. 
+1. [8 points] Solve for equilibrium output Y as a function of 𝑖𝑖 and various parameters.
+𝑌𝑌= 𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇) + 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2𝑖𝑖+ 𝐺𝐺 
+⟹𝑌𝑌=
+1
+1−𝑐𝑐1−𝑏𝑏1ൣ𝑐𝑐0 + 𝑏𝑏0 −𝑐𝑐1𝑇𝑇−𝑏𝑏2𝑖𝑖+ 𝐺𝐺൧ 
+Then using 𝑇𝑇= 𝑡𝑡0 + 𝑡𝑡1𝑌𝑌 and 𝐺𝐺= 𝑇𝑇 we have 
+ 𝑌𝑌=
+1
+1−𝑐𝑐1−𝑏𝑏1ൣ𝑐𝑐0 + 𝑏𝑏0 −𝑐𝑐1𝑡𝑡0 −𝑐𝑐1𝑡𝑡1𝑌𝑌−𝑏𝑏2𝑖𝑖+ 𝑡𝑡0 + 𝑡𝑡1𝑌𝑌൧ 
+Solving for 𝑌𝑌, 
+𝑌𝑌=
+1
+1 −𝑐𝑐1 −𝑏𝑏1 + (𝑐𝑐1 −1)𝑡𝑡1ൣ
+𝑐𝑐0 + 𝑏𝑏0 + (1 −𝑐𝑐1)𝑡𝑡0 −𝑏𝑏2𝑖𝑖൧ 
+2. [5 points] Suppose the government increases 𝑡𝑡0 by one unit. What will be the impact on
+equilibrium output, Y? Does equilibrium output increase? Explain your answer.
+Y changes by 
+1−𝑐𝑐1
+1−𝑐𝑐1−𝑏𝑏1+(𝑐𝑐1−1)𝑡𝑡1. Since 𝑐𝑐1 < 1 and 𝑐𝑐1 + 𝑏𝑏1 + 𝑡𝑡1 < 1 + 𝑐𝑐1𝑡𝑡1 this change is 
+positive.  
+D) Financial Shock in the Extended IS-LM Model [22 points]
+Consider the following extended IS-LM model: 
+𝑌𝑌= 𝑍𝑍 
+𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺 
+𝐶𝐶= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇)
+𝐼𝐼= 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2(𝑖𝑖−𝜋𝜋𝑒𝑒+ 𝑥𝑥)
+𝑖𝑖= 𝑖𝑖 
+where 𝐶𝐶 is consumption, 𝐼𝐼 is investment, 𝐺𝐺 is government spending, 𝑇𝑇 is taxes, 𝑖𝑖 is the nominal 
+interest rate, 𝜋𝜋𝑒𝑒 is expected inflation and 𝑥𝑥 is the risk premium. We assume that the central bank 
+NAME: _______________________________________ 
+8 
+ 
+sets the nominal interest rate 𝑖𝑖= 𝑖𝑖, and that 𝑇𝑇 and 𝐺𝐺 are exogenous. Parameters (𝑐𝑐0, 𝑐𝑐1, 𝑏𝑏0, 𝑏𝑏1, 𝑏𝑏2) 
+are positive and satisfy 𝑐𝑐1 + 𝑏𝑏1 < 1. 
+ 
+1. [4 points] Solve for equilibrium output 𝑌𝑌 as a function of the policy variables 𝑖𝑖, 𝐺𝐺, 𝑇𝑇, expected 
+inflation 𝜋𝜋𝑒𝑒, the risk premium 𝑥𝑥, and the various parameters. 
+ 
+𝑌𝑌= 𝑍𝑍= 𝐶𝐶+ 𝐼𝐼+ 𝐺𝐺= 𝑐𝑐0 + 𝑐𝑐1(𝑌𝑌−𝑇𝑇) + 𝑏𝑏0 + 𝑏𝑏1𝑌𝑌−𝑏𝑏2(𝑖𝑖−𝜋𝜋𝑒𝑒+ 𝑥𝑥) + 𝐺𝐺 
+  
+⟹𝑌𝑌=
+1
+1−𝑐𝑐1−𝑏𝑏1ൣ𝑐𝑐0 + 𝑏𝑏0 −𝑐𝑐1𝑇𝑇−𝑏𝑏2(𝑖𝑖−𝜋𝜋𝑒𝑒+ 𝑥𝑥) + 𝐺𝐺൧ 
+ 
+ 
+2. [6 points] Suppose expected inflation rises by one unit. What is the impact of this change on 
+the equilibrium level of investment? What is the effect on the equilibrium level of 
+consumption? 
+ 
+Using the fact that 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝜋𝜋𝑒𝑒=
+𝑏𝑏2
+1−𝑐𝑐1−𝑏𝑏1,  
+ 
+For investment:  
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝜋𝜋𝑒𝑒= 𝑏𝑏1
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝜋𝜋𝑒𝑒+ 𝑏𝑏2 = 𝑏𝑏1
+𝑏𝑏2
+1−𝑐𝑐1−𝑏𝑏1 + 𝑏𝑏2. 
+For Consumption: 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝜋𝜋𝑒𝑒= 𝑐𝑐1
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝜋𝜋𝑒𝑒= 𝑐𝑐1
+𝑏𝑏2
+1−𝑐𝑐1−𝑏𝑏1. 
+ 
+ 
+ 
+ 
+3. [8 points] Suppose the risk premium 𝑥𝑥 increases by one unit. By how much does aggregate 
+output change? Plot aggregate demand 𝑍𝑍 as a function of 𝑌𝑌 and the equilibrium condition 𝑍𝑍=
+𝑌𝑌 both before and after the shock. Make sure to label the axes, the equilibrium level of output 
+before the shock 𝑌𝑌1
+∗, and the equilibrium level of output after the shock 𝑌𝑌2
+∗. 
+ 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑑𝑑=
+−𝑏𝑏2
+1 −𝑐𝑐1 −𝑏𝑏1
+ 
+NAME: _______________________________________ 
+9 
+ 
+ 
+ 
+ 
+ 
+4. [4 points] Suppose the risk premium 𝑥𝑥 increased by 0.1 units and the nominal interest rate 𝑖𝑖 is 
+equal to 0.01. What problem will the central bank face if it tries to adjust the nominal interest 
+rate 𝑖𝑖 so that this shock has no effect on equilibrium output? Explain briefly why this problem 
+arises.  
+ 
+The central bank would have to decrease the nominal interest rate by 0.1 to keep output 
+unchanged. The central bank would be hitting the zero lower bound. Nominal interest rates 
+cannot go too far below zero because there is an opportunity cost of buying bonds: holding 
+money which has zero return.  
+ 
+ 
+Z=Y 
+Z 
+Y 
+𝑌𝑌1
+∗ 
+𝑌𝑌2
+∗ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+ 
+ 
+ 
+14.02 Principles of Macroeconomics 
+Spring 2023 
+ 
+ 
+ 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.  
+ 

@@ -1,0 +1,48 @@
+{
+ "id": "2026-2-control-2",
+ "evaluacion": "Control 2",
+ "periodo": "2026-2",
+ "retroactiva": false,
+ "resuelta": "2026-12-17T22:12:48",
+ "aciertos": [
+  "A-a",
+  "A-b",
+  "C-a",
+  "C-c",
+  "C-g",
+  "M-a",
+  "M-c",
+  "M-e"
+ ],
+ "nota": "C2 real (10-12, corregido 17-12): C1 Cournot más eficiente (comparación modelos, no predicho como comente aparte); C2 expectativas se cumplen en Cournot (C-g); C3 Cournot n no varía (C-a literal); C4 Stackelberg líder produce menos (C-c literal); A1 cuota vs poder (A-a literal, Lerner); A2 inducción hacia atrás Stackelberg vs Cournot/Bertrand (A-b); M: Q=120-P, C1=10q1, C2=2q2^2, a) Cournot (M-a), b) Stackelberg líder 1 (M-c), costos asimétricos (M-e). Bertrand no salió.",
+ "total": {
+  "n": 20,
+  "aciertos": 8,
+  "brier": 0.17425,
+  "plana": 0.24000000000000005,
+  "encogida": 0.19813750000000002
+ },
+ "bloques": {
+  "comentes": {
+   "n": 8,
+   "aciertos": 3,
+   "brier": 0.199375,
+   "plana": 0.234375,
+   "encogida": 0.2108984375
+  },
+  "analisis": {
+   "n": 5,
+   "aciertos": 2,
+   "brier": 0.131,
+   "plana": 0.24000000000000005,
+   "encogida": 0.17775
+  },
+  "matematico": {
+   "n": 7,
+   "aciertos": 3,
+   "brier": 0.17642857142857143,
+   "plana": 0.24489795918367346,
+   "encogida": 0.19783163265306122
+  }
+ }
+}

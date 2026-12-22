@@ -1,0 +1,69 @@
+{
+ "ramo": "Mate 2",
+ "profesor": null,
+ "universidad": null,
+ "tipo": "Control",
+ "numero": 1,
+ "anio": 2023,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Control de Matemáticas II compuesto por 3 preguntas prácticas de 20 puntos cada una (total 60 puntos, 80 minutos). Evalúa demostración de identidades trigonométricas, cálculo de límites indeterminados con racionalización y límites trigonométricos laterales para determinar la existencia del límite.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "identidades trigonométricas"
+   ],
+   "tipo_pregunta": "demostracion",
+   "dificultad": "baja",
+   "enunciado": "Utilizando identidades trigonométricas pruebe que\n\n$$\\bigl(\\sec(\\alpha)-\\tan(\\alpha)\\bigr)^2=\\frac{1-\\operatorname{sen}(\\alpha)}{1+\\operatorname{sen}(\\alpha)}$$",
+   "pauta": "Tenemos\n\n$$\\bigl(\\sec(\\alpha)-\\tan(\\alpha)\\bigr)^2=\\sec^2(\\alpha)-2\\sec(\\alpha)\\tan(\\alpha)+\\tan^2(\\alpha)\\ \\text{(3 pt)}$$\n$$=\\frac{1}{\\cos^2(\\alpha)}-\\frac{2\\operatorname{sen}(\\alpha)}{\\cos^2(\\alpha)}+\\frac{\\operatorname{sen}^2(\\alpha)}{\\cos^2(\\alpha)}\\ \\text{(3 pt)}$$\n$$=\\frac{1-2\\operatorname{sen}(\\alpha)+\\operatorname{sen}^2(\\alpha)}{\\cos^2(\\alpha)}\\ \\text{(3 pt)}$$\n$$=\\frac{\\bigl(1-\\operatorname{sen}(\\alpha)\\bigr)^2}{1-\\operatorname{sen}^2(\\alpha)}\\ \\text{(3 pt)}$$\n$$=\\frac{\\bigl(1-\\operatorname{sen}(\\alpha)\\bigr)\\bigl(1-\\operatorname{sen}(\\alpha)\\bigr)}{\\bigl(1-\\operatorname{sen}(\\alpha)\\bigr)\\bigl(1+\\operatorname{sen}(\\alpha)\\bigr)}\\ \\text{(3 pt)}$$\n$$=\\frac{1-\\operatorname{sen}(\\alpha)}{1+\\operatorname{sen}(\\alpha)}\\ \\text{(4 pt)}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "límites algebraicos",
+    "racionalización"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Calcular\n\n$$\\lim_{x\\to a}\\frac{\\sqrt{x-b}-\\sqrt{a-b}}{x^2-a^2}$$",
+   "pauta": "En primer lugar si evaluamos:\n\n$$\\lim_{x\\to a}\\frac{\\sqrt{x-b}-\\sqrt{a-b}}{x^2-a^2}=\\frac{\\sqrt{a-b}-\\sqrt{a-b}}{a^2-a^2}=\\frac{0}{0}\\ \\text{(2 pt)}$$\n\nEntonces, resolvemos el límite:\n\n$$\\lim_{x\\to a}\\frac{\\sqrt{x-b}-\\sqrt{a-b}}{x^2-a^2}=\\lim_{x\\to a}\\frac{\\sqrt{x-b}-\\sqrt{a-b}}{x^2-a^2}\\cdot\\frac{\\sqrt{x-b}+\\sqrt{a-b}}{\\sqrt{x-b}+\\sqrt{a-b}}\\ \\text{(3 pt)}$$\n$$=\\lim_{x\\to a}\\frac{(x-b)-(a-b)}{(x-a)(x+a)\\left(\\sqrt{x-b}+\\sqrt{a-b}\\right)}\\ \\text{(3 pt)}$$\n$$=\\lim_{x\\to a}\\frac{(x-a)}{(x-a)(x+a)\\left(\\sqrt{x-b}+\\sqrt{a-b}\\right)}\\ \\text{(4 pt)}$$\n$$=\\frac{1}{2a\\cdot\\left(\\sqrt{a-b}+\\sqrt{a-b}\\right)}\\ \\text{(4 pt)}$$\n$$=\\frac{1}{2a\\cdot2\\sqrt{a-b}}\\ \\text{(2 pt)}$$\n$$=\\frac{1}{4a\\sqrt{a-b}}\\ \\text{(2 pt)}$$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "3",
+   "puntaje": "20 ptos.",
+   "obtenido": null,
+   "temas": [
+    "límites laterales",
+    "límites trigonométricos"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "Dada la función\n\n$$f(x)=\\begin{cases}\\dfrac{\\operatorname{sen}(10x)-\\operatorname{sen}(mx)}{x}, & \\text{si } x<0\\\\[2mm] \\dfrac{2x^2+7}{2}, & \\text{si } x\\ge0\\end{cases}$$\n\nDetermine el valor de $m\\in\\mathbb{R}$, si existe, para que $\\lim_{x\\to0}f$ exista.",
+   "pauta": "Sabemos que para que el límite de $f$ exista en $x=0$, necesitamos que sus límites laterales existan y sean iguales. (3 pt)\n\nAsí, calculamos los límites laterales.\n\nTenemos $\\lim_{x\\to0^+}\\dfrac{2x^2+7}{2}=\\dfrac{7}{2}$. (3 pt)\n\nNotamos que $\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}(10x)-\\operatorname{sen}(nx)}{x}=\\dfrac{0}{0}$ (2 pt), resolvemos el límite:\n\n$$\\lim_{x\\to0^-}\\frac{\\operatorname{sen}(10x)-\\operatorname{sen}(nx)}{x}=\\lim_{x\\to0^-}\\left(\\frac{\\operatorname{sen}(10x)}{x}-\\frac{\\operatorname{sen}(nx)}{x}\\right)=\\lim_{x\\to0^-}\\left(\\frac{\\operatorname{sen}(10x)}{x}\\cdot\\frac{10}{10}-\\frac{\\operatorname{sen}(nx)}{x}\\cdot\\frac{n}{n}\\right)\\ \\text{(3 pt)}$$\n$$=\\lim_{x\\to0^-}\\left(10\\cdot\\frac{\\operatorname{sen}(10x)}{10x}-n\\cdot\\frac{\\operatorname{sen}(nx)}{nx}\\right)\\ \\text{(3 pt)}$$\n$$=10-n\\ \\text{(2 pt)}$$\n\nLuego\n\n$$\\frac{7}{2}=10-n\\iff n=\\frac{13}{2}\\ \\text{(2 pt)}$$\n\nPor lo tanto, para que el límite de $f$ exista, basta con que $n=\\dfrac{13}{2}$. (2 pt)",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Mate 2/Originales/2023-2 Control 1 - sin profesor [ambos].md",
+   "sha1": "918d8b24dc6ddf79c939cd01d770ef164fab14ed",
+   "contenido": "ambos",
+   "original": "2023-2-Control-1.md"
+  }
+ ],
+ "dudas": [
+  "En la pauta de la P3, la variable 'm' del enunciado fue cambiada por 'n' a lo largo de la solución."
+ ],
+ "rendida": false,
+ "ingresado": "2026-10-31",
+ "revisar": false,
+ "id": "mate-2/2023-2-control-1-sin-profesor"
+}

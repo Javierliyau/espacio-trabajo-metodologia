@@ -1,0 +1,543 @@
+6.041/6.431 Spring 2008 Quiz 2 
+Wednesday, April 16, 7:30 - 9:30 PM. 
+SOLUTIONS 
+Name: 
+Recitation Instructor: 
+TA: 
+Question 
+Part 
+Score 
+Out of 
+0 
+3 
+1 
+all 
+36 
+2 
+a 
+4 
+b 
+5 
+c 
+5 
+d 
+8 
+e 
+5 
+f 
+6 
+3 
+a 
+4 
+b 
+6 
+c 
+6 
+d 
+6 
+e 
+6 
+Total 
+100 
+6.041/6.431: 
+• Write your solutions in this quiz packet, only solutions in the quiz packet will be graded. 
+• Question one, multiple choice questions, will receive no partial credit. Partial credit for 
+question two and three will be awarded. 
+• You are allowed 2 two-sided 8.5 by 11 formula sheet plus a calculator. 
+• You have 120 minutes to complete the quiz. 
+• Be neat! You will not get credit if we can’t read it. 
+• We will send out an email with more information on how to obtain your quiz before drop 
+date. 
+Good Luck! 
+• 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+Question 1 
+Multiple choice questions. CLEARLY circle the best answer for each question below. Each question 
+is worth 4 points each, with no partial credit given. 
+a. Let X1, X2, and X3 be independent random variables with the continuous uniform distribution 
+over [0, 1]. Then P(X1 < X2 < X3) = 
+(i) 1/6 
+(ii) 1/3 
+(iii) 1/2 
+(iv) 1/4 
+Solution: To understand the principle, ﬁrst consider a simpler problem with X1 and X2 as given 
+above. Note that P(X1 < X2) + P(X2 < X1) + P(X1 = X2) = 1 since the corresponding events 
+are disjoint and exaust all the possibilities. But P(X1 < X2) = P(X2 < X1) by symmetry. 
+Furthermore, P(X1 = X2) = 0 since the random variables are continuous. Therefore, P(X1 < 
+X2) = 1/2. 
+Analogously, omitting the events with zero probability but making sure to exhaust all other 
+possibilities, we have that P(X1 < X2 < X3) + P(X1 < X3 < X2) + P(X2 < X1 < X3) + 
+P(X2 < X3 < X1) + P(X3 < X1 < X2) + P(X3 < X2 < X1) = 1. And, by symmetry, 
+P(X1 < X2 < X3) = P(X1 < X3 < X2) = P(X2 < X1 < X3) = P(X2 < X3 < X1) = P(X3 < 
+X1 < X2) = P(X3 < X2 < X1). Thus, P(X1 < X2 < X3) = 1/6. 
+b. Let X and Y be two continuous random variables. Then 
+(i) E[XY ] = E[X]E[Y ] 
+(ii) E[X2 + Y 2] = E[X2] + E[Y 2] 
+(iii) fX+Y (x + y) = fX (x)fY (y) 
+(iv) var(X + Y ) = var(X) + var(Y ) 
+Solution: Since X2 and Y 2 are random variables, the result follows by the linearity of expecta­
+tion. 
+c. Suppose X is uniformly distributed over [0, 4] and Y is uniformly distributed over [0, 1]. Assume 
+X and Y are independent. Let Z = X + Y . Then 
+(i) fZ (4.5) = 0 
+(ii) fZ (4.5) = 1/8 
+(iii) fZ (4.5) = 1/4 
+(iv) fZ (4.5) = 1/2 
+Solution: Since X and Y are independent, the result follows by convolution: 
+Z ∞ 
+Z 4 1
+1 
+fZ (4.5) = 
+fX (α)fY (4.5 − α) dα = 
+dα = 
+. 
+−∞ 
+3.5 4
+8 
+Page 3 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+d. For the random variables deﬁned in part (c), P(max(X, Y ) > 3) is equal to 
+(i) 0 
+(ii) 9/4 
+(iii) 3/4 
+(iv) 1/4 
+Solution: Note that P(max(X, Y ) > 3) = 1 − P(max(X, Y ) ≤ 3) = 1 − P({X ≤ 3} ∩{Y ≤
+3}). But, X and Y are independent, so P({X ≤ 3} ∩{Y 
+= P(X ≤ 3)P(Y ≤ 3).
+≤ 3}) 
+Finally, computing the probabilities, we have P(X ≤ 3) = 3/4 and P(X ≤ 3) = 1. Thus, 
+P(max(X, Y ) > 3) = 1 − 3/4 = 1/4. 
+e. Recall the hat problem from lecture: N people put their hats in a closet at the start of a party, 
+where each hat is uniquely identiﬁed. At the end of the party each person randomly selects a hat 
+from the closet. Suppose N is a Poisson random variable with parameter λ. If X is the number 
+of people who pick their own hats, then E[X] is equal to 
+(i) λ 
+(ii) 1/λ2 
+(iii) 1/λ 
+(iv) 1 
+Solution: Let X = X1 + . . . + XN where each Xi is the indicator function such that Xi = 1 
+if the ith person picks their own hat and Xi = 0 otherwise. By the linearity of the expectation, 
+E[X
+N = n] = E[X1 
+N = n] + . . . + E[XN 
+N = n]. But E[Xi 
+N = n] = 1/n for all 
+|
+| 
+|
+|
+i = 1, . . . , n. Thus, E[X
+N = n] = nE[Xi N = n] = 1. Finally, E[X] = E[E[X
+N = n]] = 1. 
+|
+| 
+| 
+f. Suppose X and Y are Poisson random variables with parameters λ1 and λ2 respectively, where 
+X and Y are independent. Deﬁne W = X + Y , then 
+(i) W is Poisson with parameter min(λ1, λ2) 
+(ii) W is Poisson with parameter λ1 + λ2 
+(iii) W may not be Poisson but has mean equal to min(λ1, λ2) 
+(iv) W may not be Poisson but has mean equal to λ1 + λ2 
+Solution: The quickest way to obtain the answer is through transforms: MX (s) = eλ1(es−1) and 
+MY (s) = eλ2(es−1). Since X and Y are independent, we have that MW (s) = eλ1(es−1)eλ2(es−1) = 
+e(λ1+λ2)(es−1), which equals the transform of a Poisson random variable with mean λ1 + λ2. 
+Page 4 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+g. Let X be a random variable whose transform is given by MX (s) = (0.4 + 0.6es)50 . Then 
+(i) P(X = 0) = P(X = 50) 
+(ii) P(X = 51) > 0 
+(iii) P(X = 0) = (0.4)50 
+(iv) P(X = 50) = 0.6 
+Solution: Note that MX (s) is the transform of a binomial random variable X with n = 50 trials 
+and the probability of success p = 0.6. Thus, P(X = 0) = 0.450 . 
+h. Let Xi, i = 1, 2, . . . be independent random variables all distributed according to the PDF 
+fX (x) = x/8 for 0 ≤ x ≤ 4. Let S = 
+1 P100 Xi. Then P(S > 3) is approximately equal
+100 
+i=1 
+to 
+(i) 1 − Φ(5) 
+(ii) Φ(5) 
+µ 5 ¶ 
+(iii) 1 − Φ √
+2 
+µ 5 ¶
+(iv) Φ √
+2 
+1 P100
+Solution: Let S = 100 
+i=1 Yi where Yi is the random variable given by Yi = X1/100. Since 
+Yi are iid, the distribution of S is approximately normal with mean E[S] and variance var(S).
+Ã
+3 − E(S)
+! 
+Thus, P(S > 3) = 1 − P(S ≤ 3) ≈ 1 − Φ 
+. Now,
+p
+var(S) 
+3
+Z 4 x
+x ¯4 
+8
+E[Xi]
+= 
+x dx =
+= 
+8 
+24
+3
+0
+0 
+var(Xi)
+= E[X2] − (E[Xi])2 = 
+Z 
+0
+4 
+x 2 x 
+8 dx − 
+µ
+3
+8¶2 
+= 32 
+x4 ¯4 
+− 
+µ
+3
+8¶2 
+= 9
+8 
+i 
+0 
+Therefore, 
+1
+1 
+E[S]
+= 
+E[Xi] + . . . + 
+E[X100] = 8/3.
+100
+100
+1 
+1
+8
+1 
+var(S) = 
+var(Xi) + . . . + 
+var(Xi) = 
+.
+1002 
+1002 
+9 × 100
+and 
+⎛ 
+3 − 8/3 
+⎞
+µ 5 ¶ 
+P(S > 3) ≈ 1 − Φ ⎝q
+8
+1 
+⎠ = 1 − Φ √
+2 . 
+100
+9 × 
+Page 5 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+i. Let Xi, i = 1, 2, . . . be independent random variables all distributed according to the PDF 
+fX (x) = 1, 0 ≤ x ≤ 1. Deﬁne Yn = X1X2X3 . . . Xn, for some integer n. Then var(Yn) is equal to 
+n
+(i) 12 
+1
+1 
+(ii) 3n − 4n 
+1 
+(iii) 12n 
+1 
+(iv) 12 
+Solution: Since X1, . . . , Xn are independent, we have that E[Yn] = E[X1] × . . . × E[Xn]. Sim­
+ilarly, E[Y 2] = E[X2] × . . . × E[X2]. Since E[Xi] = 1/2 and E[X2] = 1/3 for i = 1, . . . , n, it 
+n 
+1 
+n
+i
+1
+1
+follows that var(Sn) = E[Yn 
+2] − (E[Yn])2 = 
+− 4n .
+3n 
+Question 2 
+Each Mac book has a lifetime that is exponentially distributed with parameter λ. The lifetime of Mac 
+books are independent of each other. Suppose you have two Mac books, which you begin using at the 
+same time. Deﬁne T1 as the time of the ﬁrst laptop failure and T2 as the time of the second laptop 
+failure. 
+a. Compute fT1 (t1). 
+Solution 
+Let M1 be the life time of mac book 1 and M2 the lifetime of mac book 2, where M1 and M2 
+are iid exponential random variables with CDF FM (m) = 1 − e−λm. T1, the time of the ﬁrst mac 
+book failure, is the minimum of M1 and M2. To derive the distribution of T1, we ﬁrst ﬁnd the 
+CDF FT1 (t), and then diﬀerentiate to ﬁnd the PDF fT1 (t). 
+FT1 (t)
+= P (min(M1, M2) < t) 
+=
+1 − P (min(M1, M2) ≥ t) 
+=
+1 − P (M1 ≥ t)P (M2 ≥ t) 
+=
+1 − (1 − FM (t))2 
+=
+1 − e−2λt 
+t ≥ 0 
+Diﬀerentiating FT1 (t) with respect to t yields: 
+fT1 (t) = 2λe−2λt 
+t ≥ 0 
+Page 6 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+b. Let X = T2 − T1. Compute fX|T1 (x|t1). 
+Solution 
+Conditioned on the time of the ﬁrst mac book failure, the time until the other mac book fails 
+is an exponential random variable by the memoryless property. The memoryless property tells 
+us that regardless of the elapsed life time of the mac book, the time until failure has the same 
+exponential CDF. Consequently, 
+fX|T1 (x) = λe−λx 
+x ≥ 0. 
+c. Is X independent of T1? Give a mathematical justiﬁcation for your answer. 
+Solution 
+Since we have shown in 2(c) that fX T1 (x
+t) does not depend on t, X and T1 are independent. 
+|
+| 
+d. Compute fT2 (t2) and E[T2]. 
+Solution 
+The time of the second laptop failure T2 is equal to T1 + X. Since X and T1 were shown to be 
+independent in 2(b), we convolve the densities found in 2(a) and 2(b) to determine fT2 (t). 
+Z ∞
+fT2 (t)
+= 
+fT1 (τ )fX (t − τ)dτ 
+0 
+t 
+= 
+Z 
+2(λ)2 e−2λτ e−λ(t−τ)dτ 
+0 
+t 
+=
+2λe−λt 
+Z 
+λe−λτ dτ 
+0 
+=
+2λe−λt(1 − e−λt) 
+t ≥ 0 
+Also, by the linearity of expectation, we have that E[T2] = E[T1] + E[X] = 2
+1 
+λ + λ 
+1 = 2
+3 
+λ . 
+An equivalent method for solving this problem is to note that T2 is the maximum of M1 and M2, 
+and deriving the distribution of T2 in our standard CDF to PDF method: 
+FT2 (t)
+= P(max(M1, M2) < t) 
+= P(M2 ≤ t)P (M2 ≤ t) 
+= FM (t)2 
+=
+1 − 2e−λt + e−2λt 
+t ≥ 0 
+Diﬀerentiating FT2 (t) with respect to t yields: 
+fT2 (t) = 2λe−λt − 2λe−2λt 
+t ≥ 0 
+which is equivalent to our solution by convolution above. 
+Finally, from the above density we obtain that E[T2] = λ 
+2 − 1 = 3 , which matches our earlier 
+2λ 
+2λ 
+solution. 
+Page 7 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+e. Now suppose you have 100 Mac books, and let Y be the time of the ﬁrst laptop failure. Find the 
+best answer for P(Y < 0.01) 
+Solution 
+Y is equal to the minimum of 100 independent exponential random variables. Following the 
+derivation in (a), we determine by analogy: 
+fY (y) = 100λe−100λy 
+t ≥ 0 
+Integrating over y from 0 to .01, we ﬁnd P(Y < .01) = 1 − e−λ . 
+Your friend, Charlie, loves Mac books so much he buys S new Mac books every day! On any given day 
+S is equally likely to be 4 or 8, and all days are independent from each other. Let S100 be the number 
+of Mac books Charlie buys over the next 100 days. 
+f. (6 pts) Find the best approximation for P(S100 ≤ 608). Express your ﬁnal answer in terms of 
+Φ( ), the CDF of the standard normal. 
+·
+Solution 
+Using the De Moivre - Laplace Approximation to the Binomial, and noting that the step size 
+between values that S can take on is 4, 
+P (S100 ≤ 608) = Φ 
+µ608 + 2 − 100 × 6¶ 
+√100 × 4 
+µ10¶ 
+=
+Φ 20 
+= Φ (.5) 
+Question 3 
+Saif is a well intentioned though slightly indecisive fellow. Every morning he ﬂips a coin to decide 
+where to go. If the coin is heads he drives to the mall, if it comes up tails he volunteers at the local 
+shelter. Saif’s coin is not necessarily fair, rather it possesses a probability of heads equal to q. We do 
+not know q, but we do know it is well-modeled by a random variable Q where the density of Q is 
+(
+2q for 0 ≤ q ≤ 1 
+fQ(q) = 
+0 
+otherwise 
+Assume conditioned on Q each coin ﬂip is independent. Note parts a, b, c, and {d, e} may be answered 
+independent of each other. 
+Page 8 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+a. (4 pts) What’s the probability that Saif goes to the local shelter if he ﬂips the coin once? 
+Solution 
+Let Xi be the outcome of a coin toss on the ith trial, where Xi = 1 if the coin lands ‘heads’, and 
+Xi = 0 if the coin lands ‘tails.’ By the total probability theorem: 
+Z 1 
+P(X1 = 0) = 
+P (X1 = 0 Q = q)f(q)dq 
+0 
+| 
+Z 1 
+= 
+(1 − q)2q dq 
+0 
+1 
+= 3 
+In an attempt to promote virtuous behavior, Saif’s father oﬀers to pay him $4 every day he volunteers 
+at the local shelter. Deﬁne X as Saif’s payout if he ﬂips the coin every morning for the next 30 days. 
+b. Find var(X) 
+Solution Let Yi be a Bernoulli random variable describing the outcome of a coin tossed on 
+morning i. Then, Yi = 1 corresponds to the event that on morning i, Saif goes to the local 
+shelter; Yi = 0 corresponds to the event that on morning i, Saif goes to the mall. Assuming 
+that the coin lands heads with probability q, i.e. that Q = q, we have that P (Yi = 1) = q, and 
+P (Yi = 0) = 1 − q for i = 1, . . . , 30. 
+Saif’s payout for next 30 days is described by random variable X = 4(Y1 + Y2 +
++ Y30).
+· · · 
+var(X) = 16 var(Y1 + Y2 +
++ Y30)
+· · · 
+= 16 var(E[Y1 + Y2 +
++ Y30 Q]) + E[var(Y1 + Y2 +
++ Y30 Q)]
+· · · 
+| 
+· · · 
+| 
+Now note that, conditioned on Q = q, Y1, . . . , Y30 are independent. Thus, var(Y1 +Y2 +
++Y30
+· · ·
+|
+Q) = var(Y1 Q) + . . . + var(Y30 Q). So, 
+|
+| 
+var(X) = 16 var(30Q) + 16 E[var(Y1 Q) + . . . + var(Y30 Q)]
+|
+| 
+= 16 × 302var(Q) + 16 × 30 E[Q(1 − Q)] 
+= 16 × 302(E[Q2] − (E[Q])2) + 16 × 30(E[Q] − E[Q2]) 
+= 16 × 302(1/2 − 4/9) + 16 × 30(2/3 − 1/2) = 880 
+since E[Q] = 
+R
+0
+1 2q2 dq = 2/3 and E[Q2] = 
+R
+0
+1 2q3 dq = 1/2. 
+Page 9 of 10 
+Massachusetts Institute of Technology 
+Department of Electrical Engineering & Computer Science 
+6.041/6.431: Probabilistic Systems Analysis 
+(Spring 2008) 
+Let event B be that Saif goes to the local shelter at least once in k days. 
+c. Find the conditional density of Q given B, fQ B(q)
+|
+Solution 
+By Bayes Rule: 
+fQ B(q)
+= 
+P (B | Q = q)fQ(q) 
+|
+R 
+P (B | Q = q)fQ(q)dq 
+(1 − qk)2q
+= R 1(1 − qk)2q dq 
+0 
+=
+2q(1 − qk)
+0 ≤ q ≤ 1
+1 − 2/(k + 2) 
+While shopping at the mall, Saif gets a call from his sister Mais. They agree to meet at the Coco 
+Cabana Court yard at exactly 1:30PM. Unfortunately Mais arrives Z minutes late, where Z is a 
+continuous uniform random variable from zero to 10 minutes. Saif is furious that Mais has kept him 
+waiting, and demands Mais pay him R dollars, where R = exp(Z + 2). 
+e. Find Saif’s expected payout, E[R]. 
+Solution 
+Z 10 
+E[R]
+= 
+e z+2f(z)dz 
+0 
+2 Z 10 
+e
+= 
+e zdz
+10 0 
+12 
+2 
+= e
+− e
+10 
+f. Find the density of Saif’s payout, fR(r). 
+Solution 
+FR(r)
+= P(e Z+2 ≤ r) 
+= P(Z + 2 ≤ ln(r)) 
+Z ln(r)−2 1 
+= 
+dz
+10
+0 
+ln(r) − 2 
+2 
+12
+= 
+e
+10 
+≤ r ≤ e 
+fR(r) = 10
+1 
+r
+e 2 ≤ r ≤ e 12 
+Page 10 of 10 
+MIT OpenCourseWare 
+http://ocw.mit.edu 
+6.041 / 6.431 Probabilistic Systems Analysis and Applied Probability 
+Fall 2010 
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms. 

@@ -1,0 +1,159 @@
+{
+ "id": "20261029-100429-control-2",
+ "emitida": "2026-10-29T10:04:29",
+ "ramo": "Macroeconomía II",
+ "evaluacion": "Control 2",
+ "tipo": "Control",
+ "numero": "2",
+ "periodo": [
+  2026,
+  2
+ ],
+ "fecha_prueba": "2026-11-02",
+ "fecha_provisional": false,
+ "profesor": "Droller",
+ "version_modelo": "1.0",
+ "parametros": {
+  "version": "1.0",
+  "fecha": "2026-10-04",
+  "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+  "escenarios": {
+   "conservador": {
+    "c0": 8,
+    "c1": 6,
+    "fb": 0.5
+   },
+   "central": {
+    "c0": 4,
+    "c1": 3,
+    "fb": 1.0
+   },
+   "audaz": {
+    "c0": 2,
+    "c1": 1,
+    "fb": 1.5
+   }
+  },
+  "beta": {
+   "clase": 0.5,
+   "dijo": 0.7,
+   "biblio": 0.2,
+   "cercania": 0.3
+  },
+  "vida_media_semestres": 2,
+  "peso_otra_universidad": 0.5,
+  "corridas": 10000,
+  "remuestreos_etiqueta": 40,
+  "dias_cercania": 14
+ },
+ "hash_datos": "8957bb3b6fbcc8ef813ab613c0d9a7e8635f0a9c",
+ "semilla": 7,
+ "corridas": 10000,
+ "alcance": [
+  "U6"
+ ],
+ "origen_alcance": "indicado",
+ "entra": [
+  "U6"
+ ],
+ "no_entra": [],
+ "pruebas_usadas": {
+  "profesor": [],
+  "ramo": []
+ },
+ "n_clases": 1,
+ "fuerza": "débil: sin historia",
+ "sen": {
+  "n_clases": 1,
+  "ultima_clase": null,
+  "tiempo": {
+   "U1": 0.67,
+   "U2": 0.18,
+   "U5": 0.15
+  },
+  "claves": {
+   "U1": 1,
+   "U2": 1,
+   "U5": 0
+  },
+  "ultima": {},
+  "dichos": [
+   {
+    "texto": "Después lo vamos a usar y va a quedar más práctico cuando les pongamos preguntas.",
+    "unidades": [
+     "U1"
+    ],
+    "tipo": "enfasis",
+    "evaluacion": null,
+    "fecha": null
+   }
+  ]
+ },
+ "q_pos": null,
+ "incierto": false,
+ "hash_temario": "42d9d33ec489aa149d8e43dacc2e1ad8e0682302",
+ "platt": null,
+ "por_escenario": {
+  "conservador": {
+   "U6": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  },
+  "central": {
+   "U6": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  },
+  "audaz": {
+   "U6": {
+    "p": 1.0,
+    "e": 100.0,
+    "e_cond": 100.0,
+    "q10": 100.0,
+    "q90": 100.0
+   }
+  }
+ },
+ "pi_central": {
+  "U6": 1.0
+ },
+ "descomposicion_central": [
+  [
+   "programa",
+   {
+    "U6": 1.0
+   }
+  ],
+  [
+   "ramo",
+   {
+    "U6": 1.0
+   }
+  ],
+  [
+   "Droller",
+   {
+    "U6": 1.0
+   }
+  ],
+  [
+   "dijo",
+   {
+    "U6": 1.0
+   }
+  ]
+ ],
+ "factores_central": {
+  "U6": {
+   "dijo": 2.0138
+  }
+ }
+}

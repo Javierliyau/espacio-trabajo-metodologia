@@ -1,0 +1,190 @@
+  
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+   
+  
+ 
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+14.02 - Principles of Macroeconomics 
+Problem Set 4 
+Spring 2023 
+Question 1 - The WS-PS Model [20 Points] 
+Suppose the wage-setting equation is given by: 
+W = P (1 − u) z 
+where z represents unemployment insurance, u represents the unemployment rate and W represents the 
+nominal wage . Suppose the production function is given by Y = N, where N is employment, and the 
+price-setting equation is given by: 
+P = W (1 + m) 
+where m is the markup. 
+1. [6 Points] Explain how the wage-setting equation depends on the price level, the unemployment 
+rate, and the unemployment insurance. Provide the intuition. 
+2. [6 Points] Explain how the price-setting equation depends on the wage and the markup m. Provide 
+the intuition. 
+3. [8 Points] Express both the wage-setting equation and the price-setting equation in terms of the real 
+wage W/P. Find algebraically the natural rate of unemployment, un, by equating the real wage 
+implied by the wage-setting equation with the one implied by the price-setting equation. Does the 
+natural rate of unemployment increase or decrease in the mark-up? Provide intution. 
+1 
+Question 2 - The Phillips Curve (30 points) 
+Consider the WS and PS relations in a dynamic setting where the subscript t represents the year: 
+Wt = Pt
+eF (ut, z) 
+Pt = (1 + m) Wt 
+We shall assume for this question that: 
+F (ut, z) = 1 − αut + z 
+where α captures the strength of the effect of the unemployment rate on the equilibrium wage, and z rep­
+resents the catch-all variable that captures the effect on wages of the policy environment (e.g., minimum 
+wage, employment protection legislation, etc). 
+1. [8 points] Go to the FRED website (link here). Download the data series for median usual weekly 
+earnings for those with less than a high school degree and those with a bachelor’s degree and 
+higher (series LEU0252916700Q and series LEU0252918500Q). Also download the data series for 
+the Consumer Price Index for All Urban Consumers: All Items in US City Average (series CPI­
+AUCSL) since 2007. Calculate the percent change from a year ago at a quarterly frequency for each 
+series and plot them together in one chart. Calculate the average for each of these three series from 
+2007 to 2021. Using these averages, what can you say about wage infation and price infation in 
+the last 15 years? Is there a difference across educational groups? What has happened to the real 
+wage for each of these groups since 2007? 
+2. [8 Points] Use the WS and PS relations shown above, together with the specifcation of the function 
+F, to derive a formula for Pt in terms of Pt
+e , ut and parameters α, m, z. 
+3. [8 Points] Consider the equation you have derived in the previous part, and use it to derive the 
+Phillips Curve 
+πt = πt
+e − α (ut − un) , 
+where we have defned the natural unemployment rate as un = (m+z)/α. 
+Hint: to get started, divide both sides of your equation by Pt−1. Then, use the following facts: 
+Pe
+Pt 
+1 + πt
+t 
+= 1 + πt 
+= 1 + πe 
+≈ 1 + πt − πt
+e − m.
+t
+Pt−1 
+Pt−1 
+(1 + πt
+e) (1 + m) 
+4. [6 points] Go to the FRED website (link here). Download the data series for the Consumer Price 
+Index for All Urban Consumers: All Items in US City Average (series CPIAUCSL) and the rate of 
+unemployment (UNRATE) of the years 2021 and 2022. Compute monthly infation in both years 
+and plot the evolution of monthly infation and the rate of unemployment. What do you observe? 
+Assuming infation expectations were constant, was the rate of unemployment below or above its 
+natural rate? 
+2 
+Question 3 - The IS-LM-PC Model [50 Points] 
+Consider an economy with aggregate demand, 
+Zt = c0 + c1(Yt − T) + b0 + b1Yt − b2rt + G, 
+where t is a time index, Yt is output, T taxes, rt the real interest rate, G government spending and 
+c0, c1b0, b1, b2 are positive constants so that c1 + b1 < 1. Next, consider the Phillps curve, 
+πt − πe = −α (ut − un) ,
+t 
+where α > 0 is a positive parameter, ut is the unemployment rate. The natural rate of unemployment is 
+m+z
+given by un = 
+where m is a markup and z is a catch-all variable that stands for all other variables 
+α 
+that may affect the natural rate of unemployment. 
+The labor force Lt = L is constant and the production function is given by 
+Yt = Nt 
+where the total employment Nt is given by Nt = (1 − ut) · Lt. The variables T, G, m, z, L are all exogenous. 
+Part (a) Equilibrium of the IS-LM-PC Model [30 Points] 
+1. [10 Points] Rewrite the Phillips curve relationship in terms of (Yt − Yn) instead of (ut − un). Cal­
+culate the potential output Yn in terms of exogenous variables/parameters. (Note: unis NOT an 
+exogenous variable) 
+2. [10 Points] Solve for the equilibrium output Yt as a function of rt and other exogenous vari­
+ables/parameters. 
+3. [10 Points] Using the Phillips curve, solve for the natural rate of interest rn associated with the 
+medium-run equilibrium, i.e., the interest rate that achieves Yt − Yn = πt − πe = 0. The answer
+t 
+should be in terms of exogenous variables/parameters. 
+Part (b) The Effects of an Increase in the Price of Oil [20 Points] 
+Remember that the medium run equilibrium is characterized by four conditions: 
+• Output Y equals its potential level Yn 
+• Unemployment rate u equals the natural rate of unemployment un 
+• The real interest rate is equal to the natural rate of interest rn 
+• The expected rate of infation πe is equal to the actual rate of infation π. 
+Using the results in Part (a), answer the following two questions. (provide either a qualitative answer 
+based on economic intuition OR an algebraic derivation using the results in Part (a)) 
+3 
+1. [10 Points] Assume πe = π, i.e., that infation expectations are anchored. Suppose the economy 
+t 
+is initially at the medium-run equilibrium and, suddenly, OPEC succesfully increases oil prices, 
+which can be equivalently seen as an increase in the markup: m increases to m0 (m0 > m). What 
+happens to output and infation in the new short-run equilibrium? What will the central bank do 
+with the real interest rate to reach the new medium-run equilibrium? What will happen with in­
+fation and output along the transition? 
+2. [10 Points] Suppose we had πe = πt−1 instead. How does this affect your answers to the previous 
+t 
+subpoint? What happens with the level of infation in the new medium-run equilibrium? Explain 
+the intuition. 
+4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.02 Principles of Macroeconomics 
+Spring 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

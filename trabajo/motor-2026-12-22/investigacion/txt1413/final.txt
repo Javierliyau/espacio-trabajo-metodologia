@@ -1,0 +1,557 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT 14.13 – Final Exam Spring 2020 
+May 19, 2020 
+• What materials can you use? 
+– You can use slides and notes from lectures, recitations, and psets. You can also use a calculator. 
+– You CANNOT receive help from others while taking the exam (online, in person, or any other way). 
+– You CANNOT try to find answers to the questions online other than the Learning Modules website. 
+– You CANNOT try to find questions or answers online other than looking at existing Piazza posts. 
+– You can ask PRIVATE Piazza questions to clarify things if you think that is important and/or if you face 
+technical diÿculties, but you CANNOT ask public questions on Piazza. 
+– You CANNOT watch lecture videos during the exam. 
+– Support animals are fine! 
+• Honor code: We trust you to follow these rules. Part 4 asks you to type your name as an electronic signature 
+confirming that you followed the rules given above for taking them exam. 
+• While taking this exam, always keep in mind that you are a wonderful person regardless of your answers in 
+this exam. You will pass this class as long as you try your best. 
+• Good luck! 
+1 
+QUESTION 1: True, False, or Uncertain [30] 
+Please answer ALL of the the following fve questions. State whether each of the following statements is true, false, 
+or uncertain. Always explain your answer carefully and concisely. Your score is largely determined by the quality of 
+your explanation. You only need to give the intuition for your answer, not a formal proof. 
+1. (6 points) Market solutions can help people with self-control problems but can also make things worse. 
+2. (6 points) Consider a retail frm whose customers have reference-dependent preferences. A proftable strategy 
+for the frm could be to advertise high prices and then give consumers discounts when they arrive at the store. 
+3. (6 points) The Chetty et al. (2009) paper on salience and taxation discussed in class fnds that consumers are 
+fully attentive to all forms of taxes. 
+4. (6 points) Loewenstein (1987) fnds that survey respondents i) prefer to kiss a movie star in three days rather 
+than now, and ii) prefer to su er a painful electric shock now rather than in one year. These responses can be 
+explained by both discounting and anticipatory utility. 
+5. (6 points) The evidence from Read and Van Leeuwen (1998) supports the idea that participation in commitment 
+devices may depend on the state in which they are o ered. 
+Page 2 
+QUESTION 2: Multiple Choice [30 points] 
+Please answer ALL of the below questions. Each of the following questions has a single correct answer option. Please 
+select one answer option per question. 
+1. (6 points) Which of the following is an example of projection bias? 
+(a) Believing that the 10th coin toss is likely to come up tails because the frst 9 tosses have all come up heads 
+(b) Deciding not to go running on a sunny day because it was rainy and miserable the last time you ran 
+(c) Buying too many groceries (especially potato chips!) when you go shopping on an empty stomach 
+(d) Planning to fnish your problem set three days in advance, then procrastinating it until the last minute 
+2. (6 points) Reference-dependent preferences can explain why investors 
+(a) exhibit delayed reactions to relevant market news 
+(b) never save for retirement 
+(c) hold stocks that have increased in value above the purchase price and sell stocks that have decreased in 
+value below the purchase price 
+(d) sell stocks that have increased in value above the purchase price and hold stocks that have decreased in 
+value below the purchase price 
+3. (6 points) Madrian and Shea (2001) study 401(k) savings behavior among employees of a large company. They 
+fnd that 
+(a) Default enrollment in the 401(k) plan signifcantly increases 401(k) participation rates 
+(b) Default enrollment in the 401(k) plan has no e ect on 401(k) participation rates 
+(c) Financial education signifcantly increases 401(k) participation rates 
+(d) Increases in the employer’s matching contribution rate signifcantly increase 401(k) participation rates 
+4. (6 points) An Expected Utility Maximizer with Constant Relative Risk Aversion (CRRA) preferences 
+(a) is risk neutral 
+(b) has preferences that are consistent with the fnding in Kahneman and Tversky (1989) that people appear 
+to be loss averse 
+(c) mispredicts utility from uncertain situations 
+(d) wants to invest a constant share of wealth in risky assets, irrespective of their level of wealth 
+5. (6 points) Which of the following is an example of the Gambler’s Fallacy? 
+(a) A woman rolls a fair die twice. It turns up six both times. She thinks the probability of a six on the next 
+roll is 1
+6 . 
+(b) A basketball player performed extremely well in the frst half of the game. The crowd thinks “today is his 
+day” and believes he’s certain to perform well in the second half. 
+(c) A man sees four tosses of a fair coin all turn up heads. He concludes the ffth is almost certain to be a tail 
+because it would be extremely unlikely for fve out of fve tosses to be heads. 
+(d) A test for a rare disease is 95% accurate. A woman gets a positive test result and concludes the probability 
+that she has the disease is 95%. 
+Page 3 
+PART 3, QUESTION 1: Reference Dependence [30 Points] 
+Please make sure to explain your answers in this section carefully and concisely. Do not simply write an answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+Maddie has reference-dependent preferences over the number of cups of co ee she consumes in a day and the 
+amount of money she has available for other food and drink for the day. Her daily utility over co ee and money 
+takes the form 
+u(cc −rc) + v(cm −rm) 
+where cc is the number of cups of co ee she consumes, cm the amount of money she has for other food and drink, rc 
+her reference point for co ee, and rm her reference point for money. 
+u(x) takes the form 
+8 
+>
+>
+>
+>
+< 
+>
+>
+>
+>
+: 
+−10 if x ≤ −2 
+−6 
+if x = −1 
+0 
+if x = 0 
+3 
+if x = 1 
+4 
+if x ≥ 2 
+u(x) = 
+and v(x) takes the form 
+ˆ 
+v(x) = 
+x 
+if x ≥ 0 
+2x if x < 0 
+Maddie does not have equipment to make co ee at home so she buys co ee from a shop nearby, which charges 
+$2.50 per cup. Maddie does not like old co ee so she consumes any cup she purchases immediately and never saves 
+it for later. 
+She has gotten into a routine of consuming two cups of co ee a day. She has a total of $25 to spend on food and 
+drink per day, so consuming two cups a day gives her $20 to spend on other food and drink. 
+1. (5 points) First interpret Maddie’s preferences. Does she exhibit loss aversion? Does she exhibit diminishing 
+sensitivity? Why might we expect her to have rc = 2 and rm = 20? 
+2. (5 points) Assume rc = 2 and rm = 20. Suppose Maddie has had 2 cups of co ee one day. Alex is stopping by 
+the co ee shop and asks Maddie if she would like him to pick up a co ee for her (for which she would need to 
+reimburse him the price of $2.50). Assuming Maddie considers only her utility of that particular day (i.e. she 
+ignores any e ects on her future utility), what is the maximum price Maddie is willing to pay for another cup of 
+co ee? Will she accept Alex’s o er? 
+3. (5 points) On another day, Maddie buys her second cup just as the shop is closing for the day. On her way out, 
+she runs into Will, who arrived at the shop to buy a co ee just a minute after it closed. Will decides to try to 
+buy the cup Maddie just bought from her at price p. For what range of prices will Maddie accept Will’s o er? 
+(Continue to assume that rc = 2 and rm = 20; also assume there is no other way for Maddie to buy co ee on 
+that day.) Explain why your answer is di erent from your answer to the previous question. 
+4. (5 points) In the week before her dissertation was due (i.e. last week!), Maddie’s need for co ee changed and 
+she began drinking three cups a day. Explain why one might expect her reference points to adjust to rc = 3 and 
+rm = 17.50 by the end of this week. 
+5. (5 points) Assume we now have rc = 3 and rm = 17.50. Frank becomes concerned that Maddie is consuming 
+too much co ee. He forbids her from going to the co ee shop but o ers her the following deal: she can pay him 
+$2.50 to buy her a cup for the frst two cups he buys, but she must pay him $q > $2.50 for the third cup and he 
+Page 4 
+will not let her have any more than three cups. What is the minimum value of q that Frank must set to ensure 
+that Maddie consumes only two cups a day? 
+6. (5 points) Frank implements the policy, with a q in the range you identifed in the previous part, for one month. 
+After that, he removes the policy, allowing Maddie to buy as many cups a day at $2.50 as she would like. Is 
+is possible that when given free reign after a month of the policy, Maddie would choose to consume two rather 
+than three cups a day? 
+Page 5 
+PART 3, QUESTION 2: The Better is the Enemy of the Good [30 points] 
+Please make sure to explain your answers in this section carefully and concisely. Do not simply write an answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+Jacqueline, Jared, and Drew are students in 14.13: 
+• The fnal exam is happening two days from now, at date t = 3. They can decide whether to prepare for the 
+exam today (t = 1) OR tomorrow (t = 2). It is useless to prepare more than once. 
+• Today (t = 1) they can decide to work hard (instantaneous utility u1 = −c2), work moderately hard (instan­
+taneous utility u1 = −c1), or not work at all (instantaneous utility u1 = 0). 
+• Tomorrow (t = 2), if they have not worked yet, they will have the same menu but because of stress, instantaneous 
+utility from working hard will be u2 = −c2 −k2, from working moderately will be u2 = −c1 −k1 and from not 
+working u2 = 0. 
+• Finally, on exam day, they will derive instantaneous utility u3 = Y2 if they worked hard in t = 1 or t = 2, 
+u3 = Y1 if they worked moderately in either t = 1 or t = 2, and u3 = 0 if they did not work at all. 
+• We assume that c2 > c1, k2 ≥ k1, Y2 ≥ Y1. 
+Each student’s utility function is as follows: 
+3
+X 
+δ˝−t 
+Ut = ut + 
+u˝ for 1 ≤ t ≤ 2 
+(1) 
+˝=t+1 
+1. (2 points) Briefy explain this utility function. What do the parameters   and δ measure? What do we typically 
+assume about these parameters? 
+In the rest of the problem, we always assume δ = 1 and  < 1, so that the utility function becomes: 
+3
+X 
+Ut = ut + 
+u˝ for 1 ≤ t ≤ 2 
+(2) 
+˝=t+1 
+2. (2 points) Briefy explain the assumptions c2 > c1, k2 ≥ k1, Y2 ≥ Y1. 
+3. (3 points) Let’s frst consider Drew, who only cares about passing the exam (so that Y1 > 0) but does not care 
+at all about doing really well (Y2 = Y1). Given the latter assumption, show that Drew will never work hard or 
+consider doing so. 
+4. (3 points) Let’s assume that Drew is fully sophisticated about his present bias (  
+ˆ =  ). Assume that c1 + k1 < 
+ Y1. Derive the threshold k1 
+∗ (as a function of parameters c1 and  ) such that if k1 > k1 
+∗ , Drew will work today. 
+Do not worry about the knife-edge case k1 = k1 
+∗ . When will he work (if at all) if k1 < k1 
+∗ ? 
+5. (3 points) How would your answers to the previous question change if Drew was fully naive (  
+ˆ = 1), but with 
+the same true  ? 
+Page 6 
+6. (3 points) Jared is fully sophisticated and, just like Drew, does not care about his grades (he only wants to pass 
+the class), i.e. Y2 = Y1. Jared’s utility parameters satisfy the following assumptions: 
+c1 > Y1 −k1 
+(3) 
+c1 < Y1 −k1 
+(4) 
+c1 < Y1 
+(5) 
+  
+c1 >
+k1 
+(6) 
+1 −  
+What will be Jared’s work decisions in period 1 and 2? 
+7. (3 points) Now we assume that Jared is fully naive but maintain all the parametric assumptions on his utility 
+from the previous question. How does your answer to the previous question change? 
+8. (5 points) Now consider Jacqueline, who cares a lot about her grades (we relax the assumption that Y2 = Y1) 
+and is fully naive about her present bias. We assume that Jacqueline’s utility parameters verify the following 
+inequalities: 
+c1 + k1 < Y1 
+(7) 
+c1 < (c1 + k1) 
+(8) 
+c2 > (c2 + k2) 
+(9) 
+c2 + k2 −c1 −k1 < Y2 −Y1 
+(10) 
+c2 + k2 −c1 −k1 > (Y2 −Y1) 
+(11) 
+c2 −c1 < (Y2 −Y1) 
+(12) 
+What will be Jacqueline’s level of work, and when will she be working, if at all? 
+9. (3 points) What would be Jacqueline’s decisions if she did not care about her grade (Y2 = Y1) but otherwise 
+had the same preferences as in the previous question? i.e.: 
+c1 + k1 < Y1 
+(13) 
+c1 < (c1 + k1) 
+(14) 
+10. (3 points) We defne Jacqueline’s welfare for a given path of decisions as W = u1 + u2 + u3. 
+Compare Jacqueline’s welfare in the two previous questions. Comment. Is Jacqueline better or worse o  when 
+she cares about her grades than when she does not? Why? 
+Page 7 
+PART 3, QUESTION 3: Beliefs and Studying Behavior [30 points] 
+Please make sure to explain your answers in this section carefully and concisely. Do not simply write an answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+Harry is studying for his last fnal exam, which takes place tomorrow. Today, he believes he will pass with 
+probability p and fail with probability 1 −p. Harry’s utility tomorrow if he passes is 10 and 0 otherwise. His long– 
+term daily discount factor is δ 2 (0, 1) and his short-term daily discount factor is   2 [0, 1]. That is, his expected 
+utility today is 
+ δ · 10p. 
+1. (5 points) Suppose Harry can study for his exam. Studying costs  > 0 today, and increases his chance of 
+passing tomorrow to (1 + θ)p, where θ > 0. Give a condition (in terms of  , δ, p,  , and θ) that characterizes 
+when Harry will study for his exam. 
+2. (5 points) Suppose Harry does not study for his exam. Provide at least two economic reasons why he might not 
+be studying (using the parameters from the previous questions). 
+For the rest of this problem, suppose Harry is anxious about his performance. Specifcally, his quality of sleep 
+tonight depends on his beliefs about how well he will do tomorrow on his exam (but sleep does not directly a ect 
+his performance). His (expected) utility is now 
+f(p) + δ · 10p. 
+The better Harry thinks he will do, the better he sleeps, so f(p) is strictly increasing in p. In particular, 
+f(p) = ln p. 
+3. (5 points) Show that if Harry studied for the exam in part 1, then he will also study now. 
+4. (5 points) We now further explain the origins of p. The exam is “hard,” with probability 1 −q, or “easy” with 
+probability q. Harry knows he will pass the easy exam (i.e., he will pass the easy exam with probability 1), but 
+will have more trouble passing the hard exam (he passes with probability ˆp 2 (0, p)). In particular, 
+p = q · 1 + (1 −q) · p. 
+ˆ
+Suppose Harry has lost his books and cannot study no matter what. Harry has a friend, Hermione, who knows 
+(don’t ask how) whether the exam is hard or easy. 
+Hermione is going to text Harry today with news of whether tomorrow’s exam is hard or easy. Will this text 
+message make Harry better o  (in terms of expected utility)? 
+5. (5 points) A mysterious stranger has found and returned Harry’s books. Studying still costs  . It has no beneft 
+when the exam is easy, but changes Harry’s probability of passing when the exam is hard from ˆp to (1 + θˆ)ˆp, 
+where θ 
+ˆ > θ satisfes (1 + θ)p = q + (1 −q)ˆp(1 + θˆ). 
+Suppose that if Harry did not know Hermione, and therefore wouldn’t receive a text from her, he would study 
+for the exam. 
+When does Hermione’s text to Harry increase Harry’s expected utility? (I.e., for which parameter values?) When 
+does the text reduce Harry’s expected utility? 
+6. (5 points) Suppose the setup is as in part 5, except that Harry would NOT study if he didn’t receive a text from 
+Hermione. When does Hermione’s text to Harry increase Harry’s expected utility? When does the text reduce 
+Harry’s expected utility? 
+Page 8 
+PART 3, QUESTION 4: Are Your TAs Altruistic? [30 points] 
+Please make sure to explain your answers in this section carefully and concisely. Do not simply write an answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+After taking 14.13, you become interested in understanding the extent to which your team of TAs has social pref­
+erences. Casual observation suggests the TAs are all very nice. However, you decide to study this more rigorously, 
+by having your TAs play a series of lab experiment games to determine the extent to which each of them are altruistic. 
+In all of the lab experiment games, the TAs split 1kg of apples according to various rules. 
+You know that Aaron and Alex have preferences with the following form: 
+(
+1/2
+1/2 
+ˆsx 
+s + (1 −ˆs)x 
+o 
+if xs ≥ xo 
+us(xs, xo) = 
+1/2
+1/2 
+˙sx 
+s + (1 −˙s)x 
+o 
+if xs < xo 
+where xs is the kilograms of apples that Aaron or Alex get for themselves and xo is the kilograms of apples that the 
+other TA in the game gets. 
+1. (3 points) Suppose that, for Aaron, ˆs = ˙s = .5. Describe Aaron’s preferences. How does Aaron’s marginal 
+utility of apples change in the kilograms of apples that Aaron gets? 
+2. (3 points) Suppose that Aaron and Alex play a game where Aaron chooses how much each person gets and Alex 
+makes no choice. Solve for Aaron’s choices of (distributing 1kg of apples between) xs and xo. 
+3. (3 points) Suppose now that Alex chooses how much each person gets and Aaron makes no choice. Suppose 
+that, for Alex, ˆs = ˙s = 1. Describe Alex’s preferences and solve for Alex’s choices of xs and xo. 
+4. (3 points) Suppose that the game is changed. First, Alex makes Aaron an o er under which Alex will get xs 
+and Aaron will get xo. Then Aaron chooses to accept or reject the o er. If Aaron accepts, then Alex gets xs 
+and Aaron gets xo. If Aaron rejects, then Alex and Aaron both get nothing. 
+Suppose that Alex believes that Aaron will reject any o er with xo < 0.5. What will Alex choose as his o er for 
+xs and xo? What is the intuition for how Alex makes his choice? 
+5. (3 points) Suppose that the format of the game is the same as in Part 4, but Aaron makes the o er and Alex 
+accepts or rejects. 
+Also suppose that Aaron believes that Alex will reject any o er lower than $0.5. What will Aaron choose as his 
+o er for xs and xo? 
+6. (4 points) Do Aaron and Alex make di erent choices when making o ers in Part 4 and Part 5? Could we 
+distinguish Aaron and Alex’s preferences using the games from Part 4 and Part 5 only? Would having data from 
+the games from Parts 2 and 3 help us distinguish Aaron and Alex’s preferences? Why? 
+7. (4 points) Suppose that Will has preferences with the following form: 
+(
+P
+P 
+1/2
+1/2 
+uW (xW , xA, xa, xM, xP ) = 
+ˆW x 
+W + (1 −ˆW ) P 
+j2{A,a,M,P } x 
+j 
+if xW ≥ P 
+j6=W xj 
+1/2
+1/2 
+˙W x 
+W + (1 −˙W )
+j2{A,a,M,P } x 
+j 
+if xW < 
+j6=W xj 
+where xW is the kilograms of apples that Will gets and xj (j 6= W) is the kilograms of apples that TA j gets. 
+Suppose that Will and Maddie play a game where Will chooses how much to keep for himself xW and how much 
+to give to Maddie xM and Maddie makes no choice. 
+Page 9 
+After the game, Will can give some apples to Aaron xA, Alex xa, or Pierre–Luc xP (with xA + xa + xP ≤ xW ). 
+Will keeps x ˜ = xW −xA −xa −xP . 
+W 
+Suppose Will has ˆW = ˙W = .5. What will Will choose for xW and xM in the game? What will Will keep x ˜
+W 
+at the end of the day? 
+8. (4 points) Suppose we incorrectly assumed that Will had preferences with the following form: 
+(
+1/2
+1/2 
+ˆW x 
+W + (1 −ˆW )x 
+M 
+if xW ≥ xM 
+uW (xW , xA, xa, xM, xP ) = 
+1/2
+1/2 
+˙W x 
++ (1 −˙W )x 
+if xW < xM 
+W
+M 
+Suppose that we only see how much Will gave to Maddie (and that we assume that Will gives no apples to 
+Aaron, Alex, or Pierre-Luc). Show that we would infer ˆW = 2/3 from Will’s choice (of xW and xM) that you 
+solved for in Part 7. 
+9. (3 points) Describe, in words, what it means when to infer that Will has ˆW = 2/3 as opposed to ˆW = 1/2. 
+Explain why the conclusions from Part 8 make sense if we only see how much Will gave to Maddie (and assume 
+he gives nothing to the other TAs). 
+Page 10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.13: Psychology and Economics 
+Spring 2020 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

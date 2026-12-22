@@ -1,0 +1,6 @@
+26 pruebas 10 cursos; con practica 13
+uniforme           LOCO brier 0.1952 cuad 0.1858 | con practica 0.1816 0.1554 | {'lam': 1.0, 'lamf': 1.0, 'a': 0, 'wh': 0.0, 'wp': 0.0, 'eps': 0.05, 'kap': 150, 'nf': 1.2, 'ne': 0.7}
+tiempo             LOCO brier 0.1922 cuad 0.1711 | con practica 0.1781 0.1520 | {'lam': 1.0, 'lamf': 1.0, 'a': 1, 'wh': 0.0, 'wp': 0.0, 'eps': 0.2, 'kap': 20, 'nf': 1.7, 'ne': 0.7}
+tiempo+recencia    LOCO brier 0.1139 cuad 0.1007 | con practica 0.0803 0.0769 | {'lam': 0, 'lamf': 0.2, 'a': 0.75, 'wh': 0.0, 'wp': 0.0, 'eps': 0.05, 'kap': 150, 'nf': 2.4, 'ne': 0.7}
++tareas            LOCO brier 0.1106 cuad 0.1031 | con practica 0.0840 0.0766 | {'lam': 0, 'lamf': 0.2, 'a': 0.75, 'wh': 0.15, 'wp': 0.0, 'eps': 0.02, 'kap': 150, 'nf': 2.4, 'ne': 0.7}
++practica          LOCO brier 0.1214 cuad 0.0972 | con practica 0.0878 0.0595 | {'lam': 0, 'lamf': 0.2, 'a': 0.75, 'wh': 0.15, 'wp': 0.5, 'eps': 0.02, 'kap': 150, 'nf': 2.4, 'ne': 0.7}

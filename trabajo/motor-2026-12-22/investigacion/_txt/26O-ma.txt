@@ -1,0 +1,486 @@
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 1 of 11 
+INGENIERÍA COMERCIAL 
+MACROECONOMÍA 
+ 
+Sección I Verdadero y Falso 30 minutos 
+Sección II Ensayo 30 minutos 
+Sección III Modelo 40 minutos 
+Total  100 minutos 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Cada respuesta correcta vale 1 punto y cada respuesta 
+incorrecta resta 1 punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+PREGUNTA 1 
+ 
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+a) La sobreacumulación de deuda pública en países desarrollados en las últimas décadas 
+es consistente con un manejo eficiente de la deuda (de acuerdo con la teoría normativa 
+neoclásica). 
+ 
+b) Una reducción transitoria de impuestos financiada con deuda es siempre una manera 
+efectiva de generar una expansión de la demanda agregada. 
+ 
+c) La deuda pública en Chile se ha más que duplicado en la última década, llegando 
+aproximadamente a 43% del PIB en 2025. Este aumento significativo de la deuda 
+pública no implica necesariamente un problema de sostenibilidad en el largo plazo. 
+ 
+d) Los controles de capital que limitan el nivel de endeudamiento de un país constituyen 
+una herramienta efectiva para reducir el déficit de la cuenta corriente. 
+ 
+SOLUCIÓN: 
+ 
+a) Falso. La teoría normativa neoclásica plantea que la deuda pública debe actuar como 
+un instrumento que permita suavizar las distorsiones generadas por los impuestos a lo 
+largo del ciclo económico (anticíclica). Por lo tanto, no debería esperarse una 
+sobreacumulación sostenida de deuda a lo largo del tiempo. 
+ 
+b) Falso. Si los agentes anticipan que el alza transitoria de deuda será financiada con 
+alzas futuras de impuestos, ahorrarán el ingreso adicional derivado de la reducción 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 2 of 11 
+impositiva. En este caso, no se genera ningún efecto sobre la demanda agregada 
+(Equivalencia Ricardiana). 
+ 
+c) Verdadero. Si la tasa de crecimiento futura del país es mayor que la tasa de interés 
+real (y el déficit primario se mantiene bajo control), la deuda puede seguir siendo 
+sostenible en el largo plazo. 
+ 
+d) Falso. El límite de endeudamiento es efectivo siempre y cuando imponga una 
+restricción activa sobre la economía. Por ejemplo, si el nivel de endeudamiento de 
+equilibrio es menor que el establecido por el control de capital, dicho control no 
+afectará el déficit de la cuenta corriente. 
+  
+ 
+PREGUNTA 2 
+ 
+Considere que la economía chilena produce fruta y un agregado de bienes que llamaremos 
+manufacturas. Estos bienes se producen de acuerdo con  las siguientes funciones de 
+producción: 
+ 
+Fruta:    𝑄𝐹 = 2(𝐿𝑓
+2 + 𝑇) 
+Manufacturas:   𝑄𝑀 = (𝐿𝑚
+2 ∗ 𝐾) 
+ 
+Donde 𝐿 = 𝐿𝑓 + 𝐿𝑚 es la dotación total de trabajo, T es tierra y K es capital, cuyas 
+dotaciones son 100 (trabajadores), 100 (hectáreas de tierra) y 98 (unidades de capital ). 
+Asuma que Chile es relativamente abundante en tierra comparada con el resto del mundo.  
+ 
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+a) En este contexto, si Chile  se abre al comercio  y los precios de los bienes son 𝑃𝑓 =
+𝑃𝑚 = 1, el salario en Chile es w=400. 
+ 
+b) Si Chile se abre al comercio, el precio relativo de la fruta se reduce. 
+ 
+c) Si Chile se cierra al comercio, el empleo en el sector manufacturero aumenta. 
+ 
+d) Si Chile se abre al comercio, el salario real no cambia. 
+ 
+SOLUCIÓN:  
+ 
+a) Falso.  
+ 
+En equilibrio ambos sectores pagan el mismo salario 
+ 
+w = PF *PmgLF = 1*4LF = PM PmgLM = 1*2LMK = 2LM*98=196LM 
+LF = 49LM 
+  
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 3 of 11 
+Pero LF + LM = 100 
+ 
+ 50LM = 100   LM = 2 y LF = 98  w = 392 
+ 
+b) Falso. Aumenta el precio relativo de la fruta. Chile es relativamente abundante en el 
+bien que se produce con el factor específico tierra.  
+ 
+c) Verdadero. Si se cierra aumenta el precio relativo de manufacturas y por los tanto la 
+producción y el empleo en manufacturas. 
+ 
+d) Falso. El efecto es ambiguo en el precio real del factor variable. Se reduce en términos 
+de fruta, pero aumenta en términos de manufacturas.   
+ 
+PREGUNTA 3 
+ 
+Evalúe la veracidad de las siguientes afirmaciones:  
+ 
+a) Un aumento en las expectativas inflacionarias (en el nivel de precios esperado), no 
+tendrá ningún efecto sobre la economía en el presente. Sólo cuando estas expectativas 
+se materialicen en el futuro tendrá un efecto.  
+ 
+b) En una economía que tiene un tipo de cambio fijo no existe política macroeconómica 
+alguna que le permita enfrentar situaciones adversas como una caída en el crecimiento 
+de sus socios comerciales. 
+ 
+c) Un aumento en el ingreso corriente siempre genera un aumento en el ahorro de los 
+hogares por el deseo intrínseco de estos a suavizar consumo.  
+ 
+d) Considere el modelo IS -LM con gasto público dado e impuestos de suma alzada  𝑇 
+independiente del nivel de ingresos. Asuma la función de consumo keynesiana tradi-
+cional: 𝐶 =  𝐶̅ + 𝑐(𝑌 − 𝑇), donde 𝐶̅ > 0; 0 < 𝑐 < 1 y (𝑌 − 𝑇) es el ingreso disponi-
+ble. En este caso, el multiplicador del gasto público es idéntico al multiplicador de los 
+impuestos y al multiplicador de presupuesto equilibrado.   
+ 
+SOLUCIÓN:   
+ 
+a) Falso. A los trabajadores les preocupa el poder adquisitivo de sus salarios. Por eso 
+cuando se fijan salarios, éstos dependen de los precios esperados. Un aumento en los 
+precios esperados incrementa la demanda por mayores salarios hoy. Por otra parte, 
+las empresa s fijan precios estableciendo un “margen” por sobre los costos de 
+producción (que incluyen los salarios). Si los salarios suben, suben los costos de 
+producción y por lo tanto suben los precios. Combinando ambas relaciones obtenemos 
+que un aumento en el nivel de precios esperado se traspasa a un mayor nivel de precios 
+hoy.   
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 4 of 11 
+b) Falso. Un país que utiliza un tipo de cambio fijo pierde su política monetaria como 
+instrumento de estabilización macroeconómica (la tasa de interés local se rige por la 
+tasa de interés que fija la autoridad monetaria del país al cual se ancló la moneda 
+local). Si existe una caída en el crecimiento de los socios comerciales de un país que 
+implementa un tipo de cambio fijo, puede implementar una política fiscal expansiva 
+para reducir el impacto en la actividad económica local.   
+ 
+c) Falso. Si los agentes están restringidos hoy en su acceso al crédito y desean 
+endeudarse, pero no pueden, un aumento en el ingreso corriente puede aumentar 1 a 
+1 el consumo hoy.  
+ 
+d) Falso. 𝑌 = 𝐶̅ + 𝑐(𝑌 − 𝑇) + 𝐺 + 𝐼. El multiplicador del gasto de gobierno es igual a 
+(
+1
+1−𝑐). El multiplicador de los impuestos es (
+−𝑐
+1−𝑐) y el multiplicador del presupuesto 
+equilibrado es 1.     
+ 
+ 
+ 
+ 
+  
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 5 of 11 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+3,000 caracteres (aproximadamente 600 palabras).  
+ 
+TEMA 1: Shocks de precios de petróleo y economía chilena 
+ 
+El precio del petróleo ha experimentado un fuerte aumento en l as últimas semanas, 
+producto del conflicto bélico en Medio Oriente. Las perspectivas apuntan a que el 
+aumento en el precio del petróleo sería transitorio. Escriba un ensayo donde discuta los 
+efectos esperados sobre variables económicas claves de la economía chilena, como por 
+ejemplo la cuenta corriente, la inflación y la actividad económica. Se espera que discuta 
+los mecanismos a través de los cuales este incremento del precio del petróleo afecta a la 
+economía chilena y las diferencias en los efectos esperados si el aumento en el precio de 
+petróleo fuese permanente en lugar de transitorio. 
+ 
+SOLUCIÓN:   
+ 
+(25%) Chile es un importador neto de petróleo. Por lo tanto, el aumento en el precio del 
+petróleo es un shock negativo de términos de intercambio para el país. Adicionalmente, 
+dada su duración inicial, éste sería un shock transitorio de términos de interca mbio. Un 
+shock negativo y transitorio de términos de intercambio reduce el ingreso disponible del 
+país de manera transitoria. Los agentes económicos buscarían suavizar el efecto de este 
+shock sobre su consumo. Lo anterior implica que el consumo caería menos que el ingreso 
+nacional por lo que se generaría un déficit en la cuenta corriente.  
+ 
+(10%) Un aumento en el precio del petróleo generaría una mayor inflación y menor 
+actividad.  
+ 
+(20%) Al aumentar los costos marginales de producir, dado que el petróleo es un insumo 
+en los procesos productivos, genera una caída en la oferta agregada de la economía. Lo 
+anterior genera una caída en la actividad y un aumento en los precios que tiende a  
+aumentar la inflación. Hay también efectos directos del mayor precio del petróleo sobre 
+la gasolina.  
+ 
+(20%) Respecto de la demanda agregada de la economía, un mayor precio del petróleo 
+reduce el poder adquisitivo tal como fue discutido anteriormente. Y, por lo tanto, reduce 
+la demanda por todos los bienes consumidos.  
+ 
+(25%) Si el shock de precio de petróleo es permanente, su efecto sobre la cuenta corriente 
+es menor por cuanto los hogares reducen su consumo de manera permanente y en una 
+cantidad similar a la pérdida en ingreso. En consecuencia, a través de este canal, e l 
+impacto sobre la actividad es mayor (mayor caída de la actividad) y su impacto sobre la 
+inflación es menor (mayor contracción de la demanda agregada).  
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 6 of 11 
+TEMA 2: Sorpresas inflacionarias en Estados Unidos y las economías 
+emergentes 
+ 
+El más reciente registro inflacionario para Estados Unidos estuvo por sobre lo esperado 
+por el mercado  (lo que esperaban los analistas de mercado en dicha economía) . La 
+variación anual del índice de precios al consumidor de la economía estadounidense fue 
+de 2,8%, por sobre el 2,6% esperado por el mercado (considere que la meta de inflación 
+de la Reserva Federal es de 2%). Este ya es el segundo registro consecutivo que sorprende 
+al alza a los analistas de mercado. Lo anterior se da en un contexto en el que la actividad 
+económica en Estados Unidos ha venido exhibiendo un desempeño mejor al esperado.  
+ 
+Escriba un ensayo en el que d iscuta un potencial factor que podría ser la causa de  la 
+situación macroeconómica en Estados Unidos  descrita previamente y reflexione sobre 
+cuál podría ser el potencial curso de acción a implementar por parte de la Reserva Federal. 
+Refiérase también al efecto de las potenciales acciones de la Reserva Federal sobre las 
+condiciones financieras globales, el tipo de cambio y la tasa de interés de un país 
+emergente y discuta de que podrían depender esos efectos.  
+ 
+SOLUCIÓN:   
+ 
+(25%) Una sorpresa inflacionaria junto con una sorpresa al alza en actividad apuntan a 
+factores de demanda que pueden estar presionando la demanda agregada al alza. Lo 
+anterior puede ser el resultado de una política fiscal más expansiva, mejores perspectivas 
+hacia adelante que estén empujando la inversión y el consumo a modo de ejemplo.  
+ 
+(25%) Una inflación más alta que lo esperado y que pueda desviar a la inflación de su 
+meta de manera más persistente puede llevar a la Reserva Federal a incrementar la tasa 
+de interés (o tener una política monetaria más contractiva/menos expansiva que lo 
+considerado previamente).  
+ 
+(10%) Un aumento en las tasas de interés en EEUU generaría condiciones financieras 
+internacionales menos favorables (sube la tasa de interés internacional). Lo anterior 
+ocurre porque EEUU es una economía grande.  
+ 
+(20%) Una mayor tasa de interés en Estados Unidos tiende a depreciar a las monedas de 
+países emergentes (paridad descubierta de tasa de interés).  
+ 
+(20%) Mientras más flexible es el régimen cambiario mayor es dicha depreciación y 
+menor es el efecto en las tasas de interés locales (del país emergente). Mientras menos 
+flexible es el régimen cambiario, el tipo de cambio se deprecia menos y la tasa de interés 
+local (en emergentes) sube.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 7 of 11 
+SECCIÓN III: MODELO (40 MINUTOS) 
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo. 
+ 
+Modelo 1: Teórico 
+ 
+Considere un individuo que vive por tres periodos: juventud (𝑡 =  1), adultez (𝑡 =  2) y 
+vejez (𝑡 =  3). El individuo recibe ingresos únicamente en los dos primeros periodos y 
+no posee activos al comienzo de su juventud. Durante su juventud y adultez, su ingreso 
+está dado por: 𝑦(𝑡)  =  𝛼 +  𝛽 · 𝑡, donde 𝛼 >  0 y 𝛽 >  0 son parámetros fijos del 
+modelo. En el periodo 3 el individuo se jubila y financia su consumo utilizando sus 
+ahorros. La tasa de interés es igual a cero y los agentes no descuentan el futuro. 
+ 
+Responda las siguientes preguntas: 
+ 
+1. (5 puntos) La evolución del ingreso a lo largo del tiempo está dada por  (elige sola-
+mente una de las siguientes opciones): 
+ 
+A. 𝑦(1)  =  𝛼 +  𝛽, 𝑦(2)  =  𝛼 +  2𝛽, 𝑦(3)  =  𝛼 +  3𝛽 
+B. 𝑦(1)  =  𝛼 +  𝛽, 𝑦(2)  =  𝛼 +  2𝛽, 𝑦(3)  =  0 
+C. 𝑦(1)  =  𝛼 +  𝛽, 𝑦(2)  =  2𝛼 +  2𝛽, 𝑦(3)  =  0 
+D. 𝑦(1) =  𝛼 +  𝛽, 𝑦(2) =  2𝛼 +  𝛽, 𝑦(3) = 0  
+ 
+ 
+2.  (5 puntos) Suponga que el individuo desea mantener un nivel de consumo estable 
+(constante) a lo largo de su vida en base a los ingresos acumulados  durante toda su 
+vida. Dicho nivel de consumo ( c̄ ) está dado por (elige solamente una  de las 
+siguientes opciones): 
+ 
+A. 𝑐  =  𝛼 +  (3/2)𝛽 
+B. 𝑐  =  𝛼 +  2𝛽 
+C. 𝑐  =  (2/3)𝛼 +  𝛽 
+D. 𝑐  =  (3/2)𝛼 +  3𝛽 
+ 
+3.  (5 puntos) Dado el nivel de consumo 𝑐 , la evolución del ahorro (𝑠(𝑡)) está dada por 
+(elige solamente una de las siguientes opciones): 
+ 
+A. 𝑠(1)  =  (1/3)𝛼, 𝑠(2)  =  (1/3)𝛼 +  𝛽, 𝑠(3)  =  −(2/3)𝛼 −  𝛽 
+B. 𝑠(1)  =  (1/3)𝛼, 𝑠(2)  =  (1/3)𝛼 +  𝛽, 𝑠(3)  =  0 
+C. 𝑠(1)  =  −(1/2)𝛽, 𝑠(2)  =  (1/2)𝛽, 𝑠(3)  =  0 
+D. 𝑠(1)  =  −(1/2)𝛽, 𝑠(2)  =  (1/2)𝛽, 𝑠(3)  =  −𝛼 −  (3/2)𝛽 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 8 of 11 
+4. (5 puntos) Dado el nivel de consumo c̄ , la evolución del nivel de activos 𝑎(𝑡) (donde 
+𝑎(𝑡) es el nivel de activos al final del periodo) está dada por (elige solamente una de 
+las siguientes opciones): 
+ 
+A. 𝑎(1)  =  (1/3)𝛼, 𝑎(2)  =  (2/3)𝛼 +  𝛽, 𝑎(3)  =  0 
+B. 𝑎(1)  =  0, 𝑎(2)  =  (1/3)𝛼, 𝑎(3)  =  0 
+C. 𝑎(1)  =  0, 𝑎(2)  =  (2/3)𝛼 +  𝛽, 𝑎(3)  =  0 
+D. 𝑎(1)  =  (1/3)𝛼, 𝑎(2)  =  (1/3)𝛼 +  𝛽, 𝑎(3)  =  (2/3)𝛼 +  𝛽 
+ 
+5.  (10 puntos) Suponga que 𝛽 =  2𝛼 y que el individuo posee una propensión marginal 
+al consumo igual a 1. En respuesta a este problema, el Gobierno introduce un sistema 
+de pensiones con ahorro forzoso. En particular, durante su juventud y adultez, el 
+individuo está obligado a ahorrar un po rcentaje 𝜏 ∈  [0%, 100%] de su ingreso. El 
+monto acumulado durante los dos primeros periodos es utilizado para financiar una 
+pensión para su vejez. ¿Cuál es el valor de 𝜏 que garantiza al individuo una pensión 
+igual a 𝛼 durante su vejez? (elige solamente una de las siguientes opciones): 
+ 
+A. 𝜏 = 33% 
+B. 𝜏 = 14.5% 
+C. 𝜏 = 12.5% 
+D. 𝜏 = 25% 
+ 
+ 
+6. (10 puntos) Considere el mismo escenario de la pregunta anterior, pero suponga que 
+el monto ahorrado para la vejez es invertido en fondos de pensiones que entregan un 
+retorno final del 25%. ¿Cuál es el valor de 𝜏 que garantiza al individuo una pensión 
+igual a 𝛼 durante su vejez (elige solamente una de las siguientes opciones): 
+ 
+A. 𝜏 = 33%. 
+B. 𝜏 = 26% 
+C. 𝜏 = 10% 
+D. 𝜏 = 25% 
+ 
+SOLUCIÓN:   
+ 
+1. B. 𝑦(1)  =  𝛼 +  𝛽, 𝑦(2)  =  𝛼 +  2𝛽, 𝑦(3)  =  0 
+ 
+2. C. 𝑐  =  (2/3)𝛼 +  𝛽. Nótese que: 𝑐  =  (2𝛼 +  3𝛽)/3 =  (2/3)𝛼 +  𝛽. 
+ 
+3. A. 𝑠(1)  =  (1/3)𝛼, 𝑠(2)  =  (1/3)𝛼 +  𝛽, 𝑠(3)  =  −(2/3)𝛼 −  𝛽. Nótese que: 
+𝑠(1)  =  𝑦(1)  −  𝑐  =  𝛼 +  𝛽 −  ((2/3)𝛼 +  𝛽), 𝑠(2)  =  𝑦(2)  −  𝑐  =  𝛼 +
+ 2𝛽 − ((2/3)𝛼 +  𝛽)  𝑦  𝑠(3)  =  𝑦(3)  −  𝑐  =  0 −  ((2/3)𝛼 +  𝛽) 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 9 of 11 
+4. A.  𝑎(1)  =  (1/3)𝛼, 𝑎(2)  =  (2/3)𝛼 +  𝛽, 𝑎(3)  =  0. Nótese que: 𝑎(1)  =  0 +
+ 𝑠(1)  =  (1/3)𝛼, 𝑎(2)  =  𝑎(1)  +  𝑠(2)  =  (1/3)𝛼 +  (1/3)𝛼 +  𝛽 =  (2/
+3)𝛼 +  𝛽, 𝑎(3)  =  𝑎(2) +  𝑠(3)  =  (2/3)𝛼 +  𝛽 −  ((2/3)𝛼 +  𝛽)  =  0. 
+ 
+5. C. 𝜏 =  12.5%. El porcentaje de ahorro forzoso τ satisface: (𝛼 +  𝛽 +  𝛼 +
+ 2𝛽)𝜏 =  𝛼  ⟹   8𝛼𝜏 =  𝛼  ⟹   𝜏 =  1/8. 
+ 
+6. C. 𝜏 =  10%. El porcentaje de ahorro forzoso τ satisface : (𝛼 +  𝛽 +  𝛼 +  2𝛽)𝜏 ·
+ (10/8)  =  𝛼  ⟹   10𝛼𝜏 =  𝛼  ⟹   𝜏 =  1/10. 
+ 
+ 
+  
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 10 of 11 
+Modelo 2: Empírico 
+ 
+Un investigador plantea estimar la siguiente ecuación para testear que el crecimiento del 
+empleo en las firmas exportadoras es afectado más positivamente por aumentos en el TCR 
+(tipo de cambio real) que el empleo en las firmas no exportadoras. El investigador estima 
+la siguiente ecuación: 
+ 
+𝑑𝑙𝑜𝑔𝑌𝑖𝑡 = 𝛼𝑖 + 𝛼𝑡 + β𝐸𝑥𝑝𝑖𝑡−1 + 𝜎𝑑𝑙𝑜𝑔𝑇𝐶𝑅𝑡𝐸𝑥𝑝𝑖𝑡−1 + 𝜕𝑋𝑖𝑡 + 𝜀𝑖𝑡 
+ 
+Donde 𝑑𝑙𝑜𝑔𝑌𝑖𝑡 es la tasa de crecimiento del empleo entre t-1 y t, 𝑑𝑙𝑜𝑔𝑇𝐶𝑅𝑡 es la variación 
+del tipo de cambio real, 𝐸𝑥𝑝𝑖𝑡−1 es una dummy que indica si la firma es exportadora, los 
+parámetros alfas son un conjunto de efectos fijos por firma y año.  𝑋𝑖𝑡 es un vector de 
+controles que varían en el tiempo y que incluyen una dummy que indica si la firma es de 
+propiedad extranjera, la productividad de la firma, y la edad de la firma (ambos medidos 
+en logaritmo).  
+ 
+1. (10 puntos) Si el TCR favorece el crecimiento de l empleo en las  empresas 
+exportadoras, entonces (elige solamente una de las siguientes opciones):  
+ 
+A. β<σ 
+B. β y σ son positivos 
+C. σ>0 
+D. a y c 
+ 
+2. (10 puntos) Dado que las empresas extranjeras pueden acceder al crédito de sus casas 
+matrices, se argumenta que responderían en mayor medida a cambios en el TCR que 
+las firmas domésticas. Para analizar esta hipótesis usted (elige solamente una de las 
+siguientes opciones): 
+ 
+A. Se fija en el signo del parámetro asociado a firmas extranjeras 
+B. Incluye una interacción entre la dummy para firmas extranjeras y TCR 
+C. Incluye una interacción entre la dummy para firmas extranjeras y la dummy 
+para exportadoras 
+D. Estima el modelo solo para firmas extranjeras  y se fija en el parámetro del 
+TCR 
+ 
+ 
+3. (10 puntos) Un colega le comenta que la teoría sugiere que las firmas más productivas 
+son más sensibles a las fluctuaciones cambiarias ¿Usted qué opina? (elige solamente 
+una de las siguientes opciones): 
+ 
+A. No es un problema en la estimación porque incluye productividad entre los 
+regresores.  
+B. No es un problema en la estimación porque incluye efectos fijos por firma.  
+C. Tiene un problema de variable omitida que sesga los parámetros estimados. 
+D. A y B 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Otoño 2026 
+ 
+ 
+Page 11 of 11 
+4. (10 puntos) Otro colega la comenta que el TCR ti ene efectos rezagados en el 
+crecimiento de las empresas. Esto lo puede analizar de la siguiente manera  (elige 
+solamente una de las siguientes opciones): 
+ 
+A. Incluir rezagos de la variable de productividad 
+B. Incluir rezagos de la dummy de exportadoras 
+C. Incluir rezagos del TCR interactuado con la dummy de exportadoras 
+D. Dejando la variable dependiente en niveles en vez de logaritmo. 
+ 
+SOLUCIÓN:   
+ 
+1. C. σ>0, es la derivada del crecimiento del empleo respecto al TCR multiplicada 
+por la dummy exportadora. Debe ser positiva. 
+ 
+2. B. el parámetro de la interacción mide el impacto diferencial del TCR en firmas 
+extranjeras 
+ 
+3. C. Omite la interacción entre TCR y productividad 
+ 
+4. C. El coeficiente asociado a la interacción rezagada nos permite ver efectos diná-
+micos. 
+ 

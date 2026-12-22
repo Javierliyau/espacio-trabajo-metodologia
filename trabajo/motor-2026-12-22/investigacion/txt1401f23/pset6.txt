@@ -1,0 +1,398 @@
+14.01 Problem Set 6 
+SOLUTIONS 
+November 18, 2023 
+1 
+True, False, or Uncertain? (20 Points) 
+1. (5 Points) For a worker, if a rise in wages yields a lower choice of leisure that proves leisure is an inferior 
+good. 
+Solution: False. If the income eﬀect is small then leisure can be an inferior good but labor supply depend 
+positively on wages. 
+2. (5 Points) Policy interventions such as price controls can improve eﬃciency when markets are not competitive. 
+Solution: True. For example, in a typical monopolistic market, a price ceiling can eﬀectively restore perfect 
+competition price and decrease deadweight loss. 
+3. (5 Points) In a two-period intertemporal consumption model where consumption in both periods is a normal 
+good, an increase in the interest rate leads to an increase in consumption in period 1 of a utility maximizing 
+household. 
+Solution: Uncertain. It depends on the relative strength of the substitution eﬀect vs the income eﬀect. 
+4. (5 Points) Consider a monopsonist who only hires labor to produce a certain good. His marginal cost curve 
+is always below the labor supply curve. 
+Solution: False. Under monopsony, the ﬁrm internalizes that their hiring decisions aﬀects wages. In particu­
+lar, the more labor they hire the higher the wages. Then, their marginal cost of labor will be above the labor 
+supply curve. 
+2 
+Monopsony and Labor Supply (45 Points) 
+Consider a small town where there is only one employer: a coal mine. Since the owner of the mine is the sole 
+employer of this town they have monopsony power. The market for coal is competitive, so the mine takes the price 
+of coal p as given. We normalize the price of coal to one. 
+Suppose that the workers in this town have identical preferences over consumption and labor, which yields the 
+aggregate labor supply 
+θ
+L = w 
+where w are wages, i.e. the cost of labor. There are N identical workers in this town. Suppose the coal mine has 
+the following production function: 
+√ 
+F (L) = A
+L 
+where A is constant, and recall that the ﬁrm takes the price of coal p = 1 as given. 
+1. (5 Points) Suppose the ﬁrm behaved competitively in the labor market, what is the equilibrium wage and 
+labor? 
+Solution: 
+If the ﬁrm behaved competitively then from the ﬁrm’s problem 
+1 
+θ 
+1 
+1 
+2 
+
+ 
+L ∗ 
+A 
++ 
+= 
+2 
+1 
+θ 
+1 
+θ 
+1 
+2 
+
+ 
+A 
++
+∗ 
+w = 
+2 
+1 AL−
+1
+1 = w = L 
+=⇒
+2
+θ 
+2 
+1 
+Now suppose from now on that the coal mine internalizes that its hiring decisions aﬀect wages. When the coal mine 
+behaves like a monopsonist it solves 
+max π = F (L) − w(L) × L 
+where F (L) is the production function and w(L) is the inverse labor supply 
+2. (5 Points) Derive an expression for the ﬁrm’s marginal cost of labor, and compare it with the case when the 
+ﬁrm takes wages as given. Provide an economic intuition. 
+Solution: The monopsonist’s marginal cost of labor is given by 
+ 
+
+
+ 
+dw 
+dw L 
+1 
+w + 
+L = w 1 + 
+= w 1 + 
+dL
+dL w 
+θ 
+dw 
+dw
+In the ﬁrm behaved competitively then 
+= 0. Now 
+> 0 because the ﬁrm knows that to hire more
+dL 
+dL 
+workers they need to increase wages. 
+3. (5 Points) From the ﬁrm’s optimality condition, derive a markdown relationship between the marginal product 
+of labor and the wage. Markdown means that the ﬁrm’s marginal product of labor will be above the wage. 
+How does the markdown depend on the elasticity of labor supply? Provide an economic intuition. 
+Solution: In an optimum the marginal product of labor is equal to the marginal cost of labor. In this case: 
+
+ 
+1 
+MPL = 1 + 
+w 
+θ 
+and the markdown is 1 
+θ , which depends negatively on the elasticity of labor. If labor is more elastic then the 
+ﬁrm knows that small movements in the wage will have a large impact on labor supply, so the markdown will 
+be smaller. 
+4. (10 Points) What is the equilibrium wage? Compare it with the case where the coal mine behaves competi­
+tively and provide an economic intuition for the diﬀerence. How does the equilibrium wage depend on θ and 
+A? Provide an economic intuition. 
+Solution: From the markdown condition: 
+
+ 
+1 
+θ 
+1 
+1 
+2 
+
+ 
+LM 
+θ
+A 
++ 
+= 
+θ + 1 2 
+1 
+θ 
+1 
+θ 
+1 
+2 
+
+ 
+θ
+A 
++
+M 
+w 
+= 
+θ + 1 2 
+1 
+1 
+= 1 + 
+w =⇒
+AL−1 
+2 
+2 
+θ 
+Notice that both equilibrium wages and labor are smaller. Intuitively, the employer internalizes that by 
+reducing employment they are also reducing their marginal costs. If A is higher then both increase because 
+the marginal product of labor increases and therefore workers are more productive and will be paid more. 
+2 
+5. (10 Points) Draw in a general graph (that is, not only for the functional form assumptions of this exercise) 
+with labeled axes the labor supply curve, the marginal product of labor, and the ﬁrm’s marginal cost. Show 
+the equilibrium labor and wage when the labor market is competitive and under monopsony. Are there any 
+losses in eﬃciency due to monopsony? If so, show them in the graph and provide an economic intuition. 
+Solution: 
+w 
+∗ 
+w 
+M
+w 
+L 
+MP L 
+w(L) 
+L∗ 
+LM 
+MCL 
+The area shaded in red represents the loss in eﬃciency due to the monopsony power. There are workers whose 
+value added is larger than their cost who are not hired because the ﬁrm wants to decrease wages. 
+6. (5 Points) Consider a government trying to set a minimum wage to maximize total surplus in the labor 
+market. What minimum wage should it set? 
+Solution: The government should try to set a minimum wage equal to the equilibrium wage under competitive 
+markets. 
+7. (5 Points) True or False? Provide an economic intuition: a minimum wage always reduces employment. 
+Solution: False. In the case of monopsony, a minimum wage increases employment. 
+3 
+Labor Supply(35 Points) 
+Suppose that workers in Cambridge have identical preferences over consumption an leisure, given by 
+U(c, l) = log c + log l 
+Where c is consumption, and l is leisure. We normalize a worker’s total hours to one. Let p denote the price of the 
+consumption good and w denote the wage. Cambridge workers get a welfare transfer from the government equal to 
+p × T . 
+1. (5 Points) Write down and graph the worker’s budget constraint. 
+Solution: 
+pc = w(1 − l) + pT 
+2. (5 Points) Find the optimal level of consumption and hours of work for a worker in Cambridge, as a function 
+of w, p and T . 
+Solution: At optimium: 
+MUc 
+MUl 
+= 
+p
+w 
+pc = lw 
+3 
+c 
+T + w 
+p 
+T 
+l 
+With the budget constraint: 
+w(1 − l) + pT = lw 
+which gives: 
+pT + w 
+l = 
+2w 
+w − pT
+h = 1 − l = 
+2w 
+pT + w 
+c = 
+2p 
+We still need to check that this is on the interior. 
+pT + w 
+l ≤ 1 ⇐⇒ 
+≤ 1 ⇐⇒ pT ≤ w 
+2w 
+. If this is not fulﬁlled, then l = 1 and c = T . 
+3. (5 Points) How does the worker labor supply depend the welfare transfer T ? Provide an economic intuition 
+Solution: The worker’s labor supply decreases as T increases. Increasing T increases the worker’s wealth, 
+which has a positive income eﬀect on leisure since it is a normal good but has no substitution eﬀect. Therefore, 
+hours worked decreases. 
+4. (5 Points) How does an increase in wages impact the labor supply compared to a decrease in prices? Provide 
+an economic intuition. 
+w
+Solution: They have the similar eﬀect. The worker only cares about their real wage, that is p , because they 
+care about how much they can consume given a certain wage. 
+5. (10 Points) Suppose initially T = 0, w = 1 and p = 1 and suddenly wages increase to w0 = 2. Calculate the 
+worker’s optimal choice of consumption and leisure before and after the change in wages. In a graph, show 
+how we can decompose this change into a substitution and income eﬀect, and provide an economic intuition 
+of both eﬀects. You are not required to quantify the size of the income and substitution eﬀects. 
+1
+Solution: The choice of leisure is the same before and after the change, l = 2 . 
+Substitution eﬀect: As wage increases, the opportunity cost of leisure increases and the worker chooses to 
+work more. Income eﬀect: As wage increases, the worker is relatively wealthier and consumes more leisure (a 
+normal good). These eﬀects cancel out for this utility function. 
+For consumption, c = w/2. So before, c = 1/2 and after, c = 1. This is because the substitution and income 
+eﬀect are both acting in the same direction. 
+Graphically 
+1 
+4 
+c 
+0
+w 
+w 
+0c 
+c 
+1 
+l
+w 
+A 
+C 
+B 
+• Substitution eﬀect: A → B 
+• Income eﬀect: B → C 
+Suppose from now on that T = 0, p = 1, and there are N identical workers in Cambridge, and labor demand is 
+given by 
+L = N − w 
+6. (5 Points) Find the equilibrium wage and aggregate labor. How do they depend on the quantity of workers, 
+N? Provide an economic intuition. 
+1 
+N 
+Solution: Each worker always supplies 
+hours of labor (from previous parts) so the aggregate labor is 
+. 
+2
+2 
+N 
+Plugging this equilibrium quantity to the labor demand, we ﬁnd w =
+. 
+2 
+Both vary linearly with N. This is expected for the aggregate labor since the labor supply is perfectly inelastic. 
+The wage also varies linearly with N since the labor demand is always constant, so an increase in N must be 
+accompanied by an increase in w. 
+4 
+Intertemporal Consumption (30 Points) 
+Consider a two-period model of consumption choice by an individual. Suppose she receives an income I1 in the 
+ﬁrst period and I2 in the second period (in addition to her savings). Let c1 denote this individual’s consumption in 
+period one and c2 her consumption in period two. The interest rate is r, so if she receives 1 + r dollars in period 
+two for every dollar saved in period one. Assume that the price of consumption in both periods is equal to one. 
+1. (5 Points) Let s denote this consumer’s savings in period one. Write down the consumer’s budget constraint 
+in period one and period two, and combine them to obtain the intertemporal budget constraint. Draw the 
+intertemporal budget constraint in a graph with c1 on the x axis and c2 on the y axis. 
+Solution: The per-period budget constraints are 
+c1 + s =I1c2 = I2 + (1 + r)s 
+The intertemporal budget constraint is 
+c2 
+I2 
+c1 +
+= I1 + 
+1 + r 
+1 + r 
+2. (5 Points) Does an increase in the interest rate make this consumer richer or poorer? Provide an economic 
+intuition. 
+Solution: An increase in the interest rate makes this consumer poorer because it reduces the present value 
+of future income. Now, a dollar in the second period is worth less from a period-one perspective. 
+5 
+c2 
+(1 + r) I1 + I2 
+I2 
+c1
+I1 + 1+r 
+Suppose this consumer’s preferences are given by 
+U(c1, c2) = log c1 + β log c2 
+where β ∈ (0, 1) is the discount factor, which represents that consumers do not like postponing consumption. From 
+now on, assume I2 = 0. 
+3. (5 Points) Write down the consumer’s intertemporal choice problem, and solve for the optimal choice of c1 
+and c2. 
+Solution: The consumer’s problem is 
+max U(c1, c2) = log c1 + β log c2 
+subject to 
+c2 
+c1 +
+= I1
+1 + r 
+The optimality condition is 
+dU 
+dc1 
+c2
+MRS = − 
+= − 
+= −(1 + r) =⇒ c2 = β(1 + r)c1
+dU 
+βc1
+dc2 
+Into the intertemporal budget constraint 
+1 
+c1 = 
+I1
+1 + β 
+β(1 + r) 
+c2 = 
+I1
+1 + β 
+4. (10 Points) Now suppose the interest rate r increases to r0 . How does this consumer’s choices change? Provide 
+an economic intuition. In the same graph, draw the intertemporal budget constraint, the indiﬀerence curve 
+tangent to the budget constraint and show the consumer’s optimal choices. Plot the new budget constraint 
+and the indiﬀerence curve that is tangent to the new budget constraint, as well as the consumer’s new choices. 
+Solution: Consumption on period one does not change, and consumption on period two increases. Intuitively: 
+since I2 = 0 then a change in the interest rate does not aﬀect the present value of income. Thus, a change 
+in the interest rate is only a change in the relative price of consumption on the second period, which now 
+becomes relatively cheaper. From the substitution eﬀect the consumer substitutes from consumption in period 
+one to consumption in period two by increasing their savings. From the income eﬀect it consumes more of 
+both goods because their purchasing power increased. If we add both eﬀects, they cancel out for consumption 
+on the ﬁrst period and increase consumption on the second period. 
+6 
+c2 
+(1 + r0) I1 
+(1 + r) I1 
+0c2 
+c2 
+c1
+I1 
+c2
+5. (5 Points) Using the consumer’s optimal choices, ﬁnd an expression for consumption growth, that is 
+, as a 
+c1 
+function of the interest rate r and the discount factor β. When is consumption growing? That is, provide a 
+condition so that c2 > 1. Provide an economic intuition. 
+c1 
+Solution: Consumption growth is given by 
+c2 = β(1 + r) 
+c1 
+Notice that if β(1 + r) > 1 then consumption grows over time. Intuitively, β represents how much this 
+consumer dislikes postponing consumption, whereas 1+r is how much the market is willing to pay to postpone 
+consumption. If the market is willing to pay more than the consumer’s dislike, then they will choose to 
+postpone consumption and there will be positive growth. 
+c1 
+7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.01 Principles of Microeconomics 
+Fall 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

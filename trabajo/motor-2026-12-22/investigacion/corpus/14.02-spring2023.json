@@ -1,71 +1,64 @@
 {
  "curso": "14.02",
  "semestre": "Spring 2023",
- "profesor": "No verificado",
+ "profesor": "Ricardo Caballero",
  "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/",
  "area": "macro",
  "sesiones_total": 25,
  "unidades": [
   {
    "id": "U1",
-   "nombre": "Introducción y conceptos de cuentas nacionales",
+   "nombre": "Economic measurement and basic concepts",
    "orden": 1,
    "sesion_ini": 1,
    "sesion_fin": 2
   },
   {
    "id": "U2",
-   "nombre": "Mercado de bienes",
+   "nombre": "Goods and financial markets",
    "orden": 2,
    "sesion_ini": 3,
-   "sesion_fin": 3
-  },
-  {
-   "id": "U3",
-   "nombre": "Mercados financieros",
-   "orden": 3,
-   "sesion_ini": 4,
    "sesion_fin": 4
   },
   {
-   "id": "U4",
-   "nombre": "IS-LM y IS-LM extendido",
-   "orden": 4,
+   "id": "U3",
+   "nombre": "IS-LM and extended IS-LM",
+   "orden": 3,
    "sesion_ini": 5,
    "sesion_fin": 7
   },
   {
-   "id": "U5",
-   "nombre": "Mercado laboral y curva de Phillips",
-   "orden": 5,
+   "id": "U4",
+   "nombre": "Labor market",
+   "orden": 4,
    "sesion_ini": 8,
-   "sesion_fin": 9
+   "sesion_fin": 8
   },
   {
-   "id": "U6",
-   "nombre": "Modelo IS-LM-PC",
-   "orden": 6,
-   "sesion_ini": 11,
+   "id": "U5",
+   "nombre": "Phillips curve and IS-LM-PC",
+   "orden": 5,
+   "sesion_ini": 9,
    "sesion_fin": 12
   },
   {
-   "id": "U7",
-   "nombre": "Crecimiento",
-   "orden": 7,
+   "id": "U6",
+   "nombre": "Economic growth",
+   "orden": 6,
    "sesion_ini": 13,
    "sesion_fin": 16
   },
   {
-   "id": "U8",
-   "nombre": "Economía abierta",
-   "orden": 8,
+   "id": "U7",
+   "nombre": "Open economy and Mundell-Fleming",
+   "orden": 7,
    "sesion_ini": 17,
    "sesion_fin": 21
   },
   {
-   "id": "U9",
-   "nombre": "Expectativas y precios de activos",
-   "orden": 9,
+   "id": "U8",
+   "nombre": "Expectations, asset pricing, consumption and investment",
+   "orden": 8,
    "sesion_ini": 22,
    "sesion_fin": 24
   }
@@ -73,7 +66,7 @@
  "tareas": [
   {
    "nombre": "PS1",
-   "sesion": 3,
+   "sesion": 5,
    "unidades": {
     "U1": 0.65,
     "U2": 0.35
@@ -81,58 +74,55 @@
   },
   {
    "nombre": "PS2",
-   "sesion": 6,
+   "sesion": 8,
    "unidades": {
-    "U2": 0.4,
-    "U3": 0.45,
-    "U4": 0.15
+    "U2": 0.85,
+    "U3": 0.15
    }
   },
   {
    "nombre": "PS3",
-   "sesion": 8,
+   "sesion": 10,
    "unidades": {
-    "U9": 0.3,
-    "U4": 0.7
+    "U3": 0.7,
+    "U8": 0.3
    }
   },
   {
    "nombre": "PS4",
-   "sesion": 12,
+   "sesion": 13,
    "unidades": {
-    "U5": 0.5,
-    "U6": 0.5
+    "U4": 0.2,
+    "U5": 0.8
    }
   },
   {
    "nombre": "PS5",
-   "sesion": 15,
+   "sesion": 16,
    "unidades": {
-    "U6": 0.3,
-    "U1": 0.2,
-    "U7": 0.5
+    "U5": 0.3,
+    "U6": 0.7
    }
   },
   {
    "nombre": "PS6",
-   "sesion": 19,
+   "sesion": 20,
    "unidades": {
-    "U8": 1.0
+    "U7": 1.0
    }
   },
   {
    "nombre": "PS7",
-   "sesion": 21,
+   "sesion": 22,
    "unidades": {
-    "U8": 1.0
+    "U7": 1.0
    }
   },
   {
    "nombre": "PS8",
-   "sesion": 24,
+   "sesion": 25,
    "unidades": {
-    "U9": 0.6,
-    "U7": 0.4
+    "U8": 1.0
    }
   }
  ],
@@ -140,12 +130,17 @@
   {
    "nombre": "Quiz 1",
    "tipo": "quiz",
-   "sesion": 10,
-   "alcance_declarado": null,
+   "sesion": 9,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
    "practica": null,
    "preguntas": [
     {
-     "n": "1A1",
+     "n": "A1",
      "puntos": 3.0,
      "unidades": {
       "U1": 1.0
@@ -154,7 +149,7 @@
      "origen": "desconocido"
     },
     {
-     "n": "1A2",
+     "n": "A2",
      "puntos": 3.0,
      "unidades": {
       "U1": 1.0
@@ -163,52 +158,7 @@
      "origen": "desconocido"
     },
     {
-     "n": "1A3",
-     "puntos": 3.0,
-     "unidades": {
-      "U5": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1A4",
-     "puntos": 3.0,
-     "unidades": {
-      "U5": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1A5",
-     "puntos": 3.0,
-     "unidades": {
-      "U3": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1A6",
-     "puntos": 3.0,
-     "unidades": {
-      "U3": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1A7",
-     "puntos": 3.0,
-     "unidades": {
-      "U1": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1A8",
+     "n": "A3",
      "puntos": 3.0,
      "unidades": {
       "U4": 1.0
@@ -217,7 +167,16 @@
      "origen": "desconocido"
     },
     {
-     "n": "1A9",
+     "n": "A4",
+     "puntos": 3.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "A5",
      "puntos": 3.0,
      "unidades": {
       "U2": 1.0
@@ -226,10 +185,46 @@
      "origen": "desconocido"
     },
     {
-     "n": "1A10",
+     "n": "A6",
      "puntos": 3.0,
      "unidades": {
       "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "A7",
+     "puntos": 3.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "A8",
+     "puntos": 3.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "A9",
+     "puntos": 3.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "A10",
+     "puntos": 3.0,
+     "unidades": {
+      "U3": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
@@ -240,21 +235,21 @@
      "unidades": {
       "U1": 1.0
      },
-     "formato": "matematico",
+     "formato": "corta",
      "origen": "desconocido"
     },
     {
-     "n": "2A1",
-     "puntos": 4.0,
+     "n": "2A",
+     "puntos": 8.0,
      "unidades": {
-      "U3": 1.0
+      "U2": 1.0
      },
      "formato": "corta",
      "origen": "desconocido"
     },
     {
-     "n": "2A2",
-     "puntos": 4.0,
+     "n": "2B",
+     "puntos": 24.0,
      "unidades": {
       "U3": 1.0
      },
@@ -262,93 +257,21 @@
      "origen": "desconocido"
     },
     {
-     "n": "2B1",
-     "puntos": 4.0,
+     "n": "2C",
+     "puntos": 13.0,
      "unidades": {
-      "U4": 1.0
+      "U3": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
     },
     {
-     "n": "2B2",
-     "puntos": 8.0,
+     "n": "2D",
+     "puntos": 22.0,
      "unidades": {
-      "U4": 1.0
+      "U3": 1.0
      },
      "formato": "matematico",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2B3",
-     "puntos": 8.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "analisis",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2B4",
-     "puntos": 4.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "matematico",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2C1",
-     "puntos": 8.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "matematico",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2C2",
-     "puntos": 5.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "analisis",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2D1",
-     "puntos": 4.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "matematico",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2D2",
-     "puntos": 6.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "matematico",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2D3",
-     "puntos": 8.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "analisis",
-     "origen": "desconocido"
-    },
-    {
-     "n": "2D4",
-     "puntos": 4.0,
-     "unidades": {
-      "U4": 1.0
-     },
-     "formato": "analisis",
      "origen": "desconocido"
     }
    ]
@@ -356,39 +279,15 @@
   {
    "nombre": "Quiz 2",
    "tipo": "quiz",
-   "sesion": 18,
-   "alcance_declarado": null,
+   "sesion": 17,
+   "alcance_declarado": [
+    "U5",
+    "U6"
+   ],
    "practica": null,
    "preguntas": [
     {
-     "n": "1.1",
-     "puntos": 2.5,
-     "unidades": {
-      "U5": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.2",
-     "puntos": 2.5,
-     "unidades": {
-      "U5": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.3",
-     "puntos": 2.5,
-     "unidades": {
-      "U5": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.4",
+     "n": "TF1",
      "puntos": 2.5,
      "unidades": {
       "U4": 1.0
@@ -397,37 +296,64 @@
      "origen": "desconocido"
     },
     {
-     "n": "1.5",
+     "n": "TF2",
      "puntos": 2.5,
      "unidades": {
-      "U7": 1.0
+      "U5": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
     },
     {
-     "n": "1.6",
+     "n": "TF3",
      "puntos": 2.5,
      "unidades": {
-      "U7": 1.0
+      "U5": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
     },
     {
-     "n": "1.7",
+     "n": "TF4",
      "puntos": 2.5,
      "unidades": {
-      "U7": 1.0
+      "U3": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
     },
     {
-     "n": "1.8",
+     "n": "TF5",
      "puntos": 2.5,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF6",
+     "puntos": 2.5,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF7",
+     "puntos": 2.5,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF8",
+     "puntos": 2.5,
+     "unidades": {
+      "U6": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
@@ -436,7 +362,8 @@
      "n": "2.1",
      "puntos": 5.0,
      "unidades": {
-      "U6": 1.0
+      "U3": 0.5,
+      "U5": 0.5
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -445,7 +372,7 @@
      "n": "2.2",
      "puntos": 5.0,
      "unidades": {
-      "U6": 1.0
+      "U5": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -454,7 +381,7 @@
      "n": "2.3",
      "puntos": 5.0,
      "unidades": {
-      "U6": 1.0
+      "U5": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -463,7 +390,7 @@
      "n": "2.4",
      "puntos": 5.0,
      "unidades": {
-      "U6": 1.0
+      "U5": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -472,25 +399,25 @@
      "n": "2.5",
      "puntos": 10.0,
      "unidades": {
-      "U6": 1.0
+      "U5": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "2.6",
      "puntos": 10.0,
      "unidades": {
-      "U6": 1.0
+      "U5": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "3.1",
      "puntos": 5.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -499,7 +426,7 @@
      "n": "3.2",
      "puntos": 5.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -508,7 +435,7 @@
      "n": "3.3",
      "puntos": 5.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -517,7 +444,7 @@
      "n": "3.4",
      "puntos": 10.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -526,7 +453,7 @@
      "n": "3.5",
      "puntos": 5.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -535,7 +462,7 @@
      "n": "3.6",
      "puntos": 10.0,
      "unidades": {
-      "U7": 1.0
+      "U6": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -545,42 +472,45 @@
   {
    "nombre": "Quiz 3",
    "tipo": "quiz",
-   "sesion": 25,
-   "alcance_declarado": null,
+   "sesion": 24,
+   "alcance_declarado": [
+    "U7",
+    "U8"
+   ],
    "practica": null,
    "preguntas": [
     {
-     "n": "1.1",
-     "puntos": 3.0,
-     "unidades": {
-      "U9": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.2",
-     "puntos": 3.0,
-     "unidades": {
-      "U9": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.3",
-     "puntos": 3.0,
-     "unidades": {
-      "U9": 1.0
-     },
-     "formato": "vf",
-     "origen": "desconocido"
-    },
-    {
-     "n": "1.4",
+     "n": "TF1",
      "puntos": 3.0,
      "unidades": {
       "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF2",
+     "puntos": 3.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF3",
+     "puntos": 3.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "TF4",
+     "puntos": 3.0,
+     "unidades": {
+      "U7": 1.0
      },
      "formato": "vf",
      "origen": "desconocido"
@@ -589,7 +519,7 @@
      "n": "2.1",
      "puntos": 4.0,
      "unidades": {
-      "U9": 1.0
+      "U8": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -598,7 +528,7 @@
      "n": "2.2",
      "puntos": 4.0,
      "unidades": {
-      "U9": 1.0
+      "U8": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -607,34 +537,34 @@
      "n": "3.1",
      "puntos": 3.0,
      "unidades": {
-      "U9": 1.0
+      "U8": 1.0
      },
      "formato": "matematico",
-     "origen": "tarea"
+     "origen": "desconocido"
     },
     {
      "n": "3.2",
      "puntos": 3.0,
      "unidades": {
-      "U9": 1.0
+      "U8": 1.0
      },
      "formato": "matematico",
-     "origen": "tarea"
+     "origen": "desconocido"
     },
     {
      "n": "3.3",
      "puntos": 4.0,
      "unidades": {
-      "U9": 1.0
+      "U8": 1.0
      },
      "formato": "analisis",
-     "origen": "tarea"
+     "origen": "desconocido"
     },
     {
      "n": "4.1",
      "puntos": 4.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
      "formato": "corta",
      "origen": "desconocido"
@@ -643,7 +573,7 @@
      "n": "4.2",
      "puntos": 8.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
      "formato": "matematico",
      "origen": "desconocido"
@@ -652,16 +582,16 @@
      "n": "4.3",
      "puntos": 10.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "4.4",
      "puntos": 8.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -670,34 +600,34 @@
      "n": "4.5",
      "puntos": 8.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "4.6",
      "puntos": 10.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "4.7",
      "puntos": 8.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
-     "formato": "analisis",
+     "formato": "matematico",
      "origen": "desconocido"
     },
     {
      "n": "4.8",
      "puntos": 7.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -706,7 +636,7 @@
      "n": "4.9",
      "puntos": 7.0,
      "unidades": {
-      "U8": 1.0
+      "U7": 1.0
      },
      "formato": "analisis",
      "origen": "desconocido"
@@ -714,5 +644,5 @@
    ]
   }
  ],
- "notas": "Unidades armadas desde la lista de 25 clases en video (no hay página de calendario); las clases 10, 18 y 25 son repasos de quiz. Momento de quizzes: el syllabus dice tras clase 10, tras 18 y al final. Sesión de entrega de las PS estimada por contenido. Unidades definidas después de ver el encabezado de las pruebas en la misma sesión, pero tomadas de los títulos de clase. No se publican pruebas de práctica ni alcance formal (null). Suma Quiz 2 = 100, Quiz 1 = 100, Quiz 3 = 100. Origen 'tarea' solo en Q3 p3 (mismo ejercicio de inversión de PS3/PS8 con otros parámetros); el resto no se cotejó a fondo."
+ "notas": "Unidades definidas con la pagina de temas y la lista de 25 lecturas en video (L10, L18, L25 son repasos). alcance_declarado aproximado: deducido del calendario de quizzes del syllabus, no de un aviso especifico. Sesiones de entrega de PS estimadas (+-2). No hay practice quizzes publicados. origen sin comprobar. PS3 Q1 y PS8 Q2 repiten el mismo ejercicio (VPD de inversion). Quiz 3 sin pauta."
 }

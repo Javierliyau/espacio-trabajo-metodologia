@@ -1,0 +1,613 @@
+{
+ "curso": "14.04",
+ "semestre": "Fall 2020",
+ "profesor": "Robert M. Townsend",
+ "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/",
+ "area": "micro",
+ "sesiones_total": 21,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Preferencias y eleccion del consumidor",
+   "orden": 1,
+   "sesion_ini": 1,
+   "sesion_fin": 3
+  },
+  {
+   "id": "U2",
+   "nombre": "Produccion",
+   "orden": 2,
+   "sesion_ini": 4,
+   "sesion_fin": 4
+  },
+  {
+   "id": "U3",
+   "nombre": "Incertidumbre y optimizacion dinamica",
+   "orden": 3,
+   "sesion_ini": 5,
+   "sesion_fin": 6
+  },
+  {
+   "id": "U4",
+   "nombre": "Optimalidad de Pareto",
+   "orden": 4,
+   "sesion_ini": 7,
+   "sesion_fin": 7
+  },
+  {
+   "id": "U5",
+   "nombre": "Riesgo compartido y finanzas",
+   "orden": 5,
+   "sesion_ini": 8,
+   "sesion_fin": 10
+  },
+  {
+   "id": "U6",
+   "nombre": "Contratos y diseno de mecanismos",
+   "orden": 6,
+   "sesion_ini": 11,
+   "sesion_fin": 12
+  },
+  {
+   "id": "U7",
+   "nombre": "Equilibrio walrasiano y comercio",
+   "orden": 7,
+   "sesion_ini": 13,
+   "sesion_fin": 15
+  },
+  {
+   "id": "U8",
+   "nombre": "Teoremas del bienestar y existencia",
+   "orden": 8,
+   "sesion_ini": 16,
+   "sesion_fin": 17
+  },
+  {
+   "id": "U9",
+   "nombre": "Agregacion e identificacion",
+   "orden": 9,
+   "sesion_ini": 18,
+   "sesion_fin": 19
+  },
+  {
+   "id": "U10",
+   "nombre": "Fallas del bienestar y teoria monetaria",
+   "orden": 10,
+   "sesion_ini": 20,
+   "sesion_fin": 21
+  }
+ ],
+ "tareas": [
+  {
+   "nombre": "PS1",
+   "sesion": 5,
+   "unidades": {
+    "U1": 0.75,
+    "U2": 0.25
+   }
+  },
+  {
+   "nombre": "PS2",
+   "sesion": 7,
+   "unidades": {
+    "U3": 0.67,
+    "U4": 0.33
+   }
+  },
+  {
+   "nombre": "PS3",
+   "sesion": 11,
+   "unidades": {
+    "U5": 0.34,
+    "U6": 0.66
+   }
+  },
+  {
+   "nombre": "PS4",
+   "sesion": 15,
+   "unidades": {
+    "U7": 1.0
+   }
+  },
+  {
+   "nombre": "PS5",
+   "sesion": 21,
+   "unidades": {
+    "U8": 0.67,
+    "U9": 0.33
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "Exam 1",
+   "tipo": "parcial",
+   "sesion": 7,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 6.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 6.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 6.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 6.0,
+     "unidades": {
+      "U4": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1e",
+     "puntos": 6.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 4.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 3.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2c",
+     "puntos": 3.0,
+     "unidades": {
+      "U2": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3a",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3b",
+     "puntos": 10.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4a",
+     "puntos": 6.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4b",
+     "puntos": 4.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4c",
+     "puntos": 6.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4d",
+     "puntos": 4.0,
+     "unidades": {
+      "U3": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Exam 2",
+   "tipo": "parcial",
+   "sesion": 15,
+   "alcance_declarado": [
+    "U5",
+    "U6",
+    "U7"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 6.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 6.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 6.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 6.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1e",
+     "puntos": 6.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2c",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2d",
+     "puntos": 4.0,
+     "unidades": {
+      "U6": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3a",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3b",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3c",
+     "puntos": 6.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3d",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3e",
+     "puntos": 4.0,
+     "unidades": {
+      "U7": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4a",
+     "puntos": 4.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4b",
+     "puntos": 6.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4c",
+     "puntos": 2.0,
+     "unidades": {
+      "U5": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    }
+   ]
+  },
+  {
+   "nombre": "Final",
+   "tipo": "final",
+   "sesion": 21,
+   "alcance_declarado": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+   ],
+   "practica": null,
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1b",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "vf",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1c",
+     "puntos": 5.0,
+     "unidades": {
+      "U1": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1d",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "1e",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2a",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2b",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "2c",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3a",
+     "puntos": 5.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "matematico",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3b",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3c",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3d",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3e",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "3f",
+     "puntos": 3.0,
+     "unidades": {
+      "U9": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4a",
+     "puntos": 5.0,
+     "unidades": {
+      "U8": 1.0
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "4b",
+     "puntos": 5.0,
+     "unidades": {
+      "U4": 0.5,
+      "U8": 0.5
+     },
+     "formato": "analisis",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5a",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    },
+    {
+     "n": "5b",
+     "puntos": 5.0,
+     "unidades": {
+      "U10": 1.0
+     },
+     "formato": "corta",
+     "origen": "desconocido"
+    }
+   ]
+  }
+ ],
+ "notas": "Sesion = numero de lecture (sin recitaciones). Alcance segun calendario oficial. Sin practice exams publicados. Puntajes de algunos items (Exam 1 4b, Exam 2 3b y 4a) deducidos del total de la seccion. PS repartidos por los titulos de sus problemas. Origen no comprobado."
+}

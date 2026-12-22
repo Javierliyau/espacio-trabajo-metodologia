@@ -41,7 +41,7 @@ _Generado por banco.py; no editar a mano._
 | [Control 1 2026-2](Microeconomía%20II/Fichas/2026-2%20Control%201%20-%20Mundaca.md) ★ | Mundaca | 7 | ia | monopolio, poder de mercado, discriminación de precios, pérdida irrecuperable de eficiencia, competencia perfecta, índice de Lerner |
 | [Control 3 2024-2](Microeconomía%20II/Fichas/2024-2%20Control%203%20-%20Campos.md) | Campos | 2 | oficial | juegos secuenciales, inducción hacia atrás, dilema del prisionero |
 | [Control 4 2024-2](Microeconomía%20II/Fichas/2024-2%20Control%204%20-%20Campos.md) | Campos | 2 | oficial | competencia de Cournot, modelo de Stackelberg, competencia de Bertrand, maximización de beneficios |
-| [PEP 1 s/f-?](Microeconomía%20II/Fichas/s-f-x%20PEP%201%20-%20sin%20profesor.md) ⚠ | ? | 6 | oficial | índice de Lerner, elasticidad precio de la demanda, monopolio, teoría de juegos, estrategia dominante, equilibrio de Nash |
+| [PEP 1 s/f-?](Microeconomía%20II/Fichas/s-f-x%20PEP%201%20-%20sin%20profesor.md) | ? | 6 | oficial | índice de Lerner, elasticidad precio de la demanda, monopolio, teoría de juegos, estrategia dominante, equilibrio de Nash |
 
 ## Política Económica
 

@@ -1,0 +1,282 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Gu´ ıa de Ejerciciosno 4 - Maximizaci´ on del beneﬁcio y oferta
+Unidad tem´ atica: Teor´ ıa del Productor
+Esta soluci´ on solo es una referencia de las posibles respuestas. Los gr´ aﬁcos detallados se demostrar´ an en
+detalle en clases y/o ayudantias.
+Maximizaci´ on del Beneﬁcio
+4.1) Si una ﬁrma de caf´ es conoce la demanda por ellos y estima que tiene la forma Qd = 150− 15p.
+¿C´ ual es el ingreso marginal de esta ﬁrma?
+4.2) Considere una empresa que es tomadora de precios en una industria y desea conocer la cantidad
+indicada de q para alcanzar un beneﬁcio de $1.200. Considere que sus costos se pueden modelar
+como C = 4q2 + 2q + 80.
+Respuesta: Sabemos como se puede expresar el beneﬁcio:
+Π =I−C
+Π =p·q−C(q)
+Debido a que sabemos que es una empresa tomadora de precio solamente podemos considerar la
+deﬁnici´ on del equilibrio de competencia perfectap =Cmg. Simplemente nos queda calcular el costo
+marginal que es Cmg = 8q + 2 y reemplazarlo en el precio:
+Π =p·q−C(q)
+Π = (8q + 2)·q− (4q2 + 2q + 80)
+1.200 = 8q2 + 2q− 4q2− 2q− 80
+1.200 = 4q2− 80
+4q2 = 1.280
+q2 = 320
+q =±17.9
+Concluimos que la empresa decidir´ a producirq = 18 unidades del bien si es que quiere tener un
+beneﬁcio de 1.200.
+4.3) Si una ﬁrma tiene una estructura de costos C(q) = cq2 +F . ¿Cu´ al es la curva de oferta de esta
+ﬁrma?, ¿y Si existen 50 empresas con costos id´ enticos?. Si conocemos a demanda de la industria
+D(p) =a−bp ¿Cu´ al es el precio y cantidad competitivo?
+Demanda inversas de los factores
+4.4) Una ﬁrma posee una funci´ on de producci´ onQ =F (K,L ) =K2L que posee rendimientos crecientes
+a escala.
+a) Encuentre las demandas condicionadas de factores en funci´ on dew,r y Q.
+Respuesta:
+Lagrangiano:
+L =wL +rK−λ[Q−K2L]
+CPO’s:
+1) : ∂L
+∂L =w +λK2 = 0
+2) : ∂L
+∂K =r +λ2KL = 0
+3) : ∂L
+∂λ =−Q +KL = 0
+de 1):
+λ =− w
+K2
+de 2):
+λ =− r
+2KL
+igualando:
+− w
+K2 =− r
+2KL
+2wL
+r = K2
+K
+4) :K = 2wL
+r
+4) en 3):
+−Q +
+(wL
+2r
+)
+L2 = 0
+wL3
+2r =Q
+L3 = 2rQ
+w
+Ld =
+(2rQ
+w
+)1/3
+Ld =
+(2r
+w
+)1/3
+Q1/3
+Ld en 4):
+K = w
+2r
+(2rQ
+w
+)1/3
+Kd =
+(w
+2r
+)2/3
+Q1/3
+b) Si w = 3 yr = 3, ¿Cu´ ales son las cantidades de factores de producci´ on que minimizan el costo?.
+Considere un nivel de producci´ on de Q=1.500. Graﬁque el equilibrio.
+Respuesta:
+L∗ =
+(2· 3
+3
+)1/3
+15001/3
+K∗ =
+( 3
+2· 3
+)2/3
+15001/3
+c) Encuentre la funci´ on de costos de largo plazo y luego graﬁque.
+Respuesta:
+Reemplazamos las demandas condicionadas en la isocosto:
+C = 3L + 3K
+C = 3
+(w
+2r
+)2/3
+Q1/3 + 3
+(2rQ
+w
+)1/3
+C = 3
+(w
+2r
+)2/3
+Q1/3 + 3
+(2r
+w
+)1/3
+Q1/3
+C =Q1/3
+[
+3
+(w
+2r
+)2/3
++ 3
+(2r
+w
+)1/3]
+C =Q1/3
+[
+3
+( 3
+2· 3
+)2/3
++ 3
+(2· 3
+3
+)1/3]
+C = 5.7·Q1/3
+d) Encuentre la funci´ on de Costo marginal y medio de largo plazo. Luego graﬁque.
+Respuesta:
+Cmg = ∂C
+∂Q = 1.9
+Q2/3
+Cme = C
+Q = 5.7
+Q2/3
+4.5) Suponga una funci´ on de producci´ on de un bienQ esQ =f(K,L ) =
+√
+K +
+√
+L, donde el precio del
+factor K es r y el precio del factor L es w.
+a) Obtenga la demanda por cada factor mediante el m´ etodo de Lagrange.
+b) ¿Cu´ al ser´ a la cantidad producida del bienq?. Note que esta cantidad estar´ a en funci´ on der,
+w y C.
+Oferta
+4.6) Suponga un mercado en el que operan cincuenta empresas id´ enticas precio-aceptantes, cuyos costes
+de producci´ on a corto plazo vienen dados por la funci´ on:
+Ci = 2q2
+i +qi + 14
+a) Obtenga la curva de oferta de cada empresa.
+Respuesta:
+Recordad condici´ on de ´ optimo en competencia perfecta (p = Cmg). Por lo cual las empresas
+ofertar bajo esa condici´ on:
+Cmg = 4qi + 1
+lo igualamos con el precio:
+p = 4qi + 1
+por ´ ultimo despejamosqi y obtenemos la oferta de cada una de las empresas:
+qi = p− 1
+4
+b) Obtenga la curva de oferta de la industria competitiva.
+Respuesta:
+Para encontrar la oferta de la industria, lo ´ unico que debemos hacer es multiplicar la oferta
+individual por la cantidad de ﬁrmas en el mercado:
+O(p) = 50·
+(p− 1
+4
+)
+O(p) = 12.5p− 12.5
+c) Si la curva de demanda de la industria es D(p) = 350−p, siendo p el precio del bien q, calcule
+el equilibrio del mercado.
+Respuesta:
+Simplemente igualamos la oferta de la industria con la demanda:
+D(p) =O(p)
+350−p = 12.5p− 12.5
+13.5p = 362.5
+p∗ = 26.9
+Ahora, reemplazamos el precio de equilibrio en demanda:
+Q∗ =D(p = 26.9) = 350− 26.9
+Q∗ =D(p = 26.9) = 323.1
+Concluimos que el precio de equilibrio es p∗ = 26.9 y la cantidad de equilibrio Q∗ = 323.1
+d) Calcule el beneﬁcio de cada empresa.
+Respuesta:
+Primero calculamos la cantidad producida por cada una de las ﬁrmas reemplazando el precio
+de equilibrio en la oferta de cada una de las ﬁrmas:
+q∗ = 26.9− 1
+4
+q∗ = 6.5
+Ahora calculamos beneﬁcio:
+πi =I−C
+πi =p∗·q∗
+i−C(q∗
+i )
+πi = 26.9· 6.5− (6.52 + 6.5 + 14)
+πi = 112.1
+4.7) Una ﬁrma tiene una estructura de costos C(q) = 2cq2 + 10. ¿Cu´ al es la curva de oferta de esta
+ﬁrma?, ¿y Si existen n empresas con costos id´ enticos?
+Competencia perfecta y Monopolio
+4.8) Todas las empresas de una industria perfectamente competitiva tienen las siguientes curvas de costo
+total a largo plazo:
+Ci =q3
+i− 6q2
+i + 20qi
+Suponga adem´ as queD(p) = 800−p, representa la curva de demanda de mercado.
+a) Encuentre el equilibrio competitivo de largo plazo. Esto es precio, cantidad total producida y
+demandada y n´ umero de ﬁrmas.
+Respuesta:
+Condici´ on de equilibrio en mercado competitivo es cuando el costo medio m´ ınimo es igual al
+coste marginal y de esto deriva una cantidad de equilibrio (por ﬁrma) y el precio asociado a ´ el.
+Cmg = ∂Ci
+∂qi
+= 3q2
+i− 12qi + 20
+Cme = C
+qi
+=q2− 6qi + 20
+Para el coste medio m´ ınimo derivamos con respecto aqi:
+Cmemin = ∂Cme
+∂qi
+= 2qi− 6 = 0
+q∗ = 3
+Como sabemos en equilibrio se cumpleP =Cmg =Cmemin, por lo tanto lo ´ unico que debemos
+hacer es reemplazar la cantidad de equilibrio en una de las dos funciones:
+Cme(q∗ = 3) = 32− 6· 3 + 20 = 11
+p =Cmg =Cme = 11
+Una vez conociendo el precio de equilibrio, podemos calcular la cantidad que se se demanda
+en el mercado y como en equilibrio oferta es igual a demanda ( S(p) =D(p)), encontramos las
+dos cantidades inmediatamente:
+D(p = 11) = 800− 11 = 789
+S(p) =D(p) = 789
+Por ´ ultimo, podemos calcular la cantidad de ﬁrmas en el mercado competitivo:
+D(p = 11)
+q∗ = 789
+3 = 263
+Por lo tanto hay 263 ﬁrmas que producen 3 unidades cada una. En el mercado se demanda y
+se ofertan 789 unidades del bien.
+b) Suponga que la demanda se expandeD(p) = 1200−p. Encuentre el nuevo equilibrio competitivo
+de largo plazo. Explique la din´ amica al nuevo equilibrio. ¿Qu´ e ocurre con los beneﬁcios de cada
+empresa?.
+Respuesta:
+Debemos considerar que dado que estamos en un mercado competitivo, este aumento de la
+demanda no afecta el precio ni la cantidad de equilibrio. Lo ´ unico que ocurre es que la cantidad
+de ﬁrmas en el mercado van a cambiar, ya que, al existir beneﬁcios positivos, esto incentiva la
+entrada de ﬁrmas. Lo ´ unico que debemos calcular es la nueva cantidad que equilibra la oferta
+con la demanda:
+D
+′
+(p = 11) = 1200− 11 = 1189
+S(p) =D(p) = 1189
+Ahora calcularemos las cantidades de ﬁrmas en el mercado luego de la expansi´ on de la demanda:
+D
+′
+(p = 11)
+q∗ = 1189
+3 = 396
+Como podemos notar, el precio sigue siendo el mismo, asi como la cantidad que produce cada
+una de las ﬁrmas. El cambio es en la cantidad que se oferta y demanda en el mercado agregado
+(Q = 1189). La ´ ultima diferencia es que ahora existen 396 ﬁrmas, lo que concuerda con la
+teor´ ıa, de que luego de una expansi´ on de la demanda, implica una entrada de ﬁrmas para
+satisfacer esa demanda.
+4.9) Considere que una ﬁrma es un monopolista que tiene la siguiente estructura de costos:
+C(q) = 8q2
+Suponga adem´ as queD(p) = 800−p, representa la curva de demanda de mercado.
+a) Encuentre la cantidad producida y el precio de equilibrio ( q∗, p∗) respectivamente.
+b) Graﬁque sus resultados

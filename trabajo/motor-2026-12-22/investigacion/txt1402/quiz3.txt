@@ -1,0 +1,138 @@
+14.02 – Principles of Macroeconomics 
+Spring 2023 
+Quiz 3 
+NAME: _______________________________ 
+MIT ID: _______________________________ 
+QUIZ RULES – READ CAREFULLY 
+• Problem 1 contains 4 true/false questions. For Problem 1, you are not required to explain your 
+answers. Explanations will not be taken into consideration when grading. Problems 2 and 3 
+contain short questions about Monetary Policy with Expectations and Discounting and Problem 
+4 is about the Mundell-Fleming model. This quiz will be graded on a 100-point scale, according 
+to the breakdown specified below. 
+• Please write your answer below each question in the space provided, and do not remove the 
+staple. 
+• Please write your name on every page. 
+• Read the questions carefully and keep your answers short and to the point. Points will be de­
+ducted for ambiguous or illegible answers, while partial credit will be assigned in case of a mis­
+take carried over from earlier to later parts of the same problem. 
+• You will be asked to draw graphs. Please make sure to always label axes and curves, add arrows 
+to denote shifts in the relevant curves, and mark the axes in the locations corresponding to 
+equilibrium. 
+• By signing below, you agree to comply with the MIT honor code and one additional rule specific 
+to this quiz: No discussing the quiz with anyone until after the exam. 
+• Good luck! 
+DATE: _______________________________ 
+SIGNATURE: _______________________________ 
+MIT ID: 
+NAME: 
+1 True-False Questions (12 points) 
+1. [3 points] The yield to maturity on a bond is defined as the constant annual interest rate that 
+makes the bond price today equal to the present discounted value of future payments of the 
+bond. 
+2. [3 points] Bonds have two types of risk: Default risk and price risk. 
+3. [3 points] A bond that promises to pay $100 each year for 20 years and $1k final payment in 20 
+years, has a maturity of 21 years. 
+4. [3 points] If uncovered interest parity (UIP) holds, then the expected returns of foreign and do­
+mestic bonds must be equal. 
+2 Monetary Policy with Expectations (8 points) 
+Consider the IS-LM model with expectations. 
+IS : Y = A(Y,T,r,Y 
+ e ,T 
+ e ,r 
+ e) +G 
+LM : r = ¯ r
+1. [4 points] Suppose the central bank decreases the current interest rate r and all other variables 
+remain constant. 
+Describe what happens to output Y using the IS-LM diagram. 
+2 
+MIT ID: 
+NAME: 
+2. [4 points] Suppose now that after the decrease in r investors expect interest rates to also remain 
+low in the future. Using the diagram you drew in the previous question, illustrate the effect of a 
+decrease in r 
+ e . Does the change in expectations lead to a larger or smaller effect on output? 
+3 
+MIT ID: 
+NAME: 
+3 Interest Rate Sensitivity of Investment (10 points) 
+Consider two projects j ∈ {1,2}. Each project generates a different stream of earnings. At the end of 
+the first year t = 1, project j generates x j > 0 in earnings, and after that it perpetually generates j in 
+earnings at the end of each year t > 1. All cash flows are expressed in constant dollars and the interest 
+rate is assumed constant and equal to r ∈ (0,1). The firm must pick one of the two projects. 
+1. [3 points] Find an expression for the net present value of each project in terms of j, x j and r 
+(Hint: since all positive cash flows are realized at the end of a year, all of them need to be dis­
+counted). 
+2. [3 points] Fixing r , for what values of x1, x2 is the firm indifferent between both projects? 
+4 
+MIT ID: 
+NAME: 
+3. [4 points] Suppose r, x1, x2 are such that the firm is indifferent between both projects and sup­
+pose the interest rate increases. Which project will the firm implement? Justify your answer by 
+computing the effect of the increase in the interest rate on the net present value of each project. 
+4 Mundell-Fleming model [70 points] 
+Consider an open economy with demand for domestic goods: 
+Z = C + I +G + X − I M/ε 
+where government spending G, and taxes T are exogenously given, ε is the real exchange rate, and i 
+denotes the domestic nominal interest rate. We assume 
+C = c0 + c1(Y − T ) 
+I = b0 − b2i 
+X = e0 ·Y ∗/ε 
+I M = d0 ·Y ·ε 
+5 
+MIT ID: 
+NAME: 
+where foreign output Y ∗ is exogenous, and all parameters are strictly positive with d0 ≤ c1 < 1. The 
+foreign nominal interest rate and the expected exchange rate are equal to i ∗ and Ee and assumed to 
+be exogenous. Recall that E is the nominal exchange rate (the value of one unit of home currency in 
+terms of foreign currency). Home prices are P = 1 and foreign prices are P∗ = 1. Finally, assume that 
+the UIP condition holds. Assume the country is under a flexible exchange rate regime. 
+1. [4 points] State and explain the uncovered interest parity condition (UIP). 
+2. [8 points] Derive an expression for Y as a function of domestic nominal interest rate i, exoge­
+nous variables, and parameters. 
+3. [10 points] Suppose that the foreign interest rate i ∗ increases. Derive the resulting change on 
+equilibrium output dY
+di ∗ . Show graphically what happens to output Y and the exchange rate E 
+using the IS-LM-UIP diagram. 
+6 
+MIT ID: 
+NAME: 
+4. [8 points] Assume that markets now expect a higher future exchange rate, i.e., Ee increases. De­
+scribe what happens to output Y and the exchange rate E using the IS-LM-UIP diagram. 
+7 
+MIT ID: 
+NAME: 
+5. [8 points] Let N X be the net exports in this economy. Compute dN X 
+di ∗. How will N X change when 
+the foreign nominal interest rate i ∗ rises? Provide an economic intuition. 
+8 
+MIT ID: 
+NAME: 
+6. [10 Points] Now express net exports N X as a function of the domestic interest rate i and the 
+set of exogenous variables and parameters. How does an increase in foreign output affect net 
+exports (find dN X 
+dY ∗ ). Show in a IS-LM-UIP diagram how an increase in foreign output shifts the 
+IS curve. 
+7. [8 points] Derive the government spending multiplier (i.e., dY 
+dG ). If we were to close the economy— 
+so exports X and imports IM were identically equal to zero—what would the multiplier be? Why 
+would the multiplier be different in a closed economy? Provide the economic intuition. 
+9 
+MIT ID: 
+NAME: 
+8. [7 points] Suppose that people become more pessimistic about the future, which decreases the 
+value of c0. Using the IS-LM-UIP diagram, graphically show what happens to output Y and the 
+nominal exchange rate E when the domestic central bank leaves the policy interest rate i un­
+changed. For this question, you do not need to do any algebra. 
+9. [7 points] Suppose that foreign output Y ∗ increases, and the domestic central bank raises the 
+interest rate to partially offset the change in output induced by the change in foreign output. 
+Using the IS-LM-UIP diagram, graphically show what happens to output Y and the exchange 
+rate E . Again, you do not need to do any algebra. 
+10 
+MIT ID: 
+NAME: 
+11 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.02 Principles of Macroeconomics 
+Spring 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

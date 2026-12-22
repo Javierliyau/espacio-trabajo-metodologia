@@ -1,0 +1,210 @@
+14.01 Problem Set 8 
+Due at 5pm on December 8st, 2023 
+Late problem sets are not accepted. 
+1 
+True, False or Uncertain? (20 Points) 
+True, false or Uncertain? Justify your answer 
+1. (5 Points) In a market with asymmetric information, the party with private information will always end up 
+better of than in a market with perfect information. 
+Solution: False. This is not always the case. It is possible that having more information does not lead to 
+any beneft. One example is if a risk adverse agent wants to buy insurnace, but the insurance market may 
+collaspe altogether. Having private information would not be benefcial in this case. 
+2. (5 Points) The market for health insurance will fail due to adverse selection. 
+Solution: Uncertain. If the healthy people are adverse enough then it may not even sufer from adverse 
+selection. 
+3. (5 Points) An increase in labor taxes induce people to work more. 
+Solution: Uncertain. The efect of an increase in labor taxes on work incentives is mixed due to opposing 
+income and substitution efects. Higher taxes could lead to less work as people lose motivation when they 
+keep less of their earnings (income efect), or more work as they try to maintain their income (substitution 
+efect). The actual outcome varies by individual circumstances and income levels. 
+4. (5 Points) Consider an economy with two people, Pedro and Andrew, and a single good: money. Both Pedro 
+and Andrew have the utility funtion u = log w, where w is the amount of money they possess. Now consider 
+a government intervention where Pedro transfers some dollars to Andrew. A government who maximizes a 
+utilitarian social welfare function will want to implement this transaction only if Pedro is richer than Andrew. 
+Solution: True. Suppose that Pedro has an amount of money x and Andrew has an amount of money y. If 
+Pedro transfers an amount z to Andrew, the social welfare before the transfer is log x + log y = log xy. After 
+the transfer, the social welfare is log(x − z) + log(y + z) = log(xy + z(x − y − z)). Therefore, the government 
+will prefer the transfer if x > y + z, implying that Pedro is richer.” 
+2 
+Health Insurance and Incomplete Information (40 Points) 
+Students of MIT are automatically enrolled in the MIT Student Health Insurance Plan (MIT SHIP), which provides 
+comprehensive coverage. MIT SHIP is ofered by Blue Cross Blue Shield of Massachusetts (BCBS). There are two 
+types of students: healthy students and unhealthy students. Healthy students fall sick with a probability pH , and 
+unhealthy students fall sick with a probability pU > pH . If a student becomes sick, then they have costs of 1000 
+dollars. 
+1. (5 Points) Assume everyone enrolls in MIT SHIP. Suppose BCBS cannot distinguish between healthy and 
+unhealthy students and does not make any (expected) profts on MIT SHIP. How much should it charge? Let 
+c denote the cost of coverage. 
+Solution: We assume that the proportions of healthy and unhealthy students are q and 1 − q respectively. 
+The expected cost for the insurance provider per student (healthy or unhealthy) would be: 
+E[cost per student] = q · (1000 · pH ) + (1 − q) · (1000 · pU ) 
+1 
+Since the insurance provider does not make any proft on average, they would need to set the cost of coverage 
+c equal to the expected cost per student: 
+c = q · (1000 · pH ) + (1 − q) · (1000 · pU ) 
+2. (5 Points) Let w denote the willingness to pay for insurance. How does w depend on risk aversion? Provide 
+an economic intuition. 
+Solution: The more risk-averse an individual is, the higher their willingness to pay for insurance, because 
+the disutility of potential fnancial loss weighs heavily on them, and they derive more utility from the peace 
+of mind that insurance provides. 
+3. (5 Points) How does w depend on whether the student is healthy or unhealthy? Provide an economic intuition. 
+Solution: Healthy students, with a lower probability of falling sick, will generally have a lower willingness 
+to pay w for insurance compared to unhealthy students. Unhealthy students are more likely to incur medical 
+costs, thereby valuing the risk protection from insurance more and having a higher w. The willingness to 
+pay refects each group’s perceived risk and the utility they would gain from mitigating that risk through 
+insurance. 
+4. (5 Points) Suppose at price c only unhealthy students purchase the health insurance. What happens to the 
+insurance market for MIT students? Provide an economic intuition. 
+Solution: If only unhealthy students buy health insurance at price c, the MIT student insurance market 
+could collapse due to adverse selection. This scenario means the insurer predominantly covers individuals 
+more likely to make claims, driving up costs and premiums. Higher premiums may further deter healthy 
+individuals from buying insurance, exacerbating the issue and potentially leading to a market failure where 
+the insurance becomes unafordable or unsustainable to ofer. 
+5. (5 Points) What can BCBS do to avoid the market collapse? 
+Solution: BCBS could subsidize premiums or ofer incentives to encourage healthy students to enroll, thus 
+balancing the risk pool. Additionally, tiered pricing based on engagement in wellness programs or preventive 
+care might attract healthier individuals, while also promoting better overall health outcomes for all insured 
+students. 
+6. (5 Points) What can the government/MIT administration do to avoid the market collapse? 
+Solution: The government or MIT administration can mandate that all students, regardless of their health 
+status, must enroll in the MIT SHIP, ensuring a balanced risk pool. Another approach could be to provide 
+subsidies or fnancial assistance for the insurance premiums, making the insurance more attractive to healthy 
+students. They could also introduce regulations to prevent insurance pricing that disproportionately afects 
+high-risk individuals. Lastly, they can invest in health education and preventive health measures on campus, 
+reducing the overall risk of illness and the subsequent insurance claims. 
+Now suppose each student at MIT can decide whether to engage in healthy or unhealthy behavior, so their 
+health status is not exogenous anymore. Students can exert some efort to be healthy, but this efort is costly for 
+them. 
+7. (5 Points) Suppose MIT SHIP ofers full coverage in the case the student falls sick. Consider a student who 
+has insurance, would they choose to be healthy or unhealthy? Explain. 
+Solution: If MIT SHIP ofers full coverage, students may be less motivated to maintain healthy behaviors, 
+since they won’t bear the fnancial costs of falling sick—this is the moral hazard associated with comprehensive 
+insurance. 
+8. (5 Points) How much should BCBS charge for insurance in this case? Explain the diference from 1. 
+Solution: 
+The new cost of coverage would incorporate the students will choose to behave in an unhealthy manner. 
+Therefore: 
+′ 
+c = 1000 · pU > c 
+which is higher than the cost in the case of adverse selection because now every student is riskier. 
+2 
+3 
+Taxes and Redistribution (40 Points) 
+Consider an economy with two types of individuals: high skilled and low skilled. The only diference between the 
+two is that the skilled have a higher wage ws = 2 than the unskilled wu = 1. Suppose that a fraction θ of the 
+population is skilled. Suppose also that each individual has the same preferences over consumption and labor 
+1 
+2
+U(c, l) = c − 
+(24 − l)
+2 
+where 0 ≤ l ≤ 24 is leisure. 
+1. (5 Points) Write down the high skilled and low skilled worker’s budget constraints in a graph with leisure (l) 
+on the x axis and consumption on the y axis. 
+Solution: The high skilled worker has a budget constraint of 
+c + 2l = 48 
+The low skilled worker has income 
+c + l = 24 
+c 
+High − Skilled 
+l 
+2. (5 Points) Solve for each type’s optimal choice of consumption and labor. 
+Solution: Let l = 24 − L be leisure. To solve for the optimal choice, we set the marginal rate of substitution 
+betweem l and c equal to the price ratio. This gives 
+∂U/∂l 
+24 − l 
+=
+= w 
+∂U/∂c 
+1 
+For the high skilled worker, we get 24 − l = 2, so l = 22. This means that the high skilled worker works 2 hours. If 
+we plug in l = 22 into the budget constraint, we get c = 4 For the low skilled worker, we get 24 − l = 1, so L = 23. 
+This means that the low skilled worker works 1 hour. If we plug in l = 23 into the budget constraint, we get c = 1 
+Now suppose the government decides to levy an labor income tax. This tax collects a fraction τ of each 
+individual’s earnings. The tax proceedings are rebated lump-sum equally between workers. Let T denote the 
+lump-sum transfer. 
+3. (5 Points) Write down the new budget constraints. Solve for each type’s optimal choice of consumption and 
+labor in terms the tax rate τ and the lump-sum transfer T . 
+Solution: The workers have a budget constraint of 
+c = T + (1 − τ)wL 
+Low − Skilled 
+24 
+3 
+When we take the frst order conditions, the T drops out, and we get that L = (1 − τ )w at the optimum. 
+This means that high skilled worker works 2(1 − τ) and 
+c = T + 4(1 − τ)2 
+, and the low skilled worker works (1 − τ ) hours and 
+c = T + (1 − τ )2 
+4. (5 Points) How does labor supply depend on the tax rate τ and the lump sum transfer T ? 
+Solution: The labor supply will be afected by the tax rate, τ, because for both types of worker, the number 
+of hours worked depends on (1 − τ). This means that as the tax rate increases, the labor supply decreases. 
+The labor supply does not depend on T because this variable drops out of the frst order condition. Since T 
+is a constant, the labor supply does not depend on the lump sum transfer. 
+5. (5 Points) Compute the tax collected from each type separately. What is the equilibrium value of the lump-
+sum transfer T as a function of τ ? Is this policy redistributing from high skilled to low skilled? Explain. 
+Solution: The government will keep τ of each person’s income. In the problem, we are given that θ of the 
+workers are skilled. This means that the tax collected from each high skilled worker will be 
+τ(2 ∗ 2(1 − τ)) = 4τ (1 − τ ) 
+and the tax collected from each low skilled worker will be 
+τ(1 ∗ (1 − τ)) = τ(1 − τ) 
+. 
+The equilibrium value of 
+T = θ ∗ 4τ(1 − τ) + (1 − θ) ∗ τ (1 − τ ) = (3θ + 1)τ (1 − τ ) 
+. 
+The policy is redistributing from high skilled to low skilled workers because the high skilled works consume 
+more, which means that they are paying more taxes. In the lump sum payment, each person is getting paid 
+an equal proportion of the total tax revenue. Because the high skilled workers pay more taxes than the low 
+skilled workers, this means that this tax policy will give some of the tax earned from the high skilled workers 
+to the low skilled workers. 
+6. (5 Points) Solve for each type’s utility in equilibrium, in terms of the tax rate τ. Let VH (τ) and VL(τ) 
+denote the utilites of high-skilled and low-skilled workers in equilibrium. How does an increase in τ afect 
+each worker’s welfare? Explain. 
+Solution: For high skilled workers, we have 
+VH (τ) = T + 4(1 − τ )2 − 14(1 − τ )2 = T + 2(1 − τ)2 = (3θ + 1)τ(1 − τ) + 2(1 − τ)2 
+2 
+. For low skilled workers, we have 
+1
+1 
+1 
+VL(τ ) = T + (1 − τ)2 − (1 − τ )2 = T + (1 − τ )2 = (3θ + 1)τ(1 − τ) + (1 − τ)2 
+2
+2 
+2 
+. 
+Then, dVH < 0 and dVL > 0. Increasing the tax rate redistributes from high-skilled to low-skilled making the
+dτ 
+dτ 
+former better of and the latter worse of. 
+4 
+7. (10 Points) Suppose the government wants to maximize a utilitarian social welfare function. That is, the 
+government chooses the tax rate τ such to maximize 
+W = θVH (τ) + (1 − θ) VL(τ) 
+What are the trade-ofs faced by this government? How would the optimal tax rate compare if the government 
+had Rawlsian preferences? Explain. You don’t need to solve for the optimal value of τ, providing the correct 
+economic intuition is sufcient for full credit. 
+Solution: The tradeofs that are faced by the government is that a higher τ will lead to more utility for the 
+low skilled workers and more redistribution of wealth. However, a higher τ also means that there is less labor 
+supply because it increases the distortion in the labor market. The government needs to weigh both of these 
+when making a decision on τ. In an optimum, the government would choose a higher tax rate if they had 
+Rawlsian preferences because they would put more weight on the low-skilled workers. Thus, it would choose 
+to redistribute more. 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu/ 
+14.01 Principles of Microeconomics 
+Fall 2023 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

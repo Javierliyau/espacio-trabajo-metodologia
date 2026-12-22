@@ -1,0 +1,39 @@
+{
+ "version": "1.2",
+ "fecha": "2026-10-22",
+ "origen": "deriva en Microeconomía II (formato: 2 preguntas, fuera del rango del profesor (7-9)): vida media a la mitad",
+ "escenarios": {
+  "conservador": {
+   "c0": 8,
+   "c1": 6,
+   "fb": 0.5
+  },
+  "central": {
+   "c0": 4,
+   "c1": 3,
+   "fb": 1.0
+  },
+  "audaz": {
+   "c0": 2,
+   "c1": 1,
+   "fb": 1.5
+  }
+ },
+ "beta": {
+  "clase": 0.5,
+  "dijo": 0.7,
+  "biblio": 0.2,
+  "cercania": 0.3
+ },
+ "vida_media_semestres": 2,
+ "peso_otra_universidad": 0.5,
+ "corridas": 10000,
+ "remuestreos_etiqueta": 40,
+ "dias_cercania": 14,
+ "por_ramo": {
+  "Microeconomía II": {
+   "vida_media_semestres": 1.0
+  }
+ },
+ "padre": "1.0"
+}

@@ -1,0 +1,526 @@
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 1 of 10 
+INGENIERÍA COMERCIAL 
+PAUTA MACROECONOMÍA 
+ 
+Sección I     Verdadero y Falso    30 minutos 
+Sección II Ensayo        30 minutos 
+Sección III   Modelo              40 minutos 
+Total                 100 minutos 
+ 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Marque su selección únicamente en la Hoja de Respuestas.  
+Cada respuesta correcta vale 1 punto y cada respuesta incorrecta resta 1 
+punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+PREGUNTA 1 
+ 
+1.1 Dado que la tasa de cambio es igual a 900 pesos chilenos por dólar, una Big Mac en 
+Estados Unidos vale 5 dólares mientras que cuesta 4500 pesos en Chile, entonces, 
+al menos para la hamburguesa de McDonalds, se cumple la ley de precio único. 
+ 
+1.2 De acuerdo con su definición, el Producto Interno Bruto de un país necesariamente 
+disminuye ante aumentos en las importaciones 
+ 
+1.3 Una reducción de la tasa de desempleo siempre es señal de un mercado laboral 
+saludable. 
+ 
+1.4 La inflación medida a través del Índice de Precios al Consumidor sobreestima el 
+incremento en el costo de vida 
+ 
+SOLUCIÓN: 
+ 
+1.1 Verdadero. La ley de precio único se cumple cuando la tasa de cambio nominal (e) y 
+el nivel de precios externos (P*) y domésticos (P) son tales que 1 = 𝑒
+𝑃∗
+𝑃 . En el caso de 
+la Big Mac, 900
+5
+4500 = 9 ∗ 100
+5
+5∗9∗100 = 1. 
+ 
+1.2 Falso. El PIB se define como el valor de mercado de todos los bienes y servicios finales 
+producidos dentro del territorio de un país durante un período determinado. Por lo 
+tanto, un aumento en las importaciones no disminuye necesariamente el PIB. Acá la 
+palabra clave es necesariamente. 
+ 
+1.3 Falso. La tasa de desempleo (td) se define como el cociente entre el número de 
+desempleados y la fuerza de trabajo. Por ende, la td  puede caer no sólo porque 
+desempleados encuentran empleo, sino también porque desempleados abandonan la 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 2 of 10 
+fuerza laboral dado que no encuentran empleo. Un análisis adecuado del mercado 
+laboral requiere analizar de manera conjunta la tasa de desempleo y la tasa de 
+participación. 
+ 
+1.4 Verdadero. El IPC utiliza una canasta fija de bienes y servicios para medir la inflación 
+por lo que no incorpora cómo los hogares modifican su consumo ante cambios en 
+precios relativos.  
+ 
+PREGUNTA 2 
+ 
+Considere el modelo de consumo intertemporal de dos periodos con hogares que tienen 
+preferencias logarítmicas. Suponga que, inicialmente, el valor presente del ingreso de 
+cada uno de los hogares es 120, el nivel de impuestos es de diez unidades en el periodo 
+inicial, y otras diez unidades en el periodo final. Adicionalmente, la tasa de interés real 
+es cero, o sea que el factor de descuento 𝛽 es igual a 1, y el gobierno comienza el periodo 
+inicial sin deuda. 
+ 
+ 
+2.1 De acuerdo con la teoría  del Ingreso Permanente, el ahorro reacciona más fuerte 
+ante un aumento de diez unidades en el ingreso del periodo inicial que ante un 
+aumento de diez unidades en ambos periodos. 
+ 
+2.2 En esta economía, los hogares con un ingreso en el primer periodo mayor a 4 0 
+unidades ahorran y con un ingreso menor a ese se endeudan. 
+ 
+2.3 Para esta economía, se puede asegurar que cualquier nivel de deuda soberana, 
+emitida en el periodo inicial, por debajo o igual a 10 unidades es solvente. 
+ 
+2.4 El gobierno asegura que el consumo de los hogares en el periodo inicial no se va a 
+ver afectado si transfiere la totalidad del pago de impuestos al periodo final.  
+ 
+ 
+SOLUCIÓN: 
+ 
+VP Ingreso Disponible=100, C1*=50, C2*=50 
+ 
+2.1 Verdadero. La Teoría del Ingreso Permanente sugiere que el consumo corriente 
+reacciona menos fuerte a cambios transitorios que a cambios permanentes de su 
+renta. Dado que el consumo es el complemento del ahorro, entonces la afirmación es 
+cierta.  
+ 
+Caso Aumento transitorio VP Ingreso Disponible=110, C1*=55, C2*=55 
+Delta S=Delta (Y1-T1)-Delta C1= 10 – 5 = 5 
+ 
+Caso Aumento permanente VP Ingreso Disponible=120, C1*=60, C2*=60 
+Delta S=Delta (Y1-T1)-Delta C1= 10 – 10 = 0 
+ 
+ 
+2.2 Falso. Bajo estas condiciones, todos los hogares maximizan consumiendo 50 unidades 
+en el primer periodo, y 50 unidades en el segundo periodo. Por lo tanto, los hogares 
+con un ingreso inicial mayor a 50 unidades ahorran pero menor a 50 se endeudan. Es 
+decir, aquellos hogares con el ingreso inicial entre 40 y 50 se endeudan, lo que va en 
+contra de la afirmación.   
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 3 of 10 
+2.3 Falso. La solvencia está dada por la senda esperada del balance primario, no por el 
+nivel de impuestos. Por ende, como no se tiene información del nivel de gasto en el 
+periodo final, no se sabe cuánto es el balance primario. A lo sumo, este balance es de 
+diez unidades, pero podría ser de menos. 
+ 
+2.4 Verdadero. Esta política no cambia el valor presente de los impuestos, por lo que, por 
+la equivalencia ricardiana, los hogares no modificarán sus decisiones de consumo. 
+Simplemente, los hogares ahorrarán la reducción de impuestos en el periodo inicial 
+para pagarlo en el periodo final.   
+ 
+VP Ingreso Disponible=100, C1*=50, C2*=50 
+Delta S=Delta (Y1-T1)-Delta C1= 10 – 0 = 10 
+ 
+ 
+PREGUNTA 3 
+ 
+3.1 Suponga una economía donde existe amor por la variedad y los trabajadores se 
+dedican a la producción de un bien final y a la innovación de nuevas variedades para 
+consumir. Cada vez que se descubre una variedad esta pasa a ser producida en 
+forma monopolística por su innovador. Esta economía crecerá más rápido cuando 
+más grande sea su tamaño (medido como número de trabajadores).  
+ 
+3.2 En la literatura de crecimiento, la teoría de las instituciones plantea que un régimen 
+autocrático debiera crecer más que una democracia puesto que las políticas 
+económicas perduran más tiempo que en una democracia (donde por cambios de 
+las mayorías electorales estas políticas debieran cambiar más a menudo -asuma en 
+su respuesta que esto es cierto). 
+ 
+3.3 La siguiente tabla muestra una regresión estándar de crecimiento, a la Barro, para 
+tres grupos de países durante el periodo 1960 y 1985: (1) No productores de 
+petróleo (Non-oil), (2) de nivel de desarrollo intermedio (Intermediate) y (3) países 
+OECD.  La variable independiente ln_gdp_60 corresponde al log del PIB per cápita en 
+1960, y la variable dependiente corresponde al crecimiento del PIB per cápita entre 
+1960 y 1985.  
+ 
+ 
+ 
+ 
+ 
+Los resultados indican que no existe convergencia entre los países de la OECD , 
+pero si entre los países no productores de petróleo (Non-Oil). 
+ 
+3.4 No es extraño que el modelo de sustitución de importaciones, que se aplicó en 
+muchos países de Latinoamérica en los 50 -60-70s, fuera exitoso para México y 
+Brasil, y no tanto para Chile. Esto ya que los dos primeros países son 
+
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 4 of 10 
+considerablemente más grandes que Chile (una economía pequeña hoy y durante el 
+periodo en cuestión).  
+ 
+ 
+SOLUCIÓN: 
+ 
+ 
+3.1 Verdadero. El incentivo para innovar depende de cuanto cliente tendrá la firma 
+que innova. Esto es una característica común en los modelos de innovación. 
+ 
+3.2 Falso. pues la teoría de las instituciones plantea que las sociedades donde existe 
+una elite que tiene privilegios (como es el caso de una autocracia) existe un menor 
+crecimiento puesto que las mayorías son expropiadas y por ende tienen menos 
+incentivos a invertir en capital e innovación.    
+ 
+3.3 Falso. El signo negativo del PIB inicial en la submuestra de la OECD indica que si 
+existe convergencia.  
+ 
+3.4 Verdadero. Economías de escala y learning by doing.  
+ 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 5 of 10 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+una plana. El ensayo será evaluado globalmente de 1 a 7. 
+ 
+TEMA 1:  
+ 
+ La Inflación y el Desempleo, La Inflación y el IMACEC para Chile (julio 2021 a junio 2024) 
+ 
+ 
+           Fuente: BCCh, INE 
+ 
+Entre julio de 2021 y agosto de 2022, la economía chilena experimentó un aumento de 
+la inflación, que pasó del 4.5% al 14.1% durante ese periodo. A partir de entonces, la 
+inflación inició un proceso de convergencia hacia a niveles cercanos de 4%, los cuale s 
+alcanzó hacia finales de 2023. Las gráficas muestran la relación de la inflación con dos 
+variables macroeconómicas (desempleo, IMACEC) durante el mismo periodo.   
+ 
+Escriba un breve ensayo donde interprete los gráficos, y responda las siguientes 
+preguntas:  
+ 
+¿Es consistente el comportamiento de la inflación, la tasa de desempleo, y el producto 
+con las predicciones del modelo de curva de Phillips y oferta agregada? ¿Por qué? 
+¿Cuáles fueron los retos para la política fiscal y la política monetaria durante este 
+periodo? 
+ 
+SOLUCIÓN: 
+ 
+ Se espera que el o la estudiante mencione tres ideas: 
+- la Curva de Phillips (el gráfico de inflación y tasa de desempleo) 
+- el gráfico de inflación y producto es consistente con las predicciones del Modelo de 
+Oferta Agregada cuando una economía experimenta choques de oferta. Un posible 
+choque fue la Guerra en Ucrania y su impacto en los precios de los commodities. 
+- Con choques de oferta, la inflación sube pero el producto cae.  Por ende, nace un 
+trade-off entre controlar la inflación e impulsar la economía. Una política 
+monetaria restrictiva disminuye la inflación, pero reduce el producto, mientras 
+que una política f iscal expansiva aumenta el producto, pero presiona al alza la 
+inflación. El reto es lograr disminuir la inflación con el menor costo posible sobre 
+el producto. 
+ 
+Bonus: Si menciona las políticas monetaria y fiscal que se implementaron en Chile para 
+controlar la inflación. 
+  
+
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 6 of 10 
+TEMA 2:   
+ 
+La economía chilena ha reducido su tasa de crecimiento potencial durante las últimas 
+décadas, especialmente por una reducción en la tasa de crecimiento de la productividad 
+total de factores. Diversas razones se han dado para este fenómeno, sin haber un 
+acuerdo de cuáles son y su relevancia. Escriba un ensayo donde analice cuales a su juicio 
+fundamentado son 2 razones que podrían explicar este fenómeno y otras 2 que no lo 
+podrían explicar. Plantee el problema, f undamente con modelos y evidencia empírica , 
+y concluya. 
+ 
+SOLUCIÓN:  
+ 
+Plantear el problema e indicar de que se trata el ensayo, lo fundamental es plantear que 
+existen variadas razones y no existe consenso en esto. (5 puntos) 
+ 
+Potenciales razones para un bajo/nulo crecimiento de la productividad (10 puntos por 2 
+de las razones, algunas de ellas se mencionan abajo) 
+• Baja y constante inversión en I+D / escasa innovación 
+• Ausencias de nuevas reformas estructurales / competencia limitada en algunos 
+sectores 
+• No hay ganancias adicionales en políticas macroeconómicas: apertura 
+comercial/financiera 
+•  
+Razones que no explicarían (o es poco convincente que lo hagan (10 puntos por 2 de las 
+razones, algunas de ellas se mencionan abajo) 
+• Convergencia: la economía crece menos porque está más cerca de su “estado 
+estacionario”: varias economías de Asia han crecido por períodos más largos sin 
+que haya sufrido el efecto convergencia. 
+• “Enfermedad holandesa” o “maldición de los recursos naturales”: Chile creció 
+sostenidamente desde mediados de los 80s exportando recursos naturales. 
+ 
+Conclusiones (5 puntos): resumir el argumento central del ensayo y sus implicancias. 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 7 of 10 
+SECCIÓN III: MODELO (40 MINUTOS)  
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo.  
+ 
+Modelo 1 (40 puntos):  
+ 
+Considere una economía pequeña que puede producir dos bienes: computadores (C) y 
+zapatos (Z), usando dos factores productivos: trabajo calificado (S) y trabajo no 
+calificado (U) con las siguientes funciones de producción: Z = S 1/3U2/3 y C = S1/2U1/2. La 
+dotación relativa de calificados a no calificados es ½ y menor a la del resto del mundo. 
+Conteste usando el modelo de Heckscher-Ohlin  
+ 
+a. ¿En qué bien tiene ventaja comparativa esta economía? Explique (12 puntos).  
+ 
+ 
+b. Considere una función de Utilidad: 𝑈 = 2𝐶2 + 𝑍2. Si el precio relativo de los 
+computadores es 2, ¿Cuánto es la razón de consumo entre ambos bienes? ¿La razón 
+de producción es mayor o menor? (10 puntos) 
+ 
+c. Debido a los problemas políticos en sus países, esta economía recibe un fuerte 
+aumento de inmigrantes. Explique que efectos esperaría sobre producción y salarios. 
+(6 puntos) 
+ 
+ 
+d. La entrada de China a los mercados internacionales ha causado una reducción en los 
+precios de bienes intensivos en mano de obra, como los zapatos. Esto genera una 
+pérdida de bienestar en las economías que comercian con China y una mayor 
+demanda por protecc ión en todas las economías. ¿Está de acuerdo? Explique. ( 12 
+puntos) 
+ 
+ 
+SOLUCIÓN: 
+ 
+a)  
+De acuerdo a H -O un país tiene ventaja comparativa en el bien que usa 
+intensivamente su factor productivo mas abundante.  
+ 
+𝜕𝑍/𝜕𝑆
+𝜕𝑍/𝜕𝑈= 
+𝜕𝐶/𝜕𝑆
+𝜕𝐶/𝜕𝑈 → (
+1
+3𝑆−2/3𝑈2/3
+2
+3𝑆1/3𝑈−1/3)
+𝑍
+= (
+1
+2𝑆−1/2𝑈1/2
+1
+2𝑆1/2𝑈−1/2)
+𝐶
+ → (
+1
+2
+𝑈
+𝑆)
+𝑍
+= (
+𝑈
+𝑆)
+𝐶
+ 
+ 
+Computadores usan la mitad de U/S que los zapatos, son intensivos en mano de obra 
+calificada. Como el país es relativamente abundante en no calificados, tienen ventaja 
+comparativa en zapatos. 
+ 
+b)  
+ 
+𝜕𝑈/𝜕𝐶
+𝜕𝑈/𝜕𝑍 =
+4𝐶
+2𝑍 =
+2𝐶
+𝑍 = 2 → 
+𝐶
+𝑍 = 1 
+ 
+La razón de consumo es 1. La de producción tiene que ser menor que uno, ya que la 
+economía tiene VC en zapatos, por lo tanto produce mas zapatos de los que consume. 
+Lo inverso para computadores, produce menos de los que consume.  
+  
+ 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 8 of 10 
+c) Depende de la calificación de los inmigrantes. De acuerdo al teorema de Ribczinsky, 
+si aumenta la dotación relativa de un factor, aumenta la producción del bien que usa 
+intensivamente ese factor. Si aumenta la oferta relativa de no calificados, aumentará la 
+producción de zapatos. No hay cambios en salarios, ya que los salarios no dependen de 
+las dotaciones.  
+ 
+ 
+d) Lo primero es falso, en este modelo y en ausencias de distorsiones, el libre comercio 
+mejora el bienestar de las economías abundantes en trabajo calificado. Lo segundo es 
+verdadero porque existe un factor que se ve perjudicado. De acuerdo al teorema de 
+Stolper-Samuelson, una reducción del precio de un bien reduce el precio del factor que 
+se usa mas intensivamente en la producción de ese bien. En este caso, los no calificados 
+demandarían más protección. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 9 of 10 
+Modelo 2 (40 puntos):  
+ 
+Existen dos economías en el mundo A y B, las cuales no están integradas al mundo. 
+Ambas economías producen en función de la siguiente función de producción: 
+ 
+𝑌(𝑡) = 𝐾(𝑡)𝛼(𝐴(𝑡)𝐿(𝑡))
+1−𝛼
+ 
+ 
+ 
+K(t): es el capital que tiene una economía en el periodo t, y 𝛼 = 0.5  
+ 
+El capital, en ambas economías, se deprecia a una tasa del 10% por periodo.  
+La PTF no crece en ninguna de las dos economías (𝐴(𝑡) = 𝐴 en ambas economías), pero 
+la población crece a una tasa 1% en la economía B y nada en la Economía A. La economía 
+A ahorra un 30% de su producto cada año y la economía B un 20%.  
+ 
+Para tener notación común definimos 𝐾̇ (𝑡) = 𝐾(𝑡 + 1) − 𝐾(𝑡)  
+ 
+a) En el largo plazo, en estado estacionario, que economía es más rica, es decir tiene 
+un producto per cápita más alto (Y/L)? 
+ 
+b) ¿En el largo plazo que economía crece más rápido en términos absolutos y per 
+cápita? 
+ 
+Suponga ahora que la población en B ya no crece más. 
+ 
+c) En un momento dado 𝑡0 la economía A ya llegó a su estado estacionario pero la 
+economía B aún no llega. De hecho, su stock de capital es 2/3 de su capital de 
+estado estacionario. ¿Qué economía crece más rápido?  
+ 
+ 
+Existe un tremendo cambio tecnológico en el mundo. Ahora ambas economías 
+pueden optar a la siguiente función de producción: 
+ 
+𝑌(𝑡) = 𝐾(𝑡)𝛼( 𝐴(𝑡)𝐻(𝑡)𝐿(𝑡) )1−𝛼 
+ 
+donde H(t) es el capital humano de un país en t. 𝛼 tiene el mismo valor que antes. El 
+capital humano, al igual que el capital físico K se acumula con inversión y se deprecia 
+a la misma tasa de un 10% anual. El ahorro de cada país se divide mitad y mitad en 
+en capital humano y capital físico. Ni la PTF ni la población crece en ambos países. 
+Inicialmente en cada país K/H=1. 
+ 
+d) Determine a qu é tasa crecerán los países. ¿Qué país crecerá más rápido? 
+(puntaje doble.) 
+ 
+e) Explique si existe convergencia o no en el crecimiento de los países. 
+ 
+SOLUCIÓN: 
+ 
+a) 
+𝑘𝐴 ∗= ( 0.3
+0.1 + 0 + 0)
+1/0.5
+ 𝛼 = 0.5 
+𝑘𝐵 ∗= ( 0.2
+0.1 + 0.01 + 0)
+1/0.5
+ 𝛼 = 0.5 
+  
+ EXAMEN DE TITULO  
+Temporada Primavera 2024 
+ 
+Page 10 of 10 
+Y*=Af(K*) 
+ La economía A es más rica. 
+ 
+b) En el largo plazo, el PIB per cápita de ambas economías no crece. El PIB de B si crece 
+porque crece la población. 
+𝑌(𝑡)
+𝐿(𝑡) = 𝐴(𝑡)𝑓(𝑘∗) 
+gr A= 0     gr f(k*)=0                       ahora gr L=0.01 para la economía B. 
+ 
+ 
+c) Si la economía A ya llegó a su estado estacionario ya no crece más. En cambio B por 
+convergencia aún sigue creciendo para llegar a su estado estacionario.  
+ 
+d) Es importante notar que los insumos acumulables tienen exponentes que suman 1, 
+es decir la acumulación de capital físico más humano deja de tener retornos 
+decrecientes de escala. Estamos en una situación crecimiento endógeno. En este caso el 
+país que ahora más crece más rápido (País A).  
+Es trivial ver que como la acumulación de capital físico y humano se puede escribir de 
+la misma forma (sin perdida de generalidad AL=1).  
+ 
+ 
+ 
+ 
+ 
+Si K/H=1, tenemos que la tasa de crecimiento inicial es la misma para K y H, luego 
+siempre mantendrán el mismo ratio 1.  
+Ahora  
+ 
+ 
+ 
+Luego A al tener más ahorro crece más rápido.  
+ 
+e) Es importante notar que los insumos acumulables tienen exponentes que 
+suman 1 . No existe convergencia pues no hay retornos decrecientes a la 
+acumulación de los factores acumulables.  
+ 
+𝐾̇𝑡/𝐾𝑡 = 𝑠
+2 (𝐻𝑡/𝐾𝑡)𝑡
+0.5 − (0.1) 
+ 
+𝐻̇ 𝑡/𝐻𝑡 = 𝑠
+2 (𝐾𝑡/𝐻𝑡)𝑡
+0.5 − (0.1) 
+ 
+ 
+𝑌̇𝑡
+𝑌𝑡
+= 0.5 (𝑠
+2 − 0.1) + 0.5 (𝑠
+2 − 0.1) = (𝑠
+2 − 0.1) 
+ 

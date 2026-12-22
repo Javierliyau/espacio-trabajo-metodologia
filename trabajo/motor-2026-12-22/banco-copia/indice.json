@@ -605,7 +605,7 @@
    "anio": null,
    "semestre": null,
    "rendida": false,
-   "revisar": true,
+   "revisar": false,
    "n_preguntas": 6,
    "enunciado": true,
    "pauta": "oficial",

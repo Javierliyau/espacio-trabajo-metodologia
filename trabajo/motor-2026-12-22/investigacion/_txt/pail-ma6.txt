@@ -1,0 +1,60 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Ayudant´ ıa #6
+1) Desarrolle el modelo de 2 pa´ ıses
+Respuesta:
+Comenzamos considerando una que las poblaciones son:
+L1 =L2 =L
+es decir, ambos pa´ ıses cuentan con la misma cantidad de poblaci´ on total y podemos generalizar
+quitando el subindice.
+Por otro lado, consideraremos que las productividades son distintas entre pa´ ıses, por lo queA1≥A2.
+De la ayudant´ ıa anterior sabemos una representaci´ on para la funci´ on de producci´ on per c´ apita:
+y =A(1−γA)
+Simplemente lo que haremos es considerar la misma expresi´ on pero con distintos subindices:
+y1 =A1(1−γA,1)
+y2 =A2(1−γA,2)
+Consideraremos que la proporci´ on de poblaci´ on que se dedica a investigar y desarrollar es mayor
+en el pa´ ıs 1. A este pa´ ıs lo llamaremos pa´ ısLider en tecnolog´ ıa, mientras que el pa´ ıs 2 ser´ a el pa´ ıs
+Seguidor en tecnolog´ ıa.
+El supuesto anterior queda:
+γA,1>γ A,2
+La expresi´ on para la tasa de crecimiento de la productividad del pa´ ıs lider es:
+ˆA1 = γA,1L1
+µi
+esta funci´ on es conocidad de la ayudant´ ıa anterior.
+En cuanto para el pa´ ıs seguidor tenemos:
+ˆA2 = γA,2L2
+µc
+Notemos que esta expresi´ on es levemente distinta a lo que vimos para el lider. La principal dife-
+rencia viene dada por la inclusi´ on de un coste de copiar µc. Para representar el coste de copiar,
+consideraremos:
+µc =c
+(A1
+A2
+)
+Notamos que la funci´ on de coste de imitar tiene pendiente negativa, ya que el coste de imitar cae
+a medida que aumenta la brecha tecnol´ ogica; adem´ as notamos que si el ratioA1
+A2
+→∞ el coste de
+imitar tiende a 0. Por ´ ultimo siA1
+A2
+→ 1 tenemos que el coste de imitar se aproxima a µi.
+Por ´ ultimo debemos encontrar la condici´ on en Estado Estacionario. Esperamos que ambos pa´ ıses
+crezcan a la misma tasa:
+ˆA1 = ˆA2
+γA,1L1
+µ1
+= γA,2L2
+µc
+γA,1L
+µ1
+= γA,2L
+µc
+γA,1
+µ1
+= γA,2
+µc
+µc = γA,2
+γA,1
+µ1

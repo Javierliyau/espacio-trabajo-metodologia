@@ -1,0 +1,16 @@
+{
+ "version": "1.0",
+ "fecha": "2026-10-04",
+ "origen": "Fase 2 (diseño a priori, sin calibrar). La Fase 5 crea versiones nuevas; no editar una versión ya usada en un registro.",
+ "escenarios": {
+  "conservador": {"c0": 8, "c1": 6, "fb": 0.5},
+  "central": {"c0": 4, "c1": 3, "fb": 1.0},
+  "audaz": {"c0": 2, "c1": 1, "fb": 1.5}
+ },
+ "beta": {"clase": 0.5, "dijo": 0.7, "biblio": 0.2, "cercania": 0.3},
+ "vida_media_semestres": 2,
+ "peso_otra_universidad": 0.5,
+ "corridas": 10000,
+ "remuestreos_etiqueta": 40,
+ "dias_cercania": 14
+}

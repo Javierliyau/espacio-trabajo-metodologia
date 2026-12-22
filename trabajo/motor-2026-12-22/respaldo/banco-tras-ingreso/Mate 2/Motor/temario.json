@@ -1,0 +1,171 @@
+{
+ "ramo": "Mate 2",
+ "fuente": "Sin programa oficial encontrado. Unidades y orden inferidos de los controles y PEP de MAyE II (FAE) 2023-2 y 2024-2, y del material de 'Club de la materia' 2026-2. Alcance de la PEP 1 indicado por el usuario el 2026-10-31: desde continuidad y asíntotas hasta derivación implícita.",
+ "nota": "Creado el 2026-10-31. peso = bloques de clase aproximados (conjetura, no viene de un programa). Bloom asignado por el tipo de contenido.",
+ "transversal_por_defecto": false,
+ "unidades": [
+  {
+   "id": "U1",
+   "nombre": "Límites",
+   "peso": 3,
+   "objetivo": "Calcular límites: indeterminaciones, 1^infinito con e, raíces conjugadas, Sandwich, valor absoluto",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U2",
+   "nombre": "Continuidad y propiedades globales",
+   "peso": 2,
+   "objetivo": "Determinar constantes para continuidad por tramos, clasificar discontinuidades, aplicar Bolzano y valor intermedio",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U3",
+   "nombre": "Asíntotas",
+   "peso": 1,
+   "objetivo": "Determinar asíntotas verticales, horizontales y oblicuas",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U4",
+   "nombre": "Derivada: definición y derivabilidad",
+   "peso": 1.5,
+   "objetivo": "Derivar por definición, razón de cambio media e instantánea, derivabilidad por tramos",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U5",
+   "nombre": "Recta tangente y normal",
+   "peso": 1,
+   "objetivo": "Obtener rectas tangente y normal a una gráfica",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U6",
+   "nombre": "Reglas de derivación y análisis marginal",
+   "peso": 1.5,
+   "objetivo": "Aplicar álgebra de derivadas y tabla; ingreso, costo y utilidad marginal con interpretación",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U7",
+   "nombre": "Regla de la cadena",
+   "peso": 1.5,
+   "objetivo": "Derivar composiciones, incluidas igualdades entre funciones abstractas",
+   "bloom": "B3",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U8",
+   "nombre": "Derivadas de orden superior",
+   "peso": 1,
+   "objetivo": "Calcular y'' y verificar ecuaciones con y'', y', y",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U9",
+   "nombre": "Derivación implícita y logarítmica",
+   "peso": 1.5,
+   "objetivo": "Calcular y' e y'' implícitas en un punto; derivación logarítmica",
+   "bloom": "B3",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U10",
+   "nombre": "Aplicaciones de la derivada",
+   "peso": 3,
+   "objetivo": "Razones relacionadas, linealización, Valor Medio, Rolle y l'Hôpital",
+   "bloom": "B3",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U11",
+   "nombre": "Optimización y estudio de función",
+   "peso": 3,
+   "objetivo": "Máximos y mínimos, monotonía, concavidad, gráfica y optimización",
+   "bloom": "B3",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  },
+  {
+   "id": "U12",
+   "nombre": "Integrales",
+   "peso": 6,
+   "objetivo": "Primitivas, técnicas de integración, TFC y áreas",
+   "bloom": "B2",
+   "opcional": false,
+   "desde": null,
+   "biblio": null
+  }
+ ],
+ "temas": {
+  "aplicaciones de la derivada": "U10",
+  "asíntotas": "U3",
+  "continuidad": "U2",
+  "derivación implícita": "U9",
+  "derivación logarítmica": "U9",
+  "ecuaciones diferenciales": "U8",
+  "ganancia marginal": "U6",
+  "identidades trigonométricas": null,
+  "ingreso marginal": "U6",
+  "linealización": "U10",
+  "límites algebraicos": "U1",
+  "límites laterales": "U1",
+  "límites trigonométricos": "U1",
+  "racionalización": null,
+  "recta normal": "U5",
+  "recta tangente": "U5",
+  "regla de L'Hôpital": "U10",
+  "reglas de derivación": "U6",
+  "teorema del valor medio": "U10",
+  "regla de la cadena": "U7"
+ },
+ "temas_por_revisar": [
+  "aplicaciones de la derivada",
+  "asíntotas",
+  "continuidad",
+  "derivación implícita",
+  "derivación logarítmica",
+  "ecuaciones diferenciales",
+  "ganancia marginal",
+  "identidades trigonométricas",
+  "ingreso marginal",
+  "linealización",
+  "límites algebraicos",
+  "límites laterales",
+  "límites trigonométricos",
+  "racionalización",
+  "recta normal",
+  "recta tangente",
+  "regla de L'Hôpital",
+  "reglas de derivación",
+  "teorema del valor medio"
+ ]
+}

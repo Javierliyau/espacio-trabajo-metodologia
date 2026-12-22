@@ -1,0 +1,1393 @@
+{
+ "curso": "14.01",
+ "area": "micro",
+ "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2007/",
+ "unidades": {
+  "U1": "Oferta y demanda",
+  "U2": "Teoria del consumidor",
+  "U3": "Teoria del productor",
+  "U4": "Competencia, excedente, bienestar y comercio",
+  "U5": "Monopolio, oligopolio y juegos",
+  "U6": "Factores, intertemporal, incertidumbre e informacion",
+  "U7": "Equidad, eficiencia, externalidades e impuestos sociales"
+ },
+ "pruebas": [
+  {
+   "anio": 2007,
+   "semestre": "Fall 2007",
+   "numero": "Exam 1",
+   "profesor": "William Wheaton y Chia-Hui Chen",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "bienes-inferiores-giffen",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "tms-en-el-optimo",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "complementos-perfectos",
+     "formato": "vf"
+    },
+    {
+     "n": "2a",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "elasticidad",
+     "formato": "corta"
+    },
+    {
+     "n": "2b",
+     "puntos": 6,
+     "unidad": "U1",
+     "tipo_ejercicio": "demanda-de-mercado",
+     "formato": "corta"
+    },
+    {
+     "n": "3a",
+     "puntos": 2,
+     "unidad": "U6",
+     "tipo_ejercicio": "actitud-ante-riesgo",
+     "formato": "corta"
+    },
+    {
+     "n": "3b",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "utilidad-esperada",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 2,
+     "unidad": "U6",
+     "tipo_ejercicio": "actitud-ante-riesgo",
+     "formato": "corta"
+    },
+    {
+     "n": "3d",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "matematico"
+    },
+    {
+     "n": "4a",
+     "puntos": 3,
+     "unidad": "U1",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 6,
+     "unidad": "U1",
+     "tipo_ejercicio": "shock-oferta-demanda",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "cambio-de-excedente",
+     "formato": "corta"
+    },
+    {
+     "n": "4d",
+     "puntos": 8,
+     "unidad": "U1",
+     "tipo_ejercicio": "equilibrio-con-politica",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    },
+    {
+     "n": "5a",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 6,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-tras-cambio-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "compensacion-de-ingreso",
+     "formato": "matematico"
+    },
+    {
+     "n": "5d",
+     "puntos": 2,
+     "unidad": "U2",
+     "tipo_ejercicio": "compensacion-de-ingreso",
+     "formato": "matematico"
+    },
+    {
+     "n": "5e",
+     "puntos": 2,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-tras-cambio-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "5f",
+     "puntos": 6,
+     "unidad": "U2",
+     "tipo_ejercicio": "efecto-sustitucion-ingreso",
+     "formato": "corta"
+    },
+    {
+     "n": "5g",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "efecto-sustitucion-ingreso",
+     "formato": "analisis"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "SC (publicado Fall 2011; aplicacion estimada 2009-2010)",
+   "numero": "Exam 1",
+   "profesor": "Jon Gruber",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "sustitutos-perfectos",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "elasticidad",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "bienestar-ante-cambio-de-precio",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 4,
+     "unidad": "U1",
+     "tipo_ejercicio": "shock-oferta-demanda",
+     "formato": "vf"
+    },
+    {
+     "n": "2a",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "demanda-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 2,
+     "unidad": "U2",
+     "tipo_ejercicio": "curvas-de-indiferencia",
+     "formato": "corta"
+    },
+    {
+     "n": "3b",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-tras-cambio-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "compensacion-de-ingreso",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "3f",
+     "puntos": 3,
+     "unidad": "U2",
+     "tipo_ejercicio": "comparar-bienestar-consumidor",
+     "formato": "corta"
+    },
+    {
+     "n": "4a",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "shock-oferta-demanda",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "shock-oferta-demanda",
+     "formato": "analisis"
+    },
+    {
+     "n": "4d",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "control-de-precios",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 5,
+     "unidad": "U1",
+     "tipo_ejercicio": "control-de-precios",
+     "formato": "matematico"
+    },
+    {
+     "n": "5a",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "tms",
+     "formato": "corta"
+    },
+    {
+     "n": "5b",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "tms",
+     "formato": "corta"
+    },
+    {
+     "n": "5c",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "5d",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-tras-cambio-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "5e",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "derivar-demanda",
+     "formato": "matematico"
+    },
+    {
+     "n": "5f",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-tras-cambio-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "5g",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "efecto-sustitucion-ingreso",
+     "formato": "analisis"
+    },
+    {
+     "n": "5h",
+     "puntos": null,
+     "unidad": "U2",
+     "tipo_ejercicio": "costo-de-politica",
+     "formato": "corta"
+    }
+   ],
+   "anio_estimado": true
+  },
+  {
+   "anio": 2007,
+   "semestre": "Fall 2007",
+   "numero": "Exam 2",
+   "profesor": "William Wheaton y Chia-Hui Chen",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "curvas-de-costo",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "incidencia-de-impuesto",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "firma-competitiva",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-general",
+     "formato": "vf"
+    },
+    {
+     "n": "2a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "rendimientos-a-escala",
+     "formato": "corta"
+    },
+    {
+     "n": "2b",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "costo-fijo-hundido",
+     "formato": "corta"
+    },
+    {
+     "n": "2c",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "demanda-de-factores",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": 3,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 6,
+     "unidad": "U3",
+     "tipo_ejercicio": "excedente-y-beneficio-productor",
+     "formato": "corta"
+    },
+    {
+     "n": "4a",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 3,
+     "unidad": "U4",
+     "tipo_ejercicio": "control-de-precios",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 3,
+     "unidad": "U4",
+     "tipo_ejercicio": "cambio-de-excedente",
+     "formato": "analisis"
+    },
+    {
+     "n": "4d",
+     "puntos": 3,
+     "unidad": "U4",
+     "tipo_ejercicio": "cambio-de-excedente",
+     "formato": "analisis"
+    },
+    {
+     "n": "4e",
+     "puntos": 3,
+     "unidad": "U4",
+     "tipo_ejercicio": "costo-de-politica",
+     "formato": "matematico"
+    },
+    {
+     "n": "4f",
+     "puntos": 8,
+     "unidad": "U4",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    },
+    {
+     "n": "5a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "demanda-de-factores",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 2,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 6,
+     "unidad": "U3",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "matematico"
+    },
+    {
+     "n": "5d",
+     "puntos": 3,
+     "unidad": "U3",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "matematico"
+    },
+    {
+     "n": "6a",
+     "puntos": 2,
+     "unidad": "U4",
+     "tipo_ejercicio": "tms",
+     "formato": "matematico"
+    },
+    {
+     "n": "6b",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "curva-de-contrato",
+     "formato": "matematico"
+    },
+    {
+     "n": "6c",
+     "puntos": 8,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-general",
+     "formato": "matematico"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "SC (publicado Fall 2011; aplicacion estimada 2009-2010)",
+   "numero": "Exam 2",
+   "profesor": "Jon Gruber",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "curvas-de-costo",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "decision-de-cierre",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "bienestar-monopolio",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "colusion",
+     "formato": "vf"
+    },
+    {
+     "n": "2a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 6,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "2c",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "2d",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-optimo",
+     "formato": "analisis"
+    },
+    {
+     "n": "3a",
+     "puntos": 3,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-optimo",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-con-control-de-precio",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-con-control-de-precio",
+     "formato": "analisis"
+    },
+    {
+     "n": "3d",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-elasticidad",
+     "formato": "analisis"
+    },
+    {
+     "n": "3e",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "cournot",
+     "formato": "matematico"
+    },
+    {
+     "n": "4a",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "excedente-y-beneficio-productor",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 2,
+     "unidad": "U3",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "corta"
+    },
+    {
+     "n": "4d",
+     "puntos": 3,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-con-politica",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 6,
+     "unidad": "U4",
+     "tipo_ejercicio": "excedente-y-beneficio-productor",
+     "formato": "matematico"
+    },
+    {
+     "n": "4f",
+     "puntos": 6,
+     "unidad": "U3",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "matematico"
+    },
+    {
+     "n": "4g",
+     "puntos": 8,
+     "unidad": "U4",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    }
+   ],
+   "anio_estimado": true
+  },
+  {
+   "anio": 2023,
+   "semestre": "Fall 2023",
+   "numero": "Midterm",
+   "profesor": "Jon Gruber",
+   "preguntas": [
+    {
+     "n": "TF1",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "complementos-perfectos",
+     "formato": "vf"
+    },
+    {
+     "n": "TF2",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "vf"
+    },
+    {
+     "n": "C1",
+     "puntos": 3,
+     "unidad": "U2",
+     "tipo_ejercicio": "restriccion-presupuestaria",
+     "formato": "corta"
+    },
+    {
+     "n": "C2",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "derivar-demanda",
+     "formato": "matematico"
+    },
+    {
+     "n": "C3",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "curva-de-engel",
+     "formato": "analisis"
+    },
+    {
+     "n": "C4",
+     "puntos": 10,
+     "unidad": "U2",
+     "tipo_ejercicio": "efecto-sustitucion-ingreso",
+     "formato": "matematico"
+    },
+    {
+     "n": "C5",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "compensacion-de-ingreso",
+     "formato": "matematico"
+    },
+    {
+     "n": "C6",
+     "puntos": 2,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "corta"
+    },
+    {
+     "n": "C7",
+     "puntos": 5,
+     "unidad": "U2",
+     "tipo_ejercicio": "comparar-bienestar-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "S1",
+     "puntos": 3,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "S2",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "S3",
+     "puntos": 7,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "L1",
+     "puntos": 3,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "L2",
+     "puntos": 2,
+     "unidad": "U4",
+     "tipo_ejercicio": "oferta-agregada",
+     "formato": "corta"
+    },
+    {
+     "n": "L3",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "matematico"
+    },
+    {
+     "n": "L4",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-optimo",
+     "formato": "matematico"
+    },
+    {
+     "n": "L5",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "excedente-y-peso-muerto",
+     "formato": "analisis"
+    },
+    {
+     "n": "L6",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    },
+    {
+     "n": "L7",
+     "puntos": 3,
+     "unidad": "U5",
+     "tipo_ejercicio": "control-de-precios",
+     "formato": "corta"
+    }
+   ]
+  },
+  {
+   "anio": 2007,
+   "semestre": "Fall 2007",
+   "numero": "Final",
+   "profesor": "William Wheaton y Chia-Hui Chen",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "incentivos",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "valor-presente",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "control-de-precios",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "mercado-de-trabajo-monopsonio",
+     "formato": "vf"
+    },
+    {
+     "n": "1e",
+     "puntos": 5,
+     "unidad": "U7",
+     "tipo_ejercicio": "externalidades",
+     "formato": "vf"
+    },
+    {
+     "n": "2",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "equilibrio-de-nash",
+     "formato": "corta"
+    },
+    {
+     "n": "3a",
+     "puntos": 2,
+     "unidad": "U5",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-optimo",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "optimo-social",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "regulacion-de-monopolio",
+     "formato": "analisis"
+    },
+    {
+     "n": "3e",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "subsidio-a-monopolio",
+     "formato": "matematico"
+    },
+    {
+     "n": "3f",
+     "puntos": 3,
+     "unidad": "U5",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "corta"
+    },
+    {
+     "n": "4a",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "funciones-de-reaccion",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "cournot",
+     "formato": "matematico"
+    },
+    {
+     "n": "4c",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "stackelberg",
+     "formato": "matematico"
+    },
+    {
+     "n": "4d",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "colusion",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "colusion",
+     "formato": "analisis"
+    },
+    {
+     "n": "5a",
+     "puntos": 7,
+     "unidad": "U6",
+     "tipo_ejercicio": "mercado-de-trabajo",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 8,
+     "unidad": "U6",
+     "tipo_ejercicio": "mercado-de-trabajo-sindicato",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "mercado-de-trabajo-sindicato",
+     "formato": "analisis"
+    }
+   ]
+  },
+  {
+   "anio": 2010,
+   "semestre": "SC (publicado Fall 2011; aplicacion estimada 2009-2010)",
+   "numero": "Final",
+   "profesor": "Jon Gruber",
+   "preguntas": [
+    {
+     "n": "1a",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-con-control-de-precio",
+     "formato": "vf"
+    },
+    {
+     "n": "1b",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "valor-presente",
+     "formato": "vf"
+    },
+    {
+     "n": "1c",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "cournot",
+     "formato": "vf"
+    },
+    {
+     "n": "1d",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "mercado-de-capital",
+     "formato": "vf"
+    },
+    {
+     "n": "1e",
+     "puntos": 8,
+     "unidad": "U7",
+     "tipo_ejercicio": "eleccion-social",
+     "formato": "vf"
+    },
+    {
+     "n": "1f",
+     "puntos": 8,
+     "unidad": "U2",
+     "tipo_ejercicio": "preferencia-revelada",
+     "formato": "analisis"
+    },
+    {
+     "n": "1g",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "elasticidad",
+     "formato": "vf"
+    },
+    {
+     "n": "1h",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "tms",
+     "formato": "vf"
+    },
+    {
+     "n": "1i",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "informacion-asimetrica",
+     "formato": "vf"
+    },
+    {
+     "n": "1j",
+     "puntos": 4,
+     "unidad": "U7",
+     "tipo_ejercicio": "impuestos-y-equidad",
+     "formato": "corta"
+    },
+    {
+     "n": "2a",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "matematico"
+    },
+    {
+     "n": "2b",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "analisis"
+    },
+    {
+     "n": "2c",
+     "puntos": 10,
+     "unidad": "U6",
+     "tipo_ejercicio": "utilidad-esperada",
+     "formato": "matematico"
+    },
+    {
+     "n": "3a",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "isocuantas",
+     "formato": "matematico"
+    },
+    {
+     "n": "3b",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "demanda-de-factores",
+     "formato": "matematico"
+    },
+    {
+     "n": "3c",
+     "puntos": 6,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "matematico"
+    },
+    {
+     "n": "3d",
+     "puntos": 8,
+     "unidad": "U5",
+     "tipo_ejercicio": "cournot",
+     "formato": "matematico"
+    },
+    {
+     "n": "3e",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "valor-presente",
+     "formato": "matematico"
+    },
+    {
+     "n": "3f",
+     "puntos": 8,
+     "unidad": "U5",
+     "tipo_ejercicio": "valor-de-fusion",
+     "formato": "matematico"
+    },
+    {
+     "n": "3g",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "bertrand",
+     "formato": "analisis"
+    },
+    {
+     "n": "4a",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "oferta-de-trabajo-intertemporal",
+     "formato": "matematico"
+    },
+    {
+     "n": "4b",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "efecto-sustitucion-ingreso",
+     "formato": "corta"
+    },
+    {
+     "n": "4c",
+     "puntos": 7,
+     "unidad": "U6",
+     "tipo_ejercicio": "valor-presente",
+     "formato": "matematico"
+    },
+    {
+     "n": "4d",
+     "puntos": 7,
+     "unidad": "U6",
+     "tipo_ejercicio": "inversion-en-capital-humano",
+     "formato": "matematico"
+    },
+    {
+     "n": "4e",
+     "puntos": 7,
+     "unidad": "U6",
+     "tipo_ejercicio": "inversion-en-capital-humano",
+     "formato": "analisis"
+    },
+    {
+     "n": "4f",
+     "puntos": 7,
+     "unidad": "U6",
+     "tipo_ejercicio": "oferta-de-trabajo-impuestos",
+     "formato": "analisis"
+    },
+    {
+     "n": "5a",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "discriminacion-de-precios",
+     "formato": "matematico"
+    },
+    {
+     "n": "5b",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "discriminacion-de-precios",
+     "formato": "matematico"
+    },
+    {
+     "n": "5c",
+     "puntos": 8,
+     "unidad": "U5",
+     "tipo_ejercicio": "discriminacion-de-precios",
+     "formato": "analisis"
+    }
+   ],
+   "anio_estimado": true
+  },
+  {
+   "anio": 2023,
+   "semestre": "Fall 2023",
+   "numero": "Final",
+   "profesor": "Jon Gruber",
+   "preguntas": [
+    {
+     "n": "J1",
+     "puntos": 2,
+     "unidad": "U2",
+     "tipo_ejercicio": "funcion-de-utilidad",
+     "formato": "corta"
+    },
+    {
+     "n": "J2a",
+     "puntos": 4,
+     "unidad": "U2",
+     "tipo_ejercicio": "curvas-de-indiferencia",
+     "formato": "matematico"
+    },
+    {
+     "n": "J2bcd",
+     "puntos": 7,
+     "unidad": "U2",
+     "tipo_ejercicio": "supuestos-de-preferencias",
+     "formato": "analisis"
+    },
+    {
+     "n": "J3",
+     "puntos": 8,
+     "unidad": "U2",
+     "tipo_ejercicio": "optimo-consumidor",
+     "formato": "matematico"
+    },
+    {
+     "n": "J4",
+     "puntos": 14,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "J5",
+     "puntos": 20,
+     "unidad": "U7",
+     "tipo_ejercicio": "bienestar-y-redistribucion",
+     "formato": "analisis"
+    },
+    {
+     "n": "F1",
+     "puntos": 3,
+     "unidad": "U3",
+     "tipo_ejercicio": "funcion-de-costos",
+     "formato": "corta"
+    },
+    {
+     "n": "F2",
+     "puntos": 8,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "F3a",
+     "puntos": 4,
+     "unidad": "U3",
+     "tipo_ejercicio": "oferta-de-firma",
+     "formato": "matematico"
+    },
+    {
+     "n": "F3b",
+     "puntos": 4,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-de-mercado",
+     "formato": "matematico"
+    },
+    {
+     "n": "F4a",
+     "puntos": 6,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-optimo",
+     "formato": "matematico"
+    },
+    {
+     "n": "F4b",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "impuesto-de-suma-fija",
+     "formato": "matematico"
+    },
+    {
+     "n": "F4c",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    },
+    {
+     "n": "F5a",
+     "puntos": 7,
+     "unidad": "U5",
+     "tipo_ejercicio": "cournot",
+     "formato": "matematico"
+    },
+    {
+     "n": "F5b",
+     "puntos": 4,
+     "unidad": "U5",
+     "tipo_ejercicio": "impuesto-de-suma-fija",
+     "formato": "matematico"
+    },
+    {
+     "n": "F5c",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "comparar-politicas",
+     "formato": "analisis"
+    },
+    {
+     "n": "P1",
+     "puntos": 3,
+     "unidad": "U6",
+     "tipo_ejercicio": "valor-presente",
+     "formato": "matematico"
+    },
+    {
+     "n": "P2",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "consumo-intertemporal",
+     "formato": "matematico"
+    },
+    {
+     "n": "P3",
+     "puntos": 8,
+     "unidad": "U6",
+     "tipo_ejercicio": "consumo-intertemporal",
+     "formato": "analisis"
+    },
+    {
+     "n": "P4",
+     "puntos": 4,
+     "unidad": "U6",
+     "tipo_ejercicio": "consumo-intertemporal",
+     "formato": "matematico"
+    },
+    {
+     "n": "P5",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "matematico"
+    },
+    {
+     "n": "P6",
+     "puntos": 2,
+     "unidad": "U6",
+     "tipo_ejercicio": "decision-bajo-riesgo",
+     "formato": "corta"
+    },
+    {
+     "n": "P7",
+     "puntos": 6,
+     "unidad": "U6",
+     "tipo_ejercicio": "utilidad-esperada",
+     "formato": "analisis"
+    },
+    {
+     "n": "TF1",
+     "puntos": 5,
+     "unidad": "U3",
+     "tipo_ejercicio": "firma-competitiva",
+     "formato": "vf"
+    },
+    {
+     "n": "TF2",
+     "puntos": 5,
+     "unidad": "U5",
+     "tipo_ejercicio": "monopolio-con-control-de-precio",
+     "formato": "vf"
+    },
+    {
+     "n": "TF3",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "ventaja-comparativa",
+     "formato": "vf"
+    },
+    {
+     "n": "TF4",
+     "puntos": 5,
+     "unidad": "U4",
+     "tipo_ejercicio": "equilibrio-largo-plazo",
+     "formato": "vf"
+    },
+    {
+     "n": "TF5",
+     "puntos": 5,
+     "unidad": "U6",
+     "tipo_ejercicio": "informacion-asimetrica",
+     "formato": "vf"
+    },
+    {
+     "n": "SH",
+     "puntos": 12,
+     "unidad": "U7",
+     "tipo_ejercicio": "impuesto-correctivo",
+     "formato": "corta"
+    }
+   ]
+  }
+ ],
+ "notas": "Fuentes OCW 14.01 Fall 2007, 14.01SC y 14.01 Fall 2023. Los examenes SC no traen fecha: anio=2010 es estimado (anio_estimado). Autor de los examenes SC no indicado (se anota el profesor del curso). Fall 2023 tiene un solo parcial (numero 'Midterm'), no homologo a Exam 1 ni 2, por eso solo entra en la cadena de Final. El examen Fall 2007 se publico como practica de SC. Puntos segun el enunciado; en Fall 2023 las etiquetas de sub-partes agrupan items. Etiquetas de un solo codificador. SC Exam 1: las subpartes de la pregunta 5 suman 30 y el encabezado dice 26; 3a=2 pts se dedujo del total."
+}

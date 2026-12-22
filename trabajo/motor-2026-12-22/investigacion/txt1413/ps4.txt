@@ -1,0 +1,309 @@
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIT 14.13 – Problem Set 4 
+Please make sure to explain your answers carefully and concisely, i.e. do not simply write a numeric answer 
+without an explanation of how you arrived at this answer. Answers without adequate explanation will not receive full 
+credit. 
+Part 1: Social Preferences and Workplace Incentive Schemes (40 points) 
+In lecture, we discussed the evidence from Bandiera et al. (2005), which studies the e ect of relative pay on worker 
+productivity. In this question, we will consider workers’ e ort choices for di erent payment schemes. 
+Suppose worker i can choose how many kilograms of berries to pick each day (qi). Picking more berries requires 
+more strenuous physical exertion and the disutility of this exertion is c(qi) = qi 
+2. The worker works on a feld with 
+N −1 other workers (so a total of N workers work on the feld). Assume that each worker independently chooses 
+how many kilograms of berries to pick (i.e., the workers do not coordinate or collude). 
+1. (4 points) First, assume that workers’ utility only depends on their own income and their disutility of e ort. In 
+particular, the utility of worker i with income yi and who picks qi kilograms of berries is 
+ui(yi, qi) = yi −c(qi). 
+Suppose that workers are paid a piece rate of $p per kilogram picked. Thus yi = pqi. 
+P ∗ 
+How many kilograms of berries should worker i pick under piece rates q
+? 
+i 
+2. (4 points) Now suppose that workers receive relative pay; if worker i picks qi kilograms and the other workers 
+pick qj kilograms, for j 6= i, then worker i is paid 
+X 
+qj 
+yi = pqi −  
+N −1. 
+j6=i 
+Assume that  > 0, so that if other workers pick a lot, then worker i gets paid less. 
+R∗ 
+How many kilograms of berries should worker i pick under relative pay q
+? 
+i 
+3. (4 points) Compare your answers to the previous questions. Do you fnd that workers exert the same or di erent 
+e ort under the two payment schemes? Explain 
+4. (4 points) Now assume that workers’ utility exhibits a simple form of altruism; in particular, the utility of a 
+worker i is 
+X 
+Ui(yi, qi, y−i, q−i) = ui(yi, qi) + 
+uj(yj, qj), 
+j6=i 
+where  > 0 and ui(yi, qi) = yi −c(qi) (as above). 
+P A∗ 
+How many kilograms of berries should worker i pick under piece rates and this simple form of altruism q
+? 
+How does simple altruism a ect productivity when piece rates are used? 
+5. (4 points) How many kilograms of berries should worker i to pick under relative pay and this simple form of 
+RA∗ 
+altruism q
+? 
+i 
+6. (4 points) Compare your answers: 
+1 
+i 
+(i) Compare your answers to questions 4 and 5. Do you fnd di erent answers? Why? 
+(ii) Compare your answers to questions 1 and 4. Do you fnd di erent answers? Why? 
+(iii) Compare your answers to questions 2 and 5. Do you fnd di erent answers? Why? 
+7. (4 points) What is the di erence in the aggregate quantity of kilograms picked under piece rates and relative 
+pay when workers have simple altruism? 
+8. (4 points) Suppose that the summer holidays begin and a lot of worker i’s friends join the farm (assume the 
+total number of workers is still N). In our framework, this can be modeled as increasing the   parameter from 
+  to ˜  = 2 . How might this a ect the how many kilograms of berries worker i picks under the two di erent 
+payment schemes from above (piece rates and relative pay)? 
+9. (4 points) Suppose that the farm uses relative pay and that the other workers will punish worker i by reducing 
+her utility by D if she picks too much. You can think of these punishments as a tool that workers use in order 
+to force each other to reduce output (a type of collusion). Instead of simple altruism, assume that worker i’s 
+utility is 
+(
+yi −c(qi) 
+if qi ≤ (p −  )/2 
+ui(yi, qi) = 
+yi −c(qi) −D if qi > (p −  )/2. 
+Assume worker i’s choice of how many kilograms to pick does not a ect her coworkers quantities qj for j 6= i. 
+  
+Also assume that D > 
+2
+4 
+2 . 
+RS∗ 
+How many kilograms of berries should worker i to pick under relative pay with social enforcement q
+? 
+i 
+How does the solution compare to question 5? 
+Can we distinguish between altruism or collusion simply by looking at worker i’s choice of how many berries to 
+pick? 
+10. (4 points) What evidence do Bandiera et al. (2005) use to distinguish between pure altruism and collusion? 
+Explain. 
+Part 2: Alternative Theories of Social Preferences (40 points) 
+In class, we played many variants of games that economists use to analyze social preferences. In this question, we 
+consider a general utility function that can accommodate many di erent theories of social preferences. Suppose 
+that Alex (player 1) and Aaron (player 2) play a two-person game with payo s x1 (for Alex) and x2 (for Aaron). 
+For concreteness, think of the games that were played in class during lecture on March 4th. Aaron is the second 
+player in the game (so, for example, he may have the option to accept or reject an o er made by Alex). Aaron’s 
+utility over outcome of the game is 
+(
+ˆx1 + (1 −ˆ)x2 
+if x2 ≥ x1 
+u2(x1, x2) = 
+, 
+˙x1 + (1 −˙)x2 
+if x2 < x1 
+where ˙, ˆ 2 R. 
+1. (8 points) Describe Aaron’s utility function. Why might ˆ and ˙ be di erent? Do you think that it is more 
+natural for ˆ to be larger than ˙ or not? Why? 
+2. (8 points) For each of the following cases, describe how Aaron’s utility depends on his own payo and Alex’s 
+payo . You might want to consult Charness and Rabin (2002) while you try to answer this question. 
+(i) ˙ ≤ ˆ < 0 
+(ii) ˙ < 0 < ˆ < 1 (also comment on why we require ˙ and ˆ to be less than 1) 
+(iii) 0 < ˙ ≤ ˆ ≤ 1 
+(iv) ˙ = ˆ = 0 
+Page 2 
+3. (8 points) This question maintains the assumption that Aaron’s utility is given by u2 and considers what we 
+can learn about the values of ˆ and ˙ using games similar to those that were played in class during lecture on 
+March 4th. Denote payo s (x1, x2) where Alex gets x1 and Aaron gets x2. For each of the following games, 
+state whether the given choice is consistent with each of the special cases (i) - (iv) above. 
+(i) A version of a dictator game where Aaron chooses L = ($4.00, $4.00) instead of R = ($7.50, $4.00). 
+(ii) A version of a dictator game where Aaron chooses L = ($2.50, $3.50) instead of R = ($4.00, $4.00). 
+In both games, Alex does not have a choice of what to do and he will always accept the amount that is o ered 
+to him. 
+4. (8 points) Consider an ultimatum game: Alex is given $10 and o ers $x to Aaron; Aaron can accept $x (and 
+then Alex gets $10 - $x) or reject $x (and then Alex and Aaron both get nothing). Suppose Alex has utility 
+(
+˜
+ˆ)x2 
+if x2 ≥ x1 
+ˆx1 + (1 − ˜
+u1(x1, x2) = 
+. 
+˜
+˙)x2 
+if x2 < x1 
+˙x1 + (1 − ˜
+What is one reason why it is diÿcult to learn anything about ˜ˆ or ˜˙ from Alex’s choice of $x? 
+5. (8 points) Suppose Aaron has social preferences with 0 < ˆ = ˙ < 1, but his utility is not linear in payo s. 
+Specifcally his utility is 
+(
+ˆf(x1) + (1 −ˆ)g(x2) 
+if x2 ≥ x1 
+u˜2(x1, x2) = 
+, 
+˙f(x1) + (1 −˙)g(x2) if x2 < x1 
+Aaron likes chocolate, so his utility from chocolate is g(x2) = x2. He also knows that Alex’s is lactose-intolerant; 
+Alex does not eat chocolate, so f(x1) = 0. 
+Suppose Alex and Aaron play a dictator game and Aaron is the dictator. He has 10 chocolates and he can give 
+as many as he likes to Alex. Alex has no choices in this game. What will Aaron choose if his utility function 
+is ˜u2? If we instead assumed Aaron’s utility function was u2 (from the beginning o the question), what will we 
+incorrectly infer about his social preferences (because we don’t know about his lactose intolerance)? 
+Page 3 
+ 
+ 
+ 
+ 
+ 
+MIT OpenCourseWare 
+https://ocw.mit.edu 
+14.13 Psychology and Economics 
+Spring 2021 
+For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms. 

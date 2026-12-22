@@ -1,0 +1,9 @@
+from lib import *
+U=units([("Economic measurement and basic concepts",1,2),("Goods and financial markets",3,4),("IS-LM and extended IS-LM",5,7),("Labor market",8,8),("Phillips curve and IS-LM-PC",9,12),("Economic growth",13,16),("Open economy and Mundell-Fleming",17,21),("Expectations, asset pricing, consumption and investment",22,24)])
+q1=Q("A1 3 v U1;A2 3 v U1;A3 3 v U4;A4 3 v U4;A5 3 v U2;A6 3 v U2;A7 3 v U1;A8 3 v U3;A9 3 v U2;A10 3 v U3;1B 3 c U1;2A 8 c U2;2B 24 m U3;2C 13 m U3;2D 22 m U3")
+q2=Q("TF1 2.5 v U4;TF2 2.5 v U5;TF3 2.5 v U5;TF4 2.5 v U3;TF5 2.5 v U6;TF6 2.5 v U6;TF7 2.5 v U6;TF8 2.5 v U6;2.1 5 m U3:.5,U5:.5;2.2 5 m U5;2.3 5 n U5;2.4 5 n U5;2.5 10 m U5;2.6 10 m U5;3.1 5 m U6;3.2 5 m U6;3.3 5 m U6;3.4 10 n U6;3.5 5 m U6;3.6 10 n U6")
+q3=Q("TF1 3 v U8;TF2 3 v U8;TF3 3 v U8;TF4 3 v U7;2.1 4 n U8;2.2 4 n U8;3.1 3 m U8;3.2 3 m U8;3.3 4 n U8;4.1 4 c U7;4.2 8 m U7;4.3 10 m U7;4.4 8 n U7;4.5 8 m U7;4.6 10 m U7;4.7 8 m U7;4.8 7 n U7;4.9 7 n U7")
+T=tasks([("PS1",5,"U1:.65,U2:.35"),("PS2",8,"U2:.85,U3:.15"),("PS3",10,"U3:.7,U8:.3"),("PS4",13,"U4:.2,U5:.8"),("PS5",16,"U5:.3,U6:.7"),("PS6",20,"U7"),("PS7",22,"U7"),("PS8",25,"U8")])
+save("14.02-spring2023.json",{"curso":"14.02","semestre":"Spring 2023","profesor":"Ricardo Caballero","url":"https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/","area":"macro","sesiones_total":25,"unidades":U,"tareas":T,
+"pruebas":[P("Quiz 1","quiz",9,["U1","U2","U3","U4"],q1),P("Quiz 2","quiz",17,["U5","U6"],q2),P("Quiz 3","quiz",24,["U7","U8"],q3)],
+"notas":"Unidades definidas con la pagina de temas y la lista de 25 lecturas en video (L10, L18, L25 son repasos). alcance_declarado aproximado: deducido del calendario de quizzes del syllabus, no de un aviso especifico. Sesiones de entrega de PS estimadas (+-2). No hay practice quizzes publicados. origen sin comprobar. PS3 Q1 y PS8 Q2 repiten el mismo ejercicio (VPD de inversion). Quiz 3 sin pauta."})

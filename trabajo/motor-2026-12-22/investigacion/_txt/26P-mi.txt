@@ -1,0 +1,679 @@
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 1 of 15 
+INGENIERÍA COMERCIAL 
+MICROECONOMÍA 
+ 
+Sección I Verdadero y Falso 30 minutos 
+Sección II Ensayo 30 minutos 
+Sección III Modelo 40 minutos 
+Total  100 minutos 
+ 
+TODAS LAS PREGUNTAS SON OBLIGATORIAS A MENOS QUE 
+DIGA EXPLÍCITAMENTE LO CONTRARIO 
+ 
+ 
+SECCIÓN I: VERDADERO Y FALSO (30 MINUTOS) 
+ 
+Instrucciones: Evalúe como Verdadera (V) o Falsa (F) cada una de las 
+afirmaciones. Cada respuesta correcta vale 1 punto y cada respuesta in-
+correcta resta 1 punto. Las respuestas omitidas no descuentan puntaje.  
+ 
+ 
+PREGUNTA 1  
+ 
+Dos empresas producen un bien homogéneo y compiten en precios. La demanda del 
+mercado está dada por P = 100 − Q, donde Q = q₁ + q₂ es la cantidad total. El costo 
+marginal de ambas empresas es constante e igual a 20, y no hay costos fijos. Si ambas 
+cobran el mismo precio, se reparten la demanda a partes iguales. Si una  cobra un 
+precio estrictamente menor, captura toda la demanda. 
+Evalúe la veracidad de las siguientes afirmaciones:  
+a) En el equilibrio de Bertrand (juego de una sola vez ), cada empresa cobra un 
+precio igual a 20 y obtiene un beneficio económico igual a 0. 
+b)  Si las empresas se coluden, maximizan el beneficio conjunto de monopolio y 
+se lo reparten a partes iguales, entonces cada una obtiene un beneficio de 
+900. 
+c)  En el juego de una sola vez, el par de estrategias en que ambas cobran el precio 
+de monopolio constituye un equilibrio de Nash. 
+d) Suponga que el juego se repite infinitamente y que las empresas usan una es-
+trategia gatillo: cooperan cobrando el precio de colusión y, si alguna se desvía 
+una vez, ambas juegan el equilibrio de Bertrand para siempre. Entonces, la 
+colusión es sostenible si el factor de descuento δ es suficientemente alto. 
+ 
+SOLUCIÓN: 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 2 of 15 
+a) Verdadero. Con producto homogéneo y CMg constante e idéntico, la 
+competencia en precios lleva a P = CMg  = 20. La cantidad total es Q = 80 y el 
+margen es nulo, por lo que el beneficio de cada empresa es 0. 
+ 
+b) Falso. El monopolio resuelve IMg = CMg: 100 − 2Q = 20 ⇒ Q = 40 y P = 60. El 
+beneficio total es (60 − 20)·40 = 1.600, así que cada empresa obtiene 800 (no 
+900). 
+ 
+c) Falso. Dado que la rival cobra el precio de monopolio P = 60, una desviación 
+que cobre ligeramente menos captura toda la demanda y eleva el beneficio 
+por sobre 800. Por lo tanto, la colusión no es equilibrio de Nash en el juego 
+de una sola vez. 
+ 
+d) Verdadero. Con beneficios de colusión π_c = 800, desviación de π_d = 1.600 
+y castigo Bertrand π_n = 0, la condición de no desviación es 800/(1−δ) ≥ 
+1.600 ⇒ δ ≥ 1/2. Existen valores de δ para los cuales la colusión es sostenible. 
+ 
+ 
+PREGUNTA 2 
+ 
+Considere una economía de intercambio puro con dos consumidores (1 y 2) y dos bienes 
+(x e y). Las dotaciones iniciales son w¹ = (3, 1) y w² = (1, 3). Las funciones de utilidad 
+son: 
+𝑈1(𝑥1, 𝑦1) = 𝑥1
+1/2𝑦1
+1/2 
+𝑈2(𝑥2, 𝑦2) = 𝑥2
+1/2𝑦2
+1/2 
+ 
+Cada consumidor maximiza su utilidad tomando los precios como dados. Tome el bien 
+“y” como numerario (𝑝𝑦 = 1) y denote por 𝑝𝑥 el precio del bien x. 
+ 
+Evalúe la veracidad de las siguientes afirmaciones: 
+ 
+a) En las dotaciones iniciales, la utilidad del consumidor 1 es igual a √3. 
+ 
+b) En el equilibrio de Walras, el precio es 𝑝𝑥 = 1 y la asignación es (x₁, y₁) = (2, 2) 
+y (x₂, y₂) = (2, 2). 
+ 
+c) El equilibrio de Walras de esta economía no es Pareto eficiente porque las 
+dotaciones iniciales son asimétricas. 
+ 
+d)  Si las dotaciones pasan a ser w¹ = (2, 0) y w² = (2, 4) (manteniendo los recursos 
+agregados), entonces el precio de equilibrio deja de ser 𝑝𝑥 = 1. 
+ 
+SOLUCIÓN: 
+ 
+a) Verdadero. En la dotación, 
+𝑈1(3,1) = 𝑥1
+1
+2𝑦1
+1
+2 = 31/211/2 = √3 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 3 of 15 
+b) Verdadero. Con preferencias Cobb-Douglas de exponentes 1/2, las demandas 
+son 
+𝑥1 = 3𝑝𝑥 + 1
+2𝑝𝑥
+ 
+  
+𝑦1 = 3𝑝𝑥 + 1
+2  
+ 
+𝑥2 = 𝑝𝑥 + 3
+2𝑝𝑥
+ 
+  
+𝑦2 = 𝑝𝑥 + 3
+2  
+El vaciado del mercado de x implica  
+3𝑝𝑥 + 1
+2𝑝𝑥
++ 𝑝𝑥 + 3
+2𝑝𝑥
+= 4 
+Es decir,  4𝑝𝑥 + 4 = 8𝑝𝑥, lo que nos da: 𝑝𝑥 = 1 y demandas de (2,2) 
+ 
+c) Falso. Sin externalidades ni otras fallas, el Primer Teorema del Bienestar  
+implica que el equilibrio walrasiano es Pareto eficiente. La asimetría de las  
+dotaciones no invalida el teorema. 
+ 
+d) Falso. Con las nuevas dotaciones,  
+𝑥1 = 2𝑝𝑥
+2𝑝𝑥
+ 
+  
+𝑦1 = 2𝑝𝑥
+2  
+ 
+𝑥2 = 2𝑝𝑥 + 4
+2𝑝𝑥
+ 
+  
+𝑦2 = 2𝑝𝑥 + 4
+2  
+ 
+El vaciado del mercado de x implica  
+1 + 2𝑝𝑥 + 4
+2𝑝𝑥
+= 4 
+ 
+Lo que significa: 2𝑝𝑥 + 2𝑝𝑥 + 4 = 8𝑝𝑥, es decir, 𝑝𝑥 = 1 
+ 
+Lo que sí cambia es la asignación de equilibrio: (x₁, y₁) = (1, 1) y (x₂, y₂) = (3, 3),  
+que sigue siendo Pareto eficiente. 
+ 
+ 
+PREGUNTA 3 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 4 of 15 
+Considere el modelo ocio -consumo. Un individuo tiene preferencias representadas por  
+𝑈(𝑐, 𝑙) = ln(𝑐) + ln(𝑙), donde 𝑐 es consumo y 𝑙 es ocio. Dispone de T = 24 horas, puede 
+trabajar h = T − 𝑙  horas a un salario por hora w > 0, no recibe ingreso no laboral y el 
+precio del consumo es p = 1. La restricción presupuestaria es c = w(T − 𝑙 ). 
+ 
+Recuerde la descomposición de Slutsky para el ocio ante un cambio en el salario: el efecto 
+total se descompone en un efecto sustitución (a utilidad constante) y un efecto ingreso. 
+ 
+Evalúe la veracidad de las siguientes afirmaciones: 
+ 
+a) Ante un aumento del salario w, el efecto sustitución reduce la demanda de ocio 
+(y por tanto aumenta las horas trabajadas), porque el ocio se vuelve relativa-
+mente más caro. 
+ 
+b) Si el ocio es un bien normal, el efecto ingreso asociado a un aumento de w eleva 
+la demanda de ocio (y tiende a reducir las horas trabajadas). 
+ 
+c) Con las preferencias indicadas y sin recibir ingreso no laboral, la oferta laboral 
+óptima del individuo aumenta con w: a mayor salario, trabaja más horas. 
+ 
+d) Si el ocio es un bien normal, un aumento del salario w reduce siempre las horas 
+trabajadas. 
+ 
+SOLUCIÓN: 
+ 
+a) Verdadero. El efecto sustitución ante un alza de w encarece el ocio en términos rela-
+tivos, por lo que el individuo sustituye ocio por consumo/trabajo: cae 𝑙 y sube h, mante-
+niendo la utilidad constante. 
+ 
+b) Verdadero. Un mayor w aumenta el ingreso de dotación de tiempo. Si el ocio es nor-
+mal, el efecto ingreso eleva  𝑙 y reduce h. Este efecto opera en sentido opuesto al efecto 
+sustitución. 
+ 
+c) Falso. Con estas condiciones, la solución es 𝑙 = 12 𝑦 𝑐 = 12𝑤, por lo tanto, h=12 para 
+todo w > 0. La oferta laboral no aumenta con w: ambos efectos se cancelan exactamente. 
+ 
+d)  Falso. Que el ocio sea normal implica que el efecto ingreso reduce las horas, pero el 
+efecto sustitución las aumenta. El efecto neto es en general ambiguo. Por ejemplo, el caso 
+Cobb-Douglas sin ingreso no laboral ilustra un neto nulo, no una caída permanente de h. 
+ 
+ 
+SECCIÓN II: ENSAYO (30 MINUTOS) 
+ 
+Instrucciones: Elija uno de los siguientes temas. Desarróllelo en máximo 
+3,000 caracteres (aproximadamente 600 palabras).  
+ 
+TEMA 1: Ciclovías, transporte privado y transporte público 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 5 of 15 
+ 
+En los últimos años Santiago ha aumentado considerablemente su red de ciclovías, 
+pasando de 100km en 2010 a 500km en la actualidad. Este aumento ha sido a costa 
+de reducir el espacio destinado al transporte vehicular, ya que el espacio en super-
+ficie es limitado. El debate ha estado centrado en opiniones de ingenieros y urbanis-
+tas. Algunos argumentan que “ no es necesario construir ciclovías costosas y segre-
+gadas, sino que basta con reducir el ancho de las pistas para autos en vías que no 
+sean troncales, como forma más económica de habilitar infraestructura ciclista.” La 
+discusión es parte de una redistribuc ión más amplia del espacio público entre dis-
+tintos modos de transporte (autos, buses, bicicletas y peatones), con posturas en-
+contradas entre quienes ven las ciclovías como una solución a la congestión y quie-
+nes las ven como una limitación a la circulación vehicular.  
+ 
+Se le pide a usted que escriba un ensayo dando su opinión, como economista, res-
+pecto a este debate. En este ensayo debe incluir los siguientes elementos: 
+ 
+i) Cómo clasificaría el espacio vial (ciclovías, corredores exclusivos para bu-
+ses y pistas para autos particulares) según su grado de rivalidad y exclu-
+sión, y si esta clasificación es la misma en todos los contextos (por ejem-
+plo, una calle congestionada en hora punta vs. una calle vacía de noche). 
+ii) El grado de complementariedad o sustituibilidad entre ciclovías, pistas de 
+buses y calles. 
+iii) La provisión pública de esta infraestructura (e.g. ciclovías) frente a alter-
+nativas de provisión privada o mixta (e.g. concesiones de autopistas ur-
+banas). 
+iv) Las externalidades diferenciadas entre los distintos modos de transporte 
+y cómo estas deberían influir en qué medio de transporte se prioriza al 
+momento de asignar el espacio. 
+ 
+ 
+SOLUCIÓN: 
+ 
+Santiago ha ampliado su red de ciclovías de 100 km en 2010 a 500 km en la 
+actualidad, reduciendo el espacio antes destinado a los automóviles y buses. El 
+debate sobre esta redistribución no debiera resolverse solo a partir de preferencias 
+estéticas por un modo de transporte, sino a partir de cómo se relacionan sus usos 
+entre sí, quién debiera proveerlo y qué externalidades genera cada modo. 
+ 
+Clasifica correctamente el espacio vial según rivalidad y exclusión: 7 puntos  
+El espacio vial no es un bien homogéneo: su clasificación cambia según el contexto. 
+Una calle residencial vacía de noche se comporta como un bien público casi puro, no 
+rival y difícil de excluir. Mientras que una avenida troncal en hora punta, se vuelve 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 6 of 15 
+un recurso común: sigue siendo no excluible, pero cada vehículo adicional impone 
+congestión a los demás. Una ciclovía segregada funciona más como un bien semi -
+público (o de club), fácil de excluir y no rival hasta un umbral alto de uso; un 
+corredor de buses combina ambas lógicas. Esta clasificación no es solo taxonómica: 
+determina si conviene provisión pública financiada con impuestos o tarificación por 
+congestión. 
+ 
+Distingue explícitamente entre sustitución en el uso físico del espacio y 
+complementariedad en el sistema de movilidad: 7 puntos 
+Ciclovías, corredores de buses y pistas para autos no son necesariamente sustitutos 
+entre sí, aunque compitan por el mismo espacio vial. En el uso físico inmediato sí lo 
+son: cada metro de ciclovía es un metro menos de pista. Pero en el sistema de 
+movilidad, bicicleta y bus suelen ser complementarios, porque muchos viajes en 
+bicicleta son el tramo final de un viaje en transporte público; una ciclovía bien 
+conectada puede aumentar la demanda por buses en vez de restarle pasajeros. Esta 
+distinción entre susti tución en el espacio y complementariedad en el sistema no 
+permite concluir que toda ciclovía "le quita" viajes al transporte público.  
+ 
+Discute correctamente los desafíos de provisión pública vs privada: 7 puntos 
+La provisión pública de ciclovías se justifica porque buena parte de sus beneficios 
+—seguridad vial, salud pública, menor contaminación — son difíciles de cobrar 
+directamente, lo que llevaría a subprovisión  si se dejara al mercado. La provisión 
+privada aparece cuando es posible volver el bien excluible a bajo costo: las 
+autopistas urbanas concesionadas cobran peaje electrónico porque excluir a quien 
+no paga es simple, algo mucho más difícil en una red de cic lovías. La disyuntiva 
+público-privada depende, entonces, más del costo de excluir que de la naturaleza 
+"esencial" del bien. 
+ 
+Identifica externalidades específicas por modo: 7 puntos 
+Finalmente, las externalidades de cada modo son asimétricas y debieran guiar la 
+prioridad al redistribuir el espacio. El automóvil impone costos —congestión, 
+contaminación, siniestralidad — que exceden su costo privado; la bicicleta genera 
+beneficios de salud pública y menor congestión con costo social marginal cercano a 
+cero; el bus, aunque también congestiona, transporta muchas más personas por 
+metro cuadrado ocupado. El criterio relevante no es qué espacio "merece" cada 
+modo, sino el beneficio social marginal por metro de calle utilizado. Bajo ese criterio, 
+reasignar espacio desde el auto hacia ciclovías y corredores de buses es defendible 
+en eficiencia agregada, aunque su diseño óptimo debiera considerar la 
+complementariedad entre ellos. 
+ 
+Claridad general del ensayo: 2 puntos 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 7 of 15 
+TEMA 2: Colusión en el mercado de vales de alimentación y vestuario 
+ 
+En mayo de 2026, la Fiscalía Nacional Económica (FNE) presentó un requerimiento 
+ante el Tribunal de Defensa de la Libre Competencia (TDLC) contra Pluxee (ex So-
+dexo) y Edenred. Según la acusación, ambas empresas habrían mantenido, entre 
+2013 y 2021, un acuerdo para repartirse clientes y reducir la competencia en pro-
+cesos de contratación públicos y privados. 
+ 
+El acuerdo habría incluido coordinación de precios y otras condiciones comerciales, 
+presentación de ofertas destinadas a favorecer al proveedor incumbente, absten-
+ción o retiro de ofertas y mecanismos de compensación cuando una empresa cap-
+taba un cliente de la otra. Las empresas mantenían conjuntamente una participación 
+superior al 80% en un mercado con barreras a la entrada. En junio del 2023, Eden-
+red solicitó acogerse al programa de delación compensada. Estos antecedentes co-
+rresponden a una acusación de la FNE y no a una sentencia definitiva del TDLC. 
+ 
+A partir de estos antecedentes, escriba un ensayo analizando el caso. El ensayo de-
+bería incluir los siguientes elementos: 
+ 
+i) Por qué un acuerdo colusivo debe ser autosustentable y qué incentivos 
+tendría cada empresa para desviarse. 
+ii) Cómo la concentración, las barreras de entrada, la interacción repetida, la 
+observabilidad de las ofertas y ventas en distintos mercados pudieron fa-
+cilitar la colusión. 
+iii) Qué función económica cumplían la asignación de clientes y los mecanis-
+mos de monitoreo y castigo de las desviaciones. 
+iv) Cómo la delación compensada modifica los incentivos de las empresas y 
+puede contribuir a desestabilizar un cartel. 
+ 
+ 
+SOLUCIÓN: 
+ 
+(25%) Punto i) Un acuerdo colusivo es autosustentable si constituye un equilibrio 
+del juego, es decir, si cooperar es la mejor respuesta para cada firma. En un juego 
+repetido infinito, el acuerdo puede sostenerse mediante estrategias de gatillo: cada 
+firma coopera (fija el precio/reparto colusivo) mientras la otra haya cooperado an-
+teriormente, y castiga (vuelve a competencia) si observa un desvío. Incentivo a des-
+viarse: en el período de la desviación, la firma que se desvía puede capturar toda la 
+ganancia de corto plazo (π^D), superior a su parte de las ganancias colusivas. El 
+acuerdo entre Pluxee/Sodexo y Edenred se extendió 2013-2021 (8 años, muchas li-
+citaciones repetidas), lo que da espacio a construir la amenaza de castigo necesaria 
+para sostener el reparto de clientes y precios acordado. 
+ 
+(25%) Punto ii)  Concentración: con N firmas simétricas, δ̄(N) = 1 - 1/N; con solo 
+dos actores relevantes y más de 80% de participación conjunta, el umbral de pacien-
+cia necesario es bajo. Barreras de entrada: si entrar al mercado es difícil, la amenaza 
+de que un tercer co mpetidor erosione las rentas colusivas futuras es baja, lo que 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 8 of 15 
+refuerza la sostenibilidad del acuerdo (el enunciado señala condiciones desfavora-
+bles para la entrada). Interacción repetida: es la condición necesaria base; las licita-
+ciones recurrentes 2013 -2021 generan las repeticiones que permiten construir la 
+amenaza de castigo. Observabilidad de las ofertas: para castigar un desvío hace falta 
+detectarlo; observar quién presenta la oferta más baja o se queda con el cliente cum-
+ple el rol que la observabilidad  de precios cumple en Bertrand repetido. Ventas en 
+distintos mercados: competir simultáneamente en múltiples licitaciones (merca-
+dos/clientes) permite compensar asimetrías entre mercados, ampliando el conjunto 
+de acuerdos sostenibles. 
+ 
+(25%) Punto iii) Un cartel necesita monitorear si hubo desvíos y repartir las rentas 
+de monopolio entre sus miembros. Asignación de clientes como mecanismo de mo-
+nitoreo: predefinir a qué firma le corresponde cada cliente ayuda a monitorear los 
+desvíos. Efecto sobre incentivos: al volver casi inmediata y perfectamente observa-
+ble cualquier desvío, se reduce la ganancia de desviarse y se amplía el rango del fac-
+tor de descuento (paciencia) δ que hace que el cartel sea sostenible. 
+ 
+(25%) Punto iv) La delación compensada ofrece exención o reducción de la multa 
+a la primera firma que aporte evidencia del cartel, mientras el resto de las firmas 
+deberán pagar las multas en su totalidad. Esto rompe la simetría del castigo: se 
+agrega una tercera opción a l juego (delatar), además de cooperar/desviarse en si-
+lencio. Por lo tanto, se introduce una probabilidad de detección que reduce el valor 
+esperado de seguir coludido, disminuyendo el rango del factor δ para el cual el 
+acuerdo es sostenible, y genera una ca rrera por ser el primero en denunciar. Esto 
+explica por qué Edenred solicitó acogerse a la delación compensada: hacerlo le per-
+mite eximirse o reducir la multa al entregar evidencia de la colusión a la autoridad. 
+La delación compensada es uno de los mecanismos más eficientes para destapar car-
+teles ante el Tribunal de Defensa de la Libre Competencia. 
+ 
+ 
+ 
+SECCIÓN III: MODELO (40 MINUTOS)  
+ 
+Instrucciones: Elija una de las siguientes preguntas de modelo. 
+ 
+ 
+MODELO 1 (Teórico): Discriminación de Precios 
+ 
+Un monopolista enfrenta un único consumidor con función de demanda q = 74 - p. 
+Su costo marginal es igual a 0. 
+ 
+Responda las siguientes preguntas (cada pregunta tiene el mismo puntaje): 
+ 
+1. Bajo una tarifa lineal (el monopolista cobra un único precio p por unidad), ¿cuáles 
+son el precio (p), la cantidad (q) y el beneficio (π) óptimos? (Elija solamente una de 
+las siguientes opciones) 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 9 of 15 
+A) p = 0, q = 74, π = 2738 
+B) p = 37, q = 37, π = 1369 
+C) p = 74, q = 0, π = 0 
+D) p = 18,5, q = 55,5, π = 1027 
+ 
+2. Comparando el bienestar social bajo tarifa lineal versus tarifa en dos partes T(q) 
+= A + pq, ¿qué afirmación es correcta? (Elija solamente una de las siguientes opcio-
+nes) 
+ 
+A) El bienestar social es el mismo bajo ambos esquemas, ya que en ambos casos el 
+monopolista maximiza sus beneficios. 
+B) La tarifa en dos partes genera mayor bienestar social que la tarifa lineal, porque 
+fija el precio variable igual al costo marginal (eliminando la pérdida de eficiencia del 
+margen sobre costo marginal), mientras que en la tarifa lineal el precio excede el  
+costo marginal. 
+C) La tarifa lineal genera mayor bienestar social, porque el monopolista captura me-
+nos excedente del consumidor. 
+D) Ambas tarifas generan la misma pérdida de bienestar, ya que el monopolista 
+siempre fija un precio sobre el costo marginal. 
+ 
+Suponga de ahora en adelante que existen dos tipos de consumidores con demandas 
+agregadas q1 = 66 - p1 y q2 = 82 - p2, en proporciones iguales (0,5 cada uno). El 
+monopolista puede distinguir entre tipos de consumidores, pero no a los consumi-
+dores dentro de cada tipo.  
+ 
+3. Bajo las condiciones recién descritas:  ¿qué tipo de discriminación de precios 
+puede practicar el monopolista, y cuáles son los precios óptimos p1 y p2? (Elija so-
+lamente una de las siguientes opciones) 
+ 
+A) Discriminación de tercer grado; p1 = 33, p2 = 41 
+B) Discriminación de segundo grado; p1 = 41, p2 = 33 
+C) Discriminación de tercer grado; p1 = 0, p2 = 0 
+D) No puede discriminar precios; p1 = p2 = 37 
+ 
+Suponga ahora que el monopolista es incapaz de reconocer el tipo de consumidor, y 
+que no existe arbitraje ni entre consumidores del mismo tipo ni entre consumidores 
+de distinto tipo, por lo que debe ofrecer una única tarifa en dos partes T(q) = A + pq 
+a ambos tipos. 
+ 
+4.¿Cuáles son la parte fija A y el precio variable p óptimos de esa tarifa en dos partes? 
+(Elija solamente una de las siguientes opciones) 
+ 
+A) A = 2738; p = 0 
+B) A = 1682; p = 8 
+C) A = 1369; p = 37 
+D) A = 1681; p = 41 
+ 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 10 of 15 
+5. El monopolista podría en cambio fijar la tarifa de modo de vender solo al tipo alto, 
+esto es al consumidor con demanda q2 (la tarifa para este consumidor está dada por: 
+A = 3362; p = 0, con beneficio esperado de 1.681). ¿Por qué el monopolista prefiere 
+vender a ambos tipos de consumidores? (Elija solamente una de las siguientes op-
+ciones) 
+ 
+A) Porque vender a ambos tipos genera un beneficio de 2.210, mayor que el benefi-
+cio de 1.681 de vender solo al tipo alto. 
+B) Porque vender solo a un tipo de consumidor está prohibido por la ley de libre 
+competencia. 
+C) Porque el tipo bajo tiene mayor disposición a pagar que el tipo alto. 
+D) Porque ambas estrategias generan exactamente el mismo beneficio, por lo que es 
+indiferente. 
+ 
+SOLUCIÓN:  
+ 
+1. B 
+2. B 
+3. A 
+4. B 
+5. A 
+ 
+ 
+MODELO 2 (Empírico): Financiamiento de Campañas Políticas 
+ 
+El artículo de Broberg, Pons y Tricaud (2026) estudia cómo los límites al gasto elec-
+toral afectan los resultados electorales. En las elecciones distritales francesas, desde 
+1995 los candidatos que compiten en distritos con población igual o mayor a 9.000 
+habitantes deben respetar un tope de gasto de campaña y tienen derecho a que el 
+Estado les reembolse hasta el 50% de ese tope, siempre que obtengan más de 5% de 
+los votos válidos en la primera vuelta. En los distritos con menos de 9.000 habitan-
+tes, no existe tope de gasto ni reembolso alguno. Ningún otro cambio regulatorio 
+ocurre exactamente en ese umbral poblacional. 
+ 
+Los autores explotan esta discontinuidad con un diseño de regresión discontinua 
+(RDD) para analizar el efecto de esta regulación en los resultados electorales:  
+ 
+𝑌𝑖𝑡 = 𝛼 + 𝛽1𝐷𝑖𝑡 + 𝛽2𝑋𝑖𝑡 + 𝛽3(𝐷𝑖𝑡 × 𝑋𝑖𝑡) + 𝜀𝑖𝑡, 
+ 
+donde comparan distritos justo por encima y por debajo del umbral de 9.000 habi-
+tantes, usando como variable de asignación (Xᵢ) la población del distrito centrada en 
+9.000, y como variable de tratamiento (D ᵢ) una variable dummy que toma el valor 
+de 1 si el distrito tiene 9.000 habitantes o más. 
+ 
+Se define, en cada distrito, al "incumbente" (incumbent) como el ganador de la elec-
+ción anterior, al "desafiante" (challenger) como quien quedó en segundo lugar en la 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 11 of 15 
+elección anterior, y a un "externo" (outsider) como un candidato nuevo que no com-
+pitió en la elección anterior. 
+ 
+Responda las siguientes preguntas (cada pregunta tiene el mismo puntaje): 
+ 
+1. Suponga que, en lugar de utilizar un diseño de regresión discontinua, los au-
+tores hubieran estimado el efecto de las reglas de financiamiento compa-
+rando mediante MCO todos los distritos con población sobre 9.000 habitan-
+tes versus todos los distritos con población bajo 9.000 habitantes, usando la 
+muestra completa sin restringirla a una vecindad cercana al umbral. ¿Cuál es 
+el principal problema econométrico de esa comparación? (Elija solamente 
+una de las siguientes opciones) 
+A) El estimador de MCO generaría errores estándar sesgados, dado que la varia-
+ble dependiente utilizada en la regresión es de naturaleza binaria. 
+B) El estimador de MCO no podría calcularse, ya que no existiría variación en el 
+tratamiento entre distritos de distinto tamaño poblacional. 
+C) El estimador de MCO confundiría el efecto de las reglas de financiamiento con 
+el de otras características de los distritos que también varían sistemática-
+mente con la población. 
+D) El estimador de MCO entregaría el mismo resultado que el RDD, aunque con 
+menor precisión estadística al utilizar toda la muestra disponible. 
+La figura a continuación  muestra si el desafiante (candidato que quedó segundo) 
+ganó la elección anterior, t -1, en función de la población del distrito centrada en el 
+umbral de 9.000 habitantes (Running variable).  
+ 
+
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 12 of 15 
+2. ¿Cuál es el propósito de esta figura dentro de la validación del diseño de re-
+gresión discontinua? (Elija solamente una de las siguientes opciones) 
+A) Calcular el ancho de banda óptimo alrededor del umbral utilizando el algo-
+ritmo de Calonico, Cattaneo y Titiunik. 
+B) Estimar la magnitud del efecto causal de las reglas de financiamiento sobre 
+la probabilidad de reelección del challenger en la siguiente elección. 
+C) Corroborar que un resultado predeterminado, fijado antes de la asignación 
+al tratamiento, no exhibe una discontinuidad en el punto de corte. 
+D) Contrastar si el efecto de las reglas de financiamiento sobre el challenger  se 
+mantiene estable en distintas cohortes electorales posteriores a 1995. 
+ 
+3. Basándose en el patrón observado en el gráfico, ¿qué conclusión es más con-
+sistente con la evidencia mostrada? (Elija solamente una de las siguientes op-
+ciones): 
+ 
+A) La pendiente positiva a la derecha del umbral indica que el reembolso de 
+campaña aumenta la probabilidad de que el desafiante (challenger) repita su 
+victoria en elecciones sucesivas. 
+B) La dispersión de los puntos alrededor de la recta ajustada es demasiado alta 
+como para extraer conclusiones válidas sobre el cumplimiento del supuesto 
+de continuidad. 
+C) El quiebre de pendiente entre ambos lados del umbral sugiere que el trata-
+miento comienza a operar débilmente incluso antes de la elección t. 
+D) Las dos rectas ajustadas se aproximan en el punto de corte sin evidenciar una 
+discontinuidad marcada, lo cual es coherente con lo que se esperaría si el di-
+seño satisface su supuesto de identificación. 
+ 
+4. En base a la columna (1) de la Tabla 2  del paper: ¿Cuál es la interpretación 
+correcta del coeficiente de Tratamiento? (Elija solamente una de las siguien-
+tes opciones): 
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 13 of 15 
+ 
+ 
+A) Estar sujeto a tope de gasto y reembolso reduce en aproximadamente 14.5 
+puntos porcentuales la probabilidad de que el incumbente gane la elección. 
+B) Las reglas de financiamiento reducen el salario promedio de los candidatos 
+en 14.5%. 
+C) Las reglas de financiamiento eliminan por completo la posibilidad de que el 
+incumbente gane. 
+D) Las reglas de financiamiento reducen la población del distrito en 14.5%. 
+ 
+5. En base a la Tabla 2, utilizando  el promedio de la variable dependiente para 
+aquellos municipios que están por debajo de 9.000 habitantes (“Mean, left of 
+threshold”), podemos concluir que , según la columna (2) “Challenger win”,  
+para los municipios sobre 9.000 habitantes el tratamiento (Elija solamente 
+una de las siguientes opciones): 
+A) Aumento   la probabilidad de elegir un desafiante (challenger) en aproxima-
+damente 5%. 
+B) Aumento   la probabilidad de elegir un desafiante (challenger) en aproxima-
+damente 300%. 
+C) No modifico   la probabilidad de elegir un desafiante (challenger). 
+D) No es posible determinar el efecto del tratamiento en los candidatos desa-
+fiantes. 
+6. Los resultados de la Tabla 2 sugieren que estas reglas de financiamiento  
+(Elija solamente una de las siguientes opciones): 
+ 
+A) Refuerzan la ventaja electoral del incumbente por sobre sus competidores. 
+B) No generan cambios estadísticamente significativos en la identidad del ga-
+nador. 
+
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 14 of 15 
+C) Aumentan la probabilidad de que la elección se resuelva en la primera 
+vuelta. 
+D) Redistribuyen el poder electoral desde el incumbente hacia el challenger y 
+el outsider. 
+ 
+7. En base los resultados de la Tabla 5 del paper presentada a continuación, po-
+demos decir que (Elija solamente una de las siguientes opciones): 
+ 
+ 
+A) El tratamiento aumenta significativamente la participación electoral 
+(turnout). 
+B) El tratamiento aumenta significativamente el número de candidatos que se 
+prensentan a la elección. 
+C) El tratamiento aumenta significativamente la probabilidad de que el incum-
+bente se presente a la elección. 
+D) El tratamiento aumenta significativamente la probabilidad de que el desa-
+fiante se presente a la elección. 
+ 
+8. Considerando en conjunto los resultados de las preguntas anteriores, ¿qué 
+aprendizaje general sobre el financiamiento de campañas y la competencia 
+electoral se desprende del artículo? (Elija solamente una de las siguientes op-
+ciones) 
+ 
+A) El financiamiento público de campañas solo afecta la decisión de los candi-
+datos de presentarse a competir, sin alterar de manera causal la probabilidad 
+de que un incumbente resulte finalmente reelecto. 
+B) El financiamiento público de campañas puede alterar causalmente tanto la 
+decisión de competir como el resultado final de la elección, atenuando la ven-
+taja del incumbente en favor de sus desafiantes. 
+
+ 
+ EXAMEN DE T ÍTULO  
+Temporada Primavera 2026 
+ 
+Page 15 of 15 
+C) El financiamiento público de campañas se correlaciona con un cambio en la 
+identidad del ganador, sin que pueda descartarse que dicha asociación refleje 
+diferencias preexistentes entre distritos de distinto tamaño. 
+D) El financiamiento público de campañas beneficia exclusivamente a los candi-
+datos externos que no compitieron antes, sin alterar en ningún caso la pro-
+babilidad de que gane el desafiante de la elección anterior. 
+ 
+ 
+SOLUCIÓN:  
+ 
+1. C 
+2. C 
+3. D 
+4. A 
+5. B 
+6. D 
+7. D  
+8. B 
+ 
+ 

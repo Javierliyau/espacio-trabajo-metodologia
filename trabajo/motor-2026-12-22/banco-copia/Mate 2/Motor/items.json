@@ -1,7 +1,7 @@
 {
  "ramo": "Mate 2",
- "generado": "2026-11-01 13:31",
- "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude. Se conserva al regenerar.",
+ "generado": "2026-12-22 08:47",
+ "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude, unidades_manual (por item). Se conserva al regenerar.",
  "evaluaciones": {
   "mate-2/2023-2-control-1-sin-profesor": {
    "profesor": null,
@@ -22,13 +22,12 @@
     {
      "n": "1",
      "puntos": 20.0,
-     "tipo": "analisis",
+     "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "identidades trigonométricas"
      ],
-     "unidades": {
-      "false": 1.0
-     },
+     "unidades": {},
      "ambiguo": false,
      "enunciado": "Utilizando identidades trigonométricas pruebe que $$\\bigl(\\sec(\\alpha)-\\tan(\\alpha)\\bigr)^2=\\frac{1-\\operatorname{sen}(\\alpha)}{1+\\operatorname{sen}(\\alpha)}$$",
      "bloom_gemini": "B3",
@@ -40,6 +39,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos",
       "racionalización"
@@ -58,6 +58,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites laterales",
       "límites trigonométricos"
@@ -100,6 +101,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "ingreso marginal",
       "ganancia marginal",
@@ -120,6 +122,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "ecuaciones diferenciales",
       "derivación implícita",
@@ -140,6 +143,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "recta tangente",
       "recta normal",
@@ -188,6 +192,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "regla de L'Hôpital",
       "límites trigonométricos",
@@ -208,6 +213,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "linealización",
       "recta tangente",
@@ -228,6 +234,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "teorema del valor medio",
       "recta tangente",
@@ -269,6 +276,7 @@
      "n": "1a",
      "puntos": 10.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos"
      ],
@@ -286,6 +294,7 @@
      "n": "1b",
      "puntos": 10.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos",
       "racionalización"
@@ -304,6 +313,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites trigonométricos",
       "identidades trigonométricas",
@@ -325,6 +335,7 @@
      "n": "3a",
      "puntos": 10.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos",
       "asíntotas"
@@ -344,6 +355,7 @@
      "n": "3b",
      "puntos": 10.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites laterales",
       "asíntotas"
@@ -391,6 +403,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "regla de L'Hôpital",
       "racionalización",
@@ -411,6 +424,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "aplicaciones de la derivada",
       "asíntotas",
@@ -432,6 +446,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "aplicaciones de la derivada",
       "ganancia marginal"
@@ -463,15 +478,7 @@
    "orden_supuesto": true,
    "alcance": [
     "U1",
-    "U2",
-    "U3",
-    "U4",
-    "U5",
-    "U6",
-    "U7",
-    "U8",
-    "U9",
-    "U10"
+    "U2"
    ],
    "alcance_manual": false,
    "items": [
@@ -479,6 +486,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos"
      ],
@@ -496,6 +504,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "continuidad",
       "límites laterales",
@@ -515,19 +524,22 @@
     {
      "n": "3",
      "puntos": 20.0,
-     "tipo": "analisis",
+     "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "teorema del valor medio",
       "continuidad"
      ],
      "unidades": {
-      "U10": 0.5,
-      "U2": 0.5
+      "U2": 1.0
      },
-     "ambiguo": true,
+     "ambiguo": false,
      "enunciado": "Demuestre que la ecuación $$\\operatorname{sen}\\left(\\frac{\\pi}{2}x\\right)+\\pi-\\frac{7}{2}=0$$ tiene al menos una raíz real en el intervalo $(0,1)$.",
      "bloom_gemini": "B3",
      "bloom_claude": null,
+     "unidades_manual": {
+      "U2": 1.0
+     },
      "imputado": false,
      "bloom": "B3"
     }
@@ -558,6 +570,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "aplicaciones de la derivada",
       "derivación implícita"
@@ -577,6 +590,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "linealización",
       "aplicaciones de la derivada"
@@ -595,6 +609,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "teorema del valor medio",
       "aplicaciones de la derivada",
@@ -642,6 +657,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "asíntotas",
       "límites algebraicos"
@@ -661,6 +677,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "regla de la cadena"
      ],
@@ -677,7 +694,8 @@
     {
      "n": "3a",
      "puntos": 10.0,
-     "tipo": "analisis",
+     "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "ecuaciones diferenciales",
       "reglas de derivación"
@@ -697,6 +715,7 @@
      "n": "3b",
      "puntos": 10.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "derivación implícita"
      ],
@@ -742,6 +761,7 @@
      "n": "1",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "regla de L'Hôpital",
       "límites algebraicos"
@@ -761,6 +781,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "aplicaciones de la derivada",
       "asíntotas"
@@ -780,6 +801,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "aplicaciones de la derivada",
       "ganancia marginal"
@@ -827,6 +849,7 @@
      "n": "1a",
      "puntos": 12.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "límites algebraicos",
       "límites trigonométricos",
@@ -846,6 +869,7 @@
      "n": "1b",
      "puntos": 8.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "continuidad",
       "límites laterales"
@@ -865,6 +889,7 @@
      "n": "2",
      "puntos": 20.0,
      "tipo": "matematico",
+     "obtenido": null,
      "temas": [
       "ingreso marginal",
       "ganancia marginal",
@@ -885,6 +910,7 @@
      "n": "3",
      "puntos": 20.0,
      "tipo": "analisis",
+     "obtenido": null,
      "temas": [
       "asíntotas",
       "aplicaciones de la derivada",

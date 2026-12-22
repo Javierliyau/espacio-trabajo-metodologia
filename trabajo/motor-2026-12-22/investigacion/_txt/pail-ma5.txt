@@ -1,0 +1,44 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Ayudant´ ıa #5
+1) Desarrolle el modelo de 1 pa´ ıs
+Respuesta:
+Comenzamos considerando una expresi´ on para la poblaci´ on de la econom´ ıa:
+L =Ly +LA (1)
+De la ecuaci´ on 1, sabemos que existen 2 tipos de personas en esta econom´ ıa. La poblaci´ on que
+se dedica a producir bienes y servicios ( Ly), y la poblaci´ on que se dedica a la investigaci´ on y el
+desarrollo (LA).
+Podemos considerar la proporci´ on de poblaci´ on que se dedica aI +D como:
+γA = LA
+L
+LA =γA ·L (2)
+Ahora, lo que haremos es reemplazar la ecuaci´ on 2 en la ecuaci´ on 1.
+L =Ly +LA
+L =Ly +γAL
+Ly =L −γAL
+Ly = (1 −γA)L (3)
+Nuestra funci´ on de producci´ on en este modelo ser´ a:
+Y =ALy (4)
+El paso siguiente es reemplazar la ecuaci´ on 3 en la ecuaci´ on 4:
+Y =ALy
+Y =A(1 −γA)L /:L
+y =A(1 −γA) (5)
+Como notamos en la ecuaci´ on 5, la producci´ on per c´ apita, depender´ a positivamente de la producti-
+vidad. Entonces, la pregunta de inter´ es ser´ a¿C´ omo crece la productividad?. Para resolver esto
+debemos considerar el costo o “precio” de innovar:
+ˆA = LA
+µ (6)
+Notamos que si aumenta µ, se necesita m´ as cantidades personas que se dediquen a la investigaci´ on
+para generar un crecimiento en la productividad.
+Ahora, para dejar la ecuaci´ on 6 en t´ erminos de trabajadores totales en la econom´ ıa, reemplazamos
+la ecuaci´ on 2 en ella:
+ˆA = LA
+µ
+ˆA = γA ·L
+µ (7)
+Finalmente, si volvemos a observar la ecuaci´ on 5, notamos que el crecimiento de y depende direc-
+tamente de A, por lo cual podemos deﬁnir la siguiente expresi´ on para la tasa de crecimiento de la
+producci´ on per c´ apita:
+ˆy = ˆA = γAL
+µ (8)

@@ -1,0 +1,335 @@
+SOLUTIONS TO EXAM 2
+Problem 1 (30 pts)
+(a) The rank of P is 2. Any vector perpendicular to the subspace spanned by a1 and a2
+is in the nullspace of P, and the orthogonal complement of the subspace spanned by
+a1 and a2 is 3-dimensional (that is, there are three independent vectors that project
+to 0 by P). This is exactly the nullspace of P, and since
+rank P = dim C(P) = 5 −dim Nullspace P,
+the rank of P is 5 −3 = 2.
+(b) The nullspace of P is the left nullspace of A. Indeed, we have
+Pv = 0 ⇔aT
+1 v = 0 and aT
+2 v = 0
+⇔vTa1 = 0 and vTa2 = 0
+⇔vA = 0.
+(c) Gram-Schmidt gives
+q1 =
+a1
+||a1|| =
+(1, 0, 1, 0, 4)T
+√
+12 + 02 + 12 + 02 + 42 =
+1
+3
+√
+2(1, 0, 1, 0, 4)T
+and
+q2 =
+a2 −aT
+2 q1
+qT
+1 q1 q1
+||a2 −aT
+2 q1
+qT
+1 q1 q1||
+=
+a2 −aT
+2 q1q1
+||a2 −aT
+2 q1q1|| =
+(2, 0, 0, 0, 4)T −(1, 0, 1, 0, 4)T
+||(2, 0, 0, 0, 4)T −(1, 0, 1, 0, 4)T||
+= 1
+√
+2(1, 0, −1, 0, 0)T,
+and q1 and q2 form an orthonormal basis for the column space of A.
+(d) Since P is a projection matrix, we have P = P T. To show that Q is an orthogonal
+matrix, we need to check that QQT = I. We have
+QQT = (I −2P)(I −2P)T
+= (I −2P)(IT −2P T)
+= (I −2P)(I −2P)( I and P are symmetric)
+= I −4P + 4P 2
+Since for a projection matrix we have P 2 = P, this product is equal to QQT = I, as
+required.
+Problem 2 (30 pts)
+1
+(a) We will ﬁnd the determinant by doing row operations:
+det
+
+
+1
+2
+0
+0
+1
+2
+3
+0
+0
+2
+3
+4
+0
+0
+3
+4
+
+= det
+
+
+1
+2
+0
+0
+0
+0
+3
+0
+0
+2
+3
+4
+0
+0
+3
+4
+
+
+= −det
+
+
+1
+2
+0
+0
+0
+2
+3
+4
+0
+0
+3
+0
+0
+0
+3
+4
+
+
+= −det
+
+
+1
+2
+0
+0
+0
+2
+3
+4
+0
+0
+3
+0
+0
+0
+0
+4
+
+
+and the last matrix has determinant (1) · (2) · (3) · (4) = 24, so the original matrix
+has determinant −24.
+(b) det A tells the volume of a box in R4 whose sides are given by the vectors (1, 1, 0, 0)T, (2, 2, 2, 0)T,
+(0, 3, 3, 3)T, and (0, 0, 4, 4)T. Another box with the same volume would be a box whose
+sides are given by the vectors (1, 0, 0, 0)T, (2, 2, 0, 0)T, (0, 3, 3, 0)T, and (0, 4, 0, 4)T.
+(these are obtained from A via row operations, and so the absolute value of the
+determinants do not change!)
+(c) The formula for A−1 says that (see page 270 of the textbook!)
+(A−1)ij =
+Cji
+det A
+where Cji is the cofactor given by removing row j and column i. From the problem,
+this matrix is not invertible, so its determinant is 0, meaning that Cij = 0. This
+means that the (4, 3)-entry of A−1 is also 0.
+Problem 3 (30 pts)
+(a) Letting
+A =
+
+
+1
+−1
+−1
+1
+
+,
+2
+the projection matrix that projects every b ∈R4 onto the column space of A (which
+is the line through q4) is given by the formula
+A(ATA)−1AT =
+
+
+1
+−1
+−1
+1
+
+
+
+
+
+
+1
+−1
+−1
+1
+
+
+1
+−1
+−1
+1
+
+
+
+
+
+
+−1
+1
+−1
+−1
+1
+= 1
+4
+
+
+1
+−1
+−1
+1
+
+
+1
+−1
+−1
+1
+= 1
+4
+
+
+1
+−1
+−1
+1
+−1
+1
+1
+−1
+−1
+1
+1
+−1
+1
+−1
+−1
+1
+
+.
+(b) Letting
+A =
+
+
+1
+1
+1
+1
+−1
+1
+1
+1
+−1
+1
+−1
+−1
+
+
+the projection matrix that projects every b ∈R4 onto the column space of A (which
+is the subspace spanned by q1, q2 and q3) is given by the formula
+A(ATA)−1AT = 1
+4
+
+
+1
+1
+1
+1
+−1
+1
+1
+1
+−1
+1
+−1
+−1
+
+
+
+
+1
+1
+1
+1
+1
+−1
+1
+−1
+1
+1
+−1
+−1
+
+
+= 1
+4
+
+
+3
+1
+1
+−1
+1
+3
+−1
+1
+1
+−1
+3
+1
+−1
+1
+1
+3
+
+
+(c) We must solve the new system
+ATAˆx = ATb.
+Since ATA = I, we have
+ˆx = ATb =
+
+
+5
+−1
+−2
+
+.
+Then Aˆx =
+
+
+1
+2
+3
+4
+
+, and e = b −Aˆx = 0.
+3

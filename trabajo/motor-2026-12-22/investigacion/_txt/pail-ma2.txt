@@ -1,0 +1,197 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Ayudant´ ıa #2
+Modelo de Solow-Swan, con crecimiento de la poblaci´ on
+1) Desarrolle
+a) Encuentre el capital por trabajador de estado estacionario.
+∆K =I−D
+∆K =γY −δK
+∆K
+L = γY
+L − δK
+L
+∆K
+L =γy−δk (1)
+Ahora desarrollamos la expresi´ on del capital per c´ apita y luego de aplicar logar´ ıtmos diferen-
+ciamos con respecto al tiempo:
+k = K
+L
+ln(k) = ln(K)− ln(L)
+∆k
+k =∆K
+K −∆L
+L
+∆k
+k =∆K
+K −n
+∆k =k∆K
+K −kn
+∆k = K
+L
+∆K
+K −kn
+∆k =∆K
+L −nk
+∆K
+L =∆k +nk (2)
+Por ´ ultimo reemplazamos (2) en (1):
+∆k +nk =γy−δk
+∆k =γy−δk−nk
+∆k =γy− (δ +n)k
+Sabemos que en EE,∆k = 0. Adem´ as conocemos la funci´ on de producci´ ony =Akα:
+0 =γy− (δ +n)k
+0 =γAkα− (δ +n)k
+γAkα = (δ +n)k
+γA
+δ +n = k
+kα
+γA
+δ +n =k1−α/()
+1
+1−α
+kee =
+( Aγ
+δ +n
+) 1
+1−α
+b) Encuentre el producto por trabajador de estado estacionario.
+Simplemente debemos reemplazar kee en y =Akα:
+y =Akα
+yee =A
+( Aγ
+δ +n
+) α
+1−α
+yee =A∗A
+α
+1−α
+( γ
+δ +n
+) α
+1−α
+yee =A
+1
+1−α
+( γ
+δ +n
+) α
+1−α
+c) Graﬁque y explique la din´ amica hacia el EE.
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0
+15
+30
+45
+60
+75
+90
+105
+120
+135
+150
+0.0 18.7 37.4 56.1 74.8 93.5 112.2 130.9 149.6 168.3 187.0
+k
+y
+Curvas
+Produccion
+Ahorro
+Depreciacion
+Equilibrio del Modelo de Solow
+d) ¿Qu´ e sucede con el EE si aumenta o disminuye “n”?
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0.0
+9.7
+19.4
+29.1
+38.8
+48.5
+58.2
+67.9
+77.6
+87.3
+97.0
+0.0 3.3 6.6 9.9 13.2 16.5 19.8 23.1 26.4 29.7 33.0
+k
+y
+Curvas
+Produccion
+Ahorro
+DepreciacionAlta
+DepreciacionBaja
+Equilibrio del Modelo de Solow: diferencia en depreciación
+e) ¿Existe crecimiento a LP?, para ello, determine el ritmo de crecimiento de capital y explique
+con intuici´ on. Graﬁque.
+Para determinar el ritmo de crecimiento, necesitamos crear una funci´ on que exprese la tasa de
+crecimiento del capital. Para ello usaremos la “Ecuaci´ on fundamental de crecimiento”:
+∆k =γAkα− (δ +n)k/÷k
+∆k
+k = γAkα− (δ +n)k
+k
+∆k
+k = γAkα
+k − (δ +n)k
+k
+∆k
+k =γAkα−1− (δ +n)
+∆k
+k =CA−CD
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0.00
+0.25
+0.50
+0.75
+0 5 10 15 20 25 30 35 40
+k
+Tasas.Crecimiento.k
+Curvas
+CA
+CD
+f) Si existen 2 pa´ ıses, que solo se diferencian en sus niveles de renta pc, ¿existir´ a convergencia
+absoluta?, ¿qu´ e es necesario tener en cuenta para explicar la convergencia condicional?.
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+0.00
+0.25
+0.50
+0.75
+0 5 10 15 20 25 30 35 40
+k
+Tasas.Crecimiento.k
+Curvas
+CA
+CD
+Convergencia Absoluta
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+0.00
+0.25
+0.50
+0.75
+0 5 10 15 20 25 30 35 40
+k
+Tasas.Crecimiento.k
+Curvas
+CA_A
+CD_A
+CA_B
+CD_B
+Convergencia Relativa
+2) Complete el siguiente cuadro para los primeros 3 a˜ nos de la econom´ ıa que presenta las siguientes
+caracter´ ısticas, utilizando el modelo de Solow-Swan. Considereα = 0.5;γ = 0.3;δ = 0.05;n = 0.05;
+A = 1.
+t k y c γy (n +δ)·k ∆k
+1
+2
+3

@@ -1,0 +1,312 @@
+Universidad de Santiago de Chile
+Facultad de Administraci´ on y Econom´ ıa
+Departamento de Econom´ ıa
+Ayudant´ ıa #1
+Repaso Matem´ atico
+1) Repaso acerca de la funci´ on de producci´ on Cobb-Douglas,Y =AKαL1−α, donde 0 <α< 1:
+a) Tipo de rendimiento a escala
+R: Retornos constantes a escala.
+F (zK,zL ) =A(zK)α(zL)1−α
+F (zK,zL ) =AzαKαz1−αL1−α
+F (zK,zL ) =Azα+1−αKαL1−α
+F (zK,zL ) =zAKαL1−α
+F (zK,zL ) =zY
+b) Productividad marginal del capital y del trabajo
+R: Productividades marginales positivas.
+∂Y
+∂K =αAKα−1L1−α> 0
+∂Y
+∂L = (1−α)AKαL−α> 0
+c) Tipo de crecimiento del trabajo y del capital
+∂2Y
+∂K 2 =α(α− 1)AKα−2L1−α< 0
+∂2Y
+∂L2 = (1−α)(−α)AKαL−α−1< 0
+d) Pagos a los factores
+PmgK =r
+αAKα−1L1−α =r
+αAKα−1K
+KL1−α =r
+αAKα−1L1−α
+K =r
+αY =rK
+El pago que recibe el capital r es proporcional a su grado α
+PmgL =w
+(1−α)AKαL−α =r
+αAKαL−αL
+L =r
+(1−α)AKα−1L1−α
+L =r
+(1−α)Y =rL
+El pago que recibe el trabajo w es proporcional a su grado (1 −α)
+Modelo de crecimiento
+2) Modelo de Solow y Swan:
+a) Supuestos del modelo
+• Funci´ on de producci´ on con rendimientos constantes a escala
+• Poblacion =Trabajo =L, crece a tasa constante n = ∆L
+L
+• Tasa de ahorro constante (γ), 0 <γ < 1. Y se ahorra S =γY
+• Depreciaci´ on a una tasa constante (δ), 0 <γ < 1. Y se deprecia D =δK
+b) Desarrolle detalladamente la ley de acumulaci´ on del capital
+∆K =I−D
+∆K =γY −δK
+c) Encuentre la ecuaci´ on fundamental de crecimiento
+Sabemos que podemos expresar las variables en t´ erminos per c´ apita. Esto nos servir´ a para
+simpliﬁcar la notaci´ on.y = Y
+L y k = K
+L .
+∆K =I−D
+∆K =γY −δK
+∆K
+L = γY
+L − δK
+L
+∆K
+L =γy−δk (1)
+Ahora desarrollamos y luego de aplicar logar´ ıtmos diferenciamos con respecto al tiempo. Asu-
+miremos n = 0:
+k = K
+L
+ln(k) = ln(K)− ln(L)
+∆k
+k =∆K
+K −∆L
+L
+∆k
+k =∆K
+K − 0
+∆k =k∆K
+K
+∆k = K
+L
+∆K
+K
+∆k =∆K
+L (2)
+Por ´ ultimo reemplazamos (2) en (1):
+∆k =γy−δk
+d) Encuentre el capital de estado estacionario por trabajador
+Sabemos que en el EE la∆k = 0:
+0 =γy−δk
+δk =γy
+δk =γAkα
+k
+kα = Aγ
+δ
+k1−α = Aγ
+δ
+kee =
+(Aγ
+δ
+) 1
+1−α
+e) Encuentre el producto de estado estacionario por trabajador
+yee =Akα
+ee
+yee =A
+(Aγ
+δ
+) α
+1−α
+yee =AA
+α
+1−α
+(γ
+δ
+) α
+1−α
+yee =A
+1
+1−α
+(γ
+δ
+) α
+1−α
+f) Graﬁque y explique la din´ amica hacia el EE
+Respuesta: Solo ser´ a gr´ aﬁca ya que la din´ amica hacia el EE fue explicada en detalle en la clase.
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0
+15
+30
+45
+60
+75
+90
+105
+120
+135
+150
+0.0 18.7 37.4 56.1 74.8 93.5 112.2 130.9 149.6 168.3 187.0
+k
+y
+Curvas
+Produccion
+Ahorro
+Depreciacion
+Equilibrio del Modelo de Solow
+g) ¿Qu´ e sucede con el EE si aumentaγ?, ¿y si aumenta δ?
+Respuesta: Un aumento en γ, genera un aumento del ahorro a niveles per c´ apita (p/c). Por otro
+lado, considerando que la depreciaci´ on sigue sin variar, podemos concluir que existe un crecimiento
+del capital per c´ apita. Este crecimiento genera que le econom´ ıa crezca hasta alcanzar el nuevo EE,
+donde, el capital y el producto p/c se encuentran en niveles mayores.
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0
+15
+30
+45
+60
+75
+90
+105
+120
+135
+150
+0.0 18.7 37.4 56.1 74.8 93.5 112.2 130.9 149.6 168.3 187.0
+k
+y
+Curvas
+Produccion
+AhorroAlto
+AhorroBajo
+Depreciacion
+Equilibrio del Modelo de Solow: diferencia en ahorro
+Una aumento deδ, genera un aumento de la depreciaci´ on a niveles p/c. Por otro lado, considerando
+que el ahorro no var´ ıa podemos concluir existe una ”destrucci´ on”del capital p/c. Este p´ erdida de
+capital genera que le econom´ ıa decrezca hasta alcanzar el nuevo EE, donde, el capital y el producto
+p/c se encuentran en niveles menores.
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
+0.0
+9.7
+19.4
+29.1
+38.8
+48.5
+58.2
+67.9
+77.6
+87.3
+97.0
+0.0 3.3 6.6 9.9 13.2 16.5 19.8 23.1 26.4 29.7 33.0
+k
+y
+Curvas
+Produccion
+Ahorro
+DepreciacionAlta
+DepreciacionBaja
+Equilibrio del Modelo de Solow: diferencia en depreciación
+Aplicaci´ on
+3) Suponga que existen 2 pa´ ıses, uno ahorrador (a) y otro gastador que ahorra poco (g). Asuma que
+ambos pa´ ıses son id´ entico en los dem´ as par´ ametros.
+a) construya un ratio que le permita diferenciar la producci´ on entre ambos pa´ ıses
+Pa´ ısa:
+kee
+a =
+(A∗γa
+δ
+) 1
+1−α
+yee
+a =A
+1
+1−α
+(γa
+δ
+) α
+1−α
+Pa´ ısb:
+kee
+b =
+(A∗γb
+δ
+) 1
+1−α
+yee
+b =A
+1
+1−α
+(γb
+δ
+) α
+1−α
+Ratio:
+yee
+a
+yee
+b
+= A
+1
+1−α
+(γa
+δ
+) α
+1−α
+A
+1
+1−α
+(γb
+δ
+) α
+1−α
+=
+(γa
+δ
+) α
+1−α
+(γa
+δ
+) α
+1−α
+=
+(γa
+γb
+) α
+1−α
+b) Considere γa = 0,25, γb = 0,05 y α = 1
+3. Explique su resultado.
+yee
+a
+yee
+b
+=
+(γa
+γb
+) α
+1−α
+yee
+a
+yee
+b
+=
+(0,25
+0,05
+) 1/3
+1−1/3
+yee
+a
+yee
+b
+=
+(0,25
+0,05
+) 1/3
+2/3
+yee
+a
+yee
+b
+= 5
+3
+6
+yee
+a
+yee
+b
+≈ 2,23

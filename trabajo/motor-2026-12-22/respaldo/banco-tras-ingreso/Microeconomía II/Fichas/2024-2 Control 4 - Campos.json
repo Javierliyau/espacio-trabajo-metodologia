@@ -1,0 +1,56 @@
+{
+ "ramo": "Microeconomía II",
+ "profesor": "Campos",
+ "universidad": "Universidad de Santiago de Chile",
+ "tipo": "Control",
+ "numero": 4,
+ "anio": 2024,
+ "semestre": 2,
+ "fecha": null,
+ "resumen": "Control sobre modelos de competencia oligopólica. Evalúa el cálculo de equilibrios de Cournot, Stackelberg y Bertrand con costos asimétricos, además de la teoría tras la paradoja de Bertrand.",
+ "preguntas": [
+  {
+   "n": "1",
+   "puntaje": "4 puntos",
+   "temas": [
+    "competencia de Cournot",
+    "modelo de Stackelberg",
+    "competencia de Bertrand",
+    "maximización de beneficios"
+   ],
+   "tipo_pregunta": "calculo",
+   "dificultad": "media",
+   "enunciado": "1. Considere un mercado en el que existen dos empresas, A y B, que producen el mismo bien homogéneo. Ambas empresas compiten eligiendo simultáneamente la cantidad producida. La demanda de mercado es:\n\n$$Q(p) = 120 - p$$\n\ndonde $p$ es el precio del producto y $Q$ es la cantidad total producida por ambas empresas, es decir, $Q = q_A + q_B$, donde $q_A$ es la cantidad producida por la empresa A y $q_B$ es la cantidad producida por la empresa B.\nLas funciones de costo de producción de ambas empresas son las siguientes:\na. Empresa A: $C_A(q_A) = 10q_A$\nb. Empresa B: $C_B(q_B) = 20q_B$\n\na. Obtenga la función de mejor respuesta de cada una de las empresas. En su respuesta defina función de mejor respuesta.\nb. Encuentre el equilibrio del mercado si las empresas compiten a la Cournot: precio, cantidad producida total y beneficios de cada empresa.\nc. ¿Cuánto estaría dispuesta a pagar la empresa A para elegir su nivel de producción antes que la empresa B?\nd. ¿Cuál sería el equilibrio del mercado si las empresas compitieran a la Bertrand, esto es, eligiendo precios en vez de cantidad producida? Encuentre precio de equilibrio, cantidad total y beneficios de cada empresa.",
+   "pauta": "a. Cada empresa maximiza beneficios suponiendo constante la producción del competidor. De problema de maximización de beneficios se obtienen las siguientes funciones de mejor respuesta:\n$q_A = \\frac{110-q_B}{2}$ y $q_B = \\frac{100-q_A}{2}$\nLa función de mejor respuesta muestra la estrategia óptima (producción) de cada empresa para cada posible estrategia (producción) de los otros jugadores.\n\nb. Al resolver el sistema de funciones de mejor respuesta se obtiene la cantidad producida por cada empresa en el equilibrio a la Cournot (equilibrio de Nash). El equilibrio es:\n$q_A^C = 40$ y $q_B^C = 30 \\Rightarrow Q^C = 70 \\Rightarrow P^C = 50 \\Rightarrow \\pi_A = 1600$ y $\\pi_B = 900$.\n\nc. Este equilibrio se encuentra por inducción hacia atrás. En el segundo período la empresa B, después de observar la producción de la empresa A, elige su nivel de producción con el objetivo de maximizar sus beneficios. Formalmente, su problema es:\nMax $\\pi_B(q_A, q_B) = (120 - Q)q_B - 20q_B = (120 - q_A - q_B)q_B - 20q_B$\nc.p.o. $\\frac{\\partial \\pi_B}{\\partial q_B} = 120 - q_A - 2q_B - 20 = 0 \\Rightarrow q_B = \\frac{100-q_A}{2}$\nEn el primer período la empresa A determina su nivel de producción óptimo anticipando la conducta óptima de la empresa B en el segundo período. El problema es:\nMax $\\pi_A(q_A, q_B) = (120 - Q)q_A - 10q_A = (120 - q_A - q_B)q_A - 10q_A$ sujeto a $q_B = \\frac{100-q_A}{2}$\nAl reemplazar $q_B$ en la función objetivo se obtiene:\nMax $\\pi_A(q_A) = (120 - q_A - \\frac{100-q_A}{2})q_A - 10q_A = 60q_A - \\frac{q_A^2}{2}$\nc.p.o. $\\frac{\\partial \\pi_A}{\\partial q_A} = 60 - q_A = 0 \\Rightarrow q_A^S = 60$\nLuego, $q_B^S = \\frac{100-60}{2} = 20 \\Rightarrow Q^S = 80 \\Rightarrow P^S = 40 \\Rightarrow \\pi_A^S = 40 * 60 - 10 * 60 = 1.800$\nPor lo tanto, $\\Delta \\pi_A = 1.800 - 1.600 = 200$ y, por lo tanto, la empresa A estaría dispuesta a pagar hasta $200 por mover primero, es decir ser el líder del mercado.\n\nd. La empresa A tiene costos más bajos, lo que implica que no estará presente la paradoja de Bertrand. En este caso, el equilibrio es:\n$P_A^B = 20 - \\epsilon \\cong 20 \\Rightarrow$ la empresa B queda fuera del mercado.\nPor lo tanto, $Q_A \\cong 120 - 20 = 100 \\Rightarrow \\pi_A \\cong 20 * 100 - 10 * 100 = 1.000$",
+   "pauta_origen": "oficial"
+  },
+  {
+   "n": "2",
+   "puntaje": "2 puntos",
+   "temas": [
+    "competencia de Bertrand"
+   ],
+   "tipo_pregunta": "desarrollo",
+   "dificultad": "baja",
+   "enunciado": "2. De acuerdo al modelo de Bertrand visto en clases, la competencia en precios conduce los beneficios económicos a cero, tal como en un mercado competitivo, cuando hay solo dos competidores en el mercado. ¿Por qué no observamos esto a mundo en el mundo real?",
+   "pauta": "El modelo de Bertrand considera una serie de supuestos que generan la paradoja de Bertrand. Sin embargo, en el mundo real las empresas tratan de escapar de la paradoja de Bertrand mediante diferentes estrategias. Las más importantes son:\n- Diferenciación de productos.\n- Colusión explícita o tácita.\n- Restricciones de capacidad\n- Costos asimétricos.\n(En caso de dudas, revisar el capítulo 8 del libro de Cabral, páginas 258-260).",
+   "pauta_origen": "oficial"
+  }
+ ],
+ "fuentes": [
+  {
+   "archivo": "Microeconomía II/Originales/2024-2 Control 4 - Campos [ambos].pdf",
+   "sha1": "721310b4ca49423f5201fd95ed7ca29c9c02deaf",
+   "contenido": "ambos",
+   "original": "Control 4__Pauta (3)_tt.pdf"
+  }
+ ],
+ "dudas": [
+  "El documento indica 'Organización Industrial A-01', pero se usó 'Microeconomía II' por instrucción del usuario.",
+  "En la pregunta 1d, la pauta asume que el precio de equilibrio es levemente inferior al costo marginal de la empresa menos eficiente ($20 - \\epsilon$)."
+ ],
+ "rendida": false,
+ "ingresado": "2026-09-27",
+ "revisar": false,
+ "id": "microeconomia-ii/2024-2-control-4-campos"
+}

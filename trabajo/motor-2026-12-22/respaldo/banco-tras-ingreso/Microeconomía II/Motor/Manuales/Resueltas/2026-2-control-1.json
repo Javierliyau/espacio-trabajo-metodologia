@@ -1,0 +1,41 @@
+{
+ "id": "2026-2-control-1",
+ "evaluacion": "Control 1",
+ "periodo": "2026-2",
+ "retroactiva": true,
+ "resuelta": "2026-11-01T13:31:33",
+ "aciertos": [
+  "C11",
+  "D1",
+  "D6",
+  "M1",
+  "M3"
+ ],
+ "nota": "Acierto literal por candidato, contra el control corregido.",
+ "total": {
+  "n": 23,
+  "aciertos": 5,
+  "brier": 0.1426086956521739,
+  "plana": 0.17013232514177695
+ },
+ "bloques": {
+  "comentes": {
+   "n": 12,
+   "aciertos": 1,
+   "brier": 0.15666666666666668,
+   "plana": 0.07638888888888888
+  },
+  "desarrollos": {
+   "n": 6,
+   "aciertos": 2,
+   "brier": 0.19333333333333333,
+   "plana": 0.22222222222222224
+  },
+  "matemático": {
+   "n": 5,
+   "aciertos": 2,
+   "brier": 0.048,
+   "plana": 0.24000000000000005
+  }
+ }
+}

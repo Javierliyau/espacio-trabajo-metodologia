@@ -17,6 +17,9 @@ Magíster en Ciencias Económicas USACH (director: Droller) → PhD, idealmente 
 - Análisis Micro va después. Sin aprobación escrita, rige el plan B con electivos de pregrado.
 - Que un ramo valga por dos electivos es inferencia del art. 30, no algo aprobado.
 
+- Análisis Macro en 2027-1; Análisis Micro en 2027-2 si se dicta, si no 2028-1. No juntas con Programación.
+- Escenarios A/B/C, ruta de un año y caso «vale por un electivo»: en el archivo de carrera, «Escenarios para 2027-1». Dificultad por ramo: «Dificultad comparada».
+
 ## Próximo paso exacto
 Confirmar con el estudiante el plan de verano (25-01 al 26-02, tabla en el archivo de carrera, «Análisis de Lenguajes de Programación») y agendarlo. Preguntarle por qué reprobó y cómo terminó la suficiencia de septiembre.
 

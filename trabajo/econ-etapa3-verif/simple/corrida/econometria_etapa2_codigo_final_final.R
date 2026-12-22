@@ -1,0 +1,255 @@
+rm(list = ls())
+library(writexl)
+library(tidyverse)
+library(scorecard)
+
+options(scipen = 999, digits = 4)
+set.seed(2026)
+
+ruta <- "C:/Espacio de trabajo Metodologia de estudio/trabajo/econometria-ii-demre/datos/crudos"
+if (!dir.exists(ruta)) {
+  cat("Elija cualquiera de los 4 CSV del DEMRE (ArchivoB, ArchivoC, ArchivoD o ArchivoMatr)\n")
+  ruta <- dirname(file.choose())
+}
+
+leer <- function(archivo) {
+  f <- list.files(ruta, pattern = paste0("^", archivo, "$"), recursive = TRUE, full.names = TRUE)
+  stopifnot(length(f) == 1)
+  read.csv2(f)
+}
+df1 <- leer("ArchivoB_Adm2026REG.csv")
+df2 <- leer("ArchivoC_Adm2026REG.csv")
+df3 <- leer("ArchivoD_Adm2026REG.csv")
+df4 <- leer("ArchivoMatr_Adm2026.csv")
+
+df1 <- df1 %>%
+  mutate(INGRESO_PERCAPITA_GRUPO_FA = ifelse(INGRESO_PERCAPITA_GRUPO_FA == 99, NA,
+                                             INGRESO_PERCAPITA_GRUPO_FA))
+
+colegio <- df1 %>%
+  filter(!is.na(RBD)) %>%
+  group_by(RBD) %>%
+  summarise(N_ALUMNOS = n(),
+            INGRESO_COLEGIO = median(INGRESO_PERCAPITA_GRUPO_FA, na.rm = TRUE))
+
+df1 <- df1 %>%
+  select(ID_aux, FECHA_NACIMIENTO, RBD, RAMA_EDUCACIONAL, GRUPO_DEPENDENCIA,
+         CODIGO_REGION, SEXO, PACE, BEA, INGRESO_PERCAPITA_GRUPO_FA)
+
+otras <- df2 %>% select(CLEC_INV_ACTUAL:MODULO_INV_ANTERIOR)
+df2$SOLO_REGULAR <- apply(otras, 1, function(x) sum(!is.na(x) & x != "") == 0)
+
+df2 <- df2 %>%
+  filter(SITUACION_EGRESO == 1) %>%
+  filter(SOLO_REGULAR) %>%
+  filter(CLEC_REG_ACTUAL >= 100, MATE1_REG_ACTUAL >= 100) %>%
+  filter(CIEN_REG_ACTUAL >= 100 | HCSOC_REG_ACTUAL >= 100) %>%
+  filter(PROMEDIO_NOTAS != 0) %>%
+  select(ID_aux, PROMEDIO_NOTAS, PORC_SUP_NOTAS, PTJE_NEM, PTJE_RANKING,
+         CLEC_REG_ACTUAL, MATE1_REG_ACTUAL, CIEN_REG_ACTUAL, HCSOC_REG_ACTUAL,
+         MATE2_REG_ACTUAL)
+
+df3 <- df3 %>%
+  distinct(ID_aux) %>%
+  mutate(FLAG_POSTULA = 1)
+
+df4 <- df4 %>%
+  filter(VIA == 1 & TIPO_MATRICULA == 1) %>%
+  select(ID_aux, PREFERENCIA)
+
+df_final <- merge(df2, df1, by = "ID_aux", all.x = TRUE)
+df_final <- merge(df_final, df3, by = "ID_aux", all.x = TRUE)
+df_final <- merge(df_final, df4, by = "ID_aux", all.x = TRUE)
+df_final <- merge(df_final, colegio, by = "RBD", all.x = TRUE)
+nrow(df_final)
+
+df_final$PREF_TOP3_DUMMY <- ifelse(df_final$PREFERENCIA %in% c(1, 2, 3), 1, 0)
+table(df_final$PREF_TOP3_DUMMY)
+
+stopifnot(nrow(df_final) == 168714,
+          sum(df_final$PREF_TOP3_DUMMY) == 60234,
+          !any(duplicated(df_final$ID_aux)))
+
+df_final$FLAG_POSTULA <- ifelse(is.na(df_final$FLAG_POSTULA), 0, 1)
+table(df_final$FLAG_POSTULA, df_final$PREF_TOP3_DUMMY)
+
+df_final$TP_DUMMY <- ifelse(df_final$RAMA_EDUCACIONAL %in% c("T1", "T2", "T3", "T4", "T5"), 1, 0)
+
+df_final$PACE <- ifelse(is.na(df_final$PACE) | df_final$PACE == "", 0, 1)
+df_final$BEA  <- ifelse(is.na(df_final$BEA) | df_final$BEA == "", 0, 1)
+
+df_final$RINDE_CIEN  <- ifelse(df_final$CIEN_REG_ACTUAL >= 100, 1, 0)
+df_final$RINDE_HCSOC <- ifelse(df_final$HCSOC_REG_ACTUAL >= 100, 1, 0)
+df_final$RINDE_M2    <- ifelse(df_final$MATE2_REG_ACTUAL >= 100, 1, 0)
+
+fecha <- as.numeric(df_final$FECHA_NACIMIENTO)
+df_final$EDAD_MESES <- (2025 - fecha %% 10000) * 12 + (12 - fecha %/% 10000)
+
+df_final$GRUPO_DEPENDENCIA <- as.character(df_final$GRUPO_DEPENDENCIA)
+df_final$CODIGO_REGION     <- as.character(df_final$CODIGO_REGION)
+df_final$SEXO              <- as.character(df_final$SEXO)
+
+invisible(df_final)  #, file.path(ruta, "base-final-etapa-2.xlsx"))
+
+dt <- df_final %>%
+  select(PREF_TOP3_DUMMY, PROMEDIO_NOTAS, PORC_SUP_NOTAS, PTJE_NEM, PTJE_RANKING,
+         CLEC_REG_ACTUAL, MATE1_REG_ACTUAL, RINDE_CIEN, RINDE_HCSOC, RINDE_M2,
+         GRUPO_DEPENDENCIA, TP_DUMMY, CODIGO_REGION, SEXO, PACE, BEA,
+         INGRESO_PERCAPITA_GRUPO_FA, EDAD_MESES, N_ALUMNOS, INGRESO_COLEGIO)
+
+dim(dt)
+cat("Tasa de Y = 1 (top 3):", round(100 * mean(dt$PREF_TOP3_DUMMY), 1), "%\n")
+
+inspeccion <- data.frame(
+  variable  = names(dt),
+  tipo      = sapply(dt, function(x) class(x)[1]),
+  n_na      = sapply(dt, function(x) sum(is.na(x))),
+  pct_na    = sapply(dt, function(x) round(100 * mean(is.na(x)), 2)),
+  n_unicos  = sapply(dt, function(x) length(unique(x))),
+  minimo    = sapply(dt, function(x) if (is.numeric(x)) min(x, na.rm = TRUE) else NA),
+  maximo    = sapply(dt, function(x) if (is.numeric(x)) max(x, na.rm = TRUE) else NA),
+  row.names = NULL
+)
+inspeccion
+
+vars_na_alto <- inspeccion$variable[inspeccion$pct_na > 5]
+vars_na_alto
+
+vars_num <- names(dt)[sapply(dt, is.numeric)]
+vars_num <- setdiff(vars_num, "PREF_TOP3_DUMMY")
+vars_num <- vars_num[sapply(dt[, vars_num], function(x) length(unique(x)) > 2)]
+summary(dt[, vars_num])
+
+atipicos_iqr <- function(x) {
+  q   <- quantile(x, c(0.25, 0.75), na.rm = TRUE)
+  ric <- q[2] - q[1]
+  sum(x < q[1] - 1.5 * ric | x > q[2] + 1.5 * ric, na.rm = TRUE)
+}
+sapply(dt[, vars_num], atipicos_iqr)
+
+par(mfrow = c(2, 5))
+for (v in vars_num) boxplot(dt[[v]], main = v, cex.main = 0.7, col = "lightblue")
+par(mfrow = c(1, 1))
+
+vars_cat <- names(dt)[sapply(dt, function(x) is.factor(x) | is.character(x))]
+for (v in vars_cat) {
+  cat("\n---", v, "---\n")
+  print(table(dt[[v]], useNA = "ifany"))
+}
+
+reglas <- data.frame(
+  regla = c("ID_aux duplicado",
+            "Promedio de notas fuera de 4,0 a 7,0",
+            "Puntaje NEM fuera de 100 a 1.000",
+            "Edad menor de 16 años",
+            "Edad de 20 años o más",
+            "Edad de 30 años o más"),
+  casos = c(sum(duplicated(df_final$ID_aux)),
+            sum(dt$PROMEDIO_NOTAS < 4 | dt$PROMEDIO_NOTAS > 7, na.rm = TRUE),
+            sum(dt$PTJE_NEM < 100 | dt$PTJE_NEM > 1000, na.rm = TRUE),
+            sum(dt$EDAD_MESES < 16 * 12, na.rm = TRUE),
+            sum(dt$EDAD_MESES >= 20 * 12, na.rm = TRUE),
+            sum(dt$EDAD_MESES >= 30 * 12, na.rm = TRUE))
+)
+reglas
+max(dt$EDAD_MESES, na.rm = TRUE) / 12
+
+dt <- dt[, setdiff(names(dt), vars_na_alto)]
+colSums(is.na(dt))[colSums(is.na(dt)) > 0]
+
+bins <- woebin(dt, y = "PREF_TOP3_DUMMY")
+
+woebin_plot(bins$CLEC_REG_ACTUAL)
+woebin_plot(bins$MATE1_REG_ACTUAL)
+woebin_plot(bins$PROMEDIO_NOTAS)
+woebin_plot(bins$TP_DUMMY)
+
+monotonia <- data.frame(
+  variable = names(bins),
+  monotona = sapply(bins, function(b) {
+    tasa <- b$posprob[b$bin != "missing"]
+    sum(diff(tasa) < 0) == 0 | sum(diff(tasa) > 0) == 0
+  }),
+  row.names = NULL
+)
+monotonia
+
+woebin_plot(bins$EDAD_MESES)
+bins_edad <- woebin(dt, y = "PREF_TOP3_DUMMY", x = "EDAD_MESES",
+                    breaks_list = list(EDAD_MESES = c(228)))
+woebin_plot(bins_edad$EDAD_MESES)
+
+dt$DEPENDENCIA_3 <- case_when(dt$GRUPO_DEPENDENCIA == "1" ~ "pagado",
+                              dt$GRUPO_DEPENDENCIA == "2" ~ "subvencionado",
+                              dt$GRUPO_DEPENDENCIA %in% c("3", "4") ~ "publico")
+table(dt$GRUPO_DEPENDENCIA, dt$DEPENDENCIA_3)
+bins_dep <- woebin(dt, y = "PREF_TOP3_DUMMY", x = "DEPENDENCIA_3")
+woebin_plot(bins_dep$DEPENDENCIA_3)
+
+bins_adj <- c(bins[setdiff(names(bins), c("EDAD_MESES", "GRUPO_DEPENDENCIA"))],
+              bins_edad, bins_dep)
+
+iv_tab <- data.frame(
+  variable = names(bins_adj),
+  IV       = sapply(bins_adj, function(b) b$total_iv[1]),
+  row.names = NULL
+)
+iv_tab <- iv_tab[order(-iv_tab$IV), ]
+iv_tab$poder <- cut(iv_tab$IV, breaks = c(-Inf, 0.02, 0.1, 0.3, 0.5, Inf),
+                    labels = c("Inútil", "Débil", "Medio", "Fuerte", "Sospechoso"),
+                    right = FALSE)
+iv_tab
+
+vars_iv <- iv_tab$variable[iv_tab$IV >= 0.02]
+vars_iv
+
+dt_woe   <- as.data.frame(woebin_ply(dt[, c(vars_iv, "PREF_TOP3_DUMMY")], bins_adj[vars_iv]))
+vars_woe <- paste0(vars_iv, "_woe")
+
+f_full <- as.formula(paste("PREF_TOP3_DUMMY ~", paste(vars_woe, collapse = " + ")))
+m_full <- glm(f_full, family = binomial(), data = dt_woe)
+vif(m_full, merge_coef = TRUE)
+
+round(cor(dt_woe[, vars_woe]), 2)
+
+umbral_vif <- 2
+vars_sel <- vars_iv
+repeat {
+  f <- as.formula(paste("PREF_TOP3_DUMMY ~",
+                        paste(paste0(vars_sel, "_woe"), collapse = " + ")))
+  m <- glm(f, family = binomial(), data = dt_woe)
+  v <- vif(m)
+  v$variable <- sub("_woe$", "", v$variable)
+  v <- merge(v, iv_tab[, c("variable", "IV")], by = "variable")
+  v$ratio <- v$gvif / v$IV
+  if (max(v$gvif) <= umbral_vif) {
+    cat("Ninguna variable supera VIF =", umbral_vif, "\n")
+    print(v[order(-v$ratio), ])
+    break
+  }
+  v_alto <- v[v$gvif > umbral_vif, ]
+  sale <- v_alto$variable[which.max(v_alto$ratio)]
+  cat("Se elimina:", sale, "| VIF =", round(v$gvif[v$variable == sale], 2),
+      "| IV =", round(v$IV[v$variable == sale], 3),
+      "| VIF/IV =", round(v$ratio[v$variable == sale], 1), "\n")
+  vars_sel <- setdiff(vars_sel, sale)
+}
+vars_sel
+
+x_finales <- c(setdiff(vars_sel, "INGRESO_COLEGIO"), "DEPENDENCIA_3")
+x_finales
+stopifnot(length(x_finales) == 8)
+
+dt_woe_final <- as.data.frame(
+  woebin_ply(dt[, c("PREF_TOP3_DUMMY", x_finales)], bins_adj[x_finales])
+)
+m_final  <- glm(PREF_TOP3_DUMMY ~ ., family = binomial(), data = dt_woe_final)
+vif_final <- vif(m_final)
+vif_final
+stopifnot(max(vif_final$gvif) <= umbral_vif)
+
+x_def <- merge(iv_tab[iv_tab$variable %in% x_finales, ],
+               data.frame(variable = sub("_woe$", "", vif_final$variable),
+                          VIF = vif_final$gvif),
+               by = "variable")
+x_def[order(-x_def$IV), ]

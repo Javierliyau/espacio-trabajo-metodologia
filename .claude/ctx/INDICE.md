@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~144546.7k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 19:00. 2269 archivos, ~144557.6k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -471,6 +471,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~14
 | ⚠ 5.6k | 140 | `trabajo/espaciado/plan-conjunto.antes-meta6-0942.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.6k | 486 | `trabajo/motor-2026-12-22/investigacion/_txt/26O-ma.txt` |  |
 | ⚠ 5.5k | 178 | `trabajo/sociologia/miniclase-rosa.html` |  |
+| ⚠ 5.5k | 544 | `trabajo/econ-etapa3-verif/simple/corrida.log` |  |
 | ⚠ 5.5k | 212 | `trabajo/motor-2026-12-22/respaldo/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L98; Límites de Gemini L201 |
 | ⚠ 5.5k | 140 | `trabajo/espaciado/plan-conjunto.antes-macro-0927.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L11; 2. Las reglas de la literatura que se ap L40; 3. Inventario de Micro L62; 4. Las sesiones, día a día L78; 5. Jueves 12, minuto a minuto L94; 6. Reglas de ajuste L108; 7. Cómo se calculó L117 |
 | ⚠ 5.4k | 692 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/indice.json` |  |
@@ -700,6 +701,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~14
 | 2.7k | 161 | `trabajo/espaciado/joint.py` | Optimizador conjunto Econometria II + Mi L1; Extiende opt.py/opt2.py: FSRS-6 con gana L2; ---------- temas ---------- L10; id: (materia, peso, S hoy [0=nuevo], dia L11; PEP de DOS bloques (08:15-11:10): pesos  L17; Micro: peso = puntos esperados de 60 (pr L22; ---------- franjas: (id, materia, etique L35; plan actual: econ v2 (opt2) + Micro 8,5  L137 |
 | 2.6k | 225 | `trabajo/econometria-ii-etapa2/etapa2-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
 | 2.6k | 165 | `trabajo/parche_fase8.py` | A y B L7; C L38; D L84; ---------------------------------------- L115 |
+| 2.6k | 255 | `trabajo/econ-etapa3-verif/simple/corrida/econometria_etapa2_codigo_final_final.R` |  |
 | 2.6k | 198 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939467502-916i8u.txt` |  |
 | 2.6k | 280 | `trabajo/motor-2026-12-22/investigacion/txt1413/ps1.txt` |  |
 | 2.6k | 312 | `trabajo/motor-2026-12-22/investigacion/_txt/pail-ma1.txt` |  |
@@ -865,6 +867,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~14
 | 1.8k | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/iframe_form_check.js` |  |
 | 1.8k | 52 | `trabajo/motor-2026-12-22/respaldo/banco-antes/INDICE.md` | Banco de evaluaciones L1; Macroeconomía II L6; Mate 2 L13; Microeconomía II L28; Política Económica L46 |
 | 1.8k | 52 | `trabajo/motor-2026-12-22/banco-copia/INDICE.md` | Banco de evaluaciones L1; Macroeconomía II L6; Mate 2 L13; Microeconomía II L28; Política Económica L46 |
+| 1.8k | 160 | `trabajo/econ-etapa3-verif/simple/corrida/econometria_etapa3_codigo.R` |  |
 | 1.8k | 72 | `trabajo/politica-economica/2026-12-02-PE1-caso-camila.md` | PE-1 · «Camila en la Fed» · ~15 min L1; El caso L3; Preguntas L25 |
 | 1.8k | 349 | `trabajo/motor-2026-12-22/investigacion/corpus/18.01-fall2006.json` |  |
 | 1.8k | 118 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/s-f-x PEP 1 - sin profesor.md` | PEP 1 · Microeconomía II · s/f-? · profe L9; PComente 1 · 5 pts. · índice de Lerner,  L13; PComente 2 · 5 pts. · teoría de juegos,  L26; PComente 3 · 5 pts. · discriminación de  L36; PComente 4 · 5 pts. · monopolio natural, L46; PMatemático a · monopolio con precio úni L56; PMatemático b · discriminación de precio L91 |
@@ -1428,6 +1431,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~14
 | 742 | 127 | `trabajo/candidatos-control-2.json` |  |
 | 742 | 54 | `trabajo/espaciado/joint2.py` | Econometria fija (plan v2, sesiones A-J) L1 |
 | 742 | 14 | `trabajo/motor-2026-12-22/investigacion/scripts/b1801.py` |  |
+| 737 | 33 | `trabajo/econ-etapa3-verif/simple/comparar.R` |  |
 | 734 | 35 | `trabajo/micro/respaldo-motor-2026-11-01/banco/Fichas/2026-2 Control 1 - Mundaca.md` | Control 1 · Microeconomía II · 2026-2 ·  L9; PIII.a · 20 pts · equilibrio de monopoli L15; PIII.b · 20 pts · pérdida irrecuperable  L27 |
 | 732 | 21 | `trabajo/polec/v2/reg.py` |  |
 | 726 | 40 | `trabajo/etapa2-final/correr.R` | camino del codigo (automatico) ya corrid L17; camino del grupo: NEM, RANKING, luego IN L19; consistencia L34 |
@@ -1812,6 +1816,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 09:05. 2264 archivos, ~14
 | 266 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sl/messages.json` |  |
 | 266 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/fr_CA/messages.json` |  |
 | 266 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/sl/messages.json` |  |
+| 266 | 18 | `trabajo/econ-etapa3-verif/simple/sin_comentarios.R` |  |
 | 265 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ta/messages.json` |  |
 | 265 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ta/messages.json` |  |
 | 264 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/es/messages.json` |  |

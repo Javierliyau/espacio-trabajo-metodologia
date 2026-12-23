@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~339224.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~339223.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -565,7 +565,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | ⚠ 4.6k | 380 | `trabajo/motor-2026-12-22/investigacion/_txt/13O-ma.txt` |  |
 | ⚠ 4.5k | 283 | `trabajo/ficha-streaming/log2.txt` |  |
 | ⚠ 4.5k | 181 | `trabajo/macro/respaldo-motor-2026-12-06/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L98; Límites de Gemini L175 |
-| ⚠ 4.5k | 413 | `trabajo/_md2pdf/guia.log` |  |
 | ⚠ 4.5k | 405 | `trabajo/polec/video/construir.py` | ---------------- voz ---------------- L29; ---------------- dibujo ---------------- L84; --- tipos de escena --- L181 |
 | ⚠ 4.5k | 304 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-PAUTA.txt` |  |
 | ⚠ 4.5k | 304 | `trabajo/pep1-micro/out/p.txt` |  |
@@ -582,6 +581,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | ⚠ 4.3k | 428 | `trabajo/motor-2026-12-22/investigacion/_txt/26O-miE.txt` |  |
 | ⚠ 4.3k | 297 | `trabajo/pep1-micro/out/2026-12-12-simulacro-pep-1-mundaca.txt` |  |
 | ⚠ 4.3k | 97 | `trabajo/espaciado/plan_conjunto_v1_backup.md` | Plan conjunto · PEP 1 de Econometría II  L1; 1. Resultado L7; 2. Las reglas de la literatura que se ap L19; 3. Inventario de Micro L41; 4. Las sesiones, día a día L57; 5. Jueves 12, minuto a minuto L73; 6. Reglas de ajuste L87; 7. Cómo se calculó L95 |
+| ⚠ 4.3k | 387 | `trabajo/_md2pdf/guia.log` |  |
 | ⚠ 4.2k | 166 | `trabajo/metodo-musica/cab27.md` | Evidencia del método Salas con música L1; 1. Lo más importante, en seis líneas L13; 2. Canciones y aprender idiomas L24; 3. Qué tan difícil es una letra L40; 4. Aprender a escuchar, y palabras L53; 5. Entender lo que significa L71; 6. Memoria, ganas y constancia L94; 7. Lo que contradice o frena al método L112; +2 |
 | ⚠ 4.2k | 221 | `trabajo/2026-12-14-revista-7/ss/exp2.txt` |  |
 | ⚠ 4.2k | 100 | `trabajo/sociologia/miniclase-han-body.html` |  |
@@ -756,7 +756,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | 2.6k | 311 | `trabajo/hist/6A_Primera_Globalizacion_773430.txt` |  |
 | 2.6k | 225 | `trabajo/econ-v2/etapa3_modelo_logit.R` | Econometría II - Etapa 3: modelo logit L1; Se corre desde la carpeta del proyecto ( L2; datos/etapa2.RData, que genera etapa2_an L3; 1. Datos ------------------------------- L13; 2. Train / test y WOE ------------------ L21; Primero se separa la muestra y los tramo L22; que test no participe en la transformaci L23; Se mantiene el corte de edad en 228 mese L31; +17 |
 | 2.6k | 391 | `trabajo/motor-2026-12-22/investigacion/txt1805/ps05.txt` |  |
-| 2.5k | 106 | `trabajo/_md2pdf/guia.tex` |  |
 | 2.5k | 136 | `trabajo/micro/2026-11-01-datos-control-1.py` | Reemplaza la ficha del Control 1 de Micr L1; Uso: python este.py ficha / dominio / ma L2 |
 | 2.5k | 68 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/2026-1 Control 1 - Campos.json` |  |
 | 2.5k | 68 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Fichas/2026-1 Control 1 - Campos.json` |  |
@@ -845,6 +844,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | 2.1k | 116 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Fichas/s-f-x PEP 1 - sin profesor.json` |  |
 | 2.1k | 259 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Motor/items.json` |  |
 | 2.1k | 38 | `trabajo/motor-2026-12-22/investigacion/scripts/r1401.py` |  |
+| 2.1k | 97 | `trabajo/_md2pdf/guia.tex` |  |
 | 2.1k | 259 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Macroeconomía II/Motor/items.json` |  |
 | 2.1k | 259 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Motor/items.json` |  |
 | 2.1k | 149 | `trabajo/polec/lec/12.txt` |  |
@@ -992,7 +992,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | 1.6k | 74 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/PREDICCION - Control 1.md` | Predicción · Control 1 · Microeconomía I L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L25; Plan: reparto del tiempo de estudio (pis L35; Preguntas pasadas para practicar (no ent L47; Lo que el profesor dijo en clase sobre e L59; Escenarios L66 |
 | 1.6k | 184 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Mate 2/Fichas/2023-2 PEP 2 - sin profesor.md` | PEP 2 · Mate 2 · 2023-2 · profesor ? L9; P1 · 20 ptos. · regla de L'Hôpital, raci L13; P2 · 20 ptos. · aplicaciones de la deriv L35; P3 · 20 ptos. · aplicaciones de la deriv L131 |
 | 1.6k | 74 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/PREDICCION - Control 1.md` | Predicción · Control 1 · Microeconomía I L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L25; Plan: reparto del tiempo de estudio (pis L35; Preguntas pasadas para practicar (no ent L47; Lo que el profesor dijo en clase sobre e L59; Escenarios L66 |
-| 1.6k | 98 | `trabajo/_md2pdf/log.txt` |  |
 | 1.6k | 76 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/PREDICCION - PEP 1.md` | Predicción · PEP 1 · Microeconomía II L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L26; Plan: reparto del tiempo de estudio (pis L37; Preguntas pasadas para practicar (no ent L50; Lo que el profesor dijo en clase sobre e L62; Escenarios L68 |
 | 1.6k | 76 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/PREDICCION - PEP 1.md` | Predicción · PEP 1 · Microeconomía II L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L26; Plan: reparto del tiempo de estudio (pis L37; Preguntas pasadas para practicar (no ent L50; Lo que el profesor dijo en clase sobre e L62; Escenarios L68 |
 | 1.6k | 76 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/PREDICCION - PEP 1.md` | Predicción · PEP 1 · Microeconomía II L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L26; Plan: reparto del tiempo de estudio (pis L37; Preguntas pasadas para practicar (no ent L50; Lo que el profesor dijo en clase sobre e L62; Escenarios L68 |
@@ -1153,6 +1152,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-22 22:28. 2345 archivos, ~33
 | 1.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/how_it_works.js` |  |
 | 1.3k | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/how_it_works.js` |  |
 | 1.3k | 95 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/05_bivariado.csv` |  |
+| 1.3k | 74 | `trabajo/_md2pdf/log.txt` |  |
 | 1.3k | 111 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939427240-j6s63t.txt` |  |
 | 1.3k | 109 | `trabajo/econometria-ii-demre/scripts/02-construir-base.R` | los archivos del DEMRE vienen con ; y co L9; VIA: 1 regular, 2 BEA, 3 PACE, 4 +MC L15; TIPO_MATRICULA: 1 postulacion regular, 2 L17; SITUACION_EGRESO: 1 es promocion del año L21; los de preferencia 0 no vienen de postul L24; postulaciones trae una fila por preferen L27; left_join deja a todos los postulantes,  L34; puntajes repite columnas del colegio que L39; +12 |
 | 1.3k | 46 | `trabajo/malla/editar_lpe.py` |  |

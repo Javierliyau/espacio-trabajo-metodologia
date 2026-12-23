@@ -1,0 +1,143 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1.7cm]{geometry}
+\usepackage{amsmath,amssymb,enumitem,titlesec,tikz}
+\usepackage[spanish,es-noshorthands]{babel}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\newcounter{paso}[section]
+\newcommand{\paso}[1]{\stepcounter{paso}\par\vspace{5pt}\textbf{Paso \thepaso.} #1\par}
+\newcommand{\inciso}[1]{\setcounter{paso}{0}\par\vspace{8pt}\textbf{#1}\par}
+\newcommand{\res}[1]{\[\boxed{\;#1\;}\]}
+\begin{document}
+\begin{center}
+{\Large\bfseries Macroeconomía II --- Control III}\\[4pt]
+Nombres: \underline{\hspace{5.5cm}} y \underline{\hspace{5.5cm}}
+\end{center}
+
+\section{Pregunta 1. Sector de bienes intermedios}
+\inciso{(a) Precio y cantidad de equilibrio}
+\paso{Demanda por $x_j$. El sector final (competitivo) maximiza su beneficio:}
+\[\max_{x_j}\; L^{1-\alpha}\int_0^h x_j^{\alpha}\,dj-wL-\int_0^h p_jx_j\,dj\]
+\[\alpha L^{1-\alpha}x_j^{\alpha-1}-p_j=0\;\Rightarrow\; p_j=\alpha L^{1-\alpha}x_j^{\alpha-1}\]
+\paso{El productor intermedio es monopolista y maximiza:}
+\[\max_{x_j}\;\pi_j=p_j(x_j)\,x_j-r\,x_j\;\Rightarrow\; p_j'(x_j)\,x_j+p_j-r=0\]
+\paso{Se calcula $p_j'(x_j)\,x_j$ con la demanda del paso 1:}
+\[p_j'(x_j)\,x_j=(\alpha-1)\,\alpha L^{1-\alpha}x_j^{\alpha-2}\,x_j=(\alpha-1)\,p_j\]
+\paso{Se reemplaza en la condición del paso 2:}
+\[(\alpha-1)p_j+p_j-r=0\;\Rightarrow\;\alpha p_j=r\]
+\res{p_j=\frac{r}{\alpha}}
+\paso{Se iguala este precio con la demanda y se despeja $x_j$:}
+\[\alpha L^{1-\alpha}x_j^{\alpha-1}=\frac{r}{\alpha}\;\Rightarrow\; x_j^{1-\alpha}=\frac{\alpha^2L^{1-\alpha}}{r}\]
+\res{x_j=\left(\frac{\alpha^2}{r}\right)^{\frac{1}{1-\alpha}}L}
+Ni el precio ni la cantidad dependen de $j$: todos los productores intermedios hacen lo mismo.
+
+\inciso{(b) ¿Por qué se producen todos los $x_j$?}
+\begin{enumerate}[nosep]
+\item La productividad marginal $\alpha L^{1-\alpha}x_j^{\alpha-1}\to\infty$ cuando $x_j\to0$: el sector final siempre demanda algo de cada variedad.
+\item Las variedades no son sustitutas perfectas: cada una aporta por separado al producto.
+\item Como $p=r/\alpha>r$, cada monopolista gana $\pi=(p-r)x>0$: le conviene producir.
+\end{enumerate}
+
+\section{Pregunta 2. Arbitraje: $rP_A=\pi+\dot P_A$}
+\begin{description}[leftmargin=2.6cm,style=nextline]
+\item[(a) $r$] Tasa de interés: el retorno de la inversión alternativa.
+\item[(b) $P_A$] Precio de una patente: el derecho exclusivo a producir un nuevo bien intermedio.
+\item[(c) $rP_A$] Lo que se ganaría en un período poniendo a interés el dinero que cuesta la patente (costo de oportunidad).
+\item[(d) $\pi$] Ganancia monopólica del período por producir el bien patentado (dividendo).
+\item[(e) $\dot P_A$] Cambio del precio de la patente en el tiempo (ganancia o pérdida de capital).
+\end{description}
+\inciso{(f) ¿Por qué $rP_A$ debe ser igual a $\pi+\dot P_A$?}
+Son dos formas de invertir el mismo monto $P_A$, y sin arbitraje deben rendir lo mismo:
+\begin{itemize}[nosep]
+\item Si $rP_A<\pi+\dot P_A$: conviene la patente, todos la compran y $P_A$ sube.
+\item Si $rP_A>\pi+\dot P_A$: conviene poner el dinero a interés, se venden patentes y $P_A$ cae.
+\item Solo hay equilibrio cuando $rP_A=\pi+\dot P_A$.
+\end{itemize}
+Dividiendo por $P_A$: $\;r=\dfrac{\pi}{P_A}+\dfrac{\dot P_A}{P_A}$ (dividendo más plusvalía). En crecimiento balanceado $\dot P_A/P_A=n$, por lo que $P_A=\dfrac{\pi}{r-n}$.
+
+\section{Pregunta 3. Función de producción en equilibrio}
+\paso{Partimos de la función de producción:}
+\[Y=L^{1-\alpha}\int_0^h x_j^{\alpha}\,dj\]
+\paso{Por simetría, $x_j=x$ para todo $j$:}
+\[Y=L^{1-\alpha}\int_0^h x^{\alpha}\,dj\]
+\paso{$x^{\alpha}$ no depende de $j$, así que sale de la integral:}
+\[Y=L^{1-\alpha}x^{\alpha}\int_0^h dj\]
+\paso{Se resuelve la integral:}
+\[\int_0^h dj=\big[j\big]_0^h=h-0=h\]
+\res{Y=L^{1-\alpha}\,h\,x^{\alpha}}
+
+\section{Pregunta 4. Stock agregado de capital}
+\paso{De la definición de capital se despeja $x$:}
+\[K=hx\;\Rightarrow\; x=\frac{K}{h}\]
+\paso{Se reemplaza en la función de la pregunta 3:}
+\[Y=L^{1-\alpha}\,h\left(\frac{K}{h}\right)^{\alpha}\]
+\paso{Se distribuye el exponente y se juntan las potencias de $h$:}
+\[Y=L^{1-\alpha}\,h\,h^{-\alpha}K^{\alpha}=L^{1-\alpha}h^{1-\alpha}K^{\alpha}\]
+\res{Y=(hL)^{1-\alpha}K^{\alpha}}
+
+\section{Pregunta 5. PIB per cápita en equilibrio}
+\paso{Variables por trabajador efectivo: $\tilde y=\dfrac{Y}{hL}$ y $\tilde k=\dfrac{K}{hL}$.}
+\paso{Se divide la función de producción por $hL$:}
+\[\tilde y=\frac{(hL)^{1-\alpha}K^{\alpha}}{hL}=\left(\frac{K}{hL}\right)^{\alpha}=\tilde k^{\alpha}\]
+\paso{Se toma logaritmo a $\tilde k$ y se deriva en el tiempo:}
+\[\frac{\dot{\tilde k}}{\tilde k}=\frac{\dot K}{K}-\frac{\dot h}{h}-\frac{\dot L}{L}\]
+\paso{De $\dot K=sY-\delta K$:}
+\[\frac{\dot K}{K}=s\frac{Y}{K}-\delta=s\frac{\tilde y}{\tilde k}-\delta\]
+\paso{Se reemplaza, con $\dot L/L=n$ y $\dot h/h=g$ (ver pregunta 6):}
+\[\frac{\dot{\tilde k}}{\tilde k}=s\frac{\tilde k^{\alpha}}{\tilde k}-\delta-g-n\;\Rightarrow\;\dot{\tilde k}=s\tilde k^{\alpha}-(n+\delta+g)\tilde k\]
+\paso{Estado estacionario, $\dot{\tilde k}=0$:}
+\[s\tilde k^{\alpha}=(n+\delta+g)\tilde k\;\Rightarrow\;\tilde k^{*}=\left(\frac{s}{n+\delta+g}\right)^{\frac{1}{1-\alpha}}\]
+\[\tilde y^{*}=(\tilde k^{*})^{\alpha}=\left(\frac{s}{n+\delta+g}\right)^{\frac{\alpha}{1-\alpha}}\]
+\paso{Se vuelve a per cápita: $y=\dfrac{Y}{L}=h\,\tilde y$.}
+\res{y(t)=h(t)\left(\frac{s}{n+\delta+g}\right)^{\frac{\alpha}{1-\alpha}}}
+
+\section{Pregunta 6. Desarrollo de I+D y acumulación de capital}
+\paso{Se divide $\dot h=\mu e^{\psi u}A^{\gamma}h^{1-\gamma}$ por $h$:}
+\[\frac{\dot h}{h}=\mu e^{\psi u}A^{\gamma}h^{-\gamma}=\mu e^{\psi u}\left(\frac{A}{h}\right)^{\gamma}\]
+\paso{En equilibrio $\dot h/h$ es constante, así que $A/h$ es constante. Entonces:}
+\[\frac{\dot A}{A}-\frac{\dot h}{h}=0\;\Rightarrow\;\frac{\dot h}{h}=\frac{\dot A}{A}=g\]
+\paso{Se iguala el paso 1 con $g$:}
+\[g=\mu e^{\psi u}\left(\frac{A}{h}\right)^{\gamma}\]
+\paso{Se despeja $h$:}
+\[\left(\frac{h}{A}\right)^{\gamma}=\frac{\mu e^{\psi u}}{g}\;\Rightarrow\; h(t)=A(t)\left(\frac{\mu}{g}e^{\psi u}\right)^{1/\gamma}\]
+\paso{Se reemplaza $h(t)$ en el resultado de la pregunta 5:}
+\res{y(t)=A(t)\left(\frac{\mu}{g}e^{\psi u}\right)^{1/\gamma}\left(\frac{s}{n+\delta+g}\right)^{\frac{\alpha}{1-\alpha}}}
+
+\section{Pregunta 7. ¿Puede el país aumentar su tasa de crecimiento?}
+\paso{Se toma logaritmo a $y(t)$:}
+\[\ln y=\ln A+\frac{1}{\gamma}\big(\ln\mu+\psi u-\ln g\big)+\frac{\alpha}{1-\alpha}\big(\ln s-\ln(n+\delta+g)\big)\]
+\paso{Se deriva en el tiempo (todo es constante salvo $A$):}
+\[\frac{\dot y}{y}=\frac{\dot A}{A}=g\]
+\textbf{Respuesta:} en el largo plazo \textbf{no puede}. Crece a $g$, la tasa de la frontera mundial, que el país no controla.
+
+\paso{Sí puede subir el \emph{nivel} de $y$, y crecer más rápido que $g$ durante la transición:}
+\begin{itemize}[nosep]
+\item Más capital humano ($\uparrow u$).
+\item Mayor $\mu$: apertura, inversión extranjera, educación e instituciones que faciliten adoptar tecnología.
+\item Más ahorro ($\uparrow s$), o menor $n$ o $\delta$.
+\end{itemize}
+\paso{Ejemplo, sube $u$: $\dot h/h$ salta sobre $g$, $h/A$ aumenta y el aprendizaje se frena hasta volver a $g$. Es un \textbf{efecto nivel}, no de crecimiento.}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95,font=\small]
+\draw[->] (0,0)--(5,0) node[below]{$h/A$};
+\draw[->] (0,0)--(0,3.4) node[above]{$\dot h/h$};
+\draw[thick,domain=0.45:4.6,samples=60] plot (\x,{1.2/\x});
+\draw[thick,dashed,domain=0.65:4.6,samples=60] plot (\x,{2/\x});
+\draw (0,0.8)--(4.8,0.8) node[right]{$g$};
+\draw[dotted] (1.5,0.8)--(1.5,0) node[below]{1};
+\draw[dotted] (2.5,0.8)--(2.5,0) node[below]{2};
+\node at (1.5,2.7){$u$ alto};
+\node at (0.95,0.45){$u$ bajo};
+\end{tikzpicture}
+\hspace{0.8cm}
+\begin{tikzpicture}[scale=0.95,font=\small]
+\draw[->] (0,0)--(5.8,0) node[below]{$t$};
+\draw[->] (0,0)--(0,3.8) node[above]{$\ln y$};
+\draw[thick] (0,0.5)--(2,1.3) .. controls (2.5,2.1) and (3.3,2.5) .. (4,2.78)--(5.4,3.34);
+\draw[dashed] (2,1.3)--(5.4,2.66);
+\draw[dotted] (2,1.3)--(2,0) node[below]{sube $u$};
+\end{tikzpicture}
+\end{center}
+\end{document}

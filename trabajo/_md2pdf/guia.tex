@@ -7,100 +7,91 @@
 \titlespacing*{\subsection}{0pt}{5pt}{2pt}
 \setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt}\pagenumbering{gobble}
 \begin{document}
-\section*{Macro II — Práctico del 23-12: ¿qué variación de Romer?}
+\section*{Macro II — Control III: Romer en un país en desarrollo (23-12)}
 
-\subsection*{1. Candidatas, de más a menos probable [I]}
+\subsection*{Pregunta 1. Sector de bienes intermedios}
 
-{\footnotesize\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{p{0.3cm}p{4.3cm}p{2.6cm}XX}\hline
-\# & Qué & Dónde (JV) & Por qué sí & En contra\\ \hline
-1 & \textbf{Romer + transferencia de tecnología} (un país aprende a usar ideas ajenas), quizá con comercio & cap. 6: 6.1-6.2 (pp. 140-146); 6.4 (pp. 148-152) & El libro dice que se construye sobre Romer y le agrega transferencia (p. 140): «variación que abarca otra cosa». Es el tema 8 del programa, el que sigue. No hay apunte ni lámina en la carpeta & No hay registro de las clases recientes: no sé si ya se empezó\\ \hline
-2 & \textbf{¿Es óptimo $s_R$?} (tres fallas de mercado; $s_R$ que maximiza $y$) & 5.5 (pp. 133-135), ej. 2 (p. 139), apéndice (pp. 137-138) & Extensión corta, ideal para una hoja & Entraba en la PEP 1 y está en las láminas 20-21 de Romer [A]\\ \hline
-3 & \textbf{Schumpeter} (mejores bienes, no más bienes) & 5.3-5.4 (pp. 119-133) & Es la «variación» de Romer más literal & Hay láminas y Ayudantía 5 [A]. \textbf{Si nunca se pasó en clase, sube al primer lugar}\\ \hline
-\end{tabularx}}\par
+\textbf{(a)} El bien final, competitivo, maximiza $L^{1-\alpha}\int_0^h x_j^{\alpha}dj - wL - \int_0^h p_j x_j\,dj$. La condición de primer orden respecto de $x_j$ da la demanda inversa:\par
+\[p_j = \alpha L^{1-\alpha}x_j^{\alpha-1}\]
+El productor de $x_j$ es monopolista y conoce esa demanda: $\max_{x_j}\ \pi_j = p_j(x_j)x_j - r x_j$\par
+\[p_j'(x_j)x_j + p_j(x_j) - r = 0 \;\Rightarrow\; p_j\left(1+\frac{p_j'(x_j)x_j}{p_j}\right)=r\]
+La elasticidad es $\frac{p_j' x_j}{p_j}=\alpha-1$, así que $p_j\,\alpha = r$:\par
+\[p_j = \frac{r}{\alpha}\]
+Se iguala con la demanda, $\alpha L^{1-\alpha}x_j^{\alpha-1}=r/\alpha$, y se despeja:\par
+\[x_j = \left(\frac{\alpha^2}{r}\right)^{\frac{1}{1-\alpha}}L\]
+El precio es un margen $1/\alpha>1$ sobre el costo marginal $r$. Ni $p$ ni $x$ dependen de $j$. Ganancia: $\pi = (p-r)x = (1-\alpha)px = \alpha(1-\alpha)\dfrac{Y}{h}$.\par
 
-Poco probables [I]: modelo AK y $\phi=1$ (cap. 9) o ideas con población malthusiana (8.2.4): son los temas 10-11.\par
+\textbf{(b)} Se producen todos los $x_j$ con $j\in[0,h]$ porque: (i) la productividad marginal $\alpha L^{1-\alpha}x_j^{\alpha-1}$ tiende a infinito cuando $x_j\to 0$, por lo que el bien final demanda algo de cada variedad; (ii) las variedades no son sustitutas perfectas: cada una aporta por separado; (iii) cada monopolista obtiene $\pi>0$, pues $p=r/\alpha>r$, así que le conviene producir.\par
 
-\subsection*{2. Candidata 1: modelo de transferencia de tecnología}
+\subsection*{Pregunta 2. Arbitraje: $rP_A = \pi + \dot P_A$}
 
-\subsubsection*{Idea en una frase}
-Romer explica cómo \textbf{se inventan} las ideas (el mundo); este modelo explica cuántas \textbf{aprende a usar} un país pequeño y lejos de la frontera [L, p. 141].\par
-
-\subsubsection*{Supuestos [L, pp. 141-144]}
-\begin{enumerate}
-\item $Y = L^{1-\alpha}\int_0^h x_j^{\alpha}\,dj$ (6.1). $h$ = número de bienes intermedios que el país \textbf{sabe usar} (habilidad).
-\item $\int_0^h x_j\,dj = K$ (6.2): una unidad de capital da una unidad de intermedio. Simetría: $x_j = x = K/h$.
-\item Se aprende según $\dot h = \mu e^{\psi u} A^{\gamma} h^{1-\gamma}$ (6.4), con $\mu>0$, $0<\gamma\le 1$. $u$ = tiempo dedicado a aprender.
-\item La frontera mundial $A$ crece a $g$, exógena: $\dot A/A = g$.
-\item $s_K$, $u$ exógenos; la población crece a $n$; $\dot K = s_K Y - \delta K$.
-\end{enumerate}
-
-\subsubsection*{Solución (la que hay que saber escribir)}
-\textbf{Paso 1. Producto agregado.} $Y = L^{1-\alpha}\,h\,x^{\alpha} = L^{1-\alpha} h (K/h)^{\alpha} = K^{\alpha}(hL)^{1-\alpha}$ (6.3). $h$ entra como la $A$ de Solow.\par
-
-\textbf{Paso 2. Dividir (6.4) por $h$:} $\dfrac{\dot h}{h} = \mu e^{\psi u}\left(\dfrac{A}{h}\right)^{\gamma}$ (6.5). Lejos de la frontera se aprende más rápido.\par
-
-\textbf{Paso 3. Senda balanceada.} $\dot h/h$ constante exige $A/h$ constante, así que $g_y=g_k=g_h=g_A=g$ (6.6).\par
-
-\textbf{Paso 4. Distancia a la frontera.} Se iguala (6.5) a $g$:\par
-\[\left(\frac{h}{A}\right)^{*} = \left(\frac{\mu e^{\psi u}}{g}\right)^{1/\gamma}\]
-con $\mu$ pequeño para que sea menor que 1 [L, p. 144].\par
-
-\textbf{Paso 5. Capital.} En la senda, $\left(\dfrac{K}{Y}\right)^{*} = \dfrac{s_K}{n+g+\delta}$. De (6.3): $y = (K/Y)^{\alpha/(1-\alpha)}\,h$ (6.7).\par
-
-\textbf{Paso 6. Resultado (6.8), p. 144:}\par
-\[\boxed{\,y^*(t) = \left(\frac{s_K}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}} \left(\frac{\mu e^{\psi u}}{g}\right)^{\frac{1}{\gamma}} A^*(t)\,}\]
-
-\subsubsection*{Qué cambia frente al Romer de clase [A] $\rightarrow$ [L]}
-
-{\footnotesize\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{p{3.2cm}XX}\hline
- & Romer (cap. 5) & Transferencia (cap. 6)\\ \hline
-Mira & el mundo / la frontera & un país que sigue a la frontera\\ \hline
-Se acumula & $A$: ideas inventadas & $h$: ideas que se saben usar\\ \hline
-Ecuación & $\dot A = \theta L_A^{\lambda}A^{\phi}$ & $\dot h = \mu e^{\psi u}A^{\gamma}h^{1-\gamma}$\\ \hline
-Decisión & $s_R$ (investigar) & $u$ (aprender)\\ \hline
-$g$ & $\lambda n/(1-\phi)$ & dada por la frontera; no depende de $u$, $\mu$ ni $n$ del país\\ \hline
-Trabajo en bienes & $(1-s_R)L$ & $L$; en (6.8) no aparece un factor $(1-u)$\\ \hline
-\end{tabularx}}\par
-
-\subsubsection*{Efectos de cada parámetro en la senda balanceada [I, a partir de 6.8]}
-
-{\footnotesize\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{p{2.6cm}XXX}\hline
-Sube & Nivel de $y^*$ & $h/A$ & Crecimiento de largo plazo\\ \hline
-$s_K$ & sube & igual & igual\\ \hline
-$n$, $\delta$ & baja & igual & igual\\ \hline
-$u$, $\psi$, $\mu$ & sube & sube & igual (transitoriamente mayor)\\ \hline
-$\gamma$ & sube (porque $h/A<1$) & sube & igual\\ \hline
-$g$ (frontera) & baja \textbf{relativo a $A$} & baja & \textbf{sube}\\ \hline
-\end{tabularx}}\par
-
-\subsubsection*{Gráfico (ej. 5, p. 156)}
-Eje vertical $\dot h/h$; horizontal $A/h$. Una curva $\mu e^{\psi u}(A/h)^{\gamma}$ desde el origen (recta si $\gamma=1$) y una horizontal en $g$. Se cruzan en $(A/h)^*$. \textbf{Si sube $\mu$:} la curva gira hacia arriba $\rightarrow$ $\dot h/h$ salta sobre $g$ $\rightarrow$ $h$ crece más que $A$ $\rightarrow$ $A/h$ cae $\rightarrow$ se vuelve a $g$ en un $A/h$ menor. Efecto de nivel, no de tasa (mismo dibujo que un alza de $s_R$).\par
-
-\subsubsection*{Ejercicio resuelto [I: números propios]}
-\textbf{Enunciado.} $\alpha=\tfrac13$, $s_K=0{,}24$, $n=0{,}01$, $g=0{,}02$, $\delta=0{,}03$, $\gamma=\tfrac12$, $\mu e^{\psi u}=0{,}01$. (a) Halle $h/A$ e $y/A$. (b) Una apertura sube $\mu e^{\psi u}$ a $0{,}016$. Nuevo estado estacionario, crecimiento justo después y dibujo.\par
-
-\textbf{(a)} $h/A = (0{,}01/0{,}02)^{2} = 0{,}25$. Capital: $K/Y = 0{,}24/0{,}06 = 4$ y $\alpha/(1-\alpha)=\tfrac12$, así que el término es $\sqrt4=2$. $y/A = 2\times0{,}25 = 0{,}5$.\par
-
-\textbf{(b)} $h/A = (0{,}8)^2 = 0{,}64$; $y/A = 1{,}28$: el nivel relativo se multiplica por 2,56.\par
-En $t=0$, con $h/A=0{,}25$: $\dot h/h = 0{,}016\times(1/0{,}25)^{1/2} = 3{,}2\%$. Como $k$ todavía crece a 2 \%: $g_y = \tfrac13(2) + \tfrac23(3{,}2) = 2{,}8\%$. Luego $g_h$ cae hacia 2 \% a medida que $h$ se acerca a $A$. El gráfico de $\ln y$ queda paralelo al original, más arriba.\par
-\textbf{Conclusión en palabras:} la apertura acelera el crecimiento \textbf{por un tiempo} y deja al país más rico \textbf{para siempre}; no cambia la tasa de largo plazo.\par
-
-\subsubsection*{Extensión con comercio (6.4, pp. 148-152)}
-Se usan además $m$ variedades importadas: $Y = L^{1-\alpha}\int_0^{h+m}x_j^{\alpha}dj$ (6.9). Con balanza equilibrada, $K = x(h+m)$ (6.10), así que $Y = K^{\alpha}\big((h+m)L\big)^{1-\alpha}$ y\par
-\[y^*(t) = \left(\frac{s_K}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}} \left(\frac{\mu e^{\psi u}}{g}\right)^{\frac1\gamma} \left(1+\frac{m}{h}\right) A^*(t) \quad (6.11)\]
-Importaciones sobre PIB: $\dfrac{mx}{Y} = \dfrac{m}{m+h}\cdot\dfrac{K}{Y}$ (6.12). Más $m/h$ actúa como más $s_K$: efecto de nivel. Ojo: como $h$ crece a $g$, el efecto se diluye si $m$ no crece también (p. 152).\par
-Ejemplo [I]: $m/h=0{,}25$ multiplica $y^*$ por 1,25.\par
-
-\textbf{Para explicar en palabras} (6.3 y 6.5, pp. 146-155): los países crecen a la misma tasa $g$ en el largo plazo y las diferencias de tasas son \textbf{dinámica de transición}; proteger patentes en un país seguidor tiene efecto neto incierto (imita más lento, pero hay más innovación en el norte).\par
-
-\subsection*{3. Candidata 2, lo esencial: ¿es óptimo $s_R$?}
 \begin{itemize}
-\item Mercado: $s_R = \dfrac{1}{1+\frac{r-n}{\alpha g_A}}$ [L, p. 137]. Sale de igualar salarios: $\bar\theta P_A = (1-\alpha)Y/L_Y$, con $P_A = \pi/(r-n)$.
-\item Por qué no es óptimo [L, pp. 133-134]: (i) derrame de conocimiento, $\phi>0$ $\rightarrow$ se investiga \textbf{poco}; (ii) duplicación, $\lambda<1$ $\rightarrow$ se investiga \textbf{demasiado}; (iii) excedente del consumidor no captado $\rightarrow$ \textbf{poco}. La evidencia sugiere que en neto se investiga poco.
-\item Máximo de $y$ (ej. 2): con $\lambda=1$, $\phi=0$, $y \propto s_R(1-s_R)$, derivando $1-2s_R=0$, $s_R=\tfrac12$ [I]. Caso general: $s_R^{\lambda/(1-\phi)}(1-s_R)$ da $s_R = \dfrac{\lambda}{\lambda+1-\phi}$ [I]. Maximiza producto, no bienestar.
+\item \textbf{(a)} $r$: tasa de interés, el retorno de la inversión alternativa (arrendar capital o prestar el dinero).
+\item \textbf{(b)} $P_A$: precio de una patente, es decir, del derecho a producir en exclusiva un nuevo bien intermedio.
+\item \textbf{(c)} $rP_A$: lo que se ganaría en un período si el dinero que cuesta la patente se pusiera a interés. Es el costo de oportunidad.
+\item \textbf{(d)} $\pi$: ganancia monopólica del período por producir el bien intermedio patentado (el dividendo).
+\item \textbf{(e)} $\dot P_A$: cambio del precio de la patente en el tiempo (ganancia o pérdida de capital).
+\item \textbf{(f)} Porque son dos formas de invertir el mismo monto $P_A$ y, sin posibilidad de arbitraje, deben rendir igual. Si $rP_A < \pi+\dot P_A$, todos querrían comprar patentes: $P_A$ sube hasta que los retornos se igualan. Si $rP_A > \pi+\dot P_A$, nadie querría tenerlas: se venden para poner el dinero a interés y $P_A$ cae hasta la igualdad. Dividiendo por $P_A$: $r = \dfrac{\pi}{P_A}+\dfrac{\dot P_A}{P_A}$ (retorno por dividendo más retorno por plusvalía). En la senda de crecimiento balanceado $\dot P_A/P_A = n$, y entonces $P_A = \dfrac{\pi}{r-n}$.
 \end{itemize}
 
-\subsection*{Cuando llegue el correo}
-Comparar la sección o las variables que nombre: \textbf{$h$, $\mu$, $u$, frontera, difusión, comercio} $\rightarrow$ candidata 1; \textbf{óptimo, subsidio, externalidades} $\rightarrow$ 2; \textbf{calidad, $\gamma$ como salto, destrucción creativa} $\rightarrow$ 3. (Ojo: $\gamma$ significa otra cosa en Schumpeter.)\par
+\subsection*{Pregunta 3. Producción en equilibrio}
+
+Partimos de $Y = L^{1-\alpha}\int_0^h x_j^{\alpha}\,dj$. Por simetría (mismo precio y mismo costo), $x_j = x$ para todo $j$:\par
+\[Y = L^{1-\alpha}\int_0^h x^{\alpha}\,dj\]
+Como $x^{\alpha}$ no depende de $j$, sale de la integral:\par
+\[Y = L^{1-\alpha}x^{\alpha}\int_0^h dj = L^{1-\alpha}x^{\alpha}\,\big[j\big]_0^h = L^{1-\alpha}x^{\alpha}(h-0)\]
+\[\boxed{Y = L^{1-\alpha}h\,x^{\alpha}}\]
+
+\subsection*{Pregunta 4. Stock de capital}
+
+$K = hx \Rightarrow x = K/h$. Reemplazando:\par
+\[Y = L^{1-\alpha}h\left(\frac{K}{h}\right)^{\alpha} = L^{1-\alpha}h^{1-\alpha}K^{\alpha}\]
+\[\boxed{Y = (hL)^{1-\alpha}K^{\alpha}}\]
+$h$ actúa como la tecnología que aumenta el trabajo en el modelo de Solow.\par
+
+\subsection*{Pregunta 5. PIB per cápita en equilibrio}
+
+Se definen variables por trabajador efectivo: $\tilde y = \dfrac{Y}{hL}$ y $\tilde k = \dfrac{K}{hL}$. Dividiendo (4) por $hL$: $\tilde y = \tilde k^{\alpha}$.\par
+
+Se toman logaritmos de $\tilde k$ y se deriva en el tiempo:\par
+\[\frac{\dot{\tilde k}}{\tilde k} = \frac{\dot K}{K}-\frac{\dot h}{h}-\frac{\dot L}{L}\]
+De (5): $\dfrac{\dot K}{K} = s\dfrac{Y}{K}-\delta = s\dfrac{\tilde y}{\tilde k}-\delta$. En equilibrio $h$ crece a la misma tasa que $A$: $\dot h/h = g$ (se demuestra en la pregunta 6). Entonces:\par
+\[\dot{\tilde k} = s\tilde k^{\alpha}-(n+g+\delta)\tilde k\]
+En estado estacionario $\dot{\tilde k}=0$:\par
+\[s\tilde k^{\alpha} = (n+g+\delta)\tilde k \;\Rightarrow\; \tilde k^{*} = \left(\frac{s}{n+g+\delta}\right)^{\frac{1}{1-\alpha}}\]
+\[\tilde y^{*} = (\tilde k^{*})^{\alpha} = \left(\frac{s}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}}\]
+Como $y = Y/L = h\,\tilde y$:\par
+\[\boxed{y(t) = h(t)\left(\frac{s}{n+\delta+g}\right)^{\frac{\alpha}{1-\alpha}}}\]
+
+\subsection*{Pregunta 6. Tecnología y capital juntos}
+
+Se divide $\dot h = \mu e^{\psi u}A^{\gamma}h^{1-\gamma}$ por $h$:\par
+\[\frac{\dot h}{h} = \mu e^{\psi u}A^{\gamma}h^{-\gamma} = \mu e^{\psi u}\left(\frac{A}{h}\right)^{\gamma}\]
+Para que $\dot h/h$ sea constante, $A/h$ debe ser constante (porque $\mu$, $u$, $\psi$, $\gamma$ lo son). Tomando logaritmos de $A/h$ y derivando: $\dfrac{\dot A}{A}-\dfrac{\dot h}{h}=0$, luego $\dfrac{\dot h}{h}=\dfrac{\dot A}{A}=g$. Se reemplaza:\par
+\[g = \mu e^{\psi u}\left(\frac{A}{h}\right)^{\gamma}\]
+\[\left(\frac{A}{h}\right)^{\gamma} = \frac{g}{\mu e^{\psi u}} \;\Rightarrow\; \left(\frac{h}{A}\right)^{\gamma} = \frac{\mu e^{\psi u}}{g}\]
+Se eleva a $1/\gamma$ y se despeja $h$:\par
+\[h(t) = A(t)\left(\frac{\mu}{g}e^{\psi u}\right)^{1/\gamma}\]
+Se reemplaza en la ecuación (6):\par
+\[\boxed{y(t) = A(t)\left(\frac{\mu}{g}e^{\psi u}\right)^{1/\gamma}\left(\frac{s}{n+\delta+g}\right)^{\frac{\alpha}{1-\alpha}}}\]
+
+\subsection*{Pregunta 7. ¿Puede el país aumentar su tasa de crecimiento?}
+
+Tomando logaritmos de (9) y derivando, con $s, u, \mu, n, \delta, \gamma$ constantes:\par
+\[\frac{\dot y}{y} = \frac{\dot A}{A} = g\]
+\textbf{En el largo plazo no puede.} La tasa de crecimiento es $g$, la de la frontera mundial, que el país no controla. Ninguna política interna la cambia de forma permanente.\par
+
+\textbf{Sí puede elevar el nivel de $y$, y con eso crecer más rápido que $g$ durante la transición:}\par
+
+\begin{itemize}
+\item Más capital humano ($\uparrow u$): aprende a usar más bienes intermedios.
+\item Mayor $\mu$: apertura al comercio e inversión extranjera, mejor educación e instituciones que faciliten adoptar tecnología.
+\item Mayor ahorro e inversión ($\uparrow s$): más capital por trabajador efectivo.
+\item Menor $n$ o menor $\delta$.
+\end{itemize}
+
+Ejemplo, si sube $u$: $\dot h/h = \mu e^{\psi u}(A/h)^{\gamma}$ salta por encima de $g$; $h/A$ aumenta; al acercarse a la frontera el aprendizaje se frena hasta que $\dot h/h$ vuelve a $g$, con un $h/A$ mayor. \textbf{Efecto nivel, no efecto crecimiento.}\par
+
+Para dibujar: (i) eje horizontal $h/A$, eje vertical $\dot h/h$; curva decreciente $\mu e^{\psi u}(h/A)^{-\gamma}$ que corta la recta horizontal $g$; al subir $u$ la curva sube y el equilibrio se mueve a la derecha. (ii) $\ln y$ contra el tiempo: recta de pendiente $g$, tramo más empinado tras el cambio y luego una recta paralela, más arriba.\par
 
 \end{document}

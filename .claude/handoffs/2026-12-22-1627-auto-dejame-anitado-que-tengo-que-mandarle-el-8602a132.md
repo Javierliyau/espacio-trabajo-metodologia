@@ -1,6 +1,6 @@
 ---
 tema: dejame-anitado-que-tengo-que-mandarle-el
-fecha: 2026-12-22 16:27
+fecha: 2026-12-22 21:25
 resumen: (auto, fin de sesion) ultimo pedido: Dejame anitado que tengo que mandarle el informe ppt y autoevaluación al profe recien presentamos la l8
 ---
 Handoff automatico de la sesion `8602a132-2317-430b-a37c-b5920a8b084c` («8602a132»), 7 llamadas, contexto final 85.1k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.

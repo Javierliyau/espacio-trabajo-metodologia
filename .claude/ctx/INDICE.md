@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~339223.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 14:54. 2347 archivos, ~339235.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -412,6 +412,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~33
 | ⚠ 7.8k | 302 | `trabajo/polec/ppt/1.txt` | Parte IV Comportamiento de la Economía m L1; S1 L3; S2 L9; S3 L17; S4 L21; S5 L27; S6 L35; S7 L44; +41 |
 | ⚠ 7.8k | 302 | `trabajo/polec/ppt/c1.txt` | Parte IV Comportamiento de la Economía m L1; S1 L3; S2 L9; S3 L17; S4 L21; S5 L27; S6 L35; S7 L44; +41 |
 | ⚠ 7.7k | 857 | `trabajo/motor-2026-12-22/investigacion/txt1805/ps07.txt` |  |
+| ⚠ 7.7k | 716 | `trabajo/_md2pdf/limpio.log` |  |
 | ⚠ 7.5k | 475 | `trabajo/revision-etapa2/salida.txt` | A tibble: 3,318 × 3 L58; ℹ 3,308 more rows L71; A tibble: 317,700 × 10 L72; ℹ 317,690 more rows L85; ℹ 5 more variables: CODIGO_REGION <dbl>, L86; INGRESO_PERCAPITA_GRUPO_FA <dbl> L87; A tibble: 168,714 × 10 L88; ℹ 168,704 more rows L101; +13 |
 | ⚠ 7.5k | 40 | `trabajo/metodo-musica/clave.md` |  |
 | ⚠ 7.5k | 446 | `trabajo/nota-r-david/v7_parche.R` | ======================================== L1; ECONOMETRIA II - USACH / ETAPA 2 - VERSI L2; Integrantes: David Cuevas, Javier Li-Yau L3; Referencia metodologica: GermanCredit_Sc L4; Objetivo: Y=1 si matricula REGULAR en pr L5; Alcance: descripcion, consistencia, WOE/ L6; NOTA: ejecutar sobre los archivos DEMRE  L7; de entregarlos. No se incluyen cifras in L8; +68 |
@@ -640,6 +641,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~33
 | 3.3k | 314 | `trabajo/motor-2026-12-22/investigacion/_txt/26O-maE.txt` |  |
 | 3.3k | 288 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939433642-1a9s40.txt` |  |
 | 3.3k | 1 | `trabajo/2026-12-14-revista-9/latam.json` |  |
+| 3.3k | 217 | `trabajo/_md2pdf/log.txt` |  |
 | 3.3k | 330 | `trabajo/motor-2026-12-22/investigacion/txt1402/quiz1.txt` |  |
 | 3.2k | 166 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Simulacros/Solow-tecnologia-resuelto.html` |  |
 | 3.2k | 166 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Macroeconomía II/Simulacros/Solow-tecnologia-resuelto.html` |  |
@@ -777,6 +779,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~33
 | 2.4k | 163 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939413641-kovwag.txt` |  |
 | 2.4k | 217 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939433608-njq9j2.txt` |  |
 | 2.4k | 69 | `trabajo/econometria-ii-etapa2/informe-salidas/tramos-woebin.csv` |  |
+| 2.3k | 143 | `trabajo/_md2pdf/limpio.tex` |  |
 | 2.3k | 152 | `trabajo/overleaf-etapa1/lo-que-digo-javier.md` | Lo que digo yo (Javier) L1; Lámina 3 · Fuentes de datos L3; Lámina 9 · Descriptivas (solo si sigue e L13; Lámina 10 · Conclusiones L19; Lámina 11 · Cierre L26; Todas las preguntas que podría hacer el  L33; A. Población y N L37; B. Variable de respuesta L63; +4 |
 | 2.3k | 49 | `trabajo/actualizar-calendario-29-11.py` | -*- coding: utf-8 -*- L1 |
 | 2.3k | 42 | `trabajo/metodo-musica/refs.txt` |  |
@@ -1152,7 +1155,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-23 09:58. 2345 archivos, ~33
 | 1.3k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/how_it_works.js` |  |
 | 1.3k | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/how_it_works.js` |  |
 | 1.3k | 95 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/05_bivariado.csv` |  |
-| 1.3k | 74 | `trabajo/_md2pdf/log.txt` |  |
 | 1.3k | 111 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939427240-j6s63t.txt` |  |
 | 1.3k | 109 | `trabajo/econometria-ii-demre/scripts/02-construir-base.R` | los archivos del DEMRE vienen con ; y co L9; VIA: 1 regular, 2 BEA, 3 PACE, 4 +MC L15; TIPO_MATRICULA: 1 postulacion regular, 2 L17; SITUACION_EGRESO: 1 es promocion del año L21; los de preferencia 0 no vienen de postul L24; postulaciones trae una fila por preferen L27; left_join deja a todos los postulantes,  L34; puntajes repite columnas del colegio que L39; +12 |
 | 1.3k | 46 | `trabajo/malla/editar_lpe.py` |  |

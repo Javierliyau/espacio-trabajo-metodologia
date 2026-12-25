@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 11:40. 2481 archivos, ~340966.3k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~340968.0k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -1287,6 +1287,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 11:40. 2481 archivos, ~34
 | 1.2k | 26 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_main.css` |  |
 | 1.2k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/sidebar_main.css` |  |
 | 1.2k | 107 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939554077-jxyudo.txt` |  |
+| 1.2k | 50 | `trabajo/aplicar-horas.py` |  |
 | 1.2k | 60 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939433700-vrzelh.txt` |  |
 | 1.2k | 124 | `trabajo/motor-2026-12-22/banco-copia/Mate 2/Fichas/2024-2 PEP 1 - sin profesor.md` | PEP 1 · Mate 2 · 2024-2 · profesor ? L9; P1 · 20 ptos. · asíntotas, límites algeb L15; P2 · 20 ptos. · reglas de derivación · c L61; P3a · 10 ptos. · ecuaciones diferenciale L81; P3b · 10 ptos. · derivación implícita ·  L105 |
 | 1.2k | 124 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Mate 2/Fichas/2024-2 PEP 1 - sin profesor.md` | PEP 1 · Mate 2 · 2024-2 · profesor ? L9; P1 · 20 ptos. · asíntotas, límites algeb L15; P2 · 20 ptos. · reglas de derivación · c L61; P3a · 10 ptos. · ecuaciones diferenciale L81; P3b · 10 ptos. · derivación implícita ·  L105 |
@@ -1802,6 +1803,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 11:40. 2481 archivos, ~34
 | 433 | 37 | `trabajo/econometria-ii-logit/ej1-logit-hoja-domingo.tex` |  |
 | 431 | 41 | `trabajo/2026-11-20-m4-principal-ii-d-f.tex` |  |
 | 431 | 21 | `trabajo/econometria-ii-etapa2/grid.py` |  |
+| 431 | 17 | `trabajo/enlazar.py` |  |
 | 430 | 21 | `trabajo/motor-2026-12-22/lab/rho_ext.py` |  |
 | 429 | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_change_native_installer_url.js` |  |
 | 429 | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_change_native_installer_url.js` |  |

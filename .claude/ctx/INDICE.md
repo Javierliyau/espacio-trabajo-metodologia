@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~340881.2k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 11:10. 2458 archivos, ~340885.1k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -942,6 +942,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 2.0k | 163 | `trabajo/pep2/hist/31.txt` |  |
 | 2.0k | 66 | `trabajo/econ-v2/tex/guion_etapa3.tex` |  |
 | 2.0k | 80 | `trabajo/pep2/prueba/datos/agenda/semanas/2027-01-04.md` | Semana 4-01 al 10-01-2027 L1 |
+| 2.0k | 111 | `trabajo/pep2/historia2.py` | HI05 · Bretton Woods, qué cambió · desar L29; HI06 · Por qué cayó Bretton Woods · desa L42; HI07 · Comercio y desarrollo, 1945-2000  L56; HI08 · Por qué colapsó la planificación  L69; HI09 · China desde 1978 · desarrollo · 6 L83; HI10 · China creció, Europa del Este se  L96 |
 | 2.0k | 25 | `trabajo/2026-12-14-revista-7/ss/exp3.txt` |  |
 | 2.0k | 143 | `trabajo/micro/2026-11-01-prueba-parche.py` | Prueba el parche sobre una copia del ban L1; 1. parcial: la ficha de memoria queda ma L42; 2. ficha real L63; 3. dominio: la migracion y el retorno te L72; 4. corregir: original intacta, vigente c L85; 5. dominio de practica L100; 6. manual L107; 7. tablero en la copia L122; +1 |
 | 1.9k | 112 | `trabajo/p3a-woe-practica/3B-pauta.tex` |  |
@@ -1036,6 +1037,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 1.7k | 297 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Predicciones/20261010-220938-control-1.json` |  |
 | 1.7k | 297 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Predicciones/20261010-220938-control-1.json` |  |
 | 1.7k | 297 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Predicciones/20261010-220938-control-1.json` |  |
+| 1.7k | 89 | `trabajo/pep2/prueba/datos/agenda/tarjetas/historia-economica-mundial.md` | Tarjetas · Historia Económica Mundial L1; HI05 · Bretton Woods, qué cambió · desar L10; HI06 · Por qué cayó Bretton Woods · desa L23; HI07 · Comercio y desarrollo, 1945-2000  L37; HI08 · Por qué colapsó la planificación  L50; HI09 · China desde 1978 · desarrollo · 6 L64; HI10 · China creció, Europa del Este se  L77 |
 | 1.7k | 102 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939521549-nsdokr.txt` |  |
 | 1.7k | 165 | `trabajo/macro/respaldo-motor-2026-12-06/Motor-macro/temario.json` |  |
 | 1.7k | 165 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Motor/temario.json` |  |
@@ -1382,7 +1384,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 1.0k | 66 | `trabajo/macro/2026-12-02-recuperacion-y-M4.tex` |  |
 | 1.0k | 32 | `trabajo/econ-v2/agrega.py` | Etapa 2 L10; Etapa 3 L22 |
 | 1.0k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/TrustTokenKeyCommitments/2026.10.12.1/keys.json` |  |
-| 1.0k | 62 | `trabajo/pep2/prueba/datos/agenda/tarjetas/historia-economica-mundial.md` | Tarjetas · Historia Económica Mundial L1; HI01 · ¿Causa o síntoma? · desarrollo ·  L9; HI02 · De la bolsa a la fábrica · desarr L23; HI03 · El patrón oro como correa · desar L36; HI04 · América Latina ante 1929 · desarr L50 |
 | 1.0k | 129 | `trabajo/motor-2026-12-22/banco-copia/Política Económica/Motor/Manuales/2026-2-pep-1.json` |  |
 | 1.0k | 60 | `trabajo/motor-2026-12-22/investigacion/txt1805/ps01.txt` |  |
 | 1.0k | 129 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Política Económica/Motor/Manuales/2026-2-pep-1.json` |  |
@@ -1716,6 +1717,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 512 | 28 | `trabajo/econ-v2/mk_etapa2.py` |  |
 | 511 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/PlatformRuntime/2026.11.30.0/_metadata/verified_contents.json` |  |
 | 508 | 18 | `trabajo/mr-salas/fix.py` |  |
+| 507 | 27 | `trabajo/pep2/historia3.py` |  |
 | 505 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/ActorSafetyLists/9.8200.9609/_metadata/verified_contents.json` |  |
 | 505 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationHints/795/_metadata/verified_contents.json` |  |
 | 504 | 10 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/12_diagnostico_coeficientes.csv` |  |
@@ -1901,6 +1903,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 327 | 13 | `trabajo/revision-etapa2/loop2.R` |  |
 | 325 | 27 | `trabajo/nota-r-david/salida.txt` |  |
 | 324 | 15 | `trabajo/ayud5.R` | 2x2: estados que subieron vs no subieron L9 |
+| 321 | 16 | `trabajo/pep2/sim2.py` |  |
 | 320 | 22 | `trabajo/motor-2026-12-22/lab/wf.py` |  |
 | 320 | 13 | `trabajo/revision-etapa2/loop.R` |  |
 | 319 | 17 | `trabajo/econometria-ii-m1/m1-sesgo.R` | mismo n para comparar L12; muestra chica: precision vs sesgo L15 |
@@ -2079,6 +2082,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_etapa2_david/01_inspeccion.csv` |  |
 | 241 | 19 | `trabajo/econometria-ii-demre/datos/crudos/resultados_parche/01_inspeccion.csv` |  |
 | 241 | 13 | `trabajo/fix_moore.py` |  |
+| 240 | 10 | `trabajo/pep2/historia4.py` |  |
 | 239 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ar/messages.json` |  |
 | 239 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/uz/messages.json` |  |
 | 239 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/ar/messages.json` |  |
@@ -2219,6 +2223,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 174 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pt_BR/messages.json` |  |
 | 174 | 14 | `trabajo/espaciado/j3_c.txt` |  |
 | 174 | 13 | `trabajo/guia-filtrada/calc2.py` |  |
+| 174 | 13 | `trabajo/pep2/sim.py` |  |
 | 173 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/html/foreground_sidebar_main.html` |  |
 | 173 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/cs/messages.json` |  |
 | 173 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ro/messages.json` |  |
@@ -2422,6 +2427,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 03:02. 2452 archivos, ~34
 | 32 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OptGuidePredictionModels/GeolocationPermissions/2026.12.11.1602/manifest.json` |  |
 | 31 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OnDeviceHeadSuggestModel/20251024.824731831.14/manifest.json` |  |
 | 31 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationHints/795/manifest.json` |  |
+| 30 | 1 | `trabajo/pep2/prueba/LEEME.txt` |  |
 | 28 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/offscreendocument.html` |  |
 | 28 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/PrivacySandboxAttestationsPreloaded/2025.6.16.0/manifest.json` |  |
 | 28 | 6 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/offscreendocument.html` |  |

@@ -1,0 +1,593 @@
+{
+ "ramo": "Macroeconomía II",
+ "generado": "2026-12-25 11:26",
+ "nota": "Editable: fecha, orden (orden_supuesto=false al corregir), alcance (alcance_manual=true), bloom_claude, unidades_manual (por item). Se conserva al regenerar.",
+ "evaluaciones": {
+  "macroeconomia-ii/2026-2-control-2-droller": {
+   "profesor": "Droller",
+   "tipo": "Control",
+   "numero": 2,
+   "anio": 2026,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "reconstruido",
+   "fecha": "2026-11-02",
+   "orden": 2.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U6"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1a",
+     "puntos": 5.0,
+     "tipo": "matematico",
+     "obtenido": 5.0,
+     "temas": [
+      "Modelo de Romer",
+      "Función de producción de ideas"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere el modelo de Romer. Sea $A$ el stock de tecnología (ideas) en un momento dado; entonces la tecnología crece según $$\\dot A = \\bar\\theta L_A \\quad (1)$$ donde $L_A$ es el número de trabajadores (investigadores) que hacen I+D, y $\\b",
+     "bloom_gemini": "B1",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B1"
+    },
+    {
+     "n": "1b",
+     "puntos": 5.0,
+     "tipo": "matematico",
+     "obtenido": 5.0,
+     "temas": [
+      "Modelo de Romer",
+      "Tasa de crecimiento tecnológico"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "(b) Escriba una ecuación que muestre la tasa de crecimiento de la tecnología $\\dot A / A$.",
+     "bloom_gemini": "B1",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B1"
+    },
+    {
+     "n": "2",
+     "puntos": 10.0,
+     "tipo": "alternativas",
+     "obtenido": 10.0,
+     "temas": [
+      "Modelo de Romer",
+      "Parámetros lambda y phi"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Opción múltiple: $\\lambda = 0$ implica que: (a) Los investigadores tienen un efecto negativo sobre el crecimiento tecnológico, por competir y duplicar esfuerzos en I+D. (b) El número de investigadores no cambia la tasa de crecimiento tecnol",
+     "bloom_gemini": "B1",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B1"
+    },
+    {
+     "n": "3",
+     "puntos": 10.0,
+     "tipo": "alternativas",
+     "obtenido": 10.0,
+     "temas": [
+      "Modelo de Romer",
+      "Parámetros lambda y phi"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Opción múltiple: $\\phi > 0$ implica que: (a) La tecnología existente tiene un efecto positivo, las ideas se acumulan y favorecen nuevos descubrimientos. (b) El número de investigadores impacta positivamente en la tasa de crecimiento tecnoló",
+     "bloom_gemini": "B1",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B1"
+    },
+    {
+     "n": "4a",
+     "puntos": 15.0,
+     "tipo": "matematico",
+     "obtenido": 13.0,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere la función de producción de Romer con $A = 2$, escrita en tiempo discreto: $$Y = L_Y^{1-\\alpha}\\sum_{0}^{2} x_j^{\\alpha} \\quad (3)$$ (a) Plantee la maximización de beneficios. Es decir, plantee el problema $$\\max_{L_Y, x_1, x_2} \\",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "4b",
+     "puntos": 15.0,
+     "tipo": "matematico",
+     "obtenido": 14.0,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "(b) Encuentre las condiciones de primer orden para $L_Y$, $x_1$, $x_2$.",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    }
+   ],
+   "parcial": null
+  },
+  "macroeconomia-ii/2026-2-control-1-droller": {
+   "profesor": "Droller",
+   "tipo": "Control",
+   "numero": 1,
+   "anio": 2026,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "pauta",
+   "fecha": "2026-10-26",
+   "orden": 1.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U2",
+    "U3"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 12.0,
+     "tipo": "analisis",
+     "obtenido": 8.0,
+     "temas": [
+      "Modelo de Solow",
+      "Dinámica de k",
+      "Estado estacionario"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere el modelo de Solow sin progreso tecnológico ($\\dot{A}/A = 0$). La función de producción es $y = k^{\\alpha}$. (a) Escriba una ecuación que defina $\\dot{k}/k$ en función de $s, y, \\delta, n$. (b) Muestre en un gráfico, utilizando la",
+     "bloom_gemini": "B2",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B2"
+    },
+    {
+     "n": "2",
+     "puntos": 12.0,
+     "tipo": "analisis",
+     "obtenido": 3.0,
+     "temas": [
+      "Senda de crecimiento balanceado",
+      "Modelo de Solow"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Defina qué es un sendero de crecimiento balanceado.",
+     "bloom_gemini": "B1",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B1"
+    },
+    {
+     "n": "3",
+     "puntos": 12.0,
+     "tipo": "comente",
+     "obtenido": 0.0,
+     "temas": [
+      "Destrucción de capital",
+      "Modelo de Solow",
+      "Transición/convergencia"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Verdadero o Falso. Justifique su respuesta. Suponga que una economía que se encontraba en su estado estacionario sufre un importante terremoto que destruye (únicamente) la mitad de su stock de capital. Entonces esta economía empezará a crec",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "4",
+     "puntos": 12.0,
+     "tipo": "comente",
+     "obtenido": 0.0,
+     "temas": [
+      "Modelo de Solow",
+      "Transición/convergencia"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Verdadero o Falso. Justifique su respuesta. Suponga que los países X e Y tienen el mismo nivel de PIB per-cápita. También tienen la misma función de producción, crecimiento poblacional, crecimiento tecnológico y tasa de depreciación. En el ",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    },
+    {
+     "n": "5",
+     "puntos": 12.0,
+     "tipo": "comente",
+     "obtenido": 0.0,
+     "temas": [
+      "Cambio en n",
+      "Modelo de Solow",
+      "Senda de crecimiento balanceado"
+     ],
+     "unidades": {
+      "U3": 0.3333333333333333,
+      "U2": 0.6666666666666666
+     },
+     "ambiguo": true,
+     "enunciado": "Verdadero o Falso. Justifique su respuesta. En el modelo de Solow visto en clase, si la población disminuye su crecimiento poblacional (piense en familias que solo tienen dos hijos, en vez de 7 hijos cómo se observaba antes), entonces vamos",
+     "bloom_gemini": "B3",
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": "B3"
+    }
+   ],
+   "parcial": null
+  },
+  "macroeconomia-ii/2026-2-pep-1-droller": {
+   "profesor": "Droller",
+   "tipo": "PEP",
+   "numero": 1,
+   "anio": 2026,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "reconstruido",
+   "fecha": "2026-12-14",
+   "orden": 2.5,
+   "orden_supuesto": true,
+   "alcance": [
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1a",
+     "puntos": 14.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Solow",
+      "Senda de crecimiento balanceado"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere el modelo de Solow con progreso tecnológico, donde: - la función de producción está definida como $Y = K^{\\alpha}(AL)^{1-\\alpha}$, - la productividad $A$ crece a la tasa exógena $g$, $\\dot{A}/A = g$, - la ley de movimiento del cap",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "1b",
+     "puntos": 14.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Solow",
+      "Senda de crecimiento balanceado"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "(b) Resuelve y explique a cuanto crece el producto agregado $Y$ en el SCB.",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "1c",
+     "puntos": 10.0,
+     "tipo": "alternativas",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Solow",
+      "Cambio en n"
+     ],
+     "unidades": {
+      "U2": 0.5,
+      "U3": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "(c) ¿Qué sucede con el **crecimiento** del producto por trabajador en el **largo plazo** ante una baja en la tasa de natalidad $n$? \\ni. Ante una baja en $n$ el PIB por trabajador y el capital por trabajador disminuyen. ii. Ante una baja en",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "2",
+     "puntos": 12.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Solow",
+      "Modelo de Romer"
+     ],
+     "unidades": {
+      "U2": 0.5,
+      "U6": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Explique **brevemente** a qué nos referimos cuando decimos que el modelo de Solow es un modelo de crecimiento exógeno, mientras que el modelo de Romer es un modelo de crecimiento endógeno.",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "3a",
+     "puntos": 12.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "En el modelo de *Romer* el bien final es producido en un mercado con competencia perfecta con una función de producción, $Y = L_Y^{1-\\alpha} \\int_0^A x_j^{\\alpha} dj$; el productor representativo paga salario $w_Y$ a los trabajadores $L_Y$ ",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "4",
+     "puntos": 14.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "El bien de capital intermedio es producido por un monopolista. El monopolista es dueño de la patente que le permite producir bienes de capital. Suponga que el monopolista produce $x_j$ y lo vende a precio $p_j$. El monopolista maximiza sus ",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "5",
+     "puntos": 12.0,
+     "tipo": "alternativas",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "El sector de I+D se compone de muchos investigadores $L_A$, cada uno de ellos tiene cierta probabilidad $\\theta$ de descubrir una nueva idea. Si lo hace, puede vender la Pantente de su idea a un precio $P_A$. Para encontrar $P_A$ planteamos",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "6",
+     "puntos": 12.0,
+     "tipo": "alternativas",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "En el modelo de Romer el sector del bien final (a) ocupa todos los bienes intermedios disponible $x_j$, ya que todos tienen la misma productividad marginal y se venden al mismo precio. (b) ocupa solo los bienes intermedios $x_j$ más nuevos,",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    }
+   ],
+   "parcial": null
+  },
+  "macroeconomia-ii/2026-2-control-3-droller": {
+   "profesor": "Droller",
+   "tipo": "Control",
+   "numero": 3,
+   "anio": 2026,
+   "semestre": 2,
+   "universidad": null,
+   "origen": "reconstruido",
+   "fecha": "2026-12-23",
+   "orden": 3.0,
+   "orden_supuesto": true,
+   "alcance": [
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+   ],
+   "alcance_manual": false,
+   "items": [
+    {
+     "n": "1",
+     "puntos": 5.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere el sector intermedio que produce bienes de capital $\\pi_j = p_j(x_j)x_j - rx_j$. (a) Resuelva para el precio $p_j(x_j)$ y la cantidad de equilibrio $x_j$. (b) Justifique por qué se van a producir todos los $x_j$.",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "2",
+     "puntos": 15.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Función de producción de ideas"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Considere la ecuación de arbitraje del sector I&D: $$rP_A = \\pi + \\dot{P}_A \\quad (2)$$ (a) ¿Qué es $r$? (b) ¿Qué es $P_A$? (c) ¿Qué es $r \\cdot P_A$? (d) ¿Qué es $\\pi$? (e) ¿Qué es $\\dot{P}_A$? (f) (10 puntos) ¿Por qué $rP_A$ debe ser igua",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "3",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Sector de bienes finales"
+     ],
+     "unidades": {
+      "U6": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Al igual que en el modelo de Romer, en esta economía se va a ocupar la misma cantidad de cada variante de capital intermedio $x_j$, de forma tal que en equilibrio $x_j = x$ para todo $x_j$. Reemplace este resultado en la función de producci",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "4",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Modelo de Romer",
+      "Dinámica de k"
+     ],
+     "unidades": {
+      "U6": 0.5,
+      "U2": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "Ahora defina el stock agregado de capital en la economía como $K = hx$. Reemplace en la función de producción y despeje para encontrar: $$Y = (hL)^{1-\\alpha} K^\\alpha \\quad (4)$$",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "5",
+     "puntos": 10.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Estado estacionario",
+      "Dinámica de k"
+     ],
+     "unidades": {
+      "U2": 1.0
+     },
+     "ambiguo": false,
+     "enunciado": "Recuerde la regla de acumulación de capital $$\\dot{K} = sY - \\delta K \\quad (5)$$ Además, considere que $\\dot{L}/L = n$ y $\\dot{A}/A = g$. Resuelva el modelo para encontrar la siguiente ecuación que define el PIB per-cápita en equilibrio: $",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "6",
+     "puntos": 20.0,
+     "tipo": "matematico",
+     "obtenido": null,
+     "temas": [
+      "Tasa de crecimiento tecnológico",
+      "Senda de crecimiento balanceado"
+     ],
+     "unidades": {
+      "U6": 0.5,
+      "U2": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "En este modelo juntamos el desarrollo de I+D con la acumulación de capital. La tecnología que somos capaces de ocupar evoluciona según nuestra capacidad para adquirir capital humano $u$ y también según la frontera tecnológica $A$: $$\\dot{h}",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    },
+    {
+     "n": "7",
+     "puntos": 10.0,
+     "tipo": "analisis",
+     "obtenido": null,
+     "temas": [
+      "Tasa de crecimiento tecnológico",
+      "Senda de crecimiento balanceado"
+     ],
+     "unidades": {
+      "U6": 0.5,
+      "U2": 0.5
+     },
+     "ambiguo": true,
+     "enunciado": "El país en desarrollo no puede afectar $A$, no está en la frontera de conocimiento, sin embargo las mejoras tecnológicas si afectan al PIB y al crecimiento del PIB. Dada la ecuación (9), ¿de qué manera(s) puede el país aumentar su tasa de c",
+     "bloom_gemini": null,
+     "bloom_claude": null,
+     "imputado": false,
+     "bloom": null
+    }
+   ],
+   "parcial": null
+  }
+ }
+}

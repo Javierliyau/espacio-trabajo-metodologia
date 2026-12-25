@@ -1,6 +1,6 @@
 ---
 tema: activa-el-control-remoto-y-revisa-la-pre
-fecha: 2026-12-23 18:55
+fecha: 2026-12-25 15:10
 resumen: (auto, fin de sesion) ultimo pedido: Activa el control remoto y revisa la predicción final de sociología
 ---
 Handoff automatico de la sesion `0265e940-c6ca-4e0d-a2b7-6d7cb4768f09` («0265e940»), 7 llamadas, contexto final 73.2k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.

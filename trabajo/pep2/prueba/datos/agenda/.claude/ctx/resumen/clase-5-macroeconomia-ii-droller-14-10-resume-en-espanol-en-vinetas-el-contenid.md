@@ -1,0 +1,36 @@
+# Resumen local de Clase 5 _Macroeconomía II Droller 14-10.txt - Resume en español en viñetas el contenido de la clase: conceptos, fórmulas (contabilidad del crecimiento, residuo de Solow), datos de Chile (CNEP/CNEP, cifras de productividad 2024-2025, sectores), causas de la caída de productividad mencionadas, y toda frase donde el profesor diga que algo puede ser pregunta de prueba o PEP. Incluye marcas de tiempo.
+
+- [00:00:00] con esa clase si la terminamos ya tenemos que pasar a un modelo nuevo que yo prefería dar el modelo nuevo en la pizarra no así por zoom pero tampoco ya la semana pasada tuvimos una clase online así que ya no puedo tampoco retrasarme mucho más con empezar a pasar materia nueva que es un poquito más trabajosa de pasar  
+- [00:03:54] Con respecto al control del viernes, que es lo que quiero hacer, si alguno tiene algún problema personal por todo lo que fue esta situación con el clima, me lo hacen saber a mí o se lo hacen saber al jefe de carrera y ahí vemos que podemos acomodar.  
+- [00:10:57] ¿Me hacen preguntas o me frenan si... perdón, perdón, perdón. ¿Me hacen preguntas o me frenan si quieren discutir algo? Bien. ¿Cómo cambio la productividad o cómo afecto la productividad? ¿Cómo cambio la productividad de un país?  
+- [00:14:35] otra cosa que puede afectar la productividad son las instituciones o el marco jurídico que tenga una sociedad. Esto puede hacer que sea más fácil o menos fácil hacer negocios, producir, etc.  
+- [00:20:02] y en verdad pueden calcular el A o pueden calcular como yo tengo acá abajo la tasa de crecimiento del A las dos son válidas y esto es un residuo porque es un cálculo residual yo calculo en la economía el PIB, calculo el capital fijo, calculo el número de trabajadores hay una discusión acá con cuánto es alfa que la podemos tener y se calcula cuánto es el alfa correcto de Chile no va a ser un tercio pero va a ser por ahí calculamos el alfa también y calculamos el A como un residuo como un descarte de todo lo que crece el PIB que no pueda explicar el capital y que no pueda explicar el trabajo en este caso  
+- [00:21:34] El tema con calcular esto de esta manera es que uno arrastra errores si ustedes calculan mal la tasa de crecimiento del capital per cápita o del capital agregado en este caso, perdón van a calcular mal el A.  
+- [00:24:20] que se llama, en un informe público no pueden poner a punto partido de nada, le tienen que poner un nombre, entonces se llama variación promedio de la PTF según quinquenio, cada cinco años. PTF es productividad total de los factores.  
+- [00:26:50] entonces yo tengo el PIB creció al 6% y el capital por trabajador creció al 3% pero lo ajusto por el alfa, un tercio hago la resta y esa resta me dice que entonces el A tuvo que haber crecido 6 menos 1 al 5% ¿está bien? eso sería un ejemplo numérico de lo que estoy haciendo ese 5% es el que está dibujado en
+
+- Producto total de los factores (PTF): "Productividad es la principal fuente de crecimiento en el largo plazo. ¿Por qué? Esto podría ser una pregunta de PEP. ¿Por qué la productividad es la principal fuente de crecimiento en el largo plazo? ¿Qué es la productividad? El A. Que necesitamos que la crezca a punto partido en A. ¿Cuánto es a punto partido en A en nuestros modelos? Es esa letrita G que solemos poner. ¿Por qué me interesa tener la G para tener crecimiento en el largo plazo? porque el modelo de Solow ya nos mostró que con acumular capital no me alcanza que llego a una especie de Estado estacionario entonces necesito algo más ese algo más es la productividad y con eso explicamos el crecimiento a largo plazo ¿está bien?" [00:39:01]
+
+- Contabilidad del crecimiento y residuo de Solow: "El modelo de Solow ya nos mostró que con acumular capital no me alcanza que llego a una especie de Estado estacionario entonces necesito algo más ese algo más es la productividad y con eso explicamos el crecimiento a largo plazo ¿está bien?" [00:39:01]
+
+- Datos de Chile (CNEP, cifras 2024-2025): "Este es el último informe de productividad directamente de la CENEP. A ver si se los puedo compartir. Este es el último que tenemos, porque claro, solo fíjense la fecha en que se publicó, 16 de enero del 26, entonces son con los datos del 25, así que este es el último que tenemos. Bien. Este es el informe oficial de ellos, así publican los resultados. Hay un informe escrito largo, ahí uno encuentra los detalles." [00:37:38]
+
+- Cifras de productividad en sectores de Chile: "La PTF creció en todos estos sectores con distinta intensidad, o sea, súper fuerte el aumento de productividad de agricultura y pesca, super fuerte el aumento de productividad en electricidad, gas y agua también en comercio y servicios en general en minería hubo un aumento de productividad en industria menos y en transportes poquitito hay sectores donde la productividad cayó construcción y servicios ¿esto qué significa?" [00:45:56]
+
+- Causas de la caída de productividad mencionadas: "Principalmente un efecto de urgencia de producir rápido para aprovechar los buenos precios entonces no necesariamente estábamos haciendo una extracción eficiente del mineral sino una extracción rápida del mineral para poder aprovechar buenos precios pero tal vez lo que es más importante es la que dice abajo hay una caída en la ley del mineral Entonces, ¿qué quiere decir? En palabras de ellos, no nos volvimos peores, es que se puso más difícil extraer mineral de la cordillera, ¿está bien?" [00:51:29]
+
+- Frase donde el profesor dice que algo puede
+
+- La productividad crece al 2%, lo que explica el crecimiento observado en Estados Unidos, Alemania, etc.  
+- Las causas de este freno o estancamiento de la productividad no son claras, hay varias hipótesis pero no hay que alguien diga esta es la razón por la cual la productividad se frenó.  
+- Una de esas causas que siempre se ha discutido y que ahora es súper relevante es la ausencia de booms tecnológicos, es decir, que no ocurre ninguna innovación así potente que cambie por completo la forma en que producimos en la economía.  
+- Se pregunta si la IA es ese boom tecnológico que nos va a poder permitir hacer un salto superimportante en la productividad de las economías.  
+- Regulaciones gubernamentales pueden frenar el crecimiento económico y el crecimiento de productividad, por ejemplo, si se prohíbe extraer cobre en zonas con glaciares protegidos.  
+- Baja tasa de inversión o baja tasa de ahorro relacionada con bajo inversión en I más D, es difícil estar dedicando recursos a innovar.  
+- ¿Quién hace la innovación? ¿El sector público o el sector privado? Y si la hace el sector público, puede ser en infraestructura o en IMASD.  
+- El viernes nos metemos en el capítulo 4, especialmente en esta primera parte, vamos a estar pensando cómo ocurre el aumento de productividad en la economía con innovaciones tecnológicas con nuevas ideas.  
+
+Nada relevante.
+
+---
+[ctx/qwen3:4b-instruct-2507-q4_K_M] ~12.5k tk -> ~1.8k tk en 211 s. Modelo local de 2-4B: para citas exactas o detalles, Read con offset/limit de C:\Users\javie\OneDrive\NotasDeVoz\Macroeconomía II\Transcripciones\Clase 5 _Macroeconomía II Droller 14-10.txt.

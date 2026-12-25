@@ -1,0 +1,186 @@
+Historia Económica Mundial · PEP 1 · Predicción v3                                                                1
+
+             Historia Económica Mundial · PEP 1
+
+         Predicción v3: qué puede salir, con qué probabilidad y cómo repartirse las fichas
+
+Prof. Claudio Robles · PEP vie 11-12, 11:25 (hora asumida) · en pareja · entra hasta la Gran
+                                             Depresión · versión 02-12-2026
+
+Qué cambió respecto de la v2 (25-11)
+
+   Entran L9 y L10. Ojo: la L9 (Eichengreen, 37 pp.) trata del patrón oro clásico (1717-1914: bimeta-
+   lismo, cómo funcionaba, credibilidad, cooperación, prestamista de última instancia), no de la Gran Depresión.
+   La L10 (Kindleberger, 21 pp.) es la depresión de 1929 y su propagación por Europa.
+   Se rinde en pareja y se pueden llevar fichas (condiciones por confirmar). El reparto pasa a ser por
+   unidad: tú las unidades 3 y 4; tu pareja, la 2 y la 5.
+   Las probabilidades se recalcularon con un modelo coherente. En la v2 sumaban 475 % para 2 pre-
+   guntas, porque medían «el tema aparece en algún lado». Ahora miden «sale como pregunta de desarrollo» y
+   suman 2,6 (las preguntas que se ofrecen en promedio).
+   La v2 era optimista. Su frase «con R1, R2 y R4 hay un 95 % de que salga al menos una» queda en 66 %
+   con el modelo.
+
+1. Cómo se calculó
+
+Paso 1 · Peso de cada unidad. Rúbrica de 0 a 3 en cuatro criterios: ejemplo del profesor (vale 1,5), tiempo de
+clase y diapositivas, páginas de lecturas obligatorias, y señal de alcance («hasta la Gran Depresión»).
+
+Unidad             Ej. Clase Lect. Alc. Peso Por qué
+
+2 · Preindustrial  1     1  1  0 13 % 24 diap.; L1+L4 (39 pp.). Su ejemplo «explique la
+
+                                                    trampa malthusiana» era de pregunta corta
+
+3 · Rev. Industrial 3    3  2  0 36 % Su ejemplo de desarrollo fue «factores de la RI en
+
+                                                    GB»; 56 diap.; L2+L3+L5 (46 pp.)
+
+4 · 1.ª globalización 1  3  3  0 28 % 44 diap. y media clase 12; L6+L7+L9 (102 pp., lo
+
+                                                    más leído)
+
+5 · Entreguerras   0     1  2  3 23 % 11 diap. (Gran Depresión sin diap.); L8+L10 (31
+
+                                                    pp.); el profesor fijó el corte ahí
+
+Paso 2 · Peso de cada pregunta dentro de su unidad (tabla de la sección 2). En cada unidad se reserva un
+12 % para una pregunta que no está en la lista: por eso ningún plan llega al 100 %. Paso 3 · Formato
+incierto: 2 preguntas obligatorias (55 %), elegir 2 de 3 (30 %) o 2 de 4 (15 %), y casi siempre de unidades distintas
+(85 %). Paso 4 · Incertidumbre: los pesos se perturban al azar (Dirichlet) en cada una de 30.000 pruebas
+simuladas. Paso 5 · Cobertura: una pregunta con ficha propia vale 1; una sin ficha pero con fichas de la misma
+unidad vale 0,5, porque se arma con las fichas vecinas; sin nada, 0.
+Historia Económica Mundial · PEP 1 · Predicción v3              2
+
+2. Preguntas de desarrollo probables
+
+#    Pregunta probable               Prob.   Quién              Con qué responderla
+R1   ¿Cuáles fueron los principales   39 %   Tú (A, lista)
+R2   factores que produjeron la RI    26 %   Pareja (A, lista)  L3 y L2 Allen (salarios altos, energía
+R11  en Gran Bretaña?                 25 %   Pareja (A, nueva)  barata), L5 Clark cap. 13, tabla de
+     ¿Estuvo la Europa                                          autores del tema 3 (diap. 21-24)
+R4   preindustrial atrapada en una    21 %   Tú (A, lista)
+R5   trampa malthusiana?              20 %   Tú (B, nueva)      L1 Clark, L4 Persson, tema 2 (postulados,
+     ¿Por qué la crisis de 1929 se                              frenos, Peste Negra)
+R7   transformó en una depresión      19 %   Pareja (B)
+R3   mundial?                          18 %  Tú (B)             L10 Kindleberger: libra sobrevaluada y
+R8                                     15 %  Tú (B)             franco subvaluado; reparaciones pagadas
+R9   ¿Qué factores explican la         13 %  Pareja (B, nueva)  con préstamos de EE. UU.; auge bursátil
+R12  primera globalización             11 %  Pareja (puente)    de NY (1928) que corta el crédito a
+R10  (1870-1913)?                      11 %  --                 Alemania y la periferia; Hawley-Smoot
+R6                                     10 %  --                 (jun. 1930); caída de precios de materias
+     ¿Por qué funcionó el patrón                                primas; Creditanstalt (may. 1931) 
+     oro antes de 1914?                                         Alemania (jul.)  libra fuera del oro
+                                                                (sep. 1931); falta de liderazgo
+     ¿Cuál fue el legado
+     económico de la Primera                                    Tema 4: transportes, capitales, patrón
+     Guerra Mundial?                                            oro, comercio (×25 por habitante),
+                                                                migraciones; trigo EE. UU.-GB -40 %; L7
+     ¿Mejoró el nivel de vida de                                Lindert y Williamson
+     los trabajadores durante la
+     1.ª RI?                                                    L9 Eichengreen: credibilidad (prioridad
+                                                                a la convertibilidad, sin presión del
+     ¿Por qué la RI produjo una                                 sufragio ni de sindicatos  capital
+     Gran Divergencia?                                          estabilizador), cooperación (crisis
+     El capital extranjero en la                                Baring 1890: el Banco de Inglaterra pide
+     periferia: ¿beneficio o costo?                             £3 millones de oro al Banco de Francia y
+                                                                £1,5 millones a Rusia), centro y periferia;
+     ¿Por qué el patrón oro                                     origen accidental (GB 1717, Alemania
+     funcionó antes de 1914 y falló                             1871-73); tema 4 diap. 30-33
+     en entreguerras?
+                                                                L8 Feinstein (tu trabajo escrito), tema 5:
+     Mercantilismo y                                            hiperinflación, deudas entre aliados,
+     protoindustrialización                                     reparaciones, EE. UU. sube y Londres
+     ¿Por qué emigraron 50-60                                   declina
+     millones de europeos?
+                                                                Tema 3 (impactos): salarios reales y pausa
+                                                                de Engels, estatura, esperanza de vida,
+                                                                trabajo infantil (36 % de 10-14 años en
+                                                                1851)
+
+                                                                Tema 3, síntesis (diap. 28-31); L2 Allen
+
+                                                                L10 (EE. UU. corta los préstamos a la
+                                                                periferia en 1928), clase 12 (IED y
+                                                                préstamos, Anaconda, imperialismo
+                                                                informal); tema 4 diap. 15-21
+
+                                                                L9 (credibilidad y cooperación) frente a
+                                                                L10 y L8 (sin ninguna de las dos,
+                                                                paridades mal fijadas, deflación
+                                                                transmitida). Va como último párrafo
+                                                                de la ficha R11
+                                                                Tema 2 (gremios, putting-out)
+
+                                                                L6 O'Rourke; tema 4 diap. 39-43 (push y
+                                                                pull)
+
+Cómo leer «Prob.»: probabilidad de que esa pregunta aparezca como desarrollo en la prueba (entre las que se
+ofrecen). Es un modelo construido sobre un juicio (la rúbrica), no una frecuencia: este profesor no tiene pruebas
+pasadas en el banco.
+Historia Económica Mundial · PEP 1 · Predicción v3                                                                 3
+
+3. Cuánto cubre cada plan (la probabilidad máxima)
+
+Plan de fichas (de los dos)                         Las 2 cubiertas 1 cubierta Puntaje cubierto
+
+v1: solo R1, R2 y R4                                19 %                      66 %                 64 %
+Reparto actual: R1, R2, R3, R4, R7 y R11            48 %                      88 %                 84 %
++ R5 patrón oro clásico (20 min)                    58 %                      92 %                 88 %
++ R5 + R8 Gran Divergencia (20 min)                 65 %                      95 %                 90 %
++ R5 + R8 + puente R12 (10 min)                     71 %                      97 %                 92 %
++ R5 + R8 + R12 + R9 capital extranjero (20         77 %                      98 %                 94 %
+min)  plan recomendado
+                                                    86 %                      99 %                 96 %
+Techo: las 12 preguntas con ficha
+
+Robustez. Se repitió con cuatro escenarios: la base; la Gran Depresión pasada en clase esta semana; Malthus
+como desarrollo; y el doble de incertidumbre. En los cuatro, R5 es la ficha que más sube la cobertura (+10
+puntos), y el plan recomendado queda entre 76 % y 78 % con las dos preguntas cubiertas. Sobre ese plan, el techo
+(86 %) exige dos fichas más (R6 y R10) por 9 puntos: no compensa con Econometría y Macro la misma semana. La
+probabilidad máxima razonable es 77 % de tener las dos preguntas con ficha propia y 98 % de tener
+al menos una.
+
+4. Explicaciones cortas (8 líneas): orden de prioridad
+
+Cada una: qué es, por qué ocurre (con «porque») y un autor o dato. Negrita = ficha C ya prevista; cursiva =
+nueva por L9-L10.
+
+1. Trampa malthusiana (su ejemplo literal)          8. Convergencia de precios
+
+2. Patrón oro y reglas del juego / mecanismo de Hume 9. Factores push y pull
+
+3. Prestamista de última instancia (Baring 1890; Kind- 10. Pausa de Engels
+leberger)
+                                                    11. Bimetalismo
+4. Macro- y microinvenciones
+                                                    12. Arancel Hawley-Smoot
+5. Gran Divergencia
+
+6. Reparaciones e hiperinflación (L8)               13. IED frente a préstamos a gobiernos
+
+7. Creditanstalt y la crisis bancaria de 1931       14. Mercantilismo · protoindustrialización
+
+5. Reparto final en pareja (por unidad)
+
+Quién                      Fichas                                                                          Min
+Tú (unid. 3 y 4)                                                                                   135  175
+                           R1 (A, lista) · R4 (A, lista) · R3 (B) · R5 (B, nueva: L9) · R8
+Pareja (unid. 2 y 5 + R9)  (B) · C: macro/micro, convergencia, push y pull, Gran Divergencia,      145  175
+                           patrón oro y reglas del juego · ficha índice
+                           R2 (A, lista) · R7 (B) · R11 (A, nueva: L10) con el párrafo
+                           puente R12 · R9 (B), que se conecta con R11 por los préstamos a
+                           la periferia · C: trampa malthusiana, prestamista de última instancia,
+                           Creditanstalt 1931
+
+En la prueba: leer todo (2 min)  cada uno marca qué pregunta calza con sus fichas  se reparten las preguntas
+por unidad, como las fichas  idea principal A-B-C en el margen  un párrafo por argumento, con «porque» y
+autor  el otro revisa que cada párrafo tenga su «porque». No pasar de 22 min por desarrollo ni de 6 por corta.
+
+Límites
+
+La rúbrica es juicio: el modelo solo garantiza que las probabilidades son coherentes entre sí. Hay tres cosas que
+lo cambiarían. (1) Si llega la guía de preguntas, sus preguntas reemplazan esta lista. (2) Si el profesor pasa la
+Gran Depresión en clase antes del 11-12, la unidad 5 sube (escenario ya calculado: el plan aguanta). (3) Si las
+fichas no se pueden llevar, R5 y R11 se estudian como tesis de memoria. Después de la PEP, anota qué
+salió: es el primer dato para calibrar la PEP 2.
+

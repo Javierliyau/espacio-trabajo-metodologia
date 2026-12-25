@@ -1,0 +1,3 @@
+fecha,id,puntos,max,letra,seguridad,ayuda,obs
+2026-12-25,EC01,5,6,si,80,,faltó la banda
+2026-12-25,MA01,2,7,si,90,,

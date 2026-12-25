@@ -1,0 +1,782 @@
+3 and resource constraints Population, economic growth
+
+3.1â· Historical trends in population growth
+
+             Economics is sometimes called the dismal science because many of its pio-
+             neers expressed pessimism about the possibility of sustained economic growth
+             in a world of limited resources. We meet this view today in the worries about
+             shortages of raw materials, such as oil, eventually putting an end to economic
+             growth. Late nineteenth-century economists worried about coal shortages,
+             but the concern today is rather that coal generates too much CO2, which might
+             in the long run harm growth. The first economist to develop a coherent theory
+             of limited resources as a binding constraint for sustained long-term economic
+             growth was Thomas Malthus (1766-1834), whose An Essay on the Principle of
+             Population was first published in 1798. The date of publication is not without
+             interest, since it falls within the first decades of the Industrial Revolution in
+             Britain, which combined unprecedented population growth with increasing
+             (or at least constant) income per head. Malthus argued that given limited land
+             the supply of food would eventually constrain income and population growth.
+             We will soon return to a detailed exposition of the Malthusian view, but we
+             will first review the evidence on long-term population growth in Europe.
+             Reasonably precise population estimates are available only from the sixteenth
+             century onward; before that, populations are estimated from projections based
+             on scarce data and conjectures of the carrying capacity of a given area using the
+             prevailing technology.
+
+                Cultures based on hunter-gatherer technology, which preceded the break-
+             through of agriculture and sedentary civilization in the Middle East some
+             12,000 years ago, are very demanding in terms of land, and this limited world
+             population to an estimated 6-8 million. A hunter-gatherer culture satisfies its
+             food requirements from nature without actually controlling it:Âconsequently
+             an equilibrium between the stock of animals and the stock of men will evolve.
+             If mankind over-exploits the animal stock the reproduction of both will be
+
+42
+43 3.1â· Historical trends in population growth
+
+        disturbed. As the animal stock declines the size of the human population will
+        also fall. Technological progress in a hunter-gatherer culture (better arrow-
+        heads, say) will therefore not spill over permanently into higher food con-
+        sumption or a larger population but only generate more leisure. The high
+        proportion of leisure in surviving hunter and gatherer cultures has sometimes
+        been romanticized by anthropologists, but is really imposed by the peculiar
+        character of hunter-gatherer technology. The effect of technological progress
+        on agricultural and on industrial societies is fundamentally different; it not
+        only saves labour time but other resources as well. The threat that modern
+        economies pose to non-renewable resources is due to the high level of income
+        and consumption.
+
+           The Neolithic revolution*, that is the transition from hunter-gatherer cul-
+        tures to agriculture, which started about 12,000 years ago, introduced a grow-
+        ing element of control of nature and gradually reduced the land required to
+        feed one man. For example, cattle breeding in agricultural societies involves
+        the possibility of increasing the size of the herd. As a consequence agricultural
+        civilizations were accompanied by a permanent growth in world population
+        and the possibility of sustained increases in income levels depending on the
+        rate of technological progress. From an estimated 6-8 million at the dawn of
+        the Neolithic revolution, world population increased to some 250 million by
+        the beginning of the first millennium, one billion when Malthus published his
+        Essay on Population and six billion in 2000 CE.
+
+           Figure 3.1 illustrates the population of Europe over the last 2400 years.
+        The first 1000 years in the figure smoothes the actual variations because
+        the curves are based on estimates given in intervals of 100 to 200 years. In
+        between the estimation points political crises, epidemics, harvest failures
+        and wars had severe effects on population. However, the figure catches
+        the major characteristics of pre-industrial European population:Â as slow
+        growth until the middle of the eighteenth century, interrupted by two major
+        setbacks, and with a significant increase in population after 1750. The first
+        major setback in population growth is associated with the decline and crisis
+        of the Roman Empire, which was triggered off by internal political con-
+        flicts, invasions, massive migration flows and recurrent epidemics. Between
+        200 and 600 CE Europe's population may have been reduced by half until
+        it started to grow again. The next setback is again linked to an exogenous
+        shock, the Black Death in 1347, a highly contagious plague. This plague was
+        not a single event but ravaged Europe and Asia for about 100 years, reduc-
+        ing the population in Europe by at least a third. Europe did not regain its
+        pre-plague population until the middle of the sixteenth century. China has
+        more reliable population data for the pre-industrial period, but the general
+44 3 Population, economic growth and resource constraints
+
+                                    400
+
+            Population in millions  200
+
+                                    100
+
+                                    50
+
+                                    25
+
+                                    -400  0  400  800  1200  1600  2000
+
+Figure 3.1  European population 400 BCE to 2000 CE. Millions. Sources:Â -400-1700:Â J.N. Biraben, `Essai sur
+            l'évolution du nombre des hommes', Population 34(1) (1979), pp. 13-25;1700-2000: Netherlands
+            Environmental Assessment Agency, http://www.mnp.nl/hyde/Images/pop_summary_tcm63-22929.
+            xls. The discontinuity in the curve is caused by the change of source.
+
+            pattern of positive growth interrupted by exogenous events such as inva-
+            sions and war, epidemics and political disintegration, is supported by the
+            data. It is possible that the increase in the rate of population growth started
+            somewhat earlier than in Europe.
+
+               Apart from the large exogenous shocks to population, there were also short-
+            term shocks, driven ultimately by variations in harvest outcomes, which in
+            turn were largely influenced by unforeseen climatic shocks or plant diseases.
+            A poor harvest was often associated with epidemics because hard times trig-
+            gered off migration, which carried diseases. However, the excess deaths in
+            a crisis, mainly children and the elderly, were followed by excess births and
+            lower mortality after the crisis so that population reverted to its long-run rate
+            of growth.
+
+               Until the eighteenth century population growth was slow, but then a
+            `demographic transition' set in, leading first to a sharp rise in population
+            growth from the late eighteenth and in the nineteenth century and then to
+            a slow down in the twentieth century. Since its medieval peak, the European
+            population has increased by a factor of five. If we concentrate on the 200 years
+            since the publication of Malthus' influential book, the fears that he expressed
+            seem to be utterly misplaced. World population has increased by a factor of
+            six, world food production by a factor of ten, and still not all land fit for
+            agriculture is currently being used. According to the Italian economic histo-
+            rian Giovanni Federico, between 80 and 90 per cent of all cultivable land is
+            now used.
+     45 3.2â· The Malthusian theory of population growth
+
+                However, that Malthus was wrong about his own period and the future
+             need not imply that he was wrong about the past. In fact his analysis is
+             Âr outinely invoked by economic historians as a meaningful model explain-
+             ing Âp re-iÂndustrial economic history, so we need to take a closer look at the
+             Malthusian view.
+
+3.2â· The Malthusian theory of population growth and stagnation
+
+             One reason for the continuous appeal of Malthus' view is its seemingly irre-
+             sistible logic and simplicity. However, as we will see, logic does not necessarily
+             imply historical relevance.
+
+                The Malthusian view can be neatly summarized as follows:Â popula-
+             tion growth correlates positively with income per head, but population
+             growth will ultimately reduce income and population growth will then
+             come to a halt. The prospects for sustained growth are dim. The irresistible
+             logic referred to above is that there is no escaping from the fact that there
+             are physical limits to the amount of cultivable land. As population increases
+             the land available for agriculture per head will ultimately fall, that is, dimin-
+             ishing returns set in, which will lead to falling income and ultimately to a
+             subsistence income which will be associated with stagnating population.
+             The argument assumes implicitly that there is no technological progress in
+             agriculture, that is, there is no increase in the efficiency of the use of land.
+             But the big question remains unanswered:Âwhen exactly was this land con-
+             straint binding? It certainly was not a real constraint after the demise of the
+             Roman Empire or after the Black Death, when vast areas of cultivable land
+             were deserted. Was it at the end of the eighteenth century, when population
+             growth increased after four centuries of slow growth? If so, we should be
+             able to document falling income per head driven by population growth. We
+             will return to that crucial test in Section 3.3. Malthusians are right in point-
+             ing out, however, that it is not only the availability of land that matters but
+             also the quality. If so, the argument can be restated to say that at some point,
+             the quality of marginal land will deteriorate, causing diminishing returns.
+             But the question remains, when does marginal land become of inferior
+             quality?
+
+                The issue of a binding land constraint is elusive because technological
+             progress in agriculture increases yields from land per unit of time (years,
+             say) in that yields per harvest increase as well as the number of harvests per
+             year.
+46 3 Population, economic growth and resource constraints
+
+Vital rates
+
+             What the historical record An increase in the rate of
+             suggests: constant, above- technological progress
+             subsistence income and increases income per head
+             positive population growth
+
+                                                                      CBR
+
+                                                           CDR
+
+             Malthusian equilibrium                        Income per head
+             (CBR-CDR = 0)
+             Income = Subsistence
+             constant population
+
+Figure 3.2â·...â· Malthus graphically speaking. If income per head is above subsistence, that is, to the right of the
+                Malthusian equilibrium, population growth will be Âp ositive, CBR (birth rates) will be larger than CDR
+                (death rates) but due to diminishing returns from labour income will fall and the economy will finally
+                Âs ettle in the Malthusian equilibrium with constant population and zero population growth.
+
+Box 3.1â· Some basic demographic concepts
+
+So-called vital rates are crude birth rates (CBR) and crude death rates (CDR) and they are normally measured per
+thousand and per year. CBR is referred to in the text as fertility and CDR as mortality. Population growth per thousand is
+equal to CBR-CDR.
+â·... Positive check:ÂFalling income will worsen human nutritional status and increase mortality (CDR), and so permanently
+reduce population to its equilibrium level (or equilibrium growth rate).
+â·... Preventive checks* are related to voluntary restraints on fertility. When income falls young people marry later and this
+reduces the number of pregnancies per marriage.
+â·... Total fertility is the expected live births per woman.
+
+              Let us now see what Figure 3.2 is telling us. Initially income per head is
+           above subsistence, that is, to the right of the Malthusian equilibrium, because
+           land is in abundant supply. This implies that population growth is positive,
+           that is, CBR (the birth rate) is greater than CDR (the death rate). However, as
+           population increases the land-to-labour ratio will fall or the quality of mar-
+           ginal land will fall. That will lead to diminishing returns from labour, and
+           income and population growth (CBR-CDR) will fall. It is still positive, but
+           in the long run the economy will finally settle in the Malthusian equilibrium
+     47 3.3â· Is the Malthusian theory testable?
+
+             with constant population and zero population growth. However, this reason-
+             ing ignores the possibility of technological progress. If there is a permanent
+             positive rate of technological progress, it will balance or counteract the forces
+             of diminishing returns. The economy will settle at a point, described in the fig-
+             ure as `What the historical record suggests', where income is above subsistence
+             and population growth positive. If the rate of technological progress increases
+             but the rate of diminishing returns remains constant, then both income and
+             population will increase and the `What the historical record suggests' point
+             will shift to the right, further away from the Malthusian equilibrium.
+
+                In the Malthusian world view CBR is at its maximum when income is high,
+             because households need not worry about economic constraints. Preventive
+             checks*, which imply a deliberate reduction in fertility, will set in as income falls,
+             however. In modern parlance, we would say that Malthus assumed fertility to be
+             very income elastic. Demographic research suggests that falling income reduces
+             the proportion of a generation that gets married and/or delays the age of mar-
+             riage and makes women have children later, thereby reducing total fertility. CDR
+             increases with falling income because populations become more vulnerable to
+             poverty related diseases and premature deaths since the nutritional standard
+             deteriorates with falling income:Âthe so-called positive checks*.
+
+3.3â· Is the Malthusian theory testable?
+
+             Long-lived theories paradoxically evade proper testing. Is that also the case
+             with the Malthusian theory? The British economist Mark Blaug famously dis-
+             missed Malthus' theory as `a perfect example of a tautology masquerading as a
+             theory'. This harsh judgment is based on the view that Malthus did not specify
+             a precise outcome that could be refuted or corroborated. The Italian demog-
+             rapher Massimo Livi-Bacci, however, proposes a long-term Malthusian pop-
+             ulation trajectory along the lines explored in Figure 3.2. Population will grow
+             fast initially, then at a falling rate when land scarcity sets in until zero popula-
+             tion growth rate is reached, which is the Malthusian equilibrium described
+             in Figure 3.2. If we take Livi-Bacci at his word, we can safely dismiss the
+             Malthusian theory as a prediction of long-term population growth. Figure 3.1
+             indicates a long-term positive trend in population interrupted by large exog-
+             enous shocks. However, long-term population growth can be included in a
+             Malthusian model if technological progress is taken into account. Mark Blaug
+             was right insofar as there is ambiguity in Malthusian predictions depending
+             on the choice of assumptions. If there is a technological shock which increases
+             income per head above subsistence, population growth will become positive
+48 3 Population, economic growth and resource constraints                                                 -0. 2
+                                                                                                          -0. 25
+           110                                                                                            -0. 3
+                                                           real wage (1860-70 = 100)                      -0. 35
+                                                                                                          -0. 4
+           100 temperature                                                                                -0. 45
+             90                                                                                           -0. 5
+             80                                                                                           -0. 55
+             70                                                                                           -0. 6
+             60
+             50
+
+1541
+      1561
+            1581
+                  1601
+                        1621
+                               1641
+                                     1661
+                                            1681
+                                                  1701
+                                                        1721
+                                                              1741
+                                                                     1761
+                                                                           1781
+                                                                                 1801
+                                                                                        1821
+                                                                                              1841
+                                                                                                    1861
+
+Figure 3.3â·...â·Real farm wages in England and fluctuations in northern hemisphere temperature, 1560-1880
+                Sources:ÂReal day wage rate for farm workers from G. Clark, `The long march of History', The Economic
+                History Review, 60 (2007), p. 100. Real wage* is indexed to 1860-9 = 100. Temperature is the devia-
+                tions in degrees Celsius, measured on the right-hand side of the graph, from average temperature
+                between 1960 and 1980. The temperature data is a 25 period moving average. Higher temperatures
+                are indicated by a rise in the curve and vice versa. From Keith R. Briffa, `Annual climate variability in the
+                Holocene:Âinterpreting the message of ancient trees', Quaternary Science Reviews 19, Issues 1-5 (1
+                January 2000), pp. 87-105; Jan Esper, Edward R. Cook and Fritz H. Schweingruber, `Low-Frequency
+                signals in long tree-ring chronologies for reconstructing past temperature variability', Science 295
+                (March 2002), pp. 2250-3.
+
+             again. Because of diminishing returns, the economy will be forced back to
+             subsistence level in due course. In the Malthusian world, an income increase
+             can only be transitory and the only permanent effect of technological change
+             will be to increase the level of the population.
+
+                The century-long decline in real wages in England from a high level at the
+             beginning of the sixteenth century as population increased again after the
+             mortality shocks of the Black Death, has been invoked as a proof of the idea
+             that population growth will inevitably bring down wages. However, the evi-
+             dence is open to a different interpretation. Climate change may be part of the
+             story, as is suggested in Figure 3.3.
+
+                Formal testing of the response of grain output to temperature change has
+             confirmed that in pre-industrial societies a decrease in mean temperature did
+             indeed have a negative impact on output. That impact might spill over into
+             effects on rural wages. What is remarkable in Figure 3.3 is the close association
+             between the fall in mean temperature that set in at the end of the sixteenth
+             century and the fall in real wages. Wages then stabilized, as did temperature. A
+     49 3.4â· The secrets of agricultural progress
+
+             century-long rise in wages set in by the end of the seventeenth century, which
+             was initially accompanied by a rise in temperature.
+
+                It cannot be ruled out that `global chilling' was what caused the decline in
+             wages, but there is no consensus among economic historians that climate really
+             mattered much in this period.
+
+                In the past, empirical tests of the Malthusian theory were limited by the
+             absence of long-term data on income or real wages as well as death, birth and
+             marriage rates. The publication of E. A. Wrigley and R. Schofield's ground-
+             breaking work on England's population history (see Suggestions for Further
+             Reading at the end of the chapter) changed that, and a number of increasingly
+             sophisticated tests have since been published, investigating whether birth and
+             death rates react in the expected way to changes in real wages, that is, whether
+             there is a positive relationship between real wages and population growth and
+             whetherÂ- in the long runÂ- population growth tends to depress real wages. The
+             general conclusion from these studies is that the Malthusian model performs
+             poorly. The most important result is that population growth does notÂ- in the
+             long runÂ- depress real wages. This is the crucial criticism because it suggests
+             that a positive shock to technology and wages can have permanent effects not
+             only on population but on real wages as well.
+
+                There are three major problems in the Malthusian model which explains its
+             poor predictive power:Â(i) it ignores or underestimates technological progress,
+             or at best technological progress is seen as isolated shocks rather than a perma-
+             nent characteristic; (ii) it characterizes the economy as closed, that is it neglects
+             the efficiency gains from regional and international specialization and trade;
+             (iii) it lacks a theory of fertility strategy for households based on optimizing
+             forward-looking behaviour, which should include a concern for not only the
+             quantity but also the quality of children.
+
+3.4â· The secrets of agricultural progress
+
+             The focus on land as a limiting resource ignores the fact that the quantity of
+             cultivable landÂ- say a hectareÂ- is an extremely poor predictor of the yield of
+             that land in the long run. In the history of agriculture, the crop ratio, which is
+             the number of crops per year and per unit of land, has increased from a ratio
+             of 0.05 in primitive land use where land was left fallow for generations after a
+             few harvests to close to one crop per year in Europe (but higher in horticul-
+             ture) and two or more in some regions outside Europe when it comes to cereals
+             such as rice. The crop ratio has, in other words, increased by a factor of forty
+50 3 Population, economic growth and resource constraints
+
+        in the very long run. Furthermore, the yield per unit of land has also increased
+        meaning that the combined yield per unit of land multiplied by crop per year
+        has increased even more over the long history of agriculture. This is what tech-
+        nological progress does to agriculture. Technological progress is based on the
+        accumulation of useful knowledge, which in pre-industrial economies was
+        slow, often by chance but sometimes by deliberate experimentation or trial
+        and error. However, needless to say, the knowledge gained from learning by
+        doing has no scientific basis. Pre-industrial producers could see that manure
+        increased yields but did not know that the essential elements involved were
+        nitrogen, potassium and phosphorus. Farmers also noted that some types of
+        seed-corn were better than others but they had no knowledge of genetics.
+
+           In agriculture, experience was linked to the management of soil fertility,
+        mainly the maintenance and release of nitrogen. The nitrogen in the air can-
+        not be taken up by plants directly. The stock of nitrogen in the soil is only
+        slowly released by mineralization, which makes nitrogen water-soluble in the
+        form of ammonium and nitrates. You need to add directly accessible nitro-
+        gen as well by means of manure. The nitrogen in grain fed to animals or men
+        will be recycled as manure, and the residues of harvested crops, for example
+        the roots, will have the effect of a fertilizer when they are decomposed. Soil
+        fertility is also dependent on the choice and rotation of crops and the extent
+        of fallow, which is a period where the land is not used for tillage but for stock
+        rearing, or left to rest. Some crops, for example clover, are better than others
+        at fixing nitrogen and if included in a crop rotation enable better use of land
+        and an increase in yields. It is not the plant itself that fixes the nitrogen but
+        bacteria which live in symbiosis with the plant, or its roots to be precise. Other
+        crops, such as beans and peas, had a long-term effect on grain yields because
+        they increased the stock of nitrogen in the soil. Control of soil humidity and
+        ploughing technology are both essential for the release of nitrogen. Nitrogen
+        was left in roots and other plant residues and needed to be decomposed to
+        be of any use. Too much rain may wash away nitrogen in the form of water-
+        soluble nitrates. Yields will also depend on the control of competing plantsÂ-
+        weedsÂ - and the administration of animal and human manure, and more
+        recently, chemical fertilizers. Increases in nitrogen will increase yields over
+        a fairly large input range and the response in terms of yields is very high. A
+        supply of manure requires a balance between tillage and animal husbandry,
+        which can be difficult to maintain if land is scarce. However, in densely popu-
+        lated areas human manure (`night soil') from neighbouring cities was used
+        as a substitute for animal manure. The stock of nitrogen in the soil is released
+        only slowly and will be depleted in the long run if land is not properly ferti-
+        lized or was not sometimes left fallow.
+   51 3.4â· The secrets of agricultural progress
+
+              The characteristics of soil differ, just as plants have different needs, when
+           it comes to location and climate. The complementarities of soil, climate and
+           plants cannot be exploited without trade, and trade contributes to better land
+           use, which has a positive effect on yields. By and large densely populated regions
+           in pre-industrial Europe, such as the Low Countries, south-east England and
+           the Paris basin, were characterized by high agricultural productivity, as will
+           be further explored in Chapter 4. At first sight, this seems to be a paradoxical
+           Âfinding. However, proximity to urban centres gave agriculture in densely popu-
+           lated regions a number of productivity-enhancing possibilities. The shortfall
+           in nitrogen from land-intensive stock rearing could be made good by night soil
+           from the cities. New knowledge is also diffused more swiftly in densely popu-
+           lated areas. The varied demands from cities enabled peasants to diversify into
+           poultry, horticulture and non-food crops for example flax and plants used for
+           dyeing. Furthermore a diversified crop `portfolio' was an insurance against nat-
+           ural accidents, since harvest failures were often specific to a single crop or plant
+           at a given point in time. Again, trade helps in putting scarce land into best use,
+           and the densely populated regions were usually dependent on cereal imports
+           from other regions and nations. Land and capital markets were much more
+           developed in the proximity of urban centres, which contributed to getting land
+           into its most profitable use compared to remote sparsely populated areas with
+           little access to consumer markets and little scope for diversification of crops.
+
+              If we return, for a moment, to Figure 3.2 we can spell out the implication
+           of technological progress and more efficient land use facilitated by trade.
+           Malthusians have tended to focus on limited land supply, neglecting the fact
+           that output per unit of land is dependent on crop ratios and yields which
+           change, albeit slowly, over time. This being the case, we can easily imagine the
+           economy settling in an equilibrium to the right of the Malthusian equilibrium.
+           In that equilibrium, real wages are constant and above subsistence, popula-
+           tion growth is positive and although the physical quantity of land per farmer
+           continues to decrease the output per farmer is constant. Since technological
+           progress increases the crop ratio we can say that it is `land augmenting', in the
+           sense that the `effective' land is increasing and at the same time the efficiency of
+           land is increasing as witnessed by increasing yields.
+
+Box 3.2â· An example of increasing productivity:Âmore grain from less land
+
+Initially each farmer has 5 units of land, a crop ratio (harvest per year) of 0.3 and a yield of 500 kg of grain per unit of land,
+which means that the yearly output is 5 × 0.3 × 500 = a yearly output of 750 kg.
+â·... After a period of population increase and technological progress affecting the crop ratio and the yields we have the
+following configuration:
+â·... Each farmer has now just 3 units of land, a crop ratio of 0.5 and a yield of 650 kg, which generates an output of 975 kg.
+     52 3 Population, economic growth and resource constraints
+
+                In the particular case described in the box it is assumed that the decline in
+             the amount of land per peasant household caused by population growth is
+             more than compensated for by the combined effect of increased crop ratios
+             and yield increase, leading to a greater real output per head. What happens to
+             output and real income in the long run will depend on the rate of change of
+             population relative to the rate of change in technological progress. If the latter
+             is strong, income per head might in fact increase, that is output may increase
+             faster than population. The long historical trend of increasing population with
+             constant, and in some areas and periods increasing, income is best explained in
+             the framework discussed here in which pressure on the land is relieved by slow
+             progress in yields and crop ratios.
+
+3.5â· Understanding fertility strategies
+
+             Malthus, like his contemporaries, did not base fertility strategy on the optimiz-
+             ing behaviour of the household, though modern economists and economic
+             historians do. Natural instincts leading to excessive procreation dominated
+             his thinking even if he also admitted the possibility of moral restraints. It is
+             commonly accepted that no known society has fertility rates at the level of
+             the biological maximum. Also, despite the absence of modern fertility con-
+             trol methods like the pill or condoms there were means of controlling total
+             fertility, even though these methods were less efficient. One fairly efficient
+             one was postponement of marriage, since births out of wedlock were rareÂ-
+             which in itself is quite remarkable, and suggests that sexuality was controlled
+             by norms and cultural habits. The low rate of illegitimacy is in itself a sign that
+             men and women were able to control their sexual desires. Coitus interruptus,
+             long periods of breast-feeding and/or taboos on sex during breastfeeding as
+             well as abortions were other methods of controlling fertility. The fraction of
+             the population that was seriously malnourished probably increased in difficult
+             times. The impact on fertility was direct since the seriously malnourished were
+             infertile or suffered spontaneous abortions.
+
+                Table 3.1 illustrates some of these fertility strategies in a Tuscan village but
+             the general pattern was fairly universal throughout Western Europe. The trou-
+             bled period between 1650 and 1750 was characterized by a high age at marriage
+             and a short period of in-marriage fertility measured as the interval between
+             first and last child, which reduced the number of births to about four per mar-
+             ried woman. When marriage age fell in the two subsequent periods that fall
+             was also associated with a longer period of in-marriage fertility leading to a
+             rise in the number of children. The forces that shaped fertility behaviour in the
+53 3.5â· Understanding fertility strategies
+
+Table 3.1  Number of live births per married woman, age at marriage and survival chances
+           of children, 1650-1950
+
+Year of birth    Age of      Number of   Number of       Number of       Number of     Survival
+of childbearing  woman at    births per  years between   children who    children who  chances up
+woman            marriage    married     first and last  survived first  survived to   to age 10
+                             woman       child           year            age 10        (per cent)
+1650-1749        23.3 (9.4)  3.85 (2.8)
+1750-1849        22.1 (7.1)               â· 7.67 (6.6)    2.74 (2.7)      2.12 (1.7)       55
+1850-74          21.4 (6.7)  5.04 (3.6)
+1875-99          24.8 (9.7)               10.82 (8.0)      4.06 (2.8)      3.30 (2.5)       65
+1900-20          24.5 (6.1)  5.43 (3.7)
+                                          11.73 (7.8)      4.62 (2.9)      4.27 (2.8)       79
+                             3.93 (2.8)
+                                          â· 9.38 (7.6)    3.59 (2.4)      3.43 (2.3)       87
+                             2.40 (1.8)
+                                          â· 6.55 (6.6)    2.40 (1.6)      2.38 (1.6)       99
+
+Source:ÂOwn estimates from family reconstitution data in Renzo Ronchi, Le radici e la memoria: Buriano e le sue famiglie,
+  Origine, genealogia e tradizione (Rome: Begliomini, 2004). Standard deviations* in brackets.
+
+           two final periods, that is after 1900, were entirely different as they were based
+           on a reduction in the number of children to concentrate resources on the edu-
+           cation and training of a smaller number, as well as a response to the increased
+           opportunity costs of having children, as explained in Section 3.6.
+
+              An economic approach to understanding the fertility strategy of households
+           suggests that numbers of children cannot be all that matters if a household
+           experiences an increase in income. Pre-industrial mankind was, like modern
+           mankind, capable of seeing that there was a trade-off between consumption
+           of other goods, the quality of children (their nutritional status, say) and the
+           number of children. Since both numbers and quality of children are associ-
+           ated with costs, there will be a trade-off in the sense that given the income
+           constraint of the household it cannot have both more and better children. To
+           assume, as Malthusians tend to do, that income increases necessarily spill over
+           into an increasing number of children is an arbitrary restriction of the choices
+           available to households. That assumption stems from the erroneous belief that
+           humans have reproductive habits exactly like those of other animals. However,
+           humans have the faculty of being forward-looking, capable of planning and, to
+           some extent, being able to avoid undesirable outcomes. The empirical finding
+           that population increase did not suppress wages in the long run is entirely con-
+           sistent with the view expressed here that households were forward-looking and
+           understood the trade-off between family size and the prospects of maintain-
+           ing a given living standard. Over time households can be expected to develop
+           a preference for quality of children at the expense of quantity as entry into
+           the labour market becomes increasingly demanding in terms of educational
+           attainment, which we will discuss in the next section.
+54 3 Population, economic growth and resource constraints
+
+            Births per  Pre-eighteenth century old regime
+            woman
+            (TFR)
+
+                    6
+
+            5
+                                                          nineteenth-century transitional regime
+
+            4
+
+            3
+
+            2                                              twentieth-century modern regime
+
+            1
+
+Figure 3.4          0
+                                       20 30 40 50 60 70 80
+                                                                             Life expectancy at birth
+
+            Old and new total fertility regimes relative to a population growth isoquant of 0.1-0.4 per cent per year
+
+3.6â· The demographic transition
+
+             Until the end of the eighteenth century the demographic regime in Europe
+             was characterized by high fertility and high mortality and consequently low
+             population growth. A third or more of all children died before the age of ten.
+             Total fertility, that is the expected number of live births per fertile woman, was
+             very high, on average between four to six. But given the high mortality rates,
+             in particular for those under five years of age, the rate of increase of popula-
+             tion was not very high, around 0.1-0.5 per cent per year. Paradoxically, the rate
+             of population growth under the old regime was not very different from that
+             of Europe at present. However, total fertility, as defined above, is now down
+             to fewer than two. That process has been accompanied by a sharp rise in life
+             expectancy, from 25-35 years to 70-80 years.
+
+                The nature of that transition is illustrated in a simplified way in Figure 3.4.
+             The convex curve is an iso-growth curve of population at 0.1-0.4 per cent per
+             year. The old regime has high total fertility and low life expectancy while the
+             modern regime has low total fertility and high life expectancy.
+
+                The decline in total fertility started first in France, reached the UK around
+             the middle of the nineteenth century and the rest of north-western Europe a
+             little later, but not until after 1900 did it affect most other European nations.
+
+                The demographic transition includes a period of rapid population growth
+             caused primarily by a fall in infant mortality and by an increase in life expect-
+             ancy for those who survived the difficult first years. All European nations went
+55 3.6â· The demographic transition
+
+              CBR, CDR per 1000
+           50
+
+            40
+
+            30
+
+            20
+
+            10                                                             CBR
+
+                 0                                                         CDR
+            Fertility and mortality in the demographic transition  125 Years
+
+Figure 3.5
+
+            through a demographic transition starting with a fall in mortality followed,
+            after a delay of some fifty years, by a fall in fertility. The whole process took
+            about 150 (±â·5> 0) years, starting as early as the mid or late eighteenth century in
+            some countries like England and Sweden and a little later in the rest of Western
+            Europe. However, fertility rates remained high for several generations before a
+            decline occurred. Table 3.1 suggested that for the Tuscan village we analysed,
+            total fertility was at a peak for the parents born in 1850-75, but from then on
+            fertility and consequently population growth converged on modern rates.
+            The timing is consistent with the general Western European pattern, give or
+            take twenty-five years. The mass migration to the New World at the end of the
+            nineteenth century must be understood as a push caused by the fast popula-
+            tion growth, especially in the second half of the century. By the middle of the
+            twentieth century, both fertility and mortality rates converged on their present
+            low rates, as is demonstrated in Figure 3.5. It is worth noting that the demo-
+            graphic transition as described by Figure 3.5 seems to be a worldwide phenom-
+            enon:Âeconomies like Taiwan, Japan, China and Mexico entered into it much
+            later but also experienced a much faster transition from the old to the modern
+            regime. Most economies today are in the final stage of the transition, with the
+            exception of a large number of African nations, which are midway through it,
+            exhibiting high fertility and low mortality, even though mortality is on the rise
+            again due to the AIDS epidemic.
+
+               The fall in mortality in twentieth-century developing countries can be
+            explained by better access to medical services, but that was not the case in mid or
+56 3 Population, economic growth and resource constraints
+
+        late eighteenth-century Europe. Public health measures did not play an impor-
+        tant role until the early nineteenth century. In fact the early decline in child
+        mortality is still an unresolved historical puzzle. It is known that an improve-
+        ment in the nutritional standard of pregnant women can contribute to higher
+        survival probabilities in the newborn, but the fall in child mortality was not nec-
+        essarily accompanied by rising income levels. However, given a stable income
+        level a redistribution of food resources to women might have occurred. It is
+        known that females generally were less well fed than males, because of outright
+        Âd iscrimination and/or because men did physically more demanding work. The
+        hypothesis that women were all of a sudden able to gain access to a larger share
+        of the household's food resources is at best unproven. Purely accidental exog-
+        enous factors such as the development of a less aggressive disease environment
+        cannot be ruled out; neither can an acquired immunity against prevalent dis-
+        eases. The other puzzling issue in our understanding of the demographic tran-
+        sition is the fact that fertility remained high despite falling mortality for several
+        generations before the former started to decline. One might expect that in the
+        old demographic regime household fertility strategy would anticipate the high
+        incidence of child mortality. If so, the high total fertility should be interpreted
+        as a necessary, and for women in particular very demanding, task:Âto bring two
+        or three children out of four to six births to adulthood. If two to three surviving
+        children is the target size for a family, a decline in child mortality should induce
+        families to reduce the number of births when child mortality declined. But that
+        does not happen initially. A plausible interpretation is that households initially
+        believed the decline to be only transitory. Such a misperception is understand-
+        able given the huge variations in mortality rates from year to year due to harvest
+        failures and epidemics, especially in the early phase of the demographic tran-
+        sition. If this interpretation is correct, households continued their traditional
+        total Âfertility strategy over a few generations until convinced that the fall in child
+        mortality was a permanent change. This hypothesis might seem far-fetched but
+        we have to recognize that the old demographic regime had been in operation
+        for a long time and might have been locked into cultural norms. If we look at
+        Table 3.1, it is clear that the survival chances of children increase from about 50
+        per cent in the first period to 30 per cent in the eighteenth century and then to
+        about 20 per cent in the middle of the nineteenth century. With unchanged fer-
+        tility strategy that led to a dramatic increase in family size. However, the stand-
+        ard deviation in the number of children surviving their first ten years is very
+        high, which makes it difficult to disentangle permanent from transitory effects.
+        The generation born in 1875-99 may, however, finally have learned that the tra-
+        ditional fertility strategy resulted in families that were too large to cope with the
+        struggle for a decent standard of living.
+     57 Summary
+
+                The decline in fertility occurred before the widespread use of contracep-
+             tives; it coincided with the early phases of urbanization and industrialization
+             and with increasing household income, which is contrary to the Malthusian
+             theory and is related to the fact that there is no trade-off in fertility strat-
+             egy between number and quality of children. Numbers rule! As discussed
+             below, it is in fact not at all surprising that household size fell when income
+             increased.
+
+                It is important to focus not just on the income effect* on the demand for
+             children but also on the substitution effect*. Since one of the major costs of
+             having children is the income forgone in giving birth and staying out of the
+             labour market in order to take care of children, any income increase will also
+             automatically increase the opportunity cost* of having children. Modern fertil-
+             ity strategies in high-income nations can therefore be explained by the drift in
+             preferences towards quality rather than quantity of children as well as strong
+             substitution effects when wages increase, which are apparently strong enough
+             to counteract the income effect on the desire for numbers of children.
+
+                In the past as well as the present fertility strategies of households depend
+             on whether it is possible for households to externalize the costs of children.
+             For example, if households have access to shared resources the costs will be
+             diffused among the entire community, which may lead to fewer restraints on
+             fertility compared to a context in which households bear the entire cost. It is
+             known that, in the past, national differences in total fertility might be linked
+             to laws governing the inheritance of property. If all offspring have equal access
+             to property, as in France after the enactment of the Code Napoléon, family
+             size will be lower than in nations where only the first-born male has legal or
+             customary access to the property. The logic is here supposed to be the desire of
+             households not to split landed property into smaller units.
+
+                Modern European nations differ in that some, for example the Scandinavians,
+             externalize the costs of raising children by offering subsidized child care
+             financed by taxes paid by parents and non-parents alike. It is not clear, how-
+             ever, that total fertility in Scandinavia differs significantly from that of nations
+             without comprehensive child care at a similar level of economic development.
+             It is an issue worth looking into.
+
+Summary
+
+             The history of Europe has conventionally been framed as a discussion of the
+             spectre of population outstripping resources. But we have not found strong evi-
+             dence for so-called Malthusian stagnation meaning a drift towards subsistence
+     58 3 Population, economic growth and resource constraints
+
+             income as population grows in the pre-industrial era. Technological progress,
+             however slow, and diversified land use made possible by trade permitted a
+             more efficient use of land. The most enduring characteristic of agricultural
+             civilizations, as opposed to hunter-gatherer cultures, has been slow but steady
+             population growth interrupted by exogenous shocks. This slow growth was a
+             result of deliberate fertility strategies, such as variations in the marriage rate,
+             as well as largely exogenous forces, epidemics, acting on child mortality. After
+             centuries of slow growth, a demographic transition began at the end of the
+             eighteenth century whereby fertility remained high while mortality, in partic-
+             ular child mortality, fell. However, by the middle or the end of the nineteenth
+             century fertility rates also started to fall, leading to a regime with low fertility
+             and mortality rates. Population growth in Europe is now at about the same rate
+             as in the old regime, but it is associated with a radical decline in child mortal-
+             ity and a fall in total fertility caused by a shift in households' preferences from
+             large numbers of children to better-educated children, as well as an increase in
+             the opportunity cost of having children when income increases for both men
+             and women.
+
+Suggestions for further reading
+
+             Nobel laureate R. W. Fogel is an influential researcher on historical demog-
+             raphy:Â The Escape from Hunger and Premature Death 1700-2100:Â Europe,
+             America, and the Third World (Cambridge University Press, 2004).
+
+                Robert C. Allen offers a penetrating study of the impact of nitrogen on
+             agricultural yields in `The nitrogen hypothesis and the English agricultural
+             revolution:Â a biological analysis', Journal of Economic History 68(1) (2008),
+             pp.â·1> 82-210.
+
+                G. Clark offers a slightly dogmatic restatement of the Malthusian hypothesis
+             as a general theory for pre-industrial economies in Farewell to Alms:ÂA Brief
+             History of the World (Princeton University Press, 2007). The book has provoked
+             an intense debate; see the symposium in European Review of Economic History
+             12 (2008), pp.â·1> 49-95.
+
+                Economists have made efforts to analyse fertility strategies in a context
+             of optimizing behaviour, but there is as yet no consensus as to the empirical
+             validity of these models. See Matthias Doepke, `Child mortality and fertil-
+             ity decline:Âdoes the Barro-Becker model fit the facts?', Journal of Population
+             Economics 18 (2005), pp.â·3> 37-66; O. Galor and D. Weil, `Population, technol-
+             ogy and growth:Âfrom Malthusian stagnation to the demographic transition
+             and beyond', American Economic Review, 90(4) (2000), pp. 806-28.
+59 Further reading
+
+           The dynamic nature of agricultural production worldwide is covered in G.
+        Federico's Feeding the World:ÂAn Economic History of Agriculture (Princeton
+        University Press, 2005).
+
+           One of the first demographers to develop a more sceptical view of the
+        Malthusian theory on the basis of econometric analysis was Ronald Lee. He
+        has published a large number of papers and the literature is well summarized
+        in his `The demographic transition:Âthree centuries of fundamental change',
+        Journal of Economic Literature 17 (4) (2003), pp.â·1> 67-190.
+
+           A team of young researchers at University of Copenhagen has taken the
+        econometric analysis a step further and is presently involved in extending it
+        to a number of countries. Check their results at Paul Sharp's homepage:Âwww.
+        keynes.dk
+
+           M. Livi-Bacci, A Concise History of World Population, 3rd edn
+        (Oxford:ÂBlackwell, 2001) is very useful introduction to population history.
+
+           E. A. Wrigley and R. Schofield, The Population History of England, 1541-
+        1871:ÂA Reconstitution (London:ÂEdward Arnold, 1981) sets the standard for
+        historical demography.
+
+           On famines and population see C. O'Grada,`Making famine history', Journal
+        of Economic Literature 45 (2007), pp.â·5> -39.
+
+           A modern classic is W. Abel, Agricultural Fluctuations in Europe from the
+        Thirteenth to the Twentieth Centuries (London:ÂMethuen, 1980; first German
+        edition 1966).
+

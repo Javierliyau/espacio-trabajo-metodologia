@@ -1,0 +1,1 @@
+python disenos.py && "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1.6 --window-size=1080,1620 --screenshot="$(cygpath -w "$PWD/disenos.png")" "file:///$(cygpath -m "$PWD/disenos.html" | sed 's/ /%20/g')" >/dev/null 2>&1; ls -la disenos.png

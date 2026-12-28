@@ -1,0 +1,236 @@
+Econ 27000 International Economics
+Winter 2021
+Felix Tintelnot
+
+Mid-Term Exam
+
+Instructions: You have 80 minutes to answer all the questions. The total number of points
+is 80, so the number of points per question also indicates how much time you should devote
+to that question.
+
+    Make sure your answers are legible and concise. Make assumptions if you need to and
+make sure to explain the intuition behind your results. If you get stuck with the math in the
+theoretical exercise, try to guess the answers to the remaining questions providing intuition.
+
+I. Short Questions (25 points)
+
+Determine whether the following statements are TRUE, FALSE or UNCERTAIN, and justify
+your answer in one paragraph (one sentence could be enough). Grading will be based on the
+justification (not on the simple TRUE, FALSE, UNCERTAIN answer). Please be concise.
+
+   1. The representative consumer always gains from trade. (5 points)
+
+       False. With economies of scale, a country may be worse off by opening up to trade
+       (slides 23-24 of 4 Increasing returns).
+
+   2. A firm exhibits internal scale economies if it has a fixed cost and constant marginal
+       costs. (5 points)
+
+       True. Average cost is falling.
+
+   3. In the specific-factors model, population growth (i.e., growth in the mobile factor)
+       hurts all three factors. (5 points)
+
+       False. Wages will fall, but the rental rates of the other factors should increase because
+       their marginal products are increasing in labor.
+
+   4. In a two-country model of trade, world relative prices must always fall between the
+       pair of autarky relative prices. (5 points)
+
+       False. With external economies of scale, trade can reduce prices everywhere because
+       the supply curve is forward-falling (slides 20-21 of 4 Increasing returns).
+   5. In a specific-factors model with Cobb-Douglas preferences DC1/2DF1/2, an exogenous 10%
+       increase in the relative price of cloth leads to an increase in real wages. (5 points)
+
+                                                          1
+       Uncertain. This is still not enough information. To get full credit, it would be
+       enough to point out that the answer depends on the elasticity of demand for labor
+       in the food sector, too. In particular, if labor demand in the food sector is inelastic
+       enough, then the wage will increase enough to offset the price increase and make real
+       wages increase (slide 32 of 5 Specific Factors Model). The following is not expected
+       of students, but it's helpful: With these preferences, real wages should be measured
+       as w/(pC1/2pF1/2). An exogenous 10% increase in pC (with pF held fixed) must yield at
+       least a 4.9% increase in the nominal wage w for the real wage to increase.
+
+II. Short Question (10 points)
+
+You are asked to provide economic advice to the U.S. administration regarding the following
+economic policy proposals.
+
+    · "The solar panel industry in the United States is currently not able to compete with
+       the international competition. We should put import barriers on solar panels. When
+       US firms are able to compete, we can re-open the imports of solar panels."
+
+          1. Using the concepts presented in this class, describe the economic rational for this
+             proposal. Be concise: one paragraph answers only please. (5 points)
+                - Solution: It is sufficient to talk about (dynamic) economies of scale and
+                   mention "infant industry" argument. When the solar panel industry features
+                   dynamics IRS, protecting the industry until it reaches high enough cumulative
+                   outputs might be justified. See Slide 26 of `4 Increasing return" for more
+                   detail.
+
+          2. Next, list three relevant concerns with this proposal. Again, please be concise. (5
+             points)
+                - Solution: According to Slide 27:
+                   "When considering whether a government should subsidize high-technology
+                   industries, should consider:
+                   (a) The ability of government to subsidize the right activity
+                   (b) Instead of subsidizing specific industries, it may be better to subsidize
+                        research and development through the tax code
+                   (c) The economic importance of externalities (measurable?)
+                   (d) Externalities may occur across countries as well (free-riding)
+
+III. Theoretical exercise (25 points)
+
+Consider a world with 2 countries, US and Mexico, and two goods, cars (C) and food (F).
+Both goods are produced using both capital and labor. Suppose the production function
+
+                                                          2
+for cars and food in the US is: C = 3 min(L, K) and F = 5 min(L, K). There are 50 units
+
+of both capital and labor in the US. The production function for both goods in Mexico is:
+
+C  =  min(  1  L,  K  )  and  F  =  min(  1  L,  K  ).  There  are  500  units  of  labor  and  100                                                                           units  of  capital
+            5                             5
+
+in Mexico.
+
+                                                                                                                                                                          12
+
+   The utility function is the same in both countries: U (C, F ) = C 3 F 3 .
+
+   1. Which country has an absolute advantage in each good? Which country has a com-
+      parative advantage in each good? (5 points)
+
+      Solution. The US has an absolute advantage in both goods: It requires only
+      (L, K) = (1/3, 1/3) and (L, K) = (1/5, 1/5) to make one unit of cars and food, respec-
+      tively, in the US, while it requires (L, K) = (5, 1) to make one unit of either good in
+      Mexico. The US has a comparative advantage in food; Mexico, in cars. To see this,
+      note that the opportunity cost of one car in Mexico is one unit of food, while in the
+      US it is 5/3 units of food.
+
+   2. Draw the world relative supply curve of cars and food with QF /QC on the horizontal
+      axis and PF /PC on the vertical axis. (5 points)
+
+      Solution. Notice that labor and capital will be used in the same fixed proportion
+      across both goods. Notice, too, that the endowments in either country reflect exactly
+      the fixed proportion used in production. In the US, one unit of capital will always be
+      used alongside exactly one unit of labor to produce either food or cars, and there are
+      equal endowments of both factors. Similarly, in Mexico, one unit of capital will always
+      be used alongside exactly five units of labor to produce either food or cars, and the
+      endowment of labor is five times that of capital. Accordingly, we can think of this as
+      the Ricardian model with a composite factor in each country. The US is endowed with
+      50 units of its composite factor; Mexico, with 100 units of its own.
+
+      Relative supply will look as it would in the Ricardian model. There will be a flat region
+
+      at PF /PC = aF /aC = 3/5 until the relative quantity QF /QC = (N/aF )/(N /aC) =
+
+      (50/(1/5))/(100/1) = 2.5, at which relative supply is a vertical line up to PF /PC =
+
+      a     /aC  =  1,   after   which  the  supply     curve  becomes   flat   again.
+         F
+
+   3. What is the world relative demand curve for cars and food? Draw the world relative
+      demand curve on the same graph as the world relative supply curve. (5 points)
+
+                                                                                                                                                                                                              12
+
+      Solution. Preferences in both countries are Cobb-Douglas: U (C, F ) = C 3 F 3 . It
+
+      follows that                               QF = (2/3)E/PF = 2 PC
+                                                 QC (1/3)E/PC PF
+
+      or, equivalently,
+
+                                                        PF =        2
+                                                                           .
+                                                        PC (QF /QC)
+
+                                                        3
+4. Under free trade what is the equilibrium price of food relative to cars PF /PC? How
+   many units of cars and food do the US consumers consume under free trade? (5
+   points)
+
+Solution. Evaluate the relative demand curve at QF /QC = 2.5 to get PF /PC = 4/5.
+Notice that this is also a point on the relative supply curve, so this must be our
+equilibrium point. Relative prices under free trade are PF /PC = 4/5. This equilibrium
+will feature complete specialization, with the US making only food and Mexico making
+only cars. Total world production of food is 250 units; of cars, 100 units. Let's
+normalize PC  1, so PF = 4/5. Then total income in the US is 250 × (4/5) = 200. It
+follows that
+
+QFUS = 2 E = 2 200 = 500
+         3 PF 3 4/5 3
+
+QCUS = 1 E = 1 200 = 200 .
+                               3 PC 3 1        3
+
+5. What are the welfare effects from trade on US consumers? Hint: Compare consumption
+   under free trade with consumption under autarky. (5 points)
+
+   Solution. Under autarky, PF /PC = 3/5 and therefore QF /QC = 10/3. It follows that
+   100/3 units of capital and labor are allocated to food to produce QF = 500/3 and 50/3
+   units are allocated to cars to produce QC = 50 < 3 200 . So US consumers gain from
+   trade because they consume more cars and the same amount of food under free trade
+   than they would under autarky.
+
+IV. Theoretical exercise (20 points)
+
+Elon Musk and Akio Toyoda are stranded on a desert island. There are only two goods
+on the island: Teslas (T) and Toyotas (Y). Elon and Akio have the same Cobb-Douglas
+preferences U (T, Y ) = T 1/5Y 4/5. They have different endowments of the goods. Elon owns
+10 Teslas and 0 Toyotas, and Akio owns 10 Toyotas and 0 Teslas. Both Elon and Akio take
+prices as given.
+
+1. What is the price of Teslas relative to Toyotas under autarky? (5 points)
+
+Solution. In an endowment model, relative quantities must equal relative endow-
+ments, so QT /QY = ET /EY = 10/10 = 1. Relative demand is given by
+
+                               PT =  1
+                                            .
+                               PY 4(QT /QY )
+
+It follows that PT /PY = 1/4.
+
+                               4
+2. Suppose one morning they discover the rest of the world which is endowned with 10
+   Teslas and 90 Toyotas. If they can costlessly trade with the rest of the world (which
+   has the same preferences), what will be the world price of Teslas and Toyotas? (5
+   points)
+
+Solution. Now the total world endowment is (ET , EY ) = (20, 100). So world prices
+
+must be  PT = 1 = 100 = 5 .
+         PY 4(ET /EY ) 80 4
+
+3. Are there aggregate gains from trade on the island? (5 points)
+
+Solution. Yes, there are aggregate gains from trade on the island. This is a neoclassical
+endowment model, so it's sufficient to note that world prices differ from autarky prices.
+
+4. Is Elon gaining from trade with the rest of the world? (5 points)
+
+Solution. Yes, because the relative price of Teslas rose from its level in autarky. He
+must pay this higher price to buy his own Teslas, but that cost is more than offset by
+the increased value of his endowment. Formally, normalize PY = 1 in what follows, and
+note that the value of Elon's endowment under free trade is then 50/4. He consumes
+
+         QTElon = (1/5)(50/4) = 2
+                        (5/4)
+
+         QYElon = (4/5)(50/4) = 10.
+                          (1)
+
+Under autarky, on the other hand, the value of his endowment is just 5/2, so he
+consumes
+
+                                       QTElon = (1/5)(5/2) = 2
+                                                      (1/4)
+
+                                       QYElon = (4/5)(5/2) = 2.
+                                                        (1)
+
+         5
+

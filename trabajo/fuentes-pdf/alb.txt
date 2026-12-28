@@ -1,0 +1,280 @@
+                                                                                                             Economics 131
+                                                                                                             Section Notes
+                                                                                                             GSI: David Albouy
+
+Program Evaluation and the Difference in Difference Estimator
+
+1 Program Evaluation
+
+1.1 Notation
+
+We wish to evaluate the impact of a program or treatment on an outcome Y over a population of individuals.
+
+Suppose that there are two groups indexed by treatment status T = 0, 1 where 0 indicates individuals who
+
+do not receive treatment, i.e. the control group, and 1 indicates individuals who do receive treatment, i.e.
+
+the treatment group. Assume that we observe individuals in two time periods, t = 0, 1 where 0 indicates
+
+a time period before the treatment group receives treatment, i.e. pre-treatment, and 1 indicates a time
+
+period after the treatment group receives treatment, i.e. post-treatment. Every observation is indexed
+
+by the letter i = 1, ..., N ; individuals will typically have two observations each, one pre-treatment and one
+
+post-treatment.   For  the  sake  of  notation  let  Y¯ T  and  Y¯ T  be  the  sample     averages  of   the  outcome   for  the
+
+                                                       0          1            Y¯ C       Y¯ C
+
+treatment  group  before  and  after  treatment,  respectively,  and      let    0   and    1   be  the  corresponding  sample
+
+averages of the outcome for the control group. Subscripts correspond to time period and superscripts to
+
+the treatment status.
+
+1.2 Modeling the Outcome
+
+The outcome Yi is modeled by the following equation
+
+                                      Yi =  + Ti + ti +  (Ti · ti) + i                                        (Outcome)
+
+where the coefficients given by the greek letters , , ,  , are all unknown parameters and i is a random,
+unobserved "error" term which contains all determinants of Yi which our model omits. By inspecting the
+equation you should be able to see that the coefficients have the following interpretation
+
+                           = constant term
+                           = treatment group specific effect (to account for average
+
+                           permanent differences between treatment and control)
+                           = time trend common to control and treatment groups
+                           = true effect of treatment
+
+The purpose of the program evaluation is to find a "good" estimate of , ^, given the data that we have
+available.
+
+Example 1 Card and Krueger (1994, AER) in "Minimum Wages and Employment: A Case Study of the
+Fast-Food Industry in New Jersey and Pennsylvania" try to evaluate the effect of the minimum wage (the
+treatment) on employment (the outcome). On April 1, 1992, New Jersey's minimum wage rose from $4.25
+to $5.05 per hour. To evaluate the impact of the law, the authors surveyed 410 fast-food restaurants in New
+Jersey (the treatment group) and eastern Pennsylvania (the control group) before and after the rise. Yi is
+the employment of a fast food restaurant, Ti is an indicator of whether or not a restaurant is in New Jersey,
+and ti is an indicator of whether the observation is from before or after the minimum wage hike.
+
+1.3 Assumptions for an Unbiased Estimator
+
+A reasonable criterion for a good estimator is that it be unbiased which means that "on average" the
+estimate will be correct, or mathematically that the expected value of the estimator
+
+                                                                   hi
+                                                                E ^ = 
+
+                                                                      1
+The assumptions we need for the difference in difference estimator to be correct are given by the following
+
+   1. The model in equation (Outcome) is correctly specified. For example, the additive structure imposed
+       is correct.
+
+   2. The error term is on average zero: E [i] = 0. Not a hard assumption with the constant term  put
+       in.
+
+   3. The error term is uncorrelated with the other variables in the equation:
+
+                                                                   cov (i, Ti) = 0
+                                                                   cov (i, ti) = 0
+                                                              cov (i, Ti · ti) = 0
+
+       the last of these assumptions, also known as the parallel-trend assumption, is the most critical.
+
+    Under these assumptions we can use equation (Outcome) to determine that expected values of the average
+outcomes are given by
+
+                                                      E £Y0T ¤ =  + 
+                                                      E £Y1T ¤ =  +  +  + 
+                                                      E £Y0C ¤ = 
+                                                      E £Y1C ¤ =  + 
+These equations will prove helpful below.
+
+2 The Difference in Difference Estimator
+
+Before explaining the difference in difference estimator it is best to review the two simple difference estimators
+and understand what can go wrong with these. Understanding what is wrong about as an estimator is as
+important as understanding what is right about it.
+
+2.1 Simple Pre versus Post Estimator
+
+Consider first an estimator based on comparing the average difference in outcome Yi before and after treat-
+ment in the treatment group alone.1
+
+^1  =  Y¯ T  -  Y¯ T                                                               (D1)
+
+         1        0
+
+Taking the expectation of this estimator we get
+                                                E h^1 = E Y i £ ¯1T ¤ - E £Y¯0T ¤
+
+= [ +  +  + ] - [ + ]
+=+
+
+which means that this estimator will be biased so long as  6= 0, i.e. if a time-trend exists in the outcome Yi
+then we will confound the time trend as being part of the treatment effect.
+
+    1 This would be the estimate one would get from an OLS estimate on a regression equation of the form
+                                                                          Yi = 1 + 1Ti + i
+
+on the sample from the treatment group only.
+
+       2
+2.2 Simple Treatment versus Control Estimator
+
+Next consider the estimator based on comparing the average difference in outcome Yi post-treatment, between
+the treatment and control groups, ignoring pre-treatment outcomes.2
+
+                                                            ^2    =  Y¯ T  -  Y¯ C                                                             (D2)
+
+                                                                       1        1
+
+Taking the expectation of this estimator
+                                                E h^1 = E Y i £ ¯1T ¤ - E £Y¯1C ¤
+
+                                                         = [ +  +  + ] - [ + ]
+                                                         =+
+
+and so this estimator is biased so long as  6= 0, i.e. there exist permanent average differences in outcome Yi
+between the treatment groups. The true treatment effect will be confounded by permanent differences in
+treatment and control groups that existed prior to any treatment. Note that in a randomized experiments,
+where subjects are randomly selected into treatment and control groups,  should be zero as both groups
+should be nearly identical: in this case this estimator may perform well in a controlled experimental setting
+typically unavailable in most program evaluation problems seen in economics.
+
+2.3 The Difference in Difference Estimator
+
+The difference in difference (or "double difference") estimator is defined as the difference in average
+
+outcome in the treatment group before and after treatment minus the difference in average outcome in the
+control group before and after treatment3: it is literally a "difference of differences."
+
+                                                   ^DD   =  Y¯ T  -  Y¯ T  -  ¡¯C     -   ¯C¢                                               (DD)
+                                                                               Y1         Y0
+                                                              1        0
+
+Taking the expectation of this estimator we will see that it is unbiased
+
+                                   ^                  £ ¯ T ¤ £ ¯ T ¤ ¡ £ ¯ C¤ £ ¯ C¤¢
+                                   DD = E Y1 - E Y0 - E Y1 - E Y0
+
+                                         =  +  +  +  - ( + ) - ( +  - )
+
+                                         = ( + ) - 
+
+                                         =
+
+This estimator can be seen as taking the difference between two pre-versus-post estimators seen above in
+
+(D1), subtracting the control group's estimator, which captures the time trend , from the treatment group's
+                                                                                                                                     ¡¯T       ¯C¢
+estimator to get .      We can also rearrange terms in equation (DD)                              to  get  ^DD  =  Y¯ T  -  Y¯ C  -   Y     -  Y
+
+                                                                                                                     1        1          0       0
+
+in which can be interpreted as taking the difference of two estimators of the simple treatment versus control
+
+type seen in equation (D2). The difference estimator for the pre-period is used to estimate the permanent
+
+difference , which is then subtracted away from the post-period estimator to get .
+
+Another interpretation of the difference in difference estimator is that is a simple difference estimator
+
+between  the  actual    Y¯ T  and  the   Y¯ T  that   w¡ould   occur¢in       the   post  treatment        period  to    the  treatment     group
+
+                          1                1
+                                   Y¯ T        Y¯ T      Y¯ C     Y¯ C
+had  there  been   no  treatment         =            +        -        , where the subscript "cf " refers to the term "coun-
+                                     cf          0         1        0                                                    hi
+
+terfactual,"  so  that  ^DD   =    Y¯ T  - Y¯ T    .  This  observation       Y¯ T ,  which       has  expectation   E      Y¯ T  =  +  + ,
+
+                                     1         cf                               cf                                            cf
+
+does not exist: it is literally "contrary to fact" since there actually was a treatment in fact. However if our
+
+assumption    are  correct    we  can    construct    legitimate     estimate         of  Y¯ T ,  taking   the  pre  treatment       average   Y¯ T
+
+                                                                                            cf                                                   0
+
+and adding the our estimate  using the pre versus post difference for the control group.
+
+2 This would be the estimate one would get from an OLS estimate on a regression equation of the form
+
+                                                            Yi = 2 + 2ti + i
+
+on the post-treatment samples only.
+    3 This would be the estimate one would get from an OLS estimate of a regression equation of the form given by (Outcome)
+
+on the entire sample.
+
+                                                                      3
+It is common to find difference in difference estimators presented in a table of the following form.
+
+                Pre               Post              Post-Pre Difference
+
+   Treatment          0Y¯ T             Y¯ T1                Y¯ T  -  Y¯ T
+     Control
+                                                               1        0
+T-C Difference        Y¯ C              Y¯ C                 Y¯ C      Y¯ C
+                      0                 1                          -  ¡               ¢
+                            Y¯ C                               1         0      Y¯ C
+                Y¯ T              Y¯ T        Y¯ C  Y¯ T     Y¯ C      Y¯ T
+                      -       0         -                 -        -         -    0
+                  0                 1           1     1        1         0
+
+Notice that the first row ends with the estimate ^1, the second column ends with estimate ^2, and the lower
+right hand corner entry gives the estimate ^DD.
+
+Example 2 According to the model, by Card and Krueger (1994) comparisons of employment growth at
+stores in New Jersey and Pennsylvania (where the minimum wage was constant), provide simple estimates
+of the effect of the higher minimum wage. Some of the results from Table 3 are shown below with the average
+employment in the fast-food restaurants, with standard errors in parentheses
+
+ New Jersey     Before Increase               After Increase             Difference
+(Treatment)             20.44                        21.03                    0.59
+Pennsylvania            (0.51)                       (0.52)                 (0.54)
+                        23.33                        21.17                  -2.16
+  (Control)             (1.35)                       (0.94)                 (1.25)
+                        -2.89                        -0.14                    2.76
+  Difference            (1.44)                       (1.07)                 (1.36)
+
+The difference in difference estimator shows a small increase in employment in New Jersey where the mini-
+mum wage increased. This came as quite a shock to most economists who thought employment would fall.
+Notice that we can see that prior to the increase in the minimum wage Pennsylvania had higher employment
+than New Jersey and that it was bound to fall to a lower level. This may be a failure in the parallel trend
+assumption. However the small, albeit insignificant increase in employment in New Jersey makes it hard to
+accept the hypothesis that employment actually decreased in New Jersey over this time. Although still some-
+what controversial, this study helped change the common presupposition that a small change in the minimum
+wage from a low level was bound to cause a significant decrease in employment.
+
+2.4 Problems with Difference in Difference Estimators
+
+If any of the assumptions listed above do not hold then we have no guarantee that the estimator ^DD is
+unbiased. Unfortunately, it is often difficult and sometimes impossible to check the assumptions in the model
+as they are made about unobservable quantities. Keep in mind that small deviations from the assumptions
+may not matter much as the biases they introduce may be rather small, biases are a matter of degree. It is
+also possible, however, that the biases may be so huge that the estimates we get may be completely wrong,
+even of the opposite sign of the true treatment effect.
+
+    One of the most common problems with difference in difference estimates is the failure of the parallel
+trend assumption. Suppose that cov (i, Ti · ti) = E (i (Ti · ti)) =  so that Y follows a different trend for
+the treatment and control group. The control group has a time trend of C = , while the treatment group
+has a trend of T =  + . In this case the difference in difference estimator will be biased as
+
+                                    E h^DD =  i ¡ T + ¢ - C =  +  +  -  =  + 
+
+The failure of the parallel trend assumption may in fact be a relatively common problem in many program
+evaluation studies, causing many difference in difference estimators to be biased.
+
+    One way to help avoid these problems is to get more data on other time periods before and after treatment
+to see if there are any other pre-existing differences in trends. It may also be possible to find other control
+groups which will can provide additional underlying trends. There is a huge literature on this subject,
+although a good place to start is Meyer (1995).
+
+                                  4
+

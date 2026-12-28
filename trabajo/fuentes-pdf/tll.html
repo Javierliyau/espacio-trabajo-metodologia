@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='max-image-preview:large' />
+<title>Rethinking Your Problem Sets in the World of Generative AI &#8211; Teaching + Learning Lab</title>
+<link rel="alternate" type="application/rss+xml" title="Teaching + Learning Lab &raquo; Feed" href="https://tll.mit.edu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Teaching + Learning Lab &raquo; Comments Feed" href="https://tll.mit.edu/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://tll.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftll.mit.edu%2Frethinking-your-problem-sets-in-the-world-of-generative-ai%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://tll.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftll.mit.edu%2Frethinking-your-problem-sets-in-the-world-of-generative-ai%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-site-logo-inline-css">
+.wp-block-site-logo{box-sizing:border-box;line-height:0}.wp-block-site-logo a{display:inline-block;line-height:0}.wp-block-site-logo.is-default-size img{height:auto;width:120px}.wp-block-site-logo img{height:auto;max-width:100%}.wp-block-site-logo a,.wp-block-site-logo img{border-radius:inherit}.wp-block-site-logo.aligncenter{margin-left:auto;margin-right:auto;text-align:center}:root :where(.wp-block-site-logo.is-style-rounded){border-radius:9999px}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/site-logo/style.min.css */
+</style>
+<style id="wp-block-navigation-link-inline-css">
+.wp-block-navigation .wp-block-navigation-item__label{overflow-wrap:break-word}.wp-block-navigation .wp-block-navigation-item__description{display:none}.link-ui-tools{outline:1px solid #f0f0f0;padding:8px}.link-ui-block-inserter{padding-top:8px}.link-ui-block-inserter__back{margin-left:8px;text-transform:uppercase}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/navigation-link/style.min.css */
+</style>
+<link rel='stylesheet' id='wp-block-navigation-css' href='https://tll.mit.edu/wp-includes/blocks/navigation/style.min.css?ver=7.0.9' media='all' />
+<style id="wp-block-search-inline-css">
+.wp-block-search__button{margin-left:10px;word-break:normal}.wp-block-search__button.has-icon{line-height:0}.wp-block-search__button svg{fill:currentColor;height:1.25em;min-height:24px;min-width:24px;vertical-align:text-bottom;width:1.25em}:where(.wp-block-search__button){border:1px solid #ccc;padding:6px 10px}.wp-block-search__inside-wrapper{display:flex;flex:auto;flex-wrap:nowrap;max-width:100%}.wp-block-search__label{width:100%}.wp-block-search.wp-block-search__button-only .wp-block-search__button{box-sizing:border-box;display:flex;flex-shrink:0;justify-content:center;margin-left:0;max-width:100%}.wp-block-search.wp-block-search__button-only .wp-block-search__inside-wrapper{min-width:0!important;transition-property:width}.wp-block-search.wp-block-search__button-only .wp-block-search__input{flex-basis:100%;transition-duration:.3s}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden,.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden .wp-block-search__inside-wrapper{overflow:hidden}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden .wp-block-search__input{border-left-width:0!important;border-right-width:0!important;flex-basis:0;flex-grow:0;margin:0;min-width:0!important;padding-left:0!important;padding-right:0!important;width:0!important}:where(.wp-block-search__input){appearance:none;border:1px solid #949494;flex-grow:1;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;margin-left:0;margin-right:0;min-width:3rem;padding:8px;text-decoration:unset!important;text-transform:inherit}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper){background-color:#fff;border:1px solid #949494;box-sizing:border-box;padding:4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input{border:none;border-radius:0;padding:0 4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input:focus{outline:none}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) :where(.wp-block-search__button){padding:4px 8px}.wp-block-search.aligncenter .wp-block-search__inside-wrapper{margin:auto}.wp-block[data-align=right] .wp-block-search.wp-block-search__button-only .wp-block-search__inside-wrapper{float:right}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/search/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:#5a5a5a40;border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto #5a5a5a40;outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:#5a5a5a40;border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/columns/style.min.css */
+</style>
+<style id="mfb-meta-field-block-style-inline-css">
+.wp-block-mfb-meta-field-block,.wp-block-mfb-meta-field-block *{box-sizing:border-box}.wp-block-mfb-meta-field-block.is-layout-flow>.prefix,.wp-block-mfb-meta-field-block.is-layout-flow>.suffix,.wp-block-mfb-meta-field-block.is-layout-flow>.value{margin-block-end:0;margin-block-start:0}.wp-block-mfb-meta-field-block.is-display-inline-block>*{display:inline-block}.wp-block-mfb-meta-field-block.is-display-inline-block .prefix{margin-inline-end:var(--mfb--gap,.5em)}.wp-block-mfb-meta-field-block.is-display-inline-block .suffix{margin-inline-start:var(--mfb--gap,.5em)}.wp-block-mfb-meta-field-block .value img,.wp-block-mfb-meta-field-block .value video{height:auto;max-width:100%}.is-wysiwyg-field:not(.is-display-inline-block)>.value{display:flow-root}
+
+/*# sourceURL=https://tll.mit.edu/wp-content/plugins/display-a-meta-field-as-block-premium/build/style-index.css */
+</style>
+<link rel='stylesheet' id='mfb-premium-style-css' href='https://tll.mit.edu/wp-content/plugins/display-a-meta-field-as-block-premium/build/style-premium.css?ver=1.6.2' media='all' />
+<style id="wp-block-post-title-inline-css">
+.wp-block-post-title{box-sizing:border-box;word-break:break-word}.wp-block-post-title :where(a){display:inline-block;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-decoration:inherit}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/post-title/style.min.css */
+</style>
+<style id="wp-block-categories-inline-css">
+.wp-block-categories{box-sizing:border-box}.wp-block-categories.alignleft{margin-right:2em}.wp-block-categories.alignright{margin-left:2em}.wp-block-categories.wp-block-categories-dropdown.aligncenter{text-align:center}.wp-block-categories .wp-block-categories__label:not(.screen-reader-text){display:block;width:100%}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/categories/style.min.css */
+</style>
+<style id="wp-block-breadcrumbs-inline-css">
+.wp-block-breadcrumbs{box-sizing:border-box}.wp-block-breadcrumbs ol{flex-wrap:wrap;list-style:none}.wp-block-breadcrumbs li,.wp-block-breadcrumbs ol{align-items:center;display:flex;margin:0;padding:0}.wp-block-breadcrumbs li:not(:last-child):after{content:var(--separator,"/");margin:0 .5em;opacity:.7}.wp-block-breadcrumbs span{color:inherit}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/breadcrumbs/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+
+				ul.is-style-checkmark-list {
+					list-style-type: "\2713";
+				}
+
+				ul.is-style-checkmark-list li {
+					padding-inline-start: 1ch;
+				}
+/*# sourceURL=wp-block-list-inline-css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=https://tll.mit.edu/wp-includes/blocks/post-content/style.min.css */
+</style>
+<link rel='stylesheet' id='dashicons-css' href='https://tll.mit.edu/wp-includes/css/dashicons.min.css?ver=7.0.9' media='all' />
+<link rel='stylesheet' id='menu-icons-extra-css' href='https://tll.mit.edu/wp-content/plugins/menu-icons/css/extra.min.css?ver=0.13.25' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<link rel='stylesheet' id='awsm-ead-plus-public-css' href='https://tll.mit.edu/wp-content/plugins/embed-any-document-plus/css/embed-public.min.css?ver=2.8.2' media='all' />
+<link rel='stylesheet' id='metaslider-blocks-editor-css-css' href='https://tll.mit.edu/wp-content/plugins/ml-slider/admin/assets/dist/css/editor-block.css?ver=3.111.2' media='all' property='stylesheet' />
+<link rel='stylesheet' id='coblocks-frontend-css' href='https://tll.mit.edu/wp-content/plugins/coblocks/dist/style-coblocks-1.css?ver=3.1.17.1' media='all' />
+<link rel='stylesheet' id='coblocks-extensions-css' href='https://tll.mit.edu/wp-content/plugins/coblocks/dist/style-coblocks-extensions.css?ver=3.1.17.1' media='all' />
+<link rel='stylesheet' id='coblocks-animation-css' href='https://tll.mit.edu/wp-content/plugins/coblocks/dist/style-coblocks-animation.css?ver=2677611078ee87eb3b1c' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--base: #FFFFFF;--wp--preset--color--contrast: #111111;--wp--preset--color--accent-1: #FFEE58;--wp--preset--color--accent-2: #F6CFF4;--wp--preset--color--accent-3: #503AA8;--wp--preset--color--accent-4: #686868;--wp--preset--color--accent-5: #FBFAF3;--wp--preset--color--accent-6: color-mix(in srgb, currentColor 20%, transparent);--wp--preset--color--custom-headings: #231f20;--wp--preset--color--custom-text: #58595b;--wp--preset--color--custom-tll-blue: #1156bf;--wp--preset--color--custom-light-red: #f9e3e3;--wp--preset--color--custom-light-blue: #e2eeff;--wp--preset--color--custom-red: #8a2020;--wp--preset--color--custom-light-grey: #e3dede38;--wp--preset--color--custom-buttons: #334aff;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 0.875rem;--wp--preset--font-size--medium: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.233), 1.125rem);--wp--preset--font-size--large: clamp(1.125rem, 1.125rem + ((1vw - 0.2rem) * 0.465), 1.375rem);--wp--preset--font-size--x-large: clamp(1.75rem, 1.75rem + ((1vw - 0.2rem) * 0.465), 2rem);--wp--preset--font-size--xx-large: clamp(2.15rem, 2.15rem + ((1vw - 0.2rem) * 1.581), 3rem);--wp--preset--font-family--manrope: Manrope, sans-serif;--wp--preset--font-family--fira-code: "Fira Code", monospace;--wp--preset--font-family--lato: Lato, sans-serif;--wp--preset--spacing--20: 10px;--wp--preset--spacing--30: 20px;--wp--preset--spacing--40: 30px;--wp--preset--spacing--50: clamp(30px, 5vw, 50px);--wp--preset--spacing--60: clamp(30px, 7vw, 70px);--wp--preset--spacing--70: clamp(50px, 7vw, 90px);--wp--preset--spacing--80: clamp(70px, 10vw, 140px);--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:root { --wp--style--global--content-size: 1180px;--wp--style--global--wide-size: 1180px; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--base);color: var(--wp--preset--color--custom-color-2);font-family: var(--wp--preset--font-family--lato);font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.233), 1rem);font-style: normal;font-weight: 400;letter-spacing: 0px;line-height: 1.5;--wp--style--root--padding-top: 0;--wp--style--root--padding-right: 0;--wp--style--root--padding-bottom: 0;--wp--style--root--padding-left: 0;}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--custom-tll-blue);}:root :where(a:where(:not(.wp-element-button)):hover){text-decoration: none;}h1, h2, h3, h4, h5, h6{color: var(--wp--preset--color--custom-color-1);font-style: normal;font-weight: 400;letter-spacing: 0px;line-height: 1.125;}h1{font-size: clamp(1.502rem, 1.502rem + ((1vw - 0.2rem) * 1.857), 2.5rem);font-style: normal;font-weight: 400;line-height: 1.2;}h2{font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.698), 1.25rem);font-style: normal;font-weight: 700;line-height: 1.2;}h3{font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.474), 1.13rem);font-style: italic;font-weight: 600;line-height: 1.2;}h4{font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.233), 1rem);font-style: normal;font-weight: 700;line-height: 1.2;text-transform: none;}h5{font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.121), 0.94rem);font-style: normal;font-weight: 600;letter-spacing: 0.5px;line-height: 1.2;}h6{font-size: 0.81rem;font-style: normal;font-weight: 700;letter-spacing: 0.3px;line-height: 1.2;text-transform: uppercase;}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--contrast);border-width: 0;color: var(--wp--preset--color--base);font-family: inherit;font-size: var(--wp--preset--font-size--medium);font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: 1rem;padding-right: 2.25rem;padding-bottom: 1rem;padding-left: 2.25rem;text-decoration: none;text-transform: inherit;}:root :where(.wp-element-button:hover, .wp-block-button__link:hover){background-color: color-mix(in srgb, var(--wp--preset--color--contrast) 85%, transparent);border-color: transparent;color: var(--wp--preset--color--base);}:root :where(.wp-element-button:focus, .wp-block-button__link:focus){outline-color: var(--wp--preset--color--accent-4);outline-offset: 2px;}:root :where(.wp-element-caption, .wp-block-audio figcaption, .wp-block-embed figcaption, .wp-block-gallery figcaption, .wp-block-image figcaption, .wp-block-table figcaption, .wp-block-video figcaption){font-size: var(--wp--preset--font-size--small);line-height: 1.4;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-base-color{color: var(--wp--preset--color--base) !important;}.has-contrast-color{color: var(--wp--preset--color--contrast) !important;}.has-accent-1-color{color: var(--wp--preset--color--accent-1) !important;}.has-accent-2-color{color: var(--wp--preset--color--accent-2) !important;}.has-accent-3-color{color: var(--wp--preset--color--accent-3) !important;}.has-accent-4-color{color: var(--wp--preset--color--accent-4) !important;}.has-accent-5-color{color: var(--wp--preset--color--accent-5) !important;}.has-accent-6-color{color: var(--wp--preset--color--accent-6) !important;}.has-custom-headings-color{color: var(--wp--preset--color--custom-headings) !important;}.has-custom-text-color{color: var(--wp--preset--color--custom-text) !important;}.has-custom-tll-blue-color{color: var(--wp--preset--color--custom-tll-blue) !important;}.has-custom-light-red-color{color: var(--wp--preset--color--custom-light-red) !important;}.has-custom-light-blue-color{color: var(--wp--preset--color--custom-light-blue) !important;}.has-custom-red-color{color: var(--wp--preset--color--custom-red) !important;}.has-custom-light-grey-color{color: var(--wp--preset--color--custom-light-grey) !important;}.has-custom-buttons-color{color: var(--wp--preset--color--custom-buttons) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-base-background-color{background-color: var(--wp--preset--color--base) !important;}.has-contrast-background-color{background-color: var(--wp--preset--color--contrast) !important;}.has-accent-1-background-color{background-color: var(--wp--preset--color--accent-1) !important;}.has-accent-2-background-color{background-color: var(--wp--preset--color--accent-2) !important;}.has-accent-3-background-color{background-color: var(--wp--preset--color--accent-3) !important;}.has-accent-4-background-color{background-color: var(--wp--preset--color--accent-4) !important;}.has-accent-5-background-color{background-color: var(--wp--preset--color--accent-5) !important;}.has-accent-6-background-color{background-color: var(--wp--preset--color--accent-6) !important;}.has-custom-headings-background-color{background-color: var(--wp--preset--color--custom-headings) !important;}.has-custom-text-background-color{background-color: var(--wp--preset--color--custom-text) !important;}.has-custom-tll-blue-background-color{background-color: var(--wp--preset--color--custom-tll-blue) !important;}.has-custom-light-red-background-color{background-color: var(--wp--preset--color--custom-light-red) !important;}.has-custom-light-blue-background-color{background-color: var(--wp--preset--color--custom-light-blue) !important;}.has-custom-red-background-color{background-color: var(--wp--preset--color--custom-red) !important;}.has-custom-light-grey-background-color{background-color: var(--wp--preset--color--custom-light-grey) !important;}.has-custom-buttons-background-color{background-color: var(--wp--preset--color--custom-buttons) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-base-border-color{border-color: var(--wp--preset--color--base) !important;}.has-contrast-border-color{border-color: var(--wp--preset--color--contrast) !important;}.has-accent-1-border-color{border-color: var(--wp--preset--color--accent-1) !important;}.has-accent-2-border-color{border-color: var(--wp--preset--color--accent-2) !important;}.has-accent-3-border-color{border-color: var(--wp--preset--color--accent-3) !important;}.has-accent-4-border-color{border-color: var(--wp--preset--color--accent-4) !important;}.has-accent-5-border-color{border-color: var(--wp--preset--color--accent-5) !important;}.has-accent-6-border-color{border-color: var(--wp--preset--color--accent-6) !important;}.has-custom-headings-border-color{border-color: var(--wp--preset--color--custom-headings) !important;}.has-custom-text-border-color{border-color: var(--wp--preset--color--custom-text) !important;}.has-custom-tll-blue-border-color{border-color: var(--wp--preset--color--custom-tll-blue) !important;}.has-custom-light-red-border-color{border-color: var(--wp--preset--color--custom-light-red) !important;}.has-custom-light-blue-border-color{border-color: var(--wp--preset--color--custom-light-blue) !important;}.has-custom-red-border-color{border-color: var(--wp--preset--color--custom-red) !important;}.has-custom-light-grey-border-color{border-color: var(--wp--preset--color--custom-light-grey) !important;}.has-custom-buttons-border-color{border-color: var(--wp--preset--color--custom-buttons) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-xx-large-font-size{font-size: var(--wp--preset--font-size--xx-large) !important;}.has-manrope-font-family{font-family: var(--wp--preset--font-family--manrope) !important;}.has-fira-code-font-family{font-family: var(--wp--preset--font-family--fira-code) !important;}.has-lato-font-family{font-family: var(--wp--preset--font-family--lato) !important;}/* Header CSS Start */
+
+.tll-header-search .wp-block-search__inside-wrapper {
+    position: relative;
+    padding: 0px;
+    border: none;
+    border-radius: 4px;
+}
+
+.tll-header-search .wp-block-search__inside-wrapper input {
+    height: 30px;
+    border: 1px solid #757575;
+    max-width: 132px;
+}
+
+.tll-header-search .wp-block-search__inside-wrapper button.wp-block-search__button {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    min-width: 45px;
+    background: #1156BF;
+    color: #fff;
+    border-radius: 4px !important;
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+}
+
+
+/* Header CSS End */
+
+/* TLL Accordion CSS Start */
+
+span.tll-accordion-subheading {
+    position: relative;
+    display: block;
+    font-size: 16px;
+    line-height: 24px;
+    color: #1156bf;
+    font-weight: 400;
+}
+
+/* Sets the title padding to make room for icon */
+.accordion-icon-goal-blue,
+.accordion-icon-time-blue,
+.accordion-icon-cognition-blue,
+.accordion-icon-motivation-blue,
+.accordion-icon-wellbeing-blue {
+    padding-left: 100px;
+}
+
+/* Styling and positioning of icon itself */
+
+.accordion-icon-goal-blue .wp-block-accordion-heading__toggle-title::before,
+.accordion-icon-time-blue .wp-block-accordion-heading__toggle-title::before,
+.accordion-icon-cognition-blue .wp-block-accordion-heading__toggle-title::before,
+.accordion-icon-motivation-blue .wp-block-accordion-heading__toggle-title::before,
+.accordion-icon-wellbeing-blue .wp-block-accordion-heading__toggle-title::before{
+    content: "";
+    width: 50px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: absolute;
+    left: 40px;
+}
+
+/* Icon to be used based on the class added */
+.accordion-icon-goal-blue .wp-block-accordion-heading__toggle-title::before {
+    background-image: url("https://sites.mit.edu/tll/files/2025/10/Goal-blue.jpg");
+}
+
+.accordion-icon-time-blue .wp-block-accordion-heading__toggle-title::before {
+    background-image: url("https://sites.mit.edu/tll/files/2025/10/Time-blue.jpg");
+}
+
+.accordion-icon-cognition-blue .wp-block-accordion-heading__toggle-title::before {
+    background-image: url("https://sites.mit.edu/tll/files/2025/10/Cognition-blue.jpg");
+}
+
+.accordion-icon-motivation-blue .wp-block-accordion-heading__toggle-title::before {
+    background-image: url("https://sites.mit.edu/tll/files/2025/10/Motivation-blue-1.jpg");
+}
+
+.accordion-icon-wellbeing-blue .wp-block-accordion-heading__toggle-title::before {
+    background-image: url("https://sites.mit.edu/tll/files/2025/10/wellbeing-blue2.jpg");
+}
+
+/* TLL Accordion CSS End */
+
+/* Page Title Area CSS Start */
+
+.tll-page-title-area {
+    position: relative;
+}
+
+.tll-page-title-area .is-acf-field.is-image-field {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+}
+
+.tll-page-title-area .is-acf-field.is-image-field figure.wp-block-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0px auto;
+}
+
+.tll-page-title-area .is-acf-field.is-image-field figure.wp-block-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+}
+
+.tll-page-title-area .wp-block-post-title {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.tll-page-title-area:after {
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.45) 100%);
+    z-index: 0;
+}
+
+
+ul.tll-blog-sidbar-menu li.wp-block-navigation-item.current-menu-item a {color: #231f20;}
+/* Page Title Area CSS End */
+
+/* Homepage CSS Start */
+.tll-homepage-slider .flexslider {
+    margin-bottom: 0px !important;
+}
+
+.tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption {
+   position: relative;
+   width: 100%;
+   background-color: #ffffff00 !important;
+   padding: 0px;
+   box-sizing: border-box !important;
+   max-width: 1210px;
+   top: unset;
+   left: unset;
+   transform: translateY(0%);
+   margin: 0px auto;
+}
+
+.tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption>div {
+    position: absolute;
+    width: 420px;
+    background: rgba(255, 255, 255, 0.9) !important;
+    min-height: 340px;
+    bottom: auto;
+    right: 15px;
+    left: auto;
+    text-align: left;
+    transform: translateY(35%);
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption h2 {
+    font-size: 38px;
+    line-height: 46px;
+    color: #1156bf;
+    font-weight: 800;
+    margin: 0px auto 10px;
+}
+
+.tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #231f20;
+}
+
+.tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption a {
+    text-transform: uppercase;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #1156BF !important;
+}
+
+.tll-homepage-slider ol.flex-control-nav {
+    position: relative;
+}
+
+.tll-homepage-slider .flexslider .flex-control-nav li a {
+    border-radius: 50% !important;
+    border: 3px solid #fff !important;
+    background: transparent !important;
+    width: 10px !important;
+    height: 10px !important;
+    opacity: 1 !important;
+}
+
+.tll-homepage-slider .flexslider .flex-control-nav li a.flex-active {
+    background: #fff !important;
+}
+
+ol.flex-control-nav.flex-control-paging {
+    position: relative;
+    max-width: 1210px;
+    text-align: left;
+    bottom: 50px !important;
+}
+
+.tll-home-events .calendarp-date-item {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    border: none !important;
+}
+
+.tll-home-events .calendarp-date-item  .calendarp-date {
+    padding: 0px !important;
+}
+
+.tll-home-events .calendarp-date-item .calendar-event {
+    position: relative;
+    max-width: 200px;
+    padding: 0px !important;
+}
+
+.tll-home-events .calendarp-date-item .calendar-event h3 {
+    font-size: 16px !important;
+    line-height: 1;
+   margin: 0px auto 5px;
+}
+
+.tll-home-events .calendarp-date-item .calendar-event h3 a {
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.tll-home-events .calendarp-date-item .calendarp-events {
+    padding: 0px !important;
+}
+
+
+
+/* Homepage CSS End */
+
+/* About Page CSS Start */
+.wp-block-coblocks-accordion.tll-accordion .wp-block-coblocks-accordion-item {
+    border-radius: 0px  !important;
+}
+
+.wp-block-coblocks-accordion.tll-accordion .wp-block-coblocks-accordion-item summary.wp-block-coblocks-accordion-item__title {
+    border-radius: 0px !important;
+}
+
+.wp-block-coblocks-accordion.tll-accordion .wp-block-coblocks-accordion-item .wp-block-coblocks-accordion-item__content {
+    border: none;
+    border-radius: 0px;
+}
+/* About Page CSS End */
+
+/* Events Page CSS Start */
+.tll-events-list .calendarp .calendarp-date {
+    display: none;
+}
+
+.tll-events-list .calendarp .calendarp-events {
+    position: relative;
+    padding: 0px !important;
+}
+
+.tll-events-list .calendarp .calendarp-events  .calendarp-event-thumbnail {
+    order: 1;
+    float: left;
+    display: inline-block !important;
+    max-width: 40%;
+    margin: 0px !important;
+}
+
+.tll-events-list .calendarp .calendarp-events .calendar-event {
+    position: relative;
+    padding: 0px !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    box-sizing: border-box;
+}
+
+.tll-events-list .calendarp .calendarp-events .calendar-event h3 {
+    max-width: 55%;
+    order: 2;
+}
+
+.tll-events-list .calendarp .calendarp-events .calendar-event .calendarp-event-meta {
+    max-width: 55%;
+    order: 3;
+}
+
+.tll-events-list .calendarp .calendarp-events .calendar-event img.wp-post-image {
+    max-width: 100%;
+    height: auto;
+    max-height: 240px;
+}
+
+
+.tll-events-list .calendarp .calendarp-date-item {
+    position: relative;
+    padding: 0px 0px 20px;
+}
+
+.tll-events-list .calendarp .calendarp-events .calendar-event h3 a {
+    font-size: 20px;
+    line-height: 30px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.hide-date-icon .calendarp-date {
+    display: none;
+}
+
+.small-date-icon .calendarp-date-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.small-date-icon .calendarp-date {
+    width: 10% !important;
+}
+
+.small-date-icon .calendarp-date .calendarp-date-month {
+    font-size: 14px !important;
+}
+
+.small-date-icon .calendarp-date .calendarp-date-day {
+    font-size: 20px !important;
+}
+
+.small-date-icon .calendarp-events {
+    width: 90%;
+}
+/* Events Page CSS End*/
+
+/* Teaching Resources Page CSS Start */
+.tll-page-taxonomies {
+    position: relative;
+}
+
+.tll-page-taxonomies .wp-block-post-terms a {
+    position: relative;
+    display: block;
+    padding-left: 15px;
+}
+
+.tll-page-taxonomies .wp-block-post-terms  span.wp-block-post-terms__separator {
+    display: none;
+}
+
+.tll-page-taxonomies .wp-block-post-terms a:before {
+    position: absolute;
+    content: '';
+    height: 6px;
+    width: 6px;
+    background-color: #58595B;
+    border-radius: 50%;
+    left: 0px;
+    top: 8px;
+}
+.tll-page-folder-taxonomies-filter {
+    position: relative;
+    background-color: #e8e8e8;
+    padding: 40px;
+}
+
+.tll-page-folder-taxonomies-filter ul {
+    position: relative;
+    padding: 0px;
+    margin: 0px auto;
+    display: block !important;
+}
+
+.tll-page-folder-taxonomies-filter ul li {
+    position: relative;
+    display: block;
+}
+
+.tll-page-folder-taxonomies-filter ul li {
+    margin: 0px auto 20px;
+}
+
+.tll-page-folder-taxonomies-filter input[type="submit"] {
+    position: relative;
+    margin: 0px;
+    padding: 7px 15px;
+    min-width: 45px;
+    background: #1156BF;
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.tll-page-folder-taxonomies-filter ul li:last-child {
+    margin-bottom: 0px;
+}
+
+.wp-block-accordion-heading__toggle {
+box-sizing: border-box;
+}
+/* Teaching Resources Page CSS End */
+
+/* Subscribe Page CSS Start */
+.tll-mc-form .mc-field-group input[type="text"],.tll-mc-form .mc-field-group input[type="email"] {
+    border: none;
+    color: #231f20;
+    font-size: 14px;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    width: 300px;
+    border-radius: 20px;
+    -moz-border-radius: 20px;
+    -webkit-border-radius: 20px;
+    background: #e8e8e8;
+}
+
+.tll-mc-form .mc-field-group.list-field ul {
+    position: relative;
+    padding: 0px;
+    list-style-type: none;
+}
+
+.tll-mc-form input#mc-embedded-subscribe {
+    background: #1156bf;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    width: 200px;
+    max-width: 90%;
+    padding: 8px 0;
+    border-radius: 20px;
+    -moz-border-radius: 20px;
+    -webkit-border-radius: 20px;
+    cursor: pointer;
+}
+/* Subscribe Page CSS End */
+
+/* Post Details Page CSS Start */
+
+.tll-post-single-tags a {
+    background-color: #f8f9fa;
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: .25rem;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    margin-right: 10px;
+margin-bottom: 10px;
+}
+
+.tll-post-single-tags span.wp-block-post-terms__separator {
+    display: none;
+}
+
+.tll-post-single-tags a:hover {
+    background-color: #dae0e5;
+}
+/* Post Details Page CSS End */
+
+/* Tll Tab CSS Start*/
+
+.tll-nav-tab-links-h-65 a {
+    min-height: 65px;
+    display: inline-block;
+}
+
+/* Tll Tab CSS End*/
+
+/* Footer CSS Start */
+
+.tll-footer-social .wp-block-coblocks-social ul {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.tll-footer-social .wp-block-coblocks-social ul li a span.wp-block-coblocks-social__icon {
+    background-color: #58595b;
+}
+
+.tll-footer-social .wp-block-coblocks-social ul li a span.wp-block-coblocks-social__icon:hover {
+    background-color: #1156BF;
+}
+
+.tll-footer-social .wp-block-coblocks-social ul li:nth-child(2) span.wp-block-coblocks-social__icon {
+    width: 35px !important;
+    height: 35px !important;
+}
+
+/* Footer CSS End */
+
+
+/* Responsive CSS Start */
+
+@media only screen and (max-width: 767px){
+
+.tll-header-top .wp-block-site-logo {
+    text-align: center;
+}
+
+.tll-header-top-right {
+    justify-content: center !important;
+    flex-wrap: wrap;
+}
+}
+/* Responsive CSS End */
+
+/* Table Block in Events - Temp No Stripe Solution */
+.event-table-no-stripe tr, .event-table-no-stripe thead, .event-table-no-stripe tfoot {
+    background: none !important;
+}
+
+/* Home Slider Smaller Screens - START */
+@media only screen and (max-width: 1199px){
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption h2 {
+        font-size: 20px;
+        line-height: 1.2;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption p {
+        font-size: 14px;
+        line-height: 1.3;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption a {
+        font-size: 14px;
+        line-height: 1.3;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption > div {
+        min-height: unset;
+    }
+    }
+    @media only screen and (max-width: 767px){
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption > div {
+        transform: translate(0);
+        top: 10px;
+        left: 15px;
+        padding: 15px 25px 5px;
+        width: auto;
+    }
+    ol.flex-control-nav.flex-control-paging {
+        text-align: center;
+        bottom: 25px !important;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption h2 {
+        font-size: 16px;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption p {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption a {
+        font-size: 12px !important;
+    }
+    .tll-homepage-slider .flexslider ul.slides li.ms-image {
+        min-height: 240px;
+    }
+    .tll-homepage-slider .flexslider ul.slides li.ms-image img.msDefaultImage {
+        min-height: 240px;
+        object-fit: cover;
+    }
+}
+
+@media only screen and (min-width: 925px) and (max-width: 1199px) {
+    .tll-homepage-slider .flexslider ul.slides li .caption-wrap .caption>div {
+        min-height: 250px;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 994px) {
+    ul#mega-menu-max_mega_menu_1>li>ul.mega-sub-menu>li>ul.mega-sub-menu>li>ul.mega-sub-menu {
+        left: 0 !important;
+        top: 150px !important;
+    }
+}
+/* Home Slider Smaller Screens - END */
+
+.cp-category-dropdown select {
+    padding: 10px;
+    color: #1156bf;
+    font-weight: 400;
+    max-width: 100%;
+}
+:root :where(.wp-block-columns-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-columns-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-columns-is-layout-flow) > *{margin-block-start: var(--wp--preset--spacing--50);margin-block-end: 0;}:root :where(.wp-block-columns-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-columns-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-columns-is-layout-constrained) > *{margin-block-start: var(--wp--preset--spacing--50);margin-block-end: 0;}:root :where(.wp-block-columns-is-layout-flex){gap: var(--wp--preset--spacing--50);}:root :where(.wp-block-columns-is-layout-grid){gap: var(--wp--preset--spacing--50);}
+:root :where(.wp-block-post-title a:where(:not(.wp-element-button))){text-decoration: none;}
+:root :where(.wp-block-post-title a:where(:not(.wp-element-button)):hover){text-decoration: underline;}
+:root :where(.wp-block-search .wp-block-search__label, .wp-block-search .wp-block-search__input, .wp-block-search .wp-block-search__button){font-size: var(--wp--preset--font-size--medium);line-height: 1.6;}:root :where(.wp-block-search .wp-block-search__input){border-radius:3.125rem;padding-left:1.5625rem;padding-right:1.5625rem;border-color:var(--wp--preset--color--accent-6);}
+:root :where(.wp-block-search .wp-element-button,.wp-block-search  .wp-block-button__link){border-radius: 3.125rem;margin-left: 1.125rem;}
+:root :where(.wp-block-search .wp-element-button:hover,.wp-block-search  .wp-block-button__link:hover){border-color: transparent;}
+:root :where(.wp-block-navigation){font-size: var(--wp--preset--font-size--medium);}
+:root :where(.wp-block-navigation a:where(:not(.wp-element-button))){text-decoration: none;}
+:root :where(.wp-block-navigation a:where(:not(.wp-element-button)):hover){text-decoration: underline;}
+:root :where(.wp-block-list li){margin-top: 0.5rem;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-c5c5bbf8{gap:var(--wp--preset--spacing--40);justify-content:center;}.wp-container-content-962be591{flex-basis:80px;}.wp-container-core-group-is-layout-d5123998{gap:var(--wp--preset--spacing--30);justify-content:flex-end;}.wp-container-core-columns-is-layout-9b7bffa5{flex-wrap:nowrap;gap:var(--wp--preset--spacing--30) var(--wp--preset--spacing--30);}.wp-container-core-group-is-layout-c26b19ad > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}.wp-container-core-group-is-layout-b3651c41{flex-wrap:nowrap;justify-content:center;}.wp-container-core-group-is-layout-e1a0efe0 > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}.wp-container-core-group-is-layout-a03b38bd > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}.wp-container-core-column-is-layout-cbcd4ae7 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-column-is-layout-cbcd4ae7 > * + *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-9790f0ff > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-9790f0ff > * + *{margin-block-start:var(--wp--preset--spacing--30);margin-block-end:0;}.wp-container-core-group-is-layout-bcc66be2 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-bcc66be2 > * + *{margin-block-start:var(--wp--preset--spacing--40);margin-block-end:0;}.wp-container-core-group-is-layout-c8bc887d > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}.wp-container-core-group-is-layout-c8bc887d > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-c8bc887d > * + *{margin-block-start:var(--wp--preset--spacing--30);margin-block-end:0;}.wp-elements-b8c36772fe8593b5954f969749461084 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--custom-color-1);}.wp-elements-eff578f4d4ff9c66bc24b20bb3316154 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--custom-color-1);}.wp-elements-f61be80167174f0c0b7f6525bf7cd20c a:where(:not(.wp-element-button)){color:var(--wp--preset--color--custom-color-1);}.wp-elements-90ab5551393d331fdc43f7aaeeb291a8 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--custom-color-1);}.wp-elements-ded3465b3305d751f9fe61472e13a199 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--custom-color-1);}.wp-container-core-group-is-layout-6f211298 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-6f211298 > * + *{margin-block-start:var(--wp--preset--spacing--20);margin-block-end:0;}.wp-container-core-columns-is-layout-a78f41f9{flex-wrap:nowrap;gap:var(--wp--preset--spacing--40) var(--wp--preset--spacing--40);}.wp-container-core-group-is-layout-fd08eada > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}.wp-container-core-columns-is-layout-794e3cfa{flex-wrap:nowrap;}.wp-container-core-group-is-layout-fed8f2c8 > .alignfull{margin-right:calc(var(--wp--preset--spacing--20) * -1);margin-left:calc(var(--wp--preset--spacing--20) * -1);}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link rel='stylesheet' id='searchandfilter-css' href='https://tll.mit.edu/wp-content/plugins/search-filter/style.css?ver=1' media='all' />
+<link rel='stylesheet' id='wpa-style-css' href='https://tll.mit.edu/wp-content/plugins/wp-accessibility/css/wpa-style.css?ver=2.4.5' media='all' />
+<style id="wpa-style-inline-css">
+:root { --admin-bar-top : 7px; }
+/*# sourceURL=wpa-style-inline-css */
+</style>
+<link rel='stylesheet' id='megamenu-css' href='https://tll.mit.edu/files/maxmegamenu/style.css?ver=11b5db' media='all' />
+<style id="twentytwentyfive-style-inline-css">
+a{text-decoration-thickness:1px!important;text-underline-offset:.1em}:where(.wp-site-blocks :focus){outline-style:solid;outline-width:2px}.wp-block-navigation .wp-block-navigation-submenu .wp-block-navigation-item:not(:last-child){margin-bottom:3px}.wp-block-navigation .wp-block-navigation-item .wp-block-navigation-item__content{outline-offset:4px}.wp-block-navigation .wp-block-navigation-item ul.wp-block-navigation__submenu-container .wp-block-navigation-item__content{outline-offset:0}blockquote,caption,figcaption,h1,h2,h3,h4,h5,h6,p{text-wrap:pretty}.more-link{display:block}:where(pre){overflow-x:auto}
+/*# sourceURL=https://tll.mit.edu/wp-content/themes/twentytwentyfive/style.min.css */
+</style>
+<script id="jquery-core-js-extra">
+var msreader_featured_posts = {"saving":"Saving...","post_featured":"This post is featured","feature":"Feature","unfeature":"Unfeature","nonce":"44e9e648d7"};
+//# sourceURL=jquery-core-js-extra
+</script>
+<script id="jquery-core-js" src="https://tll.mit.edu/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://tll.mit.edu/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-js-after">
+var ajaxurl = 'https://tll.mit.edu/wp-admin/admin-ajax.php';
+//# sourceURL=jquery-js-after
+</script>
+<link rel="https://api.w.org/" href="https://tll.mit.edu/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://tll.mit.edu/wp-json/wp/v2/posts/6714" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://tll.mit.edu/xmlrpc.php?rsd" />
+<meta name="generator" content="Teaching + Learning Lab 7.0.9 - https://tll.mit.edu" />
+<link rel="canonical" href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/" />
+<link rel='shortlink' href='https://tll.mit.edu/?p=6714' />
+	<style>
+		@media screen and (max-width: 782px) {
+			#wpadminbar li#wp-admin-bar-log-in,
+			#wpadminbar li#wp-admin-bar-register {
+				display: block;
+			}
+
+			#wpadminbar li#wp-admin-bar-log-in a,
+			#wpadminbar li#wp-admin-bar-register a {
+				padding: 0 8px;
+			}
+		}
+	</style>
+
+        <script type="text/javascript">
+            var jQueryMigrateHelperHasSentDowngrade = false;
+
+			window.onerror = function( msg, url, line, col, error ) {
+				// Break out early, do not processing if a downgrade reqeust was already sent.
+				if ( jQueryMigrateHelperHasSentDowngrade ) {
+					return true;
+                }
+
+				var xhr = new XMLHttpRequest();
+				var nonce = '69e8270b88';
+				var jQueryFunctions = [
+					'andSelf',
+					'browser',
+					'live',
+					'boxModel',
+					'support.boxModel',
+					'size',
+					'swap',
+					'clean',
+					'sub',
+                ];
+				var match_pattern = /\)\.(.+?) is not a function/;
+                var erroredFunction = msg.match( match_pattern );
+
+                // If there was no matching functions, do not try to downgrade.
+                if ( null === erroredFunction || typeof erroredFunction !== 'object' || typeof erroredFunction[1] === "undefined" || -1 === jQueryFunctions.indexOf( erroredFunction[1] ) ) {
+                    return true;
+                }
+
+                // Set that we've now attempted a downgrade request.
+                jQueryMigrateHelperHasSentDowngrade = true;
+
+				xhr.open( 'POST', 'https://tll.mit.edu/wp-admin/admin-ajax.php' );
+				xhr.setRequestHeader( 'Content-Type', 'application/x-www-form-urlencoded' );
+				xhr.onload = function () {
+					var response,
+                        reload = false;
+
+					if ( 200 === xhr.status ) {
+                        try {
+                        	response = JSON.parse( xhr.response );
+
+                        	reload = response.data.reload;
+                        } catch ( e ) {
+                        	reload = false;
+                        }
+                    }
+
+					// Automatically reload the page if a deprecation caused an automatic downgrade, ensure visitors get the best possible experience.
+					if ( reload ) {
+						location.reload();
+                    }
+				};
+
+				xhr.send( encodeURI( 'action=jquery-migrate-downgrade-version&_wpnonce=' + nonce ) );
+
+				// Suppress error alerts in older browsers
+				return true;
+			}
+        </script>
+
+				<!-- Google Analytics tracking code output by Beehive Analytics Pro -->
+				<script async src="https://www.googletagmanager.com/gtag/js?id=G-230LN9FWEQ&l=beehiveDataLayer"></script>
+		<script>
+						window.beehiveDataLayer = window.beehiveDataLayer || [];
+			function gaplusu() {beehiveDataLayer.push(arguments);}
+			gaplusu('js', new Date())
+						gaplusu('config', 'G-230LN9FWEQ', {
+				'anonymize_ip': false,
+				'allow_google_signals': false,
+			})
+					</script>
+		<style type="text/css">
+/* <![CDATA[ */
+img.latex { vertical-align: middle; border: none; }
+/* ]]> */
+</style>
+<style class="wp-fonts-local">
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:fallback;src:url('https://tll.mit.edu/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2') format('woff2');}
+@font-face{font-family:"Fira Code";font-style:normal;font-weight:300 700;font-display:fallback;src:url('https://tll.mit.edu/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:normal;font-weight:100;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u8w4BMUTPHh30wXiWrFCbw7A.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:normal;font-weight:300;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u9w4BMUTPHh7USewqFGC_p9dw.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6uyw4BMUTPHvxw6XweuBCY.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u9w4BMUTPHh6UVewqFGC_p9dw.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:normal;font-weight:900;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u9w4BMUTPHh50XewqFGC_p9dw.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:italic;font-weight:100;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u-w4BMUTPHjxsIPy-qNiPg7MU0.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:italic;font-weight:300;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u_w4BMUTPHjxsI9w2PGQ3s5dwt7w.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:italic;font-weight:400;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u8w4BMUTPHjxswXiWrFCbw7A.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:italic;font-weight:700;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u_w4BMUTPHjxsI5wqPGQ3s5dwt7w.woff2') format('woff2');}
+@font-face{font-family:Lato;font-style:italic;font-weight:900;font-display:fallback;src:url('https://tll.mit.edu/wp-content/uploads/fonts/S6u_w4BMUTPHjxsI3wiPGQ3s5dwt7w.woff2') format('woff2');}
+</style>
+<link rel="icon" href="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/0/2351/files/2026/05/favicon-whiteM-512x512-1-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/0/2351/files/2026/05/favicon-whiteM-512x512-1-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/0/2351/files/2026/05/favicon-whiteM-512x512-1-300x300.png" />
+<meta name="msapplication-TileImage" content="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/0/2351/files/2026/05/favicon-whiteM-512x512-1-300x300.png" />
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-6714 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-twentytwentyfive mega-menu-max-mega-menu-1 metaslider-plugin">
+
+<a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><header class="wp-block-template-part">
+<div class="wp-block-group alignfull tll-header is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group tll-header-top has-global-padding is-layout-constrained wp-container-core-group-is-layout-c26b19ad wp-block-group-is-layout-constrained" style="padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--20)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9b7bffa5 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:25%"><div class="wp-block-site-logo"><a href="https://tll.mit.edu/" class="custom-logo-link" rel="home"><img width="200" height="69" src="https://tll.mit.edu/files/2024/03/2023_TLL-logo-1.png" class="custom-logo" alt="Teaching + Learning Lab" decoding="async" srcset="https://tll.mit.edu/files/2024/03/2023_TLL-logo-1.png 769w, https://tll.mit.edu/files/2024/03/2023_TLL-logo-1-300x104.png 300w" sizes="(max-width: 200px) 100vw, 200px" /></a></div></div>
+
+
+
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:75%">
+<div class="wp-block-group tll-header-top-right is-content-justification-right is-layout-flex wp-container-core-group-is-layout-d5123998 wp-block-group-is-layout-flex"><nav style="font-size:11px;font-style:normal;font-weight:700;text-transform:uppercase;color: #757575" class="has-text-color items-justified-center wp-block-navigation is-content-justification-center is-layout-flex wp-container-core-navigation-is-layout-c5c5bbf8 wp-block-navigation-is-layout-flex" aria-label="Supernav Menu"><ul style="font-size:11px;font-style:normal;font-weight:700;text-transform:uppercase;color: #757575" class="wp-block-navigation__container has-text-color items-justified-center wp-block-navigation"><li style="font-size: 11px" class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://tll.mit.edu/subscribe"><span class="wp-block-navigation-item__label">Subscribe</span></a></li><li style="font-size: 11px" class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://tll.mit.edu/about/newsletter-past-issues/"><span class="wp-block-navigation-item__label">Newsletter Archive</span></a></li><li style="font-size: 11px" class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://tll.mit.edu/about/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul></nav>
+
+<form role="search" method="get" action="https://tll.mit.edu/" class="wp-block-search__button-inside wp-block-search__icon-button tll-header-search wp-block-search"    ><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-1" >Search</label><div class="wp-block-search__inside-wrapper" ><input class="wp-block-search__input" id="wp-block-search__input-1" placeholder="" value="" type="search" name="s" required  style="border-top-left-radius: 0px;border-top-right-radius: 0px;border-bottom-left-radius: 0px;border-bottom-right-radius: 0px"/><button aria-label="Search" class="wp-block-search__button has-icon wp-element-button" type="submit"  style="border-top-left-radius: 0px;border-top-right-radius: 0px;border-bottom-left-radius: 0px;border-bottom-right-radius: 0px"><svg class="search-icon" viewBox="0 0 24 24" width="24" height="24">
+					<path d="M13 5c-3.3 0-6 2.7-6 6 0 1.4.5 2.7 1.3 3.7l-3.8 3.8 1.1 1.1 3.8-3.8c1 .8 2.3 1.3 3.7 1.3 3.3 0 6-2.7 6-6S16.3 5 13 5zm0 10.5c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z"></path>
+				</svg></button></div></form>
+
+
+<figure class="wp-block-image size-full has-lightbox wp-container-content-962be591"><a href="https://web.mit.edu/"><img fetchpriority="high" decoding="async" width="1760" height="1040" src="https://tll.mit.edu/wp-content/uploads/2024/03/mit_logo_micro_rgb_black.png" alt="MIT logo" class="wp-image-8013" srcset="https://tll.mit.edu/files/2024/03/mit_logo_micro_rgb_black.png 1760w, https://tll.mit.edu/files/2024/03/mit_logo_micro_rgb_black-300x177.png 300w, https://tll.mit.edu/files/2024/03/mit_logo_micro_rgb_black-1024x605.png 1024w, https://tll.mit.edu/files/2024/03/mit_logo_micro_rgb_black-768x454.png 768w, https://tll.mit.edu/files/2024/03/mit_logo_micro_rgb_black-1536x908.png 1536w" sizes="(max-width: 1760px) 100vw, 1760px" /></a></figure>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-group tll-header-menu has-global-padding is-layout-constrained wp-container-core-group-is-layout-e1a0efe0 wp-block-group-is-layout-constrained" style="border-top-color:#c0bebd;border-top-width:2px;border-right-style:none;border-right-width:0px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;padding-right:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--20)">
+<div class="wp-block-group alignwide is-content-justification-center is-nowrap is-layout-flex wp-container-core-group-is-layout-b3651c41 wp-block-group-is-layout-flex" style="padding-top:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--20)"><div id="mega-menu-wrap-max_mega_menu_1" class="mega-menu-wrap"><div class="mega-menu-toggle"><div class="mega-toggle-blocks-left"></div><div class="mega-toggle-blocks-center"></div><div class="mega-toggle-blocks-right"><div class='mega-toggle-block mega-menu-toggle-animated-block mega-toggle-block-0' id='mega-toggle-block-0'><button aria-controls="mega-menu-max_mega_menu_1" aria-expanded="false" aria-haspopup="true" aria-label="Toggle Menu" class="mega-toggle-animated mega-toggle-animated-slider" type="button">
+                  <span class="mega-toggle-animated-box">
+                    <span class="mega-toggle-animated-inner"></span>
+                  </span>
+                </button></div></div></div><ul id="mega-menu-max_mega_menu_1" class="mega-menu max-mega-menu mega-menu-horizontal mega-no-js" data-event="hover_intent" data-effect="fade_up" data-effect-speed="200" data-effect-mobile="disabled" data-effect-speed-mobile="0" data-mobile-force-width="false" data-second-click="go" data-document-click="collapse" data-vertical-behaviour="standard" data-breakpoint="768" data-unbind="true" data-mobile-state="collapse_all" data-mobile-direction="vertical" data-mobile-label="Header Mega Menu"><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-14915 menu-item" id="mega-menu-item-14915"><a class="mega-menu-link" href="https://tll.mit.edu/about/" aria-expanded="false" aria-controls="mega-sub-menu-14915">About<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-14915'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14916 menu-item" id="mega-menu-item-14916"><a class="mega-menu-link" href="https://tll.mit.edu/about/tll-staff/">TLL Staff</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14917 menu-item" id="mega-menu-item-14917"><a class="mega-menu-link" href="https://tll.mit.edu/about/teaching-learning/">Teaching &#038; Learning</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14919 menu-item" id="mega-menu-item-14919"><a class="mega-menu-link" href="https://tll.mit.edu/about/research-evaluation/">Research &#038; Evaluation</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14920 menu-item" id="mega-menu-item-14920"><a class="mega-menu-link" href="https://tll.mit.edu/about/contact/">Contact</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14921 menu-item" id="mega-menu-item-14921"><a class="mega-menu-link" href="https://tll.mit.edu/about/newsletter-past-issues/">Newsletter Archive</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-14922 menu-item" id="mega-menu-item-14922"><a class="mega-menu-link" href="https://tll.mit.edu/programming-schedule/" aria-expanded="false" aria-controls="mega-sub-menu-14922">Events<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-14922'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14923 menu-item" id="mega-menu-item-14923"><a class="mega-menu-link" href="https://tll.mit.edu/programming-schedule/past-events/">Past Events</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-14924 menu-item" id="mega-menu-item-14924"><a class="mega-menu-link" href="https://tll.mit.edu/programming/" aria-expanded="false" aria-controls="mega-sub-menu-14924">Programs &#038; Services<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-14924'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14925 menu-item" id="mega-menu-item-14925"><a class="mega-menu-link" href="https://tll.mit.edu/programming/tll-speaker-series/">TLL Speaker Series</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14926 menu-item" id="mega-menu-item-14926"><a class="mega-menu-link" href="https://tll.mit.edu/programming/teaching-consultations-observations/">Teaching Consultations &#038; Observations</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14927 menu-item" id="mega-menu-item-14927"><a class="mega-menu-link" href="https://tll.mit.edu/programming/faculty/" aria-expanded="false" aria-controls="mega-sub-menu-14927">Faculty Programs<span class="mega-indicator" aria-hidden="true"></span></a>
+	<ul class="mega-sub-menu" id='mega-sub-menu-14927'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14928 menu-item" id="mega-menu-item-14928"><a class="mega-menu-link" href="https://tll.mit.edu/programming/faculty/faculty-cohort-program/">Faculty Cohort Program</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14929 menu-item" id="mega-menu-item-14929"><a class="mega-menu-link" href="https://tll.mit.edu/programming/faculty/new-faculty-teaching-program/">Programming for New Faculty and Instructors</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14930 menu-item" id="mega-menu-item-14930"><a class="mega-menu-link" href="https://tll.mit.edu/programming/faculty/get-ready-to-teach-remote/">Get Ready to Teach Remote</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14931 menu-item" id="mega-menu-item-14931"><a class="mega-menu-link" href="https://tll.mit.edu/departmental-action-teams/">Departmental Action Teams</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-15928 menu-item" id="mega-menu-item-15928"><a class="mega-menu-link" href="https://tll.mit.edu/programming/course-redesign-institute/">Course (Re)Design Institute</a></li>	</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14932 menu-item" id="mega-menu-item-14932"><a class="mega-menu-link" href="https://tll.mit.edu/programming/grad-student-programming/" aria-expanded="false" aria-controls="mega-sub-menu-14932">Grad Student Programs<span class="mega-indicator" aria-hidden="true"></span></a>
+	<ul class="mega-sub-menu" id='mega-sub-menu-14932'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14933 menu-item" id="mega-menu-item-14933"><a class="mega-menu-link" href="https://tll.mit.edu/programming/ta-days/">Graduate Teaching Boot Camp</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14934 menu-item" id="mega-menu-item-14934"><a class="mega-menu-link" href="https://tll.mit.edu/programming/teaching-certificate-pathways/" aria-expanded="false" aria-controls="mega-sub-menu-14934">Teaching Certificate Pathways<span class="mega-indicator" aria-hidden="true"></span></a>
+		<ul class="mega-sub-menu" id='mega-sub-menu-14934'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14935 menu-item" id="mega-menu-item-14935"><a class="mega-menu-link" href="https://tll.mit.edu/programming/grad-student-programming/kaufman-teaching-certificate-program/">Kaufman Teaching Certificate Program</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14936 menu-item" id="mega-menu-item-14936"><a class="mega-menu-link" href="https://tll.mit.edu/programming/teaching-certificate-pathways/grad-teaching-development-tracks/">Grad Teaching Development Tracks</a></li>		</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14937 menu-item" id="mega-menu-item-14937"><a class="mega-menu-link" href="https://tll.mit.edu/programming/grad-student-programming/teaching-development-workshops/">Teaching Development Workshops</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14938 menu-item" id="mega-menu-item-14938"><a class="mega-menu-link" href="https://tll.mit.edu/programming/grad-student-programming/tdf/">Teaching Development Fellows Network</a></li>	</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14939 menu-item" id="mega-menu-item-14939"><a class="mega-menu-link" href="https://tll.mit.edu/programming/flipping-failure/">Flipping Failure</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-megamenu mega-menu-grid mega-align-bottom-left mega-menu-item-14940 menu-item" id="mega-menu-item-14940"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/" aria-expanded="false" aria-controls="mega-sub-menu-14940">Teaching Resources<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" role='presentation' id='mega-sub-menu-14940'>
+<li class="mega-menu-row menu-item" id="mega-menu-14940-0">
+	<ul class="mega-sub-menu" style='--columns:5' role='presentation'>
+<li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-0-0">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14941 menu-item" id="mega-menu-item-14941"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/">Design a Course<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14941'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14942 menu-item" id="mega-menu-item-14942"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/backward-design/">Where to Start: Backward Design</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14944 menu-item" id="mega-menu-item-14944"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/syllabus/">Create a Syllabus</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14945 menu-item" id="mega-menu-item-14945"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/syllabus-checklist-landing/" aria-expanded="false" aria-controls="mega-sub-menu-14945">Syllabus Checklist to Support Student Belonging &amp; Achievement<span class="mega-indicator" aria-hidden="true"></span></a>
+				<ul class="mega-sub-menu" id='mega-sub-menu-14945'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14946 menu-item" id="mega-menu-item-14946"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/syllabus-checklist-landing/checklist-transparency-purpose/">Transparency &amp; Purpose</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14947 menu-item" id="mega-menu-item-14947"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/syllabus-checklist-landing/checklist-structured-support/">Structured Support</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14948 menu-item" id="mega-menu-item-14948"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/syllabus-checklist-landing/checklist-community-belonging/">Community &amp; Belonging</a></li>				</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-15623 menu-item" id="mega-menu-item-15623"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/ai-in-teaching-learning/" aria-expanded="false" aria-controls="mega-sub-menu-15623">AI in Teaching &#038; Learning<span class="mega-indicator" aria-hidden="true"></span></a>
+				<ul class="mega-sub-menu" id='mega-sub-menu-15623'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-15624 menu-item" id="mega-menu-item-15624"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/ai-in-teaching-learning/acceptable-ai-use-policies/">Four Options for Acceptable AI Use Policies</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14951 menu-item" id="mega-menu-item-14951"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/ai-in-teaching-learning/ai-aware-implementation-examples/">AI-Aware Implementation: Assessment Examples</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14949 menu-item" id="mega-menu-item-14949"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/ai-in-teaching-learning/gen-ai-your-course/">Generative AI &amp; Your Course</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-15942 menu-item" id="mega-menu-item-15942"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/course-design/ai-in-teaching-learning/an-actionable-companion-to-the-mit-ai-report/">An Actionable Companion to the MIT AI Report</a></li>				</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14987 menu-item" id="mega-menu-item-14987"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-teaching/mid-semester-formative-feedback/">Mid-semester Formative Feedback</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14988 menu-item" id="mega-menu-item-14988"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-teaching/2025-se-pilot/">2025 Pilot of Research-based Revisions to MIT’s Subject Evaluation (SE) Process</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-0-1">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14953 menu-item" id="mega-menu-item-14953"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/">How to Teach<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14953'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14954 menu-item" id="mega-menu-item-14954"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/help-students-retain-organize-and-integrate-knowledge/">Help Students Retain, Organize and Integrate Knowledge</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14955 menu-item" id="mega-menu-item-14955"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/facilitate-office-hours/">Facilitate Office Hours</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14956 menu-item" id="mega-menu-item-14956"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/high-impact-tl-strategies/">High-Impact Teaching &amp; Learning Strategies</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14957 menu-item" id="mega-menu-item-14957"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/active-learning-resources/">Active Learning Resources</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14958 menu-item" id="mega-menu-item-14958"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/teaching-an-interdisciplinary-subject/">Teaching an Interdisciplinary Subject</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14959 menu-item" id="mega-menu-item-14959"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/debate-across-curriculum/">Debate Across the MIT Curriculum</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14960 menu-item" id="mega-menu-item-14960"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/presentation-tips/">Effective Communication in the Classroom</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14961 menu-item" id="mega-menu-item-14961"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/working-with-your-ta/">Working with Your TA</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14962 menu-item" id="mega-menu-item-14962"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/first-day/">First Day of Class</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14963 menu-item" id="mega-menu-item-14963"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/lessons-learned-from-remote-teaching/" aria-expanded="false" aria-controls="mega-sub-menu-14963">Lessons Learned from Remote Teaching &#038; Learning<span class="mega-indicator" aria-hidden="true"></span></a>
+				<ul class="mega-sub-menu" id='mega-sub-menu-14963'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14964 menu-item" id="mega-menu-item-14964"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/lessons-learned-from-remote-teaching/fresh-perspectives/">Fresh Perspectives</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14965 menu-item" id="mega-menu-item-14965"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/lessons-learned-from-remote-teaching/leveraging-best-practices-from-remote-teaching-for-on-campus-education/">Leveraging Best Practices from Remote Teaching for On-Campus Education</a></li>				</ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14966 menu-item" id="mega-menu-item-14966"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-to-teach/teaching-philosophy-statements/">Teaching Philosophy Statements</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-0-2">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14967 menu-item" id="mega-menu-item-14967"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-people-learn/">How People Learn<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14967'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14968 menu-item" id="mega-menu-item-14968"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-people-learn/metacognition/">Metacognition</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14969 menu-item" id="mega-menu-item-14969"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-people-learn/self-regulation/">Self-regulation</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14970 menu-item" id="mega-menu-item-14970"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/how-people-learn/worked-examples/">Worked Examples</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-0-3">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14971 menu-item" id="mega-menu-item-14971"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/">Create an Inclusive Classroom<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14971'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14972 menu-item" id="mega-menu-item-14972"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/academic-belonging/">Academic Belonging</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14973 menu-item" id="mega-menu-item-14973"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/discussion-guidelines/">Discussion Guidelines</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14974 menu-item" id="mega-menu-item-14974"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/implicit-bias/">Implicit Bias</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14975 menu-item" id="mega-menu-item-14975"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/growth-mindset/">Growth Mindset</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14976 menu-item" id="mega-menu-item-14976"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/accessibility/">Creating Accessible Documents</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14977 menu-item" id="mega-menu-item-14977"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/navigating-politics/">Navigating Politics</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14978 menu-item" id="mega-menu-item-14978"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/navigating-conflict-bias-in-the-classroom/">Navigating Conflict &#038; Bias in the Classroom</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14979 menu-item" id="mega-menu-item-14979"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/identities-positionality/">Identities &amp; Positionality</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14980 menu-item" id="mega-menu-item-14980"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/inclusive-classroom/break-the-bias-habit/">Break the Bias Habit  (Atlas Learning Module)</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-0-4"></li>	</ul>
+</li><li class="mega-menu-row menu-item" id="mega-menu-14940-1">
+	<ul class="mega-sub-menu" style='--columns:5' role='presentation'>
+<li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-1-0">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14981 menu-item" id="mega-menu-item-14981"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/">Assess Student Learning<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14981'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14982 menu-item" id="mega-menu-item-14982"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/how-to-assess-for-learning/">Assess for Learning</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14983 menu-item" id="mega-menu-item-14983"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/how-to-give-feedback/">How to Give Feedback</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14984 menu-item" id="mega-menu-item-14984"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/how-to-use-rubrics/">How to Use Rubrics</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14985 menu-item" id="mega-menu-item-14985"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/alternate-grading/">Alternate Grading: Moving Beyond Traditional Grading Toward More Reliable and Accurate Assessment of Learning</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-16110 menu-item" id="mega-menu-item-16110"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-learning/oral-exams/">Oral Exams</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-1-1">
+		<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-item-14986 menu-item" id="mega-menu-item-14986"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-teaching/">Assess &#038; Improve Your Teaching<span class="mega-indicator" aria-hidden="true"></span></a>
+			<ul class="mega-sub-menu" id='mega-sub-menu-14986'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-15979 menu-item" id="mega-menu-item-15979"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-teaching/mid-semester-formative-feedback/">Mid-semester Formative Feedback</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-15980 menu-item" id="mega-menu-item-15980"><a class="mega-menu-link" href="https://tll.mit.edu/teaching-resources/assess-teaching/2025-se-pilot/">2025 Pilot of Research-based Revisions to MIT’s Subject Evaluation (SE) Process</a></li>			</ul>
+</li>		</ul>
+</li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-1-2"></li><li class="mega-menu-column mega-menu-columns-1-of-5 menu-item" style="--columns:5; --span:1" id="mega-menu-14940-1-3"></li>	</ul>
+</li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-14989 menu-item" id="mega-menu-item-14989"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/" aria-expanded="false" aria-controls="mega-sub-menu-14989">Research &#038; Evaluation<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-14989'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14991 menu-item" id="mega-menu-item-14991"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/research-and-evaluation-consultations/">Research &#038; Evaluation Consultations</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14992 menu-item" id="mega-menu-item-14992"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/research-evaluation-faqs/">Research &#038; Evaluation FAQs</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14993 menu-item" id="mega-menu-item-14993"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/research-evaluation-resources/">Data Resources</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14994 menu-item" id="mega-menu-item-14994"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/selecting-research-methods/">Selecting Research Methods</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14995 menu-item" id="mega-menu-item-14995"><a class="mega-menu-link" href="https://tll.mit.edu/about/research-evaluation/determining-the-scope-of-your-project/"><span>Determining the Scope of Your Project</span></a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14996 menu-item" id="mega-menu-item-14996"><a class="mega-menu-link" href="https://tll.mit.edu/research-evaluation/evidence-based-teaching/">Evidence-Based Teaching</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14997 menu-item" id="mega-menu-item-14997"><a class="mega-menu-link" href="https://tll.mit.edu/inclusive-equitable-syllabus-rubric/"><span>MIT Inclusive + Equitable Syllabus Rubric</span></a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14998 menu-item" id="mega-menu-item-14998"><a class="mega-menu-link" href="https://tll.mit.edu/mit-learning-strategies-assessment/">MIT Learning Strategies Assessment</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-14999 menu-item" id="mega-menu-item-14999"><a class="mega-menu-link" href="https://tll.mit.edu/blog/">Blog</a></li></ul></div></div>
+</div>
+</div>
+</header>
+
+
+<main id="wp--skip-link--target" class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-group alignfull tll-page-title-area has-global-padding is-layout-constrained wp-container-core-group-is-layout-a03b38bd wp-block-group-is-layout-constrained" style="padding-top:144px;padding-right:var(--wp--preset--spacing--20);padding-bottom:35px;padding-left:var(--wp--preset--spacing--20)"><div class="is-acf-field is-image-field alignfull wp-block-mfb-meta-field-block">
+
+<figure data-mfb-namespace="page_title_background_image" class="wp-block-image is-resized"><img width="2048" height="680" class="wp-image-1207" sizes="(max-width: 2048px) 100vw, 2048px" srcset="https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742.jpg 2048w, https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742-300x100.jpg 300w, https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742-1024x340.jpg 1024w, https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742-768x255.jpg 768w, https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742-1536x510.jpg 1536w" title="Blog pen" src="https://tll.mit.edu/files/2020/09/art-lasovsky-8XddFc6NkBY-unsplash-e1599077859742.jpg" alt="Decorative - inkwell pen" style="width:auto;height:300px"></figure>
+
+
+</div>
+
+<h1 style="font-size:clamp(1.743rem, 1.743rem + ((1vw - 0.2rem) * 2.339), 3rem)" class="wp-block-post-title">Rethinking Your Problem Sets in the World of Generative AI</h1></div>
+
+
+
+<div class="wp-block-group alignfull has-global-padding is-layout-constrained wp-container-core-group-is-layout-c8bc887d wp-block-group-is-layout-constrained" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--20)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9b7bffa5 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-container-core-column-is-layout-cbcd4ae7 wp-block-column-is-layout-flow" style="padding-right:var(--wp--preset--spacing--30);flex-basis:25%"><div style="border-top-left-radius:0px;border-top-right-radius:0px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;border-style:none;border-width:0px;padding-right:0;padding-left:0;margin-top:0;margin-bottom:0;margin-left:0;margin-right:0" class="wp-block-categories-dropdown wp-block-categories-taxonomy-category cp-category-dropdown wp-block-categories"><label class="wp-block-categories__label screen-reader-text" for="wp-block-categories-1">Categories</label><select  name='category_name' id='wp-block-categories-1' class='postform'>
+	<option value='-1'>Select Category</option>
+	<option class="level-0" value="ay2021-22-teaching-resources">AY2021-22 Teaching Resources&nbsp;&nbsp;(11)</option>
+	<option class="level-0" value="community-belonging">Community &amp; Belonging&nbsp;&nbsp;(18)</option>
+	<option class="level-0" value="data-talks">Data Talks&nbsp;&nbsp;(1)</option>
+	<option class="level-0" value="learning-outcomes-assessments">Learning Outcomes &amp; Assessments&nbsp;&nbsp;(1)</option>
+	<option class="level-0" value="mentoring">Mentoring&nbsp;&nbsp;(7)</option>
+	<option class="level-0" value="remote-teaching">Remote Teaching&nbsp;&nbsp;(2)</option>
+	<option class="level-0" value="research-evaluation">Research &amp; Evaluation&nbsp;&nbsp;(1)</option>
+	<option class="level-0" value="student-wellbeing">Student Wellbeing&nbsp;&nbsp;(10)</option>
+	<option class="level-0" value="teaching-development">Teaching Development&nbsp;&nbsp;(8)</option>
+	<option class="level-0" value="teaching-resources">Teaching Resources&nbsp;&nbsp;(22)</option>
+	<option class="level-1" value="assess-teaching">&nbsp;&nbsp;&nbsp;Assess &amp; Improve Your Teaching&nbsp;&nbsp;(1)</option>
+	<option class="level-1" value="assess-learning">&nbsp;&nbsp;&nbsp;Assess Student Learning&nbsp;&nbsp;(1)</option>
+	<option class="level-1" value="inclusive-teaching">&nbsp;&nbsp;&nbsp;Create an Inclusive Classroom&nbsp;&nbsp;(10)</option>
+	<option class="level-1" value="design-course">&nbsp;&nbsp;&nbsp;Design a Course&nbsp;&nbsp;(8)</option>
+	<option class="level-2" value="gen-ai">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Generative AI&nbsp;&nbsp;(8)</option>
+	<option class="level-2" value="how-people-learn">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;How People Learn&nbsp;&nbsp;(1)</option>
+	<option class="level-1" value="how-to-teach">&nbsp;&nbsp;&nbsp;How to Teach&nbsp;&nbsp;(2)</option>
+	<option class="level-1" value="ie-teach">&nbsp;&nbsp;&nbsp;IE Teaching&nbsp;&nbsp;(1)</option>
+	<option class="level-0" value="tll-speaker-series">TLL Speaker Series&nbsp;&nbsp;(46)</option>
+	<option class="level-1" value="fresh-perspectives">&nbsp;&nbsp;&nbsp;Fresh Perspectives&nbsp;&nbsp;(2)</option>
+	<option class="level-0" value="transparent-purposeful">Transparent + Purposeful Communication&nbsp;&nbsp;(2)</option>
+</select><script>
+( ( [ dropdownId, homeUrl ] ) => {
+		const dropdown = document.getElementById( dropdownId );
+		function onSelectChange() {
+			setTimeout( () => {
+				if ( 'escape' === dropdown.dataset.lastkey ) {
+					return;
+				}
+				// Only navigate if a valid term is selected (not the default "Select [taxonomy]" option)
+				if ( dropdown.value && dropdown.value !== '-1' && dropdown instanceof HTMLSelectElement ) {
+					const url = new URL( homeUrl );
+					url.searchParams.set( dropdown.name, dropdown.value );
+					location.href = url.href;
+				}
+			}, 250 );
+		}
+		function onKeyUp( event ) {
+			if ( 'Escape' === event.key ) {
+				dropdown.dataset.lastkey = 'escape';
+			} else {
+				delete dropdown.dataset.lastkey;
+			}
+		}
+		function onClick() {
+			delete dropdown.dataset.lastkey;
+		}
+		dropdown.addEventListener( 'keyup', onKeyUp );
+		dropdown.addEventListener( 'click', onClick );
+		dropdown.addEventListener( 'change', onSelectChange );
+	} )( ["wp-block-categories-1","https://tll.mit.edu"] );
+//# sourceURL=build_dropdown_script_block_core_categories
+</script>
+
+</div></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:75%">
+<div class="wp-block-group alignfull has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained"><nav style="--separator: &quot;»&quot;" class="cp-breadcrumbs-blog wp-block-breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="https://tll.mit.edu/">Home</a></li><li><a href="https://tll.mit.edu/category/teaching-resources/">Teaching Resources</a></li><li><a href="https://tll.mit.edu/category/teaching-resources/design-course/">Design a Course</a></li><li><a href="https://tll.mit.edu/category/teaching-resources/design-course/gen-ai/">Generative AI</a></li><li><span aria-current="page">Rethinking Your Problem Sets in the World of Generative AI</span></li></ol></nav>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var breadcrumbItems = document.querySelectorAll('.cp-breadcrumbs-blog li');
+
+    if (breadcrumbItems[0]) {
+        var homeLink = breadcrumbItems[0].querySelector('a');
+        if (homeLink) {
+            homeLink.textContent = 'Blog';
+            homeLink.setAttribute('href', 'https://tll.mit.edu/blog/');
+        }
+    }
+
+    // Only remove the middle item if there are 3+ items total
+    // (Home/Blog, Category, Current) — protects posts with no category
+    if (breadcrumbItems.length >= 3 && breadcrumbItems[1]) {
+        breadcrumbItems[1].remove();
+    }
+});
+</script>
+
+
+<div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-bcc66be2 wp-block-group-is-layout-constrained">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<figure class="wp-block-image size-full"><img decoding="async" width="1024" height="512" src="https://tll.mit.edu/wp-content/uploads/2023/07/Rethink-psets.jpg" alt="An Open AI DALL-E generated cartoon drawing made with the following prompt: A color illustration of a friendly robot lifting a person up a mountain by the hand." class="wp-image-6735" srcset="https://tll.mit.edu/files/2023/07/Rethink-psets.jpg 1024w, https://tll.mit.edu/files/2023/07/Rethink-psets-300x150.jpg 300w, https://tll.mit.edu/files/2023/07/Rethink-psets-768x384.jpg 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#intro" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#intro">Introduction</a></li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#plan" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#plan">Plan for the semester</a>
+<ul class="wp-block-list">
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#step-1" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#step-1">Step I &#8211; Gather information</a>
+<ul class="wp-block-list">
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#chat-examples" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#chat-examples"><em>Examples from Thermodynamics</em></a></li>
+</ul>
+</li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#step-2" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#step-2">Step 2 &#8211; Consider your options</a>
+<ul class="wp-block-list">
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#ai-assign" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#ai-assign"><em>Incorporate generative AI into your assignments</em></a></li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#weekly-quizzes" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#weekly-quizzes"><em>Add weekly, low-stakes quizzes to supplement problem sets</em></a></li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#blended-learning" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#blended-learning"><em>Take a fresh look at Blended Learning (aka Flipped Classrooms)</em></a></li>
+</ul>
+</li>
+</ul>
+</li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#summary" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#summary">Summary</a></li>
+
+
+
+<li><a href="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#resources" data-type="link" data-id="https://tll.mit.edu/rethinking-your-problem-sets-in-the-world-of-generative-ai/#resources">Resources</a></li>
+</ul>
+</div>
+
+
+
+<div id="intro" class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading">Introduction</h2>
+
+
+
+<p class="wp-block-paragraph">In most STEM subjects, problem sets (psets) are both a central learning tool and a key assessment method.</p>
+
+
+
+<p class="wp-block-paragraph">When students grapple with the solution of challenging, well-posed problems, they learn not only to retrieve and apply concepts related to the particular topic of study (e.g., conservation of momentum, integration methods, balancing equations, etc.) but also about the problem-solving process itself.</p>
+
+
+
+<h3 class="wp-block-heading">How does the current state of generative AI (genAI) impact the traditional affordances of psets?</h3>
+
+
+
+<p class="wp-block-paragraph">Much has been written about generative AI&#8217;s ability to successfully solve standard pset questions from many disciplines. This, combined with an inability to readily and accurately detect genAI output, will require us to think more critically about goals for student learning vis-a-vis problem sets in this new world. Keep in mind that you will not be able to completely prevent students from using generative AI for their psets, assuming you still require that they complete them outside of class time (see “<a href="/tll/#blended-learning">A fresh look at blended classrooms</a>” below). Therefore, regardless of your view of genAI and its role in higher ed &#8211; it is worth knowing its capabilities with respect to assignments in your subject.</p>
+
+
+
+<p class="wp-block-paragraph">At present, <a rel="noreferrer noopener" href="http://openai.com" target="_blank">OpenAI’s ChatGPT-3.5</a> is open-access and free but is more prone to producing incorrect (“hallucinated”) responses. ChatGPT-4 is much &#8220;better&#8221; than ChatGPT-3.5 but costs $20/month. <a rel="noreferrer noopener" href="https://www.bing.com/new" target="_blank">Bing</a>, Microsoft&#8217;s version, has comparable capability to ChatGPT-4 and is &#8220;free&#8221; but requires a Microsoft account and must be used in the <a href="https://www.microsoft.com/edge/download?form=MA13FJ" target="_blank" rel="noreferrer noopener">Microsoft Edge</a> browser.</p>
+
+
+
+<p class="wp-block-paragraph">In the face of these challenges, consider incorporating the use of genAI into traditional psets. Doing so will support student learning of both your course content, in particular, and problem solving, in general. In addition, it can help students become more savvy generative AI users. All are likely to be important for success at MIT and beyond.</p>
+
+
+
+<p class="wp-block-paragraph">As mentioned in our post, <a href="https://tll.mit.edu/teaching-learning-with-chatgpt-opportunity-or-quagmire-part-iii/" target="_blank" rel="noreferrer noopener">Teaching &amp; Learning with ChatGPT: Opportunity or Quagmire? Part III</a> &#8211; whether or not you explicitly allow or ask students to use generative AI in your courses, you’ll want to consider the issues of <a href="https://tll.mit.edu/teaching-learning-with-chatgpt-opportunity-or-quagmire-part-iii/#Equity" target="_blank" rel="noreferrer noopener">equity and accessibility</a>; and <a href="https://tll.mit.edu/teaching-learning-with-chatgpt-opportunity-or-quagmire-part-iii/#Privacy" target="_blank" rel="noreferrer noopener">student data privacy</a>. Without some planning on your part &#8211; some students in your class will have access to ChatGPT-4, while others may only have ChatGPT-3.5 or Bing.</p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading" id="plan">Plan for the semester</h2>
+
+
+
+<p class="wp-block-paragraph" id="step-1"><strong>Step I &#8211; Gather information.</strong> Understanding what generative AI can do with the assignments in your course is the first step in developing a plan for the semester.</p>
+
+
+
+<ul class="wp-block-list">
+<li>Sign up for a ChatGPT(-3.5 or -4)<sup><a href="/tll/#footnotes">1</a></sup> (<a href="http://openai.com" target="_blank" rel="noreferrer noopener">OpenAI</a>) or <a href="https://www.bing.com/new" target="_blank" rel="noreferrer noopener">Bing</a> (Microsoft) account.</li>
+
+
+
+<li>Input some pset questions from your course. For each question, consider the following:
+<ul class="wp-block-list">
+<li>What is your rationale for asking this question on a problem set? What are you hoping students learn? Be as specific as possible.</li>
+
+
+
+<li>How did the genAI do?
+<ul class="wp-block-list">
+<li>What types of questions is generative AI &#8220;good&#8221; at? Where does it fall short? Can you make any generalizations about the kinds of problems that it can/cannot handle? How might these observations inform how you structure problem sets and other assignments?</li>
+</ul>
+</li>
+</ul>
+</li>
+
+
+
+<li>Prompt AI to iterate on its incorrect and/or incomplete answers. Ask a range of questions (from the specific to the general). For example, &#8220;Are you sure there should be an inverse-squared-term in Part A? What does your response say about the system&#8217;s behavior at long times?&#8221; &#8220;Why did you take a partial derivative with respect to volume at constant pressure?&#8221; See how it responds. (Warning: these rabbit holes can be long and tortuous!)
+<ul class="wp-block-list">
+<li>Ask yourself if students would know whether the generated response was incorrect or incomplete.</li>
+
+
+
+<li>How might you turn these incomplete &amp; incorrect responses into learning experiences?</li>
+
+
+
+<li>How you can enable and encourage students to critically evaluate AI-generated responses in your field.</li>
+</ul>
+</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Try to keep an open mind during this process. Are there things that you have traditionally asked students to do that may not now be necessary given generative AI’s capabilities?<sup><a href="/tll/#footnotes">2</a></sup></p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h3 class="wp-block-heading" id="chat-examples"><em>A look at ChatGPT-4 responses to questions from Thermodynamics</em></h3>
+
+
+
+<p class="wp-block-paragraph">I asked ChatGPT-4 some questions from a graduate-level Materials Thermodynamics Course that I taught for many years.<sup><a href="/tll/#footnotes">3</a></sup> It completely nailed some of the questions. Other questions yielded a range of incorrect responses: from sign errors to flawed logic to a general lack of nuance. You can view my exchanges with ChatGPT-4, along with prompts, iterations, and my annotations, <a href="https://tll.mit.edu/chatgpt-4-questions-from-a-materials-thermodynamics-course/">here</a>.</p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph" id="step-2"><strong>Step 2 &#8211; Consider your options</strong>. Now that you have a better sense of what generative AI can do with some of your course material, how will you handle its use in your subject?</p>
+
+
+
+<p class="wp-block-paragraph">What you do next will depend on the specifics of your teaching context, in particular:</p>
+
+
+
+<ul class="wp-block-list">
+<li>The discipline</li>
+
+
+
+<li>The subject level</li>
+
+
+
+<li>The number of students likely to enroll</li>
+
+
+
+<li>Your teaching team (do you have a co-instructor? TAs? Other support?)</li>
+
+
+
+<li>The nature of your current psets &amp; assignments (quantity, size &amp; format)</li>
+
+
+
+<li>Generative AI’s responses to your questions</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The following sections offer some suggestions for incorporating generative AI (I) and for minimizing its role in your course (II) &amp; (III).</p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h3 class="wp-block-heading" id="ai-assign"><em>Incorporate generative AI into your assignments</em></h3>
+
+
+
+<p class="wp-block-paragraph">Consider how you can create opportunities for students to engage, critically evaluate, and perhaps leverage genAI responses in order to learn the desired content and become better problem solvers.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Require that students complete (without the use of genAI) the following steps in class or as part of a “pre-problem set” assignment that they must submit before beginning the actual pset. For each question (or a subset of questions), ask them to:
+<ul class="wp-block-list">
+<li>Identify potential issues, points of confusion, etc.</li>
+
+
+
+<li>Consider key aspects of the problem’s solution, e.g., limiting cases, orders of magnitude, general trends, etc. These are all skills of expert problem solvers, but novices often skip these steps and jump directly into calculations. By requiring that students engage with this pre-solution step, you can help develop students’ problem-solving skills.<sup><a href="/tll/#footnotes" target="_blank" rel="noreferrer noopener">4</a></sup></li>
+
+
+
+<li>Ask students to complete the problem set. You will need to decide how proscriptive you will be about their use of genAI. For equity and privacy reasons, if you explicitly allow students to use generative AI in their solutions, make sure to provide all students with access to the same “level” of AI-generated solutions. This can be accomplished by providing students with access to an account &#8211; or by providing students with an “as-is” genAI solution).</li>
+</ul>
+</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><em>Provide students with explicit, written guidelines for the citation and use of AI-generated solutions.<sup><a href="/tll/#footnotes" data-type="internal" data-id="#footnotes">5</a></sup>  Share your rationale for the policy and be clear about the consequences of its violation.</em></p>
+
+
+
+<ol start="2" class="wp-block-list">
+<li>For each problem (or a selected subset of problems), ask students to submit responses to a set of reflective questions, for example:
+<ul class="wp-block-list">
+<li>Is the solution completely correct? Are there typos, misstatements, incorrect equations, or conclusions?
+<ul class="wp-block-list">
+<li>How does the solution align with your pre-problem set predictions?<br>Does the magnitude of the answer make sense?</li>
+
+
+
+<li>What happens for limiting cases?</li>
+</ul>
+</li>
+
+
+
+<li>How does this relate to the example on XXX that we did in class?</li>
+
+
+
+<li>If you or they used generative AI for the solution, what additional questions/prompts/caveats/values would they like to input to genAI to better refine the answer?</li>
+</ul>
+</li>
+
+
+
+<li>Allow students to see how genAI responds to these additional prompts (this could mean providing students with access to an account &#8211; or creating a means by which students can submit follow-up questions &#8211; and you or a TA can input the info).
+<ul class="wp-block-list">
+<li>How does the answer change?
+<ul class="wp-block-list">
+<li>Is it more complete? Is it accurate? Why or why not?</li>
+</ul>
+</li>
+
+
+
+<li>If students are not satisfied with the answer &#8211; ask them to consider what additional questions they would ask.</li>
+</ul>
+</li>
+
+
+
+<li>After students are satisfied with the answer, ask:<br>What’s the significance of the answer?<br>Why should we care about this problem?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><em>Note that any of these steps can be done &#8211; as part of a traditional homework/pset or as part of an active learning activity during class time.</em></p>
+
+
+
+<p class="wp-block-paragraph">Whether or not you explicitly incorporate generative AI into all your assignments (or a subset of your assignments), make sure to stress that it doesn&#8217;t always produce the correct answer &#8211; provide examples. Underscore that genAI output requires reflection and input from humans. As noted in a <a href="https://tll.mit.edu/teaching-learning-with-chatgpt-opportunity-or-quagmire-part-ii/" target="_blank" rel="noreferrer noopener">previous post</a>, for at least one or two questions per problem set, you can ask students to explain their thought processes as they solve/engage with a particular problem. A few (of many possible) helpful prompts may include asking them to describe:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Why they chose a particular method;</li>
+
+
+
+<li>Why they made certain assumptions and/or simplifications;</li>
+
+
+
+<li>Where they ran into dead ends, how they found their way forward; and</li>
+
+
+
+<li>What broader takeaways they learned from solving the problem.<sup><a href="/tll/#footnotes">6</a></sup></li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h3 class="wp-block-heading" id="weekly-quizzes"><em>Add weekly, low-stakes quizzes to supplement problem sets</em></h3>
+
+
+
+<p class="wp-block-paragraph">If you feel that students may rely too heavily on generative AI to complete their problem sets, consider implementing weekly quizzes wherein you ask them to solve a close variant of one or two of the pset questions from the week and/or a previous week.</p>
+
+
+
+<p class="wp-block-paragraph">Frequent, low-stakes quizzing allows students to practice retrieval &#8211; a key component of the learning process, and if the quizzes pull questions from previous weeks, it can further develop students’ ability to retrieve and apply recently learned concepts and skills. See TLL’s How to Teach pages for additional information on <a href="https://tll.mit.edu/teaching-resources/how-to-teach/help-students-retain-organize-and-integrate-knowledge/" target="_blank" rel="noreferrer noopener">retrieval</a> and spaced &amp; <a href="https://tll.mit.edu/teaching-resources/how-to-teach/help-students-retain-organize-and-integrate-knowledge/" target="_blank" rel="noreferrer noopener">interleaved practices</a>.</p>
+
+
+
+<p class="wp-block-paragraph">If you use this strategy, you’ll want to:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Be explicit with students about what you are doing and why.</li>
+
+
+
+<li>Include the follow-up questions from the previous section (above) in your pset &#8211; to encourage students to reflect on the problem-solving process.</li>
+
+
+
+<li>During the first few weeks of the semester, model the type of reflective and engaged problem solving that you are looking for on the quizzes (and possibly the psets)</li>
+
+
+
+<li>Decrease or eliminate the point value of the psets. This will help to maintain a reasonable grading load for course staff.</li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h3 class="wp-block-heading" id="blended-learning"><em>Take a fresh look at Blended Learning (aka Flipped Classrooms)</em></h3>
+
+
+
+<p class="wp-block-paragraph">If you are committed to limiting students’ use of genAI in your subject &#8211; you may want to take a fresh look at Blended Learning (BL). In BL, students generally view recordings of lectures and/or engage with pre-class readings to gain a basic understanding of relevant topics (this is the “information-delivery” component of the class). They then engage in active problem solving (information retrieval and application and knowledge creation) during class time. Depending on your subject (topic, level, etc.), you may be able to restrict students&#8217; use of computers during class &#8211; and therefore ensure that they are engaging in traditional problem solving as they grapple with key problems from the week’s material.<sup><a href="/tll/#footnotes" target="_blank" rel="noreferrer noopener">7</a></sup> Additionally, even if students are required to use particular software or applications &#8211; you can monitor their use during class time.</p>
+
+
+
+<p class="wp-block-paragraph">Staff from the Teaching + Learning Lab are available to help you implement blended learning in your courses. Additional Resources are provided below.</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://openlearning.mit.edu/events/wolfgang-ketterle-lorna-gibson-faculty-innovators" target="_blank" rel="noreferrer noopener">Professors Wolfgang Ketterle and Lorna Gibson describe their uses of flipped classrooms (blended learning) to better support learning and engage students.</a></li>
+
+
+
+<li><a rel="noreferrer noopener" href="https://docs.google.com/document#heading=h.x1jbgjits7f5" target="_blank">The Blended Learning</a> section of the Report of the RIC16 Ad Hoc Committee: Leveraging Best Practices from Remote Teaching for On-Campus Education</li>
+
+
+
+<li><a href="https://fnl.mit.edu/january-april-2023/dealing-with-the-lack-of-student-engagement-in-lectures/">Dealing with the Lack of Student Engagement in Lectures</a>. Richard de Neufville, MIT Faculty Newsletter, January-April 2023, vol. XXXV no. 3</li>
+
+
+
+<li><a href="https://ctl.columbia.edu/resources-and-technology/resources/blended-learning/" target="_blank" rel="noreferrer noopener">Blended Learning</a>. Center for Teaching &amp; Learning at Columbia</li>
+
+
+
+<li>Freeman S, Haak D, Wenderoth MP. Increased course structure improves performance in introductory biology. CBE Life Sci Educ. 2011 Summer;10(2):175-86. doi: 10.1187/cbe.10-08-0105. PMID: 21633066; PMCID: PMC3105924. <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3105924/" target="_blank" rel="noreferrer noopener">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3105924/</a></li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading" id="summary">Summary</h2>
+
+
+
+<p class="wp-block-paragraph">Generative AI (genAI) is here, and students are going to use it. In order to continue to support the development of deep learning and enduring understanding, instructors need to acknowledge genAI’s existence, (conditional) widespread accessibility, and its impact on student learning. Some relatively straightforward changes to the way we think about assignments in light of genAI can have a big impact. Regardless of how you plan to use (or not use) generative AI in your subject, be explicit with your students about your strategies and your reasons.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Please reach out to TLL with any questions about incorporating genAI into your subjects</strong>.</p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h2 class="wp-block-heading" id="resources">Resources</h2>
+
+
+
+<p class="wp-block-paragraph"><em>For ideas on how to use generative AI in a variety of other assignments, see:</em></p>
+
+
+
+<p class="wp-block-paragraph">Brett Becker. <a rel="noreferrer noopener" href="https://www.brettbecker.com/wp-content/uploads/2022/10/becker2023programming.pdf" target="_blank">Programming Is Hard – Or at Least It Used to Be: Educational Opportunities And Challenges of AI Code Generation</a><br>Derek Bruff. <a href="https://derekbruff.org/?page_id=3807">Agile Learning</a> blog. See in particular, his “Assignment Makeover” posts.<br>Ryan Cordell. Building a (better) book) &#8211; Course taught at UIUC: <a rel="noreferrer noopener" href="https://s23bbb.ryancordell.org/labs/Lab1-AI/" target="_blank">Lab 1: Amanuenses to AI</a><br>Ethan Mollick. <a href="https://www.oneusefulthing.org/">One Useful Thing</a> blog.<br>Daniel Stanford.<a rel="noreferrer noopener" href="http://Incorporating AI in Teaching: Practical Examples for Busy Instructors" target="_blank"> Incorporating AI in Teaching: Practical Examples for Busy Instructors. </a><br>Inara Scott. The “<a rel="noreferrer noopener" href="https://www.linkedin.com/pulse/less-content-more-application-challenge-inara-scott/" target="_blank">Less content, more application” challenge</a>.</p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<h3 class="wp-block-heading" id="footnotes">Notes</h3>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>1</strong></sup> If you elect to open an OpenAI account, you may find it useful to compare the responses produced by the 2 versions.</p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>2</strong></sup> Over the years our ideas have changed with respect to what students really need to know how to do “from scratch” and what they can outsource to technology. For example, many courses permit (encourage) the use of software packages for mathematical operations and/or the analysis of scientific and engineering processes (e.g., Wolfram Alpha, Matlab, etc.); and the use of existing pieces of code (e.g., GitHub, etc.) in programming. And, of course &#8211; there is the calculator.</p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>3</strong></sup> The textbook for the course was Callen, Herbert. Thermodynamics and an Introduction to Thermostatistics, 2nd Edition. Wiley (1991) for the first part of the course, and DeHoff, Robert. Introduction to Materials Thermodynamics, 2nd Edition. CRC Press (2006) for the second.</p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>4</strong></sup> For additional information on teaching problem solving, see: <a rel="noreferrer noopener" href="https://www.bing.com/new" target="_blank">Polya (1957)</a>, and <a rel="noreferrer noopener" href="https://engineering.purdue.edu/ChE/aboutus/publications/teaching_eng/chapter5.pdf" target="_blank">Wankat &amp; Oreovicz (2005)</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>5</strong></sup> For additional information on the development, revision and communication of your academic integrity statement, see TLL’s post on <a rel="noreferrer noopener" href="https://tll.mit.edu/teaching-learning-with-chatgpt-opportunity-or-quagmire-part-iii/" target="_blank">Teaching &amp; Learning with ChatGPT: Opportunity or Quagmire? Part III</a></p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>6</strong></sup> For more information on the use of self-explanations and reflection to support learning, see TLL’s page on <a rel="noreferrer noopener" href="https://tll.mit.edu/teaching-resources/how-to-teach/help-students-retain-organize-and-integrate-knowledge/" target="_blank">Helping Students to Retain, Organize and Integrate Knowledge</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><sup><strong>7</strong></sup> If you use this approach &#8211; make sure that you can accommodate students who require the use of computers, and/or specific software, etc. Reach out to <a rel="noreferrer noopener" href="https://studentlife.mit.edu/das" target="_blank">Disability and Access Services (DAS)</a> for guidance.</p>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</main>
+
+
+<footer class="wp-block-template-part">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow" style="margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0">
+<div class="wp-block-group has-background has-global-padding is-layout-constrained wp-container-core-group-is-layout-fd08eada wp-block-group-is-layout-constrained" style="background-color:#f8f8f8;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--20)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-a78f41f9 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:35%">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="has-custom-color-1-color has-text-color has-link-color wp-elements-b8c36772fe8593b5954f969749461084 wp-block-paragraph"><strong>MIT Teaching + Learning Lab</strong></p>
+
+
+
+<p class="wp-block-paragraph">Division of Graduate and Undergraduate Education<br>400 Main Street, Room E19-611 <br>Cambridge, MA 02142</p>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:25%">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-9790f0ff wp-block-group-is-layout-constrained">
+<p class="has-custom-color-1-color has-text-color has-link-color wp-elements-eff578f4d4ff9c66bc24b20bb3316154 wp-block-paragraph">617.253.2850<br><a href="mailto:tll@mit.edu">tll@mit.edu</a></p>
+
+
+
+<p class="has-custom-color-1-color has-text-color has-link-color wp-elements-f61be80167174f0c0b7f6525bf7cd20c wp-block-paragraph"><a href="https://tll.mit.edu/subscribe/" data-type="link" data-id="https://tll.mit.edu/subscribe/">Sign up for our newsletter!</a></p>
+
+
+
+<p class="has-custom-color-1-color has-text-color has-link-color wp-elements-90ab5551393d331fdc43f7aaeeb291a8 wp-block-paragraph"><a href="https://tll.mit.edu/privacy/" data-type="link" data-id="https://tll.mit.edu/privacy/">Privacy</a><br><a href="https://accessibility.mit.edu/">Accessibility</a></p>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:25%">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="has-custom-color-1-color has-text-color has-link-color wp-elements-ded3465b3305d751f9fe61472e13a199 wp-block-paragraph" style="font-style:normal;font-weight:400"><em>This website provides research-based resources that members of the MIT community may use and/or adapt as needed in their own teaching and learning contexts. </em></p>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-vertically-aligned-top is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:15%">
+<div class="wp-block-group tll-footer-social has-global-padding is-content-justification-center is-layout-constrained wp-container-core-group-is-layout-6f211298 wp-block-group-is-layout-constrained"><div class="wp-block-coblocks-social wp-block-coblocks-social-profiles is-style-mask has-text-align-right has-colors"><ul><li><a href="https://www.linkedin.com/company/mit-teaching-learning-lab/" title="Linkedin" class="wp-block-button__link wp-block-coblocks-social__button wp-block-coblocks-social__button--linkedin has-padding" target="_blank" rel="noopener noreferrer"><span class="wp-block-coblocks-social__icon" style="height:24px;width:24px"></span><span class="wp-block-coblocks-social__text">Linkedin</span></a></li><li><a href="https://www.youtube.com/user/TLLatMIT" title="YouTube" class="wp-block-button__link wp-block-coblocks-social__button wp-block-coblocks-social__button--youtube has-padding" target="_blank" rel="noopener noreferrer"><span class="wp-block-coblocks-social__icon" style="height:24px;width:24px"></span><span class="wp-block-coblocks-social__text">YouTube</span></a></li></ul></div></div>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-fed8f2c8 wp-block-group-is-layout-constrained" style="padding-top:16px;padding-right:var(--wp--preset--spacing--20);padding-bottom:16px;padding-left:var(--wp--preset--spacing--20)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-794e3cfa wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large is-resized has-lightbox"><a href="https://gue.mit.edu/"><img decoding="async" width="1024" height="133" src="https://tll.mit.edu/wp-content/uploads/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-1024x133.png" alt="MIT Logo" class="wp-image-12249" style="aspect-ratio:7.700308505949757;width:273px;height:auto" srcset="https://tll.mit.edu/files/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-1024x133.png 1024w, https://tll.mit.edu/files/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-300x39.png 300w, https://tll.mit.edu/files/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-768x100.png 768w, https://tll.mit.edu/files/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-1536x199.png 1536w, https://tll.mit.edu/files/2026/05/GUE_sub-brand_lockup_two-line_rgb_mit-black-2048x265.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</div>
+
+
+
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow">
+<p class="has-text-align-right wp-block-paragraph"><a href="mailto:gue@mit.edu">gue@mit.edu</a></p>
+</div>
+</div>
+</div>
+</div>
+</footer></div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/files/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/twentytwentyfive/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="awsm-ead-pdf-object-js" src="https://tll.mit.edu/wp-content/plugins/embed-any-document-plus/js/pdfobject.min.js?ver=2.8.2"></script>
+<script id="awsm-ead-plus-public-js-extra">
+var eadPublic = {"pdfjs":""};
+//# sourceURL=awsm-ead-plus-public-js-extra
+</script>
+<script id="awsm-ead-plus-public-js" src="https://tll.mit.edu/wp-content/plugins/embed-any-document-plus/js/embed-public.min.js?ver=2.8.2"></script>
+<script id="blog_templates_front-js-extra">
+var blog_templates_params = {"type":"screenshot_plus"};
+//# sourceURL=blog_templates_front-js-extra
+</script>
+<script id="blog_templates_front-js" src="https://tll.mit.edu/wp-content/plugins/blogtemplates//blogtemplatesfiles/assets/js/front.js?ver=2.6.8.2"></script>
+<script id="coblocks-animation-js" src="https://tll.mit.edu/wp-content/plugins/coblocks/dist/js/coblocks-animation.js?ver=3.1.17.1"></script>
+<script id="wp-accessibility-js-extra">
+var wpa = {"skiplinks":{"enabled":false,"output":""},"target":"1","tabindex":"1","underline":{"enabled":false,"target":"a"},"videos":"","dir":"","viewport":"1","lang":"","titles":"1","labels":"1","wpalabels":{"s":"Search","author":"Name","email":"Email","url":"Website","comment":"Comment"},"alt":"","altSelector":".hentry img[alt]:not([alt=\"\"]), .comment-content img[alt]:not([alt=\"\"]), #content img[alt]:not([alt=\"\"]),.entry-content img[alt]:not([alt=\"\"])","current":"","errors":"","tracking":"","ajaxurl":"https://tll.mit.edu/wp-admin/admin-ajax.php","security":"be2d0e7b1d","action":"wpa_stats_action","url":"disabled","post_id":"6714","continue":"1","pause":"Pause video","play":"Play video","restUrl":"https://tll.mit.edu/wp-json/wp/v2/media","restNonce":"0efa3cfdda","ldType":"button","ldHome":"https://tll.mit.edu","ldText":"\u003Cspan class=\"dashicons dashicons-media-text\" aria-hidden=\"true\"\u003E\u003C/span\u003E\u003Cspan class=\"screen-reader\"\u003ELong Description\u003C/span\u003E"};
+//# sourceURL=wp-accessibility-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wp-accessibility-js" src="https://tll.mit.edu/wp-content/plugins/wp-accessibility/js/wp-accessibility.min.js?ver=2.4.5"></script>
+<script id="hoverIntent-js" src="https://tll.mit.edu/wp-includes/js/hoverIntent.min.js?ver=1.10.2"></script>
+<script id="megamenu-js" src="https://tll.mit.edu/wp-content/plugins/megamenu/js/maxmegamenu.min.js?ver=3.10.11"></script>
+	<script>
+		const acfFilters = document.querySelectorAll('.acf-filters select,.acf-filters input');
+        for ( const element of acfFilters ) {
+			element.addEventListener('change', function() {
+                const url = new URL(window.location.href);
+                const val = this.value;
+                const param = this.name;
+                if ( val.length ) {
+                    url.searchParams.set(param, val);
+                } else {
+                    url.searchParams.delete(param);
+                }
+                window.location.href = url.toString();
+			})
+        }
+	</script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://tll.mit.edu/wp-includes/js/wp-emoji-release.min.js?ver=7.0.9"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://tll.mit.edu/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~341043.8k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-28 09:50. 2507 archivos, ~341060.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -614,6 +614,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~34
 | ⚠ 4.7k | 341 | `trabajo/econ-v2/etapa3.log` | A tibble: 4 × 6 L243; A tibble: 4 × 6 L250; A tibble: 5 × 4 L263 |
 | ⚠ 4.7k | 728 | `trabajo/motor-2026-12-22/investigacion/txt1805/pfinal.txt` |  |
 | ⚠ 4.6k | 268 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-paso-a-paso.tex` |  |
+| ⚠ 4.6k | 165 | `trabajo/noche-2026-12-28/02-macro.md` | Macro II · método para la PEP 2 (lun 11- L1; 1. Temario y formato L6; 2. Mapa de modelos L26; 3. Cómo estudiar L38; 4. Seis preguntas propias (responder ant L99; 5. Pautas L117; 6. Cinco recursos externos L133; 7. Fuentes sobre cómo estudiar L145; +1 |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
 | ⚠ 4.6k | 169 | `trabajo/noche-2026-12-28/03-micro.md` | Microeconomía II (Mundaca): método para  L1; 0. Lo que cambia respecto del Control 1 L7; 1. Temario y formato L11; 2. Qué modelo usar L26; 3. Pares que se confunden L44; 4. Sesión tipo de 45 min L58; 5. Qué hacer en los bloques ya agendados L73; 6. Seis preguntas propias (estilo Mundac L104; +3 |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
@@ -661,6 +662,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~34
 | ⚠ 4.0k | 116 | `trabajo/macro/ctl2-respaldo.md` | Predicción del Control 2 de Macroeconomí L1; 1. Formato: lo que fue el Control 1 (26- L17; 2. Molde probable del Control 2 (mismo e L33; 3. Las 12 preguntas más probables (con r L45; 4. Numérico de práctica (para fijar las  L102; 5. Qué estudiar primero (con lo que qued L110 |
 | ⚠ 4.0k | 338 | `trabajo/econ-etapa3-verif/econometria_etapa2_codigo_final_final.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo: poner en `ruta` la carpet L9; Si esa carpeta no existe en el computado L10; cualquiera de los 4 CSV y usa la carpeta L11; +62 |
 | ⚠ 4.0k | 338 | `trabajo/nota-r-david/prueba_pc_profe.R` | Nombres: David Cuevas, Javier Li-Yau, Be L3; Análisis univariado y bivariado (IV, WOE L4; para dejar las X definitivas del logit d L5; Variable objetivo: PREF_TOP3_DUMMY L6; (1 = quedó matriculado en una de sus 3 p L7; Para correrlo: poner en `ruta` la carpet L9; Si esa carpeta no existe en el computado L10; cualquiera de los 4 CSV y usa la carpeta L11; +61 |
+| ⚠ 4.0k | 148 | `trabajo/noche-2026-12-28/05-lectura-ensayo.md` | Método para los ramos de lectura y ensay L1; 1. Qué queda por rendir L5; 2. Por qué Historia salió 4,2 (HIPÓTESIS L18; 3. Métodos L31; 4. Qué hacer en cada bloque agendado L63; 5. Ejemplo de respuesta de nivel alto L86; 6. Modelo de hoja de apuntes (solo si la L104; 7. Fuentes L123; +1 |
 | 4.0k | 163 | `trabajo/micro/respaldo-motor-2026-11-01/SKILL.md` | Banco de evaluaciones L6; Reglas para ahorrar tokens L18; Comandos L31; Flujo al recibir evaluaciones L55; Cómo se organiza L73; Motor de predicción L96; Límites de Gemini L157 |
 | 4.0k | 250 | `trabajo/overleaf-etapa1/ficha.tex` |  |
 | 4.0k | 98 | `trabajo/prep_H2/texto.txt` |  |
@@ -668,6 +670,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~34
 | 3.9k | 267 | `trabajo/2026-12-14-revista-7/laminas.tex` |  |
 | 3.9k | 149 | `trabajo/pep2/prueba/datos/agenda/plan-pep-noviembre.md` | Plan híbrido PEP noviembre 2026 (Macro,  L1; 1. Formato L11; 2. Trozos de la base (en orden de priori L19; 3. Calendario L37; 3 bis. Calendario reajustado (19-11, Esc L55; 4. Cola de trozos extra (siempre el prim L83; 4 bis. Informe de Política Económica (18 L100; 5. Notas esperables (estimación con mode L122; +2 |
 | 3.9k | 108 | `trabajo/pep2/prueba/datos/agenda/semanas/2026-11-02.md` | Semana 2-11 al 8-11-2026 L1 |
+| 3.9k | 100 | `trabajo/noche-2026-12-28/07-evidencia-nueva-ia.md` | Evidencia nueva 2023-2026: estudiar econ L1; 1. Tabla de estudios L9; 2. Cinco conclusiones que sí cambian alg L32; 3. Lo que no cambia nada para ti L40; 4. Reglamento para estudiar con Claude L48; 5. Texto para pegar como instrucción de  L63; 6. Lo que sigue en disputa L81; 7. Correcciones y retractaciones L90; +1 |
 | 3.9k | 85 | `trabajo/noche-2026-12-28/d-alumnos-y-evidencia.md` | Cómo hacen entretenido el estudio los al L1; Parte 1 · Qué cuentan los alumnos (RELAT L6; Parte 2 · Qué evidencia hay de que lo en L23; 5 reglas de diseño que salen de la evide L72; Lo que busqué y no encontré L80 |
 | 3.9k | 259 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939433858-jcxb2p.txt` |  |
 | 3.9k | 16 | `trabajo/metodo-musica/clave3.md` |  |
@@ -686,6 +689,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~34
 | 3.6k | 232 | `trabajo/tex/log.txt` |  |
 | 3.6k | 210 | `trabajo/motor-2026-12-22/investigacion/txt1401f23/pset8.txt` |  |
 | 3.6k | 316 | `trabajo/motor-2026-12-22/investigacion/_txt/24P-miE.txt` |  |
+| 3.6k | 131 | `trabajo/noche-2026-12-28/06-plan-arranque.md` | Plan de arranque y ajustes al plan de en L1; 1. El problema es partir L5; 2. Reglas de espaciado para 8 a 18 días L48; 3. Cambios concretos al plan vigente L62; 4. Si se pierde un día L77; 5. Ansiedad y movimiento L85; 6. Retractado o que no se debe usar L92; 7. Fuentes L96; +1 |
 | 3.6k | 327 | `trabajo/pep2/v2/2026-12-25-simulacro-pep-2-droller.log` |  |
 | 3.6k | 103 | `trabajo/macro/ficha-viaje-solow.html` |  |
 | 3.6k | 125 | `trabajo/noche-2026-12-28/01-justificar.md` | De reconocer la letra a escribir la just L1; 0. Lo que más importa L5; a) Técnicas L11; b) Fuentes L77; c) Qué cambiaría del protocolo y qué no L101; d) Lo que no pude confirmar L116 |
@@ -1540,6 +1544,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~34
 | 835 | 61 | `trabajo/arreglar-semanas-29-11.py` | -*- coding: utf-8 -*- L1; Semana del 16: se cierra completa (ya pa L29; Semana del 23: se cierra hasta el sabado L32; Cabecera honesta L35; Domingo 29 nuevo L45 |
 | 835 | 28 | `trabajo/pep1-micro/editar_arbol.py` |  |
 | 831 | 72 | `trabajo/practica-pep1/4A-did-slep.tex` |  |
+| 830 | 22 | `trabajo/github-2026-12-28/brief.md` | Pauta común · métodos de estudiantes de  L1 |
 | 827 | 51 | `trabajo/macro/agendar_v4.py` | mar 8: M-A + V4-a L25; mié 9: M4 -> V4-b L30; sáb 12: M-C = V4-c, M-B con comentes de  L35; dom 13: D-1 con reservas no vistas, M5 - L41 |
 | 823 | 21 | `trabajo/motor-fichas/p15.txt` | frente L3; reverso L15 |
 | 821 | 24 | `trabajo/polec/candidatos.json` |  |

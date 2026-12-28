@@ -1,4 +1,6 @@
 # Cómo hacen entretenido el estudio los alumnos, y qué dice la evidencia
+
+> **Ojo:** manda [f-verificacion.md](f-verificacion.md). Correcciones: Chicago 1975 vale solo para su pregunta 1 (doctorado) · MIT 14.12: al volver a jugar, algunos se acercan a la teoría y otros no · MIT 14.02 permite colaborar y exige redactar aparte, pero no dice «intentar solo primero» · Moss: se decide mirando hacia adelante · Ariely-Wertenbroch está retractado · Barbieri: g = 0,48 es de los ejemplos resueltos en conjunto.
 Fecha: 2026-12-27. [V] = abrí la página y lo dice. [R] = solo lo vi en el resultado del buscador.
 
 ## Parte 1 · Qué cuentan los alumnos (RELATOS: prueban que alguien lo hace, no que funcione)

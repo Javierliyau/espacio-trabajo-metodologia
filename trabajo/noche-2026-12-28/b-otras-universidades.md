@@ -1,5 +1,7 @@
 # Cómo estudian economía en otras universidades (sin Harvard ni MIT)
 
+> **Ojo:** manda [f-verificacion.md](f-verificacion.md). Correcciones: Chicago 1975 vale solo para su pregunta 1 (doctorado) · MIT 14.12: al volver a jugar, algunos se acercan a la teoría y otros no · MIT 14.02 permite colaborar y exige redactar aparte, pero no dice «intentar solo primero» · Moss: se decide mirando hacia adelante · Ariely-Wertenbroch está retractado · Barbieri: g = 0,48 es de los ejemplos resueltos en conjunto.
+
 Fecha: 27-12-2026. [V] = abrí la página y lo dice. [R] = solo lo vi en el resultado del buscador.
 "Copiarlo" es propuesta mía: no está probada en esta forma. Macro = Macro II, Micro = Micro II/juegos, Econo = Econometría II, Historia = Historia económica.
 

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~341002.9k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~341027.2k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -579,6 +579,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | ⚠ 5.0k | 335 | `trabajo/econ-v2/corrida2/despues/salida.log` | A tibble: 5 × 4 L263 |
 | ⚠ 5.0k | 465 | `trabajo/motor-2026-12-22/investigacion/txt1805/ps09.txt` |  |
 | ⚠ 5.0k | 411 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-final.tex` |  |
+| ⚠ 5.0k | 169 | `trabajo/noche-2026-12-28/c-juegos-por-ramo.md` | Formas entretenidas de aprender cada ram L1; Qué dice la evidencia (experimentos de c L8; Micro II / juegos L19; Macro II / crecimiento L48; Econometría II / series de tiempo L84; Historia Económica Mundial L119; El mejor por ramo y por qué L150; Lo que busqué y no sirvió L158 |
 | ⚠ 5.0k | 252 | `trabajo/guia-ejercicios-libro/txt/c13.txt` |  |
 | ⚠ 5.0k | 444 | `trabajo/motor-2026-12-22/investigacion/txt1401f23/pset7.txt` |  |
 | ⚠ 5.0k | 190 | `trabajo/2026-12-06-miniclase-pe-unidad-A.html` |  |
@@ -642,6 +643,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | ⚠ 4.2k | 166 | `trabajo/metodo-musica/cab27.md` | Evidencia del método Salas con música L1; 1. Lo más importante, en seis líneas L13; 2. Canciones y aprender idiomas L24; 3. Qué tan difícil es una letra L40; 4. Aprender a escuchar, y palabras L53; 5. Entender lo que significa L71; 6. Memoria, ganas y constancia L94; 7. Lo que contradice o frena al método L112; +2 |
 | ⚠ 4.2k | 221 | `trabajo/2026-12-14-revista-7/ss/exp2.txt` |  |
 | ⚠ 4.2k | 100 | `trabajo/sociologia/miniclase-han-body.html` |  |
+| ⚠ 4.2k | 128 | `trabajo/noche-2026-12-28/a-harvard-mit.md` | Cómo estudian economía en Harvard y MIT  L1; 1. Verdadero, falso o incierto, con just L8; 2. Intentar solo primero, luego juntarse L15; 3. Regla de la defensa oral (MIT, curso  L23; 4. Jugar el juego, discutir y volver a j L30; 5. Control corto semanal con variantes d L37; 6. Predecir antes de resolver (MIT TLL) L44; 7. Grupo con roles que rotan (MIT TLL) L51; +10 |
 | ⚠ 4.2k | 167 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/2026-1 PEP 2 - Campos.md` | PEP 2 · Microeconomía II · 2026-1 · Camp L9; P1 · 1,8 puntos · discriminación de prec L13; P2 · 0,7 puntos · cártel, juegos repetid L65; P3 · 1,7 puntos · competencia de Cournot L79; P4 · 1,8 puntos · juegos secuenciales, i L135 |
 | ⚠ 4.2k | 167 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Fichas/2026-1 PEP 2 - Campos.md` | PEP 2 · Microeconomía II · 2026-1 · Camp L9; P1 · 1,8 puntos · discriminación de prec L13; P2 · 0,7 puntos · cártel, juegos repetid L65; P3 · 1,7 puntos · competencia de Cournot L79; P4 · 1,8 puntos · juegos secuenciales, i L135 |
 | ⚠ 4.2k | 167 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Fichas/2026-1 PEP 2 - Campos.md` | PEP 2 · Microeconomía II · 2026-1 · Camp L9; P1 · 1,8 puntos · discriminación de prec L13; P2 · 0,7 puntos · cártel, juegos repetid L65; P3 · 1,7 puntos · competencia de Cournot L79; P4 · 1,8 puntos · juegos secuenciales, i L135 |
@@ -664,9 +666,11 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 3.9k | 267 | `trabajo/2026-12-14-revista-7/laminas.tex` |  |
 | 3.9k | 149 | `trabajo/pep2/prueba/datos/agenda/plan-pep-noviembre.md` | Plan híbrido PEP noviembre 2026 (Macro,  L1; 1. Formato L11; 2. Trozos de la base (en orden de priori L19; 3. Calendario L37; 3 bis. Calendario reajustado (19-11, Esc L55; 4. Cola de trozos extra (siempre el prim L83; 4 bis. Informe de Política Económica (18 L100; 5. Notas esperables (estimación con mode L122; +2 |
 | 3.9k | 108 | `trabajo/pep2/prueba/datos/agenda/semanas/2026-11-02.md` | Semana 2-11 al 8-11-2026 L1 |
+| 3.9k | 85 | `trabajo/noche-2026-12-28/d-alumnos-y-evidencia.md` | Cómo hacen entretenido el estudio los al L1; Parte 1 · Qué cuentan los alumnos (RELAT L6; Parte 2 · Qué evidencia hay de que lo en L23; 5 reglas de diseño que salen de la evide L72; Lo que busqué y no encontré L80 |
 | 3.9k | 259 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939433858-jcxb2p.txt` |  |
 | 3.9k | 16 | `trabajo/metodo-musica/clave3.md` |  |
 | 3.8k | 334 | `trabajo/econ-etapa3-verif/prueba-entrega/run.log` |  |
+| 3.8k | 118 | `trabajo/noche-2026-12-28/b-otras-universidades.md` | Cómo estudian economía en otras universi L1; 1. Verdadero / Falso / Incierto, nota po L8; 2. Acertijos del mundo real con teoría d L17; 3. Jugar el juego antes de la teoría (Ya L24; 4. Tutorial de Oxford: hablar más que el L31; 5. Supervisión de Cambridge: el trabajo  L38; 6. Talleres de Treisman / Emerging Schol L45; 7. Grupos guiados por un par (Northweste L52; +8 |
 | 3.7k | 398 | `trabajo/motor-2026-12-22/investigacion/txt1401f23/pset6.txt` |  |
 | 3.7k | 125 | `trabajo/polec/v2/fichas.tex` |  |
 | 3.7k | 293 | `trabajo/polec/lec/06.txt` |  |
@@ -785,6 +789,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 2.8k | 287 | `trabajo/econometria-ii-demre/informe/informe-etapa-1-esqueleto.tex` | codigo del grupo L284 |
 | 2.8k | 155 | `trabajo/metodo-musica/ft_pat.txt` |  |
 | 2.8k | 192 | `trabajo/econ-v2/ed_pauta.py` | B3. Tres modelos alternativos (20 pts) L48 |
+| 2.8k | 95 | `trabajo/noche-2026-12-28/f-verificacion.md` | Verificación independiente (27-12-2026) L1; Parte 1. Prácticas de universidades L5; Parte 2. Evidencia L55 |
 | 2.8k | 113 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Simulacros/Guia-final-Control-1.html` |  |
 | 2.8k | 113 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Macroeconomía II/Simulacros/Guia-final-Control-1.html` |  |
 | 2.8k | 113 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Simulacros/Guia-final-Control-1.html` |  |
@@ -1097,6 +1102,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 1.6k | 77 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/2026-1 Control 3 - Campos.md` | Control 3 · Microeconomía II · 2026-1 ·  L9; P1 · 4 puntos · competencia de Cournot,  L15; P2 · 2 puntos · competencia de Bertrand  L60 |
 | 1.6k | 77 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Fichas/2026-1 Control 3 - Campos.md` | Control 3 · Microeconomía II · 2026-1 ·  L9; P1 · 4 puntos · competencia de Cournot,  L15; P2 · 2 puntos · competencia de Bertrand  L60 |
 | 1.6k | 77 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Fichas/2026-1 Control 3 - Campos.md` | Control 3 · Microeconomía II · 2026-1 ·  L9; P1 · 4 puntos · competencia de Cournot,  L15; P2 · 2 puntos · competencia de Bertrand  L60 |
+| 1.6k | 39 | `trabajo/noche-2026-12-28/cola.md` | Cola · noche del 27 al 28-12-2026 · mejo L1; Reglas L5; Ítems L13; Registro L29 |
 | 1.6k | 141 | `trabajo/motor-2026-12-22/investigacion/txt1401f23/pset2.txt` |  |
 | 1.6k | 115 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939521465-kitnv4.txt` |  |
 | 1.6k | 239 | `trabajo/motor-2026-12-22/investigacion/txt6041/q2_f10.txt` |  |
@@ -1168,6 +1174,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 1.5k | 322 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Predicciones/20261206-170703-pep-1.json` |  |
 | 1.5k | 80 | `trabajo/macro/2026-10-25-guia-tecnologia-tipo-control.tex` |  |
 | 1.5k | 84 | `trabajo/macro/pb/final.py` | --- encabezado y nota L10; --- matemáticos sin el 7 L21; --- definiciones: las 4 primeras L25; --- comentes L36; --- fichas L59 |
+| 1.5k | 122 | `trabajo/noche-2026-12-28/turno.py` |  |
 | 1.5k | 68 | `trabajo/espaciado/sem09_bak.md` | Semana 9-11 al 15-11-2026 L1 |
 | 1.5k | 126 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/2026-1 PEP 1 - Mundaca.json` |  |
 | 1.5k | 126 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Fichas/2026-1 PEP 1 - Mundaca.json` |  |
@@ -1498,6 +1505,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 883 | 28 | `trabajo/pep1-micro/editar.py` | caja de exactitud pasa a ser la seccion  L13 |
 | 883 | 58 | `trabajo/pep2/prueba/datos/agenda/semanas/2026-10-05.md` | Semana 5-10 al 11-10-2026 L1 |
 | 880 | 70 | `trabajo/motor-fichas/renglones.py` |  |
+| 878 | 28 | `trabajo/noche-2026-12-28/g-candidatos.md` | Candidatos y elección (diseño de Opus, 2 L1; Los 5 elegidos L5; Descartados L12; Recomendación (a revisar en el ítem 10) L19; Sesiones de prueba (ítem 8) L22 |
 | 877 | 26 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Motor/temario.json` |  |
 | 877 | 26 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Motor/temario.json` |  |
 | 877 | 26 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Motor/temario.json` |  |
@@ -1750,6 +1758,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 503 | 48 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Postmortem/Control 1 2026-2.md` | Postmortem · Control 1 2026-2 · Macroeco L1; Por unidad L19; Señales (acierto direccional: la señal m L27; Sorpresas L32; Causas probables (reglas fijas, sin LLM) L37; Deriva L42; Dominio L46 |
 | 497 | 115 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/css/craw_window.css` |  |
 | 497 | 115 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/css/craw_window.css` |  |
+| 495 | 9 | `trabajo/noche-2026-12-28/brief.md` | Contexto para investigar (sin datos pers L1 |
 | 494 | 20 | `trabajo/pep1-micro/arreglos.py` |  |
 | 493 | 20 | `trabajo/macro/grafico-catastrofe-1IId.py` |  |
 | 491 | 23 | `trabajo/reajuste_20_11.py` |  |
@@ -2330,6 +2339,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 152 | 7 | `trabajo/pep1-micro/editar2.py` |  |
 | 151 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_CN/messages.json` |  |
 | 151 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_CN/messages.json` |  |
+| 151 | 8 | `trabajo/noche-2026-12-28/detective.R` |  |
 | 150 | 8 | `trabajo/fix_escapes.py` |  |
 | 148 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_TW/messages.json` |  |
 | 148 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/zh_TW/messages.json` |  |
@@ -2465,6 +2475,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~34
 | 24 | 5 | `trabajo/2026-12-14-revista-9/ss/perfil/OptimizationGuideModelsManifest/1.20261108.2/manifest.json` |  |
 | 23 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/ActorSafetyLists/9.8200.9609/manifest.json` |  |
 | 23 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/TrustTokenKeyCommitments/2026.10.12.1/manifest.json` |  |
+| 18 | 2 | `trabajo/noche-2026-12-28/turno.log` |  |
 | 14 | 2 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Local Extension Settings/ghbmnnjooekpmoecnnnilnnbdlolhkhi/000003.log` |  |
 | 11 | 1 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Site Characteristics Database/000003.log` |  |
 | 9 | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def/Local Storage/leveldb/000003.log` |  |

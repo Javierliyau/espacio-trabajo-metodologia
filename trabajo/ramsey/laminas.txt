@@ -1,0 +1,698 @@
+  Macroeconomía II
+Crecimiento neoclásico: el modelo de Ramsey
+  Tres preguntas para esta clase
+En el modelo de Solow la tasa de ahorro, s, venía dada. Hoy
+dejamos que los hogares la elijan.
+  1. ¿Cuánto consumen y cuánto ahorran hogares que optimizan?
+  2. ¿Es bueno el resultado al que llega el mercado?
+  3. ¿A dónde va la economía en el largo plazo, y por qué camino
+  llega?
+Bibliografía: Apuntes de crecimiento económico, capítulo 3,
+secciones 3.1 a 3.6. Las ecuaciones llevan el número del libro
+([3.1], [3.2], . . . ) para que puedan buscarlas.
+  3.1 El modelo de mercado
+  Del ahorro constante al ahorro óptimo
+  • Hasta ahora, los hogares ahorraban una fracción constante de
+  su ingreso, sin preguntarnos si ese comportamiento es racional.
+  • Ahora los hogares eligen de forma óptima la trayectoria de su
+  consumo.
+  • Además, hogares y empresas son instituciones separadas, que
+  interactúan en el mercado ( igual vamos a ver una versión del
+  modelo con Robinson Crusoe).
+  Hogares, empresas y mercados
+  • Los hogares son dueños de los activos financieros y de su
+  trabajo, y deciden qué parte de su ingreso consumen y qué
+  parte ahorran.
+  • Las empresas contratan trabajo (pagan un salario) y capital
+  (pagan una tasa de arriendo) y venden su producto (precio).
+  • Los precios del capital, del trabajo y del producto equilibran
+  los tres mercados.
+Es el modelo de equilibrio general de Ramsey (1928),
+perfeccionado por Cass (1965) y Koopmans (1965).
+  Los hogares neoclásicos
+Los habitantes de la economía maximizan
+  ∞  ∞  c1−θ − 1
+  U (0) = e−ρtu(ct)Lt dt = e−ρt t
+  1−θ  Lt dt  [3.1]
+  0  0
+donde
+  • ρ: tasa de descuento (constante);
+  • ct: consumo per cápita en el momento t;
+  • Lt: tamaño de la población;
+  • θ: una constante, que veremos más adelante.
+La utilidad es la suma (la integral) de las funciones instantáneas de
+utilidad u(ct) (“funciones de felicidad”), descontadas a la tasa ρ,
+entre el momento 0 e infinito.
+  Horizonte infinito: dinastías
+  • El horizonte temporal es infinito. Parece poco razonable: la
+  vida humana tiene un fin.
+  • Pero, como mostró Barro (1974), el modelo se reinterpreta si
+  hay altruismo y herencias intergeneracionales: los agentes son
+  dinastías o familias, y Lt es el número de miembros de la
+  dinastía en el momento t.
+  • u(ct) es la felicidad instantánea per cápita; la felicidad
+  agregada es la de cada miembro multiplicada por el número
+  de miembros. Por eso aparece Lt en [3.1].
+  • La población crece a una tasa constante n:
+  L˙ = n ⇒ Lt = L(0)ent = ent si L(0) = 1.
+  L
+  La tasa de descuento
+  • A Ramsey le molestaba la tasa de descuento, la describió
+  como “éticamente indefendible y que debe su aparición
+  exclusivamente a la debilidad de la imaginación”.
+  • Ramsey pensaba en la elección óptima del Estado: con una
+  tasa de descuento, el Estado pondera más a las generaciones
+  presentes que a las futuras. Está bien?
+  • En el plano individual, la tasa de descuento representa que los
+  individuos, aunque altruistas con sus descendientes, prefieren
+  su propio consumo al de sus hijos.
+  • Es decir, representa el egoísmo paterno dentro de un mundo
+  de altruismo intergeneracional.
+  Intuición en tiempo discreto: el padre
+Un padre vive un período (el período 1). Su utilidad depende
+  • de su propio consumo, c1,
+  • y de la felicidad de sus 1 + n hijos, que viven en el período 2
+  (“amor” o “altruismo”).
+Pero prefiere su propia felicidad: descuenta la de sus hijos a la tasa
+ρ. Con L2 = 1 + n:
+  1+n
+  U1 = u(c1) + 1 + ρ U2. [3.2]
+Con un solo hijo (n = 0), el padre valora más su generación que la
+siguiente, porque 1 < 1 + ρ.
+  Intuición en tiempo discreto: los hijos
+A su vez, la utilidad de la generación 2 depende de su consumo y
+de la de sus L3 = (1 + n)L2 descendientes:
+  1+n
+  U2 = u(c2) + 1 + ρ U3. [3.3]
+Sustituyendo [3.3] en [3.2]:
+  1+n  1+n 2
+  U1 = u(c1) + 1 + ρ u(c2) + 1 + ρ U3. [3.4]
+¿Y si repetimos la operación con la generación 3, la 4, . . . ?
+  Intuición en tiempo discreto: hasta el infinito
+Repitiendo hasta el infinito:
+  ∞  1 + n t−1
+  U1 = u(ct)  1+ρ  .  [3.5]
+  t=1
+Aunque el padre vive un solo período, es como si tuviera una
+función de utilidad de infinitos períodos: cuenta el consumo de
+cada generación, multiplicado por el número de sus miembros y
+descontado con el factor 1/(1 + ρ) por generación.
+En tiempo continuo, esto es [3.1].
+  Utilidad cóncava: el deseo de alisar el consumo
+Si u es cóncava, consumir “más o menos lo mismo” cada día da más
+utilidad que consumir muy poco un día y mucho el otro:
+u  1  (c1  +  c2)  > 12  u(c1) + u(c2) . No sería cierto si u fuera convexa o
+  2
+lineal.
+  u
+  u[(c1 + c2)/2]
+  1  [u(c1  )  +  u(c2  )]
+  2
+  c1  (c1 + c2)/2  c2  c
+  Gráfico 3.1. Utilidad cóncava.
+  La función de utilidad CES
+Para simplificar el álgebra suponemos una función con elasticidad
+de sustitución intertemporal constante (CES):
+  c1−θ − 1
+  u(ct) = t  .
+  1−θ
+  • Si las preferencias son cóncavas, θ > 0: θ mide el grado de
+  concavidad.
+  • Cuanto mayor es θ, mayor es el deseo de alisar el consumo a
+  través del tiempo.
+  • Si θ = 0, la utilidad es lineal: los individuos no desean alisar el
+  consumo.
+  CES: el caso logarítmico
+¿Y si θ → 1? El límite es 0/0. Por la regla de l’Hôpital (derivando
+respecto de θ),
+  l´ım  c1−θ − 1  = l´ım  −c1−θ log c  = log c.
+  θ→1 1 − θ  θ→1  −1
+  • Cuando θ se aproxima a 1, la utilidad es logarítmica.
+  • Para eso está el “−1” del numerador: sin él, el límite sería
+  infinito y no se podría aplicar la regla.
+  La restricción presupuestaria
+¿De dónde sale el ingreso de los hogares?
+  • De sus activos, Bt: positivos (prestan a otros hogares o a las
+  empresas) o negativos (tienen deudas). Rinden una tasa de
+  interés rt: rtBt es un ingreso si Bt > 0 y un pago de intereses
+  si Bt < 0.
+  • De su trabajo, reciben el salario wt. Si Lt es el trabajo de
+  todos los miembros, los ingresos salariales son wtLt.
+Todos trabajan: población = trabajo.
+  La restricción presupuestaria, per cápita
+El ingreso se destina al consumo o a comprar más activos:
+  C + B˙ = wL + rB.
+  B˙ = wL + rB − C.
+Definimos los activos per cápita, b = B/L. Derivando respecto del
+tiempo,
+  b˙ = B − nb, ˙
+  L
+y sustituyendo B˙ /L:
+  b˙ = w + rb − c − nb.  [3.6]
+  El problema de los hogares
+  ma´x U (0) = e ∞ −(ρ−n)t c dt 1−θ − 1
+  1−θ  [3.7]
+  0
+  sujeto a b˙ = w + rb − c − nb,
+con b(0) > 0 dado. Se usó ent en lugar de Lt.
+Como veremos, el consumo de largo plazo es constante. Para que
+la utilidad sea finita (acotada), los términos de la integral deben
+tender a cero:
+  l´ım e−(ρ−n)t  c1−θ − 1  = 0,  [3.8]
+  1−θ
+  t→∞
+que se cumple sólo si el exponente es negativo:
+  ρ > n.  [3.9]
+Desde aquí suponemos que [3.9] se cumple.
+  Una receta: el hamiltoniano
+En problemas como [3.7] se elige una variable en cada instante (el
+control), y esa elección mueve otra variable que se acumula (el
+estado):
+  ∞  x0 dado.
+  ma´x v(ct, xt, t) dt sujeto a x˙ t = g(ct, xt, t),
+  0
+La receta:
+  1. armar el hamiltoniano, H = v(c, x, t) + νt g(c, x, t);
+  2. derivar respecto del control e igualar a cero: Hc = 0;
+  3. derivar respecto del estado e igualar a −ν˙ : Hx = −ν˙ ;
+  4. agregar la condición de transversalidad, l´ımt→∞ νtxt = 0.
+Es el lagrangiano de siempre, con un multiplicador νt para cada
+instante.
+  El hamiltoniano
+Variable de control: el consumo, c (la que no aparece con un punto
+en la restricción). Variable de estado: el stock de activos, b.
+  H(·) = e−(ρ−n)t  c1−θ − 1  + ν w + (r − n)b − c  [3.10]
+  1−θ
+ν: multiplicador dinámico de Lagrange, el valor que el consumidor
+da a una unidad adicional de activos (el valor sombra o precio
+implícito de b).
+Condiciones de primer orden:
+  Hc = 0 ⇔ e−(ρ−n)tc−θ = ν  [3.11]
+  Hb = −ν˙ ⇔ −ν˙ = ν(r − n)  [3.12]
+  [3.13]
+  l´ım btνt = 0
+  t→∞
+  La ecuación de Euler
+[3.11] y [3.12]: el valor marginal del consumo debe ser igual al
+valor marginal de la inversión.
+Tomando logaritmos en [3.11]: −(ρ − n)t − θ log(ct) = log(νt).
+Derivando respecto del tiempo: −(ρ − n) − θ(c˙/c) = ν˙ /ν. Con
+[3.12], ν˙ /ν = −(r − n):
+  c˙ 1  [3.14]
+  γc ≡ c = θ (r − ρ)
+la ecuación de Euler. γc es la tasa de crecimiento del consumo.
+Para interpretarla, reescribámosla:
+  c˙  [3.14′]
+  ρ+θ =r
+  c
+  Euler: el beneficio de consumir hoy
+  c˙
+  ρ+θ = r
+  c
+  consumir hoy ahorrar
+El lado izquierdo tiene dos partes:
+  • ρ: el aumento de utilidad por consumir en el presente y no en
+  el futuro (el individuo valora más su propio consumo que el de
+  sus descendientes).
+  • θc˙/c: si el consumidor desea alisar el consumo (θ > 0) y prevé
+  que será mayor en el futuro (c˙/c > 0), deseará consumir más
+  hoy: querrá cambiar consumo futuro por presente.
+  Euler: el beneficio de ahorrar
+  c˙
+  ρ+θ =r
+  c
+  • El lado derecho es el rendimiento neto del ahorro: la tasa de
+  interés r de los activos financieros.
+  • Los individuos optimizadores son, en el margen, indiferentes
+  entre consumir y ahorrar.
+  • La ecuación [3.14′] expresa esa indiferencia.
+  Una interpretación alternativa
+  • Supongamos que ρ = r y que c˙/c = 0.
+  • ¿Querría el individuo reducir su consumo hoy a cambio de
+  más consumo en el futuro (una tasa de crecimiento del
+  consumo positiva)? No.
+  • Sólo aceptaría ahorrar más hoy si se le aumentara
+  suficientemente la recompensa por ahorrar.
+  • ¿Cuánto debería subir el rendimiento del ahorro? Depende de
+  cuánto odie las “sendas de consumo poco lisas”: cuanto
+  mayor es θ, mayor debe ser el aumento de r para que una
+  determinada c˙/c sea aceptable.
+  La condición de transversalidad
+[3.13] es la condición de transversalidad. Es más sencillo pensarla
+con horizonte finito: si T es el último momento (la muerte), se
+reduce a
+  bT νT = 0.
+  • ν es el valor sombra de b, así que νb es el valor que el
+  consumidor da a sus activos.
+  • Los individuos optimizadores no quieren dejar nada de valor
+  para después de su muerte.
+  • ¿Por qué? Si dejaran algo, podrían haberlo consumido antes y
+  aumentado su utilidad: el plan inicial no habría sido óptimo.
+  La condición de transversalidad (cont.)
+El valor final, bT νT , puede ser cero de dos maneras:
+  • porque no quedan activos, bT = 0;
+  • o porque quedan, bT > 0, pero su precio, νT , es cero.
+En la economía de Ramsey los individuos “fenecen” en el infinito:
+[3.13] dice que el valor de los activos en el infinito debe ser cero.
+  Las empresas neoclásicas
+  • Las empresas contratan trabajo al salario wt y capital a la
+  tasa de arriendo Rt, y venden su producto a precio unitario.
+  • Son competitivas: toman todos los precios como dados.
+  • Combinan capital y trabajo con una función de producción
+  neoclásica, como la del modelo de Solow.
+Ejemplo: Y = AKαL1−α, con 0 < α < 1; per cápita, f (k) = Akα.
+  La función de producción neoclásica
+Tres propiedades (INADA):
+ (i) rendimientos constantes a escala: F (λK, λL) = λF (K, L);
+(ii) producto marginal positivo pero decreciente: ∂F/∂K > 0,
+  ∂F/∂L > 0, ∂2F/∂K2 < 0, ∂2F/∂L2 < 0;
+(iii) l´ımK→∞ ∂F/∂K = 0, l´ımK→0 ∂F/∂K = ∞ (y análogas para
+  el trabajo).
+En términos per cápita: f ′(k) > 0, f ′′(k) < 0, l´ımk→0 f ′(k) = ∞ y
+l´ımk→∞ f ′(k) = 0.
+  Maximización de beneficios
+  • Quien arrienda una unidad de capital obtiene R − δ, donde δ
+  es la tasa de depreciación.
+  • Sin riesgo ni incertidumbre, el rendimiento de los activos debe
+  coincidir con el del capital: r = R − δ.
+Las empresas maximizan
+  π = F (K, L) − (r + δ)K − wL.  [3.15]
+Condiciones de primer orden: el precio de arriendo de cada factor
+es igual a su producto marginal, ∂F/∂K = R = r + δ y
+∂F/∂L = w. Per cápita (con Y = Lf (k)):
+  r + δ = f ′(k)  [3.16]
+  w = f (k) − kf ′(k)  [3.17]
+  Equilibrio
+  • Los salarios que pagan las empresas son los que reciben los
+  trabajadores; el interés que pagan las empresas es el que
+  reciben los hogares; el precio del bien (normalizado a 1) es el
+  mismo para todos.
+  • Mercado financiero: en una economía cerrada y sin gobierno,
+  todo lo que prestan unos lo piden prestado otros; la deuda
+  neta agregada es cero.
+  • El único activo en oferta neta positiva es el capital:
+  b = k.
+  La tasa de interés r se ajusta hasta que b = k.
+  Equilibrio: la acumulación de capital
+Sustituyendo [3.16], [3.17] y b = k en [3.6]:  [3.18]
+  k˙ = f (k) − c − (δ + n)k.
+El capital por persona
+  • crece con la producción, f (k);
+  • cae con el consumo, c;
+  • y cae con la depreciación agregada, (δ + n)k: la física, δk, y el
+  aumento del número de personas, nk.
+  El sistema dinámico
+Sustituyendo [3.16] en [3.14]:
+  γc ≡ c˙ = 1 f ′(k) − ρ − δ  [3.19]
+  cθ
+Para aceptar una senda de consumo creciente, el consumidor debe
+ser recompensado con un producto marginal superior. Con b = k,
+la condición de transversalidad es
+  l´ım ktνt = 0  [3.20]
+  t→∞
+el valor del stock de capital al final del período de optimización (el
+infinito) debe ser cero. Con Cobb-Douglas, f (k) = Akα:
+  k˙ = Akα − c − (δ + n)k  [3.18′]
+  γc ≡ c˙ = 1 αAk−(1−α) − δ − ρ  [3.19′]
+  cθ
+  3.2 Escenarios similares alternativos
+  Dos escenarios para comparar
+Las ecuaciones diferenciales [3.18] y [3.19], junto con la condición
+de transversalidad, describen el consumo, el capital y el PIB per
+cápita de la economía neoclásica con mercados competitivos, desde
+el momento inicial hasta el final de los tiempos.
+Antes de analizar esa dinámica, comparemos esta solución con la
+de dos escenarios distintos:
+  1. la economía de consumidores-productores de Robinson Crusoe;
+  2. la economía del planificador social.
+  La Economía de Robinson Crusoe
+  • Un único bien, que se dedica al consumo o a la inversión. El
+  capital se deprecia a la tasa δ; la población, toda ocupada,
+  crece a la tasa n.
+  • Economía cerrada: no se puede pedir prestado al exterior, así
+  que el ahorro es igual a la inversión. (En una economía
+  abierta, la diferencia es la cuenta corriente.)
+  • Ahorro: la producción, Y = F (K, L), menos el consumo, C
+  (sin gobierno, no hay impuestos ni ahorro público).
+  • Inversión bruta: la neta, K˙ , más la depreciación, δK.
+  K˙ t = F (Kt, Lt) − Ct − δKt  [3.21]
+  Robinson Crusoe: en términos per cápita
+La utilidad depende del consumo per cápita, c, pero en [3.21]
+aparece el consumo agregado, C. Dividimos [3.21] por L:
+  • por los rendimientos constantes a escala,
+  1  F  (K,  L)  =  F  (  K  ,  1)  =  f  (k);
+  L  L
+  • y, como k = K/L, K˙ /L = k˙ + nk.
+Queda
+  k˙ = f (k) − c − (δ + n)k.  [3.22]
+  Robinson Crusoe: la optimización
+Los individuos maximizan [3.1] sujeto a [3.22], con k0 > 0 dado:
+  H(·) = e−(ρ−n)t c1−θ − 1 + ν f (k) − c − (δ + n)k  [3.23]
+  1−θ
+  Hc = 0 ⇔ e−(ρ−n)tc−θ − ν = 0  [3.24]
+  Hk = −ν˙ ⇔ −ν˙ = ν f ′(k) − n − δ  [3.25]
+  [3.26]
+  l´ım ktνt = 0
+  t→∞
+Tomando logaritmos y derivadas de [3.24] y sustituyendo en [3.25]:
+  c˙ = 1 f ′(k) − δ − ρ  [3.27]
+  cθ
+[3.22], [3.26] y [3.27] son idénticas a las del mercado: la solución
+de mercado es la de Robinson Crusoe.
+  La solución del planificador
+¿Es “bueno” el equilibrio de mercado? Para definir “óptimo” usamos un
+artilugio: un ser bueno, el planificador social, que lo hace todo bien. Si los
+individuos actúan como él, el equilibrio privado es óptimo.
+  1. El mismo objetivo que los individuos, [3.1]. Si no, las soluciones
+  serían trivialmente distintas.
+  2. Sólo la restricción física (de recursos): todo lo que se usa (para
+  consumo, inversión o lo que sea) debe producirlo la propia
+  economía. Sin ella, la solución sería trivial: consumo infinito en cada
+  período. En términos per cápita, es [3.22].
+  3. Toda la información: a diferencia de los individuos, tiene en cuenta
+  todos los mecanismos y todas las externalidades.
+  Mercado y planificador: la misma solución
+  • En el modelo neoclásico los individuos tienen toda la
+  información, y no hay externalidades ni mecanismos extraños.
+  • Por eso el objetivo [3.1] y la restricción [3.22] del planificador
+  son los de Robinson Crusoe, y también las ecuaciones
+  dinámicas de su solución.
+  • Como Robinson Crusoe y el mercado competitivo tienen la
+  misma solución:
+En el modelo neoclásico, la solución de economía competitiva es
+idéntica a la del planificador: la solución de mercado es óptima. Si
+no hay interferencia del gobierno, el mercado encuentra la solución
+óptima.
+(Existen casos en que la solución privada no coincide con la del
+planificador y, por lo tanto, no es óptima).
+  3.3 La dinámica de la transición
+  y la forma de la trayectoria de ensilladura
+  Repaso: la regla de oro
+  • En un estado estacionario, k˙ = 0, el consumo es
+  c = f (k) − (δ + n)k.
+  • ¿Con qué capital es máximo ese consumo? Derivando e
+  igualando a cero:
+  f ′(koro) = δ + n.
+  Es el capital de la regla de oro. Con Cobb-Douglas,
+  koro = δ+n αA 1/(1−α).
+  • Con más capital que koro se consume menos para siempre: se
+  ahorró “demasiado”.
+  • En el modelo de Solow eso puede pasar, si s es muy alta. ¿Y
+  si el ahorro lo eligen los hogares?
+  El diagrama de fases: la curva k˙ = 0
+El modelo queda determinado por [3.18], [3.19] y [3.20]. Lo
+representamos en un diagrama de fases: k en el eje horizontal y c
+en el vertical.
+Primer paso. ¿Dónde no cambia el capital? Con k˙ = 0 en [3.18]:
+c = f (k) − (δ + n)k (con Cobb-Douglas, c = Akα − (δ + n)k).
+Esta curva
+  • pasa por el origen y es creciente al principio,
+  • alcanza un máximo donde f ′(k) = δ + n: el capital de la regla
+  de oro, koro,
+  • y luego decrece hasta volver a cruzar el eje horizontal.
+ El diagrama de fases: ¿hacia dónde se mueve k?
+Segundo paso. Sobre la curva k˙ = 0 el capital no se mueve. ¿Y
+fuera de ella?
+  • Encima de la curva: el mismo capital y un poco más de
+  consumo. En [3.18] el consumo entra con signo negativo, así
+  que k˙ < 0: el capital cae. Flechas hacia la izquierda.
+  • Debajo de la curva: menos consumo, k˙ > 0: el capital crece.
+  Flechas hacia la derecha.
+  El diagrama de fases: la curva c˙ = 0
+Tercer paso. ¿Dónde no cambia el consumo? [3.19] da la tasa
+c˙/c; reescrita,
+  c˙ = c 1 f ′(k) − ρ − δ  [3.19′′]
+  θ
+c˙ = 0 de dos maneras:
+  • c = 0: el eje horizontal;
+  • f ′(k∗) = ρ + δ: una línea vertical en k∗. Con Cobb-Douglas,
+  k∗ = δ+ρ αA 1/(1−α).
+Como f ′(k∗) = ρ + δ > n + δ = f ′(koro) y f ′(k) es decreciente,
+k∗ < koro: la vertical está a la izquierda del máximo de la curva
+k˙ = 0.
+ El diagrama de fases: ¿hacia dónde se mueve c?
+Cuarto paso. Sobre la vertical k = k∗ el consumo no se mueve.
+¿Y fuera de ella?
+  • A la derecha de k∗: más capital, así que f ′(k) es menor. En
+  [3.19], c˙ < 0: el consumo cae. Flechas hacia abajo.
+  • A la izquierda de k∗: f ′(k) es mayor, c˙ > 0: el consumo
+  crece. Flechas hacia arriba.
+  Diagrama de fases
+  c  c˙ = 0
+  k˙ = 0
+  c˙ = 0
+  k0  k∗  koro  k∗∗ k
+  Gráfico 3.2. Diagrama de fases para el modelo de Ramsey.
+  ¿Estados estacionarios?
+Las curvas c˙ = 0 y k˙ = 0 se cruzan tres veces. Las dos primeras,
+sobre el eje horizontal:
+  1. El origen, c = 0 y k = 0: la curva k˙ = 0 pasa por él y una
+  parte de c˙ = 0 es el eje horizontal.
+  2. k∗∗, el otro corte de k˙ = 0 con el eje horizontal. Con c = 0 en
+  k˙ = 0: f (k∗∗) = (δ + n)k∗∗. Está a la derecha del máximo, así
+  que k∗∗ > koro. Con Cobb-Douglas, k∗∗ = δ+n A 1/(1−α).
+  El tercer estado estacionario
+  3. k∗, el corte de k˙ = 0 con la vertical. El consumo allí es
+  c∗ = f (k∗) − (δ + n)k∗.
+A largo plazo, la economía debe converger a este tercer estado
+estacionario: es el único con consumo positivo.
+  Diagrama de fases
+  c  c˙ = 0
+  k˙ = 0
+  c′0
+  c0  c˙ = 0
+  c′′0
+  k0  k∗  koro  k∗∗ k
+  Gráfico 3.2’. Diagrama de fases para el modelo de Ramsey.
+  ¿Se puede ahorrar “demasiado”?
+  • En el modelo de Solow, sí: con una s muy alta la economía
+  termina con más capital que koro, y consume menos para
+  siempre.
+  • Aquí, f ′(k∗) = ρ + δ y f ′(koro) = n + δ. Como ρ > n,
+  siempre k∗ < koro.
+  • ¿Por qué no llegar hasta koro? Porque los hogares descuentan
+  el futuro: cuanto mayor es ρ, menor es k∗.
+  • Noten que k∗ no depende de θ.
+  Estabilidad: el punto de ensilladura
+Las curvas k˙ = 0 y c˙ = 0 dividen el espacio en cuatro regiones; las
+flechas del gráfico 3.2 dan la dinámica de cada una.
+  • El origen es inestable: si empezamos cerca de él, pero no
+  exactamente en él, las flechas nos alejan.
+  • k∗∗ es completamente estable: todas las flechas a su
+  alrededor apuntan hacia él.
+  • k∗ tiene estabilidad de “punto de ensilladura”: se llega a
+  él desde dos de las cuatro regiones, y sólo desde ellas. Existe
+  una, y sólo una, trayectoria que converge a él: la trayectoria
+  de ensilladura o silla.
+La economía está siempre en la trayectoria de ensilladura
+  Vamos a mostrar que la economía está siempre en la trayectoria de
+  ensilladura:1
+  • para cada stock de capital, los agentes eligen el consumo que
+  le corresponde en esa trayectoria;
+  • desde ahí, la dinámica de la transición dice cómo cambian el
+  consumo y el capital;
+  • a largo plazo, la economía converge al estado estacionario,
+  (k∗, c∗).
+  Antes de demostrarlo, ¿qué forma tiene esa trayectoria?
+  1En inglés, “saddle-path stability”: una canica puesta en el centro de una silla
+de montar se queda ahí; puesta encima de la trayectoria que lleva al centro,
+avanza hacia él; puesta en cualquier otro punto, se cae.
+  La forma de la trayectoria de ensilladura: θ alta
+En general no se puede determinar exactamente; su forma depende
+de los parámetros.
+Con θ alta, a los agentes les interesa mucho alisar el consumo:
+  • consumen tanto como pueden, para tener un consumo liso;
+  • es decir, invierten lo menos posible;
+  • así que están cerca de donde la inversión neta es nula, k˙ = 0.
+La trayectoria de ensilladura está muy próxima a la curva k˙ = 0.
+  La forma de la trayectoria de ensilladura: θ baja
+Con θ baja, a los individuos no les importan las trayectorias de
+consumo no lisas:
+  • con poco capital, eligen consumo bajo y mucha acumulación:
+  la trayectoria está cerca del eje de abscisas;
+  • al acercarse a k∗, el consumo aumenta súbitamente: cerca del
+  estado estacionario la trayectoria es muy vertical.
+La trayectoria del consumo es muy brusca, pero, con θ cercano a
+cero, los hogares no se consideran por menos felices.
+La forma de la trayectoria de ensilladura: el gráfico
+  c  c˙ = 0
+  θ alta
+  k˙ = 0
+  θ baja
+  k∗  koro  k∗∗ k
+Gráfico 3.3. La forma de la trayectoria de ensilladura depende de los parámetros del modelo.
+  La transición desde abajo
+  • La economía puede converger al estado estacionario desde
+  arriba o desde abajo, según k0 sea mayor o menor que k∗.
+  • El caso interesante es desde abajo: la economía crece.
+  • El capital per cápita crece, a una tasa decreciente, que es cero
+  en el estado estacionario.
+  • ¿Por qué decreciente? Al aumentar el capital, su producto
+  marginal disminuye, y con él la tasa de interés y el
+  crecimiento.
+ La transición desde abajo: producción y consumo
+  • La producción, y = Akα, se comporta cualitativamente como
+  el capital.
+  • El consumo empieza por debajo de c∗ y crece a tasas positivas
+  hasta converger a c∗.
+En la transición, las tasas de crecimiento del consumo, del capital
+y del producto per cápita son positivas.
+  3.4 Exclusión de trayectorias explosivas
+  ¿Por qué la trayectoria de ensilladura?
+  • Con horizonte infinito, los agentes escogen la trayectoria de
+  ensilladura: es la única que satisface todas las condiciones de
+  primer orden, incluida la de transversalidad [3.20].
+  • Para demostrarlo, hay que descartar todas las otras
+  trayectorias, todas ellas “explosivas”.
+  • Consideremos una economía con capital inicial k0 < k∗
+  (gráfico 3.2), y sea c0 el consumo que corresponde a ese
+  capital en la trayectoria de ensilladura.
+  • ¿Qué pasa si el consumo inicial está por encima de c0? ¿Y si
+  está por debajo?
+  Trayectorias por encima de la de ensilladura
+Consumo  inicial  c′  >  c0.  Sigan  la  trayectoria  en  el  gráfico  3.2:
+  0
+  • al principio crecen tanto c como k;
+  • en algún momento la economía cruza la curva k˙ = 0;
+  • a partir de ahí el consumo sigue creciendo y el capital
+  disminuye.
+La economía se descapitaliza en un tiempo finito: existe un T < ∞
+con kT = 0.
+¿Qué tiene de malo quedarse sin capital?
+  Por encima: se viola la ecuación de Euler
+  • En T el consumo debe dar un salto hacia abajo: sin capital no
+  hay producción, ni consumo.
+  • Ese salto es una tasa de crecimiento de c igual a menos
+  infinito.
+  • Pero cuando k → 0 el producto marginal del capital tiende a
+  +∞, y la ecuación de Euler [3.19] dice que el crecimiento del
+  consumo debería tender a más infinito.
+Se eliminan todas las trayectorias por encima de la de ensilladura:
+no satisfacen las condiciones de optimalidad en todo momento.
+  Trayectorias por debajo de la de ensilladura
+  •  Consumo  inicial  c′′  < c0:  consumo  y  capital  crecen  un  tiempo;
+  0
+  tras cruzar c˙ = 0, la economía converge a k∗∗.
+  • k∗∗ está a la derecha de koro, así que
+  f ′(k∗∗) < f ′(koro) = δ + n.
+  • Por [3.16], la tasa de interés allí es
+  r∗∗ = f ′(k∗∗) − δ < n.
+¿Qué tiene de malo terminar en k∗∗? Miremos la condición de
+transversalidad.
+Por debajo: se viola la condición de transversalidad
+En k∗∗ la tasa de interés es constante, r∗∗. Integrando [3.12]:
+  νt = ν0e−(r∗∗−n)t,  [3.28]
+y sustituyendo en la condición de transversalidad:  [3.29]
+  l´ım ν0e−(r∗∗−n)tk∗∗.
+  t→∞
+  • Como r∗∗ < n, la exponencial tiende a +∞.
+  • k∗∗ y ν0 = c0−θ (por [3.11]) son distintos de cero.
+  • El límite no es cero: se viola la condición de transversalidad.
+En estas trayectorias se consume “demasiado poco”, se invierte
+“demasiado” y se acaba con demasiado capital.
+  Conclusión
+Hemos excluido las trayectorias por encima y por debajo de la de
+ensilladura.
+La única trayectoria que satisface todas las condiciones de
+optimalidad de nuestro modelo neoclásico con horizonte infinito
+(incluida la condición de transversalidad) es la trayectoria de
+ensilladura.
+Esta trayectoria es la que caracteriza el comportamiento de la
+economía a lo largo del tiempo.
+  3.5 La importancia de la condición de
+  transversalidad:
+  un ejemplo con horizonte finito
+  El mismo problema, con horizonte finito
+Para ver la importancia de la condición de transversalidad en la
+elección de c0, tomamos el mismo problema (del planificador o de
+Robinson Crusoe) con un período terminal finito, T < ∞:
+  ma´x U (0) = e T −(ρ−n)t c dt 1−θ − 1
+  1−θ  [3.30]
+  0
+  sujeto a k˙ = f (k) − c − (δ + n)k,
+con k0 > 0 dado.
+La única diferencia es la T sobre la integral. [3.18] y [3.19] siguen
+valiendo: el diagrama de fases es idéntico.
+  Lo que cambia: la condición de transversalidad
+La condición de transversalidad es ahora
+  νT kT = 0.  [3.31]
+Por [3.11], νT = e−(ρ−n)T c−θ T , que es positivo y finito.
+Entonces el stock físico de capital en el momento de la muerte
+debe ser cero:
+  kT = 0.  [3.32]
+  Consecuencias para la transición
+Dado k0, ¿el consumo óptimo sigue siendo el de la trayectoria de
+ensilladura? No.
+  • En T el sistema debe estar sobre el eje de ordenadas, donde
+  k = 0.
+  • La trayectoria de ensilladura lleva al estado estacionario y
+  nunca llega al eje; tampoco se llega desde un consumo inicial
+  inferior.
+  • Por eso el consumo inicial óptimo está por encima de la
+  trayectoria de ensilladura.
+  • Hay un único c0 tal que, siguiendo [3.18] y [3.19], la economía
+  llega al eje de ordenadas exactamente en el momento T .
+  La trayectoria óptima con horizonte finito
+  • Desde c0, consumo y capital crecen y la economía se acerca al
+  estado estacionario.
+  • Pero, por encima de la trayectoria de ensilladura, termina
+  cruzando k˙ = 0: desde ahí el capital disminuye y el consumo
+  sigue aumentando.
+  • El consumo es creciente y el capital sigue una U invertida.
+Curiosidad: se parece al modelo del ciclo vital, pero sin suponer
+que los individuos se retiran al final de su vida.
+  El modelo de Ramsey con horizonte finito
+  c  c˙ = 0
+  cT  Trayectoria
+  BT  óptima
+  AT
+  B0  k˙ = 0
+  c0  Trayectoria de
+  A0  ensilladura
+  k0  k∗ k
+  Gráfico 3.4. El modelo de Ramsey con horizonte finito.
+  Consumo inicial “demasiado reducido”
+¿Y si se parte de A0, por debajo de c0?
+  • La trayectoria es parecida, pero pasa más cerca del estado
+  estacionario, donde c˙ y k˙ son pequeños.
+  • La economía se queda allí más tiempo.
+  • Cuando por fin cruza k˙ = 0 y el capital empieza a caer, llega
+  T con capital positivo (AT ).
+Se viola kT = 0.
+  Consumo inicial “demasiado elevado”
+¿Y si se parte de B0, por encima de c0?
+  • La economía alcanza el eje de ordenadas antes de T (BT ).
+  • Sin capital no hay consumo, y el salto hacia el origen viola la
+  ecuación de Euler [3.19].
+Hay una única elección óptima de c0, y es distinta de la del
+horizonte infinito: modificar la condición de transversalidad cambia
+la elección inicial del consumo.
+  3.6 El teorema de la autopista
+  El teorema de la autopista
+Dorfman, Samuelson y Solow (1958): si el período terminal T está
+lejano, la forma óptima de ir desde k0 hasta kT = 0 es
+  • situarse muy cerca del estado estacionario durante la mayor
+  parte del tiempo,
+  • y después dirigirse hacia el capital nulo final.
+¿Por qué acercarse al estado estacionario, si al final hay que
+terminar sin capital?
+  ¿Por qué una “autopista”?
+Partamos de la trayectoria óptima de la sección anterior y
+alarguemos un poco el horizonte:
+  • se elige un c0 más cercano al de la trayectoria de ensilladura,
+  y la dinámica nos lleva más cerca del estado estacionario;
+  • cerca del estado estacionario estamos cerca de las curvas
+  c˙ = 0 y k˙ = 0: allí la economía se mueve muy despacio
+  (¡precisamente por eso son las curvas en que c˙ = 0 y k˙ = 0!);
+  • la economía se queda mucho tiempo cerca del estado
+  estacionario, hasta que finalmente se dirige a kT = 0.
+  El teorema de la autopista (cont.)
+  k
+  Nivel de capital de estado estacionario
+  con horizonte infinito
+  k∗
+  Nivel de capital  Nivel de capital
+  inicial  terminal
+  k0
+  0 Tt
+  Gráfico 3.5. El teorema de la autopista.

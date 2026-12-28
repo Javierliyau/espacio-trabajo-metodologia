@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~341027.2k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:14. 2502 archivos, ~341043.8k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -562,6 +562,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~34
 | ⚠ 5.2k | 526 | `trabajo/motor-2026-12-22/investigacion/_txt/24P-ma.txt` |  |
 | ⚠ 5.2k | 665 | `trabajo/motor-2026-12-22/banco-copia/indice.json` |  |
 | ⚠ 5.2k | 665 | `trabajo/motor-2026-12-22/respaldo/banco-antes/indice.json` |  |
+| ⚠ 5.2k | 192 | `trabajo/noche-2026-12-28/04-econometria.md` | Econometría II (Pfeng): método para la P L1; 1. Temario y formato L5; 2. Árbol para elegir método L31; 3. Plantilla de interpretación (cuatro f L51; 4. Sesión tipo de 45 minutos L66; 5. Plan 28-12 a 6-01 sobre los bloques y L98; 6. Seis preguntas propias (datos inventa L122; 7. Pautas (cálculos verificados con Pyth L138; +3 |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-7/mk.py` |  |
 | ⚠ 5.2k | 176 | `trabajo/2026-12-14-revista-9/base-mk.py` |  |
 | ⚠ 5.1k | 856 | `trabajo/motor-2026-12-22/investigacion/corpus/rep-18.06.json` |  |
@@ -614,6 +615,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~34
 | ⚠ 4.7k | 728 | `trabajo/motor-2026-12-22/investigacion/txt1805/pfinal.txt` |  |
 | ⚠ 4.6k | 268 | `trabajo/2026-12-11-econometria-ej-mv-ajuste-mora-paso-a-paso.tex` |  |
 | ⚠ 4.6k | 389 | `trabajo/macro/tex/2026-11-08-simulacro-pep-1-droller.log` |  |
+| ⚠ 4.6k | 169 | `trabajo/noche-2026-12-28/03-micro.md` | Microeconomía II (Mundaca): método para  L1; 0. Lo que cambia respecto del Control 1 L7; 1. Temario y formato L11; 2. Qué modelo usar L26; 3. Pares que se confunden L44; 4. Sesión tipo de 45 min L58; 5. Qué hacer en los bloques ya agendados L73; 6. Seis preguntas propias (estilo Mundac L104; +3 |
 | ⚠ 4.6k | 306 | `trabajo/econometria-ii-demre/trabajo-09.log` | A tibble: 3,318 × 3 L61; ℹ 3,308 more rows L74; A tibble: 3,220 × 2 L75; ℹ 3,210 more rows L88; A tibble: 3,318 × 4 L89; ℹ 3,308 more rows L102; A tibble: 317,700 × 15 L103; ℹ 317,690 more rows L116; +25 |
 | ⚠ 4.6k | 288 | `trabajo/polec/video/guion.md` | Guion · «Cuprania»: repaso de la PEP úni L1; CUPRANIA L5; Episodio 1 · Shock externo L25; Episodio 2 · Apertura comercial L69; Episodio 3 · Trade-off y crecimiento L118; Episodio 4 · Gasto social L173; Episodio 5 · Diagnóstico de Chile 2026 L206; Episodio 6 · Tipo de cambio L233; +1 |
 | ⚠ 4.6k | 168 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Simulacros/Guia-3-dias-Control-1.html` |  |
@@ -686,6 +688,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~34
 | 3.6k | 316 | `trabajo/motor-2026-12-22/investigacion/_txt/24P-miE.txt` |  |
 | 3.6k | 327 | `trabajo/pep2/v2/2026-12-25-simulacro-pep-2-droller.log` |  |
 | 3.6k | 103 | `trabajo/macro/ficha-viaje-solow.html` |  |
+| 3.6k | 125 | `trabajo/noche-2026-12-28/01-justificar.md` | De reconocer la letra a escribir la just L1; 0. Lo que más importa L5; a) Técnicas L11; b) Fuentes L77; c) Qué cambiaría del protocolo y qué no L101; d) Lo que no pude confirmar L116 |
 | 3.6k | 151 | `trabajo/motor-2026-12-22/investigacion/A-metodos.md` | A. Métodos para mejorar el motor de pred L1; 1. Predicción de preguntas de examen L5; 2. Pocos datos L22; 3. Agregación de juicios y LLMs L43; 4. Calibración L72; 5. Comparación secuencial L82; 6. Número fijo de preguntas y ranking L105; Recomendaciones ordenadas por valor espe L110 |
 | 3.6k | 52 | `trabajo/calendario.bak.md` | Calendario del semestre (fuente única de L1; Sin fecha todavía L43 |
 | 3.6k | 98 | `trabajo/espaciado/2026-11-02.antes-meta6-0942.md` | Semana 2-11 al 8-11-2026 L1 |
@@ -717,6 +720,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 23:05. 2498 archivos, ~34
 | 3.2k | 79 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Simulacros/pauta-lectura-control-1.html` |  |
 | 3.2k | 79 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Macroeconomía II/Simulacros/pauta-lectura-control-1.html` |  |
 | 3.2k | 79 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Simulacros/pauta-lectura-control-1.html` |  |
+| 3.2k | 111 | `trabajo/noche-2026-12-28/08-auditoria.md` | Auditoría del método de estudio (noche d L1; 0. En corto L6; 1. Contradicciones y textos vencidos L14; 2. Métodos propuestos frente a métodos u L30; 3. Las 12 fuentes L49; 4. Qué eliminar o fusionar (propuesta; n L79; 5. Método mínimo (hasta el 15-01) L94; 6. El mejor argumento en contra L107 |
 | 3.2k | 1 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/computed_hashes.json` |  |
 | 3.2k | 1 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/computed_hashes.json` |  |
 | 3.2k | 274 | `trabajo/econ-v2/retirado/etapa3_modelo_logit_con_comentarios.R` | Econometría II - Etapa 3: modelo logit L1; Se corre desde la carpeta del proyecto ( L2; del DEMRE en la carpeta datos. No necesi L3; 1. Datos ------------------------------- L11; La base se arma con los mismos filtros y L12; Cruce por colegio de la Etapa 2: deja la L17; Las 8 variables que quedaron al final de L59; 2. Train / test y WOE ------------------ L70; +20 |

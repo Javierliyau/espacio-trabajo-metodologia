@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~340968.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-27 22:30. 2487 archivos, ~341002.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -219,6 +219,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~34
 | ⚠ 21.0k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/site_status_site_report.css` |  |
 | ⚠ 21.0k | 26 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/css/site_status_typosquatting.css` |  |
 | ⚠ 21.0k | 135 | `trabajo/pistas-crudas.txt` |  |
+| ⚠ 20.9k | 1 | `trabajo/calendario-grande/disenos.html` |  |
 | ⚠ 20.2k | 1194 | `trabajo/motor-2026-12-22/investigacion/txt/webfetch-1797939416769-6d0uvf.txt` |  |
 | ⚠ 20.2k | 1949 | `trabajo/pep1-micro/txt/2026-11-01-teoria-de-juegos.txt` |  |
 | ⚠ 19.8k | 420 | `trabajo/metodo-musica/ft_chen.txt` |  |
@@ -380,6 +381,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~34
 | ⚠ 10.1k | 939 | `trabajo/polec/v2/pred.log` |  |
 | ⚠ 10.0k | 83 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Local Storage/leveldb/000003.log` |  |
 | ⚠ 10.0k | 934 | `trabajo/polec/out/2026-12-14-prediccion-final-pep-unica-salas.log` |  |
+| ⚠ 9.9k | 1 | `trabajo/calendario-medium/disenos.html` |  |
 | ⚠ 9.9k | 475 | `trabajo/polec/ppt2/p28.txt` |  |
 | ⚠ 9.8k | 670 | `trabajo/polec/video/tts.json` |  |
 | ⚠ 9.8k | 614 | `trabajo/polec/v2/q.txt` |  |
@@ -836,6 +838,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~34
 | 2.4k | 107 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/PREDICCION - PEP 2.md` | Predicción · PEP 2 · Microeconomía II L9; Por unidad (orden de prioridad de estudi L17; Tipo y nivel de Bloom más probables L27; ⚠ Alertas: probable y no dominado L43; Plan: reparto del tiempo de estudio (pis L51; Primero esto: la misma prueba de semestr L70; Preguntas pasadas para practicar (no ent L80; Lo que el profesor dijo en clase sobre e L92; +1 |
 | 2.4k | 42 | `trabajo/metodo-musica/biblio.md` |  |
 | 2.4k | 63 | `trabajo/espaciado/bot.md` | 4. Las sesiones, día a día L1; 5. Jueves 12, minuto a minuto L17; 6. Reglas de ajuste L31; 7. Cómo se calculó L40 |
+| 2.4k | 114 | `trabajo/calendario-grande/disenos.py` |  |
 | 2.4k | 86 | `trabajo/semana-2026-10-26.bak2.md` | Semana 26-10 al 1-11-2026 L1 |
 | 2.4k | 306 | `trabajo/motor-2026-12-22/investigacion/txt1805/ps11.txt` |  |
 | 2.4k | 204 | `trabajo/micro/2026-10-21-pauta-matematico-control-2026-1.tex` |  |
@@ -1024,6 +1027,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-25 19:27. 2483 archivos, ~34
 | 1.7k | 312 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Predicciones/20261010-220946-control-1.json` |  |
 | 1.7k | 312 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Predicciones/20261010-220946-control-1.json` |  |
 | 1.7k | 312 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Microeconomía II/Predicciones/20261010-220946-control-1.json` |  |
+| 1.7k | 85 | `trabajo/calendario-medium/disenos.py` |  |
 | 1.7k | 59 | `trabajo/econ-v2/tex/guion_etapa2.tex` |  |
 | 1.7k | 92 | `trabajo/motor-2026-12-22/respaldo/banco-antes/DESEMPENO_MOTOR.md` | Desempeño del motor de predicción L1; Macroeconomía II — predicciones prospect L7; Mate 2 — predicciones prospectivas resue L22; Microeconomía II — predicciones prospect L28; Política Económica — predicciones prospe L40; Todos los ramos L44; Calibración de P(entra) (pronósticos pro L48; Predicciones manuales (por pregunta cand L55; +2 |
 | 1.7k | 92 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/DESEMPENO_MOTOR.md` | Desempeño del motor de predicción L1; Macroeconomía II — predicciones prospect L7; Mate 2 — predicciones prospectivas resue L22; Microeconomía II — predicciones prospect L28; Política Económica — predicciones prospe L40; Todos los ramos L44; Calibración de P(entra) (pronósticos pro L48; Predicciones manuales (por pregunta cand L55; +2 |

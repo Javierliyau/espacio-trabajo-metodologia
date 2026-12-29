@@ -223,7 +223,7 @@ $dat
 
 
 ====================  M7 · WOE e IV: tablas para calcular a mano (scorecard usa ln(%I1/%I0))  ====================
-✔ Binning on 168711 rows and 7 columns in 00:00:03
+✔ Binning on 168711 rows and 7 columns in 00:00:04
 
 -- DEPENDENCIA_3 --
              bin count count_distr   neg   pos posprob     woe bin_iv total_iv

@@ -1,0 +1,52 @@
+{
+ "prob": {
+  "correlo": 0.72,
+  "adf": 0.66,
+  "amano": 0.55,
+  "pronos": 0.6,
+  "tabla": 0.45,
+  "ljung": 0.28,
+  "sarima": 0.33,
+  "raices": 0.45,
+  "momentos": 0.24,
+  "panel": 0.55,
+  "did": 0.5,
+  "logit": 0.34,
+  "efpar": 0.3,
+  "mv": 0.28,
+  "roc": 0.24,
+  "woe": 0.1,
+  "score": 0.12,
+  "eca": 0.07,
+  "vf": 0.55,
+  "c_intqrt": 0.32,
+  "c_desemp": 0.25,
+  "c_imacec": 0.18,
+  "c_kielmc": 0.1,
+  "c_mroz": 0.1,
+  "c_fatal": 0.2,
+  "c_card": 0.08,
+  "c_spector": 0.08,
+  "c_slep": 0.08,
+  "c_german": 0.06,
+  "c_injury": 0.05
+ },
+ "puntos": {
+  "series": 32,
+  "did_panel": 26,
+  "binaria_roc_mv": 20,
+  "scoring": 8,
+  "experimentos": 6,
+  "vf_teoria": 8
+ },
+ "ejercicios": [
+  "Serie de tiempo: con ACF y PACF dados, identificar el proceso (AR(1), AR(p), MA(q), ARMA), verificar raíces/invertibilidad y estimar un pronóstico a 2 pasos.",
+  "Serie corta a mano: promedio por mitades, primera diferencia, ACF de rezago 1 contra banda ±1,96/√n, test Dickey-Fuller/ADF con su valor crítico y conclusión de no estacionariedad.",
+  "Elección de modelo: desde tabla con AIC/BIC, RMSE/MAPE y Ljung-Box seleccionar el mejor ARIMA/SARIMA, descartar comparaciones inválidas y pronosticar.",
+  "Panel (Fatalities/cerveza): estimador dentro y primeras diferencias vs. efectos aleatorios, escribir la estimación, e indicar qué prueba y conclusión de Hausman corresponde.",
+  "DiD: tabla 2x2 pre/post por tratamiento, cálculo del coeficiente, interpretación, hipótesis de tendencia paralela y amenaza de validez (o caso SLEP/SIMCE).",
+  "Logit/probit: lectura de salida, probabilidad predicha, efecto parcial, razón de verosimilitud; y bloque de verdadero o falso justificado sobre series, panel y PEP 1."
+ ],
+ "razon": "Correlogramas anunciados explícitamente y guía del ayudante empujan la serie corta (ACF manual, ADF, pronóstico). Panel y DiD pesan por ser materia nueva y no evaluada. Scoring y ECA quedaron fuera de la PEP 1 y reciben poco tiempo; casos exactos rara vez superan 0,35.",
+ "_pie": "Scoring y ECA quedaron fuera de la PEP 1 y reciben poco tiempo; casos exactos rara vez superan 0,35.\"}\n[nvidia/qwen/qwen4-35b-a3b] 3,586 tokens · $0.00 (gratis)"
+}

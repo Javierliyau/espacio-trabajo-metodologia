@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.6,
+  "trimestral": 0.25,
+  "anual_diaria": 0.15,
+  "chilena": 0.8,
+  "c_desemp": 0.65,
+  "c_ipc": 0.3,
+  "c_pib": 0.2,
+  "c_ventas": 0.15,
+  "c_expo": 0.15,
+  "c_tc": 0.3,
+  "c_turismo": 0.05,
+  "c_energia": 0.05,
+  "c_libro": 0.2,
+  "log": 0.6,
+  "d1": 0.65,
+  "D1": 0.3,
+  "sar": 0.5,
+  "datos_dados": 0.85,
+  "formal": 0.7,
+  "pronos": 0.65,
+  "interp": 0.9,
+  "quiebre": 0.4
+ },
+ "consignas": [
+  "Graficar la serie, su ACF y PACF; identificar si parece estacionaria y qué proceso (AR, MA, ARMA) sugiere cada patrón.",
+  "Aplicar prueba ADF o KPSS de forma formal para decidir d, especificando si se incluye constante o tendencia y justificando la decisión.",
+  "Evaluar si conviene logaritmar la serie e interpretar qué logra (estabilizar varianza o leer tasas de cambio).",
+  "Estimar candidatos ARIMA y/o SARIMA, compararlos con AIC/BIC, RMSE y MAPE sobre la muestra de entrenamiento, sin comparar AIC entre distintas diferenciaciones.",
+  "Examinar los residuos con Ljung-Box y su ACF; exigir que se comporten como ruido blanco antes de aceptar el modelo.",
+  "Pronosticar h pasos fuera de muestra y calcular el error contra un modelo ingenuo (naive de último valor observado).",
+  "Interpretar por escrito los coeficientes AR/MA/estacionales y las métricas de error, vinculándolos al comportamiento de la serie.",
+  "Decidir cómo tratar el quiebre de la pandemia (dummy, muestra acotada o no tratar) y evitar diferenciar dos veces innecesariamente."
+ ],
+ "trampas": [
+  "Comparar AIC entre modelos con distinto orden de diferenciación d.",
+  "Diferenciar dos veces cuando con una basta (sobrediferenciación).",
+  "Olvidar validar que los residuos sean ruido blanco (Ljung-Box/ACF).",
+  "Usar AIC como prueba de validez absoluta en vez de criterio comparativo entre modelos.",
+  "Forzar un SARIMA estacional sin evidencia de estacionalidad en ACF/PACF."
+ ],
+ "razon": "Serie mensual chilena probable por énfasis en IMACEC y desocupación; se pedirá ADF/KPSS formal, log, d=1, candidatos ARIMA/SARIMA, Ljung-Box y pronóstico. Caso exacto >0.4 es base rate bajo; no todo puede ser alto porque caben 4-5 ejercicios.",
+ "_pie": "xacto >0.4 es base rate bajo; no todo puede ser alto porque caben 4-5 ejercicios.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 5,516 tokens · $0.00 (gratis)"
+}

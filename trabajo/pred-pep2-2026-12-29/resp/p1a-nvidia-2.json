@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.5,
+  "logit": 0.78,
+  "efpar": 0.72,
+  "mv": 0.45,
+  "matriz": 0.72,
+  "roc": 0.42,
+  "woe": 0.78,
+  "score": 0.58,
+  "eca": 0.5,
+  "did": 0.78,
+  "vf": 0.62,
+  "c_kielmc": 0.3,
+  "c_mroz": 0.3,
+  "c_spector": 0.4,
+  "c_card": 0.26,
+  "c_german": 0.4,
+  "c_slep": 0.34
+ },
+ "razon": "4-5 ejercicios; peso alto en logit/efectos parciales, matriz, WOE/scorecard y DiD por señales. MV apenas visto; casos concretos bajo (>=0.4 solo Spector/German). Vf probable por formato Econometría I; SIMCE posible.",
+ "_pie": "bajo (>=0.4 solo Spector/German). Vf probable por formato Econometría I; SIMCE posible.\"}\n[nvidia/thinkingmachines/inkling-2-mini] 4,481 tokens · $0.00 (gratis)"
+}

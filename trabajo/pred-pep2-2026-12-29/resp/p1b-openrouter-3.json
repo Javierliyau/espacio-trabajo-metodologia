@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.45,
+  "logit": 0.7,
+  "efpar": 0.65,
+  "mv": 0.25,
+  "matriz": 0.6,
+  "roc": 0.4,
+  "woe": 0.6,
+  "score": 0.65,
+  "eca": 0.3,
+  "did": 0.7,
+  "vf": 0.35,
+  "c_kielmc": 0.2,
+  "c_mroz": 0.25,
+  "c_spector": 0.4,
+  "c_card": 0.25,
+  "c_german": 0.4,
+  "c_slep": 0.15
+ },
+ "razon": "Priorizo señales explícitas del profesor (logit a mano, efectos parciales, WOE, scorecard, DiD por medias) y el simulacro. Bajo MV, ECA y casos exactos por el tope 0,4 y poco tiempo de clase. MF y ROC van como parte de ejercicios, no bloques propios.",
+ "_pie": " poco tiempo de clase. MF y ROC van como parte de ejercicios, no bloques propios.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 5,032 tokens · $0.00 (gratis)"
+}

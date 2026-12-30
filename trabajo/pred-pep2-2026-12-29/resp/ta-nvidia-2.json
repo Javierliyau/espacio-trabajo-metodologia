@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.78,
+  "trimestral": 0.22,
+  "anual_diaria": 0.08,
+  "chilena": 0.82,
+  "c_desemp": 0.72,
+  "c_ipc": 0.28,
+  "c_pib": 0.18,
+  "c_ventas": 0.2,
+  "c_expo": 0.12,
+  "c_tc": 0.18,
+  "c_turismo": 0.08,
+  "c_energia": 0.08,
+  "c_libro": 0.35,
+  "log": 0.68,
+  "d1": 0.62,
+  "D1": 0.3,
+  "sar": 0.58,
+  "datos_dados": 0.72,
+  "formal": 0.85,
+  "pronos": 0.82,
+  "interp": 0.88,
+  "quiebre": 0.25
+ },
+ "consignas": [
+  "Graficar la serie en niveles y en logaritmos; identificar tendencia y estacionalidad mensual.",
+  "Plantear y ejecutar pruebas ADF y KPSS (hipótesis, estadístico, valor crítico y decisión) para elegir d y D; explicar por qué no se diferencia dos veces.",
+  "Calcular a mano la ACF y PACF del rezago 1 con bandas ±1,96/√n y asociar el patrón a un proceso AR(1), MA(1) o ruido blanco.",
+  "Estimar candidatos ARIMA y SARIMA (por ejemplo (1,1,0), (1,1,3) y (1,1,3)(1,0,0)12) y compararlos con AIC/BIC, RMSE y MAPE entre entrenamiento y prueba.",
+  "Pronosticar fuera de muestra a 2 o 12 pasos, calcular MAE y MSE frente a un modelo ingenuo (media o caminata aleatoria) y construir intervalos de confianza.",
+  "Aplicar Ljung-Box a los residuales del modelo seleccionado e interpretar si queda autocorrelación sin modelar.",
+  "Verdadero o falso justificado: «un AIC más bajo valida que el modelo es el correcto» y «diferenciar dos veces siempre mejora el pronóstico».",
+  "Interpretar por escrito los coeficientes AR/MA estacionales y el efecto dinámico de un shock transitorio en la serie."
+ ],
+ "trampas": [
+  "Comparar AIC entre modelos con diferente d o D (no son comparables).",
+  "Diferenciar dos veces solo porque el estadístico ADF es significativo en niveles.",
+  "Usar s=4 (estacionalidad trimestral) con datos mensuales.",
+  "Quedarse solo con el AIC más bajo sin revisar residuos ni Ljung-Box.",
+  "Olvidar exponenciar el pronóstico cuando el modelo se estima en logaritmos."
+ ],
+ "razon": "El taller reproduce el video de IMACEC mensual y la guía de ayudantía: serie chilena (desempleo), prueba formal de raíces, d=1, candidatos ARIMA/SARIMA, comparación con AIC y pronóstico fuera de muestra. Cada cifra exige interpretación escrita y no se compara AIC entre distintas diferenciaciones.",
+ "_pie": "ge interpretación escrita y no se compara AIC entre distintas diferenciaciones.\"\n}\n[nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b] 6,951 tokens · $0.00 (gratis)"
+}

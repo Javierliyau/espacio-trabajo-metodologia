@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.55,
+  "logit": 0.7,
+  "efpar": 0.65,
+  "mv": 0.2,
+  "matriz": 0.5,
+  "roc": 0.3,
+  "woe": 0.65,
+  "score": 0.55,
+  "eca": 0.4,
+  "did": 0.75,
+  "vf": 0.75,
+  "c_kielmc": 0.35,
+  "c_mroz": 0.5,
+  "c_spector": 0.6,
+  "c_card": 0.4,
+  "c_german": 0.5,
+  "c_slep": 0.25
+ },
+ "razon": "Se priorizan señales explícitas del profesor (logit a mano, efectos parciales, WOE, DiD con medias) y su estilo previo (V/F justificado, cálculo con datos dados). Temas apenas vistos (verosimilitud, ROC) y casos sueltos (SLEP) van bajos. El cupo de 4-5 ejercicios impide que todo sea alto.",
+ "_pie": "sos sueltos (SLEP) van bajos. El cupo de 4-5 ejercicios impide que todo sea alto.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 2,448 tokens · $0.00 (gratis)"
+}

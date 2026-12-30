@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.6,
+  "trimestral": 0.12,
+  "anual_diaria": 0.06,
+  "chilena": 0.62,
+  "c_desemp": 0.3,
+  "c_ipc": 0.25,
+  "c_pib": 0.15,
+  "c_ventas": 0.05,
+  "c_expo": 0.05,
+  "c_tc": 0.08,
+  "c_turismo": 0.03,
+  "c_energia": 0.03,
+  "c_libro": 0.12,
+  "log": 0.65,
+  "d1": 0.6,
+  "D1": 0.3,
+  "sar": 0.33,
+  "datos_dados": 0.72,
+  "formal": 0.75,
+  "pronos": 0.8,
+  "interp": 0.8,
+  "quiebre": 0.35
+ },
+ "consignas": [
+  "Grafique la serie y decida si conviene logaritmo; escriba las condiciones de estacionariedad débil (media, varianza y covarianza constantes) y argumente por escrito por qué la serie parece no estacionaria en media.",
+  "Calcule la media por mitades (y el submuestreo por periodos si aplica) y la ACF de los primeros rezagos dibujando las bandas ±1,96/√n; interprete qué rezagos son significativos y qué sugiere sobre AR(1) versus tendencia.",
+  "Ejecute la prueba formal: escriba hipótesis de ADF y de KPSS, corrija por rezagos (AIC/BIC), decida si incluye tendencia, compare con los valores críticos Dickey-Fuller y conclusion; diga explícitamente si falta o sobra diferenciación.",
+  "Defina d (y D) y obtenga la serie transformada; reporte su ACF y PACF y proponga al menos tres candidatos ARIMA/SARIMA justificando órdenes con patrones ACF (decae versus corta) y PACF.",
+  "Estime los candidatos y escriba la ecuación del modelo; interprete el coeficiente AR(1), ubique la raíz respecto del círculo unitario y verifique invertibilidad de la parte MA.",
+  "Compare los candidatos con AIC y BIC (solo entre modelos con la misma d y D) y elija el mejor; justifique la selección por escrito y no valide con AIC una serie aún no transformada.",
+  "Verifique residuos: ACF residual, prueba de Ljung-Box con sus hipótesis y p-valor, y decida si el modelo es adecuado; describa qué Haría si el p-valor rechaza.",
+  "Haga corte entrenamiento/prueba, pronuncie pronósticos a 1, 3, 6 y 12 pasos, convíertalos de vuelta a niveles si trabajó en diferencias/log, y compare contra un modelo ingenuo con MAE, MSE, RMSE y MAPE; concluya si el ARIMA realmente mejora."
+ ],
+ "trampas": [
+  "Diferenciar dos veces (d=2 o d=1 más D=1) en una serie ya estacionaria tras el logaritmo, y luego comparar AIC entre modelos con distinta diferenciación (no es可比).",
+  "Leer la no estacionariedad solo con el ACF de niveles (todo significativo por tendencia) y concluding AR(1); o usar las bandas ±1,96/√n sobre la ACF de la serie diferenciada o sobre residuos mal centrados.",
+  "Confundir ADF con KPSS (hipótesis nulas opuestas), usar valor crítico de t de Student en vez de Dickey-Fuller, o correr ADF sin tendencia en una serie con tendencia.",
+  "Invertir el criterio de la raíz: creer que la serie es estacionaria si |φ|>1 o si la raíz es mayor que una en módulo; en MA, confundir invertibilidad con estacionariedad.",
+  "Reportar RMSE/MAPE entre el modelo en diferencias/log y la serie original (o entre la muestra de prueba de un modelo y la de otro), o pronosticar hacia adelante sin deshacer el logaritmo ni la diferenciación."
+ ],
+ "razon": "El taller replica el flujo del video (log, ACF/PACF, ADF/KPSS, d y D, AIC, Ljung-Box, train/test, RMSE/MAPE, ingenuo) y de la guía 7, con serie mensual, presumiblemente chilena. Poca señal sobre el contenido exacto: desempleo e IPC son los candidatos naturales; SARIMA y quiebre pandémico quedan inciertos.",
+ "_pie": "o exacto: desempleo e IPC son los candidatos naturales; SARIMA y quiebre pandémico quedan inciertos.\"}\n[nvidia/qwen/qwen4-35b-a3b] 5,268 tokens · $0.00 (gratis)"
+}

@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correlo": 0.75,
+  "adf": 0.7,
+  "amano": 0.8,
+  "pronos": 0.75,
+  "tabla": 0.7,
+  "ljung": 0.6,
+  "sarima": 0.65,
+  "raices": 0.7,
+  "momentos": 0.5,
+  "panel": 0.55,
+  "did": 0.6,
+  "logit": 0.55,
+  "efpar": 0.5,
+  "mv": 0.45,
+  "roc": 0.45,
+  "woe": 0.35,
+  "score": 0.35,
+  "eca": 0.3,
+  "vf": 0.5,
+  "c_intqrt": 0.38,
+  "c_desemp": 0.38,
+  "c_imacec": 0.35,
+  "c_kielmc": 0.25,
+  "c_mroz": 0.25,
+  "c_fatal": 0.35,
+  "c_card": 0.3,
+  "c_spector": 0.2,
+  "c_slep": 0.35,
+  "c_german": 0.3,
+  "c_injury": 0.15
+ },
+ "puntos": {
+  "series": 40,
+  "did_panel": 20,
+  "binaria_roc_mv": 20,
+  "scoring": 10,
+  "experimentos": 5,
+  "vf_teoria": 5
+ },
+ "ejercicios": [
+  "Serie corta a mano: diferenciar, ACF(1) con banda, identificar AR(1), pronosticar 2 pasos y comparar MAE/MSE con ingenuo.",
+  "Seleccionar ARIMA/SARIMA desde tabla de AIC, RMSE y MAPE, diagnóstico Ljung-Box y pronóstico.",
+  "Panel con Fatalities o SLEP/SIMCE: efectos fijos/aleatorios, Hausman y DiD del impuesto a la cerveza o educación.",
+  "Logit/probit a mano o salida: probabilidad, efecto parcial, LR o McFadden, matriz de confusión/ROC.",
+  "Verdadero/falso justificado sobre raíces, estacionariedad, identificación o validez interna."
+ ],
+ "razon": "Cuatro-cinco ejercicios en 80 minutos imponen foco. Series nuevas tienen señales fuertes (guía, video, taller) y ocupan el bloque más grande. Panel/DiD y binarios repiten de PEP 1 pero con casos posibles nuevos. Scoring, experimentos y VF tienen cupo menor. Casos exactos se topean en 0,4 por improbabilidad de repetición literal.",
+ "_pie": "o menor. Casos exactos se topean en 0,4 por improbabilidad de repetición literal.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 7,168 tokens · $0.00 (gratis)"
+}

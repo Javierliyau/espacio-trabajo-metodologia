@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correo": 0.8,
+  "adf": 0.75,
+  "amano": 0.6,
+  "pronos": 0.7,
+  "tabla": 0.55,
+  "ljung": 0.5,
+  "sarima": 0.65,
+  "raices": 0.6,
+  "momentos": 0.45,
+  "panel": 0.7,
+  "did": 0.75,
+  "logit": 0.6,
+  "efpar": 0.55,
+  "mv": 0.55,
+  "roc": 0.5,
+  "woe": 0.4,
+  "score": 0.4,
+  "eca": 0.35,
+  "vf": 0.65,
+  "c_intqrt": 0.6,
+  "c_desemp": 0.65,
+  "c_imacec": 0.55,
+  "c_kielmc": 0.5,
+  "c_mroz": 0.5,
+  "c_fatal": 0.65,
+  "c_card": 0.5,
+  "c_spector": 0.45,
+  "c_slep": 0.55,
+  "c_german": 0.4,
+  "c_injury": 0.35
+ },
+ "puntos": {
+  "series": 35,
+  "did_panel": 25,
+  "binaria_roc_mv": 20,
+  "scoring": 10,
+  "experimentos": 5,
+  "vf_teoria": 5
+ },
+ "ejercicios": [
+  "Serie mensual de desempleo: diferenciar, calcular ACF(1) con banda ±1,96/√n, identificar AR(1) y pronosticar 2 pasos.",
+  "Panel de muertes de tránsito y impuesto a la cerveza: estimar FE, RE, aplicar Hausman e interpretar el coeficiente del impuesto.",
+  "DiD con base KIELMC (incinerador): calcular efecto del tratamiento, interpretar y comentar supuestos de tendencias paralelas.",
+  "Salida de logit con MROZ: obtener probabilidad, efecto parcial, razón de verosimilitud y R² de McFadden.",
+  "Bloque V/F sobre estacionariedad, raíces unitarias, invertibilidad de MA(1) y propiedades de ARIMA/SARIMA."
+ ],
+ "razon": "El semestre cerró con énfasis en series y panel; DiD y modelos binarios repiten de PEP1. Scoring y experimentos tienen menor peso. Se esperan 5 ejercicios, con uno de V/F breve.",
+ "_pie": "y experimentos tienen menor peso. Se esperan 5 ejercicios, con uno de V/F breve.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 3,537 tokens · $0.00 (gratis)"
+}

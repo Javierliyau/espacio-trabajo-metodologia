@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.3,
+  "logit": 0.9,
+  "efpar": 0.85,
+  "mv": 0.4,
+  "matriz": 0.8,
+  "roc": 0.55,
+  "woe": 0.5,
+  "score": 0.45,
+  "eca": 0.3,
+  "did": 0.9,
+  "vf": 0.7,
+  "c_kielmc": 0.2,
+  "c_mroz": 0.25,
+  "c_spector": 0.35,
+  "c_card": 0.25,
+  "c_german": 0.2,
+  "c_slep": 0.15
+ },
+ "razon": "Cuatro o cinco ejercicios en 80 minutos. Señales directas suben logit, efectos parciales, DiD y matriz de confusión; el simulacro las confirma. WOE/scorecard posible por calculadora, pero menos seguro. MV y V/F intermedios. Casos exactos tope 0,4 por tasa base; SLEP, German Credit y Kielmc bajos.",
+ "_pie": "edios. Casos exactos tope 0,4 por tasa base; SLEP, German Credit y Kielmc bajos.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 5,126 tokens · $0.00 (gratis)"
+}

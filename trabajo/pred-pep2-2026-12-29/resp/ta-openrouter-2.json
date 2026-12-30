@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.6,
+  "trimestral": 0.2,
+  "anual_diaria": 0.1,
+  "chilena": 0.75,
+  "c_desemp": 0.5,
+  "c_ipc": 0.25,
+  "c_pib": 0.15,
+  "c_ventas": 0.15,
+  "c_expo": 0.1,
+  "c_tc": 0.15,
+  "c_turismo": 0.05,
+  "c_energia": 0.05,
+  "c_libro": 0.3,
+  "log": 0.55,
+  "d1": 0.6,
+  "D1": 0.4,
+  "sar": 0.5,
+  "datos_dados": 0.8,
+  "formal": 0.65,
+  "pronos": 0.6,
+  "interp": 0.8,
+  "quiebre": 0.4
+ },
+ "consignas": [
+  "Grafique la serie en niveles y en logaritmos; identifique tendencia, estacionalidad y el posible quiebre de la pandemia.",
+  "Ejecute ADF y KPSS (con y sin tendencia) para decidir d y D; justifique por qué no diferenciar dos veces.",
+  "Ajuste candidatos ARIMA y SARIMA sobre entrenamiento; compare con AIC/BIC, RMSE y MAPE en prueba.",
+  "Examine los residuos: autocorrelograma, prueba de Ljung-Box y verifique ruido blanco antes de pronosticar.",
+  "Pronostique fuera de muestra y calcule errores frente a un modelo ingenuo (random walk o último valor observado).",
+  "Interprete los coeficientes AR, MA y estacionales, y el efecto del dummy/intervención de 2020.",
+  "Seleccione el modelo final y justifique por qué AIC no compara modelos con distinta diferenciación.",
+  "Responda verdadero o falso justificado: ¿una raíz unitaria estacional se elimina con D=1 y no con d=2?"
+ ],
+ "trampas": [
+  "Diferenciar dos veces solo porque el AIC baja, ignorando que cambia la integración.",
+  "Comparar AIC entre modelos con distinto d o D.",
+  "Transformar o diferenciar la serie completa antes de separar entrenamiento y prueba.",
+  "Olvidar el quiebre de 2020 (pandemia) como outlier o dummy en la especificación.",
+  "Confundir raíz unitaria estacional con regular; aplicar d=2 en lugar de D=1."
+ ],
+ "razon": "Serie mensual chilena nueva; video y guía priorizan log, ADF/KPSS, d/D y SARIMA temporada 12. AIC solo compara, no valida; hay quiebre pandemia. Cuatro-cinco ejercicios: no todo alto; caso exacto (desempleo+SARIMA+pandemia) <0,4.",
+ "_pie": "ro-cinco ejercicios: no todo alto; caso exacto (desempleo+SARIMA+pandemia) <0,4.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 7,506 tokens · $0.00 (gratis)"
+}

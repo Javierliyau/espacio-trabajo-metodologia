@@ -1,0 +1,10 @@
+library(wooldridge); f=function(m,n) {s=summary(m); cat("\n##",n,"n=",nobs(m)," R2=",round(s$r.squared,3),"\n"); print(round(coef(s)[,1:3,drop=FALSE],4))}
+L=function(x,k=1) c(rep(NA,k),head(x,-k)); D=function(x) x-L(x)
+r=intqrt$r3; f(lm(D(r)~L(r)),"18.2 INTQRT DF"); tt=seq_along(r); f(lm(D(r)~L(r)+tt),"18.2 con tendencia")
+p=subset(phillips,year<=1996); i=p$inf; f(lm(D(i)~L(i)+L(D(i))),"18.3 inflacion ADF(1)")
+g=log(inven$gdp); t=seq_along(g); f(lm(D(g)~t+L(g)+L(D(g))),"18.4 log PIB con tendencia")
+u=p$unem; f(lm(u~L(u)),"18.8 desempleo AR(1)"); f(lm(u~L(u)+L(i)),"18.8 desempleo + inflacion")
+cat("\nunem96, inf96:",tail(u,1),tail(i,1),"\n")
+k=subset(injury,ky==1); f(lm(ldurat~afchnge*highearn,k),"13.4 INJURY Kentucky")
+f(lm(cdthrte~copen+cadmn,traffic1),"13.7 TRAFFIC1")
+j=jtrain; j=j[!is.na(j$lscrap),]; w=function(x) x-ave(x,j$fcode); m=lm(w(j$lscrap)~0+w(j$d88)+w(j$d89)+w(j$grant)+w(j$grant_1)); f(m,"14.1 JTRAIN efectos fijos (EE sin corregir gl)")

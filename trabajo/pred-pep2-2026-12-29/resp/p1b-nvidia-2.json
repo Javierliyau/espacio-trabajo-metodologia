@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.55,
+  "logit": 0.75,
+  "efpar": 0.85,
+  "mv": 0.4,
+  "matriz": 0.7,
+  "roc": 0.3,
+  "woe": 0.5,
+  "score": 0.25,
+  "eca": 0.12,
+  "did": 0.7,
+  "vf": 0.25,
+  "c_kielmc": 0.2,
+  "c_mroz": 0.2,
+  "c_spector": 0.3,
+  "c_card": 0.12,
+  "c_german": 0.18,
+  "c_slep": 0.1
+ },
+ "razon": "Cuatro señales explícitas (dummy Spector, efectos parciales, matriz de confusión, DiD con medias) más el simulacro concentran el núcleo: logit/probit, efpar, matriz, DiD (~0,7–0,85). MPL y WOE quedan como subítems probables. MV, ROC, scorecard y ECA son posibles pero secundarios; casos exactos y VF, poco probables en 80 min.",
+ "_pie": "V, ROC, scorecard y ECA son posibles pero secundarios; casos exactos y VF, poco probables en 80 min.\"}\n[nvidia/qwen/qwen4-35b-a3b] 2,464 tokens · $0.00 (gratis)"
+}

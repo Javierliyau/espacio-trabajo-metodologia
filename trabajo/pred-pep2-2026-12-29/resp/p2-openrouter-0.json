@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correo": 0.88,
+  "adf": 0.82,
+  "amano": 0.78,
+  "pronos": 0.72,
+  "tabla": 0.76,
+  "ljung": 0.62,
+  "sarima": 0.58,
+  "raices": 0.68,
+  "momentos": 0.48,
+  "panel": 0.38,
+  "did": 0.48,
+  "logit": 0.58,
+  "efpar": 0.48,
+  "mv": 0.52,
+  "roc": 0.62,
+  "woe": 0.12,
+  "score": 0.12,
+  "eca": 0.28,
+  "vf": 0.65,
+  "c_intqrt": 0.35,
+  "c_desemp": 0.32,
+  "c_imacec": 0.3,
+  "c_kielmc": 0.22,
+  "c_mroz": 0.22,
+  "c_fatal": 0.28,
+  "c_card": 0.18,
+  "c_spector": 0.18,
+  "c_slep": 0.25,
+  "c_german": 0.08,
+  "c_injury": 0.04
+ },
+ "puntos": {
+  "series": 36,
+  "did_panel": 18,
+  "binaria_roc_mv": 22,
+  "scoring": 4,
+  "experimentos": 4,
+  "vf_teoria": 16
+ },
+ "ejercicios": [
+  "Dado un ACF y PACF, identificar el proceso AR/MA/ARMA, diferenciar una serie corta a mano, calcular su ACF de rezago 1 con bandas y pronosticar dos periodos.",
+  "Con datos de muertes de transito o un panel corto, estimar efectos fijos y aleatorios, aplicar Hausman e interpretar el coeficiente del impuesto a la cerveza.",
+  "Aplicar ADF a la tasa de letras INTQRT: escribir hipotesis, calcular estadistico, comparar valor critico y concluir; luego elegir ARIMA por AIC y validar residuos con Ljung-Box.",
+  "Desde coeficientes de logit o probit dados, calcular probabilidad, efecto parcial y razon de verosimilitud o McFadden, interpretando cada numero.",
+  "Verdadero o falso justificado sobre estacionariedad debil, raices fuera del circulo unitario, invertibilidad de MA(q) y caminata aleatoria."
+ ],
+ "razon": "Enfasis de fin de semestre en series de tiempo (correlogramas, ADF, pronosticos, AIC) y guia de ayudantía con serie corta a mano; binarios, panel y DiD repiten con peso moderado; scoring y experimentos son residuales; casos exactos rara vez superan 0,4.",
+ "_pie": "erado; scoring y experimentos son residuales; casos exactos rara vez superan 0,4.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 6,169 tokens · $0.00 (gratis)"
+}

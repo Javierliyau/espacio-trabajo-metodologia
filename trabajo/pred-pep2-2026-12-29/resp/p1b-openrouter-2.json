@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.5,
+  "logit": 0.85,
+  "efpar": 0.75,
+  "mv": 0.6,
+  "matriz": 0.8,
+  "roc": 0.75,
+  "woe": 0.75,
+  "score": 0.7,
+  "eca": 0.4,
+  "did": 0.9,
+  "vf": 0.55,
+  "c_kielmc": 0.35,
+  "c_mroz": 0.4,
+  "c_spector": 0.4,
+  "c_card": 0.35,
+  "c_german": 0.4,
+  "c_slep": 0.2
+ },
+ "razon": "Simulacro y señales del profesor concentran el examen en logit/probit a mano, efectos parciales, matriz/ROC, WOE/scorecard y DiD. MPL y V/F son probables por estilo del curso; verosimilitud aparece aunque se vio poco. Casos exactos topeados en 0,4 por instrucción; SLEP/SIMCE es solo mención.",
+ "_pie": " poco. Casos exactos topeados en 0,4 por instrucción; SLEP/SIMCE es solo mención.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 4,132 tokens · $0.00 (gratis)"
+}

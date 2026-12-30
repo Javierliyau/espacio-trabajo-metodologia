@@ -1,0 +1,44 @@
+{
+ "prob": {
+  "mensual": 0.68,
+  "trimestral": 0.22,
+  "anual_diaria": 0.1,
+  "chilena": 0.8,
+  "c_desemp": 0.5,
+  "c_ipc": 0.14,
+  "c_pib": 0.2,
+  "c_ventas": 0.08,
+  "c_expo": 0.06,
+  "c_tc": 0.1,
+  "c_turismo": 0.04,
+  "c_energia": 0.04,
+  "c_libro": 0.3,
+  "log": 0.58,
+  "d1": 0.62,
+  "D1": 0.48,
+  "sar": 0.52,
+  "datos_dados": 0.82,
+  "formal": 0.78,
+  "pronos": 0.72,
+  "interp": 0.86,
+  "quiebre": 0.46
+ },
+ "consignas": [
+  "Graficar la serie completa, identificar tendencia, estacionalidad y posible quiebre por pandemia; justificar si usar logaritmo.",
+  "Aplicar pruebas ADF y KPSS en niveles y en diferencias regulares y estacionales; elegir d y D sin comparar AIC entre diferenciaciones distintas.",
+  "Leer ACF y PACF (con bandas) para proponer candidatos ARIMA y SARIMA; verificar raíces fuera del círculo unitario e invertibilidad.",
+  "Estimar al menos dos modelos candidatos, calcular AIC/BIC (misma d y D), Ljung-Box de residuos y error de predicción RMSE/MAPE sobre muestra de prueba.",
+  "Seleccionar el mejor modelo, pronosticar fuera de muestra y comparar contra un modelo ingenuo (random walk o último valor observado).",
+  "Interpretar coeficientes AR/MA estacionales, efectos parciales si se pide, y el impacto del quiebre de 2020 en la serie.",
+  "Responder verdadero/falso justificado sobre supuestos de estacionariedad y validez del pronóstico."
+ ],
+ "trampas": [
+  "Comparar AIC de modelos con diferente d o D (no son comparables).",
+  "Sobrediferenciar (usar d=2 o D=2) por confundir no estacionariedad con estacionalidad.",
+  "Olvidar Ljung-Box y presentar residuos con autocorrelación como modelo válido.",
+  "Interpretar coeficientes en niveles cuando el modelo se estimó en logaritmos.",
+  "Tratar la caída de 2020 como valor atípico aislado en lugar de quiebre estructural."
+ ],
+ "razon": "El taller replica el video de IMACEC mensual y la guía de ayudantía: serie chilena nueva, pruebas formales ADF/KPSS, selección por AIC/BIC con mismo d/D, pronóstico e interpretación. Los temas c_* son señales débiles excepto desempleo, por eso no se sobreestiman.",
+ "_pie": "os temas c_* son señales débiles excepto desempleo, por eso no se sobreestiman.\"\n}\n[nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b] 5,195 tokens · $0.00 (gratis)"
+}

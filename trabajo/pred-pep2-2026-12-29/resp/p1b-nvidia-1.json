@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.35,
+  "logit": 0.7,
+  "efpar": 0.65,
+  "mv": 0.35,
+  "matriz": 0.55,
+  "roc": 0.3,
+  "woe": 0.55,
+  "score": 0.45,
+  "eca": 0.15,
+  "did": 0.85,
+  "vf": 0.25,
+  "c_kielmc": 0.22,
+  "c_mroz": 0.2,
+  "c_spector": 0.3,
+  "c_card": 0.15,
+  "c_german": 0.2,
+  "c_slep": 0.12
+ },
+ "razon": "Señales explícitas y coincidentes: DiD (medias dadas, simulacro), logística/efectos parciales (Spector), matriz de confusión, WOE/scorecard. MV y ROC aparecen en simulacro pero fueron láminas. MPL suele ir dentro del ejercicio de logit. Casos exactos: KIELMC y MROZ plausibles como contexto; SLEP y ECA de baja tasa base.",
+ "_pie": "cicio de logit. Casos exactos: KIELMC y MROZ plausibles como contexto; SLEP y ECA de baja tasa base.\"}\n[nvidia/qwen/qwen4-35b-a3b] 2,239 tokens · $0.00 (gratis)"
+}

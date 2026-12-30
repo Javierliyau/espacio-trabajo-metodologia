@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correo": 0.8,
+  "adf": 0.75,
+  "amano": 0.7,
+  "pronos": 0.65,
+  "tabla": 0.6,
+  "ljung": 0.5,
+  "sarima": 0.55,
+  "raices": 0.65,
+  "momentos": 0.45,
+  "panel": 0.55,
+  "did": 0.65,
+  "logit": 0.45,
+  "efpar": 0.4,
+  "mv": 0.35,
+  "roc": 0.35,
+  "woe": 0.2,
+  "score": 0.2,
+  "eca": 0.35,
+  "vf": 0.5,
+  "c_inqrt": 0.35,
+  "c_desemp": 0.38,
+  "c_imacec": 0.35,
+  "c_kielmc": 0.25,
+  "c_mroz": 0.25,
+  "c_fatal": 0.3,
+  "c_card": 0.25,
+  "c_spector": 0.2,
+  "c_slep": 0.3,
+  "c_german": 0.15,
+  "c_injury": 0.15
+ },
+ "puntos": {
+  "series": 35,
+  "did_panel": 20,
+  "binaria_roc_mv": 20,
+  "scoring": 5,
+  "experimentos": 5,
+  "vf_teoria": 15
+ },
+ "ejercicios": [
+  "Dado ACF y PACF de una serie diferenciada, identificar el proceso (AR/MA/ARMA), calcular pronósticos a uno y dos pasos y comparar error contra modelo ingenuo.",
+  "Aplicar DF/ADF a la tasa de letras o desocupación: hipótesis, estadístico, valor crítico, conclusión y elección ARIMA/SARIMA por AIC/BIC con diagnóstico Ljung-Box.",
+  "Estimar un DiD con caso chileno (SLEP/SIMCE o muertes de tránsito/impuesto a la cerveza), interpretar el efecto y elegir efectos fijos/aleatorios mediante Hausman si es panel.",
+  "Calcular a mano probabilidad logit/probit y efecto parcial desde coeficientes dados; interpretar LR y R² de McFadden de una salida.",
+  "Construir matriz de confusión, curva ROC/AUC o métricas de scoring (WOE/IV, KS, Gini) y responder bloque de verdadero/falso justificado."
+ ],
+ "razon": "El examen prioriza lo nuevo (series y panel) después de la PEP 1, siguiendo señales del profesor (correlogramas, ADF, pronóstico manual, SLEP/SIMCE). La materia antigua regresa con menor peso; casos exactos rara vez superan 0,4. Con 4-5 ejercicios, scoring y experimentos tienen baja probabilidad individual.",
+ "_pie": ". Con 4-5 ejercicios, scoring y experimentos tienen baja probabilidad individual.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 7,406 tokens · $0.00 (gratis)"
+}

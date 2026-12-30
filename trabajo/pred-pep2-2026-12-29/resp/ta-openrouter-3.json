@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.75,
+  "trimestral": 0.25,
+  "anual_diaria": 0.1,
+  "chilena": 0.8,
+  "c_desemp": 0.55,
+  "c_ipc": 0.3,
+  "c_pib": 0.25,
+  "c_ventas": 0.2,
+  "c_expo": 0.15,
+  "c_tc": 0.2,
+  "c_turismo": 0.1,
+  "c_energia": 0.1,
+  "c_libro": 0.35,
+  "log": 0.6,
+  "d1": 0.7,
+  "D1": 0.45,
+  "sar": 0.4,
+  "datos_dados": 0.85,
+  "formal": 0.75,
+  "pronos": 0.7,
+  "interp": 0.8,
+  "quiebre": 0.35
+ },
+ "consignas": [
+  "Aplicar ADF y KPSS a la serie original y decidir si se requiere d=1 o D=1 (estacionariedad y estacionalidad).",
+  "Leer el ACF y PACF para proponer un candidato inicial (AR, MA, ARMA o SARIMA).",
+  "Estimar al menos dos modelos candidatos y compararlos con AIC/BIC, sin comparar entre distintas órdenes de diferenciación.",
+  "Revisar residuos con Ljung-Box y descartar modelos con autocorrelación restante.",
+  "Pronosticar fuera de muestra y calcular RMSE/MAE frente a un modelo ingenuo (random walk o media).",
+  "Interpretar los coeficientes estimados y verificar que las raíces cumplan estacionariedad e invertibilidad.",
+  "Si la serie incluye 2020-2021, evaluar un dummy o outlier por pandemia y su efecto en el pronóstico.",
+  "Elegir el modelo final y justificar por escrito por qué se rechazan las otras especificaciones."
+ ],
+ "trampas": [
+  "Diferenciar dos veces cuando con una basta o comparar AIC entre modelos con distinta d.",
+  "Elegir el modelo solo por el AIC más bajo sin validar residuos con Ljung-Box.",
+  "Olvidar aplicar logaritmo cuando la varianza crece con el nivel de la serie.",
+  "Confundir la periodicidad mensual con trimestral al especificar el SARIMA estacional.",
+  "Pronosticar en diferencias y reportar los valores como si fueran niveles originales."
+ ],
+ "razon": "El taller hereda el estilo del video IMACEC y la guía de desempleo: serie mensual chilena, ADF/KPSS formal, una diferenciación, candidatos ARIMA/SARIMA con AIC, Ljung-Box y pronóstico fuera de muestra. Ningún caso exacto supera 0,4 por calibración.",
+ "_pie": "ox y pronóstico fuera de muestra. Ningún caso exacto supera 0,4 por calibración.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 5,306 tokens · $0.00 (gratis)"
+}

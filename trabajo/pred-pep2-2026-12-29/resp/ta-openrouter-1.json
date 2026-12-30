@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.72,
+  "trimestral": 0.18,
+  "anual_diaria": 0.1,
+  "chilena": 0.8,
+  "c_desemp": 0.6,
+  "c_ipc": 0.22,
+  "c_pib": 0.14,
+  "c_ventas": 0.18,
+  "c_expo": 0.12,
+  "c_tc": 0.2,
+  "c_turismo": 0.04,
+  "c_energia": 0.04,
+  "c_libro": 0.3,
+  "log": 0.68,
+  "d1": 0.62,
+  "D1": 0.3,
+  "sar": 0.55,
+  "datos_dados": 0.82,
+  "formal": 0.85,
+  "pronos": 0.72,
+  "interp": 0.9,
+  "quiebre": 0.32
+ },
+ "consignas": [
+  "Graficar la serie y sus ACF/PACF; identificar el posible proceso (AR, MA o ARMA) según el patrón de los autocorrelogramas.",
+  "Aplicar una prueba formal de raíz unitaria (ADF y/o KPSS) y justificar si la serie es estacionaria o necesita diferenciación.",
+  "Transformar la serie: definir si conviene logaritmo y determinar d (y D si es mensual estacional), sin sobrediferenciar.",
+  "Estimar candidatos ARIMA y SARIMA (por ejemplo, ARIMA(1,1,0), ARIMA(1,1,3) y SARIMA con período 12) y compararlos con AIC/BIC.",
+  "Verificar que los residuos del modelo elegido sean ruido blanco mediante la prueba de Ljung-Box.",
+  "Pronosticar fuera de muestra sobre la muestra de prueba y calcular RMSE y MAPE frente a un modelo ingenuo.",
+  "Interpretar por escrito los coeficientes seleccionados y justificar por qué el modelo elegido es el mejor.",
+  "Tratar el posible quiebre de la pandemia como valor atípico o cambio estructural al final de la serie."
+ ],
+ "trampas": [
+  "Comparar AIC entre modelos con distinto orden de diferenciación (d diferente).",
+  "Diferenciar dos veces la serie por observar tendencia, cometiendo sobrediferenciación.",
+  "Ajustar un ARIMA simple a una serie mensual con estacionalidad anual sin incluir término estacional.",
+  "Olvidar el logaritmo cuando la varianza de la serie aumenta con su nivel.",
+  "Elegir el modelo solo por significancia de coeficientes sin revisar residuos con Ljung-Box."
+ ],
+ "razon": "El taller replica el video de IMACEC mensual y la guía de ayuda: serie nueva chilena, prueba formal de raíz unitaria, log y d=1, candidatos ARIMA/SARIMA con AIC, Ljung-Box y pronóstico out-of-sample. Se priorizan señales del curso sobre casos exactos; nada supera 0,4 por caso concreto.",
+ "_pie": "orizan señales del curso sobre casos exactos; nada supera 0,4 por caso concreto.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 5,814 tokens · $0.00 (gratis)"
+}

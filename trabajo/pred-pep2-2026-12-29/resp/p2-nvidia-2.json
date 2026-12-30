@@ -1,0 +1,52 @@
+{
+ "prob": {
+  "correlo": 0.68,
+  "adf": 0.62,
+  "amano": 0.52,
+  "pronos": 0.5,
+  "tabla": 0.42,
+  "ljung": 0.24,
+  "sarima": 0.2,
+  "raices": 0.3,
+  "momentos": 0.15,
+  "panel": 0.42,
+  "did": 0.4,
+  "logit": 0.38,
+  "efpar": 0.28,
+  "mv": 0.27,
+  "roc": 0.27,
+  "woe": 0.14,
+  "score": 0.14,
+  "eca": 0.16,
+  "vf": 0.22,
+  "c_intqrt": 0.32,
+  "c_desemp": 0.28,
+  "c_imacec": 0.26,
+  "c_kielmc": 0.14,
+  "c_mroz": 0.14,
+  "c_fatal": 0.28,
+  "c_card": 0.08,
+  "c_spector": 0.1,
+  "c_slep": 0.14,
+  "c_german": 0.09,
+  "c_injury": 0.07
+ },
+ "puntos": {
+  "series": 47,
+  "did_panel": 20,
+  "binaria_roc_mv": 15,
+  "scoring": 5,
+  "experimentos": 5,
+  "vf_teoria": 8
+ },
+ "ejercicios": [
+  "Serie corta (~8 observaciones, desempleo): media por mitades, diferenciar, ACF de rezago 1 contra banda ±1,96/√n, AR(1), raíz, pronóstico a 2 pasos y MAE/MSE contra el modelo ingenuo.",
+  "Dado un par de correlogramas (ACF y PACF con bandas), identificar el proceso posible (AR(1), AR(2), MA(q), ARMA, caminata aleatoria) y comprobar estacionariedad/invertibilidad por raíces.",
+  "Test de raíz unitaria sobre una serie (tasa del Tesoro, desempleo o IMACEC): hipótesis, ADF con y sin tendencia, valor crítico, conclusión y número de diferenciaciones (d, D).",
+  "Tabla de candidatos ARIMA/SARIMA: elegir por AIC/BIC, validar residuos con Ljung-Box, escribir la forma multiplicativa y calcular error de predicción (RMSE/MAPE).",
+  "Panel con Fatalities (impuesto a la cerveza): FE vs primeras diferencias vs efectos aleatorios, coeficientes, y prueba de Hausman con su conclusión.",
+  "Salida de logit (MROZ): coeficientes y efectos parciales, razón de verosimilitud/McFadden y matriz de confusión con algún corte de la ROC."
+ ],
+ "razon": "Señal fuerte y explícita en series (ACF/PACF anunciado, guía 7 a mano, taller calificado del 31/12): domina la prueba. Panel nuevo pero visto poco. Temas viejos (KIELMC, MROZ, ROC, VR) reaparecen como un ejercicio. Scoring, ECA y casos exactos ya fueron evaluados o son ejemplos del libro: baja. Casos específicos rara vez superan 0,3.",
+ "_pie": " exactos ya fueron evaluados o son ejemplos del libro: baja. Casos específicos rara vez superan 0,3.\"}\n[nvidia/qwen/qwen4-35b-a3b] 5,760 tokens · $0.00 (gratis)"
+}

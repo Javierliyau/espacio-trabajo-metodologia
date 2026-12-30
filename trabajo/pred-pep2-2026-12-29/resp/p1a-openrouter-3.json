@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.25,
+  "logit": 0.85,
+  "efpar": 0.75,
+  "mv": 0.1,
+  "matriz": 0.65,
+  "roc": 0.25,
+  "woe": 0.7,
+  "score": 0.65,
+  "eca": 0.4,
+  "did": 0.85,
+  "vf": 0.75,
+  "c_kielmc": 0.3,
+  "c_mroz": 0.35,
+  "c_spector": 0.4,
+  "c_card": 0.3,
+  "c_german": 0.35,
+  "c_slep": 0.2
+ },
+ "razon": "Se priorizan señales explícitas (logit, DiD, WOE/scorecard, efectos parciales, matriz) y el estilo del profesor (V/F, cálculo a mano). Se limitan casos exactos por instrucción y se deprecian temas apenas vistos (MV, ROC). Caben 4-5 ejercicios, así que no todo es alto.",
+ "_pie": "ian temas apenas vistos (MV, ROC). Caben 4-5 ejercicios, así que no todo es alto.\"}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 3,606 tokens · $0.00 (gratis)"
+}

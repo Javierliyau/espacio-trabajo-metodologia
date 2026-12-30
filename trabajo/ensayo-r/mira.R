@@ -1,0 +1,12 @@
+suppressMessages({library(wooldridge);library(plm);library(lmtest);library(sandwich);library(pROC);library(dplyr)})
+k<-subset(injury,ky==1)
+print(with(k,tapply(ldurat,list(afchnge,highearn),mean))); print(with(k,table(afchnge,highearn)))
+m<-lm(ldurat~afchnge*highearn,k);print(coeftest(m,vcovHC(m,"HC1")))
+m2<-lm(ldurat~afchnge*highearn+male+married+lage+hosp+manuf+construc,k);print(coeftest(m2,vcovHC(m2,"HC1")));print(nobs(m2))
+mi<-lm(ldurat~afchnge*highearn,subset(injury,mi==1));print(coeftest(mi,vcovHC(mi,"HC1")))
+d<-loanapp%>%select(approve,white,hrat,obrat,loanprc,unem,male,married,dep,sch,cosign,chist,pubrec,mortlat1,mortlat2,vr)
+print(colSums(is.na(d)));print(mean(d$approve))
+l1<-glm(approve~white,binomial,d);print(coef(summary(l1)))
+dd<-na.omit(d);l<-glm(approve~.,binomial,dd);print(coef(summary(l)));print(1-l$deviance/l$null.deviance)
+f<-approve~white+obrat+loanprc+chist+pubrec+married
+l2<-glm(f,binomial,dd);print(coef(summary(l2)));print(auc(roc(dd$approve,fitted(l2),quiet=TRUE)))

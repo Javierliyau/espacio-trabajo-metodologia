@@ -1,0 +1,146 @@
+Econometría I Evaluación Práctica Econometría I Depto. de Economía, Universidad de Santiago de Chile (USACH) Otoño 2026 Instrucciones Debe considerar las siguientes instrucciones de manera mandatoria para el desarrollo de esta parte de la prueba:
+1. La prueba debe realizar en grupos de mínimo y máximo de 2 personas. No se revisarán desarrollos individuales.
+2. La fecha máxima de entrega de esta parte de la prueba es el martes 11 de agosto, hasta las 11:30.
+3. Debe enviar por correo electrónico su desarrollo. Enviar a los correos: brian.pfeng@usach.cl, alejandra.riquelme.p@usach.cl .
+4. Los retrasos en la entrega serán penalizados.
+5. Se revisará el ultimo correo enviado, con ese horario.
+6. El archivo debe contener como nombre los apellidos de los integrantes. Dentro del script, debe aparecer el nombre y apellido de ambos integrantes.
+7. El formato de entrega es un único script en R, que contiene todo el desarrollo, sus comentarios y los códigos utilizados.
+8. Sea riguroso con el orden y presentación, ya que también será evaluado.
+9. La ponderación de los códigos y estructura es de 10 % y del desarrollo de las soluciones será del 90 %.  
+Econometría I Instrucciones generales  Evaluación Práctica  Depto. de Economía, USACH  Esta evaluación consta de tres secciones independientes, cada una construida sobre una base de datos real distinta (educación/SIMCE, delincuencia comunal, y precios de vivienda en la Región Metropolitana), y cada una diseñada para recorrer la mayor parte el contenido del curso: regresión lineal simple (RLS), regresión lineal múltiple (RLM), variables dummy, efectos de interacción, contraste de Chow, y heterocedasticidad (detección y corrección). Cada sección vale 100 puntos. De las 3 secciones es obligatorio desarrollar una sola, ustedes deberán escoger cual.  Para cada modelo o contraste que se le solicite, usted debe: (i) escribir en R el código corres- pondiente, (ii) ejecutarlo sobre la base de datos entregada, y (iii) responder las preguntas de interpretación usando los resultados numéricos que usted mismo obtenga. El uso de R es transversal a toda la evaluación, no una pregunta aislada. Debe adjuntar, junto con sus respuestas, un script de R comentado y reproducible que permita replicar cada uno de los resultados que usted reporte. Las respuestas sin código de respaldo no se corregirán como correctas aun si el número es el correcto.  Redondee sus resultados a dos decimales y use coma decimal en su redacción (aunque R entregue los resultados con punto).  2  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH  Sección
+1. Educación  Brechas SIMCE por dependencia y GSE  Contexto  La Agencia de Calidad de la Educación aplica cada año la prueba SIMCE a los alumnos de 4° básico de todo Chile. Un debate recurrente en política educacional es si el desempeño de un establecimiento depende principalmente del contexto socioeconómico de sus estudiantes (medido por el SIMCE mediante el Grupo Socioeconómico, GSE) o si, controlando por ese contexto, el tipo de dependencia administrativa (municipal, particular subvencionado o particular pagado) sigue explicando diferencias de puntaje. Trabajará con la base educacion_simce_gse_2024.csv (6.556 establecimientos con 4° básico evaluado, SIMCE 2024), que cruza los resultados SIMCE con el Directorio Ocial de Establecimientos Educacionales 2025.  Diccionario de variables  Variable simce_promedio grupo_socioeconomico dependencia dummy_rural matricula_total  Descripción Promedio de lectura y matemática del establecimiento (variable dependiente) GSE del establecimiento, escala 1 (Bajo) a 5 (Alto) Tipo de dependencia administrativa del establecimiento (variable categórica: Municipal/SLE, Particular Subvencionado, Particular Pagado) 1 = rural, 0 = urbano Matrícula total del establecimiento (todos los niveles)  Preguntas
+P1. Regresión Lineal Simple  (12 pts) 
+a) Estime en R el Modelo 1: simce_promedio~grupo_socioeconomico usando lm(). Reporte los coecientes estimados, sus errores estándar, valores-p y el R2.
+b) Interprete económicamente βˆ1.
+c) Interprete económicamente βˆ0.
+d) Interprete el R2 obtenido. ¾Qué porcentaje de la variación del SIMCE promedio queda sin explicar por el contexto socioeconómico?
+e) Plantee la hipótesis de signicancia de β1, eligiendo y justicando si corresponde un con- traste de una o dos colas según lo que la teoría sugiere sobre el signo esperado de la relación entre contexto socioeconómico y desempeño académico. Ejecute en R el contraste que usted eligió y concluya.
+f) Vuelva a estimar el modelo tratando grupo_socioeconomico como variable categórica (por ejemplo, con factor(grupo_socioeconomico) en R), lo que genera un coeciente distinto para cada nivel de GSE respecto de una categoría base. Compare esos coecientes con la pendiente única del modelo continuo del inciso (a): ¾los saltos entre niveles consecutivos  3  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH  son razonablemente parecidos entre sí (lo que respaldaría tratar el GSE como continuo), o hay evidencia de que la relación no es lineal? Nota metodológica. grupo_socioeconomico es, en rigor, una variable ordinal (la Agencia de Calidad de la Educación la construye mediante clustering sobre variables socioeconómicas continuas, no como una escala de intervalos). Tratarla como continua como en el inciso (a) supone que su efecto es igual entre niveles consecutivos, supuesto que usted evaluó en el inciso (f). De aquí en adelante, y salvo que se indique lo contrario, trate grupo_socioeconomico como variable continua. 
+P2. Regresión Lineal Múltiple  (12 pts) 
+a) Estime en R el Modelo 2: agregue matricula_total y dummy_rural al Modelo
+1. b) Interprete, ceteris paribus, los coecientes de matricula_total y dummy_rural que usted obtuvo. 
+c) Comente la diferencia entre signicancia estadística y signicancia práctica del coeciente de matricula_total. Si un colegio tiene 1.000 alumnos más que otro (manteniendo todo lo demás constante), ¾cuántos puntos SIMCE adicionales predice su modelo?
+d) Compare el R2 ajustado del Modelo 2 con el del Modelo
+1. ¾Justica la inclusión de las dos variables nuevas?
+e) Reporte el estadístico F de signicancia global del modelo. Plantee H0 y H1 de este contras- te distinto de los contrastes t individuales de cada coeciente y concluya si el modelo en su conjunto es estadísticamente signicativo. 
+P3. Variables Dummy  (14 pts) 
+a) A partir de la variable categórica dependencia (que toma tres valores), construya en R las variables dummy necesarias para incorporar el tipo de dependencia.
+b) Estime el Modelo 3: agregue al Modelo 1 las dummies que usted construyó.
+c) Interprete los coecientes osbtenidos. 
+d) Con sus propios coecientes, calcule el puntaje SIMCE promedio predicho para GSE = 3 en cada uno de los tres tipos de dependencia. Comente la magnitud de las brechas resultantes. 
+P4. Efectos de Interacción  (12 pts) 
+a) Estime en R el Modelo 4: agregue al Modelo 3 la interacción entre grupo_socioeconomic o y cada una de las dummies de dependencia que usted construyó.
+b) En su estimación, ¾es estadísticamente signicativo el coeciente correspondiente a los es- tablecimientos particulares pagados, considerado por sí solo? Explique por qué esto no implica que la dependencia particular pagada deje de importar, una vez que el modelo incluye interacciones.
+c) Con sus propios coecientes, calcule el efecto marginal total de grupo_socioeconomico sobre simce_promedio para cada tipo de dependencia.
+d) Interprete el resultado de (c) en términos de política educacional: ¾en qué tipo de establecimiento pesa más el contexto socioeconómico sobre el resultado académico? 
+P5. Contraste de Chow  (12 pts)  4  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH 
+a) Plantee H0 y H1 del contraste de Chow entre los tres grupos de dependencia, en términos de los coecientes del Modelo 4.
+b) Usando linearHypothesis() del paquete car (o anova() comparando el Modelo 4 con el Modelo 1), contraste formalmente esta hipótesis en R. Reporte el estadístico F obtenido y su valor-p.
+c) Concluya, al 5 % de signicancia, si los tres grupos de dependencia deben modelarse con una única recta o con rectas distintas. 
+P6. Heterocedasticidad: detección  (10 pts) 
+a) Aplique en R los contrastes de Breusch-Pagan (bptest() de lmtest) y de White. Reporte los estadísticos LM y sus valores-p.
+b) Plantee H0 y H1 de ambos contrastes.
+c) Concluya, con sus propios resultados, si existe evidencia de heterocedasticidad.
+d) Proponga una razón económica por la que matricula_total (el tamaño del establecimiento) podría ser la fuente de la heterocedasticidad detectada. 
+P7. Heterocedasticidad: corrección  (10 pts) 
+a) Obtenga en R los errores estándar robustos (HC1) del Modelo
+2. Reporte una tabla comparativa: errores estándar de MCO vs. robustos.
+b) Explique por qué los coecientes no cambian al pasar de MCO a errores robustos, pero los errores estándar sí.
+c) Con su propio error estándar robusto, recalcule el estadístico t de grupo_socioeconomico y compare la conclusión de signicancia con la obtenida bajo MCO.
+d) Mencione otra estrategia de corrección vista en clases (Mínimos Cuadrados Ponderados) y proponga una variable de ponderación razonable para este problema. 
+P8. Síntesis y recomendación de política  (6 pts) 
+a) En un máximo de 150 palabras, redacte una recomendación de política educacional dirigida al Mineduc, apoyándose en al menos tres resultados estadísticos obtenidos a lo largo de esta sección (por ejemplo: magnitud de la brecha por dependencia, resultado del contraste de Chow, o el efecto marginal diferenciado del GSE por tipo de establecimiento).  5  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH  Sección
+2. Delincuencia comunal  Pobreza y criminalidad  Contexto  Un debate habitual en política de seguridad pública es si la pobreza comunal predice la tasa de criminalidad, y si esa relación es distinta en la Región Metropolitana respecto del resto del país. Trabajará con la base delincuencia_comunal_2024.csv (345 comunas, año 2024), que cruza casos policiales de Delitos de Mayor Connotación Social (DMCS) construidos a partir de datos del CEAD con estimaciones de pobreza comunal 2024 del Ministerio de Desarrollo Social y Familia.  Diccionario de variables  Variable tasa_dmcs_100k tasa_pobreza_ingresos_2 024 tasa_pobreza_multidim_2 024 poblacion_2024 region  Descripción Casos de DMCS cada 100.000 habitantes, 2024 (variable dependiente) % de personas en pobreza por ingresos (SAE comunal) % de personas en pobreza multidimensional (SAE comunal) Población estimada de la comuna Región a la que pertenece la comuna (variable categórica cruda)  Preguntas
+P1. Regresión Lineal Simple  (10 pts) 
+a) Estime en R el Modelo 1: tasa_dmcs_100k~tasa_pobreza_ingresos_2024.
+b) Interprete económicamente βˆ1. Note el signo del coeciente que usted obtuvo.
+c) Proponga una explicación de por qué, a nivel comunal agregado, una mayor tasa de pobreza por ingresos podría asociarse con una menor tasa de DMCS por 100.000 habitantes (piense en la hipótesis de oportunidad delictiva).
+d) Interprete el R2 obtenido.
+e) Plantee la hipótesis de signicancia de β1, eligiendo y justicando si corresponde un con- traste de una o dos colas. Considere que aquí la teoría no ofrece una predicción de signo unívoca (piense en las hipótesis en competencia que discutió en el inciso (c)). Ejecute en R el contraste que usted eligió y concluya. 
+P2. Regresión Lineal Múltiple  (12 pts) 
+a) Estime en R el Modelo 2: agregue poblacion_2024 y tasa_pobreza_multidim_2024 al Modelo 1.
+b) Interprete, ceteris paribus, el coeciente de poblacion_2024.  6  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH 
+c) En su estimación, ¾es signicativo el coeciente de tasa_pobreza_multidim_2024 ? Proponga una explicación basada en su relación con tasa_pobreza_ingresos_2024 (pista: multicolinealidad). Puede vericar la correlación entre ambas con cor().
+d) Compare el R2 ajustado del Modelo 2 con el del Modelo
+1. Comente si un R2 relativamente bajo invalida la inferencia sobre los coecientes.
+e) Reporte el estadístico F de signicancia global del modelo (el que entrega summary()). Plantee H0 y H1 de este contraste y concluya si el modelo en su conjunto es estadísticamente signicativo. 
+P3. Variables Dummy  (14 pts) 
+a) A partir de la variable categórica region, construya en R una dummy que distinga las comunas de la Región Metropolitana del resto del país.
+b) Estime el Modelo 3: agregue al Modelo 1 la dummy que usted construyó.
+c) Indique explícitamente en su respuesta cuál codicó como categoría 1 y cuál quedó como categoría base (0): no se le indica de antemano qué convención usar. 
+d) Interprete el coeciente de su dummy, señalando respecto a qué categoría base se está com- parando. ¾Es estadísticamente signicativo? Redacte con precisión qué puede y qué no puede armar sobre la diferencia de criminalidad promedio entre ambos grupos, contro- lando por pobreza. 
+e) Con sus propios coecientes, calcule la tasa de DMCS por 100.000 habitantes predicha para una comuna con tasa_pobreza_ingresos_2024 = 20 % en cada uno de los dos grupos. Comente si la diferencia le parece económicamente relevante. 
+P4. Efectos de Interacción  (12 pts) 
+a) Estime en R el Modelo 4: agregue al Modelo 3 la interacción entre tasa_pobreza_ingreso s_2024 y la dummy que usted construyó.
+b) Interprete el coeciente de la interacción que usted obtuvo. ¾Es estadísticamente signicativo?
+c) Con sus propios coecientes, calcule el efecto marginal total de tasa_pobreza_ingresos_2 024 sobre tasa_dmcs_100k para cada uno de los dos grupos.
+d) Con base en (b) y (c), ¾hay evidencia estadística suciente para sostener que la relación pobreza-criminalidad es distinta entre ambos grupos? Justique. 
+P5. Contraste de Chow  (12 pts) 
+a) Plantee H0 y H1 del contraste de Chow entre comunas de la RM y del resto del país, en términos de los coecientes del Modelo 4.
+b) Usando linearHypothesis() o anova() comparando el Modelo 4 con el Modelo 1, contraste formalmente esta hipótesis en R. Reporte el estadístico F obtenido y su valor-p.
+c) Concluya, al 5 % de signicancia, si corresponde modelar la RM y el resto del país con una sola recta o con rectas separadas. Relacione esta conclusión con lo encontrado en las Preguntas 3 y 4. 
+P6. Heterocedasticidad: detección  (10 pts)  7  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH 
+a) Aplique en R los contrastes de Breusch-Pagan y de White sobre los residuos del Modelo
+2. Reporte los estadísticos y sus valores-p.
+b) Plantee H0 y H1 de ambos contrastes.
+c) Concluya, con sus propios resultados, si existe evidencia de heterocedasticidad en este modelo.
+d) Explique por qué el hecho de que la variable dependiente ya esté expresada como una tasa por cada 100.000 habitantes (y no como número absoluto de casos) puede ayudar a que la varianza del error no crezca mecánicamente con el tamaño de la comuna. Comente además por qué no rechazar H0 con una muestra de solo 345 comunas no es garantía absoluta de homocedasticidad. 
+P7. Heterocedasticidad: corrección  (10 pts) 
+a) Aun si sus contrastes de la Pregunta 6 no rechazan homocedasticidad, obtenga en R como buena práctica de robustez los errores estándar robustos (HC1) del Modelo
+2. Compárelos con los de MCO.
+b) Explique, desde la lógica de agregación de datos comunales, por qué podría ser razonable ponderar por poblacion_2024 en la estimación (piense en que la tasa de una comuna pequeña es una estimación más ruidosa del verdadero riesgo delictivo).
+c) Estime en R el Modelo 2 por Mínimos Cuadrados Ponderados usando lm(...,weights= poblacion_2024). Compare sus coecientes con los de MCO: ¾se mantienen los signos? ¾cambian las magnitudes de forma relevante? 
+P8. Síntesis y recomendación de política  (6 pts) 
+a) En un máximo de 150 palabras, redacte una recomendación de política de seguridad pública, apoyándose en al menos tres resultados estadísticos de esta sección. Discuta explícitamente qué signica, para el diseño de política, no tener evidencia estadística de una diferencia entre la RM y el resto del país.  8  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH  Sección
+3. Vivienda RM  Precio y tamaño de la propiedad  Contexto  El mercado inmobiliario de la Región Metropolitana es un ejemplo clásico para estudiar cómo el tamaño de una propiedad determina su precio, y cómo esa relación puede diferir según el nivel de ingreso de la comuna. Trabajará con la base vivienda_rm_2023.csv (8.774 avisos de venta de casas usadas, 52 comunas de la RM, julio de 2023, chilepropiedades.cl), cruzada con la tasa de pobreza comunal 2024.  Diccionario de variables  Variable precio_uf m2_construidos m2_terreno banos tasa_pobreza_comuna  Descripción Precio de venta de la propiedad, en UF (variable dependiente) Supercie construida, en m² Supercie de terreno, en m² Número de baños % de personas en pobreza por ingresos de la comuna, 2024 (variable continua cruda)  Preguntas
+P1. Regresión Lineal Simple  (10 pts) 
+a) Estime en R el Modelo 1: precio_uf~m2_construidos.
+b) Interprete económicamente βˆ1.
+c) Interprete económicamente βˆ0.
+d) Interprete el R2 obtenido.
+e) Plantee la hipótesis de signicancia de β1, eligiendo y justicando si corresponde un contras- te de una o dos colas según lo que cabría esperar del signo de la relación entre supercie y precio. Ejecute en R el contraste que usted eligió y concluya. 
+P2. Regresión Lineal Múltiple  (12 pts) 
+a) Estime en R el Modelo 2: agregue m2_terreno y banos al Modelo
+1. b) Interprete, ceteris paribus, los coecientes de m2_terreno y banos que usted obtuvo.
+c) Compare el coeciente de m2_construidos en el Modelo 2 con el del Modelo
+1. Si cambió, explique por qué (piense en la correlación entre el número de baños y la supercie construida, y en el concepto de sesgo por variable omitida).
+d) Compare el R2 ajustado del Modelo 2 con el del Modelo
+1. ¾Se justica estadísticamente incluir las variables adicionales?
+e) Reporte el estadístico F de signicancia global del modelo (el que entrega summary()). Plantee H0 y H1 de este contraste y concluya si el modelo en su conjunto es estadísticamente signicativo.  9  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH 
+P3. Variables Dummy  (14 pts) 
+a) A partir de la variable continua tasa_pobreza_comuna, calcule la mediana de pobreza comunal en la muestra (con median()) y utilícela como umbral para construir en R una dummy que distinga comunas de mayores y menores ingresos relativos.
+b) Estime el Modelo 3: agregue al Modelo 1 (junto a m2_construidos) la dummy que usted construyó. 
+c) Indique explícitamente en su respuesta qué codicó como categoría 1 (por ejemplo, ¾comunas bajo o sobre la mediana de pobreza?) y cuál quedó como categoría base: no se le indica de antemano qué convención usar. 
+d) Interprete el coeciente de su dummy, señalando respecto a qué categoría base se está comparando. 
+e) Con sus propios coecientes, calcule el precio predicho para una propiedad de 150 m² construidos en cada uno de los dos grupos de comuna. Compare con la diferencia de precios promedio observada entre ambos grupos. Comente por qué podrían no coincidir exactamente. 
+P4. Efectos de Interacción  (12 pts) 
+a) Estime en R el Modelo 4: agregue al Modelo 3 la interacción entre m2_construidos y la dummy que usted construyó. 
+b) En su estimación, ¾es signicativo el coeciente de su dummy por sí solo? Explique por qué esto no implica que el nivel de ingreso de la comuna deje de inuir en el precio.
+c) Con sus propios coecientes, calcule el efecto marginal total de m2_construidos sobre pre cio_uf en cada uno de los dos grupos de comuna.
+d) Interprete el resultado de (c): ¾en qué tipo de comuna vale más cada m² adicional construido? Proponga una explicación económica. 
+P5. Contraste de Chow  (12 pts) 
+a) Plantee H0 y H1 del contraste de Chow entre comunas de altos y bajos ingresos, en términos de los coecientes del Modelo 4.
+b) Usando linearHypothesis() o anova() comparando el Modelo 4 con el Modelo 1, contraste formalmente esta hipótesis en R. Reporte el estadístico F obtenido y su valor-p.
+c) Concluya, al 5 % de signicancia, si corresponde modelar ambos tipos de comuna con una sola recta o con rectas separadas. 
+P6. Heterocedasticidad: detección  (10 pts) 
+a) Aplique en R los contrastes de Breusch-Pagan y de White sobre los residuos del Modelo
+2. Reporte los estadísticos y sus valores-p.
+b) Plantee H0 y H1 de ambos contrastes.
+c) Concluya, con sus propios resultados, si existe evidencia de heterocedasticidad.
+d) Explique, en términos económicos, por qué es razonable esperar que la varianza del error crezca con el tamaño de la propiedad (piense en qué factores no observados terminaciones, vista, antigüedad, ubicación exacta generan más dispersión de precios cuando la propiedad es grande y cara).  10  
+Econometría I  Evaluación Práctica  Depto. de Economía, USACH 
+P7. Heterocedasticidad: corrección  (10 pts) 
+a) Obtenga en R los errores estándar robustos (HC1) del Modelo 2 y compárelos con los de MCO para m2_construidos.
+b) Estime en R el modelo en logaritmos: log(precio_uf)~log(m2_construidos)+m2_terren o+banos. Aplique Breusch-Pagan sobre sus residuos y compare el estadístico LM con el del Modelo 2 en niveles. ¾La transformación logarítmica elimina completamente el problema, o solo lo atenúa?
+c) Mencione una ventaja adicional del modelo log-log más allá de la heterocedasticidad (pista: interpretación de los coecientes como elasticidades). 
+P8. Síntesis  (6 pts) 
+a) En un máximo de 150 palabras, redacte una breve nota dirigida a una inmobiliaria o tasa- dor, apoyándose en al menos tres resultados estadísticos de esta sección (por ejemplo: el efecto marginal diferenciado del tamaño según tipo de comuna, el resultado del contraste de Chow, o la necesidad de reportar errores robustos al informar intervalos de conanza para tasaciones).  11  

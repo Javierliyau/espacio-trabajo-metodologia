@@ -1,0 +1,258 @@
+Aviso:
+package 'forecast' was built under R version 4.5.3 
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Aviso:
+package 'tseries' was built under R version 4.5.3 
+Cargando paquete requerido: zoo
+
+Adjuntando el paquete: 'zoo'
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Avisos:
+1: package 'lmtest' was built under R version 4.5.3 
+2: package 'zoo' was built under R version 4.5.3 
+Aviso:
+package 'sandwich' was built under R version 4.5.3 
+Type 'citation("pROC")' for a citation.
+
+Adjuntando el paquete: 'pROC'
+
+The following objects are masked from 'package:stats':
+
+    cov, smooth, var
+
+Aviso:
+package 'pROC' was built under R version 4.5.3 
+Aviso:
+package 'plm' was built under R version 4.5.3 
+   1    2    3    4    5    6    7    8    9   10   11   12 
+6.72 6.69 6.84 6.73 6.98 6.95 6.94 6.86 6.80 6.68 6.41 6.28 
+
+	Augmented Dickey-Fuller Test
+
+data:  tr
+Dickey-Fuller = -3.5212, Lag order = 4, p-value = 0.04354
+alternative hypothesis: stationary
+
+
+	KPSS Test for Level Stationarity
+
+data:  tr
+KPSS Level = 0.74643, Truncation lag parameter = 4, p-value = 0.01
+
+Aviso:
+In kpss.test(tr) : p-value smaller than printed p-value
+
+	Augmented Dickey-Fuller Test
+
+data:  diff(tr)
+Dickey-Fuller = -4.8446, Lag order = 4, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(diff(tr)) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  diff(tr)
+KPSS Level = 0.43128, Truncation lag parameter = 4, p-value = 0.06367
+
+
+	Augmented Dickey-Fuller Test
+
+data:  w
+Dickey-Fuller = -4.5795, Lag order = 4, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(w) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  w
+KPSS Level = 0.18699, Truncation lag parameter = 3, p-value = 0.1
+
+Aviso:
+In kpss.test(w) : p-value greater than printed p-value
+[1] 0.2010918
+              m1          m2          m3
+AICc -31.5190441 -30.8676704 -46.4329597
+BIC  -19.4238169 -18.7724433 -31.2359867
+LB     0.8615152   0.7722983   0.9898199
+
+z test of coefficients:
+
+     Estimate Std. Error z value  Pr(>|z|)    
+ma1   0.21404    0.10343  2.0694   0.03851 *  
+ma2   0.26951    0.09561  2.8188   0.00482 ** 
+ma3  -0.27487    0.11111 -2.4739   0.01337 *  
+sma1 -0.78826    0.13734 -5.7396 9.489e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+	Ljung-Box test
+
+data:  Residuals from ARIMA(0,1,3)(0,1,1)[12]
+Q* = 12.21, df = 18, p-value = 0.8362
+
+Model df: 4.   Total lags used: 22
+
+[1] 0.8615152
+         real     pron      inf      sup
+Jan 2019 6.80 6.758342 6.392733 7.123951
+Feb 2019 6.70 6.810751 6.236097 7.385404
+Mar 2019 6.85 6.996025 6.206338 7.785712
+Apr 2019 6.86 6.914646 6.010012 7.819279
+May 2019 7.09 7.197546 6.191009 8.204084
+Jun 2019 7.10 7.218028 6.118995 8.317061
+Jul 2019 7.17 7.229171 6.044845 8.413497
+Aug 2019 7.19 7.141002 5.877126 8.404879
+Sep 2019 7.05 7.069871 5.731162 8.408579
+Oct 2019 7.01 6.967820 5.558248 8.377393
+Nov 2019 6.88 6.717092 5.239986 8.194198
+Dec 2019 6.98 6.588614 5.046966 8.130261
+[1] 0.1448003
+[1] 0.1473658
+     y81
+cerca        0        1
+    0 11.28542 11.47852
+    1 10.94550 11.07595
+[1] -0.06264893
+
+t test of coefficients:
+
+             Estimate Std. Error  t value  Pr(>|t|)    
+(Intercept) 11.285424   0.025152 448.6958 < 2.2e-16 ***
+y81          0.193094   0.040499   4.7679 2.843e-06 ***
+nearinc     -0.339923   0.062333  -5.4534 9.962e-08 ***
+y81:nearinc -0.062649   0.094665  -0.6618    0.5086    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+t test of coefficients:
+
+               Estimate  Std. Error t value  Pr(>|t|)    
+(Intercept)  7.6518e+00  5.2620e-01 14.5415 < 2.2e-16 ***
+y81          1.6207e-01  2.7234e-02  5.9510 7.199e-09 ***
+nearinc      3.2232e-02  6.3290e-02  0.5093 0.6109189    
+age         -8.3591e-03  1.5803e-03 -5.2895 2.322e-07 ***
+agesq        3.7635e-05  1.0509e-05  3.5812 0.0003969 ***
+lintst      -6.1448e-02  3.4988e-02 -1.7563 0.0800289 .  
+lland        9.9845e-02  3.2833e-02  3.0410 0.0025594 ** 
+larea        3.5077e-01  6.2051e-02  5.6530 3.579e-08 ***
+rooms        4.7334e-02  1.7153e-02  2.7596 0.0061314 ** 
+baths        9.4277e-02  2.8124e-02  3.3522 0.0009011 ***
+y81:nearinc -1.3151e-01  5.9903e-02 -2.1954 0.0288740 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+[1] 0.2459726 0.7325630
+  nearinc y81      age
+1       0   0 12.74797
+2       1   0 39.78571
+3       0   1  8.50000
+4       1   1 27.95000
+
+t test of coefficients:
+
+               Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept) -5.0629e-01  7.8554e-02  -6.4451 1.213e-10 ***
+inc          1.2446e-02  6.0030e-04  20.7337 < 2.2e-16 ***
+I(inc^2)    -6.1649e-05  5.0041e-06 -12.3195 < 2.2e-16 ***
+age          2.6506e-02  3.8235e-03   6.9325 4.411e-12 ***
+I(age^2)    -3.0527e-04  4.3753e-05  -6.9771 3.220e-12 ***
+male        -3.5328e-03  1.2052e-02  -0.2931    0.7694    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+[1] 0.02991717 0.69718990
+
+Call:
+glm(formula = fm, family = binomial, data = h)
+
+Coefficients:
+              Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -4.6450238  0.3883198 -11.962  < 2e-16 ***
+inc          0.0563231  0.0028505  19.759  < 2e-16 ***
+I(inc^2)    -0.0002857  0.0000225 -12.694  < 2e-16 ***
+age          0.1254953  0.0185970   6.748 1.50e-11 ***
+I(age^2)    -0.0014459  0.0002136  -6.770 1.28e-11 ***
+male        -0.0162523  0.0563891  -0.288    0.773    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 12423  on 9274  degrees of freedom
+Residual deviance: 11524  on 9269  degrees of freedom
+AIC: 11536
+
+Number of Fisher Scoring iterations: 4
+
+[1] 0.007068204
+     inc 
+98.57604 
+[1] 0.03202156
+Likelihood ratio test
+
+Model 1: e401k ~ inc + I(inc^2) + male
+Model 2: e401k ~ inc + I(inc^2) + age + I(age^2) + male
+  #Df  LogLik Df Chisq Pr(>Chisq)    
+1   4 -5785.5                        
+2   6 -5762.2  2 46.62  7.526e-11 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+[1] 0.07231883
+    pred
+real    0    1
+   0 1416  304
+   1  629  434
+    exactitud  sensibilidad especificidad 
+    0.6647503     0.4082785     0.8232558 
+    pred
+real    0    1
+   0 1106  614
+   1  395  668
+    exactitud  sensibilidad especificidad 
+    0.6374416     0.6284102     0.6430233 
+Area under the curve: 0.6855
+Oneway (individual) effect Within Model
+
+Call:
+plm(formula = hrsemp ~ d88 + d89 + grant + grant_1 + log(employ), 
+    data = j, model = "within", index = c("fcode", "year"))
+
+Unbalanced Panel: n = 135, T = 1-3, N = 390
+
+Residuals:
+     Min.   1st Qu.    Median   3rd Qu.      Max. 
+-49.00288  -3.40023   0.11928   3.65556  92.90708 
+
+Coefficients:
+            Estimate Std. Error t-value Pr(>|t|)    
+d88         -1.09868    1.98316 -0.5540   0.5801    
+d89          4.09005    2.48113  1.6485   0.1005    
+grant       34.22818    2.85844 11.9744   <2e-16 ***
+grant_1      0.50408    4.12733  0.1221   0.9029    
+log(employ) -0.17626    4.28793 -0.0411   0.9672    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Total Sum of Squares:    100180
+Residual Sum of Squares: 51004
+R-Squared:      0.49087
+Adj. R-Squared: 0.20779
+F-statistic: 48.2062 on 5 and 250 DF, p-value: < 2.22e-16
+                   bu        ma        WOE
+[10,21.7]   0.1256530 0.3304363 -0.9668898
+(21.7,33.3] 0.2075887 0.2774033 -0.2899139
+(33.3,50.2] 0.2966731 0.2195814  0.3009077
+(50.2,199]  0.3700852 0.1725789  0.7628787
+[1] 0.392114

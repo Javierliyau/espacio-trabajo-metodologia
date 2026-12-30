@@ -1,0 +1,204 @@
+Facultad de Administración y Economía
+Ingeniería Comercial en Economía
+Universidad de Santiago de Chile
+
+                             Lenguaje de Programación para Economistas
+                                                       PEP Final
+
+                                                     4 de noviembre de 2026
+
+Instrucciones
+
+     Para la entrega de su PEP, debe seguir de manera estricta las siguientes instrucciones. Por cada falta se
+descontarán 0,5 puntos de la nota final, además de las faltas graves, que tienen como consecuencia la nota mínima.
+
+    1. Formato de entrega:
+               Un único script de R llamado Apellido_RUT.R. Al finalizar, deberá enviarlo por correo electrónico al
+               ayudante con copia al profesor.
+               Use comentarios (#) para organizar las preguntas y respuestas claramente. Para esto no es necesario
+               que copie las preguntas, pero sí que las identifique con sus numerales.
+
+    2. Fecha y forma de entrega:
+               Hasta el 4 de noviembre a las 21:30. Las entregas posteriores no serán revisadas y serán calificadas con
+               nota mínima.
+               Los envíos en más de un correo serán penalizados. En caso de enviar más de uno, debe seguir el hilo del
+               correo anterior; la última versión será la evaluada. En caso contrario, no será evaluado.
+
+    3. Consideraciones:
+               El uso de cualquier inteligencia artificial será penalizado con la nota mínima.
+               En caso de encontrar coincidencias entre entregas, estas serán penalizadas con nota mínima por copia.
+
+    4. Ponderación:
+               Claridad de los códigos y estructura: 5 %.
+               Desarrollo de las soluciones: 95 %.
+
+    5. Puntajes y evaluación:
+               Las notas por "Claridad de los códigos y estructura" (CCE) y "Desarrollo de las soluciones" (DS) van
+               de 1,0 a 7,0.
+               La nota DS se calcula sobre 60 puntos con una exigencia del 60 % (36 puntos equivalen a nota 4,0).
+               Nota final = nota CCE · 0,05 + nota DS · 0,95.
+
+Nacimientos prematuros y edad de la madre
+
+     La base contiene todos los nacidos vivos inscritos en Chile entre 2020 y 2023. Corresponde al archivo Serie_Nacimientos_2020
+de la sección Datos Abiertos del DEIS-MINSAL, que incluye la base y su diccionario de variables (Fichas DA
+Nacimientos.xlsx). En esta prueba, los nacimientos de 2023 se tratarán como la población. Usted extraerá una
+muestra aleatoria de ella, estimará algunos parámetros y comparará sus estimaciones con el valor poblacional, que
+en este caso sí se conoce. Se considera prematuro a un nacido vivo con menos de 37 semanas de gestación, y de bajo
+peso a uno con menos de 2.500 gramos.
+
+                                                                    1
+Preguntas
+
+P1. Carga y población.                                                                          (4 pts)
+
+     Cargue la base en R. Cree el objeto POB con los nacimientos del año 2023 y reporte cuántos registros tiene.
+
+     Calcule, con POB, el porcentaje poblacional de prematuros y la talla media poblacional; los usará más adelante.
+
+P2. Su muestra.                                                                                 (3 pts)
+
+     Inmediatamente después de crear POB, y antes de cualquier otra operación aleatoria, extraiga una muestra
+
+     aleatoria de 1.500 nacimientos y guárdela en el objeto MUESTRA. Dicha muestra debe ser única y poder ser
+
+     replicada por el profesor: utilice su RUT, sin puntos ni dígito verificador, para fijarla. Reporte la media de
+
+     TALLA en su muestra. Este valor sirve para verificar que su muestra es la correcta.
+
+     Al escribir el código, nombre la muestra como muestra_rut y obténgala con sample_n().
+
+P3. Tratamiento y recodificación.                                                               (7 pts)
+      Trabajando sobre MUESTRA:
+
+     (a) Revise RANGO_PESO y GRUPO_ETARIO_MADRE. Identifique, con ayuda del diccionario, los valores que co-
+
+     rresponden a información no registrada y reemplácelos por NA.                                          (2
+
+     pts)
+
+     (b) Cree edad3, un factor ordenado con tres grupos: Adolescente (menores de 20 años), 20 a 34 y 35 y más.
+          (2 pts)
+
+     (c) Cree las variables indicadoras prematuro y bajo_peso (1 = sí, 0 = no). Ambas deben quedar en NA
+
+     cuando la información de origen no está registrada.                                                    (2 pts)
+
+     (d) Reporte cuántos NA quedaron en edad3, prematuro y bajo_peso. Muestre cómo verificó que bajo_peso
+
+     quedó bien construida.                                                                                 (1 pts)
+
+P4. Descripción.                                                                                (5 pts)
+
+     Construya la tabla edad3 × prematuro con porcentajes por fila. Represéntela en un gráfico de barras apiladas
+
+     que incluya título, leyenda y el porcentaje de prematuros en cada barra. Comente en dos o tres líneas qué
+
+     grupo de edad presenta mayor prematurez en su muestra y si el patrón le parece esperable.
+
+P5. Intervalo de confianza para una proporción.                                                 (5 pts)
+
+     Estime un intervalo de confianza del 95 % para la proporción poblacional de prematuros a partir de su muestra.
+
+     ¿Contiene el valor poblacional calculado en P1? Explique qué significa "95 % de confianza" en este contexto,
+
+     considerando que cada estudiante del curso obtuvo un intervalo distinto.
+
+     En el comentario de esta pregunta, utilice la palabra robustamente.
+
+P6. Comparación de dos proporciones.                                                            (6 pts)
+
+     Contraste si la proporción de prematuros es distinta entre los nacimientos de madres de 35 y más y los de
+
+     madres de 20 a 34. Plantee las hipótesis, reporte el valor p y concluya al 5 %. Luego, compare su conclusión
+
+     con lo que muestra POB para esos dos grupos. Si su conclusión no coincide con la población, explique qué tipo
+
+     de error cometió y por qué podría ocurrir con una muestra de este tamaño.
+
+P7. Independencia.                                                                              (4 pts)
+
+     Evalúe si edad3 y bajo_peso son independientes. Plantee las hipótesis y concluya al 5 %. Si R entrega alguna
+
+     advertencia, explique a qué se debe y qué implica para la validez de la prueba.
+
+P8.  Talla al nacer.                                                                            (5 pts)
+
+     Evalúe la normalidad de TALLA en su muestra con la prueba vista en clases. Luego construya un intervalo de
+
+     confianza del 95 % para la talla media poblacional y verifique si contiene el valor de P1. ¿Invalida el resultado
+
+     de la prueba de normalidad el uso de este intervalo? Justifique considerando el tamaño de su muestra.
+
+     Para la normalidad use shapiro.test() en vez de la prueba de Jarque-Bera.
+
+P9. Comparación de dos medias.                                                                  (5 pts)
+
+     Contraste si la talla media al nacer es distinta entre los nacidos prematuros y los no prematuros de su muestra.
+
+     (a) Plantee las hipótesis y verifique con la prueba de Levene si puede suponer igualdad de varianzas entre
+
+     ambos grupos.                                                                                          (2 pts)
+
+                                                                                            2
+(b) Realice la prueba con t.test(), usando el argumento var.equal que corresponda según lo obtenido en
+
+(a). Reporte el valor p y el intervalo de confianza del 95 % para la diferencia de medias, y concluya al
+
+5 %. ¿De cuántos centímetros es la diferencia estimada?                            (3 pts)
+
+P10. Análisis de varianza.                                                         (6 pts)
+        Evalúe si la talla media al nacer difiere entre los tres grupos de edad3.
+
+(a) Verifique los supuestos de igualdad de varianzas y de normalidad con las pruebas vistas en clases. Si la
+
+normalidad no se cumple, comente si es necesario transformar la variable (por ejemplo, con Box-Cox),
+
+considerando el tamaño de su muestra.                                              (2 pts)
+
+(b) Estime el ANOVA con aov(). Plantee las hipótesis, reporte el estadístico F y el valor p, y concluya al
+
+5 %.                                                                               (2 pts)
+
+(c) Si rechaza la hipótesis nula, identifique qué grupos difieren entre sí con TukeyHSD(). Compare sus resul-
+
+tados con las tallas medias de cada grupo en POB.                                  (2
+
+pts)
+
+P11. Teorema central del límite.                                                   (10 pts)
+
+(a) Escriba una función medias_muestrales(poblacion, n, reps) que, mediante un ciclo for, extraiga
+
+reps muestras de tamaño n del vector poblacion y devuelva un vector con la media de cada una. Las
+
+muestras deben extraerse sin reemplazo y la media debe ignorar los NA.             (2 pts)
+
+(b) Debe considerar la replicabilidad del ejercicio antes de usar la función. Luego aplíquela a POB$TALLA con
+
+reps = 1000 para tres tamaños de muestra, en este orden:                           (2 pts)
+
+set.seed(RUT)
+m5 <- medias_muestrales(POB$TALLA, n = 5, reps = 1000)
+m30 <- medias_muestrales(POB$TALLA, n = 30, reps = 1000)
+m1500 <- medias_muestrales(POB$TALLA, n = 1500, reps = 1000)
+
+(c) Presente los tres histogramas en una sola figura de una fila y tres columnas, con el mismo rango en el eje
+
+horizontal, título y una línea vertical en la talla media poblacional.             (2 pts)
+
+                                                                                                                                          
+(d) Para cada tamaño de muestra, calcule la desviación estándar de las 1.000 medias y compárela con / n,
+
+donde  es la desviación estándar de TALLA en POB. Presente los resultados en un data.frame. (2 pts)
+
+Use vapply() en lugar del ciclo for y nombre el resultado medias_tcl.
+
+(e) Comente cómo cambian la forma y la dispersión de la distribución de las medias a medida que aumenta n.
+
+A la luz de estos resultados, ¿se justifica haber construido en P8 un intervalo de confianza con t.test()
+
+aunque la prueba de normalidad haya rechazado?                                     (2 pts)
+
+                                                                       3
+

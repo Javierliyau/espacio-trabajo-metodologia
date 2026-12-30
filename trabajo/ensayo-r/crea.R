@@ -1,0 +1,6 @@
+suppressMessages({library(wooldridge);library(jsonlite)})
+s<-fromJSON("tasa_desempleo.json");d<-data.frame(fecha=s[,1],tasa=as.numeric(s[,2]));d<-subset(d,fecha>="2010-01-01"&fecha<="2019-12-01")
+write.csv(d,"datos/desempleo.csv",row.names=FALSE)
+write.csv(injury[,c("durat","ldurat","afchnge","highearn","male","married","age","lage","hosp","manuf","construc","ky","mi")],"datos/accidentes.csv",row.names=FALSE)
+write.csv(loanapp[,c("approve","white","obrat","loanprc","chist","pubrec","married")],"datos/creditos.csv",row.names=FALSE)
+write.csv(jtrain[,c("year","fcode","employ","hrsemp","grant","grant_1","d88","d89")],"datos/capacitacion.csv",row.names=FALSE)

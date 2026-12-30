@@ -1,0 +1,51 @@
+{'bt1': {'codex': 3, 'gemini': 2, 'nvidia': 2}, 'bt2': {'codex': 3, 'gemini': 2}, 'o1': {'codex': 3, 'gemini': 2}, 'o2': {'codex': 3, 'gemini': 2, 'nvidia': 1}}
+bt1 n 34 cayó 0.71 | IA 0.206 | todo 0,5: 0.250 | todo 0,3: 0.372 | tasa real 0.208 | mitad hacia 0,5: 0.216 | r 0.46 {'codex': np.float64(0.251), 'gemini': np.float64(0.178), 'nvidia': np.float64(0.23)}
+   IA 0-0.35: 9 claves, cayó 0.44
+   IA 0.35-0.65: 17 claves, cayó 0.71
+   IA 0.65-0.85: 6 claves, cayó 1.00
+   IA 0.85-1.01: 2 claves, cayó 1.00
+   peores: [('elegir', np.float64(0.15), 1), ('script', np.float64(0.16), 1), ('colas', np.float64(0.34), 1), ('secc', np.float64(0.35), 1), ('omit', np.float64(0.38), 1), ('rls', np.float64(0.4), 1), ('multi', np.float64(0.41), 1)]
+bt2 n 22 cayó 0.86 | IA 0.201 | todo 0,5: 0.250 | todo 0,3: 0.435 | tasa real 0.118 | mitad hacia 0,5: 0.212 | r 0.06 {'codex': np.float64(0.24), 'gemini': np.float64(0.179)}
+   IA 0-0.35: 2 claves, cayó 1.00
+   IA 0.35-0.65: 9 claves, cayó 0.78
+   IA 0.65-0.85: 9 claves, cayó 0.89
+   IA 0.85-1.01: 2 claves, cayó 1.00
+   peores: [('reco', np.float64(0.77), 0), ('semilla', np.float64(0.32), 1), ('anova', np.float64(0.32), 1), ('secc', np.float64(0.64), 0), ('comp', np.float64(0.37), 1), ('chi', np.float64(0.37), 1), ('norm', np.float64(0.41), 1)]
+
+formato
+r 0.46/0.45 | mixta 0.40/0.31 | escrita 0.14/0.25
+
+con_r
+serie 0.91/0.80 | acf 0.86/0.72 | adf 0.81/0.73 | pron 0.78/0.75 | ljung 0.76/0.59 | reco 0.72/0.49 | fe 0.64/0.54 | teoria 0.63/0.24 | desc 0.59/0.21 | did 0.59/0.46 | logit 0.54/0.45 | tend 0.52/0.40 | roc 0.46/0.40 | efpar 0.45/0.33 | haus 0.41/0.38 | rob 0.41/0.33 | matriz 0.39/0.35 | mano 0.36/0.24 | lr 0.29/0.16 | mpl 0.23/0.14 | woe 0.22/0.25 | score 0.19/0.27 | eca 0.17/0.15
+
+rasgos
+script 0.91/0.91 | datos 0.87/0.79 | chile 0.82/0.49 | indiv 0.79/0.35 | macro 0.76/0.53 | lab 0.60/0.42 | libro 0.56/0.30 | secc 0.51/0.33 | semilla 0.33/0.17 | slep 0.29/0.24 | elegir 0.25/0.14
+
+escrita
+correlo 0.92 | adf 0.77 | tabla 0.70 | amano 0.67 | pronos 0.66 | panel 0.66 | raices 0.65 | vf 0.60 | sarima 0.59 | did 0.58 | ljung 0.57 | momentos 0.55 | logit 0.50 | roc 0.43 | efpar 0.42 | mv 0.37 | eca 0.19 | woe 0.19 | score 0.17
+
+puntos {'series': np.float64(47.0), 'did_panel': np.float64(25.0), 'binaria': np.float64(16.0), 'scoring': np.float64(6.0), 'otros': np.float64(7.0)}
+
+ codex 
+  - Grafique la serie mensual chilena, describa su tendencia y estacionalidad y reserve los últimos meses para evaluar el pronóstico. 
+  - Aplique ADF a la serie de entrenamiento, enuncie la hipótesis nula, concluya al 5 % y justifique los órdenes de diferenciación regular y estacional. 
+  - Grafique la ACF y la PACF de la serie transformada e identifique órdenes AR y MA plausibles, incluidos los estacionales cuando corresponda. 
+  - Estime dos candidatos ARIMA o SARIMA con la misma transformación y diferenciación, compare sus AIC y aplique Ljung-Box a los residuos. 
+  - Pronostique los meses reservados, compare el RMSE de los candidatos con el de un modelo ingenuo y recomiende un modelo. 
+  - Con el panel de tránsito, estime el efecto del impuesto a la cerveza con efectos fijos de estado y año, y explique qué variación identifica el coefici 
+  - Estime un DiD para el cambio de política indicado, interprete el coeficiente en sus unidades y discuta el supuesto de tendencias paralelas. 
+  - Estime un logit de participación laboral y calcule e interprete el efecto marginal promedio de tener hijos pequeños. 
+  - Con el umbral indicado, construya la matriz de confusión, calcule sensibilidad y especificidad, e interprete el AUC. 
+  - A partir de la tabla de buenos y malos pagadores, calcule el WOE de cada tramo y el IV de la variable e interprete su capacidad de discriminación.
+
+ gemini 
+  - Cargar la base macroeconómica chilena entregada (ej. IMACEC o Desempleo), transformar la serie a logaritmo y graficar evaluando presencia de tendencia 
+  - Ejecutar las pruebas de raíz unitaria ADF y KPSS sobre la serie en niveles y en diferencias; justificar el orden de integración d/D necesario para log 
+  - Graficar los autocorrelogramas ACF y PACF de la serie transformada e identificar preliminarmente tres modelos candidatos ARIMA/SARIMA justificando las 
+  - Estimar los modelos candidatos en R, construir una tabla comparativa con AIC, BIC, RMSE y MAPE, y seleccionar la mejor especificación explicando el cr 
+  - Realizar el diagnóstico de residuos del modelo seleccionado mediante la prueba de Ljung-Box y gráficos ACF de los residuos para confirmar la ausencia  
+  - Generar el pronóstico fuera de muestra para los próximos 6 períodos con sus respectivos intervalos de confianza al 95% y graficar los resultados junto 
+  - Utilizando la base de datos en panel entregada (ej. Fatalities o SLEP), estimar una regresión con Efectos Fijos (FE) y otra en Primeras Diferencias (F 
+  - Realizar la prueba de Hausman para comparar el modelo de Efectos Aleatorios contra Efectos Fijos y justificar teórica y empíricamente cuál especificac 
+  - Estimar un modelo Logit para la variable de decisión/evento dada, reportar los efectos marginales en el promedio e interpretar la curva ROC y su área  
+  - Redactar una síntesis ejecutiva de un máximo de 150 palabras integrando las conclusiones empíricas del modelo de series de tiempo y de panel, con reco

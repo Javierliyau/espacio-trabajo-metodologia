@@ -1,36 +1,33 @@
 ---
 tema: pep-2-series-de-tiempo-arima
-fecha: 2026-12-30 10:31
-resumen: (auto, antes de compactar) ultimo pedido: [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa
+fecha: 2026-12-30 10:47
+resumen: (auto, fin de sesion) ultimo pedido: [Request interrupted by user]
 ---
-Handoff automatico de la sesion `ab6dbddf-78d9-455f-af6a-15041a4420fa` («PEP 2 series de tiempo ARIMA»), 128 llamadas, contexto final 167.1k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
+Handoff automatico de la sesion `ab6dbddf-78d9-455f-af6a-15041a4420fa` («PEP 2 series de tiempo ARIMA»), 151 llamadas, contexto final 157.9k. Es mecanico: no interpreta decisiones. Si existe un handoff manual del mismo tema, manda ese.
 
 ## Ultimos pedidos del usuario
-- [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\4.png]
-- [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\5.png]
-- [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\6.png]
-- [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\7.png]
 - [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\8.png]
 - [Image: source: C:\Users\javie\AppData\Local\Temp\claude\b9acf2325d42854e\ab6dbddf-78d9-455f-af6a-15041a4420fa\images\9.png]
+- No llegó el taller de programación que valió nota de control. Ese fue este semestre, creo que fue el primavera 2026. Y son todas esas imágenes que mandé. Ese fue, creo que, su primer taller este semestre. El segundo no lo tengo. Que son notas de control en el ramo de programación.
+- Tema: econometria-pep2 (si viene vacío, deduce un tema corto en minúsculas-con-guiones). / 1. Si hay cambios a medio aplicar en archivos del proyecto, termínalos o anótalos como pendientes. Los datos van a sus archivos canónicos; el handoff solo apunta a ellos. / 2. Escribe `.claude/handoffs/<AAAA-M
+- Ya, entonces, ¿cómo crees tú que va a ser la PEP 2 de programación?
+- [Request interrupted by user]
 
 ## Archivos creados o editados (leer primero los relevantes, por rango)
 - (ninguno)
 
 ## Ultima respuesta de Claude (recortada)
 
-**La PEP 2 de Econometría será online y el taller de mañana ya no lleva nota.** Si no te acomoda el jueves, tienes hasta **hoy a las 12:00** para objetar; si nadie lo hace, queda confirmado.
+Entiendo que preguntas por la PEP 2 de Econometría II si sale en formato de programación. Me la imagino así:
 
-- **PEP 2:** entra toda la materia, de 08:00 a 11:30. Pfeng escribió «jueves 8/enero», pero en 2027 el jueves es **7**. Lo leo como jueves 7, porque da el viernes como alternativa. Revísalo cuando confirme.
-- **Taller de mañana:** se hace igual, pero sin nota y sin enviar. Úsalo como ensayo y guarda tu propio código.
-- **Nota de la PEP 1:** llega hoy o mañana. Pégala aquí y calculo cuánto necesitas en la PEP 2.
+**Formato**
+- Un enunciado con una o dos bases de datos, probablemente chilenas, y entre 8 y 12 preguntas cortas.
+- Entregas un solo script de R, tipo `Apellido_RUT.R`, por correo y antes de las 11:30.
+- El código valdría poco, 5 a 10 %. **Casi todo el puntaje estaría en lo que escribes:** hipótesis, valor *p*, conclusión al 5 % y dos o tres líneas de interpretación.
 
-**Te recomiendo no objetar**
-- **A favor:** el jueves tienes 3 horas y media. El viernes sería en su bloque, que normalmente dura 80 minutos. Además, te queda libre el viernes para Macro, que es el lunes 11.
-- **En contra:** pierdes un día, y a las 11:25 presentas la minuta del Taller de Comunicación. Conviene rendir en la facultad o cerca y entregar a las 11:00.
-
-**Qué cambia al ser online**
-
-El correo no dice si es en R o a mano, si puedes usar apuntes ni cómo se entrega. En Econometría I, lo que Pfeng tomó para la casa fue en R, con datos chilenos y entregando el código. Por eso ajusté el plan:
-- **Hoy, 13:50:** la práctica de series en R sigue igual.
-- **Domingo 3:** agregué 35 minutos con el laboratorio de la ayudantía 5, que cubre diferencias en diferencias, efectos fijos, logit y ROC. Lo probé y corre bien en tu computador.
-- **Miércoles 6:** simulacro 2, corrección y repa
+**Preguntas, en el orden que espero**
+1. **Series (cerca de 45 puntos):**
+   - cargar una serie mensual, graficarla y describirla;
+   - probar si es estacionaria y diferenciar;
+   - leer la ACF y la PACF;
+   - comparar dos o tres mod

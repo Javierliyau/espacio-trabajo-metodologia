@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correlo": 0.89,
+  "adf": 0.63,
+  "amano": 0.65,
+  "pronos": 0.56,
+  "tabla": 0.59,
+  "ljung": 0.42,
+  "sarima": 0.43,
+  "raices": 0.61,
+  "momentos": 0.46,
+  "panel": 0.49,
+  "did": 0.44,
+  "logit": 0.39,
+  "efpar": 0.26,
+  "mv": 0.32,
+  "roc": 0.27,
+  "woe": 0.12,
+  "score": 0.13,
+  "eca": 0.13,
+  "vf": 0.47,
+  "c_intqrt": 0.34,
+  "c_desemp": 0.38,
+  "c_imacec": 0.24,
+  "c_kielmc": 0.09,
+  "c_mroz": 0.12,
+  "c_fatal": 0.26,
+  "c_card": 0.07,
+  "c_spector": 0.1,
+  "c_slep": 0.19,
+  "c_german": 0.07,
+  "c_injury": 0.05
+ },
+ "puntos": {
+  "series": 55,
+  "did_panel": 17,
+  "binaria_roc_mv": 16,
+  "scoring": 3,
+  "experimentos": 2,
+  "vf_teoria": 7
+ },
+ "ejercicios": [
+  "Identifique procesos plausibles a partir de gráficos ACF y PACF y justifique su respuesta con el patrón de rezagos.",
+  "Diferencie una serie corta, calcule la ACF de rezago 1 y su banda, y pronostique dos períodos con un AR(1) dado.",
+  "Interprete una salida ADF con los valores críticos dados, elija entre candidatos ARIMA de igual diferenciación y evalúe los residuos con Ljung-Box.",
+  "Con una salida de panel, interprete el coeficiente de efectos fijos y use la prueba de Hausman para decidir entre efectos fijos y aleatorios.",
+  "A partir de una salida logit, calcule e interprete una probabilidad predicha y el cambio discreto asociado a una variable binaria."
+ ],
+ "razon": "El anuncio explícito y la guía a mano son las señales más directas. El video y el taller respaldan selección y diagnóstico. Con cuatro o cinco ejercicios, varios contenidos de series pueden compartir un enunciado, mientras panel, DiD y respuesta binaria compiten por espacio. La coincidencia previa con el simulacro pesa menos hasta que aparezca el nuevo.",
+ "_pie": "spacio. La coincidencia previa con el simulacro pesa menos hasta que aparezca el nuevo.\"\n}\n\n---\n[codex/gpt-6.2-sol] 2,757 tokens · $0.00 (cuota ChatGPT, no API)"
+}

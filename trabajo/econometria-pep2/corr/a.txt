@@ -1,0 +1,181 @@
+Aviso:
+package 'forecast' was built under R version 4.5.3 
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Aviso:
+package 'tseries' was built under R version 4.5.3 
+Aviso:
+package 'urca' was built under R version 4.5.3 
+Cargando paquete requerido: zoo
+
+Adjuntando el paquete: 'zoo'
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Avisos:
+1: package 'lmtest' was built under R version 4.5.3 
+2: package 'zoo' was built under R version 4.5.3 
+
+	Augmented Dickey-Fuller Test
+
+data:  tr
+Dickey-Fuller = -1.9931, Lag order = 6, p-value = 0.5789
+alternative hypothesis: stationary
+
+
+	KPSS Test for Trend Stationarity
+
+data:  tr
+KPSS Trend = 0.43144, Truncation lag parameter = 5, p-value = 0.01
+
+Aviso:
+In kpss.test(tr, null = "Trend") : p-value smaller than printed p-value
+
+############################################### 
+# Augmented Dickey-Fuller Test Unit Root Test # 
+############################################### 
+
+Test regression trend 
+
+
+Call:
+lm(formula = z.diff ~ z.lag.1 + 1 + tt + z.diff.lag)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.028627 -0.007102 -0.000566  0.007175  0.041124 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   0.1443249  0.1193949   1.209 0.228030    
+z.lag.1      -0.0374958  0.0323060  -1.161 0.247039    
+tt            0.0001209  0.0001112   1.088 0.277840    
+z.diff.lag1  -0.3287699  0.0698869  -4.704 4.49e-06 ***
+z.diff.lag2  -0.0760431  0.0723380  -1.051 0.294306    
+z.diff.lag3   0.1651477  0.0715391   2.308 0.021896 *  
+z.diff.lag4   0.0433132  0.0719135   0.602 0.547595    
+z.diff.lag5   0.0932714  0.0718516   1.298 0.195602    
+z.diff.lag6   0.0125023  0.0723814   0.173 0.863023    
+z.diff.lag7  -0.1269810  0.0717143  -1.771 0.077997 .  
+z.diff.lag8  -0.1538103  0.0705702  -2.180 0.030349 *  
+z.diff.lag9  -0.0586827  0.0696624  -0.842 0.400482    
+z.diff.lag10 -0.0265177  0.0668322  -0.397 0.691913    
+z.diff.lag11 -0.0332104  0.0666243  -0.498 0.618646    
+z.diff.lag12  0.5024544  0.0655470   7.666 5.58e-13 ***
+z.diff.lag13  0.2418891  0.0677879   3.568 0.000441 ***
+z.diff.lag14 -0.0172465  0.0698924  -0.247 0.805325    
+z.diff.lag15 -0.2270715  0.0702714  -3.231 0.001420 ** 
+z.diff.lag16 -0.1255320  0.0717699  -1.749 0.081664 .  
+z.diff.lag17 -0.1415167  0.0706755  -2.002 0.046470 *  
+z.diff.lag18 -0.0785594  0.0701046  -1.121 0.263674    
+z.diff.lag19  0.0529916  0.0701185   0.756 0.450608    
+z.diff.lag20  0.0748746  0.0701197   1.068 0.286771    
+z.diff.lag21 -0.0320646  0.0702433  -0.456 0.648493    
+z.diff.lag22 -0.0995648  0.0701878  -1.419 0.157440    
+z.diff.lag23 -0.0706203  0.0700092  -1.009 0.314208    
+z.diff.lag24  0.3736248  0.0644206   5.800 2.28e-08 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.01131 on 221 degrees of freedom
+Multiple R-squared:  0.9582,	Adjusted R-squared:  0.9533 
+F-statistic: 194.8 on 26 and 221 DF,  p-value: < 2.2e-16
+
+
+Value of test-statistic is: -1.1606 3.03 0.9355 
+
+Critical values for test statistics: 
+      1pct  5pct 10pct
+tau3 -3.98 -3.42 -3.13
+phi2  6.15  4.71  4.05
+phi3  8.34  6.30  5.36
+
+
+	Augmented Dickey-Fuller Test
+
+data:  d1
+Dickey-Fuller = -8.4592, Lag order = 6, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(d1) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  d1
+KPSS Level = 0.044646, Truncation lag parameter = 5, p-value = 0.1
+
+Aviso:
+In kpss.test(d1) : p-value greater than printed p-value
+
+	Augmented Dickey-Fuller Test
+
+data:  d1s
+Dickey-Fuller = -5.1519, Lag order = 6, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(d1s) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  d1s
+KPSS Level = 0.023129, Truncation lag parameter = 5, p-value = 0.1
+
+Aviso:
+In kpss.test(d1s) : p-value greater than printed p-value
+           modelo    AIC    BIC LB     p_max  RMSE  MAPE
+ (1,1,2)(0,0,0)12 -919.2 -904.8  0 1.237e-01 6.310 4.979
+ (2,1,2)(0,0,0)12 -917.4 -899.4  0 6.792e-01 6.304 4.976
+ (2,1,1)(0,0,0)12 -910.5 -896.1  0 2.888e-03 6.205 4.934
+ (0,1,2)(0,0,0)12 -908.2 -897.4  0 4.925e-05 6.264 4.975
+ (1,1,1)(0,0,0)12 -904.1 -893.3  0 5.032e-04 6.248 4.956
+ (0,1,1)(0,0,0)12 -894.0 -886.8  0 5.399e-54 6.292 4.973
+ (2,1,0)(0,0,0)12 -872.3 -861.5  0 2.963e-06 7.746 6.422
+ (1,1,0)(0,0,0)12 -853.3 -846.1  0 1.079e-05 7.630 6.280
+ (0,1,0)(0,0,0)12 -836.6 -833.0  0        NA 8.276 6.914
+           modelo   AIC   BIC      LB     p_max  RMSE  MAPE
+ (1,1,2)(0,1,1)12 -1603 -1585 0.25608 5.832e-06 1.959 1.782
+ (2,1,2)(0,1,1)12 -1602 -1580 0.39892 1.001e-01 1.381 1.218
+ (1,1,2)(1,1,1)12 -1601 -1580 0.26420 4.954e-01 2.060 1.875
+ (2,1,1)(0,1,1)12 -1601 -1583 0.31369 1.188e-02 1.337 1.177
+ (2,1,2)(1,1,1)12 -1600 -1575 0.39506 5.888e-01 1.449 1.272
+ (2,1,1)(1,1,1)12 -1600 -1578 0.32527 5.453e-01 1.409 1.236
+ (2,1,0)(0,1,1)12 -1599 -1585 0.11227 8.641e-03 1.295 1.141
+ (0,1,2)(0,1,1)12 -1597 -1583 0.09177 4.522e-02 1.396 1.229
+ (2,1,0)(1,1,1)12 -1597 -1580 0.12862 5.139e-01 1.370 1.204
+ (0,1,1)(0,1,1)12 -1596 -1585 0.05125 1.269e-10 1.300 1.142
+
+z test of coefficients:
+
+      Estimate Std. Error  z value  Pr(>|z|)    
+ar1  -0.382597   0.061344  -6.2369 4.462e-10 ***
+ar2  -0.162035   0.061705  -2.6260  0.008641 ** 
+sma1 -0.641795   0.049848 -12.8751 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+	Ljung-Box test
+
+data:  Residuals from ARIMA(2,1,0)(0,1,1)[12]
+Q* = 29.073, df = 21, p-value = 0.1123
+
+Model df: 3.   Total lags used: 24
+
+         pronostico bajo95 alto95
+Oct 2019      103.7  101.5  106.0
+Nov 2019      107.3  104.6  110.0
+Dec 2019      111.1  108.0  114.3
+Jan 2020      100.9   97.8  104.2
+Feb 2020       96.6   93.3  100.0
+Mar 2020      109.3  105.3  113.4
+Apr 2020      105.8  101.7  110.0
+May 2020      105.6  101.3  110.1
+Jun 2020      102.2   97.8  106.9
+Jul 2020       98.4   94.0  103.1
+Aug 2020      103.2   98.4  108.4
+Sep 2020       99.6   94.7  104.8

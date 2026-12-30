@@ -1,0 +1,160 @@
+Guía series de tiempo
+
+La serie (desempleo ficticio, en %)
+
+Mes t 1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Yt
+
+8,0 8,4 8,2 8,9 9,1
+
+8,8 9,3 9,6
+
+Tabla de trabajo
+La media de los cambios es μ = 1,6 / 7 = 0,2286. Las filas ya vienen calculadas, salvo la fila t = 6, que completa cada uno. Las sumas de abajo sirven para comprobar tu fila.
+
+t
+
+Yt
+
+1
+
+8,0
+
+2
+
+8,4
+
+3
+
+8,2
+
+4
+
+8,9
+
+5
+
+9,1
+
+6
+
+8,8
+
+7
+
+9,3
+
+8
+
+9,6
+
+Suma
+
+ΔYt = Yt − Yt−1 ΔYt − μ (ΔYt − μ)² (ΔYt − μ)(ΔYt−1 − μ)
+
+—
+
+—
+
+—
+
+—
+
+0,4
+
+0,171 0,029
+
+—
+
+−0,2
+
+−0,429 0,184
+
+−0,073
+
+0,7
+
+0,471 0,222
+
+−0,202
+
+0,2
+
+−0,029 0,001
+
+−0,013
+
+?
+
+?
+
+?
+
+?
+
+0,5
+
+0,271 0,074
+
+−0,143
+
+0,3
+
+0,071 0,005
+
+0,019
+
+1,6
+
+0
+
+0,794
+
+−0,398
+
+Paso 1: ¿Se comporta igual en todo el tiempo?
+estacionariedad débil. 1. Mira el gráfico de la serie, que se proyecta en pantalla. ¿Sube, baja o se mantiene? 2. Calcula la media de los primeros 4 meses y la media de los últimos 4. ¿Son parecidas? 3. Según tu respuesta, ¿la media es constante? ¿Es esta serie estacionaria? ¿Qué condición falla?
+Paso 2: Arreglarla diferenciando
+diferenciación.
+
+1 / 3
+
+1. La tabla ya trae los cambios de todos los meses, menos el del mes 6. Calcula ΔY6 = Y6 − Y5 y escríbelo en su fila.
+2. Mira el gráfico de los cambios, que se proyecta en pantalla. ¿Siguen subiendo o ahora oscilan alrededor de un nivel?
+3. ¿Cuántos datos tenemos ahora? ¿Por qué perdimos uno?
+Paso 3: El centro y la dispersión de los cambios
+1. La media de los cambios es μ = suma de ΔYt / 7 = 1,6 / 7 = 0,2286 . Comprueba que con tu ΔY6 la suma de los cambios da 1,6.
+2. Completa la columna ΔYt − μ de la fila 6. 3. Eleva esa desviación al cuadrado y escríbela. Compara con la suma de la tabla: ¿cuadra
+con 0,794? 4. Pista de control: la suma de los cambios debe ser igual a Y8 − Y1 . ¿Se cumple?
+Paso 4: ¿El cambio de hoy se parece al de ayer? (ACF)
+ACF. 1. Multiplica la desviación del mes 6 por la del mes 5 y llena la última celda de la fila 6. Compara con la suma de la tabla (−0,398): ¿coincide? 2. Calcula r1 = suma de productos / suma de cuadrados . 3. Calcula la banda de significancia ±1,96 / √7 . ¿ r1 cae dentro o fuera? 4. Interpreta con tus palabras: ¿cuando el cambio de un mes es alto, el siguiente tiende a ser alto o bajo? 5. Con solo 7 datos, ¿qué tan seguros estamos de este resultado?
+Paso 5: Ajustar el AR(1)
+AR(1). 1. En un AR(1), la autocorrelación del rezago 1 es igual a φ. ¿Cuánto vale entonces φ̂ ? 2. Calcula la raíz del polinomio 1 − φz = 0 , o sea z = 1/φ . ¿Cuál es su módulo? 3. ¿Es estacionario el modelo? ¿Por qué? 4. Escribe la ecuación del modelo para los cambios: ΔYt − μ = φ(ΔYt−1 − μ) + εt .
+Paso 6: Predecir
+pronóstico con AR(1).
+2 / 3
+
+1. Predice el cambio del mes 9: Δ̂9 = μ + φ(Δ8 − μ) . Usa Δ8 = 0,3 . 2. Reconstruye el nivel del mes 9: Ŷ9 = Y8 + Δ̂9 . 3. Predice el cambio del mes 10 usando la predicción del mes 9 en lugar del dato real, y
+reconstruye Ŷ10 . 4. ¿Hacia dónde tiende el cambio predicho cuando avanzamos más meses?
+Paso 7: ¿Predijo bien?
+MSE y MAE. El profesor revela los datos reales: Y9 = 9,9 y Y10 = 10,1.
+1. Calcula el error de cada mes: real − predicho . 2. Calcula el MAE y el MSE del modelo. 3. Compara con un modelo ingenuo que dice “el próximo mes es igual al último” (predice
+9,6 para los dos meses). Calcula su MAE. 4. ¿Cuál predice mejor, el AR(1) o el ingenuo?
+3 / 3
+
+

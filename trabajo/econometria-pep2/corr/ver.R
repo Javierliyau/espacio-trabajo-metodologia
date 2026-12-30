@@ -1,0 +1,7 @@
+library(wooldridge)
+l<-subset(loanapp,!is.na(white)&!is.na(approve));m<-lm(approve~white+hrat+obrat+loanprc+unem+male+married+dep+sch+cosign+chist+pubrec+mortlat1+mortlat2+vr,l)
+print(round(summary(m)$coef["white",],3));print(table(l$white,l$approve))
+i<-subset(injury,mi==1);print(aggregate(ldurat~highearn+afchnge,i,mean),digits=4);a<-lm(ldurat~afchnge*highearn,i);print(round(summary(a)$coef,3));cat(nobs(a),summary(a)$r.squared,confint(a)[4,],"\n")
+k<-lm(ldurat~afchnge*highearn,subset(injury,ky==1));print(round(summary(k)$coef[4,],3));cat(nobs(k),"\n")
+d<-crime2;p<-lm(crmrte~d87+unem,d);print(round(summary(p)$coef,3));f<-lm(ccrmrte~cunem,d);print(round(summary(f)$coef,3));print(round(confint(f),2))
+u<-lm(unem~unem_1,subset(phillips,year<=1996));print(round(summary(u)$coef,3));cat(nobs(u),summary(u)$sigma,"\n")

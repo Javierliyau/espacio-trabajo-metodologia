@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.55,
+  "logit": 0.93,
+  "efpar": 0.89,
+  "mv": 0.38,
+  "matriz": 0.78,
+  "roc": 0.52,
+  "woe": 0.77,
+  "score": 0.65,
+  "eca": 0.28,
+  "did": 0.89,
+  "vf": 0.34,
+  "c_kielmc": 0.28,
+  "c_mroz": 0.25,
+  "c_spector": 0.39,
+  "c_card": 0.22,
+  "c_german": 0.31,
+  "c_slep": 0.29
+ },
+ "razon": "Cuatro ejercicios plausibles agrupan logit y efectos parciales, clasificación y ROC, scoring y DiD. Las señales directas favorecen el cambio de una dummy, la matriz, WOE y el cálculo con medias. El simulacro respalda verosimilitud, aunque recibió poca atención en clase. Los casos exactos compiten con ejemplos adaptados y datos nuevos.",
+ "_pie": "ca atención en clase. Los casos exactos compiten con ejemplos adaptados y datos nuevos.\"\n}\n\n---\n[codex/gpt-6.2-sol] 3,769 tokens · $0.00 (cuota ChatGPT, no API)"
+}

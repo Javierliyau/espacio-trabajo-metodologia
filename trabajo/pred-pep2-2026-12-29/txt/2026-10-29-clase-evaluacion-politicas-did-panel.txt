@@ -1,0 +1,1366 @@
+#Economı´aUSACH
+
+Econometr´ıa II
+Introduccio´n al an´alisis de pol´ıtica econo´mica con datos longitudinales
+Brian Pfeng Ibacache Departamento de Econom´ıa, USACH 29 de octubre de 2026
+
+Agenda
+
+Experimentos y cuasi-experimentos naturales
+
+Motivacioˊ n
+
+Resultados potenciales y efecto causal promedio
+
+Amenazas a la validez de los experimentos
+
+Validez interna
+
+Validez externa
+
+Estimaciones experimentales del efecto de reducir el taman˜o de los cursos
+
+Disen˜o experimental y datos (STAR)
+
+Anaˊlisis de los datos STAR
+
+Cuasi-experimentos
+
+Tipos de cuasi-experimentos
+
+Estimador de diferencias en diferencias (DID)
+
+Ejemplo con datos simulados
+
+DID con datos reales
+
+Salario mˊınimo y empleo (Card y Krueger, 1994)
+
+Incinerador y precio de las viviendas (KIELMC)
+
+Datos de panel
+
+De DID a datos de panel
+
+Introduccioˊn a datos de panel
+
+Ejemplo: muertes de traˊnsito e impuesto a la cerveza
+
+Datos de panel con dos perˊıodos
+
+Regresioˊn de efectos ﬁjos
+
+Modelo de efectos ﬁjos
+
+Estimacioˊn e inferencia
+
+Aplicacioˊn: muertes de traˊnsito
+
+Regresioˊn de efectos ﬁjos temporales
+
+Supuestos y errores estaˊndar
+
+Aplicacioˊn con controles: leyes sobre conduccioˊn en estado de ebriedad
+
+2
+
+Regresioˊn de efectos aleatorios
+
+Estructura
+Experimentos y cuasi-experimentos naturales Motivacioˊ n Resultados potenciales y efecto causal promedio
+Amenazas a la validez de los experimentos Validez interna Validez externa
+Estimaciones experimentales del efecto de reducir el taman˜o de los cursos
+Disen˜o experimental y datos (STAR) Anaˊlisis de los datos STAR Cuasi-experimentos Tipos de cuasi-experimentos Estimador de diferencias en diferencias (DID) Ejemplo con datos simulados DID con datos reales Salario mˊınimo y empleo (Card y Krueger, 1994) Incinerador y precio de las viviendas (KIELMC) Datos de panel De DID a datos de panel Introduccioˊn a datos de panel Ejemplo: muertes de traˊnsito e impuesto a la cerveza Datos de panel con dos perˊıodos
+
+Regresioˊn de efectos ﬁjos Modelo de efectos ﬁjos Estimacioˊn e inferencia Aplicacioˊn: muertes de traˊnsito Regresioˊn de efectos ﬁjos temporales Supuestos y errores estaˊndar Aplicacioˊn con controles: leyes sobre conduccioˊn en estado de ebriedad
+Regresioˊn de efectos aleatorios Supuesto de efectos aleatorios Modelo de efectos aleatorios Mˊınimos cuadrados generalizados Aplicacioˊn: efectos aleatorios y prueba de Hausman
+Comparacioˊn de modelos Efectos ﬁjos versus primeras diferencias Efectos ﬁjos versus efectos aleatorios Aplicacioˊn: efectos ﬁjos versus primeras diferencias con T = 7
+Sˊıntesis Referencias
+3
+
+Experimentos y cuasi-experimentos naturales
+■ El objetivo es analizar las herramientas estadˊısticas que se aplican habitualmente en la evaluacioˊn de programas, donde el intereˊs radica en medir los efectos causales de programas, polˊıticas u otras intervenciones.
+■ Un disen˜o de investigacioˊn oˊptimo para este propoˊsito es lo que los estadˊısticos llaman un experimento controlado aleatorio ideal.
+■ La idea baˊsica es asignar sujetos aleatoriamente a dos grupos diferentes, uno que recibe el tratamiento (grupo de tratamiento) y otro que no (grupo de control), y comparar los resultados de ambos grupos para obtener una estimacioˊn del efecto promedio del tratamiento.
+4
+
+Datos experimentales versus datos observacionales
+■ Los datos experimentales son fundamentalmente diferentes de los datos observacionales. ▶ Por ejemplo, se podrˊıa usar un experimento controlado aleatorio para medir cuaˊnto diﬁere el desempen˜o de los estudiantes en una prueba estandarizada entre dos cursos: uno con una proporcioˊn de estudiantes por profesor “regular” y otro con menos estudiantes. ▶ Los datos producidos por tal experimento seraˊn diferentes de los obtenidos en un corte transversal sobre el desempen˜o de los estudiantes, donde el taman˜o del curso no se asigna al azar, sino que es el resultado de una decisioˊn econoˊmica en la que se equilibran objetivos educativos y presupuestarios.
+5
+
+Limitaciones de los experimentos en econom´ıa
+■ Para los economistas, los experimentos controlados aleatorios a menudo son difˊıciles o incluso imposibles de implementar. ▶ Por razones eˊticas, morales y legales, es praˊcticamente imposible que el duen˜o de una empresa estime el efecto causal del estreˊs psicoloˊgico sobre la productividad de sus trabajadores mediante un experimento en el que los trabajadores se asignan aleatoriamente a un grupo de tratamiento (bajo presioˊn de tiempo) o a un grupo de control (en condiciones regulares), idealmente sin saber que participan en un experimento.
+6
+
+Cuasi-experimentos o experimentos naturales
+■ Sin embargo, a veces las circunstancias externas producen lo que se llama un cuasi-experimento o experimento natural.
+■ Esta aleatoriedad “como si” permite estimar efectos causales de intereˊs para los economistas, con herramientas muy similares a las vaˊlidas para experimentos controlados aleatorios ideales.
+■ Estas herramientas se basan en gran medida en la teorˊıa de la regresioˊn muˊltiple y tambieˊn en la regresioˊn con variables instrumentales (VI).
+■ Revisaremos los aspectos centrales de estos meˊtodos.
+7
+
+Resultados potenciales y efecto causal promedio
+■ Un resultado potencial es el resultado para un individuo bajo un tratamiento potencial. ■ Para ese individuo, el efecto causal del tratamiento es la diferencia entre el resultado potencial
+si recibe el tratamiento y el resultado potencial si no lo recibe. ■ Dado que este efecto causal puede ser distinto entre individuos, y que no es posible medirlo
+para un solo individuo, el intereˊs estaˊ en el efecto causal promedio del tratamiento, tambieˊn denominado efecto promedio del tratamiento.
+8
+
+Experimento controlado aleatorio ideal
+En un experimento controlado aleatorio ideal se cumplen las siguientes condiciones: 1. Los sujetos se seleccionan al azar de la poblacioˊn. 2. Los sujetos se asignan aleatoriamente al grupo de tratamiento o de control. ■ La condicioˊn 1 garantiza que los resultados potenciales de los sujetos se extraigan aleatoriamente de la misma distribucioˊn, de modo que el valor esperado del efecto causal en la muestra sea igual al efecto causal promedio en la poblacioˊn. ■ La condicioˊn 2 asegura que la recepcioˊn del tratamiento sea independiente de los resultados potenciales de los sujetos.
+Consecuencia
+Si se cumplen ambas condiciones, el efecto causal esperado es el resultado esperado en el grupo de tratamiento menos el resultado esperado en el grupo de control.
+9
+
+El estimador de diferencias
+
+■ Usando esperanzas condicionales:
+
+Efecto causal promedio = E (Yi | Xi = 1) − E (Yi | Xi = 0),
+
+(1)
+
+donde Xi es un indicador binario de tratamiento.
+■ El efecto causal promedio se puede estimar con el estimador de diferencias, que no es maˊs que el estimador MCO de β1 en el modelo de regresioˊn simple
+
+Yi = β0 + β1Xi + ui , i = 1, . . . , n,
+
+(2)
+
+donde la asignacioˊn aleatoria asegura que E (ui | Xi ) = 0.
+
+10
+
+Estimador de diferencias con regresores adicionales
+
+■ El estimador MCO de β1 en el modelo
+
+Yi = β0 + β1Xi + β2W1i + · · · + β1+r Wri + ui , i = 1, . . . , n,
+
+(3)
+
+con regresores adicionales W1, . . . , Wr , se llama estimador de diferencias con regresores adicionales.
+■ Se supone que el tratamiento Xi se asigna aleatoriamente, de modo que es independiente de las caracterˊısticas pretratamiento Wi .
+
+Independencia en media condicional
+
+E (ui | Xi , Wi ) = E (ui | Wi ),
+
+(4)
+
+es decir, la esperanza condicional del error ui , dados el indicador de tratamiento Xi y las caracterˊısticas pretratamiento Wi , no depende de Xi (aunque sˊı puede depender de Wi ).
+
+11
+
+Propiedades del estimador de diferencias con regresores adicionales
+■ La independencia en media condicional (4) reemplaza el primer supuesto de mˊınimos cuadrados y, por lo tanto, asegura que el estimador de β1 (el efecto del tratamiento) sea insesgado.
+■ Como no se exige E (ui | Wi ) = 0, los coeﬁcientes de los regresores W no tienen, en general, interpretacioˊn causal: pueden capturar el efecto de variables omitidas correlacionadas con W .
+■ El estimador de diferencias con regresores adicionales (3) es maˊs eﬁciente que el estimador de diferencias (2) si los regresores adicionales explican parte de la variacioˊn de Yi .
+12
+
+Amenazas a la validez interna (1)
+1. No aleatorizar ▶ Si los sujetos no se asignan al azar al grupo de tratamiento, los resultados se contaminan con el efecto de las caracterˊısticas o preferencias individuales de los sujetos y no es posible obtener una estimacioˊn insesgada del efecto del tratamiento.
+2. Incumplimiento del protocolo de tratamiento ▶ Si los sujetos no siguen el protocolo de tratamiento, es decir, algunos sujetos del grupo de tratamiento logran evitar el tratamiento y/o algunos del grupo de control logran recibirlo (cumplimiento parcial), existe correlacioˊn entre Xi y ui , de manera que el estimador MCO del efecto promedio del tratamiento estaˊ sesgado.
+13
+
+Amenazas a la validez interna (2)
+3. Desgaste (attrition) ▶ El desgaste puede resultar en una muestra no seleccionada al azar. ▶ El abandono sistemaˊtico del estudio (sistemaˊtico signiﬁca que la razoˊn del abandono estaˊ relacionada con el tratamiento) produce correlacioˊn entre Xi y ui y, por ende, sesgo en el estimador MCO del efecto del tratamiento.
+4. Efectos experimentales ▶ Sujetos que saben que estaˊn en un experimento podrˊıan adaptar su comportamiento, impidiendo la estimacioˊn insesgada del efecto del tratamiento.
+5. Taman˜os de muestra pequen˜os ▶ Los taman˜os de muestra pequen˜os conducen a una estimacioˊn imprecisa de los coeﬁcientes y, por lo tanto, del efecto causal. ▶ Los intervalos de conﬁanza y las pruebas de hipoˊtesis pueden producir inferencias erroˊneas si n es pequen˜o.
+14
+
+Amenazas a la validez externa
+1. Muestra no representativa ▶ Si la poblacioˊn estudiada y la poblacioˊn de intereˊs no son suﬁcientemente similares, no hay justiﬁcacioˊn para generalizar los resultados.
+2. Programa o polˊıtica no representativa ▶ Si el programa o polˊıtica aplicado a la poblacioˊn estudiada diﬁere considerablemente del que se aplicarˊıa a la poblacioˊn de intereˊs, los resultados no se pueden generalizar. ▶ Por ejemplo, un programa piloto a pequen˜a escala y con poco ﬁnanciamiento podrˊıa tener efectos distintos a los de un programa ampliado y ampliamente disponible que efectivamente se implemente.
+3. Efectos de equilibrio general ▶ Si las condiciones de mercado y/o del entorno no pueden mantenerse constantes cuando un programa internamente vaˊlido se implementa de manera amplia, la validez externa puede ser dudosa.
+15
+
+Disen˜o experimental del Proyecto STAR
+■ El Proyecto STAR (Student/Teacher Achievement Ratio) fue un gran experimento controlado aleatorio cuyo objetivo era determinar si reducir el taman˜o de los cursos es efectivo para mejorar los resultados educativos.
+■ Se realizoˊ en 80 escuelas primarias de Tennessee durante cuatro an˜os, a ﬁnes de la deˊcada de 1980, a cargo del Departamento de Educacioˊn del estado.
+■ En el primer an˜o, alrededor de 6.400 estudiantes fueron asignados al azar a uno de tres tipos de curso: ▶ curso pequen˜o (13 a 17 estudiantes por profesor); ▶ curso regular (22 a 25 estudiantes por profesor); ▶ curso regular con ayudante (22 a 25 estudiantes, con un asistente de profesor de jornada completa).
+16
+
+Grupos de tratamiento y de control
+
+■ Los profesores tambieˊn fueron asignados al azar a los cursos que impartˊıan. ■ Las intervenciones comenzaron cuando los estudiantes ingresaron a la escuela en el jardˊın
+infantil (kindergarten, K) y continuaron hasta tercer grado.
+Cuadro: Grupos de control y tratamiento en el experimento STAR
+
+Tratamiento 1 Tratamiento 2 Control
+
+K
+Pequen˜ o Regular + ayudante
+Regular
+
+1
+Pequen˜ o Regular + ayudante
+Regular
+
+2
+Pequen˜ o Regular + ayudante
+Regular
+
+3
+Pequen˜ o Regular + ayudante
+Regular
+
+■ Cada an˜o, el aprendizaje de los estudiantes se evaluoˊ con la suma de los puntajes obtenidos en las secciones de matemaˊticas y lectura de una prueba estandarizada (Stanford Achievement Test).
+17
+
+La base de datos STAR
+Base de datos STAR (paquete AER de R)
+■ Contiene variables que describen las caracterˊısticas de los estudiantes y profesores, ademaˊs de varios indicadores de la escuela, registradas por separado para cada uno de los cuatro grados.
+■ Hay un total de 11.598 observaciones en 47 variables. ■ La mayorˊıa de los nombres de las variables contiene un suﬁjo (k, 1, 2 o 3) que indica el grado al
+que se reﬁere la variable. ■ Algunos valores son NA, es decir, no existen datos de esa variable para el alumno en
+consideracioˊn. Esto se debe a la naturaleza de los datos (p. ej., alumnos que ingresaron o salieron del estudio en alguˊn grado).
+18
+
+Especificacio´n del modelo
+
+■ Hay dos grupos de tratamiento en cada grado: cursos pequen˜os (13 a 17 estudiantes) y cursos regulares (22 a 25 estudiantes) con ayudante.
+■ Usamos dos variables binarias, cada una indicadora del grupo de tratamiento respectivo.
+■ El estimador de diferencias captura el efecto del tratamiento para cada grupo de tratamiento por separado.
+■ Esto produce el modelo de regresioˊn poblacional
+
+Yi = β0 + β1SmallClassi + β2RegAidei + ui ,
+
+(5)
+
+donde Yi es el puntaje en la prueba, SmallClassi es el indicador de curso pequen˜o y RegAidei es el indicador de curso regular con ayudante.
+■ Estimamos (5) para cada grado por separado, con errores estaˊndar robustos.
+
+19
+
+Resultados por grado
+
+Cuadro: Estimador de diferencias, proyecto STAR. Variable dependiente: puntaje total
+
+SmallClass
+RegAide
+Constante
+N R¯2 F (2, n − 3) robusto σˆ
+
+Grado K
+13,899∗∗∗ (2,454) 0,314 (2,271)
+918,043∗∗∗ (1,633)
+5.786 0,01 20,33∗∗∗ 73,49
+
+Grado 1
+29,781∗∗∗ (2,831)
+11,959∗∗∗ (2,652)
+1.039,393∗∗∗ (1,785)
+6.379 0,02 55,33∗∗∗ 90,50
+
+Grado 2
+19,394∗∗∗ (2,712) 3,479 (2,545)
+1.157,807∗∗∗ (1,815)
+6.049 0,01 28,29∗∗∗ 83,69
+
+Grado 3
+15,587∗∗∗ (2,396) −0,291 (2,273)
+1.228,506∗∗∗ (1,680)
+5.967 0,01 29,53∗∗∗ 72,91
+
+Errores estaˊndar robustos (HC1) entre pareˊntesis. ∗∗∗: signiﬁcativo al 1 %.
+20
+
+Interpretacio´n
+■ Las estimaciones sugieren que reducir el taman˜o de los cursos mejora el desempen˜o de los estudiantes.
+■ Salvo en el grado 1, las estimaciones del coeﬁciente de SmallClassi son de magnitud similar (entre 13,90 y 19,39 puntos) y estadˊısticamente signiﬁcativas al 1 %.
+■ Ademaˊs, salvo en el grado 1, un ayudante tiene poco efecto, posiblemente nulo, sobre el desempen˜o de los estudiantes. En el grado 1, RegAide = 11,96 es signiﬁcativo al 1 %.
+21
+
+Incorporacio´n de regresores adicionales
+■ Podemos ampliar el modelo (5) con distintos conjuntos de regresores, por dos razones: 1. Si los regresores adicionales explican parte de la variacioˊn observada en la variable dependiente, obtenemos estimaciones maˊs eﬁcientes de los coeﬁcientes de intereˊs. 2. Si el tratamiento no se recibe al azar debido a fallas en el cumplimiento del protocolo, las estimaciones pueden estar sesgadas. Incorporar regresores adicionales puede resolver o mitigar este problema.
+Tarea
+Dejaremos esta idea para el estudio individual. Estime el modelo (5) incorporando otros regresores y compare sus resultados con los obtenidos en el modelo inicial.
+22
+
+Cuasi-experimentos
+■ En los cuasi-experimentos se explota la aleatoriedad “como si” utilizando meˊtodos similares a los analizados en la seccioˊn anterior.
+■ Hay dos tipos de cuasi-experimentos: 1. Las variaciones aleatorias en las circunstancias individuales permiten ver el tratamiento “como si” se hubiera determinado al azar. 2. El tratamiento estaˊ determinado solo parcialmente por la variacioˊn aleatoria “como si”.
+23
+
+Me´todos de estimacio´n en cuasiexperimentos
+■ El primer tipo permite estimar el efecto con cualquiera de los modelos anteriores (los presentados en clase y el de la tarea), es decir, con el estimador de diferencias con regresores adicionales o, si hay dudas de que la aleatoriedad “como si” asegure completamente que no existan diferencias sistemaˊticas entre el grupo de control y el de tratamiento, con el estimador de diferencias en diferencias (DID).
+■ En el segundo tipo, se puede aplicar un enfoque de variables instrumentales (VI) para estimar un modelo como el de la tarea, usando como instrumento la fuente de aleatoriedad “como si” en la asignacioˊn del tratamiento.
+24
+
+Otras te´cnicas
+■ Algunas teˊcnicas maˊs avanzadas, uˊtiles cuando la asignacioˊn del tratamiento estaˊ (parcialmente) determinada por un umbral en una variable de asignacioˊn (running variable), son el disen˜o de regresioˊn discontinua nˊıtida (sharp RDD) y el disen˜o de regresioˊn discontinua difusa (fuzzy RDD, FRDD).
+■ A continuacioˊn revisamos brevemente la teˊcnica DID y la ilustramos con datos simulados en un ejemplo mˊınimo.
+Tarea RDD
+Investigue sobre las teˊcnicas RDD y FRDD. Explique su metodologˊıa y las ventajas que se obtienen al utilizarlas respecto de otras teˊcnicas.
+25
+
+Estimador de diferencias en diferencias: motivacio´n
+■ En los cuasi-experimentos, la fuente de aleatoriedad “como si” en la asignacioˊn del tratamiento a menudo no logra evitar por completo las diferencias sistemaˊticas entre los grupos de control y de tratamiento.
+■ Este problema fue enfrentado por Card y Krueger (1994), quienes usan la geografˊıa como asignacioˊn “como si” aleatoria del tratamiento para estudiar el efecto sobre el empleo en restaurantes de comida raˊpida de un aumento del salario mˊınimo estatal en Nueva Jersey, en 1992.
+■ Su idea fue aprovechar que el aumento del salario mˊınimo se aplicaba a los empleados de Nueva Jersey (grupo de tratamiento), pero no a los de la vecina Pensilvania (grupo de control).
+26
+
+Card y Krueger (1994)
+■ Es bastante plausible que ese aumento salarial no esteˊ correlacionado con otros determinantes del empleo.
+■ Sin embargo, auˊn puede haber algunas diferencias especˊıﬁcas de cada estado y, por lo tanto, diferencias entre el grupo de control y el de tratamiento.
+■ Esto harˊıa que el estimador de diferencias fuera sesgado e inconsistente. ■ Card y Krueger (1994) resolvieron esto con un estimador DID: recolectaron datos en febrero de
+1992 (antes del tratamiento) y en noviembre de 1992 (despueˊs del tratamiento) para los mismos restaurantes, y estimaron el efecto del aumento salarial analizando las diferencias en las diferencias del empleo en Nueva Jersey y Pensilvania, antes y despueˊs del aumento.
+27
+
+El estimador DID
+
+■ El estimador DID es
+
+ˆ︁ DID (︂ trat, desp
+
+trat, antes)︂ (︂ ctrl, desp
+
+ctrl, antes)︂
+
+β1 = Y
+
+−Y
+
+−Y
+
+−Y
+
+(6)
+
+= ∆Y trat − ∆Y ctrl, (7)
+
+donde:
+▶ Y trat, antes: promedio muestral del grupo de tratamiento antes del tratamiento; ▶ Y trat, desp: promedio muestral del grupo de tratamiento despueˊs del tratamiento; ▶ Y ctrl, antes: promedio muestral del grupo de control antes del tratamiento; ▶ Y ctrl, desp: promedio muestral del grupo de control despueˊs del tratamiento.
+
+28
+
+El estimador DID: representacio´n gra´fica
+Medias del ejemplo simulado (seccioˊn siguiente). La lˊınea punteada es el contrafactual del grupo de tratamiento. 29
+
+Supuesto de identificacio´n: tendencias paralelas
+■ Sea Yit (0) el resultado potencial sin tratamiento del individuo i en el perˊıodo t ∈ {0, 1} (antes y despueˊs).
+■ DID no exige que ambos grupos tengan el mismo nivel, sino que, en ausencia del tratamiento, hubieran evolucionado igual:
+Tendencias paralelas
+
+E [Yi1(0) − Yi0(0) | trat] = E [Yi1(0) − Yi0(0) | ctrl]
+
+(8)
+
+■ Bajo (8), el cambio del grupo de control, ∆Y ctrl, estima lo que le habrˊıa pasado al grupo de
+
+tratamiento
+
+sin
+
+tratamiento
+
+(la
+
+lˊınea
+
+punteada
+
+del
+
+graˊﬁco),
+
+y
+
+βˆ︁ DID
+1
+
+estima
+
+el
+
+efecto
+
+promedio
+
+del
+
+tratamiento en los tratados.
+
+■ Las diferencias permanentes entre grupos (de nivel) se eliminan al diferenciar; lo que sesga DID son las diferencias en las tendencias.
+
+■ El supuesto no se puede veriﬁcar directamente con dos perˊıodos. Con maˊs perˊıodos previos al tratamiento, se examina si las tendencias pretratamiento son similares.
+
+30
+
+El estimador DID en notacio´n de regresio´n
+
+■
+
+El
+
+estimador
+
+DID
+
+tambieˊn
+
+se
+
+puede
+
+escribir
+
+en
+
+notacioˊ n
+
+de
+
+regresioˊ n:
+
+βˆ︁ DID
+1
+
+es
+
+el
+
+estimador
+
+MCO de β1 en
+
+∆Yi = β0 + β1Xi + ui ,
+
+(9)
+
+donde ∆Yi denota la diferencia entre los resultados posterior y previo al tratamiento del individuo i, y Xi es el indicador de tratamiento.
+
+■ An˜adiendo regresores adicionales que miden caracterˊısticas previas al tratamiento se obtiene
+
+∆Yi = β0 + β1Xi + β2W1i + · · · + β1+r Wri + ui ,
+
+(10)
+
+el estimador de diferencias en diferencias con regresores adicionales. ■ Los regresores adicionales pueden conducir a una estimacioˊn maˊs precisa de β1.
+
+31
+
+Ejemplo simulado: disen˜o
+
+■ Nos enfocaremos en la estimacioˊn del efecto del tratamiento con DID en el caso maˊs simple: un grupo de control y un grupo de tratamiento observados durante dos perˊıodos, uno antes y otro despueˊs del tratamiento.
+■ Tomamos una muestra de 200 individuos y deﬁnimos un tratamiento que afecta a la mitad de ellos (Treati = 1).
+■ Generamos la variable de intereˊs antes (ypre) y despueˊs (ypost) del tratamiento:
+
+yprei = 7 + 120 Treati + vi , vi ∼ U(0, 100),
+
+(11)
+
+yposti = yprei + 20 + 21 Treati + ei , ei ∼ N(0; 1,52). (12)
+
+■ Los grupos parten de niveles distintos (brecha de 120), ambos crecen 20 entre perˊıodos (tendencia comuˊn) y el tratamiento suma 21: el efecto “verdadero” que queremos recuperar.
+
+Replicaci´on
+Scripts R Clase06 03 DID Simulacion.R (set.seed(2026)) genera los datos, las estimaciones y las dos ﬁguras de esta seccioˊn.
+32
+
+Ejemplo simulado: distribucio´n de los datos
+La distribucioˊn de los datos antes (ypre) y despueˊs (ypost) del tratamiento es:
+33
+
+Ejemplo simulado: diferencia de medias
+
+■ Tanto el grupo de control como el de tratamiento tienen una media maˊs alta despueˊs del tratamiento, pero el aumento es mayor en el grupo de tratamiento.
+
+■ Con DID podemos estimar cuaˊnto de esa diferencia se debe al tratamiento.
+
+■ Una forma sencilla de calcular la estimacioˊn DID es aplicar (6) directamente a las medias:
+
+(︂
+
+)︂ (︂
+
+)︂
+
+ˆ︁ DID
+
+trat, post
+
+trat, pre
+
+ctrl, post
+
+ctrl, pre
+
+β1 = y
+
+−y
+
+−y
+
+−y
+
+= (210,5164 − 169,3642) − (75,5862 − 55,4040) = 41,1522 − 20,1822 = 20,9700
+
+■ El resultado es muy cercano al efecto ﬁjado en la simulacioˊn (21).
+
+34
+
+Ejemplo simulado: regresio´n en primeras diferencias
+
+■ Otra forma de obtener este resultado es estimar un modelo simple en que la variable dependiente es la diferencia entre la variable de intereˊs post y pre tratamiento, en funcioˊn del tratamiento, es decir, la versioˊn muestral de (9):
+
+(ypost − ypre)i = α0 + α1Treati + ui
+
+(13)
+
+(ypoˆ st −︂ypre) = 20,18 + 20,97 Treat
+
+(0,14)
+
+(0,20)
+
+■ αˆ︁0 es el cambio promedio del grupo de control (la tendencia comuˊn) y αˆ︁1 es exactamente el DID de la diferencia de medias.
+
+35
+
+Ejemplo simulado: reorganizacio´n de los datos
+■ Para estimar el modelo DID con interaccioˊn reorganizamos los datos (formato largo). La idea es que cada individuo aparece en el estudio dos veces: antes y despueˊs del tratamiento.
+■ Asˊı, el nuˊmero de observaciones aumenta a 400 y ahora tendremos una sola variable de intereˊs, que llamamos y; es decir, y tendraˊ dos resultados para cada individuo.
+■ Para ello debemos identiﬁcar el perˊıodo en que se observa cada dato, por lo que deﬁnimos una variable ﬁcticia llamada period, donde period = 1 indica que el individuo se observa despueˊs del tratamiento y period = 0, antes del tratamiento.
+36
+
+Ejemplo simulado: modelo DID con interaccio´n
+
+■ El modelo a estimar es
+
+yit = β0 + β1Treati + β2periodt + β3(Treat × period)it + uit ,
+
+(14)
+
+donde (Treat × period)it es la interaccioˊn entre las variables ﬁcticias de tratamiento y de perˊıodo (DID).
+■ β0: media del control antes; β1: brecha inicial; β2: tendencia comuˊn; β3: efecto del tratamiento.
+
+Constante Treat period DID
+N
+
+Coeﬁciente E.E. MCO E.E. agrupado por individuo
+
+55,40 113,96 20,18 20,97
+
+(2,91) (4,11) (4,11) (5,82)
+
+(2,93) (4,11) (0,14) (0,20)
+
+400 observaciones (200 individuos × 2 perˊıodos)
+
+■ βˆ︁3 = 20,97 es ideˊntico a αˆ︁1 en (13) y a la diferencia de medias. 37
+
+Errores esta´ndar en el modelo DID con datos apilados
+■ Con datos apilados, cada individuo aparece dos veces: sus errores ui0 y ui1 estaˊn correlacionados (comparten las caracterˊısticas permanentes del individuo).
+■ Los errores estaˊndar MCO suponen 400 observaciones independientes y, en este caso, sobrestiman la incertidumbre de βˆ︁3: 5,82 en lugar de 0,20.
+■ La solucioˊn es usar errores estaˊndar agrupados (clustered) por individuo, que permiten correlacioˊn arbitraria dentro de cada individuo: ▶ el error estaˊndar agrupado de βˆ︁3 (0,20) coincide con el de αˆ︁1 en primeras diferencias; ▶ en R: lmtest::coeftest(m, vcov. = sandwich::vcovCL(m, cluster = ~id)).
+Puente a datos de panel
+Observar a los mismos individuos en varios perˊıodos es la deﬁnicioˊn de datos de panel. La regresioˊn en primeras diferencias (9) es el estimador de panel en primeras diferencias para T = 2.
+38
+
+Card y Krueger (1994): datos
+
+Base de datos public.dat (Card y Krueger, 1994)
+
+■ El 1 de abril de 1992, el salario mˊınimo de Nueva Jersey (NJ) subioˊ de US$ 4,25 a US$ 5,05 por hora; el de Pensilvania (PA) se mantuvo.
+■ Encuesta a 410 restaurantes de comida raˊpida (Burger King, KFC, Roy Rogers y Wendy’s): 331 en NJ (tratamiento) y 79 en el este de PA (control).
+■ Dos rondas: febrero–marzo de 1992 (antes) y noviembre–diciembre de 1992 (despueˊs).
+■ Variable de resultado: empleo equivalente a jornada completa,
+
+FTE = jornada completa + gerentes + 0,5 × media jornada.
+
+(15)
+
+■ Prediccioˊn del modelo competitivo: el alza del salario mˊınimo deberˊıa reducir el empleo en NJ respecto de PA.
+39
+
+Card y Krueger (1994): DID como diferencia de medias
+
+Cuadro: Empleo FTE promedio por restaurante
+
+Antes (feb.–mar. 1992) Despueˊs (nov.–dic. 1992) Cambio
+
+PA (control)
+23,33 (1,35) 21,17 (0,94)
+−2,17
+
+NJ (tratamiento)
+20,44 (0,51) 21,03 (0,52)
+0,59
+
+NJ − PA −2,89 −0,14
+2,75
+
+Errores estaˊndar de las medias entre pareˊntesis. Todos los locales con datos en cada ronda; los cerrados en forma permanente se registran con empleo cero.
+■ Antes del alza, los restaurantes de NJ tenˊıan en promedio 2,89 empleados FTE menos que los de PA: comparar solo en el perˊıodo posterior estarˊıa sesgado por esa diferencia de nivel.
+■ El empleo cayoˊ en PA y subioˊ levemente en NJ: el DID es +2,75 empleados FTE.
+40
+
+Card y Krueger (1994): DID en notacio´n de regresio´n
+■ Con los 384 restaurantes que tienen datos de empleo en ambas rondas (muestra balanceada), estimamos (9) y (10):
+
+Variable dependiente: ∆FTEi NJ
+Constante Controles (cadena, local propio) N
+
+(1)
+2,75∗∗ (1,34) −2,28∗ (1,25)
+No
+384
+
+(2)
+2,78∗∗ (1,34) −1,83 (1,54)
+Sˊı
+384
+
+Errores estaˊndar robustos (HC1) entre pareˊntesis. ∗∗, ∗: signiﬁcativo al 5 % y 10 %. La regresioˊn con interaccioˊn sobre los datos apilados, con errores agrupados por restaurante, entrega el mismo βˆ︁3 = 2,75 (1,34).
+■ El resultado replica la Tabla 3 de Card y Krueger (1994): no hay evidencia de que el alza del salario mˊınimo haya reducido el empleo en NJ.
+■ Los controles pretratamiento casi no cambian la estimacioˊn, lo que es coherente con una asignacioˊn “como si” aleatoria.
+41
+
+Incinerador de North Andover: datos
+Base de datos KIELMC (Wooldridge, ejemplo 13.3)
+■ Los rumores sobre la construccioˊn de un incinerador de basura en North Andover (Massachusetts) comenzaron despueˊs de 1978; su construccioˊn empezoˊ en 1981.
+■ 321 viviendas vendidas en 1978 (y81 = 0) o en 1981 (y81 = 1). ■ nearinc = 1 si la vivienda estaˊ a menos de 3 millas del incinerador; rprice: precio en doˊlares de
+1978.
+■ Comparar solo en 1981: las casas cercanas valˊıan US$ 30.688 menos. ■ Pero en 1978, antes del incinerador, ya valˊıan US$ 18.824 menos: el incinerador se ubicoˊ en
+una zona de viviendas maˊs baratas. ■ DID: −30.688,27 − (−18.824,37) = −11.863,90.
+42
+
+Incinerador de North Andover: regresio´n DID
+
+rprice = β0 + δ0 y81 + β1 nearinc + δ1 y81 × nearinc + otros factores + u
+
+(16)
+
+Variable dependiente: rprice y81
+nearinc
+y81 × nearinc
+Otros controles N R2
+
+(1)
+18.790,29 (4.050,06) −18.824,37 (4.875,32) −11.863,90 (7.456,65)
+No 321 0,174
+
+(2)
+21.321,04 (3.443,63) 9.397,94 (4.812,22) −21.920,27 (6.359,75)
+age, agesq 321 0,414
+
+(3)
+13.928,48 (2.798,75) 3.780,34 (4.453,42) −14.177,93 (4.987,27)
+Conjunto completo 321 0,660
+
+Errores estaˊndar MCO entre pareˊntesis, como en Wooldridge (Tabla 13.2). Conjunto completo: age, agesq, intst, land, area, rooms, baths.
+■ Sin controles, δˆ︁1 no es signiﬁcativo al 5 % (t = −1,59). Al controlar por las caracterˊısticas de la vivienda, el efecto es mayor y signiﬁcativo: el incinerador redujo el precio de las viviendas cercanas en torno a US$ 14.000.
+43
+
+De DID a datos de panel
+
+■ En los ejemplos simulado y de Card y Krueger observamos a las mismas unidades en dos perˊıodos: eso es un panel con T = 2.
+■ Si el resultado depende de un efecto individual no observado ai , constante en el tiempo,
+
+yit = β0 + δ0 d 2t + β1xit + ai + uit , t = 1, 2,
+
+(17)
+
+al diferenciar entre perˊıodos ai desaparece: ∆yi = δ0 + β1∆xi + ∆ui . La regresioˊn DID (9) es un caso particular, con ∆xi = Xi .
+■ Los meˊtodos de datos de panel generalizan esta idea a maˊs perˊıodos y a regresores continuos.
+
+44
+
+Datos de panel
+■ La regresioˊn con datos de panel puede mitigar el sesgo por variable omitida cuando no hay informacioˊn sobre variables que se correlacionan tanto con los regresores de intereˊs como con la variable dependiente, siempre que esas variables sean constantes en el tiempo o entre entidades.
+■ Cuando se dispone de datos de panel, los meˊtodos de regresioˊn de panel pueden mejorar los modelos de regresioˊn muˊltiple que, de otro modo, entregarˊıan resultados no vaˊlidos.
+■ Cubriremos los siguientes toˊpicos: ▶ notacioˊn para datos de panel; ▶ regresioˊn de efectos ﬁjos, usando efectos ﬁjos de tiempo y/o de entidad; ▶ caˊlculo de errores estaˊndar en modelos de regresioˊn de efectos ﬁjos.
+45
+
+Aplicacio´n: la base de datos Fatalities
+Base de datos Fatalities (Kleiber y Zeileis, 2020)
+Para las aplicaciones usaremos Fatalities (paquete AER de R), un panel con observaciones anuales a nivel estatal sobre accidentes de traˊnsito en EE. UU. entre 1982 y 1988.
+■ Las aplicaciones analizan si los impuestos al alcohol (en doˊlares) y las leyes sobre conduccioˊn en estado de ebriedad tienen efectos sobre las muertes en las carreteras y, si los tienen, queˊ tan fuertes son.
+46
+
+Notacio´n para datos de panel
+
+■ A diferencia de los datos de corte transversal, donde tenemos observaciones sobre n sujetos (entidades), los datos de panel tienen observaciones sobre n entidades en T ≥ 2 perˊıodos de tiempo.
+
+■ Esto se denota
+
+(Xit , Yit ), i = 1, . . . , n y t = 1, . . . , T ,
+
+(18)
+
+donde el ˊındice i se reﬁere a la entidad y t al perˊıodo de tiempo.
+
+47
+
+Notacio´n para datos de panel: estructura de Fatalities
+■ A veces, los datos de panel tambieˊn se denominan datos longitudinales, ya que agregan una dimensioˊn temporal a los datos de corte transversal.
+■ Estructura de la base Fatalities: ▶ 336 observaciones sobre 34 variables. ▶ La variable state es un factor con 48 niveles (uno para cada uno de los 48 estados contiguos de EE. UU.). ▶ La variable year tambieˊn es un factor, con 7 niveles que identiﬁcan el perˊıodo en que se realizoˊ la observacioˊn. ▶ Esto da 48 × 7 = 336 observaciones en total. ▶ Como todas las variables se observan para todas las entidades y en todos los perˊıodos, el panel estaˊ balanceado. Si faltaran datos para al menos una entidad en al menos un perˊıodo, el panel serˊıa no balanceado.
+48
+
+Ejemplo: muertes de tra´nsito e impuesto a la cerveza
+■ Comenzamos reproduciendo la Figura 10.1 de Stock y Watson (2012). ■ Estimamos regresiones simples con datos de los an˜os 1982 y 1988 que modelan la relacioˊn
+entre el impuesto a la cerveza (BeerTax, en doˊlares de 1988) y la tasa de muertes de traˊnsito (FatalityRate), medida como el nuˊmero de muertes por cada 10.000 habitantes. ■ Luego graﬁcamos los datos y agregamos las funciones de regresioˊn estimadas.
+Funciones de regresi´on estimadas
+
+Fataˆlit︂ yRate = 2,01 + 0,15 × BeerTax
+(0,15) (0,13)
+Fataˆlit︂ yRate = 1,86 + 0,44 × BeerTax
+(0,11) (0,13)
+
+(datos de 1982), (datos de 1988).
+
+Errores estaˊndar robustos (HC1) entre pareˊntesis.
+
+(19) (20)
+49
+
+Tasa de muertes e impuesto a la cerveza, 1982
+50
+
+Tasa de muertes e impuesto a la cerveza, 1988
+51
+
+Ejemplo: interpretacio´n
+■ En ambos graˊﬁcos, cada punto representa el impuesto a la cerveza y la tasa de muertes de un estado en el an˜o respectivo.
+■ Los resultados indican una relacioˊn positiva entre el impuesto a la cerveza y la tasa de muertes en ambos an˜os.
+■ El coeﬁciente estimado del impuesto a la cerveza con los datos de 1988 es casi tres veces mayor que el de 1982.
+■ Esto es contrario a lo esperado: se supone que los impuestos al alcohol reducen la tasa de accidentes de traˊnsito.
+Posible explicaci´on: sesgo por variable omitida
+Ninguno de los dos modelos incluye covariables (por ejemplo, las condiciones econoˊmicas). Esto podrˊıa corregirse con regresioˊn muˊltiple; sin embargo, la regresioˊn muˊltiple no puede dar cuenta de las variables omitidas no observables.
+52
+
+Comparaciones antes y despue´s
+
+■ Supongamos que solo hay T = 2 perˊıodos, t = 1982, 1988. Esto permite analizar los cambios en la tasa de muertes entre 1982 y 1988.
+■ Consideramos el modelo de regresioˊn poblacional
+
+FatalityRateit = β0 + β1BeerTaxit + β2Zi + uit ,
+
+(21)
+
+donde Zi son caracterˊısticas que diﬁeren entre estados, pero que son constantes en el tiempo.
+
+53
+
+Comparaciones antes y despue´s: eliminacio´n de Zi
+■ Para t = 1982 y t = 1988 tenemos FatalityRatei1982 = β0 + β1BeerTaxi1982 + β2Zi + ui1982, FatalityRatei1988 = β0 + β1BeerTaxi1988 + β2Zi + ui1988.
+■ Podemos eliminar Zi regresando la diferencia en la tasa de muertes entre 1988 y 1982 sobre la diferencia en el impuesto a la cerveza entre esos an˜os: FatalityRatei1988 − FatalityRatei1982 = β1(BeerTaxi1988 − BeerTaxi1982) + ui1988 − ui1982. (22)
+■ Esta regresioˊn produce una estimacioˊn de β1 robusta a un posible sesgo por la omisioˊn de Zi , ya que esas inﬂuencias se eliminan del modelo.
+54
+
+Comparaciones antes y despue´s: estimacio´n
+
+■ Incluir un intercepto permite un cambio en la tasa media de muertes entre 1982 y 1988, en ausencia de cambios en el impuesto a la cerveza.
+■ La funcioˊn de regresioˊn estimada por MCO es
+
+FatalityRatei198ˆ 8 −︂FatalityRatei1982 = −0,072 − 1,04 × (BeerTaxi1988 − BeerTaxi1982). (23)
+
+(0,065)
+
+(0,36)
+
+Errores estaˊndar robustos (HC1) entre pareˊntesis.
+
+55
+
+Cambios en la tasa de muertes y en el impuesto, 1982–1988
+56
+
+Comparaciones antes y despue´s: interpretacio´n
+■ El coeﬁciente estimado del impuesto a la cerveza es ahora negativo y signiﬁcativamente distinto de cero al 5 %.
+■ Su interpretacioˊn: aumentar el impuesto a la cerveza en 1 doˊlar por caja reduce las muertes de traˊnsito en 1,04 por cada 10.000 personas, en promedio.
+■ Es un efecto bastante grande, ya que la tasa de muertes promedio es de aproximadamente 2 por cada 10.000 personas.
+■ Una vez maˊs, es probable que este resultado se deba a factores omitidos que inﬂuyen en la tasa de muertes, estaˊn correlacionados con el impuesto a la cerveza y cambian en el tiempo.
+Mensaje
+Debemos ser cuidadosos y controlar esos factores antes de sacar conclusiones sobre el efecto de un aumento del impuesto a la cerveza. Ademaˊs, este enfoque descarta la informacioˊn de los an˜os 1983 a 1987. La regresioˊn de efectos ﬁjos permite usar maˊs de T = 2 perˊıodos y agregar variables de control.
+57
+
+Regresio´n de efectos fijos
+
+■ Consideremos el modelo de regresioˊn de panel
+
+Yit = β0 + β1Xit + β2Zi + uit ,
+
+(24)
+
+donde Zi representa la heterogeneidad no observada e invariante en el tiempo entre los individuos i = 1, . . . , n.
+■ El objetivo es estimar β1, el efecto sobre Yi de un cambio en Xi , manteniendo constante Zi .
+■ Deﬁniendo αi = β0 + β2Zi , obtenemos el modelo
+
+Yit = αi + β1Xit + uit .
+
+(25)
+
+58
+
+Efectos fijos individuales
+
+■ El modelo tiene interceptos especˊıﬁcos por individuo, αi , i = 1, . . . , n; cada uno puede entenderse como el efecto ﬁjo del individuo i. Por eso se denomina modelo de efectos ﬁjos.
+■ La variacioˊn de los αi proviene de Zi , y el modelo se puede reescribir como una regresioˊn con una constante y n − 1 variables ﬁcticias:
+
+Yit = β0 + β1Xit + γ2D2i + γ3D3i + · · · + γnDni + uit ,
+
+(26)
+
+donde D2i , D3i , . . . , Dni son variables ﬁcticias.
+■ El modelo tiene n interceptos distintos, uno por individuo, conocidos como efectos ﬁjos individuales.
+■ (25) y (26) son representaciones equivalentes del modelo de efectos ﬁjos.
+
+59
+
+Estimacio´n e inferencia: consideraciones previas
+■ Un modelo de efectos ﬁjos especiﬁcado con variables ﬁcticias puede estimarse por MCO. ■ El problema puede surgir por la cantidad de variables binarias que se incorporan: el nuˊmero de
+paraˊmetros a estimar es k + n: ▶ k por los regresores de intereˊs; ▶ n − 1 por las variables ﬁcticias; ▶ 1 por el intercepto de la categorˊıa base.
+■ Los programas estadˊısticos resuelven esto con un algoritmo de MCO sobre datos en desviaciones respecto de la media de cada entidad (entity-demeaned), computacionalmente maˊs eﬁciente que estimar una regresioˊn con k + n regresores.
+60
+
+Estimacio´n e inferencia: transformacio´n intra-entidad
+
+■ Promediando en el tiempo ambos lados de (25):
+
+1 ∑T︂
+
+1 ∑T︂
+
+1 ∑T︂
+
+1 ∑T︂
+
+T Yit = β1 T Xit + T αi + T uit
+
+t =1
+
+t =1
+
+t =1
+
+t =1
+
+Y i = β1X i + αi + ui .
+
+■ Restando de (25):
+
+Yit − Y i = β1(Xit − X i ) + (uit − ui )
+
+Y˜︁it = β1X˜︁it + u˜︁it .
+
+(27)
+
+■ La estimacioˊn MCO de β1 en (26) es igual a la obtenida con (27), sin necesidad de estimar n − 1 variables ﬁcticias y un intercepto.
+
+61
+
+Estimacio´n e inferencia: conclusio´n
+Dos formas de estimar β1 en la regresi´on de efectos fijos
+1. MCO en el modelo con variables ﬁcticias (26). 2. MCO con los datos en desviaciones respecto de la media de cada entidad (27).
+■ Si se cumplen los supuestos de la regresioˊn de efectos ﬁjos, la distribucioˊn muestral del estimador MCO en el modelo de efectos ﬁjos es normal en muestras grandes.
+■ La varianza de las estimaciones se puede estimar, y podemos calcular errores estaˊndar, estadˊısticos t e intervalos de conﬁanza para los coeﬁcientes.
+Tarea: errores est´andar en regresi´on de efectos fijos
+1. Obtenga los errores estaˊndar de la regresioˊn de efectos ﬁjos con un solo regresor. 2. Muestre la diferencia del estimador de efectos ﬁjos con n grande y n pequen˜o.
+62
+
+Aplicacio´n a muertes de tra´nsito
+
+■ El modelo de efectos ﬁjos simple para la relacioˊn entre la tasa de muertes de traˊnsito y el impuesto a la cerveza es
+
+FatalityRateit = β1BeerTaxit + StateFixedEﬀectsi + uit ,
+
+(28)
+
+una regresioˊn de la tasa de muertes sobre el impuesto a la cerveza y 48 regresores binarios, uno por estado (sin intercepto comuˊn; equivale a un intercepto maˊs 47 variables ﬁcticias, como en (26)).
+■ El objetivo es estimar β1, el efecto de un aumento del impuesto a la cerveza sobre la tasa de muertes de traˊnsito.
+■ Resultados de la estimacioˊn:
+
+Fataˆlit︂ yRateit = −0,66 × BeerTaxit + StateFixedEﬀectsi .
+
+(29)
+
+(0,29)
+
+Error estaˊndar agrupado por estado entre pareˊntesis.
+
+63
+
+Aplicacio´n a muertes de tra´nsito: interpretacio´n
+■ El efecto del impuesto a la cerveza, β1, es el mismo para todos los estados; los efectos ﬁjos αi solo desplazan el nivel de la tasa de muertes de cada estado (su intercepto).
+■ La reduccioˊn estimada de las muertes de traˊnsito por un aumento de un doˊlar en el impuesto real a la cerveza es de 0,66 por cada 10.000 personas.
+■ La inclusioˊn de efectos ﬁjos de estado elimina el riesgo de sesgo por factores omitidos que varˊıan entre estados, pero no en el tiempo. Sin embargo, sospechamos que existen otras variables omitidas que varˊıan en el tiempo y, por lo tanto, causan sesgo.
+■ Tambieˊn es posible estimar β1 aplicando MCO a los datos transformados (27):
+Fata˜lit︂ yRateit = β1B˜ eer︂Taxit + uit . En este caso, la estimacioˊn no informa los coeﬁcientes de las variables ﬁcticias, pues se eliminaron al restar a cada variable su media por estado.
+64
+
+Regresio´n de efectos fijos temporales
+
+■ Las variables que son constantes entre entidades pero que varˊıan en el tiempo se pueden controlar incluyendo efectos ﬁjos de tiempo.
+■ Si solo hay efectos ﬁjos de tiempo y no individuales, el modelo de efectos ﬁjos es
+
+Yit = β0 + β1Xit + δ2B2t + · · · + δT BTt + uit ,
+
+(30)
+
+donde solo se incluyen T − 1 variables ﬁcticias de tiempo (B1t se omite), ya que el modelo incluye un intercepto.
+■ Este modelo elimina el sesgo por variables omitidas no observadas que evolucionan en el tiempo, pero son constantes entre entidades.
+
+65
+
+Efectos fijos de entidad y de tiempo
+
+■ En algunas aplicaciones conviene incluir efectos ﬁjos tanto de entidad como de tiempo:
+
+Yit = β0 + β1Xit + γ2D2i + · · · + γnDni + δ2B2t + · · · + δT BTt + uit .
+
+(31)
+
+■ El modelo combinado elimina el sesgo por variables no observables que cambian en el tiempo pero son constantes entre entidades, y controla los factores que diﬁeren entre entidades pero son constantes en el tiempo.
+
+66
+
+Efectos fijos de entidad y de tiempo: aplicacio´n
+
+■ Siguiendo con el ejemplo, estimamos la regresioˊn con efectos ﬁjos individuales y temporales:
+
+FatalityRateit = β1BeerTaxit + StateEﬀectsi + TimeFixedEﬀectst + uit .
+
+(32)
+
+Se estima con n + (T − 1) = 48 + 6 = 54 variables binarias (48 de estado y 6 de an˜o).
+
+■ Resultados:
+
+Fataˆlit︂ yRateit = −0,64 BeerTaxit + StateEﬀectsi + TimeFixedEﬀectst .
+
+(33)
+
+(0,35)
+
+■ El resultado (−0,64) estaˊ cerca del coeﬁciente estimado en el modelo con solo efectos ﬁjos individuales (−0,66).
+■ Como era de esperar, el coeﬁciente se estima con menos precisioˊn, pero es signiﬁcativamente distinto de cero al 10 %.
+■ Concluimos que la relacioˊn estimada entre las muertes de traˊnsito y el impuesto real a la cerveza no se ve afectada por el sesgo por variables omitidas que cambian en el tiempo de manera comuˊn a todos los estados (lo que agregan los efectos de tiempo; los factores constantes en el tiempo ya estaban controlados por los efectos de estado).
+Error estaˊndar agrupado por estado entre pareˊntesis.
+67
+
+Supuestos para la regresio´n de efectos fijos
+■ Esta seccioˊn se centra en el modelo de efectos ﬁjos individuales y presenta los supuestos que deben cumplirse para que MCO produzca estimaciones insesgadas y con distribucioˊn normal en muestras grandes.
+■ Estos supuestos son una extensioˊn de los del modelo de regresioˊn muˊltiple. ■ Tambieˊn se discuten brevemente los errores estaˊndar en modelos de efectos ﬁjos, que diﬁeren
+de los de la regresioˊn muˊltiple porque el error de regresioˊn puede presentar correlacioˊn serial en los modelos de panel.
+68
+
+Supuestos para la regresio´n de efectos fijos
+
+En el modelo de efectos ﬁjos
+
+Yit = β1Xit + αi + uit , i = 1, . . . , n, t = 1, . . . , T ,
+
+(34)
+
+suponemos lo siguiente:
+
+Supuestos
+
+1. El error uit tiene media condicional cero: E (uit | Xi1, Xi2, . . . , XiT ) = 0. 2. (Xi1, Xi2, . . . , XiT , ui1, . . . , uiT ), i = 1, . . . , n, son extracciones i.i.d. de su distribucioˊn conjunta. 3. Los valores atˊıpicos grandes son poco probables: (Xit , uit ) tienen cuartos momentos ﬁnitos y
+distintos de cero. 4. No existe multicolinealidad perfecta.
+
+Cuando hay varios regresores, Xit se reemplaza por X1,it , X2,it , . . . , Xk,it .
+
+69
+
+Supuestos para la regresio´n de efectos fijos: comentarios
+■ El primer supuesto exige que el error no esteˊ correlacionado con ninguna de las observaciones de X de la entidad i a lo largo del tiempo. Si se viola, enfrentamos sesgo por variables omitidas.
+■ El segundo supuesto asegura que las variables son independientes entre entidades i = 1, . . . , n. No exige que las observaciones no esteˊn correlacionadas dentro de una entidad: ▶ los Xit pueden estar autocorrelacionados dentro de las entidades (propiedad habitual en series de tiempo); ▶ lo mismo se permite para uit .
+■ El segundo supuesto se justiﬁca si las entidades se seleccionan por muestreo aleatorio simple. ■ El tercer y cuarto supuestos son anaˊlogos a los de la regresioˊn muˊltiple.
+70
+
+Errores esta´ndar para la regresio´n de efectos fijos
+■ Al igual que la heterocedasticidad, la autocorrelacioˊn invalida las foˊrmulas habituales de los errores estaˊndar, y tambieˊn los errores estaˊndar robustos a la heterocedasticidad, ya que se derivan bajo el supuesto de ausencia de autocorrelacioˊn.
+■ Cuando hay heterocedasticidad y autocorrelacioˊn, se deben usar errores estaˊndar consistentes ante heterocedasticidad y autocorrelacioˊn (HAC).
+■ Los errores estaˊndar agrupados (clustered) pertenecen a este tipo: permiten heterocedasticidad y autocorrelacioˊn de los errores dentro de una entidad, pero no correlacioˊn entre entidades.
+71
+
+Errores esta´ndar para la regresio´n de efectos fijos: ejemplo
+
+■ Las regresiones anteriores muestran por queˊ el uso de errores estaˊndar agrupados es crucial en aplicaciones de modelos de efectos ﬁjos.
+■ Considere el modelo de efectos ﬁjos de entidad y tiempo (32):
+
+βˆ︁1 E.E.
+
+Conclusioˊn al 5 %
+
+Robusto a heterocedasticidad (no permite autocorrelacioˊn) −0,64 0,25 Rechaza H0 : β1 = 0
+
+Agrupado por estado
+
+−0,64 0,35 No rechaza H0 : β1 = 0
+
+■ Los resultados diﬁeren bastante: sin permitir autocorrelacioˊn, βˆ︁1 (el coeﬁciente de BeerTax) es signiﬁcativo al 5 %; con el error estaˊndar agrupado, no se rechaza H0 al mismo nivel.
+
+72
+
+Leyes sobre conduccio´n en estado de ebriedad: Tabla 10.1 (1)–(4)
+
+Cuadro: Variable dependiente: tasa de muertes por 10.000 habitantes
+
+BeerTax Edad mˊınima para beber 18 Edad mˊınima para beber 19 Edad mˊınima para beber 20 Caˊrcel o servicio comunitario Millas por conductor (miles) Tasa de desempleo Log. ingreso real per caˊpita
+Efectos de estado / de tiempo R¯2
+
+(1) 0,365∗∗ (0,053)
+No / No 0,091
+
+(2) −0,656∗ (0,289)
+Sˊı / No 0,889
+
+(3) −0,640+ (0,350)
+Sˊı / Sˊı 0,891
+
+(4)
+−0,445 (0,291) 0,028 (0,068) −0,018 (0,049) 0,032 (0,050) 0,038 (0,101) 0,008 (0,007) −0,063∗∗ (0,013) 1,816∗∗ (0,624)
+Sˊı / Sˊı 0,926
+
+Datos 1982–1988 (N = 336). Errores estaˊndar entre pareˊntesis: robustos (HC1) en (1) y agrupados por estado (HC1) en (2)–(4). +, ∗, ∗∗: signiﬁcativo al 10 %, 5 % y 1 %. Base de edad mˊınima: 21 an˜os. Coeﬁcientes y R¯2 ideˊnticos a la Tabla 10.1 de Stock y Watson (2012); los errores agrupados diﬁeren levemente (p. ej., 0,29 vs. 0,30 en la col. 4) por la correccioˊn de grados de libertad. Script: Scripts R Clase06 07 Panel Tabla10 1 EA.R.
+73
+
+Leyes sobre conduccio´n en estado de ebriedad: Tabla 10.1 (5)–(7)
+
+Cuadro: Variable dependiente: tasa de muertes por 10.000 habitantes (continuaci´on)
+
+BeerTax Edad mˊınima para beber 18 Edad mˊınima para beber 19 Edad mˊınima para beber 20 Edad mˊınima para beber (an˜os) Caˊrcel o servicio comunitario Millas por conductor (miles) Tasa de desempleo Log. ingreso real per caˊpita
+An˜ os Efectos de estado / de tiempo R¯2
+
+(5) −0,690∗ (0,345) −0,010 (0,081) −0,076 (0,066) −0,100+ (0,055)
+0,085 (0,109) 0,017+ (0,010)
+1982–88 Sˊı / Sˊı 0,893
+
+(6) −0,456 (0,301)
+−0,002 (0,021) 0,039 (0,101) 0,009 (0,007) −0,063∗∗ (0,013) 1,786∗∗ (0,631)
+1982–88 Sˊı / Sˊı 0,926
+
+(7)
+−0,926∗∗ (0,337) 0,037 (0,101) −0,065 (0,097) −0,113 (0,123)
+0,089 (0,161) 0,124∗ (0,048) −0,091∗∗ (0,021) 0,996 (0,666)
+Solo 1982 y 1988 Sˊı / Sˊı 0,899
+
+Errores estaˊndar agrupados por estado (HC1) entre pareˊntesis. +, ∗, ∗∗: signiﬁcativo al 10 %, 5 % y 1 %.
+74
+
+Leyes sobre conduccio´n en estado de ebriedad: interpretacio´n
+■ Al incluir los controles, el efecto del impuesto a la cerveza baja (en valor absoluto) de −0,64 (col. 3) a −0,45 (col. 4), y deja de ser signiﬁcativo al 5 %.
+■ Magnitud: el impuesto medio es cercano a US$ 0,50 por caja; duplicarlo reducirˊıa la tasa de muertes en 0,45 × 0,50 ≈ 0,23 por cada 10.000 habitantes (casi un octavo de la tasa media de 2).
+■ La edad mˊınima para beber y las condenas obligatorias tienen efectos pequen˜os y no signiﬁcativos. La prueba F de que los tres coeﬁcientes de edad mˊınima son cero (col. 4) da F = 0,37 (valor p = 0,78).
+■ Las variables econoˊmicas sˊı importan: maˊs desempleo se asocia con menos muertes (menos conduccioˊn) y maˊs ingreso, con maˊs muertes.
+■ Los resultados no cambian al usar la edad mˊınima en an˜os (col. 6). Con solo 1982 y 1988 (col. 7, antes y despueˊs), el efecto del impuesto es mayor y signiﬁcativo al 1 %.
+Cautela
+La estimacioˊn de BeerTax es imprecisa: el intervalo de conﬁanza al 95 % para el efecto de US$ 0,50 incluye el cero. El impuesto a la cerveza podrˊıa ademaˊs recoger otros impuestos al alcohol o campan˜as puˊblicas simultaˊneas.
+75
+
+Estimacio´n con MCO
+
+■ Supongamos el mismo modelo
+
+Yit = β1Xit + αi + uit , i = 1, . . . , n; t = 1, . . . , T .
+
+(35)
+
+■ A diferencia del estimador de efectos ﬁjos, ahora supondremos que αi no estaˊ correlacionado con ninguna variable explicativa en ninguno de los perˊıodos observados:
+
+Cov(Xit , αi ) = 0, t = 1, 2, . . . , T ; i = 1, 2, . . . , n.
+
+(36)
+
+■ Bajo este supuesto, eliminar αi mediante alguna transformacioˊn hace que los estimadores sean ineﬁcientes.
+
+76
+
+Efectos fijos o efectos aleatorios
+■ Si suponemos que la heterogeneidad no observada no estaˊ correlacionada con las variables explicativas, el modelo es la regresioˊn de efectos aleatorios.
+■ Si este supuesto no se cumple, tenemos sesgo de heterogeneidad y debemos usar el estimador de efectos ﬁjos (o alguna de sus variantes).
+■ Este sesgo surge al omitir variables constantes en el tiempo que estaˊn correlacionadas con alguˊn regresor.
+■ Los demaˊs supuestos de este modelo son ideˊnticos a los del estimador de efectos ﬁjos.
+77
+
+Modelo de efectos aleatorios
+
+■ Dado (36), el modelo de efectos aleatorios es
+
+Yit = β0 + β1Xit + αi + uit , E (αi ) = 0, i = 1, . . . , n; t = 1, . . . , T .
+
+(37)
+
+El intercepto comuˊn β0 recoge la media de los efectos individuales, que pasan a formar parte del error.
+■ Deﬁnimos el error compuesto vit = αi + uit , que estaˊ serialmente correlacionado entre perˊıodos:
+
+σα2
+
+Corr(vit , vis ) = 2 2 , t̸ = s,
+
+(38)
+
+σα + σu
+
+donde σα2 = Var(αi ) y σu2 = Var(uit ). ▶ Note que Corr(vit , vis ) es siempre positiva.
+■ Asˊı, tenemos el modelo
+
+Yit = β0 + β1Xit + vit , i = 1, . . . , n; t = 1, . . . , T .
+
+(39)
+
+78
+
+Modelo de efectos aleatorios: inferencia
+■ La estimacioˊn por MCO entregaraˊ errores estaˊndar y estadˊısticos de prueba que ignoran la correlacioˊn entre vit y vis y que, por lo tanto, seraˊn incorrectos.
+■ Para corregir el problema de la correlacioˊn serial se puede utilizar: ▶ errores estaˊndar robustos a heterocedasticidad y autocorrelacioˊn; ▶ mˊınimos cuadrados generalizados (MCG), cuando n es grande y T relativamente pequen˜ o.
+79
+
+M´ınimos cuadrados generalizados (MCG)
+
+■ Eliminamos la autocorrelacioˊn transformando el modelo mediante
+
+[︃ σu2 ]︃1/2
+
+λ=1− 2
+
+2 , 0 ≤ λ ≤ 1.
+
+(40)
+
+σu + T σα
+
+■ El modelo transformado es
+
+yit − λy¯i = β0(1 − λ) + β1(x1it − λx¯1i ) + β2(x2it − λx¯2i ) + · · ·
+
++ βk (xkit − λx¯ki ) + (vit − λv¯i ),
+
+(41)
+
+donde y¯i = T t=1 1 ∑︁T yit , x¯ji = T t=1 1 ∑︁T xjit y v¯i = T t=1 1 ∑︁T vit .
+
+■ Estas transformaciones se conocen como datos cuasi deducidos:
+
+y˜︁it = yit − λy¯i , x˜︁jit = xjit − λx¯ji .
+
+80
+
+M´ınimos cuadrados generalizados (MCG): interpretacio´n
+■ La transformacioˊn de efectos aleatorios resta una fraccioˊn del promedio en el tiempo, que depende de σα2 , σu2 y del nuˊmero de perˊıodos T .
+■ El estimador MCG es el estimador MCO del modelo transformado (41) con λ conocido. ■ Casos extremos:
+▶ si λ = 0, el estimador de efectos aleatorios es igual al estimador de MCO combinados;
+▶ si λ = 1, es igual al estimador de efectos ﬁjos. ■ Como en la praˊctica λ es desconocido, el estimador MCG no es factible.
+81
+
+Estimacio´n por MCG factible (MCGF)
+
+■ La idea es obtener un estimador consistente de λ, λˆ︁ −−−→ λ, con el cual obtenemos el
+n→∞
+estimador MCGF: el estimador MCO del modelo transformado usando λˆ︁.
+
+■ Este es el estimador de efectos aleatorios.
+
+■ Por lo general, λˆ︁ toma la forma
+
+[︃
+
+]︃1/2
+
+λˆ︁ = 1 −
+
+1
+
+22
+
+,
+
+(42)
+
+1 + T (σˆ︁α/σˆ︁u)
+
+donde σˆ︁α2 y σˆ︁u2 son estimadores consistentes de σα2 y σu2.
+
+82
+
+Prueba de Hausman: ¿efectos fijos o aleatorios?
+
+■ El supuesto (36) se puede contrastar comparando ambos estimadores:
+
+▶ bajo H0 : Cov(Xit , αi ) = 0, EF y EA son consistentes, pero EA es maˊs eﬁciente; ▶ bajo H1, EF sigue siendo consistente, pero EA no.
+
+■ Si H0 es cierta, ambas estimaciones deberˊıan ser parecidas. El estadˊıstico de Hausman mide si la
+
+diferencia es demasiado grande:
+
+(︂
+
+)︂′ [︂ (︂ )︂
+
+(︂ )︂]︂−1 (︂
+
+)︂
+
+H = βˆ︁EF − βˆ︁EA Vˆa︂r βˆ︁EF − Vˆa︂r βˆ︁EA
+
+βˆ︁EF − βˆ︁EA
+
+a2
+∼ χk ,
+
+(43)
+
+donde k es el nuˊmero de regresores que varˊıan en el tiempo. ■ Si se rechaza H0, se preﬁere efectos ﬁjos.
+
+En R
+plm::phtest(modelo EF, modelo EA)
+
+83
+
+Aplicacio´n: MCO combinado, efectos aleatorios y efectos fijos
+
+Cuadro: Muertes de tr´ansito e impuesto a la cerveza, Fatalities 1982–1988
+
+BeerTax λˆ︁ N
+
+MCO combinado
+0,365 (0,119)
+0
+
+Efectos aleatorios (MCGF) Efectos ﬁjos de estado
+
+−0,052 (0,109) 0,862
+
+−0,656 (0,289)
+1
+
+336 (48 estados × 7 an˜os)
+
+Errores estaˊndar agrupados por estado entre pareˊntesis. σˆ︁α2 = 0,266 y σˆ︁u2 = 0,036, con T = 7 en (42). ■ El 88 % de la varianza del error compuesto corresponde al efecto individual: λˆ︁ = 0,862 estaˊ cerca de 1, pero el estimador de EA (−0,05) sigue lejos del de EF (−0,66).
+■ Prueba de Hausman: H = 18,35, con χ12 (valor p < 0,001). Se rechaza Cov(BeerTaxit , αi ) = 0: la heterogeneidad no observada de cada estado estaˊ correlacionada con el impuesto, y el estimador de EA estaˊ sesgado. Se preﬁere efectos ﬁjos.
+84
+
+Comparacio´n de los estimadores EF, MCVF y PD
+■ Los estimadores de efectos ﬁjos (EF) y de MCO con variables ﬁcticias (MCVF) son ideˊnticos. ■ Si T = 2, las estimaciones de EF y de primeras diferencias (PD) son ideˊnticas, al igual que sus
+estadˊısticos de prueba. ■ Si T ≥ 3, los estimadores de EF y PD son insesgados y consistentes (con T ﬁjo cuando n → ∞),
+pero su eﬁciencia relativa varˊıa. ■ Con n grande y T pequen˜o, la eleccioˊn depende de la correlacioˊn serial de los errores uit :
+▶ si los uit no estaˊn autocorrelacionados, EF es maˊs eﬁciente que PD; ▶ al estimar en primeras diferencias disminuye la variacioˊn de las variables
+explicativas y, por tanto, los errores estaˊndar pueden ser elevados.
+85
+
+Efectos fijos (EF) versus primeras diferencias (PD) (cont.)
+■ Si los errores estaˊn correlacionados, es difˊıcil comparar la eﬁciencia de EF y PD. ■ ∆uit presenta autocorrelacioˊn incluso si uit originalmente no estaˊ autocorrelacionado. ■ Se puede contrastar la correlacioˊn serial en la ecuacioˊn en primeras diferencias de la forma
+habitual: 1. estimar en primeras diferencias y obtener los residuos εˆ︁it ; 2. con los datos combinados de todos los perˊıodos e individuos, regresar εˆ︁it sobre εˆ︁i,t−1 (o maˊs rezagos); 3. realizar una prueba t (o F ).
+■ En cambio, es difˊıcil probar la correlacioˊn serial de los errores transformados u˜︁it despueˊs de la estimacioˊn por EF.
+86
+
+Efectos fijos (EF) versus primeras diferencias (PD) (cont.)
+■ Si el teˊrmino de error es un paseo aleatorio, uit = ui,t−1 + εit , εit ∼ iid(0, σε2), (44)
+es decir, ∆uit = εit (sin autocorrelacioˊn), el estimador PD es maˊs eﬁciente que el estimador EF. ■ Con T grande y n pequen˜o es preferible usar el estimador PD: la inferencia con el estimador EF
+es potencialmente maˊs sensible a las violaciones de los supuestos claˊsicos.
+87
+
+Efectos fijos (EF) versus efectos aleatorios (EA)
+■ El modelo de EA no permite correlacioˊn entre los inobservables αi y los observables xit ; el modelo de EF sˊı.
+■ El modelo de EF no permite variables explicativas constantes en el tiempo; el modelo de EA sˊı. ■ Usar EF o EA depende del contexto:
+▶ si la variable explicativa clave es constante en el tiempo, no es posible usar EF; ▶ el modelo de EA es preferible a una estimacioˊn de MCO combinados, porque es
+maˊs eﬁciente.
+88
+
+Efectos fijos (EF) versus efectos aleatorios (EA) (cont.)
+■ En general, el modelo de EF se utiliza maˊs que el de EA cuando la variable explicativa clave cambia en el tiempo.
+■ Ademaˊs, el supuesto Cov(xit , αi ) = 0 (36) no se cumple en la mayorˊıa de los casos praˊcticos. ■ Note que cuando λ = 1 en (40), el estimador de EA es igual al estimador de EF.
+89
+
+Aplicacio´n: EF versus PD con Fatalities (T = 7)
+
+Efectos ﬁjos de estado Primeras diferencias (an˜o a an˜o)
+
+BeerTax
+
+−0,656 (0,289)
+
+0,014 (0,258)
+
+Errores estaˊndar agrupados por estado entre pareˊntesis. PD con intercepto; 288 observaciones (48 estados × 6 diferencias).
+■ Con T = 2 ambos estimadores coinciden; con T = 7 diﬁeren mucho: EF indica un efecto negativo signiﬁcativo y PD, un efecto nulo.
+■ Prueba de correlacioˊn serial en la ecuacioˊn en primeras diferencias: al regresar εˆ︁it sobre εˆ︁i,t−1 se obtiene ρˆ︁ = −0,26 (0,06). ▶ Si uit no tuviera autocorrelacioˊn, se esperarˊıa ρ = −0,5; si fuera un paseo aleatorio, ρ = 0. Se rechazan ambos extremos. ▶ Ninguno de los dos estimadores es claramente maˊs eﬁciente.
+■ Una diferencia tan grande entre EF y PD sugiere que alguˊn supuesto falla (por ejemplo, exogeneidad estricta o error de medicioˊn en BeerTax). La especiﬁcacioˊn con controles (Tabla 10.1) es maˊs creˊıble que el modelo con un solo regresor.
+90
+
+S´ıntesis: experimentos y DID
+■ En un experimento controlado aleatorio, el estimador de diferencias (2) estima el efecto causal promedio; los regresores adicionales mejoran la precisioˊn (STAR).
+■ En un cuasi-experimento, la asignacioˊn “como si” aleatoria puede no eliminar las diferencias entre grupos. Si esas diferencias son permanentes, DID las elimina al comparar cambios en vez de niveles.
+■ El supuesto clave de DID es el de tendencias paralelas (8). ■ El DID se puede calcular de tres formas equivalentes: diferencia de medias (6), regresioˊn en
+primeras diferencias (9) y regresioˊn con interaccioˊn (14). Con datos apilados, los errores estaˊndar deben agruparse por individuo.
+91
+
+S´ıntesis: datos de panel
+■ Con datos de panel se puede controlar la heterogeneidad no observada constante en el tiempo (αi ), que en un corte transversal genera sesgo por variable omitida (Fatalities: el signo del impuesto a la cerveza pasa de positivo a negativo).
+■ Con T = 2, la regresioˊn en primeras diferencias (22) elimina αi ; con T ≥ 2, la regresioˊn de efectos ﬁjos (27) usa todos los perˊıodos. Los efectos ﬁjos de tiempo (31) controlan factores comunes a todas las entidades que cambian en el tiempo.
+■ En modelos de efectos ﬁjos, los errores estaˊndar deben agruparse por entidad, ya que el error puede presentar correlacioˊn serial.
+■ Si Cov(xit , αi ) = 0 (36), el estimador de efectos aleatorios (MCGF) es maˊs eﬁciente; si no se cumple, es sesgado y se preﬁere efectos ﬁjos. La prueba de Hausman (43) contrasta este supuesto (en Fatalities se rechaza).
+■ Con controles (Tabla 10.1), el efecto del impuesto a la cerveza se reduce a −0,45 y es impreciso: conviene ser cauto con las conclusiones de polˊıtica.
+92
+
+Referencias
+Card, D. y Krueger, A. B. (1994). Minimum wages and employment: A case study of the fast-food industry in New Jersey and Pennsylvania. American Economic Review, 84(4), 772–793.
+Kleiber, C. y Zeileis, A. (2020). AER: Applied Econometrics with R. Paquete de R, versioˊn 1.2-9. Kiel, K. A. y McClain, K. T. (1995). House prices during siting decision stages: The case of an incinerator from rumor
+through operation. Journal of Environmental Economics and Management, 28(2), 241–255. Stock, J. H. y Watson, M. W. (2012). Introduccioˊn a la Econometrˊıa (3.ª ed.). Pearson. Capˊıtulos 10 y 13. Wooldridge, J. M. (2010). Introduccioˊn a la econometrˊıa: un enfoque moderno (4.ª ed.). Cengage Learning. Capˊıtulos
+13 y 14. Datos: AER::STAR y AER::Fatalities (R); public.dat de Card y Krueger (https://davidcard.berkeley.edu/data_ sets.html); KIELMC (Wooldridge).
+93
+
+Anexo: STAR con regresores adicionales (grado K)
+
+Cuadro: Estimador de diferencias con regresores adicionales. Variable dependiente: puntaje total en K
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+SmallClass
+RegAide Experiencia del profesor Hombre Almuerzo gratuito Afroamericano Otra raza Efectos ﬁjos por escuela
+
+13,90∗∗∗ (2,45) 0,31 (2,27)
+No
+
+14,01∗∗∗ (2,45) −0,60 (2,25) 1,47∗∗∗ (0,17)
+No
+
+15,93∗∗∗ (2,24) 1,22 (2,04)
+0,74∗∗∗ (0,17)
+Sˊı
+
+15,89∗∗∗ (2,16)
+1,79 (1,96) 0,66∗∗∗ (0,17) −12,09∗∗∗ (1,67) −34,70∗∗∗ (1,99) −25,43∗∗∗ (3,50)
+−8,50 (12,52)
+Sˊı
+
+N
+
+5.786
+
+5.766
+
+5.766
+
+5.748
+
+R¯2
+
+0,007
+
+0,020
+
+0,223
+
+0,281
+
+Errores estaˊndar robustos (HC1) entre pareˊntesis. ∗∗∗: signiﬁcativo al 1 %. Replica la Tabla 13.2 de Stock y Watson 94
+(2012). Script: Scripts R Clase06 02 STAR Regresores.R.
+
+Anexo: interpretacio´n
+■ El efecto de SmallClass se mantiene entre 13,9 y 15,9 puntos en las cuatro especiﬁcaciones: como el tratamiento se asignoˊ al azar, es (casi) independiente de los regresores adicionales y agregarlos no lo sesga.
+■ El error estaˊndar de SmallClass baja de 2,45 a 2,16 a medida que los regresores explican maˊs variacioˊn del puntaje (R¯2 sube de 0,007 a 0,281): mayor eﬁciencia.
+■ El leve aumento al incluir efectos ﬁjos por escuela es coherente con el disen˜o: la aleatorizacioˊn se hizo dentro de cada escuela.
+■ Los coeﬁcientes de los regresores adicionales (almuerzo gratuito, raza, etc.) no tienen interpretacioˊn causal (ver (4)): capturan diferencias asociadas a esas caracterˊısticas.
+95
+
+

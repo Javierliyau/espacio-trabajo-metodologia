@@ -1,0 +1,1001 @@
+#Economi´aUSACH  Econometr´ia II
+
+                 M´etodos de Scoring
+                 Primavera 2026
+
+                 Brian Pfeng Ibacache
+                 Departamento de Econom´ia, USACH
+                 14 de octubre de 2026
+                      Agenda
+
+Introduccio n
+    ¿Que es el scoring?
+
+Scorecard
+    Clasificacion de riesgo
+    Tabla de distribucion del score
+    Uso del score en la toma de decisiones
+
+Desarrollo del scorecard: etapas
+    Proceso general
+    Etapa 1: revision de la informacion y definicion de parametros
+    Segmentacio n
+    Etapa 2: desarrollo de la base de datos
+
+Desarrollo del scorecard: pasos
+    Etapa 3: pasos del desarrollo
+    Paso 1: exploracion y limpieza de los datos
+    Paso 2: analisis inicial de caracteristicas (KGB)
+    Paso 3: scorecard preliminar
+    Pasos 4 y 5: inferencia sobre los rechazos
+
+Scorecard final
+    Paso 6: escalamiento del scorecard
+
+Validacio n
+    Paso 7: validacion del scorecard
+
+Ejemplo en R: German Credit
+    Datos y disen~o
+    Tramificacion, WOE e IV
+    Modelo y scorecard
+    Validacio n
+
+Referencias
+
+                                                                                                                          2
+Estructura de la clase
+
+Introduccio n                                            Scorecard final
+    ¿Que es el scoring?                                      Paso 6: escalamiento del scorecard
+
+Scorecard                                                Validacio n
+    Clasificacion de riesgo                                  Paso 7: validacion del scorecard
+    Tabla de distribucion del score
+    Uso del score en la toma de decisiones               Ejemplo en R: German Credit
+                                                             Datos y disen~o
+Desarrollo del scorecard: etapas                             Tramificacion, WOE e IV
+    Proceso general                                          Modelo y scorecard
+    Etapa 1: revision de la informacion y definicion de      Validacio n
+    parametros
+    Segmentacio n                                        Referencias
+    Etapa 2: desarrollo de la base de datos
+
+Desarrollo del scorecard: pasos
+    Etapa 3: pasos del desarrollo
+    Paso 1: exploracion y limpieza de los datos
+    Paso 2: analisis inicial de caracteristicas (KGB)
+    Paso 3: scorecard preliminar
+    Pasos 4 y 5: inferencia sobre los rechazos
+
+                                                                                                 3
+                   Introduccio´n
+
+ El score, tambien conocido como "puntaje", es una herramienta que permite mejorar la certeza
+   de una prediccion de respuesta de tipo binaria u ordinal.
+
+ Previo a el, existe un modelo que toma en cuenta la propia historia del problema en cuestion y
+   que expresa la asociacion de las variables predictoras con la respuesta.
+
+ Su importancia radica en que simplifica la utilizacion de dicho modelo, asignando un puntaje a
+   cada grupo de variables predictoras (X ).
+
+                                                                                                                       4
+                      Aplicaciones
+
+El score tiene tantas aplicaciones como los modelos de regresion logistica u otros utilizados con foco
+en la clasificacion:
+
+    En ciencias sociales, se utiliza para asignar el "estrato socioeconomico" de una persona u hogar.
+    En ciencias medicas, permite medir el riesgo de accidentes cardiovasculares.
+    En finanzas, se utiliza con mucha frecuencia para medir el riesgo de que un individuo caiga en
+
+       incumplimiento, para determinar si ofrecer o entregar cierto producto crediticio, etc.
+
+                                                                                                                          5
+                      Clasificacio´n de riesgo
+
+    El score de riesgo es una herramienta para evaluar el nivel de riesgo asociado a un postulante o
+       a un cliente.
+
+    Permite identificar si el individuo, dado un puntaje determinado, tiene probabilidad de ser
+       "bueno" o "malo".
+
+    Estas probabilidades, junto con aspectos de negocio como las tasas de aprobacion esperadas,
+       ganancias, rotacion y perdidas, se utilizan como base para tomar decisiones.
+
+En palabras simples
+
+El scorecard consiste en un grupo de caracteristicas que estadisticamente se determinan como
+predictivas y que logran separar adecuadamente a los buenos de los malos.
+
+                                                                                                                          6
+                Ejemplo de scorecard
+
+Caracteristica  Atributo                  Puntaje  Caracteristica  Atributo               Puntaje
+
+Edad            Hasta 23 an~os               63    EC Card         No tiene                  83
+Edad            Entre 23 y 25 an~os          76    EC Card         Tiene                     93
+Edad            Entre 25 y 28 an~os          79
+Edad            Entre 28 y 34 an~os          85    Ingreso         Hasta 500k                40
+Edad            Entre 34 y 46 an~os          94    Ingreso         Entre 500k y 1.550k       55
+Edad            Entre 46 y 51 an~os         103    Ingreso         Entre 1.550k y 1.850k     67
+Edad            Mayor que 51 an~os          105    Ingreso         Entre 1.850k y 2.550k     92
+                                                   Ingreso         Mas que 2.550k           105
+Tarjeta         American Express, Visa       80
+                Otra, Visa Mi Banco, sin
+Tarjeta         tarjeta de credito           99
+                Tarjeta Cheque, Master-
+                Card, otras TC
+
+                Ejemplo parcial de un scorecard.
+
+                                                                                                   7
+                   Caracter´isticas de los individuos
+
+ Las caracteristicas de los individuos se extraen de fuentes de datos disponibles en la institucion,
+   asi como de fuentes externas.
+
+ Ejemplos de caracteristicas:
+        Demograficas: edad, tiempo en la misma residencia, antigu¨edad laboral, comuna, etc.
+        Relacionadas con la institucion: antigu¨edad en el banco, cantidad de productos
+           contratados, comportamiento de pago interno, etc.
+        Comportamiento externo: cantidad de consultas externas, comportamiento de pago en el
+           sistema financiero, registros publicos, etc.
+        Datos patrimoniales.
+        Otros.
+
+                                                                                                                       8
+                      Caracter´isticas, atributos y puntajes
+
+    A cada atributo (Edad es una caracteristica; "Entre 25 y 28 an~os" es un atributo) se le asigna un
+       puntaje a partir de analisis estadistico.
+
+    Este puntaje considera varios factores, como la fortaleza predictiva de la caracteristica, la
+       correlacion entre las caracteristicas y factores operacionales.
+
+Score total
+
+El score total de la persona es la suma de los puntajes de cada atributo presente en el individuo en
+estudio.
+
+                                                                                                                          9
+Tabla de distribucio´n del score
+
+Un reporte como el siguiente es comun en el proceso de scoring. Interpretemos la fila destacada:
+
+Rango score                  Tasas
+
+701 a 783    Buenos  Marginal % malos Malos acum.  Aprobacio n
+601 a 700
+501 a 600    99,1 %  0,9 %          0,9 %             50,5 %
+401 a 500    97,3 %  2,7 %          2,0 %             35,9 %
+301 a 400    90,9 %  9,1 %          3,8 %             30,6 %
+201 a 300    76,1 %  23,9 %         5,3 %             25,4 %
+101 a 200    54,6 %  45,4 %         6,3 %             17,4 %
+86 a 100     41,1 %  58,9 %         6,8 %              8,6 %
+             27,7 %  72,3 %         6,9 %              2,9 %
+Total        25,0 %  75,0 %         6,9 %              1,8 %
+
+             93,1 %  6,9 %          6,9 %             21,6 %
+
+                                                                                                  10
+                      Interpretacio´n de la tabla
+
+Tramo destacado: 301 a 400 puntos
+
+    En ese tramo, la tasa marginal de malos es de 45,4 %. Es decir, esperamos que el 45,4 % de los
+       clientes que obtengan ese puntaje sean "malos".
+
+    Entre todos los clientes con score de 301 o mas (acumulando desde el tramo superior), la tasa
+       de malos es de 6,3 %.
+
+    La tasa de aceptacion de ese tramo es de 17,4 %; es decir, del total de clientes en ese tramo, se
+       acepta o aprueba el 17,4 %.
+
+                                                                                                                         11
+                   Estrategias basadas en el score
+
+ Con base en el cuadro anterior, una compan~ia puede decidir, por ejemplo, no aceptar a ningun
+   postulante con score menor a 300, o aumentar el costo de un producto segun el riesgo.
+
+ "Malo" se define generalmente con indicadores de desempen~o negativo, como quiebra, fraude,
+   morosidad, fuga, incumplimiento, etc.
+
+ Esta informacion define estrategias que buscan maximizar las ganancias y minimizar el
+   incumplimiento. Algunas estrategias:
+        Rechazar un credito o tarjeta.
+        Asignar un cupo menor en la tarjeta de credito.
+        Cobrar mayores tasas de interes.
+        Ofrecer celulares de prepago en vez de planes.
+        Incluir en una lista "negra" a los clientes con potencial de cometer fraude.
+
+                                                                                                                     12
+                   Impacto del scorecard
+
+ En cambio, los clientes de alto puntaje pueden obtener tasas preferenciales, mayores cupos de
+   tarjeta, upgrades a productos premium o productos adicionales de la empresa.
+
+ El impacto del uso del scorecard es muy amplio:
+        Simplifica el proceso de toma de decisiones: los clientes de alto riesgo se asignan a
+           analistas senior y los de menor riesgo a analistas junior, en las mismas sucursales u oficinas
+           centrales.
+        Reduce la rotacion originada por la lentitud de los procesos de decision, a traves de la
+           automatizacio n.
+        Se utiliza en la evaluacion de carteras en proceso de compra.
+        Ayuda a comparar la calidad del negocio, diferenciando por region, canal o proveedor.
+
+                                                                                                                     13
+ Proceso de desarrollo del scorecard
+
+Etapas que se consideran en el desarrollo de un scorecard.
+
+                                                                                           14
+                      Suficiencia y calidad
+
+Informaci´on limpia y de calidad
+
+    Debe existir una cantidad aceptable de "buenos" y "malos", y la informacion debe ser confiable y
+       limpia.
+
+    Para que el proceso sea mas simple, limpio y eficiente, es preferible que la informacion este en
+       datamarts o data warehouses.
+
+    La cantidad necesaria varia segun el proyecto, pero se deben cumplir los requerimientos de
+       significancia estadistica y aleatoriedad. En general, se utilizan entre 2 y 5 an~os de historia.
+
+                                                                                                                         15
+                      Exclusiones
+
+Informaci´on que no se considera
+
+    Comportamientos anormales.
+    Fraudes.
+    Funcionarios.
+    Casos no evaluables por falta de historial (por ejemplo, extranjeros sin historial en el sistema
+
+       financiero local).
+    Informacion inconsistente.
+
+Criterio
+
+Las exclusiones se justifican por la calidad o la representatividad de la informacion, no por
+caracteristicas personales como la nacionalidad, que ademas pueden generar sesgos o discriminacion.
+
+                                                                                                                         16
+                      Ventanas de seguimiento
+
+Supuesto: el desempen~o futuro refleja el comportamiento pasado
+
+    Con base en ese supuesto, se analiza el desempen~o de las cuentas abiertas en el pasado para
+       predecir el desempen~o de las cuentas que se abran en el futuro.
+
+    Para ello, se analizan las aperturas en un periodo determinado y se observa su desempen~o
+       posterior, para determinar si la cuenta se convirtio en "mala" o siguio siendo "buena".
+
+    Esto, junto con las variables recolectadas, constituye la muestra de desarrollo, a partir de la cual
+       se obtiene el scorecard.
+
+    Luego, en un punto del futuro, debemos determinar si el cliente se convirtio en "malo" o siguio
+       siendo "bueno", y asignar el desempen~o.
+
+    Ventana de muestra: periodo utilizado para realizar el desarrollo del scorecard.
+    Ventana de desempen~o: ventana de tiempo en la que se hace seguimiento a los clientes para
+
+       evaluar su desempen~o; se ubica "dentro" de la ventana de muestra.
+
+                                                                                                                         17
+                      Ventanas de seguimiento: diagrama
+
+Veamos de manera grafica ambos tipos de ventanas:
+                                                                       Para determinar la ventana de desempen~o, se
+                                                                       puede:
+                                                                           Hacer un analisis de cohortes o vintage.
+                                                                           Hacer un analisis tipo chain ladder y
+                                                                              determinar en que mes se acumula al
+                                                                              menos el 70 % de los malos, por ejemplo.
+
+                                                                                                                         18
+                      Variable de respuesta: definicio´n de "ma-
+                      lo"
+
+Como hemos visto, la idea es analizar el desempen~o futuro; para ello, debemos definir la variable que
+determina el desempen~o.
+
+    "Malo" sera quien cumpla algun comportamiento de interes (en general, negativo), como: mas de
+       90 dias de mora, abandono, incumplimiento, castigo, etc.
+
+    "Bueno" sera quien no es malo.
+    La evaluacion de cada caso particular dependera de la ventana de seguimiento.
+
+Ejemplo
+
+Si la ventana de seguimiento es de 12 meses, se sigue desde el mes t a todos los casos que son
+"buenos" y se evalua si, en algun momento de los 12 meses posteriores, mostraron el
+comportamiento de interes.
+
+                                                                                                                         19
+                      Segmentacio´n de las caracter´isticas
+
+En general, se realizan segmentaciones o tramificaciones de las variables explicativas con el fin de ob-
+tener una mejor separacion de los "malos". Para ello, se puede:
+
+    Usar la experiencia y el conocimiento de la industria, y validar dicha experiencia con analitica.
+    Generar segmentos usando tecnicas estadisticas como clustering o arboles de decision.
+
+Importante
+
+En cualquiera de los casos, los grupos deben ser lo suficientemente grandes para permitir un
+muestreo representativo para el desarrollo del scorecard.
+
+                                                                                                                         20
+                      Segmentacio´n: experiencia y conocimien-
+                      to de la industria
+
+En la segmentacion por conocimiento, las ideas surgen del propio conocimiento del negocio, de sus
+practicas o de consideraciones operacionales. Algunos ejemplos:
+
+    Las areas de marketing detectan perfiles de los postulantes.
+    Desarrollo de subproductos.
+    Necesidad de un trato diferenciado para un grupo (por ejemplo, clientes golden).
+
+Las segmentaciones tipicas de la industria son:
+    Demografica: ciudad, edad, urbano/rural, estilo de vida, tiempo en el sistema financiero, etc.
+    Tipo de producto: golden/platinum, tipo de seguro, plazo de la hipoteca, taman~o del credito, etc.
+    Canal: presencial, internet, telefonico.
+    Tipo de postulante: nuevo, antiguo, profesion, primera propiedad, etc.
+    Tipo de cliente: por ejemplo, solicitante de una tarjeta de credito que ya tiene un credito
+       hipotecario.
+
+                                                                                                                         21
+                      Segmentacio´n basada en estad´istica
+
+Clustering
+
+    Tecnicas muy utilizadas para identificar grupos similares entre si respecto de una variable
+       objetivo.
+
+    Una de ellas es K-means.
+
+A´rboles de decisi´on
+
+    El arbol de decision aisla la variable de interes (por ejemplo, bueno/malo) segun las
+       caracteristicas.
+
+    Tiene una interpretacion mucho mas sencilla.
+    Ademas de realizar la clasificacion, identifica los puntos optimos de corte.
+
+                                                                                                                         22
+    Ejemplo de a´rbol de decisio´n
+
+Ejemplo de arbol de decision. Fuente: adaptado de Siddiqi (2006).
+
+                                                                                               23
+                      Desarrollo de la base de datos
+
+Definidos los parametros en la etapa anterior, se construye la base de datos con la que se desarrollara
+el scorecard. Esta base debe contener el conjunto de caracteristicas (variables predictoras) y la variable
+objetivo. Ademas, se debe definir y parametrizar en la base:
+
+    Muestra de desarrollo: porcion de los datos con la que se desarrollara el scorecard.
+       Generalmente se utiliza el 70 % u 80 % de los datos.
+
+    Muestra de validacion: porcion restante, que se utilizara para validar de forma independiente las
+       bondades del modelo desarrollado y del scorecard definido.
+
+    Si el taman~o de muestra es muy reducido, se deberia desarrollar el scorecard con todos los
+       datos y realizar validaciones con muestras aleatorias generadas a partir del conjunto de datos.
+
+Pregunta
+
+Estos puntos, ¿a que parte de los contenidos revisados anteriormente corresponden?
+
+                                                                                                                         24
+        Desarrollo del scorecard: pasos
+
+Pasos del desarrollo del scorecard. KGB: Known Good Bad; AGB: All Good Bad.
+
+                                                                                                     25
+                      Paso 1: exploracio´n y limpieza de los datos
+
+Se deben realizar diversos analisis para entender los datos que se estan modelando. Esto incluye:
+    Exploracion inicial: estadisticas descriptivas (medias, medianas), distribucion de las variables,
+       proporcion de valores perdidos, etc. Las tecnicas de visualizacion son muy utilizadas aqui.
+    Manejo de valores perdidos y outliers: identificacion, confirmacion y solucion (imputacion,
+       eliminacion, categorizacion u otra).
+    Correlacion: el analisis puede hacerse en este paso o mas adelante. Sin embargo, es importante
+       anticipar eventuales problemas de multicolinealidad.
+
+                                                                                                                         26
+                      Paso 2: ana´lisis inicial de caracter´isticas
+                      (KGB)
+
+Existen dos grandes tareas en este paso:
+    Evaluar la capacidad predictiva de cada variable. Esto se conoce como analisis bivariado y ayuda
+       a descartar variables debiles o con comportamientos ilogicos.
+    Agrupar las variables fuertes (actividad conocida como tramificacion) y ordenarlas segun su
+       poder predictivo.
+            El indicador Weight of Evidence (WOE) se usa para medir el poder predictivo de cada
+              atributo.
+            El indicador Information Value (IV) se usa para medir el poder predictivo de la variable.
+            Tambien se consideran aspectos de negocio u operacionales, lo que se conoce como
+              criterio de juicio experto.
+
+                                                                                                                         27
+                           Ejemplo: tramificacio´n de la variable edad
+
+Edad     N % total         Buenos   % buenos   Malos         % malos   Tasa de malos         WOE
+
+Perdido   1.000   2,50 %       860     2,38 %    140           3,65 %         14,00 %    -42,719
+18-22     4.000  10,00 %     3.040     8,41 %    960         25,00 %          24,00 %   -108,980
+23-26     6.000  15,00 %     4.920    13,61 %  1.080         28,13 %          18,00 %
+27-29     9.000  22,50 %     8.100    22,40 %    900         23,44 %          10,00 %    -72,613
+30-34    10.000  25,00 %     9.500    26,27 %    500         13,02 %                       -4,526
+35-43     7.000  17,50 %     6.800    18,81 %    200                            5,00 %      70,196
+44+       3.000              2.940     8,13 %                  5,21 %           2,86 %    128,388
+                  7,50 %                           60          1,56 %           2,00 %    164,934
+                           36.160       100 %
+Total    40.000 100 %                          3.840           100 %            9,60 %
+
+Information Value = 0,668
+
+                                    Fuente: Siddiqi (2006).
+
+                                                                                                    28
+                   Puntos importantes del ejemplo
+
+ Los valores perdidos se agrupan por separado.
+ Se busca que cada grupo tenga al menos un 5 % de los casos. Todos los tramos de edad lo
+
+   cumplen; el grupo Perdido (2,5 %) es la excepcion y se mantiene aparte por tratarse de valores
+   faltantes.
+ No deben existir grupos con 0 buenos o 0 malos.
+ La tasa de malos y el WOE deben ser suficientemente diferentes entre un grupo y el siguiente,
+   lo que implica que la variable cumple su funcion de separar a los buenos de los malos.
+ La tendencia de los WOE debe ser logica: ir de negativo a positivo, sin ninguna reversion.
+
+                                                                                                                     29
+Definicio´n de WOE
+
+WOE: mide la fuerza de cada atributo para separar a los buenos de los
+malos
+
+Es una medida de la diferencia entre la proporcion de buenos y de malos en cada atributo. Esta
+
+basado en el calculo del logaritmo de los odds:
+
+                                  (                            )
+WOE = ln Distr. buenos × 100 (1)
+                                                 Distr. malos
+
+Ejemplo: atributo 23-26 an~os
+
+                               (                 )
+WOE = ln 0,1361 × 100 = -72,613
+                                  0,2813
+
+Valores negativos implican que, para ese atributo, existe una mayor proporcion de malos que de buenos.
+                                                                                                                         30
+Definicio´n de IV
+
+IV: mide el poder predictivo de la caracter´istica                                           (2)
+                                                                                                31
+Determina que variables tienen poder predictivo o influencia sobre la variable dependiente:
+                                K ( Distr. buenosi )
+
+                         IV = (Distr. buenosi - Distr. malosi ) × ln Distr. malosi
+
+                                                 i =1
+
+donde K es el numero total de categorias de la variable.
+
+Una regla habitual para evaluar el IV (Siddiqi, 2006) es:
+    Menor a 0,02: no predictiva.
+    Entre 0,02 y 0,1: debil.
+    Entre 0,1 y 0,3: media.
+    Mayor a 0,3: fuerte. Poner atencion a valores mayores a 0,5 (¿sobreajuste?).
+                      Tendencia lo´gica del WOE
+
+En los scorecards es fundamental que exista un orden logico entre los atributos y sus WOE.
+
+       Tendencia del WOE en los atributos de la variable Edad. Elaboracion propia con datos de Siddiqi (2006).
+
+                                                                                                                         32
+                      Tendencia ilo´gica del WOE
+
+En la figura anterior se observa una relacion monotona creciente entre el WOE y los tramos de edad; es
+decir, la proporcion de malos en los distintos atributos es decreciente. Esto tiene sentido de negocio,
+pues se sabe a priori que las personas mas jovenes tienen, en general, un perfil de riesgo mas alto
+que las personas mayores. Sin embargo, con datos reales y una tramificacion demasiado fina, puede
+aparecer un patron como el siguiente. . .
+
+ Edad en deciles, base German Credit (Hofmann, 1994). El WOE sube y baja sin un orden logico: hay que agrupar
+                                                                      tramos.
+
+                                                                                                                         33
+                      Consideraciones operacionales y de nego-
+                      cio
+
+Juicio experto
+
+Otra consideracion al agrupar variables tiene que ver con el juicio experto. Por ejemplo, si la variable
+analizada es geografica, se deberia considerar:
+
+    Formar grupos basados en comunas, provincias o regiones.
+    Formar grupos por taman~o poblacional.
+    Formar grupos separados por urbano/rural.
+
+                                                                                                                         34
+                   Paso 3: scorecard preliminar
+
+ El analisis inicial de caracteristicas sirvio para identificar el grupo de caracteristicas que deberian
+   considerarse en el modelo final y sus transformaciones adecuadas.
+
+ En el paso de scorecard preliminar, se pueden considerar varias tecnicas de modelamiento
+   predictivo para seleccionar las variables que, en conjunto, ofrecen mayor poder predictivo.
+
+ Algunas de las tecnicas usadas en la industria son:
+        Modelos de regresion logistica.
+        A rboles de decision.
+        Redes neuronales.
+
+                                                                                                                     35
+                   Paso 4: inferencia sobre los rechazos
+
+ La inferencia sobre los rechazos es una tecnica para mejorar la calidad del score, basada en el
+   uso de la informacion de los prestamos rechazados.
+
+ Al desarrollar un scorecard, normalmente se utiliza la informacion de individuos que
+   previamente fueron aceptados.
+
+ Sin embargo, el numero de clientes potenciales es significativamente mayor, y un scorecard
+   correcto debe reflejar el comportamiento esperado de la poblacion completa de clientes
+   potenciales.
+
+ La manera mas simple consiste en aplicar el scorecard KGB a los rechazados, asignarles la
+   condicion de bueno o malo segun un punto de corte del score y reestimar el modelo con
+   aceptados y rechazados.
+
+ Este metodo se conoce como Simple Augmentation.
+ Existen otros metodos, como Fuzzy Augmentation (cada rechazado entra como bueno y como
+
+   malo, ponderado por su probabilidad estimada), Iterative Reclassification, etc.
+
+                                                                                                                     36
+                   Paso 5: conjunto All Good Bad
+
+ La poblacion con los "buenos" y "malos" conocidos, ya ajustada por los rechazos, se conoce
+   como el conjunto de datos All Good Bad (AGB).
+
+ Con este conjunto de datos se realizara el scorecard final, que luego se pondra en produccion
+   para el negocio.
+
+                                                                                                                     37
+                      Paso 6: scorecard final
+
+    En este paso ya se produjo el scorecard final, con las caracteristicas finales y el algoritmo
+       estadistico.
+
+    Se asume que el scorecard final fue construido con el conjunto All Good Bad y que disponemos
+       de un conjunto de caracteristicas y de todos los resultados de la regresion logistica: intercepto,
+       parametros estimados y desempen~o del modelo.
+
+Lo que queda por resolver
+
+Escalar los scores, validar y evaluar la fortaleza del scorecard.
+
+                                                                                                                         38
+                       Escalamiento del score
+
+ El objetivo de desarrollar un scorecard es contar con una tabla de referencia que contenga los
+   puntajes asignados a cada categoria de cada variable. Para ello, es necesario distribuir el score
+   total entre todas las variables del modelo segun sus coeficientes.
+
+ Ademas, el scorecard debe estar en una escala comprensible (por ejemplo, 1-1.000).
+
+ La distribucion del score se facilita cuando este se expresa como una transformacion lineal del
+
+logaritmo de los odds:                               (       )
+
+                       S = C0 + C1 × ln p , p = P(bueno) (3)
+                                                        1-p
+
+donde  C0  y  C1  son  parametros  lineales  y    p  son  los  odds  buenos:malos.  Asi,  un  score  mas  alto  indica
+                                                1-p
+
+menor riesgo.
+
+                                                                                                                        39
+                Escalamiento del score: odds y logit
+
+La definicion requiere recordar los siguientes conceptos:
+
+ Odds: razon entre la probabilidad de ser bueno y la de ser malo. Por ejemplo, odds de 50:1
+   significa que, por cada 50 buenos pagadores, se espera 1 mal pagador.
+
+ La regresion logistica se estima para el evento "malo" (y = 1):
+                                                                 ) (            )
+(            )  n                                          (             n 
+   P (malo)                                                   p
+ln P(bueno) = 0 + ij xij = ln 1 - p = - 0 + ij xij (4)
+                i=1 j                                                    i=1 j
+
+donde xij = 1 si el individuo tiene el atributo j de la caracteristica i (y 0 si no), y n es el numero de
+
+caracteristicas. Reemplazando en (3):
+
+                                       ( n                            )
+                                        
+                                                                                             (5)
+                S = C0 - C1 0 +                               ij xij
+
+                                       i=1 j
+
+                                                                                                           40
+Obtencio´n de C0 y C1
+
+Para obtener los parametros C0 y C1 se hacen las siguientes consideraciones:
+    Si 1-p p = 1, entonces S = 500.
+    Si 1-p p = 999, entonces S = 900.
+
+Estas dos consideraciones dan como resultado el sistema de ecuaciones:
+
+           500 = C0 + C1 × ln(1)                                              (6)
+           900 = C0 + C1 × ln(999)                                               41
+
+Como ln(1) = 0, de la primera ecuacion C0 = 500; restando ambas ecuaciones:
+
+C0 = 500,  C1 = 900 - 500 = 400  57,9143
+                    ln(999) ln(999)
+Escalamiento con PDO (points to double the
+odds)
+
+En la industria es habitual fijar la escala con dos parametros interpretables: un score de referencia S0
+para unos odds o0, y los puntos necesarios para duplicar los odds (PDO):
+
+S = Offset + Factor × ln(odds),  Factor = PDO ,      Offset = S0 - Factor × ln(o0) (7)
+                                              ln(2)
+
+Ejemplo: 600 puntos con odds 50:1 y PDO = 20
+
+Factor = 20  28,8539,            Offset = 600 - 28,8539 × ln(50)  487,1229
+            ln(2)
+
+Cada 20 puntos adicionales, los odds buenos:malos se duplican (100:1 con 620 puntos, 200:1 con
+640, etc.).
+
+Relaci´on con el esquema anterior
+
+Es la misma ecuacion (3), con C0 = Offset y C1 = Factor. El esquema 500/900 equivale a un PDO de
+57,9143 × ln(2)  40,14 puntos.
+
+                                                                                                                         42
+               Puntaje por atributo
+
+Repartiendo C0 y el intercepto 0 en partes iguales entre las n caracteristicas de (5), el puntaje asociado
+
+al atributo j de la caracteristica i es:
+
+                                          (     )
+                                          Sij = - ij + 0 C1 + C0 (8)
+                                             n     n
+
+donde C0 y C1 son los valores calculados previamente; ij es el coeficiente de la regresion logistica para
+el atributo j de la caracteristica i; 0 es el intercepto, y n es la cantidad de caracteristicas (variables) que
+entraron en la regresion logistica final.
+
+Puntaje final
+
+ El puntaje de cada categoria de cada variable es el valor de Sij redondeado al entero mas
+   pro ximo.
+
+ El puntaje total S es igual a la suma de los Sij de los atributos que presenta el individuo.
+
+                                                                                                                 43
+                      Ejemplo: variables dummy versus WOE
+
+    Supongamos que realizamos una regresion logistica con las siguientes variables:
+            Sexo, con 2 atributos o categorias.
+            Ingreso, tramificada en 3 atributos o categorias.
+
+    Tendremos 3 coeficientes, uno para cada atributo (excluyendo el atributo base de cada variable),
+       mas el intercepto.
+
+    Notar que, al usar Ingreso tramificado, finalmente "discretizamos" la variable; por ello aporta con
+       2 coeficientes (3 tramos menos el tramo base) y no con 1.
+
+Uso del WOE como variable explicativa
+
+En scoring se recomienda usar el WOE como variable explicativa. Con ello, las variables se vuelven
+"continuas" y, en este mismo ejemplo, tendriamos solo 2 coeficientes (uno para Sexo y otro para
+Ingreso), mas el intercepto.
+
+                                                                                                                         44
+                   ¿Por que´ hacer la regresio´n con WOE?
+
+ Valores perdidos: como el WOE es una transformacion por partes basada en la discretizacion de
+   los datos, todos los valores faltantes caen en una categoria independiente, ya sea por si solos o
+   combinados con el tramo vecino que comparte una probabilidad de evento similar. Por lo tanto,
+   no se necesita un tratamiento especial para los valores faltantes.
+
+ Valores atipicos: dado que el WOE de cada tramo es una proyeccion del predictor sobre el
+   logaritmo de los odds de la respuesta, el valor bruto del predictor deja de importar y desaparece
+   el problema de los valores atipicos.
+
+ Linealidad: la transformacion WOE es estrictamente lineal con respecto al logaritmo de los odds.
+   Ademas, una variable numerica y sus funciones estrictamente monotonas convergen a la misma
+   transformacion WOE monotona.
+
+ Importancia del predictor: como el WOE es un indicador de la separacion entre "buenos" y
+   "malos", y su suma ponderada es el IV, es un estadistico comunmente usado para medir la
+   importancia del predictor.
+
+                                                                                                                     45
+Puntaje por atributo con WOE
+
+Con base en lo anterior, podemos reescribir la ecuacion (8) como:
+
+(     )
+Sij = - woeij i + 0 C1 + C0 (9)
+   n                                                               n
+
+donde:
+
+    woeij es el WOE del atributo j de la variable i. En la regresion se usa sin el factor ×100 de (1).
+    i es el coeficiente de la variable i. Como el WOE es mayor para los atributos de menor riesgo y
+
+       el modelo se estima para "malo", se espera i < 0.
+    0 es el intercepto de la regresion logistica.
+    n es la cantidad de caracteristicas usadas en la regresion; como estamos usando WOE, es igual a
+
+       la cantidad de variables.
+
+                                                                                                        46
+                   Validacio´n: me´todo 1
+
+ Como mencionamos, el scorecard se desarrollo con una muestra de desarrollo y se reservo una
+   parte de los datos (habitualmente entre 20 % y 30 %) para validacion (muestra de validacion).
+
+ La validacion se realiza para confirmar que el modelo desarrollado es aplicable a la poblacion y
+   que no tiene problemas de sobreajuste (overfitting).
+
+ Lo primero es comparar la distribucion de buenos y malos entre ambas muestras.
+
+                                                                                                                     47
+                      Validacio´n: me´todo 1
+
+Distribucion acumulada de buenos y malos por score, desarrollo (80 %) y validacion (20 %). Fuente: Siddiqi (2006).
+En la figura no se observan diferencias significativas entre las distribuciones de buenos y malos por
+score entre la muestra de desarrollo y la de validacion.
+
+                                                                                                                         48
+                   Validacio´n: me´todo 2
+
+ Otro metodo importante consiste en comparar algunos estadisticos entre ambas muestras.
+ La idea es comparar ambos conjuntos de estadisticos e identificar si las diferencias son
+
+   significativas.
+ Si existe dicha diferencia, indica un posible sobreajuste o subajuste, ya que al aplicar el modelo
+
+   en la muestra de validacion no se obtienen resultados similares.
+
+                                                                                                                     49
+Validacio´n: me´todo 2
+
+Estadistico  Descripcio n                           Desarrollo           Validacio n
+
+AIC          Akaike's Information Criterion  6.214,0279153                          -
+ASE          Average Squared Error           0,0301553132         0,0309774947
+AVERR        Average Error Function          0,1312675287         0,1355474611
+DFE          Degrees of Freedom for Error
+DFM          Model Degrees of Freedom                   23.609                      -
+DFT          Total Degrees of Freedom                          7                    -
+DIV          Divisor for ASE                                                        -
+ERR          Error Function                             23.616               45.768
+FPE          Final Prediction Error                     47.232    6.203,7361993
+MAX          Maximum Absolute Error          6.200,0279153                          -
+MSE          Mean Square Error                 0,030173195        0,9959395534
+NOBS         Sum of Frequencies              0,9962871546         0,0309774947
+NW           Number of Estimate Weights      0,0301642541                    22.884
+RASE         Root Average Sum of Squares                23.616                      -
+RFPE         Root Final Prediction Error                          0,1760042464
+RMSE         Root Mean Squared Error                           7                    -
+SBC          Schwarz's Bayesian Criterion    0,1736528525         0,1760042464
+SSE          Sum of Squared Errors           0,1737043324                           -
+SUMW         Sum of Case Weights Times Freq  0,1736785944          1.417,777979
+MISC         Misclassification Rate          6.270,5156734                   45.768
+PROF         Total Profit for GB              1.424,295752        0,0325117986
+APROF        Average Profit for GB                                       2.730.000
+                                                        47.232    119,29732564
+                                             0,0320121951
+
+                                                    3.430.000
+                                             145,24051491
+
+Salida de SAS. Destacados: los estadisticos de ajuste comparables entre muestras. Este ejemplo usa una particion
+  cercana a 50/50 (NOBS: 23.616 y 22.884). Los grados de libertad o divisores (DFE, DIV, NW, etc.) no informan
+                                                      sobre la calidad del scorecard.
+
+                                                                                                                  50
+Validacio´n: me´todo 3, discriminacio´n
+
+Lo mas usado en scoring es medir la capacidad del score para separar buenos de malos, en ambas
+muestras.
+
+Estad´istico de Kolmogorov-Smirnov (KS)
+
+Maxima distancia entre las distribuciones acumuladas del score de buenos (FB ) y de malos (FM ):
+
+KS = m´ax |FM (s) - FB (s)|                                                                       (10)
+s
+
+AUC y coeficiente de Gini
+
+El AUC es el area bajo la curva ROC (Clase 01): la probabilidad de que un bueno elegido al azar tenga
+mayor score que un malo elegido al azar. En la industria se reporta tambien el Gini:
+
+Gini = 2 × AUC - 1                                                                                (11)
+
+Si el KS o el AUC caen de forma importante en validacion, hay indicios de sobreajuste.
+                                                                                                                         51
+Validacio´n: me´todo 4, estabilidad (PSI)
+
+Population Stability Index (PSI)
+
+Compara la distribucion del score en una poblacion observada (Ak : validacion, o una cartera posterior)
+con la esperada (Ek : desarrollo), en K tramos de score definidos con la muestra de desarrollo:
+
+K ( Ak )                                   (12)
+PSI = (Ak - Ek ) ln
+k=1 Ek
+
+Regla habitual (Siddiqi, 2006):
+    PSI < 0,1: poblacion estable.
+    0,1  PSI < 0,25: cambio leve; conviene investigar.
+    PSI  0,25: cambio significativo.
+
+Relaci´on con el IV
+
+El PSI tiene la misma forma que el IV (2): en vez de comparar buenos con malos, compara dos
+poblaciones.
+
+                                                                                                                         52
+                  Ejemplo: scorecard con German Credit
+
+Base de datos German Credit (Hofmann, 1994)
+
+1.000 creditos de consumo de un banco aleman, con 20 caracteristicas del solicitante y la variable
+creditability (bueno/malo). Tasa de malos: 30 %.
+
+Disen~o del ejercicio
+
+    Muestra de desarrollo: 70 % (n = 700; tasa de malos 31,3 %). Muestra de validacion: 30 %
+       (n = 300; tasa de malos 27,0 %). Particion aleatoria con semilla 2026.
+
+    Cinco caracteristicas, tramificadas por juicio experto: cuenta (saldo de la cuenta corriente),
+       duracion (plazo en meses), historial (historial crediticio), ahorro y edad.
+
+    WOE e IV calculados solo con la muestra de desarrollo; logit de "malo" sobre los WOE; escala
+       PDO.
+
+Replicaci´on
+
+Script: Scripts R Clase02 02 Scorecard GermanCredit.R (solo R base; lee el CSV desde GitHub
+
+con read.csv()).                                                                                    53
+                            Tramificacio´n, WOE e IV (muestra de
+                            desarrollo)
+
+Atributo               n    Tasa malos     WOE    Atributo                  n Tasa malos WOE
+
+cuenta (IV = 0,691)              48,7 %  -0,735   historial (IV = 0,294)
+                                 42,5 %  -0,484
+Saldo < 0              193       27,7 %           Sin creditos o pagados    64   60,9 %  -1,231
+                                 11,2 %    0,175                                 33,1 %  -0,083
+0 a 200 DM             193                 1,280  Al dia o con atrasos      438  17,7 %
+                                 22,7 %                                                    0,752
+200 DM o mas           47        31,2 %    0,440  Critica / otros creditos  198
+                                 39,6 %    0,004
+Sin cuenta             267       54,2 %  -0,364   ahorro (IV = 0,169)
+                                         -0,957
+duracion (IV = 0,168)                             Menos de 500 DM           512  36,3 %  -0,226
+                                                                                 17,6 %    0,760
+Hasta 12 meses 247                                500 DM o mas / sin info. 188
+
+13 a 24                298                        edad (IV = 0,104)
+                                                     Hasta 25 an~os
+25 a 36                96                            26 a 33                123  45,5 % -0,607
+                                                     34 o mas
+Mas de 36              59                                                   233  31,8 % -0,022
+
+                                                                            344  25,9 % 0,266
+
+ Todos los WOE son monotonos y todas las variables tienen IV medio o fuerte. cuenta supera 0,5: conviene
+    revisarla, aunque su relacion con el riesgo es intuitiva.
+
+ historial: los clientes sin creditos previos son los mas riesgosos, y la cuenta "critica" (con creditos en otras
+    instituciones) es la de menor riesgo. Ese patron es propio de esta base y debe discutirse con el negocio
+    (juicio experto).
+
+                                                                                                                     54
+               Regresio´n log´istica sobre los WOE
+
+Variable       Coef. E.E.                               Todos los coeficientes son negativos, como
+                                                          se espera: a mayor WOE (menor riesgo),
+Intercepto     -0,791  0,094                              menor P(malo).
+WOE cuenta     -0,831  0,119
+WOE duracion   -0,856  0,224                            Si una variable entrara con signo positivo,
+WOE historial  -0,749  0,173                              su puntaje quedaria invertido respecto de
+WOE ahorro     -0,729  0,238                              su WOE; seria una sen~al de
+WOE edad       -0,634  0,276                              multicolinealidad o de una tramificacion
+                                                          inadecuada.
+Logit de P(malo); n = 700. Todos los coeficientes son
+                      significativos al 5 %.            Los coeficientes cercanos a -1 indican que
+                                                          el WOE de cada variable ya resume bien su
+                                                          relacion con el logaritmo de los odds.
+
+                                                       55
+                         Scorecard resultante
+
+Escala PDO del ejemplo anterior (600 puntos con odds 50:1, PDO = 20): Factor = 28,8539, Offset = 487,1229,
+n = 5. Puntajes segun (9).
+
+Caracteristica Atributo   Puntaje  Caracteristica Atributo               Puntaje
+
+cuenta    Saldo < 0       84       historial   Sin creditos o pagados    75
+cuenta                             historial
+cuenta    0 a 200 DM      90       historial   Al dia o con atrasos      100
+cuenta
+          200 DM o mas    106      ahorro      Critica / otros creditos  118
+duracion                           ahorro
+duracion  Sin cuenta      133                  Menos de 500 DM           97
+duracion                           edad
+duracion  Hasta 12 meses  113      edad        500 DM o mas / sin info.  118
+                                   edad
+          13 a 24         102                  Hasta 25 an~os            91
+
+          25 a 36         93                   26 a 33                   102
+
+          Mas de 36       78                   34 o mas                  107
+
+Ejemplo
+
+Un solicitante sin cuenta corriente (133), con plazo de 12 meses (113), historial al dia (100), ahorro menor a 500
+DM (97) y 40 an~os (107) obtiene S = 550. Rango del score en desarrollo: 431 a 589.
+
+                                                                                                                         56
+                   Validacio´n: discriminacio´n y estabilidad
+
+Muestra    KS AUC Gini
+
+Desarrollo 0,446 0,777 0,554
+Validacion 0,432 0,777 0,554
+
+Tramo de score % desarr. % valid. Tasa malos
+
+Hasta 485  22,6 %  20,0 %  63,3 %
+486 a 503  18,3 %  17,7 %  28,3 %
+504 a 525  20,1 %  19,7 %  25,4 %
+526 a 551  19,3 %  20,7 %  11,3 %
+552 o mas  19,7 %  22,0 %  9,1 %
+
+Tramos: quintiles del score en desarrollo. Tasa de
+    malos: muestra de validacion. PSI = 0,007.
+
+Conclusi´on
+
+El KS y el AUC practicamente no cambian entre muestras (sin sen~ales de sobreajuste), la distribucion del score es
+estable (PSI < 0,1) y la tasa de malos decrece con el score: de 63,3 % en el tramo mas bajo a 9,1 % en el mas alto.
+
+                                                                                                                         57
+                      Referencias
+
+Hofmann, H. (1994). Statlog (German Credit Data) [base de datos]. UCI Machine Learning Repository.
+   https://doi.org/10.24432/C5NC77. Copia en CSV usada en el script: repositorio scorecardpy (S.
+   Xie), en GitHub.
+
+Siddiqi, N. (2006). Credit Risk Scorecards: Developing and Implementing Intelligent Credit Scoring. Hoboken,
+   NJ: John Wiley & Sons.
+
+                                                                                                                         58
+

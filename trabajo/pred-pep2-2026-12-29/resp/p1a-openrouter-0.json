@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.45,
+  "logit": 0.82,
+  "efpar": 0.78,
+  "mv": 0.22,
+  "matriz": 0.68,
+  "roc": 0.38,
+  "woe": 0.82,
+  "score": 0.72,
+  "eca": 0.32,
+  "did": 0.85,
+  "vf": 0.62,
+  "c_kielmc": 0.33,
+  "c_mroz": 0.52,
+  "c_spector": 0.78,
+  "c_card": 0.28,
+  "c_german": 0.4,
+  "c_slep": 0.24
+ },
+ "razon": "Se priorizan señales explícitas: logit a mano (Spector), WOE/scorecard, DiD con medias, matriz de confusión y efectos parciales. Casos concretos se mantienen bajo 0,5 por tasa base. MLE y ECA tienen poco tiempo de clase; ROC y casos Card/SLEP son secundarios.",
+ "_pie": "e. MLE y ECA tienen poco tiempo de clase; ROC y casos Card/SLEP son secundarios.\"\n}\n[openrouter/nvidia/nemotron-3.5-super-vl:free] 4,522 tokens · $0.00 (gratis)"
+}

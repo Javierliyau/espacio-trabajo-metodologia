@@ -1,0 +1,17 @@
+suppressMessages({library(wooldridge);library(AER);library(plm)})
+s <- function(m) print(round(coef(summary(m)),4))
+data(Fatalities); f<-Fatalities; f$fr<-f$fatal/f$pop*10000
+s(lm(fr~beertax,subset(f,year==1982))); s(lm(fr~beertax,subset(f,year==1988)))
+a<-subset(f,year==1982);b<-subset(f,year==1988); s(lm(I(b$fr-a$fr)~I(b$beertax-a$beertax)))
+p<-pdata.frame(f,index=c("state","year"))
+w<-plm(fr~beertax,p,model="within"); s(w); print(coeftest(w,vcovHC(w,type="HC1",cluster="group")))
+w2<-plm(fr~beertax,p,model="within",effect="twoways"); print(coeftest(w2,vcovHC(w2,type="HC1",cluster="group")))
+re<-plm(fr~beertax,p,model="random"); s(re); print(phtest(w,re)); s(plm(fr~beertax,p,model="pooling"))
+cat("== MROZ\n"); data(mroz)
+fo<-inlf~nwifeinc+educ+exper+expersq+age+kidslt6+kidsge6
+s(lm(fo,mroz)); l<-glm(fo,binomial,mroz); s(l); print(c(logLik(l),1-l$deviance/l$null.deviance)); q<-glm(fo,binomial("probit"),mroz); s(q); print(logLik(q))
+print(colMeans(mroz[,c("nwifeinc","educ","exper","expersq","age","kidslt6","kidsge6","inlf")]))
+cat("== JTRAIN\n"); data(jtrain); j<-pdata.frame(jtrain,index=c("fcode","year")); s(plm(lscrap~d88+d89+grant+grant_1,j,model="within"))
+cat("== WAGEPAN\n"); data(wagepan); w<-pdata.frame(wagepan,index=c("nr","year"))
+g<-lwage~educ+black+hisp+exper+expersq+married+union+factor(year)
+for(m in c("pooling","random","within")) print(round(coef(summary(plm(g,w,model=m)))[,1:2],3))

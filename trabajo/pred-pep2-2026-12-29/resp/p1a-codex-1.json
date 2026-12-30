@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.24,
+  "logit": 0.91,
+  "efpar": 0.89,
+  "mv": 0.11,
+  "matriz": 0.62,
+  "roc": 0.22,
+  "woe": 0.58,
+  "score": 0.46,
+  "eca": 0.27,
+  "did": 0.72,
+  "vf": 0.33,
+  "c_kielmc": 0.24,
+  "c_mroz": 0.21,
+  "c_spector": 0.39,
+  "c_card": 0.15,
+  "c_german": 0.31,
+  "c_slep": 0.19
+ },
+ "razon": "En 80 minutos caben cuatro o cinco ejercicios con subapartados. Las señales más directas favorecen calcular probabilidades y efectos parciales juntos. Scoring tuvo más tiempo de clase y una advertencia explícita. DiD con cuatro medias y matriz de confusión encajan en el formato. Los ejemplos trabajados orientan el tipo de pregunta, pero el caso exacto puede variar.",
+ "_pie": "Los ejemplos trabajados orientan el tipo de pregunta, pero el caso exacto puede variar.\"\n}\n\n---\n[codex/gpt-6.2-sol] 1,636 tokens · $0.00 (cuota ChatGPT, no API)"
+}

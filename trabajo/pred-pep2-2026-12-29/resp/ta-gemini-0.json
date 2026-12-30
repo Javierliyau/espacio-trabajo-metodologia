@@ -1,0 +1,45 @@
+{
+ "prob": {
+  "mensual": 0.85,
+  "trimestral": 0.12,
+  "anual_diaria": 0.03,
+  "chilena": 0.75,
+  "c_desemp": 0.35,
+  "c_ipc": 0.2,
+  "c_pib": 0.2,
+  "c_ventas": 0.1,
+  "c_expo": 0.05,
+  "c_tc": 0.04,
+  "turismo": 0.03,
+  "c_energia": 0.03,
+  "c_turismo": 0.03,
+  "c_libro": 0.25,
+  "log": 0.8,
+  "d1": 0.85,
+  "D1": 0.7,
+  "sar": 0.75,
+  "datos_dados": 0.95,
+  "formal": 0.9,
+  "pronos": 0.85,
+  "interp": 0.95,
+  "quiebre": 0.4
+ },
+ "consignas": [
+  "Grafique la serie original, aplique transformación logarítmica si corresponde e interprete la necesidad de estabilizar la varianza.",
+  "Realice pruebas formales de estacionariedad (ADF y KPSS) en niveles y justificadamente determine el orden de integración (d y D).",
+  "Analice las funciones de autocorrelación (ACF) y autocorrelación parcial (PACF) para proponer al menos 3 modelos candidatos (ARIMA/SARIMA).",
+  "Estime los modelos candidatos y construya una tabla comparativa indicando criterios de información (AIC, BIC) y métricas de error (RMSE, MAPE).",
+  "Evalúe la validez del modelo seleccionado mediante la prueba de Ljung-Box sobre los residuos (ausencia de autocorrección).",
+  "Genere el pronóstico fuera de muestra para el horizonte solicitado y grafique con sus respectivos intervalos de confianza.",
+  "Interprete económicamente los resultados del pronóstico y discuta posibles limitaciones (efecto pandemia/quiebre estructural)."
+ ],
+ "trampas": [
+  "Comparar valores de AIC/BIC entre modelos que tienen distinto orden de diferenciación (d o D).",
+  "Diferenciar dos veces la serie sin verificar previamente si con d=1 ya era estacionaria.",
+  "Olvidar la componente estacional (S=12) en series mensuales con patron recurrente visible.",
+  "Confundir la lectura de la ACF (determina orden MA) con la PACF (determina orden AR).",
+  "Evaluar el ajuste solo con R2 o AIC sin realizar el test de Ljung-Box para validar residuos blancos."
+ ],
+ "razon": "El taller replicará la metodología del video sobre IMACEC/Desempleo: análisis gráfico, prueba ADF formal, identificación visual con ACF/PACF, tabla comparativa de candidatos ARIMA/SARIMA mediante AIC/RMSE, diagnóstico de residuos con Ljung-Box y pronóstico fuera de muestra, priorizando series macroeconómicas mensuales chilenas.",
+ "_pie": "n Ljung-Box y pronóstico fuera de muestra, priorizando series macroeconómicas mensuales chilenas.\"\n}\n```\n[gemini/gemini-3.6-flash] 3,497 tokens · $0.00 (gratis)"
+}

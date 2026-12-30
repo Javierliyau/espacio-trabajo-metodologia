@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.44,
+  "logit": 0.94,
+  "efpar": 0.91,
+  "mv": 0.43,
+  "matriz": 0.79,
+  "roc": 0.53,
+  "woe": 0.67,
+  "score": 0.72,
+  "eca": 0.24,
+  "did": 0.85,
+  "vf": 0.38,
+  "c_kielmc": 0.22,
+  "c_mroz": 0.27,
+  "c_spector": 0.39,
+  "c_card": 0.16,
+  "c_german": 0.29,
+  "c_slep": 0.2
+ },
+ "razon": "Los anuncios del profesor y el simulacro favorecen cálculo de probabilidades, efectos parciales, clasificación y DiD. El tiempo dedicado a scoring y la indicación de llevar calculadora refuerzan WOE y scorecard. Verosimilitud gana peso por el simulacro, aunque tuvo poca cobertura. En 80 minutos, varias claves pueden compartir ejercicio y los ejemplos vistos pueden reemplazarse por datos nuevos.",
+ "_pie": " pueden compartir ejercicio y los ejemplos vistos pueden reemplazarse por datos nuevos.\"\n}\n\n---\n[codex/gpt-6.2-sol] 3,776 tokens · $0.00 (cuota ChatGPT, no API)"
+}

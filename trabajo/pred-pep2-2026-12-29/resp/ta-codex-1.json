@@ -1,0 +1,44 @@
+{
+ "prob": {
+  "mensual": 0.76,
+  "trimestral": 0.19,
+  "anual_diaria": 0.05,
+  "chilena": 0.8,
+  "c_desemp": 0.07,
+  "c_ipc": 0.14,
+  "c_pib": 0.12,
+  "c_ventas": 0.18,
+  "c_expo": 0.09,
+  "c_tc": 0.08,
+  "c_turismo": 0.09,
+  "c_energia": 0.12,
+  "c_libro": 0.15,
+  "log": 0.57,
+  "d1": 0.67,
+  "D1": 0.38,
+  "sar": 0.61,
+  "datos_dados": 0.86,
+  "formal": 0.73,
+  "pronos": 0.8,
+  "interp": 0.92,
+  "quiebre": 0.31
+ },
+ "consignas": [
+  "Grafique la serie, identifique tendencia y estacionalidad, y justifique si conviene aplicar logaritmo.",
+  "Separe cronológicamente los datos en entrenamiento y prueba.",
+  "Evalúe la estacionariedad con ADF o KPSS y justifique los órdenes de diferenciación d y D.",
+  "Lea la ACF y la PACF de la serie resultante y proponga órdenes para dos o tres modelos ARIMA o SARIMA.",
+  "Ajuste los candidatos, compare el AIC cuando corresponda y aplique Ljung-Box a los residuos. Interprete.",
+  "Pronostique el período de prueba, calcule RMSE o MAPE y justifique la elección del modelo final.",
+  "Con el modelo elegido, pronostique los próximos períodos e interprete el resultado en la escala original."
+ ],
+ "trampas": [
+  "Comparar AIC entre modelos con distinta diferenciación.",
+  "Diferenciar dos veces por aplicar manualmente la transformación y volver a pedirla al ajustar el modelo.",
+  "Confundir la hipótesis nula de ADF con la de KPSS.",
+  "Dar por válido el modelo con menor AIC sin revisar sus residuos.",
+  "Usar datos del tramo de prueba para ajustar los candidatos."
+ ],
+ "razon": "El taller anuncia una serie nueva y ajuste de candidatos, lo que favorece repetir el recorrido del video. Los dos ejemplos aplicados son mensuales y chilenos, pero ya se trabajaron. En tres horas, espero que la mayor parte del puntaje se concentre en diferenciación, ajuste, diagnóstico y elección del modelo.",
+ "_pie": " del puntaje se concentre en diferenciación, ajuste, diagnóstico y elección del modelo.\"\n}\n\n---\n[codex/gpt-6.2-sol] 2,426 tokens · $0.00 (cuota ChatGPT, no API)"
+}

@@ -1,0 +1,77 @@
+Simulacro de Repaso para la PEP 1
+Econometr´ıa II - Post-Paro
+Ayudante: Jorge Riquelme 4 de diciembre de 2026
+Instrucciones de Simulacro
+¡Hola a todos! Esta gu´ıa est´a disen˜ada para que se pongan a prueba. Aqu´ı no hay soluciones ni pistas, al igual que en la prueba real. T´omense su tiempo, saquen su calculadora cient´ıfica y resuelvan cada paso a mano.
+Tips para la prueba: Escriban todas las f´ormulas que usen. Si se bloquean con un c´alculo, sigan con el siguiente paso, el profesor evalu´a el desarrollo. Recuerden que en Logit/Probit el coeficiente β no es la probabilidad directa.
+Ejercicio 1: Modelos Binarios (Logit / Probit / MPL) Una tienda quiere predecir la probabilidad de que un cliente compre un producto (Y = 1) segu´n su ingreso (X). Se estima un modelo Logit con la siguiente ecuaci´on:
+z = −1.5 + 0.8X Datos de ayuda: Asume que e0.9 = 2.459 y e0.8 = 2.225.
+a. Si un cliente tiene un ingreso X = 3, ¿cu´al es el valor de z? b. Usando la f´ormula de la log´ıstica, ¿cu´al es la probabilidad de que compre? c. Si en vez de Logit hubi´esemos usado un MPL con un coeficiente de 0.1, ¿c´omo interpre-
+tar´ıas ese 0.1 frente al 0.8 del Logit? d. Calcula e interpreta el Odds Ratio del coeficiente de ingreso. e. Supongamos ahora que el modelo estimado fue un Probit con el mismo ´ındice lineal z.
+Usando la tabla normal est´andar adjunta, ¿cu´al es la probabilidad de compra?
+Tabla de la Distribuci´on Normal Est´andar (Extracto) z Φ(z) z Φ(z) z Φ(z)
+0.80 0.7881 0.88 0.8106 0.96 0.8315 0.82 0.7939 0.90 0.8159 0.98 0.8365 0.84 0.7995 0.92 0.8212 1.00 0.8413 0.86 0.8051 0.94 0.8264 1.02 0.8461
+1
+
+Ejercicio 2: M´axima Verosimilitud y Bondad de Ajuste
+
+Un profesor corre un modelo Logit para predecir si un alumno reprueba un ramo. El modelo completo (con todas las variables) tiene una log-verosimilitud (Lnr) de -120. El modelo restringido (solo con intercepto) tiene una L0 de -180. El modelo inicial tiene 10 variables.
+
+a. Calcula el Pseudo R2 de McFadden. ¿Es un buen ajuste?
+
+b. Si el modelo restringido (quitando 2 variables) tiene una log-verosimilitud de -125, cal-
+
+cula el Test de Raz´on de Verosimilitud (RV) y concluye si esas 2 variables son
+
+significativas
+
+(usa
+
+un
+
+nivel
+
+cr´ıtico
+
+χ2
+2,0.05
+
+=
+
+5.99).
+
+Ejercicio 3: Curva ROC y Matriz de Confusi´on
+
+Un modelo de clasificaci´on predice si un correo es Spam (Y = 1) o no (Y = 0). Tenemos los datos de 4 correos:
+
+Correo
+A B C D
+
+Real (Spam=1)
+1 0 1 0
+
+Probabilidad Estimada (Pˆ)
+0.85 0.60 0.40 0.20
+
+a. Con un umbral de 0.5, construye la Matriz de Confusi´on (identifica VP, FP, FN, VN).
+b. Calcula la Sensibilidad y la Exactitud.
+c. Si el costo de que un Spam llegue a la bandeja de entrada (Falso Negativo) es alt´ısimo, ¿deber´ıamos subir o bajar el umbral? ¿Por qu´e?
+
+Ejercicio 4: Diferencias en Diferencias (DiD)
+Una empresa aplica un curso de capacitaci´on (Tratamiento=1) a una sucursal y deja otra igual (Control=0). Medimos las ventas antes y despu´es de la pol´ıtica.
+
+Sucursal
+Control Tratamiento
+
+Ventas Antes
+500 400
+
+Ventas Despu´es
+550 600
+
+a. ¿Cu´al es la tendencia natural de las ventas? (Cambio en el control). b. ¿Cu´al es el cambio del grupo de tratamiento? c. Calcula el Estimador DiD. ¿El curso sirvi´o? d. Escribe la ecuaci´on de regresi´on del DiD e identifica qu´e coeficiente representa el efecto
+causal.
+
+2
+
+

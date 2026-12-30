@@ -1,0 +1,527 @@
+### [0] markdown
+# Modelos ARIMA - Caso Práctico: Pronóstico del IMACEC
+**Motivación:** ¿cómo se moverá la actividad económica chilena en los próximos 12 meses, usando solo la historia de la propia serie?
+
+**Ruta**
+1. Mirar la serie: gráfico, ACF, PACF y descomposición
+2. Discutir la no estacionariedad
+3. Tests formales, diferenciación y nuevos tests
+4. Proponer órdenes con ACF y PACF, ajustar modelos ARIMA y elegir
+5. Graficar la predicción y discutir su calidad
+6. Incorporar la parte estacional: SARIMA
+7. Pronóstico real
+
+**Datos:** IMACEC empalmado, serie original (sin desestacionalizar), promedio 2018 = 100. Banco Central de Chile, enero de 1996 a octubre de 2026.
+### [1] code
+import warnings
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+from statsmodels.graphics.tsaplots import plot_acf, plot_pacf
+from statsmodels.tsa.seasonal import seasonal_decompose
+from statsmodels.tsa.stattools import adfuller, kpss
+from statsmodels.tsa.arima.model import ARIMA
+from statsmodels.stats.diagnostic import acorr_ljungbox
+
+warnings.filterwarnings("ignore")     
+plt.rcParams["figure.figsize"] = (20, 8)
+### [2] markdown
+## 1. Mirar la serie
+### 1.1 Gráfico
+### [3] code
+imacec = pd.read_csv("imacec.csv", index_col="fecha", parse_dates=True)["imacec"]
+imacec = imacec.asfreq("MS")      # frecuencia mensual
+imacec.tail()
+>>> fecha
+2026-06-01    110.9
+2026-07-01    106.5
+2026-08-01    108.7
+2026-09-01    109.8
+2026-10-01    113.0
+Freq: MS, Name: imacec, dtype: float64
+### [4] code
+plt.plot(imacec)
+plt.axvspan(pd.Timestamp("2019-10-01"), pd.Timestamp("2021-12-01"), color="lightgray")
+plt.title("IMACEC, serie original (2018 = 100)")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [5] markdown
+**Qué se observa**
+- **Tendencia** creciente: el nivel medio no es constante.
+- Un patrón que **se repite cada año**.
+- Las oscilaciones **crecen con el nivel** de la serie. Esto sugiere trabajar con logaritmos.
+- Zona gris: estallido social y pandemia. Es un quiebre que ningún patrón histórico podía anticipar.
+
+**Decisión:** aprendemos el método con la muestra **hasta septiembre de 2019**, antes del quiebre. En la sección 7 volvemos a la serie completa.
+### [6] code
+serie = imacec[:"2019-09"]
+y = np.log(serie)
+
+# Los últimos 12 meses se reservan para evaluar los pronósticos
+train = y[:-12]
+test  = y[-12:]
+
+print("Entrenamiento:", train.index[0].date(), "a", train.index[-1].date(), "| n =", len(train))
+print("Prueba:       ", test.index[0].date(), "a", test.index[-1].date(), "| n =", len(test))
+>>> Entrenamiento: 1996-01-01 a 2018-09-01 | n = 273
+Prueba:        2018-10-01 a 2019-09-01 | n = 12
+
+### [7] markdown
+### 1.2 ACF y PACF de la serie
+### [8] code
+fig, ax = plt.subplots(1, 2, figsize=(13, 4))
+plot_acf(train, lags=36, ax=ax[0])
+plot_pacf(train, lags=36, ax=ax[1])
+plt.show()
+>>> <Figure size 1300x400 with 2 Axes>
+[IMG]
+### [9] markdown
+La ACF **decae muy lentamente**: tras 24 meses la autocorrelación sigue cerca de 0,8. Es la firma típica de una serie no estacionaria. La PACF tiene un primer rezago cercano a 1, coherente con una raíz unitaria.
+### [10] markdown
+### 1.3 Descomposición en tendencia y estacionalidad
+### [11] code
+desc = seasonal_decompose(serie[:"2018-09"], model="multiplicative", period=12)
+
+fig = desc.plot()
+fig.set_size_inches(11, 8)
+fig.axes[3].set_ylim(0.9, 1.1)    # acercamiento al residuo
+plt.show()
+>>> <Figure size 1100x800 with 4 Axes>
+[IMG]
+### [12] code
+# Factor estacional de cada mes (1 = mes promedio)
+factores = desc.seasonal[:12]
+plt.bar(["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"], factores - 1)
+plt.axhline(0, color="black", lw=0.8)
+plt.title("Factor estacional: desviación respecto del mes promedio")
+plt.show()
+factores.round(3).values
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+>>> array([0.986, 0.944, 1.049, 1.022, 1.014, 0.984, 0.953, 0.978, 0.951,
+       1.016, 1.029, 1.073])
+### [13] markdown
+La descomposición separa la serie en tendencia × estacionalidad × residuo.
+- **Diciembre** está 7,3% sobre el mes promedio, y **marzo** casi 5%.
+- **Febrero** está 5,6% por debajo: es el mes más corto y de vacaciones. **Julio** y **septiembre** también son bajos, en torno a −5%.
+- El residuo es pequeño: tendencia y estacionalidad explican casi todo el movimiento de la serie.
+
+Es decir, tenemos **dos problemas** que resolver: una tendencia y un patrón anual.
+### [14] markdown
+## 2. Discusión: ¿es estacionaria?
+Una serie es (débilmente) estacionaria si cumple tres condiciones:
+
+| Condición | ¿La cumple el IMACEC? |
+|---|---|
+| Media constante | **No.** Hay tendencia, y además la media depende del mes |
+| Varianza constante | **No.** La amplitud crece con el nivel. El logaritmo lo corrige en buena parte |
+| Autocovarianza que depende solo del rezago | **Dudoso.** La ACF no se extingue |
+
+**Por qué importa:** un ARMA supone que las propiedades estimadas en el pasado siguen valiendo en el futuro. Si la media cambia, ese supuesto falla.
+
+**Pregunta para el curso:** ¿la tendencia es determinística (se quita con una recta) o estocástica (se quita diferenciando)? Los tests ayudan a responder.
+### [15] markdown
+## 3. Tests formales y diferenciación
+Se usan dos tests con hipótesis nulas **opuestas**:
+
+| Test | $H_0$ | p-valor < 0,05 indica |
+|---|---|---|
+| ADF | Tiene raíz unitaria (no estacionaria) | Estacionaria |
+| KPSS (Kwiatkowski, Phillips, Schmidt y Shin, 1992) | Es estacionaria | No estacionaria |
+
+### 3.1 Serie en logaritmos
+Como hay tendencia, ambos tests incluyen constante y tendencia (`"ct"`).
+### [16] code
+print("ADF   p-valor:", round(adfuller(train, regression="ct")[1], 3))
+print("KPSS  p-valor:", round(kpss(train, regression="ct")[1], 3))
+>>> ADF   p-valor: 0.531
+KPSS  p-valor: 0.01
+
+### [17] markdown
+- **ADF:** no se rechaza la raíz unitaria.
+- **KPSS:** se rechaza la estacionariedad en torno a una tendencia. (La tabla del test llega solo hasta 0,01, por lo que el p-valor real es menor o igual.)
+
+Ambos coinciden: **no es estacionaria**, y quitar una recta no basta. Hay que diferenciar.
+
+### 3.2 Primera diferencia
+$\Delta y_t = y_t - y_{t-1}$, que en logaritmos es aproximadamente la variación mensual.
+### [18] code
+d1 = train.diff().dropna()
+
+plt.plot(d1)
+plt.axhline(0, color="black", lw=0.8)
+plt.title("Primera diferencia del log(IMACEC)")
+plt.show()
+
+print("ADF   p-valor:", round(adfuller(d1, regression="c")[1], 3))
+print("KPSS  p-valor:", round(kpss(d1, regression="c")[1], 3))
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+>>> ADF   p-valor: 0.0
+KPSS  p-valor: 0.1
+
+### [19] markdown
+Ahora los dos tests apuntan a **estacionariedad**: ADF rechaza la raíz unitaria y KPSS no rechaza (su tabla llega hasta 0,10, por lo que el p-valor real es mayor o igual).
+
+Según los tests, $d = 1$ es suficiente. **Guardemos una duda:** el gráfico todavía muestra un patrón muy regular. Volveremos a esto.
+### [20] markdown
+## 4. Modelos ARIMA
+### 4.1 Posibles órdenes con ACF y PACF
+### [21] code
+fig, ax = plt.subplots(1, 2, figsize=(13, 4))
+plot_acf(d1, lags=36, ax=ax[0], zero=False)
+plot_pacf(d1, lags=36, ax=ax[1], zero=False)
+plt.show()
+>>> <Figure size 1300x400 with 2 Axes>
+[IMG]
+### [22] markdown
+| Patrón teórico | ACF | PACF |
+|---|---|---|
+| AR(p) | Decae | Se corta en p |
+| MA(q) | Se corta en q | Decae |
+| ARMA(p,q) | Decae | Decae |
+
+- En los primeros rezagos, la ACF es significativa en 1 y 2, y la PACF en 1, 2, 3 y 4. No hay un corte limpio, así que probamos órdenes **bajos** de AR, MA y combinaciones.
+- Hay barras enormes en los rezagos **12, 24 y 36**. Por ahora las dejamos pasar a propósito, para ver qué consecuencias tiene.
+
+### 4.2 Ajustar y comparar
+- **AIC:** ajuste dentro de la muestra, penalizado por número de parámetros. Menor es mejor.
+- **RMSE y MAPE:** error en los 12 meses reservados. Menor es mejor.
+### [23] code
+ordenes = [(1,1,0), (0,1,1), (2,1,0), (0,1,2), (1,1,1), (2,1,1), (1,1,2), (2,2,2)]
+real = np.exp(test)               # volvemos del logaritmo al índice
+
+resultados = []
+for orden in ordenes:
+    modelo = ARIMA(train, order=orden).fit()
+    pred = np.exp(modelo.forecast(12))
+    rmse = np.sqrt(((real - pred)**2).mean())
+    mape = (abs(real - pred) / real).mean() * 100
+    resultados.append([orden, modelo.aic, rmse, mape])
+
+tabla_arima = pd.DataFrame(resultados, columns=["orden", "AIC", "RMSE", "MAPE"])
+tabla_arima.sort_values("AIC").round(2)
+>>>        orden     AIC  RMSE  MAPE
+6  (1, 1, 2) -919.22  6.31  4.98
+5  (2, 1, 1) -910.50  6.21  4.93
+3  (0, 1, 2) -908.23  6.26  4.98
+4  (1, 1, 1) -904.12  6.25  4.96
+1  (0, 1, 1) -894.04  6.29  4.97
+2  (2, 1, 0) -872.28  7.75  6.42
+7  (2, 2, 2) -865.43  6.59  5.22
+0  (1, 1, 0) -853.30  7.63  6.28
+### [24] markdown
+- Menor AIC: **ARIMA(1,1,2)**.
+- Menor error de prueba: ARIMA(2,1,1), pero la diferencia es de décimas.
+
+Los criterios no siempre coinciden. Como los errores son casi iguales, elegimos por AIC: **ARIMA(1,1,2)**.
+
+## 5. La predicción y su calidad
+### [25] code
+arima = ARIMA(train, order=(1,1,2)).fit()
+
+pronostico = arima.get_forecast(12)
+pred_arima = np.exp(pronostico.predicted_mean)
+ic_arima   = np.exp(pronostico.conf_int())
+
+plt.plot(np.exp(train)["2014":], color="black", label="Entrenamiento")
+plt.plot(real, color="black", ls="--", marker="o", ms=4, label="Valor real")
+plt.plot(pred_arima, color="tab:red", lw=2, label="ARIMA(1,1,2)")
+plt.fill_between(ic_arima.index, ic_arima.iloc[:,0], ic_arima.iloc[:,1], color="tab:red", alpha=0.15, label="IC 95%")
+plt.legend(loc="upper left")
+plt.title("Pronóstico ARIMA vs. valores reales")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [26] markdown
+### ¿Quedó información sin usar? ACF de los residuos
+### [27] code
+residuos = arima.resid[13:]       # se omiten los primeros, afectados por el arranque
+plot_acf(residuos, lags=36, zero=False)
+plt.title("ACF de los residuos del ARIMA(1,1,2)")
+plt.show()
+
+acorr_ljungbox(residuos, lags=[12, 24], model_df=3).round(4)
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+>>>      lb_stat  lb_pvalue
+12  288.5122        0.0
+24  574.5995        0.0
+### [28] markdown
+**Discusión: es un mal pronóstico, aunque sea el mejor ARIMA de la lista.**
+- La predicción es **casi una línea recta**. No anticipa ni el alza de diciembre ni la caída de febrero.
+- El MAPE es de 5,0%. Para un indicador que crece unos pocos puntos al año, es demasiado.
+- El intervalo es muy ancho: el modelo trata como ruido algo que era predecible.
+- Los residuos no son ruido blanco. Ljung-Box rechaza ($H_0$: sin autocorrelación) y las barras en 12, 24 y 36 siguen ahí.
+
+**Lección:** los tests dijeron que la serie diferenciada era estacionaria, y aun así falta algo. ADF y KPSS buscan una raíz unitaria *regular*; **no están diseñados para detectar la estacional**. El mejor de un conjunto de malos modelos sigue siendo malo: AIC compara, no valida.
+
+## 6. La parte estacional: SARIMA
+### 6.1 Diferencia estacional
+Comparamos cada mes con el **mismo mes del año anterior**: $\Delta_{12}\, y_t = y_t - y_{t-12}$. La aplicamos sobre la primera diferencia.
+### [29] code
+print("Autocorrelación de d1 en el rezago 12:", round(d1.autocorr(12), 2))
+
+d1_d12 = train.diff().diff(12).dropna()
+
+plt.plot(d1_d12)
+plt.axhline(0, color="black", lw=0.8)
+plt.title("Primera diferencia + diferencia estacional")
+plt.show()
+
+print("ADF   p-valor:", round(adfuller(d1_d12, regression="c")[1], 3))
+print("KPSS  p-valor:", round(kpss(d1_d12, regression="c")[1], 3))
+>>> Autocorrelación de d1 en el rezago 12: 0.96
+
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+>>> ADF   p-valor: 0.0
+KPSS  p-valor: 0.1
+
+### [30] markdown
+Desapareció el patrón regular y los tests siguen indicando estacionariedad. Entonces $d = 1$, $D = 1$ y $s = 12$.
+
+### 6.2 Posibles órdenes
+Un SARIMA $(p,d,q)(P,D,Q)_{12}$ es un ARIMA con dos capas: una para los meses contiguos y otra para el mismo mes de años anteriores.
+- **Primeros rezagos** (1, 2, 3…) → $p$ y $q$
+- **Rezagos 12, 24, 36** → $P$ y $Q$
+### [31] code
+fig, ax = plt.subplots(1, 2, figsize=(13, 4))
+plot_acf(d1_d12, lags=36, ax=ax[0], zero=False)
+plot_pacf(d1_d12, lags=36, ax=ax[1], zero=False)
+plt.show()
+>>> <Figure size 1300x400 with 2 Axes>
+[IMG]
+### [32] markdown
+- **Parte estacional:** la ACF tiene una barra negativa grande en 12 y nada relevante en 24. Se corta, lo que sugiere un MA estacional: $Q = 1$, $P = 0$.
+- **Parte regular:** barra negativa en el rezago 1, y otra menor, positiva, en el 3. Probamos órdenes bajos de $p$ y $q$.
+
+### 6.3 Ajustar y comparar
+### [33] code
+candidatos = [
+    ((0,1,1), (0,1,1,12)),
+    ((1,1,0), (0,1,1,12)),
+    ((1,1,1), (0,1,1,12)),
+    ((2,1,0), (0,1,1,12)),
+    ((2,1,1), (0,1,1,12)),
+    ((0,1,1), (1,1,0,12)),
+    ((2,1,0), (1,1,0,12)),
+]
+
+resultados = []
+for orden, estacional in candidatos:
+    modelo = ARIMA(train, order=orden, seasonal_order=estacional).fit()
+    pred = np.exp(modelo.forecast(12))
+    rmse = np.sqrt(((real - pred)**2).mean())
+    mape = (abs(real - pred) / real).mean() * 100
+    resultados.append([orden, estacional, modelo.aic, rmse, mape])
+
+tabla_sarima = pd.DataFrame(resultados, columns=["orden", "estacional", "AIC", "RMSE", "MAPE"])
+tabla_sarima.sort_values("AIC").round(2)
+>>>        orden     estacional      AIC  RMSE  MAPE
+3  (2, 1, 0)  (0, 1, 1, 12) -1598.89  1.29  1.14
+0  (0, 1, 1)  (0, 1, 1, 12) -1595.78  1.30  1.14
+2  (1, 1, 1)  (0, 1, 1, 12) -1595.16  1.32  1.16
+4  (2, 1, 1)  (0, 1, 1, 12) -1594.44  1.29  1.13
+1  (1, 1, 0)  (0, 1, 1, 12) -1594.09  1.39  1.22
+6  (2, 1, 0)  (1, 1, 0, 12) -1580.33  1.65  1.40
+5  (0, 1, 1)  (1, 1, 0, 12) -1577.29  1.63  1.37
+### [34] markdown
+- Los modelos con **MA estacional** superan claramente a los que usan AR estacional, como sugería la ACF.
+- (2,1,1) tiene el menor AIC, pero (2,1,0) queda a solo 2,4 puntos, con un parámetro menos y menor error de prueba.
+
+Elegimos **SARIMA(2,1,0)(0,1,1)₁₂** por parsimonia.
+
+> **Cuidado:** el AIC de esta tabla **no se compara** con el de la sección 4, porque los modelos tienen distinta diferenciación y, por lo tanto, distintos datos efectivos. Entre ARIMA y SARIMA se compara el **error de prueba**.
+### [35] code
+sarima = ARIMA(train, order=(2,1,0), seasonal_order=(0,1,1,12)).fit()
+print(sarima.summary().tables[1])
+>>> ==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+ar.L1         -0.3880      0.058     -6.725      0.000      -0.501      -0.275
+ar.L2         -0.1623      0.061     -2.659      0.008      -0.282      -0.043
+ma.S.L12      -0.6413      0.054    -11.911      0.000      -0.747      -0.536
+sigma2         0.0001   8.79e-06     13.448      0.000       0.000       0.000
+==============================================================================
+
+### [36] markdown
+### 6.4 Diagnóstico y predicción
+Todos los coeficientes son significativos. Ahora los residuos:
+### [37] code
+residuos = sarima.resid[13:]
+plot_acf(residuos, lags=36, zero=False)
+plt.title("ACF de los residuos del SARIMA")
+plt.show()
+
+acorr_ljungbox(residuos, lags=[12, 24], model_df=3).round(3)
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+>>>     lb_stat  lb_pvalue
+12   16.707      0.053
+24   29.970      0.093
+### [38] markdown
+Mucho mejor: desaparecieron las barras en 12, 24 y 36. Ljung-Box no rechaza al 5%, aunque **por poco** en el rezago 12 (p = 0,055), y queda una barra algo fuera de la banda en el rezago 3. El modelo es aceptable, no perfecto. Una causa posible es que los meses tienen distinta cantidad de días hábiles de un año a otro, algo que un SARIMA no ve.
+### [39] code
+pronostico = sarima.get_forecast(12)
+pred_sarima = np.exp(pronostico.predicted_mean)
+ic_sarima   = np.exp(pronostico.conf_int())
+
+plt.plot(np.exp(train)["2014":], color="black", label="Entrenamiento")
+plt.plot(real, color="black", ls="--", marker="o", ms=4, label="Valor real")
+plt.plot(pred_arima, color="tab:red", label="ARIMA(1,1,2)")
+plt.plot(pred_sarima, color="tab:blue", lw=2, label="SARIMA(2,1,0)(0,1,1)12")
+plt.fill_between(ic_sarima.index, ic_sarima.iloc[:,0], ic_sarima.iloc[:,1], color="tab:blue", alpha=0.2, label="IC 95% SARIMA")
+plt.legend(loc="upper left")
+plt.title("ARIMA vs. SARIMA")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [40] markdown
+### 6.5 Comparación final
+En la práctica no se apuesta por un solo modelo: se llevan dos o tres candidatos y se comparan con las mismas reglas y los mismos datos de prueba.
+
+| Modelo | Por qué compite |
+|---|---|
+| ARIMA(1,1,2) | El mejor sin estacionalidad (sección 4) |
+| SARIMA(2,1,0)(0,1,1)₁₂ | Buen AIC, menor error y coeficientes significativos |
+| SARIMA(0,1,1)(0,1,1)₁₂ | Más simple: un parámetro menos y error similar |
+
+Ya tenemos los pronósticos del ARIMA y del primer SARIMA. Falta el segundo SARIMA:
+### [41] code
+sarima2 = ARIMA(train, order=(0,1,1), seasonal_order=(0,1,1,12)).fit()
+pred_sarima2 = np.exp(sarima2.forecast(12))
+### [42] markdown
+Reunimos los tres pronósticos en una tabla y calculamos el error de cada uno:
+### [43] code
+comparacion = pd.DataFrame({
+    "ARIMA(1,1,2)":         pred_arima,
+    "SARIMA(2,1,0)(0,1,1)": pred_sarima,
+    "SARIMA(0,1,1)(0,1,1)": pred_sarima2,
+})
+
+errores = comparacion.sub(real, axis=0)      # pronóstico - valor real
+
+pd.DataFrame({
+    "RMSE": np.sqrt((errores**2).mean()),
+    "MAPE": errores.abs().div(real, axis=0).mean() * 100,
+}).round(2)
+>>>                       RMSE  MAPE
+ARIMA(1,1,2)          6.31  4.98
+SARIMA(2,1,0)(0,1,1)  1.29  1.14
+SARIMA(0,1,1)(0,1,1)  1.30  1.14
+### [44] code
+plt.plot(real, color="black", marker="o", label="Valor real")
+plt.plot(pred_arima, color="tab:red", label="ARIMA(1,1,2)")
+plt.plot(pred_sarima, color="tab:blue", label="SARIMA(2,1,0)(0,1,1)")
+plt.plot(pred_sarima2, color="tab:orange", ls="--", label="SARIMA(0,1,1)(0,1,1)")
+plt.legend()
+plt.title("Comparación final: 12 meses de prueba")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [45] markdown
+- El **ARIMA queda fuera de competencia**: su error de 5,0% es más de cuatro veces el de los SARIMA.
+- Los dos SARIMA **empatan**, con un MAPE de 1,1%, y sus curvas casi se superponen. Lo decisivo fue modelar el patrón anual, no el orden exacto de la parte regular.
+- Con errores iguales, se decide con otros criterios: AIC, residuos y simplicidad.
+
+Seguimos con el **SARIMA(2,1,0)(0,1,1)₁₂**: tiene menor AIC y ya revisamos sus residuos. El segundo es más simple, y elegirlo también sería defendible.
+
+## 7. Pronóstico real
+Reestimamos el modelo elegido con **toda la serie**, hasta octubre de 2026, y pronosticamos 12 meses.
+### [46] code
+final = ARIMA(np.log(imacec), order=(2,1,0), seasonal_order=(0,1,1,12)).fit()
+
+pronostico = final.get_forecast(12)
+pred = np.exp(pronostico.predicted_mean)
+ic   = np.exp(pronostico.conf_int())
+
+plt.plot(imacec["2018":], color="black", label="Observado")
+plt.plot(pred, color="tab:blue", lw=2, label="Pronóstico")
+plt.fill_between(ic.index, ic.iloc[:,0], ic.iloc[:,1], color="tab:blue", alpha=0.2, label="IC 95%")
+plt.legend(loc="upper left")
+plt.title("IMACEC: pronóstico noviembre 2026 a octubre 2027")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [47] code
+base = imacec[-12:].values        # mismo mes del año anterior
+
+pd.DataFrame({
+    "IMACEC":           pred,
+    "Var. 12 meses (%)": (pred / base - 1) * 100,
+    "Mínimo 95% (%)":   (ic.iloc[:,0] / base - 1) * 100,
+    "Máximo 95% (%)":   (ic.iloc[:,1] / base - 1) * 100,
+}).round(1)
+>>>             IMACEC  Var. 12 meses (%)  Mínimo 95% (%)  Máximo 95% (%)
+2026-11-01   117.0               -1.2            -4.3             2.0
+2026-12-01   126.1               -2.4            -6.5             1.8
+2027-01-01   110.8               -0.2            -5.0             4.7
+2027-02-01   104.8                0.5            -4.8             6.1
+2027-03-01   119.5               -0.7            -6.5             5.4
+2027-04-01   113.8               -0.8            -7.0             5.9
+2027-05-01   112.8                0.5            -6.2             7.8
+2027-06-01   109.5               -1.2            -8.3             6.4
+2027-07-01   107.2                0.7            -6.9             8.9
+2027-08-01   110.8                1.9            -6.1            10.7
+2027-09-01   109.8                0.0            -8.2             9.0
+2027-10-01   114.2                1.1            -7.5            10.5
+### [48] markdown
+### 7.1 ¿Qué tan confiable es?
+Repetimos la comparación con los datos recientes: estimamos los tres modelos hasta octubre de 2025 y evaluamos los 12 meses siguientes.
+### [49] code
+train2 = imacec[:-12]
+real2  = imacec[-12:]
+
+m1 = ARIMA(np.log(train2), order=(1,1,2)).fit()
+m2 = ARIMA(np.log(train2), order=(2,1,0), seasonal_order=(0,1,1,12)).fit()
+m3 = ARIMA(np.log(train2), order=(0,1,1), seasonal_order=(0,1,1,12)).fit()
+
+comparacion2 = pd.DataFrame({
+    "ARIMA(1,1,2)":         np.exp(m1.forecast(12)),
+    "SARIMA(2,1,0)(0,1,1)": np.exp(m2.forecast(12)),
+    "SARIMA(0,1,1)(0,1,1)": np.exp(m3.forecast(12)),
+})
+
+errores2 = comparacion2.sub(real2, axis=0)
+
+pd.DataFrame({
+    "RMSE": np.sqrt((errores2**2).mean()),
+    "MAPE": errores2.abs().div(real2, axis=0).mean() * 100,
+}).round(2)
+>>>                       RMSE  MAPE
+ARIMA(1,1,2)          6.61  4.02
+SARIMA(2,1,0)(0,1,1)  2.88  2.25
+SARIMA(0,1,1)(0,1,1)  3.05  2.42
+### [50] code
+plt.plot(real2, color="black", marker="o", label="Valor real")
+plt.plot(comparacion2["ARIMA(1,1,2)"], color="tab:red", label="ARIMA(1,1,2)")
+plt.plot(comparacion2["SARIMA(2,1,0)(0,1,1)"], color="tab:blue", label="SARIMA(2,1,0)(0,1,1)")
+plt.plot(comparacion2["SARIMA(0,1,1)(0,1,1)"], color="tab:orange", ls="--", label="SARIMA(0,1,1)(0,1,1)")
+plt.legend()
+plt.title("Comparación en los últimos 12 meses")
+plt.show()
+>>> <Figure size 2000x800 with 1 Axes>
+[IMG]
+### [51] markdown
+**La competencia se repite con cada dato nuevo.** El orden se mantiene: los SARIMA vuelven a superar con claridad al ARIMA, y el (2,1,0)(0,1,1)₁₂ queda levemente adelante (2,3% contra 2,4%). Pero el error de ambos se duplica respecto de 2019:
+- Los dos SARIMA se equivocan **en la misma dirección**: quedan sobre el valor real en 11 de los 12 meses. Entre enero y octubre de 2026 el índice promedió 0,6% menos que un año antes, y ninguno lo anticipó.
+- Todos conocen solo el pasado de la serie. No saben de minería, tasas de interés ni política fiscal.
+- La muestra incluye la pandemia, que altera los parámetros y ensancha los intervalos.
+- Un período de 12 meses no basta para coronar a un ganador. Por eso conviene mantener dos o tres candidatos y reevaluarlos periódicamente.
+
+**Cómo leer el pronóstico:** la **forma estacional** (alza en diciembre, caída en febrero) es confiable. El **crecimiento anual** no: el intervalo incluye valores positivos y negativos en todos los meses, así que el modelo no permite afirmar si la actividad crecerá o caerá.
+
+## 8. Cierre
+1. Graficar siempre antes de testear.
+2. Los tests orientan, pero no reemplazan mirar la ACF: aquí no detectaron la estacionalidad.
+3. AIC y error eligen *entre candidatos*; los residuos dicen si el elegido es *adecuado*.
+4. Llevar siempre dos o tres candidatos y volver a compararlos cuando lleguen datos nuevos.
+
+**Preguntas para los alumnos**
+1. ¿Por qué el pronóstico del ARIMA(1,1,2) converge a una línea plana?
+2. Usamos los 12 meses de prueba para elegir el modelo *y* para informar su error. ¿Qué problema tiene eso?
+3. Cambie el período de prueba de la sección 7.1. ¿Se mantiene la conclusión?
+4. El IMACEC de noviembre se publica a comienzos de enero. Anote el pronóstico y compárelo con el dato efectivo.

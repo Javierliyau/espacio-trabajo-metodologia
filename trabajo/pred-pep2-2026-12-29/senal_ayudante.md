@@ -1,0 +1,1 @@
+- Una semana antes, el ayudante subió un simulacro de repaso con 4 ejercicios: (1) logit y probit a mano, odds ratio y comparación con MPL; (2) pseudo R² de McFadden y razón de verosimilitudes; (3) curva ROC y matriz de confusión con 4 casos; (4) diferencias en diferencias con una tabla 2×2 y su regresión.

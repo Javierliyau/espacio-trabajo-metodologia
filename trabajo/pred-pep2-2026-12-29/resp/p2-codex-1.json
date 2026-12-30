@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correlo": 0.89,
+  "adf": 0.62,
+  "amano": 0.43,
+  "pronos": 0.46,
+  "tabla": 0.61,
+  "ljung": 0.42,
+  "sarima": 0.39,
+  "raices": 0.48,
+  "momentos": 0.38,
+  "panel": 0.45,
+  "did": 0.39,
+  "logit": 0.37,
+  "efpar": 0.27,
+  "mv": 0.3,
+  "roc": 0.25,
+  "woe": 0.13,
+  "score": 0.12,
+  "eca": 0.14,
+  "vf": 0.4,
+  "c_intqrt": 0.32,
+  "c_desemp": 0.37,
+  "c_imacec": 0.24,
+  "c_kielmc": 0.1,
+  "c_mroz": 0.15,
+  "c_fatal": 0.23,
+  "c_card": 0.08,
+  "c_spector": 0.1,
+  "c_slep": 0.2,
+  "c_german": 0.09,
+  "c_injury": 0.06
+ },
+ "puntos": {
+  "series": 53,
+  "did_panel": 18,
+  "binaria_roc_mv": 17,
+  "scoring": 3,
+  "experimentos": 2,
+  "vf_teoria": 7
+ },
+ "ejercicios": [
+  "Identifique un proceso compatible con los gráficos ACF y PACF y justifique su respuesta con los rezagos significativos.",
+  "Formule las hipótesis de una prueba ADF, compare el estadístico con el valor crítico dado e interprete la conclusión sobre la raíz unitaria.",
+  "Compare candidatos ARIMA o SARIMA estimados con la misma diferenciación usando AIC y errores de pronóstico, e interprete el Ljung-Box del modelo elegido.",
+  "Diferencie una serie corta, calcule la ACF de rezago 1 con su banda y pronostique dos pasos con el AR(1) dado.",
+  "Interprete el coeficiente de una política en un panel de dos períodos y explique su relación con primeras diferencias o diferencias en diferencias."
+ ],
+ "razon": "La mención explícita del correlograma pesa más que cualquier caso concreto. La guía a mano, el video y el taller favorecen un examen centrado en series. La PEP 1 respalda el uso de ejemplos de libro y el valor predictivo del simulacro, que aún falta. El carácter acumulativo reserva espacio para panel, DiD y respuesta binaria.",
+ "_pie": "aún falta. El carácter acumulativo reserva espacio para panel, DiD y respuesta binaria.\"\n}\n\n---\n[codex/gpt-6.2-sol] 4,727 tokens · $0.00 (cuota ChatGPT, no API)"
+}

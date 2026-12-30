@@ -1,0 +1,52 @@
+{
+ "prob": {
+  "correlo": 0.8,
+  "adf": 0.72,
+  "amano": 0.55,
+  "pronos": 0.55,
+  "tabla": 0.5,
+  "ljung": 0.33,
+  "sarima": 0.3,
+  "raices": 0.33,
+  "momentos": 0.22,
+  "panel": 0.45,
+  "did": 0.5,
+  "logit": 0.5,
+  "efpar": 0.3,
+  "mv": 0.25,
+  "roc": 0.28,
+  "woe": 0.12,
+  "score": 0.1,
+  "eca": 0.12,
+  "vf": 0.45,
+  "c_intqrt": 0.38,
+  "c_desemp": 0.3,
+  "c_imacec": 0.14,
+  "c_kielmc": 0.13,
+  "c_mroz": 0.15,
+  "c_fatal": 0.24,
+  "c_card": 0.1,
+  "c_spector": 0.12,
+  "c_slep": 0.2,
+  "c_german": 0.07,
+  "c_injury": 0.06
+ },
+ "puntos": {
+  "series": 40,
+  "did_panel": 25,
+  "binaria_roc_mv": 15,
+  "scoring": 8,
+  "experimentos": 4,
+  "vf_teoria": 8
+ },
+ "ejercicios": [
+  "Dado un ACF/PACF con bandas ±1,96/√n, identificar el proceso (AR(1), AR(2), MA(1), caminata) y verificar raíz, estacionariedad e invertibilidad.",
+  "Serie corta mensual: promediar por mitades/diferenciar, ACF de rezago 1, ADF con hipótesis-statist-critical-conclusión y pronóstico a 2 pasos con MAE/MSE contra ingenuo.",
+  "Panel con dos períodos y dos grupos: estimar efectos fijos vs primeras diferencias y aplicar Hausman para elegir modelo (estilo Fatalities/cerveza).",
+  "DiD con grupo de tratamiento y control, test de tendencias paralelas e interpretación del coeficiente (caso educacional/SIMCE o incinerador).",
+  "Con coeficientes logit/proit dados: calcular probabilidad, odds y efecto parcial en un punto medio, e interpretar.",
+  "Salida de un modelo binario: matriz de confusión, tasa de acierto, umbral y decisión sobre el punto de corte."
+ ],
+ "razon": "Promesa explícita del docente sobre autocorrelogramas, taller calificado de ARIMA y video con énfasis en ADF elevan fuertemente series. Panel tuvo poco clases pero laboratorio con Fatalities. Los temas de la PEP 1 vuelven como repaso genérico; un caso exacto repetido rara vez supera 0,4.",
+ "_pie": "es. Los temas de la PEP 1 vuelven como repaso genérico; un caso exacto repetido rara vez supera 0,4.\"}\n[nvidia/qwen/qwen4-35b-a3b] 3,850 tokens · $0.00 (gratis)"
+}

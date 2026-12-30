@@ -1,0 +1,411 @@
+#Economi´aUSACH  Econometr´ia II
+
+                 Primavera 2026 - Introduccio´n al Curso
+
+                 Brian Pfeng Ibacache
+                 Departamento de Econom´ia, USACH
+                 23 de septiembre de 2026
+                      Agenda
+
+Horarios
+Descripcion del Curso
+Sobre las Evaluaciones
+Calendario
+Breve repaso
+
+    ¿Que es la econometria?
+    Prediccion y causalidad
+    Estructura de datos
+
+                                                                                                                          2
+                      Horarios del Semestre
+
+Los horarios de clases son los siguientes:
+   1. Clases: J1 y J2, en la sala FAE784 y EF307.
+   2. Ayudantia: V4 en la sala EF307.
+   3. Estamos intentando cambiar salas.
+
+                                                                                                                          3
+¿Do´nde vamos?
+
+                                                                                          4
+                   Contribucio´n al Perfil de Egreso
+
+ Este curso es la segunda asignatura de Econometria del Grado en Economia.
+ Antes de esta asignatura, los estudiantes cursan dos asignaturas de Estadistica y la asignatura de
+
+   Econometria I, que cubren tecnicas de inferencia estadistica y el modelo de regresion lineal.
+ El curso de Econometria II continua el estudio del modelo de regresion presentado en
+
+   Econometria I, discutiendo su aplicacion en situaciones mas generales.
+ Los nuevos conocimientos adquiridos permitiran al alumno realizar trabajos empiricos de
+
+   investigacion cuando se dispone de datos de series temporales y datos longitudinales.
+ Ademas, se discute como llevar a cabo la estimacion e inferencia cuando no se cumplen los
+
+   supuestos basicos.
+ La discusion teorica es complementada con ejemplos reales de trabajos empiricos y problemas
+
+   practicos donde se analizan datos economicos reales utilizando un paquete estadistico.
+
+                                                                                                                       5
+                   Resultado de aprendizaje general
+
+ Al finalizar el curso, los alumnos deberan ser capaces de:
+       Conocer las tecnicas econometricas intermedias para el analisis de datos.
+       Formular relaciones entre variables economicas, cuantificarlas y valorar los
+         resultados obtenidos, en situaciones en las que no se cumplen las hipotesis
+         basicas.
+       Evaluar, a partir de un modelo econometrico, las diferentes respuestas de una
+         variable economica ante cambios de otra u otras variables.
+       Saber interpretar correctamente los resultados obtenidos al estimar un modelo
+         en el que no se cumplen las hipotesis basicas.
+
+                                                                                                                       6
+                   Metodolog´ias de ensen~anza y de aprendi-
+                   zaje
+
+ La asignatura se desarrolla en combinacion de clases dictadas por el profesor, ayudantias y
+   sesiones de laboratorio. Estas actividades se complementan con las hojas de ejercicios que se
+   asignan durante el semestre y el material bibliografico de referencia.
+
+ En las clases de teoria se discuten los diversos aspectos teoricos y practicos y se formalizan los
+   principales conceptos del curso. Se presentan las derivaciones formales y las aplicaciones para
+   resolver los problemas especificos o contextualizados en ejemplos empiricos concretos.
+
+ Las ayudantias estan centradas en la resolucion de problemas y el analisis de casos practicos con
+   programas informaticos, y constituyen una herramienta fundamental para la preparacion de las
+   evaluaciones del curso.
+
+                                                                                                                       7
+                   Metodolog´ias de ensen~anza y de aprendi-
+                   zaje
+
+ Uno de los objetivos importantes del curso consiste en lograr que el alumno tenga capacidad de
+   aplicar los modelos econometricos mediante el uso de un paquete estadistico. El software R es
+   la herramienta fundamental de aprendizaje. Los diferentes conceptos se discuten en el contexto
+   de casos de estudio en Ciencias Sociales utilizando datos reales. Los alumnos han de entregar
+   practicas realizadas con R de forma periodica. Adicionalmente, algunos topicos podrian
+   desarrollarse tambien en Python.
+
+ Para el trabajo autonomo se recomienda la lectura de textos, el desarrollo de hojas de ejercicios,
+   que se asignaran durante el semestre, y la revision de contenidos vistos en catedra. El objetivo
+   es facilitar el proceso continuo de asimilacion de los conceptos a lo largo del semestre. La
+   solucion de las hojas de ejercicios se discute durante las ayudantias.
+
+ Para aclarar dificultades con la materia del curso, se realizan consultas en horario de atencion de
+   los alumnos, a traves de Intranet, por email o solicitando una cita con el profesor.
+
+                                                                                                                       8
+                    Contenidos a trabajar
+
+1. Introduccion al analisis de politica economica con datos longitudinales.
+2. Modelos para respuesta binaria.
+3. Introduccion al analisis de regresion lineal con datos de series temporales.
+4. Autocorrelacion en regresiones con series temporales.
+
+                                                                                                                       9
+                   Bibliograf´ia ba´sica
+
+ Wooldridge, Jeffrey M. (2010). Introduccion a la Econometria. Un Enfoque Moderno. Mexico, D.F.:
+   Cengage Learning. Cuarta edicion en espan~ol.
+
+ Stock, James H. y Watson, Mark M. (2012). Introduccion a la Econometria. Pearson Educacion
+   S.A., Madrid. Tercera edicion en espan~ol.
+
+                                                                                                                     10
+                   Procedimientos de evaluacio´n
+
+ La evaluacion del alumno se realizara a partir de la consideracion de los siguientes aspectos:
+       Trabajos con preguntas teoricas y practicas.
+       Evaluacion de las actividades practicas desarrolladas por el alumno durante el
+         curso, a partir de trabajos elaborados, exposiciones orales, problemas resueltos
+         y/o resultados de los controles.
+
+ La ponderacion de las evaluaciones es:
+       PEP 1: 35 %, PEP 2: 40 % (total 75 %).
+       Controles, Tareas y/o Trabajos: 25 % (fechas a coordinar con profesor y/o
+         ayudante, entre 4 y 5 en total).
+
+ En caso de copia, se evaluara con la nota minima. Lo mismo aplica para el caso de trabajos
+   practicos donde se descubra copia y/o utilizacion de IA.
+
+ No hay prueba de repeticion.
+ La asistencia a clases es obligatoria, para aprobar debe tener mas de 80 % de asistencia.
+
+                                                                                                                     11
+                   Inasistencia a Pruebas
+
+ Evaluaciones con fechas fijadas por la Coordinacion Docente:
+       Todo/a alumno/a tiene derecho a justificar su inasistencia a las pruebas (o no
+         entrega de evaluaciones) fijadas por la Coordinacion Docente de cada carrera,
+         previa presentacion de causales medicas, laborales y/o sociales, debidamente
+         acreditadas por el Centro de Salud de la USACH o la Asistente Social de la
+         Facultad, segun corresponda, con un plazo maximo de 5 dias habiles desde la
+         fecha de la inasistencia.
+
+ Evaluaciones con fechas no fijadas por la Coordinacion Docente:
+       Para el caso de controles y trabajos, las inasistencias o la no entrega de
+         evaluaciones deben ser justificadas al profesor, para asi coordinar la manera de
+         suplir dicha nota. De lo contrario, sera evaluado con nota minima.
+
+                                                                                                                     12
+Cronograma del Curso
+
+                                                                                         13
+                    ¿Que´ es la econometr´ia?
+
+1. Ciencia y arte de utilizar la teoria economica y las tecnicas estadisticas para analizar los datos
+    econo micos.
+
+                                                                                                                      14
+                    ¿Que´ es la econometr´ia?
+
+1. Ciencia y arte de utilizar la teoria economica y las tecnicas estadisticas para analizar los datos
+    econo micos.
+
+2. Los metodos econometricos son utilizados por distintas ramas de la economia, lo que incluye las
+    finanzas, la economia laboral, la macroeconomia, la microeconomia, el marketing y la politica
+    econo mica.
+
+                                                                                                                      14
+                    ¿Que´ es la econometr´ia?
+
+1. Ciencia y arte de utilizar la teoria economica y las tecnicas estadisticas para analizar los datos
+    econo micos.
+
+2. Los metodos econometricos son utilizados por distintas ramas de la economia, lo que incluye las
+    finanzas, la economia laboral, la macroeconomia, la microeconomia, el marketing y la politica
+    econo mica.
+
+3. Los metodos econometricos son asimismo usados habitualmente en otras ciencias sociales,
+    como las ciencias politicas y la sociologia.
+
+                                                                                                                      14
+                      ¿Que´ es la econometr´ia?
+
+Otras definiciones (tambien correctas):
+    La ciencia de probar teorias economicas.
+
+                                                                                                                         15
+                      ¿Que´ es la econometr´ia?
+
+Otras definiciones (tambien correctas):
+    La ciencia de probar teorias economicas.
+    Conjunto de herramientas utilizadas para pronosticar valores futuros de variables economicas,
+       como las ventas de una empresa, el crecimiento de la economia o los precios de las acciones.
+
+                                                                                                                         15
+                      ¿Que´ es la econometr´ia?
+
+Otras definiciones (tambien correctas):
+    La ciencia de probar teorias economicas.
+    Conjunto de herramientas utilizadas para pronosticar valores futuros de variables economicas,
+       como las ventas de una empresa, el crecimiento de la economia o los precios de las acciones.
+    Proceso de ajustar modelos economicos matematicos a datos del mundo real.
+
+                                                                                                                         15
+                      ¿Que´ es la econometr´ia?
+
+Otras definiciones (tambien correctas):
+    La ciencia de probar teorias economicas.
+    Conjunto de herramientas utilizadas para pronosticar valores futuros de variables economicas,
+       como las ventas de una empresa, el crecimiento de la economia o los precios de las acciones.
+    Proceso de ajustar modelos economicos matematicos a datos del mundo real.
+    La ciencia y arte de usar datos historicos para hacer recomendaciones cuantitativas de politica
+       en el gobierno y las empresas.
+
+                                                                                                                         15
+                    Preguntas que buscaremos responder
+
+1. ¿Mejora la reduccion del taman~o de las clases la educacion en la escuela primaria?
+
+                                                                                                                      16
+                    Preguntas que buscaremos responder
+
+1. ¿Mejora la reduccion del taman~o de las clases la educacion en la escuela primaria?
+2. ¿Cuanto reducen el tabaquismo los impuestos sobre los cigarrillos? ¿O disminuye la criminalidad
+
+    con la tenencia de armas en la poblacion civil?
+
+                                                                                                                      16
+                    Preguntas que buscaremos responder
+
+1. ¿Mejora la reduccion del taman~o de las clases la educacion en la escuela primaria?
+2. ¿Cuanto reducen el tabaquismo los impuestos sobre los cigarrillos? ¿O disminuye la criminalidad
+
+    con la tenencia de armas en la poblacion civil?
+3. ¿Cual sera la tasa de inflacion del proximo an~o?
+
+                                                                                                                      16
+                    Preguntas que buscaremos responder
+
+1. ¿Mejora la reduccion del taman~o de las clases la educacion en la escuela primaria?
+2. ¿Cuanto reducen el tabaquismo los impuestos sobre los cigarrillos? ¿O disminuye la criminalidad
+
+    con la tenencia de armas en la poblacion civil?
+3. ¿Cual sera la tasa de inflacion del proximo an~o?
+4. ¿Como cambia el salario con un an~o mas de educacion?
+
+                                                                                                                      16
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+
+                                                                                                                     17
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+ Es relevante lograr medir el efecto causal en un resultado obtenido.
+
+                                                                                                                     17
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+ Es relevante lograr medir el efecto causal en un resultado obtenido.
+ Para ello, se realizan experimentos que, bajo ciertas condiciones, nos ayudan a realizar dicha
+
+   medicio n.
+
+                                                                                                                     17
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+ Es relevante lograr medir el efecto causal en un resultado obtenido.
+ Para ello, se realizan experimentos que, bajo ciertas condiciones, nos ayudan a realizar dicha
+
+   medicio n.
+ En cambio, existe otra pregunta que esta orientada a la prediccion.
+
+                                                                                                                     17
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+ Es relevante lograr medir el efecto causal en un resultado obtenido.
+ Para ello, se realizan experimentos que, bajo ciertas condiciones, nos ayudan a realizar dicha
+
+   medicio n.
+ En cambio, existe otra pregunta que esta orientada a la prediccion.
+ Para conocer el resultado de la inflacion del proximo an~o, ¿es necesario conocer alguna relacion
+
+   causal?
+
+                                                                                                                     17
+                   Prediccio´n y causalidad
+
+ Tres de las preguntas anteriores buscan responder sobre la causalidad.
+ Es relevante lograr medir el efecto causal en un resultado obtenido.
+ Para ello, se realizan experimentos que, bajo ciertas condiciones, nos ayudan a realizar dicha
+
+   medicio n.
+ En cambio, existe otra pregunta que esta orientada a la prediccion.
+ Para conocer el resultado de la inflacion del proximo an~o, ¿es necesario conocer alguna relacion
+
+   causal?
+ Para predecir que llueva, puedo observar si los peatones estan usando paraguas, pero el acto de
+
+   usar un paraguas no causa que llueva.
+
+                                                                                                                     17
+                   Causalidad y la nocio´n de ceteris paribus
+
+ Uno de los analisis econometricos que atrae mayor atencion es la determinacion del efecto que
+   produce la variacion en el valor de una variable sobre otra variable, considerando el concepto
+   ceteris paribus.
+
+ En muchos casos no es posible evaluar efectos ceteris paribus, ya que no se pueden mantener
+   todos los demas factores constantes. Muchas veces la forma de obtener un efecto causal se
+   puede hacer mediante un experimento.
+
+ Es posible inferir causalidad en un experimento ya que, por ejemplo:
+     1. Se miden los sujetos.
+     2. Se administra el tratamiento a los sujetos.
+     3. Los sujetos son medidos nuevamente.
+
+   Este disen~o (solo uno de varios) permite aislar el efecto del tratamiento si estamos seguros de
+   que nada ha pasado aparte de la administracion del tratamiento.
+ Sin embargo, en Economia y Ciencias de la Administracion, muchas veces no existe la
+   posibilidad de realizar experimentos tan controlados.
+
+                                                                                                                     18
+                   Causalidad y la nocio´n de ceteris paribus
+
+ En experimentos disen~ados, es posible controlar los niveles de los factores importantes que
+   podrian afectar los resultados. El sesgo de los factores que no pueden ser controlados se
+   minimiza via aleatorizacion (medicina, agricultura, etc.).
+
+ En estudios observacionales, usualmente se observa una muestra disponible de la poblacion de
+   interes, sin controlar por factores que podrian afectar las mediciones de interes.
+
+                                                                                                                     19
+          Tipo de estructura de datos
+
+Existen diferentes estructuras de datos, y a partir de ello se consideran diferentes tratamientos en sus
+analisis.
+
+Corte transversal o de secci´on cruzada
+
+Muestra de individuos, familias, ciudades, empresas, paises, entre otros, tomada en un punto
+especifico del tiempo.
+
+ID Pais      Desempleo ( %) PIB (millones USD) Inflacion ( %)
+
+1 Argentina  7,5  500.000              40,1
+
+2 Brasil     9,2  2.100.000            5,6
+
+... ...      ...  ...                  ...
+
+4 Chile      7,0  300.000              3,0
+
+5 Peru       6,8  250.000              2,5
+
+                                                                                                          20
+       Tipo de estructura de datos
+
+Series de tiempo
+
+Conjunto de datos ordenados en el tiempo, comunmente dependientes. Por ejemplo, datos
+macroeconomicos de un pais.
+
+An~ o  Desempleo ( %)  PIB (millones USD)  Inflacion ( %)
+
+2020           8,0          1.900.000            4,5
+2021           7,5          2.000.000            5,0
+               ...                               ...
+ ...           6,9               ...             3,5
+2023           6,5          2.200.000            2,8
+2024                        2.300.000
+
+                                                                                       21
+       Tipo de estructura de datos
+
+Datos de panel o longitudinales
+
+Serie de tiempo de base(s) de datos de corte transversal.
+
+An~ o  Mes      ID Domicilio  Cantidad Comprada            Precio (USD)
+
+2022   Enero        1001                  3                     12,5
+2022   Febrero      1001                  4                     12,3
+       ...                               ...                     ...
+ ...   Enero          ...                 2                     11,8
+2022   Febrero      1002                  3                     12,0
+2022                1002
+
+                                                                         22
+                      Tipo de estructura de datos
+
+Resumen clave, NO OLVIDAR
+
+   1. Los datos de corte transversal consisten en multiples individuos observados para un unico
+       periodo de tiempo.
+
+   2. Los datos de series temporales consisten en un unico individuo observado durante multiples
+       periodos de tiempo.
+
+   3. Los datos de panel consisten en multiples individuos, en los que cada individuo es observado
+       durante dos o mas periodos de tiempo.
+
+                                                                                                                         23
+

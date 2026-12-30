@@ -1,0 +1,44 @@
+{
+ "prob": {
+  "mensual": 0.83,
+  "trimestral": 0.13,
+  "anual_diaria": 0.04,
+  "chilena": 0.88,
+  "c_desemp": 0.1,
+  "c_ipc": 0.13,
+  "c_pib": 0.09,
+  "c_ventas": 0.19,
+  "c_expo": 0.1,
+  "c_tc": 0.07,
+  "c_turismo": 0.09,
+  "c_energia": 0.13,
+  "c_libro": 0.08,
+  "log": 0.64,
+  "d1": 0.69,
+  "D1": 0.53,
+  "sar": 0.76,
+  "datos_dados": 0.86,
+  "formal": 0.87,
+  "pronos": 0.93,
+  "interp": 0.96,
+  "quiebre": 0.37
+ },
+ "consignas": [
+  "Grafique la serie, identifique su frecuencia y describa tendencia, estacionalidad y valores atípicos. Justifique si conviene aplicar logaritmo.",
+  "Separe cronológicamente las muestras de entrenamiento y prueba. Use la primera para ajustar los modelos.",
+  "Examine la ACF y la PACF y aplique ADF o KPSS. Justifique los órdenes de diferenciación regular y estacional.",
+  "Proponga y estime candidatos ARIMA o SARIMA. Explique cómo los autocorrelogramas orientaron la elección de los órdenes.",
+  "Compare el AIC de los candidatos comparables y aplique Ljung-Box a sus residuos. Interprete el resultado.",
+  "Pronostique el período de prueba, grafique los pronósticos frente a las observaciones y compare RMSE y MAPE.",
+  "Elija un modelo final y justifique la decisión usando el diagnóstico de residuos y el desempeño fuera de muestra."
+ ],
+ "trampas": [
+  "Aplicar la misma diferencia manualmente y otra vez mediante d o D.",
+  "Comparar AIC entre candidatos con distinta diferenciación o tratar el menor AIC como validación del modelo.",
+  "Confundir las hipótesis nulas de ADF y KPSS o interpretar el no rechazo como prueba de la hipótesis nula.",
+  "Usar el tramo de prueba para estimar los modelos.",
+  "Calcular errores con pronósticos en logaritmos y observaciones en la escala original."
+ ],
+ "razon": "El video del IMACEC ofrece la pauta más directa para el taller, y el ejemplo de desempleo refuerza la frecuencia mensual y la opción SARIMA. La guía de ayudantía refuerza el diagnóstico y el pronóstico. Que anuncien una serie nueva reduce la probabilidad de repetir los casos. Una serie mensual puede requerir términos estacionales con D igual a cero.",
+ "_pie": "r los casos. Una serie mensual puede requerir términos estacionales con D igual a cero.\"\n}\n\n---\n[codex/gpt-6.2-sol] 4,591 tokens · $0.00 (cuota ChatGPT, no API)"
+}

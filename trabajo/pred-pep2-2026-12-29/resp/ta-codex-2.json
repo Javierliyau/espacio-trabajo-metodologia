@@ -1,0 +1,44 @@
+{
+ "prob": {
+  "mensual": 0.82,
+  "trimestral": 0.14,
+  "anual_diaria": 0.04,
+  "chilena": 0.77,
+  "c_desemp": 0.08,
+  "c_ipc": 0.15,
+  "c_pib": 0.1,
+  "c_ventas": 0.19,
+  "c_expo": 0.1,
+  "c_tc": 0.07,
+  "c_turismo": 0.08,
+  "c_energia": 0.1,
+  "c_libro": 0.16,
+  "log": 0.63,
+  "d1": 0.7,
+  "D1": 0.31,
+  "sar": 0.62,
+  "datos_dados": 0.9,
+  "formal": 0.86,
+  "pronos": 0.8,
+  "interp": 0.97,
+  "quiebre": 0.26
+ },
+ "consignas": [
+  "Grafique la serie, describa su tendencia y estacionalidad, y justifique si conviene aplicar logaritmo.",
+  "Separe cronológicamente la muestra en entrenamiento y prueba.",
+  "Aplique ADF o KPSS e interprete el resultado. Justifique los órdenes de diferenciación regular y estacional.",
+  "Use la ACF y la PACF de la serie transformada para proponer y ajustar modelos ARIMA o SARIMA candidatos.",
+  "Compare por AIC los candidatos con igual transformación y diferenciación. Aplique Ljung-Box a sus residuos e interprete el resultado.",
+  "Pronostique el tramo de prueba y compare los errores de los candidatos mediante RMSE o MAPE.",
+  "Elija el modelo final y justifique su decisión con el diagnóstico de residuos y el desempeño fuera de muestra."
+ ],
+ "trampas": [
+  "Diferenciar manualmente la serie y volver a aplicar la misma diferencia al ajustar el modelo.",
+  "Confundir las hipótesis nulas de ADF y KPSS.",
+  "Comparar por AIC modelos con distinta diferenciación o tomar el menor AIC como evidencia de residuos adecuados.",
+  "Usar observaciones del tramo de prueba para ajustar los candidatos.",
+  "Calcular el error entre pronósticos en logaritmos y observaciones en la escala original."
+ ],
+ "razon": "El taller anunciado y el video de IMACEC son las señales más directas. Favorecen una serie mensual chilena y un recorrido de diagnóstico, ajuste y validación. La práctica a mano refuerza la diferenciación, la ACF y el pronóstico. La serie nueva reduce la probabilidad de repetir desempleo, y hay poca evidencia de un tratamiento obligatorio de la pandemia.",
+ "_pie": "e repetir desempleo, y hay poca evidencia de un tratamiento obligatorio de la pandemia.\"\n}\n\n---\n[codex/gpt-6.2-sol] 4,499 tokens · $0.00 (cuota ChatGPT, no API)"
+}

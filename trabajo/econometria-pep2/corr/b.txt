@@ -1,0 +1,153 @@
+Aviso:
+package 'forecast' was built under R version 4.5.3 
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Aviso:
+package 'tseries' was built under R version 4.5.3 
+Aviso:
+package 'urca' was built under R version 4.5.3 
+Cargando paquete requerido: zoo
+
+Adjuntando el paquete: 'zoo'
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Avisos:
+1: package 'lmtest' was built under R version 4.5.3 
+2: package 'zoo' was built under R version 4.5.3 
+
+	Augmented Dickey-Fuller Test
+
+data:  tr
+Dickey-Fuller = -1.3273, Lag order = 4, p-value = 0.8509
+alternative hypothesis: stationary
+
+
+	KPSS Test for Trend Stationarity
+
+data:  tr
+KPSS Trend = 0.22287, Truncation lag parameter = 3, p-value = 0.01
+
+Aviso:
+In kpss.test(tr, null = "Trend") : p-value smaller than printed p-value
+
+############################################### 
+# Augmented Dickey-Fuller Test Unit Root Test # 
+############################################### 
+
+Test regression trend 
+
+
+Call:
+lm(formula = z.diff ~ z.lag.1 + 1 + tt + z.diff.lag)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.201133 -0.053759  0.002603  0.048257  0.200363 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -0.107273   0.126707  -0.847  0.40041   
+z.lag.1     -0.245968   0.142883  -1.721  0.09007 . 
+tt           0.010485   0.006232   1.682  0.09744 . 
+z.diff.lag1 -0.541750   0.170179  -3.183  0.00226 **
+z.diff.lag2 -0.349104   0.182789  -1.910  0.06070 . 
+z.diff.lag3 -0.368803   0.166213  -2.219  0.03011 * 
+z.diff.lag4  0.417289   0.150846   2.766  0.00743 **
+z.diff.lag5  0.191393   0.123610   1.548  0.12654   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.08593 on 63 degrees of freedom
+Multiple R-squared:  0.7872,	Adjusted R-squared:  0.7635 
+F-statistic: 33.29 on 7 and 63 DF,  p-value: < 2.2e-16
+
+
+Value of test-statistic is: -1.7215 5.6179 1.569 
+
+Critical values for test statistics: 
+      1pct  5pct 10pct
+tau3 -4.04 -3.45 -3.15
+phi2  6.50  4.88  4.16
+phi3  8.73  6.49  5.47
+
+
+	Augmented Dickey-Fuller Test
+
+data:  d1
+Dickey-Fuller = -4.4618, Lag order = 4, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(d1) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  d1
+KPSS Level = 0.16528, Truncation lag parameter = 3, p-value = 0.1
+
+Aviso:
+In kpss.test(d1) : p-value greater than printed p-value
+
+	Augmented Dickey-Fuller Test
+
+data:  d1s
+Dickey-Fuller = -6.6486, Lag order = 4, p-value = 0.01
+alternative hypothesis: stationary
+
+Aviso:
+In adf.test(d1s) : p-value smaller than printed p-value
+
+	KPSS Test for Level Stationarity
+
+data:  d1s
+KPSS Level = 0.11026, Truncation lag parameter = 3, p-value = 0.1
+
+Aviso:
+In kpss.test(d1s) : p-value greater than printed p-value
+          modelo    AIC    BIC        LB     p_max  RMSE  MAPE
+ (1,1,2)(0,0,0)4 -50.35 -40.87 0.000e+00 3.522e-04 3.111 18.58
+ (2,1,2)(0,0,0)4 -49.49 -37.64 0.000e+00 2.998e-01 3.248 19.61
+ (0,1,2)(0,0,0)4 -46.05 -38.95 8.726e-14 3.134e-06 2.115 13.37
+ (0,1,1)(0,0,0)4 -41.95 -37.21 2.220e-16 4.589e-11 3.519 19.14
+ (1,1,1)(0,0,0)4 -40.97 -33.86 0.000e+00 2.970e-01 3.325 18.41
+ (2,1,1)(0,0,0)4 -39.58 -30.10 0.000e+00 4.075e-01 3.276 18.12
+ (2,1,0)(0,0,0)4 -38.59 -31.48 0.000e+00 1.179e-01 3.430 18.70
+ (1,1,0)(0,0,0)4 -38.18 -33.44 0.000e+00 1.245e-05 3.635 20.79
+ (0,1,0)(0,0,0)4 -23.19 -20.82 0.000e+00        NA 4.986 30.46
+          modelo    AIC    BIC     LB    p_max   RMSE  MAPE
+ (0,1,1)(1,1,0)4 -139.4 -132.5 0.4567 0.005691 0.4615 2.450
+ (0,1,1)(0,1,1)4 -139.2 -132.3 0.3749 0.005188 0.4340 2.536
+ (0,1,1)(1,1,1)4 -137.6 -128.3 0.3431 0.678475 0.4455 2.434
+ (1,1,1)(1,1,0)4 -137.4 -128.2 0.3374 0.987830 0.4606 2.444
+ (0,1,2)(1,1,0)4 -137.4 -128.2 0.3366 0.991147 0.4610 2.447
+ (1,1,1)(0,1,1)4 -137.3 -128.0 0.2663 0.864569 0.4430 2.574
+ (0,1,2)(0,1,1)4 -137.3 -128.0 0.2661 0.895426 0.4395 2.560
+ (2,1,1)(1,1,0)4 -137.1 -125.5 0.2215 0.345158 0.4702 2.077
+ (1,1,2)(1,1,0)4 -137.0 -125.4 0.1388 0.041212 0.5657 2.907
+ (2,1,1)(0,1,1)4 -136.9 -125.3 0.2074 0.348270 0.4301 2.145
+
+z test of coefficients:
+
+     Estimate Std. Error z value Pr(>|z|)    
+ma1  -0.68004    0.10022 -6.7851 1.16e-11 ***
+sar1 -0.32110    0.11613 -2.7651 0.005691 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+	Ljung-Box test
+
+data:  Residuals from ARIMA(0,1,1)(1,1,0)[4]
+Q* = 5.7079, df = 6, p-value = 0.4567
+
+Model df: 2.   Total lags used: 8
+
+        pronostico bajo95 alto95
+1981 Q1       18.4   15.4   21.9
+1981 Q2       16.7   13.9   20.1
+1981 Q3       18.6   15.3   22.5
+1981 Q4       13.1   10.7   16.1

@@ -1,0 +1,52 @@
+{
+ "prob": {
+  "correlo": 0.85,
+  "adf": 0.7,
+  "amano": 0.75,
+  "pronos": 0.7,
+  "tabla": 0.6,
+  "ljung": 0.4,
+  "sarima": 0.35,
+  "raices": 0.5,
+  "momentos": 0.3,
+  "panel": 0.75,
+  "did": 0.55,
+  "logit": 0.35,
+  "efpar": 0.4,
+  "mv": 0.25,
+  "roc": 0.3,
+  "woe": 0.1,
+  "score": 0.05,
+  "eca": 0.1,
+  "vf": 0.5,
+  "c_intqrt": 0.4,
+  "c_desemp": 0.45,
+  "c_imacec": 0.35,
+  "c_kielmc": 0.15,
+  "c_mroz": 0.2,
+  "c_fatal": 0.5,
+  "c_card": 0.2,
+  "c_spector": 0.15,
+  "c_slep": 0.35,
+  "c_german": 0.1,
+  "c_injury": 0.25
+ },
+ "puntos": {
+  "series": 50,
+  "did_panel": 25,
+  "binaria_roc_mv": 15,
+  "scoring": 0,
+  "experimentos": 0,
+  "vf_teoria": 10
+ },
+ "ejercicios": [
+  "Identificación visual de procesos AR(p) o MA(q) a partir de correlogramas ACF/PACF con sus bandas de significancia.",
+  "Cálculo a mano con serie corta de desempleo: diferenciar, ACF lag 1, estimar AR(1) y pronosticar a 2 pasos.",
+  "Lectura de test Dickey-Fuller/ADF (caso INTQRT o desempleo), contraste de hipótesis, valor crítico y conclusión de estacionariedad.",
+  "Estimación de Panel de efectos fijos vs aleatorios (caso Fatalities) e interpretación del test de Hausman.",
+  "Evaluación de impacto con Diferencias en Diferencias (caso SLEP/SIMCE o Injury) e interpretación del estimador DiD.",
+  "Pregunta acumulativa de modelo Logit/Probit con interpretación de efectos parciales o prueba Verdadero/Falso teórica."
+ ],
+ "razon": "Series de tiempo domina tras la PEP 1 con señales explícitas sobre correlogramas, ejercicios a mano y ADF. Panel complementa el bloque nuevo. Se rescata DiD (caso chileno SLEP) y binarias/efectos parciales como repaso. Scoring y experimentos quedan marginados por falta de énfasis previo.",
+ "_pie": "ctos parciales como repaso. Scoring y experimentos quedan marginados por falta de énfasis previo.\"\n}\n```\n[gemini/gemini-3.6-flash] 3,233 tokens · $0.00 (gratis)"
+}

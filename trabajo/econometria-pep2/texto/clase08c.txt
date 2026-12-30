@@ -1,0 +1,1046 @@
+## p1
+#Economi�aUSACH Econometr�ia II
+Clase 07: Series de tiempo. Procesos AR, MA, ARIMA y
+SARIMA
+
+Departamento de Econom�ia, USACH
+9 de diciembre de 2026
+## p2
+Agenda
+Conceptos clave en series de tiempo
+Estacionariedad
+Autocorrelacio n
+Tendencia
+Descomposicion de series
+Procesos AR, MA y ARMA
+Proceso autorregresivo AR(1)
+Proceso autorregresivo AR(p)
+Proceso de media movil MA(q)
+Proceso ARMA(p, q)
+Evaluacion de modelos en series de tiempo
+Prueba de Dickey-Fuller aumentada
+Prueba de Ljung-Box
+Criterios de informacion: AIC y BIC
+Aplicacion: AR(1) para la tasa de desocupacion en Chile
+Modelado AR(1)
+Modelos ARIMA y SARIMA
+ARIMA para series no estacionarias
+SARIMA para series con estacionalidad
+Ajuste de modelos ARIMA con auto.arima()
+Paso 1: datos y estacionariedad
+Pasos 2 y 3: ajuste e interpretacion
+Paso 4: comparacion con otros modelos
+Paso 5: prediccion
+Referencias
+2
+## p3
+Contenidos
+Conceptos clave en series de tiempo Aplicacion: AR(1) para la tasa de desocupacion en Chile
+Estacionariedad Modelado AR(1)
+Autocorrelacio n
+Tendencia Modelos ARIMA y SARIMA
+Descomposicion de series ARIMA para series no estacionarias
+SARIMA para series con estacionalidad
+Procesos AR, MA y ARMA
+Proceso autorregresivo AR(1) Ajuste de modelos ARIMA con auto.arima()
+Proceso autorregresivo AR(p) Paso 1: datos y estacionariedad
+Proceso de media movil MA(q) Pasos 2 y 3: ajuste e interpretacion
+Proceso ARMA(p, q) Paso 4: comparacion con otros modelos
+Paso 5: prediccion
+Evaluacion de modelos en series de tiempo
+Prueba de Dickey-Fuller aumentada Referencias
+Prueba de Ljung-Box
+Criterios de informacion: AIC y BIC
+3
+## p4
+Introduccio�n
+Las series de tiempo son conjuntos de datos que describen el comportamiento de una o mas
+variables a lo largo del tiempo.
+En macroeconomia, finanzas y otras areas se emplean herramientas especificas para analizar
+este tipo de datos, que permiten responder preguntas de prediccion y de efectos causales
+dinamicos.
+Preguntas t�ipicas
+�Cual sera el producto interno bruto (PIB) el proximo an~o?
+�Es la inflacion un determinante del desempleo, considerando sus valores pasados?
+�Explica la crisis economica la caida en el crecimiento del PIB per capita?
+Objetivo de esta clase
+Comprender los supuestos de los modelos de series de tiempo y los procesos autorregresivos (AR), de
+media movil (MA) y sus extensiones ARMA, ARIMA y SARIMA, aplicandolos a la tasa de
+desocupacion nacional de Chile.
+4
+## p5
+Estacionariedad
+Una serie de tiempo es estacionaria cuando sus propiedades estadisticas (media, varianza y autocorre-
+lacion) permanecen constantes a lo largo del tiempo.
+Estacionariedad estricta
+Todas las propiedades estadisticas (la distribucion conjunta completa) son invariantes en el
+tiempo.
+Rara vez se encuentra en datos reales.
+Estacionariedad d�ebil (o de segundo orden)
+Media constante: E [Yt ] = � para todo t (1)
+Varianza constante: Var(Yt ) = 2 para todo t (2)
+Covarianza que depende solo del rezago: Cov(Yt , Yt+k ) = k (3)
+5
+## p6
+Ruido blanco
+El ruido blanco es el proceso estacionario mas simple y el bloque con que se construyen los modelos
+AR, MA y ARMA de esta clase. Una secuencia {t } es ruido blanco si:
+E (t ) = 0, Var(t ) = 2, Cov(t , s ) = 0 para todo t = s. (4)
+Cumple las tres condiciones de estacionariedad debil (1)-(3), con k = 0 para todo k = 0.
+Su ACF es cero en todos los rezagos: no hay dependencia temporal que modelar.
+Si ademas t N(0, 2), se habla de ruido blanco gaussiano.
+Por qu�e importa
+Un modelo esta bien especificado cuando sus residuos se comportan como ruido blanco: toda la
+dependencia temporal quedo capturada por el modelo. La prueba de Ljung-Box (seccion Evaluacion de
+modelos) verifica esta propiedad.
+6
+## p7
+Ejemplo simulado: serie estacionaria
+Simulaci�on
+Yt N(0, 1) independientes,
+t = 1, . . . , 100 (set.seed(123)): un
+ruido blanco gaussiano (4).
+Caracter�isticas
+Fluctua alrededor de una media
+constante.
+Variabilidad similar en todo el
+periodo.
+No muestra tendencias.
+7
+## p8
+Ejemplos simulados: series no estaciona-
+rias
+No estacionaria con tendencia No estacionaria en varianza
+Yt = 0,15 t + t t N (0, 2 ), con t creciente de 0,1 a 1,5
+t
+Muestra una direccion clara (ascendente o
+descendente). La amplitud de las fluctuaciones cambia con
+el tiempo.
+La media cambia sistematicamente con el
+tiempo. Puede requerir una transformacion
+logaritmica.
+8
+## p9
+Autocorrelacio�n
+El analisis de autocorrelacion permite identificar patrones y dependencias temporales dentro de
+una serie.
+Permite comprender como los valores de una variable en un momento dado se relacionan con
+sus valores en momentos anteriores.
+Funci�on de autocorrelaci�on (ACF)
+Mide la correlacion entre los valores de una serie en distintos intervalos de tiempo (rezagos). Ayuda a
+identificar patrones repetitivos y la magnitud de la dependencia temporal.
+Funci�on de autocorrelaci�on parcial (PACF)
+Mide la correlacion entre los valores de la serie en distintos rezagos, pero elimina el efecto de las
+correlaciones intermedias. Es util para determinar el orden de los modelos autorregresivos (AR) y
+para identificar la estructura subyacente de la serie.
+9
+## p10
+Funcio�n de autocorrelacio�n (ACF)
+Muestra las correlaciones totales
+entre observaciones.
+Las lineas punteadas son los
+intervalos de confianza, �1,96/ n
+(aqui �0,196).
+Barras fuera de las lineas indican
+correlaciones significativas.
+Patrones comunes
+Decaimiento exponencial: sugiere un
+proceso AR.
+Corte abrupto: sugiere un proceso
+MA.
+Mezcla: sugiere un proceso ARMA.
+10
+## p11
+Funcio�n de autocorrelacio�n parcial (PACF)
+Muestra las correlaciones directas
+entre observaciones.
+Ayuda a identificar el orden del
+proceso AR.
+Interpretaci�on
+Corte despues de p rezagos: sugiere
+un AR(p).
+Decaimiento gradual: sugiere un MA.
+Patron mixto: sugiere un ARMA.
+11
+## p12
+Tendencia
+La tendencia entrega informacion sobre la
+direccion y el comportamiento de largo
+plazo de la serie.
+Ignorarla puede llevar a predicciones
+sesgadas e imprecisas.
+Puede revelar dinamicas que no son
+evidentes a simple vista y estar influida por
+factores externos: politicas publicas,
+avances tecnologicos o eventos
+econo micos.
+Simulaci�on
+Yt = 0,2 t + t , t N(0, 1), t = 1, . . . , 100.
+La serie muestra una tendencia
+ascendente.
+^ La linea roja es la tendencia lineal ajustada 12
+por regresion (1 = 0,2025).
+## p13
+Identificacio�n de patrones: descomposi-
+cio�n
+La descomposicion desglosa una
+serie en sus componentes:
+tendencia, estacionalidad y residuos.
+Facilita la comprension de los datos.
+Datos AirPassengers (R base)
+Numero mensual de pasajeros aereos
+internacionales, 1949-1960.
+Descomposicion multiplicativa con
+decompose().
+13
+## p14
+Descomposicio�n: lectura de los compo-
+nentes
+Serie observada Componente estacional
+Datos sin procesar. Patrones que se repiten en intervalos fijos.
+U til para identificar patrones evidentes. Deberia mostrar: amplitud de la
+Tendencia estacionalidad, consistencia del patron y
+cambios en el patron estacional.
+Movimiento de largo plazo; suaviza las
+fluctuaciones de corto plazo. Residuo
+Deberia mostrar: pendiente positiva o Fluctuaciones aleatorias.
+negativa, cambios de direccion y puntos de Deberia mostrar: ningun patron visible,
+inflexio n.
+distribucion aproximadamente normal y
+varianza constante.
+14
+## p15
+El modelo AR(1)
+Los modelos autorregresivos capturan la dependencia temporal: como los valores pasados de una serie
+influyen en sus valores futuros. El AR(1) considera unicamente el valor inmediatamente anterior:
+Yt = Yt-1 + t (5)
+donde Yt es el valor de la serie en t, es el coeficiente autorregresivo y t es ruido blanco (4): media
+cero y varianza constante.
+Utilidad Condiciones fundamentales
+Analizar patrones de comportamiento || < 1: garantiza la estacionariedad del
+temporal. proceso.
+Realizar predicciones de corto plazo. = 0: independencia entre observaciones
+Comprender la estructura de dependencia consecutivas.
+de la serie. > 0: persistencia positiva.
+< 0: comportamiento oscilatorio.
+15
+## p16
+Proceso autorregresivo AR(p)
+El AR(1) solo usa el valor inmediatamente anterior. El modelo autorregresivo de orden p generaliza esta
+idea e incluye hasta p valores pasados:
+Yt = 1Yt-1 + 2Yt-2 + � � � + pYt-p + t (6)
+donde:
+Yt es el valor de la serie en el tiempo t;
+i son los coeficientes autorregresivos;
+t es el termino de error aleatorio (ruido blanco);
+p es el numero de rezagos de la serie que se usan para predecir el valor actual.
+Utilidad
+Captura la dependencia temporal: muestra como los valores historicos influyen en las observaciones
+futuras de la serie.
+16
+## p17
+AR(p): principales caracter�isticas
+Estacionariedad y dependencia Selecci�on del orden p
+El proceso es estacionario si se cumple la Criterios de informacion: de Akaike (AIC) o de Bayes
+condicion de estabilidad (7) sobre los i (lamina (BIC).
+siguiente).
+Diagn�ostico del modelo
+Cada observacion depende linealmente de las p
+observaciones anteriores. Revisar que los residuos se comporten como
+ruido blanco.
+ACF
+La prueba de Ljung-Box permite verificar la
+Decae exponencialmente o en forma de onda ausencia de autocorrelacion en los residuos.
+amortiguada; no corta.
+17
+PACF
+Corta abruptamente despues del rezago p: las
+autocorrelaciones parciales son significativas
+hasta el rezago p y luego se vuelven no
+significativas. Por eso la PACF identifica el orden
+## p18
+Condicio�n de estacionariedad del AR(p)
+Polinomio autorregresivo
+El AR(p) (6) es estacionario si todas las raices de
+1 - 1z - 2z2 - � � � - pzp = 0 (7)
+estan fuera del circulo unitario, es decir, |z| > 1 (en R: Mod(polyroot(c(1, -phi)))).
+AR(1) AR(2) que se simula a
+continuaci�on
+1 - z = 0 z = 1/. La condicion |z| > 1
+equivale a || < 1. 1 - 0,8 z + 0,2 z2 = 0: dos raices complejas con
+|z| = 2,24 > 1. El proceso es estacionario.
+Ra�iz unitaria
+Si una raiz es z = 1 (por ejemplo, = 1 en el AR(1)), el proceso no es estacionario: es el caso que
+contrasta la prueba de Dickey-Fuller.
+18
+## p19
+Simulacio�n de un AR(2)
+Proceso simulado (n = 200)
+Yt = 0,8 Yt-1 - 0,2 Yt-2 + t (8)
+La serie fluctua alrededor de un valor
+medio, sin tendencias ni patrones
+estacionales: proceso estacionario.
+ACF: decaimiento exponencial, propio de
+un proceso AR. Los valores teoricos son
+0,67; 0,33; 0,13; 0,04: la autocorrelacion se
+debilita con el rezago, pero no corta.
+PACF: rezagos significativos en los dos
+primeros y corte abrupto desde el tercero
+(teorica: 0,67; -0,20; 0; 0). Es la PACF la
+que identifica el AR(2).
+19
+## p20
+Proceso de media mo�vil MA(q)
+A diferencia de los procesos AR, que dependen de valores pasados de la variable, los procesos de media
+movil dependen de errores pasados:
+Yt = t + 1t-1 + 2t-2 + � � � + qt-q (9)
+donde:
+Yt es el valor de la serie en el tiempo t;
+i son los parametros que capturan la dependencia temporal en los errores;
+t es el termino de error aleatorio (ruido blanco);
+q es el orden del proceso.
+20
+## p21
+MA(q): principales caracter�isticas
+Estacionariedad PACF
+El MA(q) supone que la serie es estacionaria. Si no lo es, No tiene un patron tan claro como la ACF: en general
+hay que transformarla (por ejemplo, diferenciandola) decae de manera mas gradual y puede mostrar valores
+antes de aplicar el modelo. Un MA(q) con q finito es significativos en varios rezagos, no solo hasta q.
+siempre estacionario.
+Selecci�on del orden q
+Dependencia temporal
+Graficos ACF y PACF: identificar el rezago q en
+Captura la dependencia en los errores hasta q periodos que la ACF corta.
+atras: Yt depende de t-1, t-2, . . . , t-q.
+Criterios de informacion (AIC, BIC) para comparar
+ACF distintos valores de q.
+Autocorrelaciones significativas hasta el rezago q y Diagn�ostico
+luego cero: corte abrupto despues de q rezagos. En un
+MA(1), solo el primer rezago es significativo. Los residuos deben comportarse como ruido blanco
+(ACF de los residuos, prueba de Ljung-Box).
+21
+## p22
+Invertibilidad del MA(q)
+Polinomio de media m�ovil
+El MA(q) (9) es invertible si todas las raices de
+1 + 1z + 2z2 + � � � + qzq = 0 (10)
+estan fuera del circulo unitario (|z| > 1).
+La invertibilidad permite escribir el MA como un AR(): los errores pasados se recuperan a
+partir de los valores pasados de la serie. Es necesaria para que la representacion del modelo sea
+unica y para estimarlo y predecir con el.
+En un MA(1), la condicion equivale a |1| < 1.
+MA(2) que se simula a continuaci�on: 1 = 0,8, 2 = -0,2
+1 + 0,8 z - 0,2 z2 = 0 tiene raices z = -1 y z = 5. Una raiz esta sobre el circulo unitario: el proceso es
+estacionario, pero esta en el limite de la invertibilidad.
+22
+## p23
+Simulacio�n de un MA(2)
+Proceso simulado (n = 200)
+Yt = t + 0,8 t-1 - 0,2 t-2 (11)
+Fluctuaciones aleatorias estables
+alrededor de una media, sin tendencias de
+largo plazo.
+ACF: corte despues del rezago 2,
+coherente con un MA(2). Valores teoricos:
+0,38; -0,12; 0; 0. La influencia del pasado
+se limita a dos periodos.
+PACF: decae de forma gradual y
+alternando signo (teorica: 0,38; -0,31;
+0,23; -0,19), con valores significativos
+despues del rezago 2 (banda �0,14). Es la
+ACF la que identifica el MA(2).
+23
+## p24
+Proceso autorregresivo de media mo�vil
+ARMA(p, q)
+El ARMA combina los componentes AR y MA: captura la dependencia de los valores pasados de la serie
+y el efecto de los errores pasados. Es util para series que no se modelan adecuadamente solo con un
+AR o un MA.
+Yt = 1Yt-1 + � � � + pYt-p + t + 1t-1 + � � � + qt-q (12)
+donde:
+i son los coeficientes autorregresivos y j los de media movil;
+t es el termino de error aleatorio (ruido blanco);
+p es el numero de rezagos de la serie y q el numero de rezagos del error que se usan para
+predecir el valor actual.
+24
+## p25
+ARMA(p, q): principales caracter�isticas
+Estacionariedad y dependencia Selecci�on de p y q
+Al igual que los AR y MA, el ARMA requiere Criterios de informacion (AIC, BIC).
+que la serie sea estacionaria. Es estacionario
+si la parte AR cumple (7), e invertible si la Diagn�ostico
+parte MA cumple (10).
+Revisar que los residuos se comporten
+Cada observacion depende linealmente de como ruido blanco.
+las p observaciones anteriores y de los q
+errores anteriores. Prueba de Ljung-Box para verificar la
+ausencia de autocorrelacion.
+ACF y PACF
+25
+Ambas decaen gradualmente: ninguna corta
+de forma nitida.
+Ambas funciones pueden mostrar patrones
+que ayuden a identificar los ordenes p y q.
+## p26
+Simulacio�n de un ARMA(2, 1)
+Proceso simulado (n = 200)
+Yt = 0,8 Yt-1 - 0,2 Yt-2 + t + 0,5 t-1 (13)
+Fluctuaciones alrededor de un valor
+medio, sin tendencias ni estacionalidad:
+proceso estacionario.
+ACF: los primeros rezagos son
+significativos y la autocorrelacion
+disminuye gradualmente, como es tipico
+de un ARMA.
+PACF: los primeros rezagos son
+significativos y luego corta abruptamente:
+la relacion se debe a autocorrelaciones de
+bajo orden.
+Los valores significativos en los primeros 26
+rezagos de ambas funciones indican
+## p27
+Evaluacio�n de modelos
+Antes de aplicar los modelos a datos reales, se necesitan herramientas para verificar si la serie es
+estacionaria, si los residuos estan libres de autocorrelacion y que modelo elegir.
+En esta seccion se revisan las pruebas de hipotesis y los criterios de informacion mas comunes
+para evaluar la validez y la calidad de los modelos.
+Dickey-Fuller Ljung-Box AIC y BIC
+aumentada
+�Son ruido blanco los residuos? �Que modelo elegir?
+�Es estacionaria la serie?
+27
+## p28
+Prueba de Dickey-Fuller
+Se parte del AR(1) yt = + yt-1 + ut . Restando yt-1 a ambos lados y definiendo = - 1:
+yt = + yt-1 + ut (14)
+donde yt es la diferencia de la serie en t, es una constante, es el coeficiente de la prueba de raiz
+unitaria y ut es el termino de error.
+Hip�otesis
+H0 : = 0 ( = 1: raiz unitaria, la serie no es estacionaria) vs. H1 : < 0 (la serie es estacionaria).
+Bajo H0, el estadistico t^ no sigue una distribucion normal, ni siquiera en muestras grandes (distribucion
+de Dickey-Fuller). Se rechaza H0 si t^ < c, con c de la tabla:
+Nivel de significancia 1 % 2,5 % 5 % 10 %
+Valor critico -3,43 -3,12 -2,86 -2,57
+Valores criticos asintoticos para la prueba t de raiz unitaria, modelo con constante y sin tendencia (Wooldridge,
+tabla 18.2).
+28
+## p29
+Prueba de Dickey-Fuller aumentada (ADF)
+La version aumentada agrega diferencias rezagadas para capturar la autocorrelacion en los errores y, si
+la serie tiene tendencia, una tendencia lineal:
+yt = + t + yt-1 + 1yt-1 + 2yt-2 + � � � + pyt-p + ut (15)
+donde es una constante, t una tendencia lineal, el coeficiente de la prueba de raiz unitaria y
+1, . . . , p los coeficientes de las diferencias rezagadas. Las hipotesis son las mismas: H0 : = 0 vs.
+H1 : < 0.
+Valores criticos asintoticos 1% 2,5 % 5% 10 %
+Con constante, sin tendencia (Wooldridge, tabla 18.2) -3,43 -3,12 -2,86 -2,57
+Con constante y tendencia (Wooldridge, tabla 18.3) -3,96 -3,66 -3,41 -3,12
+En R: tseries::adf.test()
+Incluye constante y tendencia (se usa la fila con tendencia); rezagos por defecto p = (n - 1)1/3. El valor-p se
+interpola en una tabla y se acota en [0,01; 0,10]: "0,01" significa "0,01 o menos".
+29
+## p30
+Ejemplo: prueba ADF sobre ruido blanco
+Se verifica la estacionariedad de una serie simulada de ruido blanco (n = 100).
+Hip�otesis
+H0: la serie tiene una raiz unitaria (no es estacionaria) vs. H1: la serie es estacionaria.
+set.seed(123)
+estacionaria <- rnorm(100, mean = 0, sd = 1)
+adf.test(estacionaria, alternative = "stationary")
+# Dickey-Fuller = -4.3961, Lag order = 4, p-value = 0.01 (p real < 0,01)
+Conclusi�on
+t = -4,40 < -3,41 (valor critico al 5 % con tendencia); equivalentemente, el valor-p ( 0,01) es
+menor que 0,05: se rechaza la hipotesis nula y la serie es estacionaria.
+Si el valor-p hubiera sido mayor que el nivel de significancia, no se rechazaria la hipotesis nula:
+los datos no darian evidencia suficiente contra la raiz unitaria (lo que no equivale a aceptarla).
+30
+## p31
+Ejemplo con datos reales: Wooldridge,
+ejemplo 18.2
+Base de datos INTQRT (Wooldridge)
+Tasa de interes de los certificados del Tesoro de EE. UU. a tres meses (r3), trimestral, n = 123 en la
+regresio n.
+Variable dependiente: r 3t (14) Con tendencia ^ = 1 + ^ = 0,909: alta persistencia.
+Constante 0,625
+Tendencia (t) (0,261) 0,529 t^ = -2,47 > -2,57: no se rechaza
+r 3t-1 (0,264) H0 : = 1 ni al 10 %. Con tendencia,
+-0,091 0,0074 -3,07 > -3,12: tampoco.
+t^ (0,037) (0,0041)
+Valor critico al 10 % -2,47 -0,149 Los errores estandar no sirven para las
+R2 -2,57 (0,048) pruebas t habituales: bajo H0 hay que
+0,048 usar los valores criticos de Dickey-Fuller
+-3,07 (con la normal, -1,65, se rechazaria).
+-3,12
+0,073 No rechazar no es aceptar: solo indica
+que los datos no dan evidencia solida
+contra la raiz unitaria.
+31
+## p32
+Prueba de Ljung-Box
+Verifica si hay autocorrelacion en los residuos de un modelo de series de tiempo.
+Permite evaluar si el modelo capturo adecuadamente la estructura temporal de los datos, es
+decir, si los residuos se comportan como ruido blanco (4).
+Se basa en la suma de los cuadrados de las autocorrelaciones de los residuos hasta el rezago h:
+Q = n(n + 2) h ^2 H0 2 (16)
+h-p-q
+k
+k =1 n-k
+donde n es el numero de observaciones, ^k es la autocorrelacion muestral de los residuos en el rezago
+k y h es el numero de rezagos considerados.
+Hip�otesis y regla de decisi�on
+H0: no hay autocorrelacion en los residuos hasta el rezago h (los residuos son ruido blanco).
+H1: existe autocorrelacion.
+Si los residuos provienen de un ARMA(p, q) estimado, se pierden p + q grados de libertad. Si Q
+supera el valor critico, se rechaza H0.
+En R: Box.test(residuos, lag = h, type = "Ljung-Box", fitdf = p + q). Por defecto 32
+lag = 1 y fitdf = 0.
+## p33
+Ejemplo: prueba de Ljung-Box
+Se simula un AR(1) con = 0,8 (n = 100), se estima Hip�otesis
+un AR(1) y se prueba la autocorrelacion de sus
+residuos con h = 10. H0: no hay autocorrelacion en los residuos.
+H1: hay autocorrelacion en los residuos.
+set.seed(123)
+ar_series <- arima.sim(model = list(ar = 0.8), n = 100) ^ (E.E.) 0,793 (0,061)
+fit <- arima(ar_series, order = c(1, 0, 0)) Estadistico Q 1,98
+residuos <- residuals(fit) Grados de libertad (10 - 1) 9
+Box.test(residuos, lag = 10, type = "Ljung-Box", Valor-p 0,992
+fitdf = 1)
+Conclusi�on
+Si el valor-p es menor que el nivel de significancia, se rechaza H0. Aqui el valor-p es mayor: no se
+rechaza H0 y se concluye que no hay autocorrelacion en los residuos: el AR(1) capturo la dependencia
+temporal.
+33
+## p34
+Ana�lisis gra�fico de la prueba de Ljung-Box
+Cada punto es el valor-p de la prueba
+para un rezago h = 2, . . . , 20 (con fitdf
+= 1); la linea azul es el nivel de
+significancia (0,05).
+Valores-p sobre la linea: no hay
+evidencia suficiente para rechazar que no
+existe autocorrelacion hasta ese rezago.
+Valores-p bajo la linea: evidencia de
+autocorrelacion; los residuos estan
+correlacionados con valores pasados.
+Resultado
+Todos los valores-p estan sobre 0,05 (el
+minimo es 0,79): no hay evidencia de
+autocorrelacion; los residuos parecen
+aleatorios e independientes.
+34
+## p35
+Criterios de informacio�n: AIC y BIC
+Se basan en la verosimilitud del modelo y penalizan su complejidad, lo que ayuda a prevenir el sobre-
+ajuste.
+Criterio de Informaci�on de Akaike Criterio de Informaci�on de Bayes
+(AIC) (BIC)
+Mide la calidad relativa de los modelos para un Se basa en la probabilidad bayesiana y penaliza
+conjunto de datos; se basa en el concepto de con mas fuerza los modelos con mas parametros.
+entropia (la informacion que se pierde al
+representar el proceso con un modelo). BIC = ln(n) k - 2 ln(L) (18)
+AIC = 2k - 2 ln(L) (17)
+Un AIC menor indica un mejor ajuste. Un BIC menor indica un mejor ajuste.
+Penaliza los modelos con mas parametros, Penaliza mas que el AIC (cuando n 8,
+promoviendo la simplicidad. ln n > 2), lo que contribuye a seleccionar
+modelos mas simples.
+Donde k es el numero de parametros estimados, n el numero de observaciones y L la verosimilitud 35
+## p36
+Aplicacio�n: preparacio�n de los datos
+Datos
+Tasa de desocupacion nacional (INE, porcentaje, sin ajuste estacional), mensual. Fuente: Base de
+Datos Estadisticos del Banco Central de Chile, serie F049.DES.TAS.INE9.10.M. Cada dato
+corresponde al trimestre movil que termina en ese mes (marzo de 2010 = enero-marzo de 2010).
+Periodo de la clase: marzo de 2010 a septiembre de 2024.
+library(tseries); library(forecast) Mes Valor
+datos <- read.csv("Datos/desempleo_BDE.csv") # Mes, Valor
+ts_desempleo <- ts(datos$Valor, start = c(2010, 3), 2010-03 9,23
+2010-04 8,84
+frequency = 12) 2010-05 9,09
+ts_desempleo <- window(ts_desempleo, end = c(2024, 9)) 2010-06 8,66
+2010-07 8,51
+Descargada de la BDE el 09-12-2026 (la serie ya llega a octubre de 2010-08 8,44
+2026). Con este periodo, las cifras de la clase se replican
+exactamente.
+36
+## p37
+Tasa de desocupacio�n nacional, 2010-2024
+Tendencia general: hasta 2019, la tasa
+de desempleo mostro una tendencia a
+la baja, pese a fluctuaciones anuales.
+Maximo historico: desde fines de
+2019 aumento considerablemente y
+alcanzo su maximo a mediados de
+2020 (13,1 % en el trimestre
+mayo-julio), por la pandemia de
+COVID-19, tras el estallido social.
+Recuperacion gradual: despues del
+maximo, la tasa disminuyo
+gradualmente hasta fines de 2021
+(7,2 %).
+Estabilidad relativa: en 2023 y 2024
+se ha mantenido relativamente
+estable, con pequen~as fluctuaciones.
+37
+## p38
+Conjuntos de entrenamiento y validacio�n
+Entrenamiento
+Datos con los que se estima el modelo:
+marzo de 2010 a diciembre de 2023 (166
+meses, antes de la linea divisoria).
+Validaci�on
+Datos reservados para evaluar el
+rendimiento del modelo estimado: enero a
+septiembre de 2024 (9 meses).
+En R: window(ts desempleo, start
+= c(2024, 1), end = c(2024, 9)).
+38
+## p39
+�Es estacionaria la serie?
+Prueba ADF (constante y
+tendencia)
+Conjunto de entrenamiento: t = -3,34;
+valor-p = 0,066.
+-3,41 < -3,34 < -3,12: no se rechaza la
+raiz unitaria al 5 %, aunque si al 10 %.
+Al 5 %, la serie se trata como no
+estacionaria: conviene transformarla antes
+de modelar.
+ACF: caida muy lenta, tipica de una serie
+con raiz unitaria (o muy persistente).
+PACF: valores significativos en los rezagos
+1 a 4 (0,97; -0,42; -0,25; 0,25).
+Como la serie en niveles no es
+estacionaria, sus ACF y PACF no sirven
+para elegir el orden: hay que mirarlas sobre
+39
+la serie diferenciada.
+## p40
+Diferenciacio�n de la serie
+Primera diferencia: Yt = Yt - Yt-1.
+Ayuda a eliminar tendencias y a que la
+serie sea estacionaria.
+Prueba ADF sobre la serie
+diferenciada
+t = -6,32 < -3,41; valor-p 0,01: se rechaza
+H0; la serie diferenciada es estacionaria.
+ACF: 0,50 y 0,36 en los rezagos 1 y 2;
+luego decae.
+PACF: 0,50 en el rezago 1, pero tambien
+significativa en los rezagos 3 (-0,35) y 6:
+un AR(1) es solo un primer intento.
+40
+## p41
+Paso 1: ajuste del modelo AR(1)
+Se ajusta un AR(1) a la serie diferenciada con ar(s desempleo, order.max = 1). La funcion estima
+por Yule-Walker sobre la serie centrada en su media �:
+(Yt - �) = (Yt-1 - �) + t (19)
+Es decir, un AR(1) sobre las diferencias: un ARIMA(1, 1, 0) (seccion siguiente).
+Coeficiente ^ Estimacio n
+Media de la serie diferenciada �^
+Varianza del error ^2 0,5012
+Orden seleccionado -0,0046
+0,08064
+1
+Interpretaci�on
+La serie diferenciada se ajusta a un modelo autorregresivo de orden 1, con un coeficiente de 0,5012 y
+una varianza del termino de error de 0,08064.
+41
+## p42
+Paso 2: ana�lisis de residuos
+No aleatoriedad: hay periodos en que
+los residuos son consistentemente
+positivos o negativos; el modelo
+podria no estar capturando algun
+patro n.
+Valores atipicos: se observa un valor
+atipico muy grande en 2020, que
+podria influir significativamente en el
+ajuste.
+Varianza no constante: la varianza de
+los residuos parece cambiar en el
+tiempo; el AR(1) podria no ser
+adecuado.
+42
+## p43
+Paso 2: ACF y PACF de los residuos
+La mayoria de los coeficientes esta
+dentro de las bandas de confianza.
+Sin embargo, la ACF queda fuera de
+las bandas en los rezagos 2, 3, 12, 22
+y 24 (por ejemplo, 0,28 en el 2 y 0,29
+en el 24): hay correlacion residual,
+incluso en rezagos estacionales.
+El AR(1) podria no ser el modelo mas
+adecuado.
+43
+## p44
+Paso 3: prueba de Ljung-Box
+Hip�otesis
+H0: no hay autocorrelacion en los residuos vs. H1: hay autocorrelacion en los residuos.
+Rezagos considerados (h) Residuos AR(1)
+Grados de libertad (h - p = 20 - 1)
+Estadistico Q 20
+Valor-p 19
+58,63
+6,4 � 10-6
+Conclusi�on
+El valor-p es extremadamente bajo: hay evidencia significativa de autocorrelacion en los residuos. Los
+residuos no son ruido blanco y tienen una estructura temporal que el modelo no logra capturar.
+En R: Box.test(residuos limpios, lag = 20, type = "Ljung-Box", fitdf = 1).
+44
+## p45
+Paso 4: prediccio�n
+Se predicen las diferencias y el nivel se Las pruebas sobre los residuos indican que el
+reconstruye con una suma acumulada desde AR(1) no basta para capturar la dinamica de la
+diciembre de 2023. serie. Conviene explorar modelos mas ricos:
+ARMA(p, q) sobre las diferencias, es decir,
+El intervalo al 95 % se ensancha con el horizonte ARIMA(p, d, q), y su version estacional.
+porque los errores se acumulan: en septiembre de
+2024 va de 5,2 % a 11,2 %. El modelo sugiere que la tasa de desempleo
+tendia a disminuir en los ultimos meses, al
+menos hasta la ultima observacion, y predice
+que esa tendencia continuara (8,2 %), con una
+incertidumbre considerable, representada por el
+intervalo.
+Al ser un AR(1) sobre las diferencias, el cambio
+de la tasa en un mes depende principalmente
+del cambio del mes anterior.
+Eventos como el estallido social o la pandemia
+pueden afectar significativamente la precision
+del modelo.
+45
+## p46
+Modelo ARIMA(p, d, q)
+El ARMA es adecuado para series estacionarias, pero muchas series no cumplen esta condicion. El
+modelo ARIMA (autorregresivo integrado de media movil) combina los componentes AR y MA con la
+diferenciacion (I) para lograr la estacionariedad:
+d Yt = 1d Yt-1 + � � � + pd Yt-p + t + 1t-1 + � � � + qt-q (20)
+donde:
+d Yt es la serie diferenciada d veces en el tiempo t (con d = 1, Yt = Yt - Yt-1 = Yt );
+i son los coeficientes autorregresivos y j los de media movil;
+t es el termino de error aleatorio (ruido blanco);
+p es el numero de rezagos de la serie, q el numero de rezagos del error y d el numero de
+diferenciaciones necesarias para que la serie sea estacionaria.
+46
+## p47
+ARIMA(p, d, q): principales caracter�isti-
+cas
+Estacionariedad Selecci�on de p, d y q
+Permite manejar series no estacionarias mediante p y q: criterios de informacion (AIC, BIC).
+la diferenciacion, que transforma la serie en d: en general, inspeccionando la serie y sus
+estacionaria y permite aplicar los componentes
+AR y MA. graficos ACF y PACF.
+Dependencia temporal Diagn�ostico
+Cada observacion depende linealmente de las p Revisar que los residuos se comporten
+observaciones anteriores, de los q errores como ruido blanco.
+anteriores y de las d diferenciaciones.
+Prueba de Ljung-Box para verificar la
+ACF y PACF ausencia de autocorrelacion.
+Pueden ser complejas debido a la diferenciacion, 47
+pero muestran patrones que ayudan a identificar
+los ordenes p, d y q.
+## p48
+Simulacio�n de un ARIMA(2, 1, 1)
+Proceso simulado (n = 200)
+Yt = 0,8 Yt-1 - 0,2 Yt-2 + t + 0,5 t-1
+(21)
+La serie fluctua con fases de crecimiento y
+decrecimiento, tipicas de una serie no
+estacionaria. La diferenciacion (d = 1)
+permite eliminar esa tendencia.
+ACF: primeros rezagos significativos y
+disminucion gradual, tipica de un ARIMA.
+PACF: primeros rezagos significativos y
+corte abrupto posterior.
+Los valores significativos en los primeros
+rezagos indican terminos AR y MA de bajo
+orden y la necesidad de diferenciar para
+lograr la estacionariedad. 48
+## p49
+Del ARIMA al SARIMA
+El ARIMA tiene limitaciones con series estacionales: cuando los datos muestran patrones
+ciclicos regulares (ventas anuales, datos climaticos), se necesita un modelo que reconozca la
+estacionalidad.
+El modelo SARIMA (Seasonal Autoregressive Integrated Moving Average) incluye componentes
+estacionales que capturan y modelan esos patrones.
+Componentes del SARIMA
+Autorregresivos (AR).
+De media movil (MA).
+Diferenciacion para lograr la estacionariedad (I).
+Efectos estacionales especificos (S).
+Esta estructura incorpora variaciones periodicas y mejora la capacidad predictiva cuando la estaciona-
+lidad es significativa.
+49
+## p50
+Operador de rezagos
+Para escribir el SARIMA de forma compacta se usa el operador de rezagos L:
+L Yt = Yt-1, Lk Yt = Yt-k , = 1 - L, s = 1 - Ls . (22)
+Polinomios no estacionales Polinomios estacionales (per�iodo
+s)
+AR: p(L) = 1 - 1L - � � � - pLp
+MA: q(L) = 1 + 1L + � � � + qLq AR: P (Ls ) = 1 - 1Ls - � � � - P LPs
+MA: Q (Ls ) = 1 + 1Ls + � � � + Q LQs
+Ejemplos
+ARMA(p, q) (12): p(L) Yt = q(L) t .
+ARIMA(p, d , q) (20): p(L) d Yt = q(L) t .
+Diferencia estacional mensual: 12Yt = Yt - Yt-12 (cambio respecto del mismo mes del an~o
+anterior).
+50
+## p51
+Modelo SARIMA(p, d, q)(P, D, Q)s
+El SARIMA multiplica los polinomios no estacionales y estacionales:
+p(L) P (Ls ) d sD Yt = q(L) Q (Ls ) t (23)
+Componente no estacional Componente estacional
+d : diferenciacion no estacional de orden d. sD : diferenciacion estacional de orden D
+i , j : coeficientes AR y MA no estacionales. con periodo s.
+p, q: rezagos de la serie y del error.
+i , j : coeficientes AR y MA estacionales.
+P, Q: rezagos estacionales de la serie y del
+error; s: longitud del ciclo estacional.
+51
+## p52
+SARIMA: la forma multiplicativa
+Ejemplo: SARIMA(1, 0, 0)(1, 0, 0)12
+(1 - 1L)(1 - 1L12) Yt = t . Al multiplicar los polinomios:
+Yt = 1Yt-1 + 1Yt-12 - 11Yt-13 + t (24)
+El termino cruzado -11Yt-13 es propio de la forma multiplicativa.
+La dependencia estacional (Yt-12) y la de corto plazo (Yt-1) interactuan: el valor de hace 13
+meses tambien entra en la ecuacion, con un coeficiente que no es libre (-11).
+Esta es la forma que estiman arima() y auto.arima() en R.
+Con diferenciacion, por ejemplo SARIMA(0, 1, 1)(0, 1, 1)12 (modelo de "aerolinea"):
+12Yt = (1 + 1L)(1 + 1L12) t .
+52
+## p53
+SARIMA: principales caracter�isticas
+Estacionalidad ACF
+Incluye componentes estacionales. La diferenciacion Rezagos iniciales: patrones de los componentes
+estacional transforma una serie con estacionalidad en AR y MA, con valores significativos que decaen
+una estacionaria, lo que permite aplicar los gradualmente (AR) o rapidamente (MA).
+componentes AR y MA.
+Rezagos estacionales: valores significativos a
+Dependencia temporal intervalos regulares, correspondientes a la
+estacionalidad.
+Cada observacion depende linealmente de las p
+observaciones y q errores anteriores, de las P Decaimiento final: tras los rezagos iniciales y
+observaciones y Q errores estacionales anteriores, y de estacionales, la ACF se estabiliza cerca de cero, lo
+las d diferenciaciones no estacionales y D estacionales. que confirma la estacionariedad tras la
+diferenciacion adecuada.
+PACF
+Selecci�on de �ordenes y diagn�ostico
+Valores significativos en los rezagos que coinciden con
+los ordenes de los componentes autorregresivos y p, q, P, Q: criterios de informacion (AIC, BIC); d y
+estacionales, que disminuyen rapidamente despues de D: inspeccion de la serie y de sus graficos ACF y
+esos rezagos. PACF.
+Residuos como ruido blanco; prueba de 53
+## p54
+Simulacio�n: SARIMA(1, 1, 1)(1, 1, 1)12
+Proceso simulado (12 an~os de datos mensuales):
+(1 - 0,8 L)(1 - 0,6 L12) 12 Yt = (1 + 0,5 L)(1 + 0,4 L12) t (25)
+La serie no es estacionaria: deriva y ciclos
+anuales que se amplifican.
+ACF: decae muy lentamente, con ondas que
+repuntan en los rezagos 12 y 24 (0,69 y 0,41):
+sen~al de estacionalidad y de necesidad de
+diferenciar.
+PACF: domina el rezago 1; poco informativa
+mientras la serie no sea estacionaria.
+�C�omo se simula?
+arima.sim() no tiene componente estacional (ignora
+seasonal). Se simula 12Yt como un ARMA con los
+polinomios multiplicados y se integra con diffinv()
+(script 05).
+54
+## p55
+SARIMA simulado: serie diferenciada
+Tras una diferencia regular y una
+estacional, wt = 12Yt fluctua
+alrededor de cero: es estacionaria.
+ACF: rezagos iniciales significativos (0,80;
+0,50) que decaen (parte AR no estacional)
+y un grupo de valores alrededor del
+rezago 12 (0,41; 0,55; 0,44 en 11, 12 y 13),
+propio de la interaccion multiplicativa.
+PACF: 0,80 en el rezago 1 y -0,51 en el 13.
+Estimaci�on
+arima(Y, order = c(1, 1, 1), seasonal =
+c(1, 1, 1)) recupera los parametros:
+^1 = 0,70; ^1 = 0,57; ^ 1 = 0,54; ^ 1 = 0,45
+(valores verdaderos: 0,8; 0,5; 0,6; 0,4).
+55
+## p56
+Ajuste automa�tico de modelos ARIMA
+Ajustar un ARIMA exige elegir los ordenes de los componentes autorregresivo (AR), de media
+movil (MA) y de diferenciacion (I).
+La funcion auto.arima() del paquete forecast automatiza la seleccion y el ajuste.
+Se usa la serie de la tasa de desocupacion nacional de la aplicacion AR(1), con los mismos
+conjuntos de entrenamiento y validacion, y se comparan los resultados de distintos modelos con
+los de auto.arima().
+Pasos
+1. Carga de datos y analisis de estacionariedad.
+2. Ajuste del modelo con auto.arima().
+3. Interpretacion del modelo ajustado.
+4. Comparacion con otros modelos.
+5. Prediccion.
+56
+## p57
+Paso 1: carga de datos
+library(forecast); library(tseries)
+# Tasa de desocupaci�on nacional, INE (porcentaje). Fuente: BDE, Banco Central de Chile
+datos <- read.csv("Datos/desempleo_BDE.csv")
+ts_desempleo <- window(ts(datos$Valor, start = c(2010, 3), frequency = 12), end = c(2024, 9))
+train_desempleo <- window(ts_desempleo, start = c(2010, 3), end = c(2023, 12))
+test_desempleo <- window(ts_desempleo, start = c(2024, 1), end = c(2024, 9))
+Hasta 2019: tendencia general a la baja, con
+fluctuaciones anuales.
+Fines de 2019: fuerte aumento, con maximo a
+mediados de 2020 (13,1 %; pandemia de COVID-19,
+tras el estallido social).
+Luego, disminucion gradual hasta fines de 2021; en
+2023, estabilidad relativa.
+57
+## p58
+Paso 1: prueba de estacionariedad
+Prueba de Dickey-Fuller aumentada (ADF)
+H0: la serie no es estacionaria (tiene una raiz unitaria) vs. H1: la serie es estacionaria.
+Estadistico de Dickey-Fuller Serie en niveles Serie diferenciada
+Orden de rezagos
+Valor-p -3,3448 -6,3165
+Valor critico al 5 % (con tendencia) 5 5
+Decision al 5 % 0,06608 0,01
+-3,41 -3,41
+No se rechaza H0 Se rechaza H0
+Niveles: el valor-p (0,06608) es mayor que 0,05 (-3,34 > -3,41); no se rechaza H0 y la serie se
+trata como no estacionaria (al 10 % si se rechazaria).
+Primera diferencia: el valor-p (0,01) es menor que 0,05; se rechaza H0 y se concluye que la serie
+diferenciada es estacionaria.
+58
+## p59
+Paso 1: serie diferenciada
+La diferenciacion ayuda a eliminar la
+tendencia y a que la serie sea
+estacionaria.
+El mayor aumento mensual ocurre en
+mayo de 2020 (+2,2 puntos), por la
+pandemia de COVID-19: un evento
+externo con un impacto significativo
+en la serie.
+Despues, la serie retoma un
+comportamiento mas estable, lo que
+podria indicar una recuperacion o
+adaptacion a las nuevas condiciones.
+59
+## p60
+Paso 2: ajuste con auto.arima()
+El ARIMA se ajusta directamente sobre la serie original: la diferenciacion se incorpora en el
+componente de integracion (I).
+En R: fit <- auto.arima(train desempleo, seasonal = FALSE). Modelo seleccionado:
+ARIMA(1, 1, 3).
+Coeficiente E.E. Componentes del ARIMA(1, 1, 3)
+ar1 -0,4654 0,3445 AR(1): un termino autorregresivo de orden
+ma1 1,0048 0,3552 1.
+ma2 0,8357 0,2403
+ma3 0,1685 0,2437 I(1): una diferenciacion de orden 1, para
+que la serie sea estacionaria.
+^2 0,06521
+Log-verosimilitud -7,47 MA(3): tres terminos de media movil.
+AIC / AICc / BIC
+24,93 / 25,31 / 40,46
+60
+## p61
+Paso 3: interpretacio�n del modelo ajusta-
+do
+Segun (20), con d = 1, el modelo estimado es:
+Y^t = -0,4654 Yt-1 + 1,0048 ^t-1 + 0,8357 ^t-2 + 0,1685 ^t-3 (26)
+Los coeficientes muestran la relacion entre los valores actuales y pasados de la serie: ar1
+(-0,4654) indica una relacion negativa con el valor anterior, mientras que ma1 (1,0048), ma2
+(0,8357) y ma3 (0,1685) son positivos.
+Los errores estandar son relativamente altos en comparacion con los coeficientes, lo que sugiere
+cierta incertidumbre en las estimaciones.
+AIC, AICc y BIC se usan para comparar modelos: en general, un valor mas bajo indica un mejor
+ajuste.
+Medidas de error (entrenamiento) ME RMSE MAE MPE MAPE MASE ACF1
+ARIMA(1, 1, 3) -0,0028 0,2515 0,1774 -0,0334 2,3326 0,1816 0,0107
+61
+## p62
+Paso 4: comparacio�n con otros modelos
+Se ajustan manualmente otros ARIMA con distintas combinaciones de (p, d, q) y modelos SARIMA que
+consideran la estacionalidad, y se comparan con los mismos criterios de informacion.
+fit <- auto.arima(train_desempleo, seasonal = FALSE) Modelo AIC BIC
+fit1 <- arima(train_desempleo, order = c(1, 1, 0))
+fit2 <- arima(train_desempleo, order = c(0, 1, 1)) auto.arima: ARIMA(1, 1, 3) 24,934 40,464
+fit3 <- arima(train_desempleo, order = c(3, 1, 3)) ARIMA(1, 1, 0) 54,454 60,666
+fit4 <- auto.arima(train_desempleo, seasonal = TRUE) ARIMA(0, 1, 1) 73,671 79,882
+fit5 <- arima(train_desempleo, order = c(1, 1, 3), ARIMA(3, 1, 3) 24,994 46,736
+auto.arima: SARIMA(1, 1, 0)(2, 0, 0)12 37,169 49,593
+seasonal = list(order = c(1, 0, 0), SARIMA(1, 1, 3)(1, 0, 0)12 21,146 39,782
+period = 12))
+62
+## p63
+Paso 4: modelo seleccionado
+SARIMA(1, 1, 3)(1, 0, 0)12 ar1 ma1 ma2 ma3 sar1
+Coeficiente -0,4201 0,9780 0,8210 0,1550 0,1927
+E.E. 0,3898 0,3971 0,2663 0,2713 0,0791
+^2 = 0,06129; log-verosimilitud = -4,57; AIC = 21,15.
+Conclusi�on
+El SARIMA(1, 1, 3)(1, 0, 0)12 tiene los valores mas bajos de AIC (21,146) y de BIC (39,782): segun estos
+criterios, es el modelo mas adecuado para los datos de entrenamiento. El componente estacional es
+significativo (sar1: t = 2,44).
+Diagno�stico de residuos
+Ljung-Box con h = 24 y 5 parametros ARMA estimados (fitdf = 5): Q = 16,35, 19 grados de
+libertad, valor-p = 0,63. No se rechaza H0: los residuos se comportan como ruido blanco, a diferencia
+del AR(1).
+63
+## p64
+Paso 5: prediccio�n y error cuadra�tico me-
+dio
+Se usa el SARIMA(1, 1, 3)(1, 0, 0)12 estimado con los datos de entrenamiento para predecir el periodo
+de validacion, y se evalua la precision con el error cuadratico medio (MSE):
+1 m ( )2
+MSE = Yt - Y^t , m = 9 meses (enero a septiembre de 2024) (27)
+m t=1
+sarima_modelo <- arima(train_desempleo, order = c(1, 1, 3),
+seasonal = list(order = c(1, 0, 0), period = 12))
+predicciones_sarima <- predict(sarima_modelo, n.ahead = length(test_desempleo)) # 9 meses
+pred_desempleo <- predicciones_sarima$pred
+mse_desempleo <- mean((test_desempleo - pred_desempleo)^2) # 0.08255
+Resultado
+MSE = 0,08255. Indica la precision del SARIMA al comparar las predicciones con el conjunto de
+prueba; un MSE bajo indica predicciones mas precisas y sirve de referencia para comparar con otros
+modelos.
+64
+## p65
+Paso 5: comparacio�n de las predicciones
+Se predicen los mismos 9 meses de validacion con los tres modelos estimados en el entrenamiento:
+Modelo MSE RMSE MAE
+AR(1) sobre las diferencias (ARIMA(1, 1, 0)) 0,1604 0,4005 0,3423
+auto.arima: ARIMA(1, 1, 3) 0,1852 0,4303 0,3834
+SARIMA(1, 1, 3)(1, 0, 0)12 0,0826 0,2873 0,2430
+RMSE = MSE (en puntos porcentuales); MAE: error absoluto medio. Codigo en el script 06.
+El SARIMA tiene el menor error fuera de muestra: reduce el MSE a la mitad respecto del AR(1),
+coherente con su mejor AIC/BIC y con residuos sin autocorrelacion.
+El ARIMA(1, 1, 3), aunque mejora mucho el AIC del AR(1) dentro de la muestra, predice algo
+peor en la validacion: un buen ajuste en entrenamiento no garantiza una buena prediccion.
+Todos los modelos subestiman la tasa observada en 2024 (predicen entre 8,2 % y 8,4 %; la tasa
+llego a 8,9 % en agosto).
+Cautela: con solo 9 meses de validacion, las diferencias entre modelos son indicativas; una evaluacion mas robusta
+usa ventanas moviles de prediccion.
+65
+## p66
+Referencias
+Brooks, C. (2019). Introductory Econometrics for Finance (4.� ed.). Cambridge University Press.
+Enders, W. (2015). Applied Econometric Time Series (4.� ed.). Wiley.
+Hamilton, J. D. (1994). Time Series Analysis. Princeton University Press.
+Huruta, A. D. (2024). Predicting the unemployment rate using autoregressive integrated moving
+average. Cogent Business & Management, 11(1).
+https://doi.org/10.1080/23311975.2023.2293305
+Stock, J. H. y Watson, M. W. (2012). Introduccion a la Econometria (3.� ed.). Pearson.
+Wooldridge, J. M. Introduccion a la econometria: un enfoque moderno. Cengage Learning.
+Capitulos 11 y 18.
+Datos
+Banco Central de Chile, Base de Datos Estadisticos: tasa de desocupacion nacional, INE
+(porcentaje), mensual. Serie F049.DES.TAS.INE9.10.M, descargada el 09-12-2026
+(Datos/desempleo BDE.csv).
+INTQRT: Wooldridge, ejemplo 18.2 (intqrt.csv, repositorio de datos del curso).
+AirPassengers: conjunto de datos incluido en R (paquete datasets). 66
+## p67

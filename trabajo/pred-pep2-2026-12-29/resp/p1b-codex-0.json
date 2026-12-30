@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.43,
+  "logit": 0.93,
+  "efpar": 0.92,
+  "mv": 0.42,
+  "matriz": 0.82,
+  "roc": 0.46,
+  "woe": 0.68,
+  "score": 0.55,
+  "eca": 0.28,
+  "did": 0.87,
+  "vf": 0.44,
+  "c_kielmc": 0.19,
+  "c_mroz": 0.27,
+  "c_spector": 0.39,
+  "c_card": 0.14,
+  "c_german": 0.28,
+  "c_slep": 0.3
+ },
+ "razon": "En 80 minutos, cuatro o cinco ejercicios pueden agrupar logit con efectos parciales y matriz con ROC. Los avisos del profesor y el simulacro refuerzan logit, clasificación y DiD. El tiempo de clase y el aviso sobre WOE favorecen scoring. El simulacro eleva MV pese a su escasa cobertura. Los casos son sustituibles.",
+ "_pie": " scoring. El simulacro eleva MV pese a su escasa cobertura. Los casos son sustituibles.\"\n}\n\n---\n[codex/gpt-6.2-sol] 3,854 tokens · $0.00 (cuota ChatGPT, no API)"
+}

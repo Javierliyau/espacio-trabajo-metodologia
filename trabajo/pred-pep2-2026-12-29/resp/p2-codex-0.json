@@ -1,0 +1,51 @@
+{
+ "prob": {
+  "correlo": 0.88,
+  "adf": 0.65,
+  "amano": 0.62,
+  "pronos": 0.56,
+  "tabla": 0.61,
+  "ljung": 0.46,
+  "sarima": 0.44,
+  "raices": 0.55,
+  "momentos": 0.47,
+  "panel": 0.41,
+  "did": 0.43,
+  "logit": 0.43,
+  "efpar": 0.34,
+  "mv": 0.3,
+  "roc": 0.22,
+  "woe": 0.12,
+  "score": 0.11,
+  "eca": 0.12,
+  "vf": 0.45,
+  "c_intqrt": 0.32,
+  "c_desemp": 0.36,
+  "c_imacec": 0.23,
+  "c_kielmc": 0.12,
+  "c_mroz": 0.17,
+  "c_fatal": 0.24,
+  "c_card": 0.07,
+  "c_spector": 0.09,
+  "c_slep": 0.18,
+  "c_german": 0.07,
+  "c_injury": 0.06
+ },
+ "puntos": {
+  "series": 56,
+  "did_panel": 16,
+  "binaria_roc_mv": 17,
+  "scoring": 3,
+  "experimentos": 2,
+  "vf_teoria": 6
+ },
+ "ejercicios": [
+  "Identifique un proceso plausible a partir de la ACF y la PACF y justifique su respuesta con el patrón de rezagos significativos.",
+  "Diferencie una serie breve, calcule la ACF de rezago 1 con su banda y pronostique dos pasos con el AR(1) dado.",
+  "Interprete una salida ADF y elija entre candidatos ARIMA o SARIMA con igual diferenciación usando una tabla de ajuste, errores de pronóstico y Ljung-Box.",
+  "Calcule un estimador DiD con una tabla de medias, interprete el efecto y justifique el supuesto de tendencias paralelas.",
+  "A partir de una salida logit, calcule una probabilidad y el cambio discreto asociado a una variable binaria e interprete ambos."
+ ],
+ "razon": "El anuncio del autocorrelograma es la señal más fuerte. Guía, video y taller favorecen series, con varios contenidos por ejercicio. La PEP 1 respalda reservar espacio para DiD y modelos binarios. Su coincidencia con el simulacro aconseja moderar las apuestas sobre casos exactos mientras falte el de la PEP 2.",
+ "_pie": "ulacro aconseja moderar las apuestas sobre casos exactos mientras falte el de la PEP 2.\"\n}\n\n---\n[codex/gpt-6.2-sol] 4,795 tokens · $0.00 (cuota ChatGPT, no API)"
+}

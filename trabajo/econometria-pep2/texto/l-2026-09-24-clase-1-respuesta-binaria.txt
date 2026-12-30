@@ -1,0 +1,708 @@
+#Economi´aUSACH  Econometr´ia II
+
+                 Primavera 2026 - Clase 01: Modelos de Respuesta Binaria y
+                 Curva ROC
+
+                 Brian Pfeng Ibacache
+                 Departamento de Econom´ia, USACH
+                 23 de septiembre de 2026
+                      Agenda
+
+Introduccion a Modelos de Respuesta Binaria
+    Motivacio n
+    Modelos de Probabilidad Lineal
+
+Modelos No Lineales
+    Introduccio n
+    Modelos Logit y Probit
+    Efectos Parciales
+    Estimacio n
+    Inferencia
+    Estimacion de Efectos Parciales
+    Predicciones y Bondad de Ajuste
+    Ejemplo: Participacion Laboral de Mujeres Casadas (MROZ)
+
+Medidas de Ajuste Predictivo
+    Matriz de Confusion
+    Caracteristica Operativa del Receptor (Curva ROC)
+
+                                                                                                                          2
+                      Introduccio´n
+
+Dos personas identicas, excepto por su raza, van a solicitar un credito hipotecario.
+    ¿El banco las trata por igual?
+    ¿Tienen ambas la misma probabilidad de recibir el credito?
+
+Legalmente, ambas deben recibir el mismo tratamiento; es importante entonces verificar si, en los he-
+chos, eso sucede.
+
+                                                                                                                          3
+                      Introduccio´n
+
+Bueno, pero no todos podemos optar a un credito hipotecario, ¿cierto? Existen variadas razones legiti-
+mas para denegar un credito. Por ejemplo:
+
+    Si la proporcion de los eventuales pagos del hipotecario constituye una parte significativa de los
+       ingresos.
+
+    Si el individuo tiene algun comportamiento crediticio previo negativo.
+    Ademas, siempre podra existir algun error humano u operativo que pudiera negar el credito.
+Muchos estudios sobre discriminacion, por lo tanto, buscan evidencia estadistica de la existencia de
+discriminacion en grandes conjuntos de datos que muestren que los blancos y las minorias son tratados
+de manera diferente.
+
+                                                                                                                          4
+                      Introduccio´n
+
+Entonces, ¿como podriamos verificar esta evidencia?
+    Primero, comparando la proporcion de solicitantes blancos y de las minorias a los que se les
+       nego el credito.
+    En un estudio que analiza las solicitudes de hipotecas en 1990 en el area de Boston,
+       Massachusetts, al 28 % de los solicitantes negros se le denego el prestamo hipotecario, pero
+       solamente se le denego al 9 % de los solicitantes blancos.
+    Sin embargo, los solicitantes negros y blancos no eran candidatos necesariamente "identicos",
+       excepto en su etnia.
+    Lo que necesitamos es, entonces, un metodo para comparar las tasas de rechazo, manteniendo
+       las otras variables constantes.
+    ¿A que les suena eso?
+
+                                                                                                                          5
+                      Introduccio´n
+
+Asi es, suena a RLM. . . sin embargo, con una diferencia: la variable de respuesta (en este caso, si fue
+denegado el credito) toma valores 0 y 1, es decir, es dicotomica.
+¿Tiene sentido ajustar una recta a una variable que solo toma dos posibles valores?
+Anteriormente (y ustedes en Econometria I), hemos usado variables binarias (por ejemplo, las dummy,
+o el genero) como variable explicativa, pero no como variable de respuesta.
+Considerar tambien que la variable de la que estamos hablando solo puede tomar dos valores posibles,
+es decir, es una variable dependiente limitada.
+
+                                                                                                                          6
+                      Introduccio´n
+
+¿Que otras variables podemos encontrar de este mismo tipo?
+    ¿Cual es el efecto de una subvencion en entrar o no a la universidad?
+    ¿Que determina que un adolescente comience o no a fumar?
+    ¿Que determina el quedar o no en un trabajo?
+    ¿Que variables explican una mayor "propension" a aceptar un aumento de cupo de tu tarjeta de
+       credito?
+    ¿Cuales son los condicionantes para que en un mes dejes de pagar tu credito de consumo?
+    Etc.
+
+                                                                                                                          7
+              Introduccio´n
+
+Como deciamos, en todos los modelos vistos hasta ahora la variable dependiente y ha tenido un signi-
+
+ficado cuantitativo (ingreso, puntaje en una prueba, PIB, entre otros). Sin embargo, el evento de estudio
+
+puede ser de forma discreta. El caso mas general:
+
+                  {
+
+              y=     0 con probabilidad p          (1)
+
+                     1 con probabilidad 1 - p
+
+Por ejemplo:
+
+                                                                                                           8
+           Modelos para respuesta binaria
+
+ En un modelo de respuesta binaria, el interes yace principalmente en la probabilidad de
+
+respuesta
+
+           P(y = 1 | x) = P(y = 1 | x1, x2, . . . , xk ).                                 (2)
+
+ En el MPL, se supone que la probabilidad de respuesta es lineal en un conjunto de parametros,
+
+j :
+
+           E (y | x) = Pr(y = 1 | x) = p(x) = 0 + x = 0 + 1x1 + · · · + k xk              (3)
+
+ Podemos aplicar todo lo que ya sabemos sobre el modelo de regresion lineal:
+       estimacion, contraste de hipotesis, etc.
+
+ Solo debemos recordar que la esperanza condicional es, en este caso, una probabilidad:
+       p. ej., al interpretar los parametros:  Pr(y = 1 | x) = j xj .
+
+                                                                                                9
+             Modelos para respuesta binaria
+
+Un ejemplo:
+
+                                     D^ enegar = -0,080 + 0,604 Ratio P/I (4)
+                                                           (0,032) (0,098)
+
+ Una de las desventajas del MPL es que las probabilidades ajustadas pueden ser menores que
+   cero o mayores que uno.
+
+ Otra desventaja es que el efecto parcial de cualquier variable explicativa (si aparece en la
+   ecuacion en su nivel) es constante.
+                                                                                                                     10
+Modelos para respuesta binaria
+
+ Relacionado con lo anterior, los cambios en la probabilidad esperada de y = 1 pueden no tener
+   sentido:
+       los efectos dependen de forma lineal de los regresores.
+
+ Por construccion, el modelo lineal de probabilidad es heterocedastico:
+
+Var(y | x) = p(x) [1 - p(x)] = (0 + x)(1 - 0 - x)  (5)
+
+       Esto NO es crucial: podemos utilizar simplemente errores estandar robustos a la
+         presencia de heterocedasticidad.
+
+ Otro ejemplo: participacion en el mercado laboral de las mujeres casadas (MROZ):
+                         inlfi = 0 + 1nwifeinc + 2educ + 3exper + 4exper2 + 5age
+                                                                                                                               (6)
+                                   + 6kidslt6 + 7kidsge6 + ui
+
+                                                                                                                     11
+Modelos no lineales de eleccio´n binaria
+
+ Consideremos una clase de modelos no lineales denominados de indice lineal:
+
+E (y | x) = Pr(y = 1 | x) = G (0 + x)                                         (7)
+
+ usamos una combinacion lineal de las variables explicativas (z-valor):
+
+z = 0 + x = 0 + 1x1 + · · · + k xk                                            (8)
+
+ transformada por una funcion G (·) que toma valores entre cero y uno:
+
+0 < G (z) < 1, para todo z real.                                              (9)
+
+                                                                                   12
+                   Modelos no lineales de eleccio´n binaria
+
+ Asi garantizamos que los valores de E (y | x) = p(x) estan comprendidos entre cero y uno,
+       aunque la especificacion sigue siendo sencilla por el indice lineal.
+
+ Existen multiples posibilidades para G (·), en particular cualquier funcion de distribucion
+   acumulada.
+
+ PERO en la practica se utilizan dos: la de la logistica y la de la normal estandarizada.
+
+                                                                                                                     13
+Modelo Logit
+
+ Considere una clase de modelos de respuesta binaria de la forma
+
+P(y = 1 | x) = G (0 + 1x1 + · · · + k xk ) = G (0 + x),           (10)
+
+ donde G es una funcion que asume valores estrictamente entre cero y uno: 0 < G (z) < 1 para
+   todos los numeros reales z.
+
+ Esto asegura que las probabilidades de respuesta estimadas sean estrictamente entre cero y
+   uno.
+
+ En el modelo logit, G es la funcion logistica:
+
+                                               G (z) = exp(z) = (z). (11)
+                                                           [1 + exp(z)]
+
+   Esta es la funcion de distribucion acumulada para una variable aleatoria logistica estandar.
+
+                                                                                                 14
+Modelo Probit
+
+ En el modelo probit, G es la funcion de distribucion acumulada normal estandar, que se expresa
+
+como una integral:  z
+
+G (z) = (z)            (v ) dv                                        (12)
+
+               -
+
+ donde (z) es la densidad normal estandar: (z) = (2)-1/2 exp(-z2/2).
+
+ Esta eleccion de G asegura que la probabilidad este estrictamente entre cero y uno para todos
+   los valores de los parametros y las xj .
+
+ Las funciones G en ambos casos son funciones crecientes.
+
+                                                                                                 15
+                      Funcio´n Logit & Probit
+
+¿Por que intersecta al eje y en 0,5?
+                                                                                                                         16
+                   Efectos Parciales
+
+ Para la mayoria de los propositos, se quiere estimar el efecto de xj sobre la probabilidad de exito
+   P(y = 1 | x). Si xj es una variable aproximadamente continua, su efecto parcial sobre
+   p(x) = P(y = 1 | x) se obtiene de la derivada parcial:
+                                                    p(x) = g (0 + x)j (13)
+                                                      xj
+
+ donde g (z)  dG (z).
+                       dz
+
+ En los casos logit y probit, G (z) es una fda estrictamente creciente y, por tanto, g (z) > 0 para
+   toda z.
+
+ El efecto parcial de xj sobre p(x) depende de x a traves de la cantidad positiva g (0 + x), lo
+   cual significa que el efecto parcial siempre tiene el mismo signo que j .
+
+                                                                                                                     17
+Efectos Parciales
+
+ El efecto parcial es (13):
+
+                             p(x) = g (0 + x)j
+                              xj
+
+ Los efectos relativos de cualesquiera dos variables explicativas continuas no dependen de x: la
+   razon de los efectos parciales de xj y xh es j /h.
+
+ Si x1 es una variable explicativa binaria, entonces el efecto parcial de cambiar x1 de cero a uno,
+   manteniendo todas las demas variables fijas, simplemente es
+
+G (0 + 1 + 2x2 + · · · + k xk ) - G (0 + 2x2 + · · · + k xk ).                                 (14)
+
+ Si xk denota una variable discreta, el efecto sobre la probabilidad de que xk cambie de ck a
+   ck + 1 es simplemente
+
+G (0 + 1x1 + · · · + k (ck + 1)) - G (0 + 1x1 + · · · + k ck ).                                (15)
+
+                                                                                                     18
+                   Efectos Parciales
+
+ Se pueden incluir las formas funcionales usuales de las variables explicativas. Por ejemplo, en el
+   modelo
+                             P(y = 1 | x) = G (0 + 1x1 + 2x12 + 3 log(x2) + 4x3), (16)
+   el efecto parcial de x1 sobre P(y = 1 | x) es:
+                                        P(y = 1 | x) = g (0 + x)(1 + 22x1) (17)
+                                               x1
+   El efecto parcial de x2 es:
+                                           P(y = 1 | x) = g (0 + x)(3/x2) (18)
+                                                  x2
+   donde x = 1x1 + 2x12 + 3 log(x2) + 4x3.
+
+ Por tanto, g (0 + x)(3/100) es el cambio aproximado en la probabilidad de respuesta cuando
+   x2 aumenta 1 %.
+
+                                                                                                                     19
+Efectos Parciales
+
+ Algunas veces se quiere calcular la elasticidad de la probabilidad de respuesta respecto a una
+   variable explicativa.
+
+ Por ejemplo, un cambio en una probabilidad de 0,04 a 0,06 representa un incremento de 2
+   puntos porcentuales en la probabilidad,
+
+ pero un incremento de 50 % relativo al valor inicial.
+
+ En el modelo anterior se puede mostrar que la elasticidad de P(y = 1 | x) respecto a x2 es:
+
+3 [g (0 + x)/G (0 + x)]                                                                   (19)
+
+ siempre es del mismo signo que 2, pero por lo general depende de todos los parametros y
+   todos los valores de las variables explicativas.
+
+                                                                                                 20
+Efectos Parciales
+
+ La elasticidad de P(y = 1 | x) respecto a x3 es:
+
+4x3 [g (0 + x)/G (0 + x)]                                                    (20)
+
+ Si x3 > 0, la elasticidad siempre tiene el mismo signo que el parametro 4.
+
+                                                                                   21
+         Estimacio´n
+
+ Suponga que se tiene una muestra aleatoria de taman~o n. Para obtener el estimador de maxima
+   verosimilitud, condicional sobre las variables explicativas, se necesita la densidad de yi dada xi .
+   Esto se puede escribir como
+
+                               f (y | xi ; ) = [G (xi )]y [1 - G (xi )](1-y) , y = 0, 1, (21)
+
+ cuando y = 1, se obtiene G (xi ) y cuando y = 0, se obtiene 1 - G (xi ).
+
+ La funcion de log-verosimilitud para la observacion i se obtiene al aplicar log a la ecuacion de
+
+arriba:
+
+         i () = yi log [G (xi )] + (1 - yi ) log [1 - G (xi )]                               (22)
+
+ Debido a que G (·) esta estrictamente entre cero y uno para logit y probit, i () esta bien
+   definida para todos los valores de .
+
+                                                                                                         22
+Estimacio´n
+
+ La log-verosimilitud para un taman~o de muestra de n se obtiene
+
+             n                                                                                   (23)
+
+             L = i ()
+
+             i =1
+
+ El estimador de maxima verosimilitud (EMV), denotado como ^, maximiza esta funcion de
+   log-verosimilitud.
+
+ Si G (·) es la fda logit estandar, entonces ^ es el estimador logit; si G (·) es la fda normal
+   estandar, entonces ^ es el estimador probit.
+
+                                                                                                       23
+                   Estimacio´n
+
+ Bajo condiciones muy generales, el EMV es consistente, asintoticamente normal y
+   asintoticamente eficiente.
+
+ Una vez que se tengan los ^j y sus errores estandar, sera posible construir pruebas t e intervalos
+   de confianza (asintoticos);
+
+ para probar H0 : j = 0, se forma el estadistico
+                                                           t = ^j (24)
+                                                                 ee(^j )
+
+   y se realiza la prueba en la forma usual, una vez que se ha decidido una alternativa de una o dos
+   colas.
+
+                                                                                                                     24
+Estimacio´n
+
+Ejemplo: base de datos hsbdemo
+
+Utilizar la base hsbdemo, que tiene la informacion de 200 estudiantes que ingresaron a la universidad
+con honores (honors) como una dummy (0 y 1), el puntaje en la prueba de lectura (read) y el genero
+(female). Con esto, estimar por MV el modelo logit y probit:
+
+honorsi = 0 + 1read + 2female + ui  (25)
+
+                                                                                                       25
+Prueba de hipo´tesis mu´ltiples
+
+ El estadistico de razon de verosimilitudes es dos veces la diferencia en las log-verosimilitudes:
+
+RV = 2(Lnr - Lr ),               (26)
+
+donde Lnr es el valor de la log-verosimilitud para el modelo no restringido y Lr es el valor de la
+log-verosimilitud para el modelo restringido.
+
+                                                                                                    26
+                   Prueba de hipo´tesis mu´ltiples
+
+ Debido a que Lnr  Lr , RV es no negativa y suele ser estrictamente positiva; la funcion de
+   log-verosimilitud siempre es un numero negativo.
+
+ La prueba RV esta basada en la diferencia en las funciones de log-verosimilitud para los
+   modelos restringido y no restringido.
+
+ El tema es si la disminucion de la log-verosimilitud es lo bastante grande para concluir que las
+   variables omitidas son importantes.
+
+ Si se estan probando q restricciones de exclusion, entonces: RV  q2.
+ Para probar H0 al nivel de 5 %, se usa como valor critico el percentil 95 en la distribucion q2.
+
+                                                                                                                     27
+Bondad del Ajuste: porcentaje correcta-
+mente predicho
+
+ Se define un predictor binario de yi como uno si la probabilidad predicha es de al menos 0,5, y
+
+cero en caso contrario:  {
+                         y~i = 1 si G (^0 + xi ^)  0,5 (27)
+                            0 si G (^0 + xi ^) < 0,5
+
+ Se puede ver que tan bien predice y~i a yi a traves de todas las observaciones.
+ Hay cuatro resultados posibles en cada par, (yi , y~i ). Cuando ambos son cero o ambos son uno, la
+
+   prediccion es correcta.
+
+ El porcentaje predicho correctamente es el porcentaje de veces en que y~i = yi .
+
+                                                                                                     28
+                   Bondad del Ajuste: porcentaje correcta-
+                   mente predicho
+
+ Un problema es que es posible obtener porcentajes muy altos predichos con precision aun
+   cuando el resultado menos probable este predicho de manera muy deficiente.
+
+ Una alternativa es usar la fraccion de exitos en la muestra como el umbral.
+ Una tercera posibilidad es elegir el umbral de tal manera que la fraccion de y~i en la muestra sea
+
+   la misma que (o muy cercana a) y¯.
+
+                                                                                                                     29
+                   Pseudo R-cuadrados
+
+ McFadden (1974) sugiere la medida:
+                                                             1 - Lnr , (28)
+                                                                   L0
+
+ donde Lnr es la funcion de log-verosimilitud para el modelo estimado, y L0 es la funcion de
+   log-verosimilitud en el modelo con solo un intercepto.
+
+ Sabemos que |Lnr |  |L0|.
+ Si las variables independientes no tienen poder explicativo, entonces Lnr /L0 = 1, y el pseudo
+
+   R-cuadrado es cero.
+
+                                                                                                                     30
+Estimacio´n de Efectos Parciales
+
+ Sabemos que si xj es una variable aproximadamente continua, entonces el efecto parcial es (13):
+
+                                  p(x) = g (0 + x)j
+                                   xj
+
+ Por tanto, podemos estimar los efectos de las xj sobre las probabilidades de respuesta,
+
+P(y = 1 | x), a traves de:
+
+                                  [                  ]
+                            P(y = 1 | x)  g (^0 + x^)^j xj
+                                                                                          (29)
+
+para cambios "pequen~os" en xj .
+
+                                                                                                  31
+                   Estimacio´n de Efectos Parciales
+
+ Para xj = 1, el cambio en la probabilidad estimada de exito es aproximadamente
+                                                          g (^0 + x^)^j
+
+ El costo de usar los modelos probit y logit es que los efectos parciales son mas dificiles de
+   resumir, debido a que dependen de x.
+
+ Una posibilidad es insertar valores interesantes para las xj --como las medias, las medianas, los
+   minimos, los maximos y los cuartiles superiores e inferiores-- y ver como cambia g (^0 + x^).
+
+                                                                                                                     32
+Efecto Parcial en el Promedio (EPeP)
+
+ Es posible reemplazar cada variable explicativa con su promedio muestral:
+
+g (^0 + ¯x^) = g (^0 + ^1x¯1 + ^2x¯2 + · · · + ^k x¯k ),                    (30)
+
+ g (z) es la densidad normal estandar en el caso probit.
+ g (z) = exp(z)/ [1 + exp(z)]2 en el caso logit.
+ Cuando la ecuacion (30) se multiplica por ^j , se obtiene el efecto parcial de xj para la persona
+
+   "promedio" en la muestra.
+
+ Por tanto, si se multiplica un coeficiente por (30), por lo general se obtiene el efecto parcial en el
+   promedio (EPeP).
+
+                                                                                                         33
+                 Efecto Parcial Promedio (EPP)
+
+ Para una variable explicativa continua xj , el efecto parcial promedio es:                   (31)
+                                                       1 n                                         34
+                                                               g (^0 + xi ^)
+                                                       n
+
+                                                                                        i =1
+
+ g (^0 + xi ^) = g (^0 + xi ^) en el caso probit.
+
+ ^  ^            exp(^0 + xi ^)    ]2 en el caso logit.
+g (0 + xi ) = [
+                 1 + exp(^0 + xi ^)
+Efecto Parcial Promedio (EPP)
+
+ Para un cambio en xk de ck a ck + 1:
+
+[                                               ]
+G ^0 + ^1x¯1 + · · · + ^k-1x¯k-1 + ^k (ck + 1)
+
+         [                                  ]                                            (32)
+- G ^0 + ^1x¯1 + · · · + ^k-1x¯k-1 + ^k ck
+
+ El efecto parcial promedio, que suele ser mas comparable con las estimaciones del MPL:
+
+1 n { [                                            ]
+G ^0 + ^1xi1 + · · · + ^k-1xi,k-1 + ^k (ck + 1)
+n i=1 (33)
+         [                                         ] }
+   - G ^0 + ^1xi1 + · · · + ^k-1xi,k-1 + ^k ck
+
+                                                                                               35
+                   Predicciones y Bondad de Ajuste
+
+ La bondad de ajuste puede medirse como capacidad para predecir adecuadamente los datos
+   observados.
+
+ PERO las probabilidades predichas seran valores entre cero y uno, y los datos observados son
+   exactamente cero o uno.
+
+ Podemos convertir la prediccion en valores binarios y calcular el porcentaje de observaciones
+   correctamente clasificadas:
+       el resultado predicho de un individuo sera 1 si su probabilidad predicha supera un
+         cierto umbral (p. ej., 0,5 o la media de y ) y 0 en caso contrario;
+       la medida de bondad de ajuste es el porcentaje de resultados predichos que
+         coinciden con los observados.
+
+                                                                                                                     36
+                   Predicciones y Bondad de Ajuste (cont.)
+
+ A veces se prefiere darlo por separado para yi = 0 y para yi = 1:
+       el porcentaje total (combinado) puede ser alto aunque el modelo no sea capaz de
+         predecir los unos,
+       simplemente porque hay muchos ceros en la muestra.
+
+ La bondad del ajuste suele ser menos importante que obtener estimaciones apropiadas de los
+   efectos ceteris paribus.
+
+                                                                                                                     37
+           Ejemplo: Participacio´n Laboral Mujeres
+           Casadas
+
+                            Variable dependiente: inlf
+
+Variables independientes           MPL (MCO) Logit (EMV) Probit (EMV)
+
+nwifeinc                           -0,0034              -0,021    -0,012
+educ                               (0,0015)             (0,008)   (0,005)
+exper                                                     0,221     0,131
+exper2                               0,038              (0,043)   (0,025)
+age                                 (0,007)               0,206     0,123
+kidslt6                              0,039              (0,032)   (0,019)
+kidsge6                             (0,006)
+constante                                               -0,0032   -0,0019
+                                   -0,00060             (0,0010)  (0,0006)
+                                   (0,00018)            -0,088    -0,053
+                                                        (0,015)   (0,008)
+                                    -0,016              -1,443    -0,868
+                                    (0,002)             (0,204)   (0,119)
+                                    -0,262
+                                    (0,032)               0,060     0,036
+                                     0,013              (0,075)   (0,043)
+                                    (0,013)               0,425     0,270
+                                     0,586              (0,860)   (0,509)
+                                    (0,151)
+
+Porcentaje predicho correctamente  73,4                 73,6      73,4
+
+Valor de log-verosimilitud         --                   -401,77   -401,30
+
+Pseudo R-cuadrada                  0,264                0,220     0,221
+
+                                                                            38
+                   Ejemplo: Participacio´n Laboral Mujeres
+                   Casadas
+
+ El coeficiente escalado logit de educ es 0,179(0,221)  0,040.
+ El coeficiente escalado probit de educ es 0,301(0,131)  0,039.
+ En el MPL se estima que un nin~o pequen~o adicional reduce la probabilidad de participacion en la
+
+   fuerza laboral en aproximadamente 0,262.
+ Ejemplo: se observa una mujer con nwifeinc = 20,13, educ = 12,3, exper = 10,6 y age = 42,5, que
+
+   son aproximadamente los promedios muestrales, y kidsge6 = 1.
+ ¿Cual es el decremento estimado en la probabilidad de trabajar al pasar de cero nin~os a un nin~o
+
+   pequen~ o?
+ Se evalua la fda normal estandar.
+ Se obtiene aproximadamente 0,373 - 0,707 = -0,334.
+
+                                                                                                                     39
+Ejemplo: Participacio´n Laboral Mujeres
+Casadas
+
+                                                                                         40
+                      Desde una probabilidad estimada hasta
+                      una clase estimada
+
+Los modelos econometricos para respuesta binaria entregan P^{y = 1 | x}  (0, 1).
+Sin embargo, en muchas ocasiones es de interes conocer una clase estimada en lugar de una probabi-
+lidad estimada.
+Un criterio elemental es asumir:
+
+                                                    {
+                                                      1 si P^{y = 1 | x} > 0,5
+
+                                              y~ = 0 si P^{y = 1 | x}  0,5 (34)
+
+                                                                                                                         41
+                      Medidas de ajuste predictivo
+
+Matriz de confusion:
+
+                                            Prediccio n
+
+                                 Positivos                  Negativos
+
+Observacio n          Positivos  Verdaderos Positivos (VP)  Falsos Negativos (FN)
+                      Negativos
+                                 Falsos Positivos (FP)      Verdaderos Negativos (VN)
+
+La matriz muestra las siguientes frecuencias:
+    VP: positivos que fueron clasificados correctamente como positivos por el modelo.
+    VN: negativos que fueron clasificados correctamente como negativos por el modelo.
+    FN: positivos que fueron clasificados incorrectamente como negativos (Error tipo I).
+    FP: negativos que fueron clasificados incorrectamente como positivos (Error tipo II).
+
+                                                                                           42
+              Medidas de ajuste predictivo
+
+                                    Prediccio n
+
+                         Positivos                                     Negativos
+
+Observacio n  Positivos  Verdaderos Positivos (VP)  Falsos Negativos (FN)
+              Negativos
+                         Falsos Positivos (FP)      Verdaderos Negativos (VN)
+
+Algunas medidas de ajuste del modelo en estos casos de clasificacion:
+   1. Precision: (VP + VN)/total
+   2. Tasa de Error: (FP + FN)/total
+   3. Sensibilidad: VP/positivos
+   4. Especificidad: VN/negativos
+
+                                                                                  43
+  Medidas de ajuste predictivo
+
+. . . pero, ¿es el corte de 0,5 el mejor indiscutiblemente?
+                                                                                             44
+                      Medidas de ajuste predictivo
+
+Revisemos la matriz de confusion de ese ajuste.
+
+                                                                                                                         45
+                      La curva ROC
+
+La curva ROC (en ingles: receiver operating characteristic curve) muestra las combinaciones de Sensibili-
+dad y 1-Especificidad para cada valor posible de corte al transformar una probabilidad estimada en una
+clase estimada. Comunmente, se utiliza para comparar modelos tambien. Aqui se ilustra el resultado de
+3 modelos predictivos.
+
+                                                                                                                         46
+                      La curva ROC
+
+El area bajo la curva ROC (AUC, en ingles: Area Under the Curve) provee una medida de la habilidad del
+modelo para discriminar entre aquellos sujetos que experimentan la variable de respuesta de interes
+versus aquellos que no lo hacen. Como regla general:
+
+   1. Si AUC = 0,5, entonces no hay discriminacion.
+   2. Si 0,6  AUC < 0,8, la discriminacion se considera aceptable.
+   3. Si 0,8  AUC < 0,9, la discriminacion se considera excelente.
+   4. Si AUC  0,9, la discriminacion se considera sobresaliente (en la practica, es extremadamente
+
+       inusual observar areas con esta condicion).
+
+                                                                                                                         47
+                      La curva ROC: Ejemplo de Negacio´n de
+                      Hipotecario
+
+La curva ROC resultante de acuerdo al analisis de nuestro ejemplo es:
+
+                                                                                                                         48
+                      Medidas de ajuste predictivo
+
+Segun la curva revisada anteriormente, el mejor punto de corte para pasar desde una probabilidad
+estimada hasta una clase estimada es 0,144.
+Discutamos. . .
+
+                                                                                                                         49
+                      Medidas de ajuste predictivo
+
+Revisemos la matriz de confusion con ese nuevo punto de asignacion de clase.
+
+                                                                                                                         50
+

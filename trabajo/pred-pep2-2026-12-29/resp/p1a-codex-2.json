@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.32,
+  "logit": 0.89,
+  "efpar": 0.84,
+  "mv": 0.14,
+  "matriz": 0.66,
+  "roc": 0.31,
+  "woe": 0.72,
+  "score": 0.53,
+  "eca": 0.27,
+  "did": 0.76,
+  "vf": 0.44,
+  "c_kielmc": 0.25,
+  "c_mroz": 0.28,
+  "c_spector": 0.4,
+  "c_card": 0.22,
+  "c_german": 0.31,
+  "c_slep": 0.21
+ },
+ "razon": "En 80 minutos caben logit con efectos parciales, scoring con WOE, clasificación y DiD. Las promesas explícitas pesan más que la cobertura en láminas. Scoring gana peso por el tiempo de clase y verosimilitud pierde por su escaso tratamiento. Spector lidera entre los casos por la señal sobre la dummy, aunque el cálculo se puede evaluar con otros datos.",
+ "_pie": " casos por la señal sobre la dummy, aunque el cálculo se puede evaluar con otros datos.\"\n}\n\n---\n[codex/gpt-6.2-sol] 3,685 tokens · $0.00 (cuota ChatGPT, no API)"
+}

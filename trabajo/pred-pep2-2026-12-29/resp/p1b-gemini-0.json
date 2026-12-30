@@ -1,0 +1,23 @@
+{
+ "prob": {
+  "mpl": 0.5,
+  "logit": 0.85,
+  "efpar": 0.75,
+  "mv": 0.55,
+  "matriz": 0.7,
+  "roc": 0.35,
+  "woe": 0.45,
+  "score": 0.35,
+  "eca": 0.25,
+  "did": 0.8,
+  "vf": 0.4,
+  "c_kielmc": 0.2,
+  "c_mroz": 0.3,
+  "c_spector": 0.35,
+  "c_card": 0.2,
+  "c_german": 0.15,
+  "c_slep": 0.25
+ },
+ "razon": "En 80 minutos caben 4 preguntas. Las frases directas del profesor y el simulacro aseguran Logit/efectos parciales a mano, matriz de confusión y DiD (2x2). La inclusión de McFadden en el ensayo eleva verosimilitud. WOE destaca por tiempo lectivo. Los casos específicos rotan como contexto.",
+ "_pie": "nsayo eleva verosimilitud. WOE destaca por tiempo lectivo. Los casos específicos rotan como contexto.\"\n}\n[gemini/gemini-3.6-flash] 3,026 tokens · $0.00 (gratis)"
+}

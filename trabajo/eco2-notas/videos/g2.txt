@@ -1,0 +1,61 @@
+[00:06] Hola, soy Ana Nassif y junto a mi compañero David vamos a presentar la segunda etapa de nuestro trabajo de Econometría II.
+[00:16] Queremos saber de qué depende quedar matriculado en una de las primeras tres preferencias en la admisión 2026 a la universidad.
+[00:26] En esta parte, David y yo mostramos cómo elegimos las variables. Por favor, compañero.
+[00:37] Primero corregimos la base que ahora incluye a todos los que rindieron la PAES, aunque no hayan postulado.
+[00:49] Por eso subimos a 168.714 estudiantes.
+[00:55] La variable dependiente vale 1 si la persona se matriculó en sus primeras tres preferencias,
+[01:03] uno, dos, tres, y cero en cualquier otro caso.
+[01:07] Por ejemplo, si quedó más abajo, si no se matriculó o si no postuló.
+[01:13] Los unos son 60.234, un 35,7%.
+[01:20] Los ceros son 64,3%.
+[01:24] El porciento restante.
+[01:27] En este embudo de filtros nos quedamos con la promoción 2025 que rinde por primera vez la PAES,
+[01:41] con comprensión lectora, mate 1, una lectiva y el promedio de notas.
+[01:48] Así, pasamos de los 317.700 registros a 168.714 personas.
+[01:57] Cada estudiante va a aparecer solo una vez.
+[02:01] Por favor.
+[02:03] Armamos 13 variables candidatas.
+[02:10] Si a una variable le falta más del 5% de los datos, no se usa.
+[02:16] Por eso sale el ingreso per cápita, que tiene un 27,66% de faltantes.
+[02:25] También sacamos el número de matriculados, porque se conoce después del resultado.
+[02:34] No hay duplicados ni notas fuera de rango.
+[02:38] Las edades altas son casos reales.
+[02:41] Así que en este caso no las vamos a eliminar.
+[02:43] No eliminamos a nadie.
+[02:45] La siguiente día, porfa.
+[02:47] Para medir cuánto predice cada variable, usamos el WOE y el information value.
+[02:54] Acá el WOE compara en cada tramo cuántos unos y cuántos ceros tenemos.
+[03:00] Y el information value lo resumen en un solo número.
+[03:05] Los que tienen un valor menor al 0,02 se descarta.
+[03:10] Son las 6 que están en gris abajo.
+[03:13] LECTORA y MATE 1 tienen valores sospechosamente altos, pero se conocen antes de postular.
+[03:22] Así que en este caso las vamos a mantener.
+[03:24] Ahora mi compañero David va a continuar con la exposición.
+[03:28] Está bien, muy bien.
+[03:34] Ya, ahora sí.
+[03:40] Muchas gracias, Ana.
+[03:42] Bueno, ahora vamos a revisar la monotonía.
+[03:44] O sea, la proporción de unos suba o baje ordenadamente entre los tramos.
+[03:49] En matemática 1, por ejemplo, parte en un 5,5% de los tramos más bajos y llega al 71,4% más alto.
+[03:58] Con las notas va desde el 13 hasta el 5,6%.
+[04:02] Todas son monótonas menos la edad que primero sube y después baja.
+[04:09] Ya, ahora vamos a ver la tramificación.
+[04:12] Retramificación.
+[04:14] Bueno, por eso dejamos la edad en un corte de 19 años o 228 meses.
+[04:21] Bajo esa edad hay un 37,2% de unos y sobre ella un 20,6%.
+[04:28] Con ese corte la variable casi no pierde poder.
+[04:31] En la dependencia usamos el juicio experto con tres grupos.
+[04:34] El primer grupo es público, el segundo subvencionado y el tercero particular pagado.
+[04:39] La proporción va subiendo de 28,6% a 53,1%.
+[04:43] Ahora vamos a ver la multicolinealidad con el BIF.
+[04:51] Sobre las 12 variables que quedaban, mientras algunas pasaron de dos, sacamos la más colineal en relación con la que más aportaba.
+[04:59] Salieron el puntaje NEM, el ranking y el porcentaje superior que repetían la información de las notas.
+[05:05] En el tercer paso la regla sacaba la dependencia, casi empatada con el ingreso del colegio.
+[05:10] Por juicio experto dejamos la dependencia, que es un dato observado, y sacamos el ingreso, que sale de lo declarado por los inscritos.
+[05:20] Y por último, nos van quedando de las 19 variables, solamente nos quedan 8, con un BIF máximo de 1,73.
+[05:30] Esperamos signo positivo en los puntajes de notas, el particular pagado, beca BEA y rendir matemáticas 2, y negativo en el técnico profesional y la edad.
+[05:41] Con estas 8 variables, estimamos el modelo de la etapa 3.
+[05:45] Muchas gracias.
+[05:47] Ahora lo dejaremos con Javier Lillao y Benjamín Lizana, que van a hablar sobre el modelo 3.
+[05:52] Gracias.
+[05:53] Gracias.

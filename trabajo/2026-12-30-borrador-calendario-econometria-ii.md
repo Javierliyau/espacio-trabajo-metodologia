@@ -2,7 +2,7 @@
 
 Hecho el mié 30-12-2026. **No está en la agenda**: si lo apruebas, reemplaza las sesiones de Econometría en `semanas/`. Las de los otros ramos no cambian; una de Macro se corre 5 minutos.
 
-**Prueba:** jue 7-01, de 08:00 a 11:30, online, toda la materia, si nadie objeta hoy antes de las 12:00.
+**Prueba:** jue 7-01, de 08:00 a 11:30, online, toda la materia. Lo avisó el curso el 30-12 tras una encuesta (20 contra 2); falta el correo del profesor. Entregar a las 11:00: a las 11:25 se presenta la minuta.
 
 ## Cuánto tiempo
 
@@ -32,7 +32,7 @@ Para terminar con 4,0, si el 25 % de trabajo y controles queda en 5,5 (supuesto)
 | | 11:10-11:15 | 5 | ⭐ Guardar el enunciado y anotar lo que diga de la PEP 2 | **Decisión: ¿R o a mano?** (ver abajo) |
 | **Vie 1** | | | Libre | |
 | **Sáb 2** | 11:20-11:40 | 20 | ⭐ Banco Wooldridge 1: correlogramas, a mano | Corregido con la pauta |
-| | 11:45-12:15 | 30 | Convertir tu guion del taller en plantilla: un bloque por paso y una frase de conclusión en cada uno | Corre de principio a fin |
+| | 11:45-12:15 | 30 | Convertir tu guion del taller en plantilla, con la retroalimentación de Pfeng si ya llegó: un bloque por paso y una frase de conclusión en cada uno | Corre de principio a fin |
 | **Dom 3** | 11:00-11:35 | 35 | Laboratorio de la ayudantía 5 en R: DiD, efectos fijos, logit y ROC. Agregar esos bloques a la plantilla | Una frase por salida |
 | | 11:40-12:10 | 30 | Hoja única de memoria: por tema, hipótesis nula, regla de decisión y frase de conclusión | Marcado lo que no salió |
 | **Lun 4** | 11:25-12:20 | 55 | ⭐ Ensayo en R, **parte A** (serie, 28 pts), con reloj | Meta: 20 de 28 |
@@ -58,7 +58,7 @@ Para terminar con 4,0, si el 25 % de trabajo y controles queda en 5,5 (supuesto)
 |---|---|
 | Pfeng dice que será **a mano** | Lun 4: simulacro 2, P1 y P2. Mar 5: P3, P4 y P5. Mié 6: simulacro del 25-12. El ensayo en R sale |
 | La parte A sale **bajo 17 de 28** | El mié 6, del simulacro 2 solo P1 y P2; el resto del bloque, rehacer la parte A |
-| La PEP 2 pasa al **vie 8, 13:45** | Todo igual, y el jue 7 se agregan 30 min para rehacer errores |
+| El correo de Pfeng trae otra fecha u hora | Se conserva el orden y se mueve solo la víspera |
 | El ayudante sube un simulacro | Reemplaza al simulacro 2 el mié 6 |
 | Pierdes un día | Se recuperan solo las ⭐; lo demás se suelta |
 

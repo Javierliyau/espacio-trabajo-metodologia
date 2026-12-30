@@ -1,0 +1,192 @@
+ Econometría II
+
+Etapa 2: Análisis Univariado y Bivariado
+
+             Admisión Universidad 2026
+
+Integrantes:                                             Institución:
+
+David Cuevas · Javier Li-Yau  Universidad de Santiago de Chile
+Benjamín Lizana · Ana Nacif              Profesor: Brian Pfeng I.
+Base Corregida y Variable Dependiente (Y )
+
+Nueva base maestra                                       60.234 en el Top 3
+
+Partimos del archivo C (los que rinden la PAES),            35,7 %  Y = 1
+no de las postulaciones: entran también quienes
+rindieron y no postularon. Etapa 1: 108.251                   Pref. 1: 39.958 · Pref. 2:
+Etapa 2: 168.714 estudiantes.                                   13.257 · Pref. 3: 7.019
+
+PREF_TOP3_DUMMY                                          108.480 Restantes
+
+Yi = 1 si se matriculó por vía regular en su                64,3 %  Y = 0
+preferencia 1, 2 o 3; Yi = 0 si quedó en la 4 o más
+abajo, no se matriculó o no postuló.                              Pref.  4: 8.391 ·
+                                                                Sin matrícula: 100.089
+FLAG_POSTULA no es una X : quien no postula no           (de ellos, 55.361 no postularon)
+puede tener Y = 1 y separaría la muestra de forma
+trivial.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometría II - Etapa 2                                    2 / 10
+Embudo de Filtrado (Archivo C)
+
+  1 Promoción 2025: egresados en 2025.                                           317.700
+  2 Primera vez: sin rendiciones                                                 218.066
+                                                                                 217.449
+      anteriores ni de invierno.                                                 179.347
+  3 Obligatorias: Lectora y Matemática 1                                         170.056
+
+      con 100 o más.                                                 168.714
+  4 Una electiva: Ciencias o Historia con                                 Base Final
+
+      100 o más.                                                                                    3 / 10
+  5 Con notas: promedio de notas
+
+      distinto de 0.
+
+Los demás archivos se pegan con merge
+(all.x = TRUE): no sale nadie y cada
+ID_aux aparece una sola vez.
+
+Cuevas, Li-Yau, Lizana, Nacif              Econometría II - Etapa 2
+Análisis Univariado: 19 Candidatas
+
+                                                    Reglas de consistencia
+
+Regla del 5 % (clase 5)                             Regla                       Casos
+
+Una variable con más de 5 % de datos                ID_aux duplicado                 0
+faltantes no se usa: dejaría un tramo de            Promedio fuera de 4,0-7,0        0
+faltantes demasiado grande.                         NEM fuera de 100-1.000           0
+                                                    Edad menor de 16 años            5
+Variable                       NA         %         Edad de 20 años o más       4.439
+                                                    Edad de 30 o más (máx. 71)  1.898
+INGRESO_PERCAPITA              46.668    27,66
+INGRESO_COLEGIO                     61     0,04     Ninguno se elimina. Los atípicos (Tukey, 1,5× RIC) se
+GRUPO_DEPENDENCIA y otras             3    0,00     informan pero no se borran: son casos reales y quedan
+                                                    en el tramo extremo de su variable.
+El 99 («prefiero no responder») se pasa a NA. Sale
+el ingreso per cápita; el resto queda en un tramo
+missing de woebin. Sacamos N_MATRICULADOS
+por ser ex post.
+
+Cuevas, Li-Yau, Lizana, Nacif             Econometría II - Etapa 2                      4 / 10
+Análisis Bivariado: WOE e Information Value
+
+Para cada tramo j                             Variable                  IV Poder
+
+                                              1 CLEC_REG_ACTUAL 0,734 Sospechoso
+
+                               (           )  2 MATE1_REG_ACTUAL 0,627 Sospechoso
+WOEj = ln % Y =1j
+                                              3 PROMEDIO_NOTAS          0,395 Fuerte
+
+                                  % Y =0j     4 PTJE_NEM                0,394 Fuerte
+
+                                              5 PTJE_RANKING            0,376 Fuerte
+
+                                              6 PORC_SUP_NOTAS          0,193 Medio
+
+IV = ( % Y =1j - % Y =0j ) WOEj               7 TP_DUMMY                0,106 Medio
+
+j                                             8 INGRESO_COLEGIO 0,106 Medio
+
+                                              9 DEPENDENCIA_3           0,104 Medio
+
+                                              10 EDAD_MESES             0,049 Débil
+
+woebin (scorecard), tramos de al              11 BEA                    0,033 Débil
+menos 5 %.
+                                              12 RINDE_M2               0,024 Débil
+Se descarta con IV < 0,02.
+                                              13 CODIGO_REGION          0,018  Inútil
+CLEC y MATE1 tienen IV > 0,5                  14 RINDE_HCSOC            0,007  Inútil
+(sospechoso), pero se conocen antes           15 N_ALUMNOS              0,006  Inútil
+de postular: se quedan.                       16 RINDE_CIEN             0,002  Inútil
+                                              17 PACE                   0,001  Inútil
+                                              18 SEXO                   0,000  Inútil
+
+Cuevas, Li-Yau, Lizana, Nacif                 Econometría II - Etapa 2                 5 / 10
+Monotonía: Tasa de Y = 1 por Tramo
+
+Variable                       Tasa de Y = 1 de un tramo al
+                               siguiente
+MATE1_REG_ACTUAL
+PROMEDIO_NOTAS                 5,5  21,5  38,9  53,2  71,4 %
+PORC_SUP_NOTAS                 13,0  21,9  28,7  37,3  50,6 %
+INGRESO_COLEGIO                48,2  40,1  31,0  21,0 %
+TP_DUMMY                       24,5  33,9  38,4  56,3 %
+BEA                            39,7 % (no TP) y 22,8 % (TP)
+EDAD_MESES                     34,5 % (no) y 50,1 % (sí)
+                               35,5  38,1  20,6 % (sube y baja)
+
+                                                                 Barras: % de la base por tramo. Línea: tasa de Y = 1.
+
+                                Todas las variables que pasan el corte de IV son
+                               monótonas, salvo la edad: hay que retramificarla.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometría II - Etapa 2                           6 / 10
+Retramificación: Edad y Dependencia
+
+Edad: un solo corte en 228 meses (19 años)        Dependencia: juicio experto
+
+      Antes: 35,5 %  38,1 %  20,6 %.              woebin juntó a los municipales con los faltantes
+      Después: 37,2 % (menores de 19, 91 % de la  y separó a los SLEP, con tasas casi iguales
+      base)  20,6 %.                              (28,4 % y 29,2 %). Agrupamos en tres:
+      IV: 0,051  0,049. Casi no pierde poder.
+                                                  DEPENDENCIA_3               Tasa Y = 1
+
+                                                  Público (municipal y SLEP)  28,6 %
+                                                  Subvencionado               36,0 %
+                                                  Pagado                      53,1 %
+
+                                                  IV 0,104 y monótona. CODIGO_REGION no se
+                                                  retramifica: su IV (0,018) ya la deja fuera.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometría II - Etapa 2                                         7 / 10
+Multicolinealidad: VIF
+
+Logit con los WOE de las 12 variables que pasan el IV y la regla de faltantes. Mientras algún VIF
+supere 2, sale, entre ellas, la de mayor cociente VIF/IV: la más colineal y la que menos aporta.
+
+Paso  Sale                       VIF     IV  VIF/IV             Motivo
+
+  1   PTJE_NEM                 17,76  0,394      45,1           Se calcula con las notas (cor. 0,96)
+  2   PTJE_RANKING             10,16  0,376      27,0           También sale de las notas (0,95)
+  3   DEPENDENCIA_3                   0,104      22,9           Se pisa con el ingreso del colegio
+                                2,38                            (0,72)
+4 PORC_SUP_NOTAS                      0,193      16,0           Otra medida de las notas (0,79)
+                                3,10
+
+Juicio experto en el paso 3
+
+Dependencia e ingreso del colegio quedan casi empatados (VIF 2,38 y 2,33; IV 0,104 y 0,106). Nos
+quedamos con DEPENDENCIA_3: es un rasgo observado del colegio, mientras que el ingreso del colegio
+sale de lo que declaran sus inscritos (27,7 % no responde).
+
+Cuevas, Li-Yau, Lizana, Nacif         Econometría II - Etapa 2                                        8 / 10
+8 Variables Definitivas y Próximos Pasos
+
+Variable                         Signo        Por qué
+
+CLEC_REG_ACTUAL                     +         Más puntaje abre más carreras de las primeras preferencias
+MATE1_REG_ACTUAL                    +         Igual que Competencia Lectora
+PROMEDIO_NOTAS                      +         Las notas entran por NEM y ranking
+TP_DUMMY                            -         Menos preparación PAES; más salida a otras vías
+DEPENDENCIA_3                  pagado +       Más recursos y más capacidad de pago
+EDAD_MESES                          -         19 años o más: repitencia o educación de adultos
+BEA                                 +         Beca al mejor 10 % del colegio: rendimiento y
+                                              financiamiento
+RINDE_M2                            +         Rendir Matemática 2 permite postular a más carreras
+
+De 19 a 8 variables: 1 sale por faltantes, 6                        Etapa 3: logits candidatos con las
+por IV y 4 por VIF. VIF máximo final: 1,73.                          8 en WOE, muestras de entrena-
+                                                                   miento y prueba, y revisar los signos.
+
+Cuevas, Li-Yau, Lizana, Nacif            Econometría II - Etapa 2                                          9 / 10
+¡Muchas Gracias!
+
+       ¿Preguntas o Comentarios?
+
+Econometría II - Universidad de Santiago de Chile
+

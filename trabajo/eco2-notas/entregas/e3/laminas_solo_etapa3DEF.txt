@@ -1,0 +1,168 @@
+ Econometría II
+
+Etapa 3: Modelo de Regresión Logística
+
+             Admisión Universidad 2026
+
+Integrantes:                                             Institución:
+David Cuevas · Javier Li-Yau  Universidad de Santiago de Chile
+Benjamín Lizana · Ana Nacif
+                                         Profesor: Brian Pfeng I.
+De la Etapa 2 al Modelo: Partición y WOE
+
+Partición 70/30 (split_df, semilla 2026)        8 variables en WOE
+
+Muestra                        Obs. Tasa Y = 1        Primero partimos; tramos y WOE solo con
+                                                      train.
+Entrenamiento                  117.838  35,8 %
+Test                            50.876  35,6 %        woebin_ply lleva esos tramos a test.
+
+Total                          168.714  35,7 %        Algunos cortes cambian respecto de la Etapa
+                                                      2.
+                                                      WOE = ln( % Y =1/ % Y =0): todos los ^
+                                                      deberían ser positivos.
+
+Cuevas, Li-Yau, Lizana, Nacif                   Econometría II - Etapa 3                           2 / 11
+Tres Modelos Candidatos (Entrenamiento)
+
+                               M1: las 8            M2: stepwise                 Top 6 (ref.)           M3: experto
+
+Variable (WOE)                 ^           p        ^                         p  ^             p          ^          p
+
+Intercepto                     -0,578      <0,001   -0,578       <0,001          -0,577       <0,001    -0,577       <0,001
+                                 0,551     <0,001     0,551      <0,001            0,552      <0,001      0,550      <0,001
+CLEC_REG_ACTUAL                  0,458     <0,001     0,458      <0,001            0,453      <0,001      0,449      <0,001
+MATE1_REG_ACTUAL                 0,417     <0,001     0,417      <0,001            0,415      <0,001      0,416      <0,001
+PROMEDIO_NOTAS                   0,349     <0,001     0,349      <0,001            0,353      <0,001      0,345      <0,001
+TP_DUMMY                                                                                                      --
+DEPENDENCIA_3                  -0,037        0,102  -0,037         0,097         -0,036         0,105     0,131            --
+EDAD_MESES                       0,131     <0,001     0,131      <0,001            0,131      <0,001          --     <0,001
+BEA                              0,000                    --                           --                     --
+RINDE_M2                                     0,995                     --              --           --                     --
+                               -0,077        0,091  -0,077         0,091                            --                     --
+Variables
+                                        8                     7                            6                      5
+
+                               En naranjo: signo contrario al esperado o p > 0,05. step() solo saca BEA.
+                                             M3 es el único modelo sin nada en naranjo.
+
+Cuevas, Li-Yau, Lizana, Nacif                       Econometría II - Etapa 3                                                   3 / 11
+¿Por Qué Salen Dependencia, BEA y Rinde M2?
+
+^ de la variable (WOE)          Sola  + CLEC     + CLEC + M1          + las 5 de M3
+
+DEPENDENCIA_3                  1,000      0,253                0,003            -0,036
+BEA                            1,000      0,361                0,267              0,010
+RINDE_M2                       1,000      0,539             -0,067
+                                                                                -0,075
+
+Solas predicen bien; su información ya está en los puntajes (VIF máximo 1,72).
+DEPENDENCIA_3: la defendimos en la Etapa 2; con los puntajes dentro queda negativa.
+step() deja RINDE_M2: decide por AIC (p = 0,091, menor que 0,157).
+Hipótesis para M2: quienes la rinden postulan a carreras más selectivas.
+
+Cuevas, Li-Yau, Lizana, Nacif         Econometría II - Etapa 3                           4 / 11
+Selección del Modelo
+
+Criterio: mayor KS y Gini; si el Gini difiere en menos de 2 puntos, gana el que tiene menos variables,
+con signo correcto y significativas. AIC, BIC y McFadden de apoyo.
+
+Modelo                         Var.  AIC  BIC McFadden KS Gini Signo - p > 0,05
+
+M1                             8 132.193 132.280  0,1399 0,353 0,480  2                             3
+
+M2                             7 132.191 132.268  0,1399 0,353 0,480  2                             2
+
+Top 6 (ref.) 6 132.191 132.259                    0,1398 0,353 0,479  1                             1
+
+M3                             5 132.192 132.250  0,1398 0,353 0,480  0                             0
+
+McFadden  0,14 en los cuatro: dice lo mismo que KS y Gini, ninguno ajusta mejor. Métricas de entrenamiento.
+
+                                Elegimos M3: empata en discriminación, tiene el menor BIC
+                               y es el único sin signos contrarios ni variables no significativas.
+
+Cuevas, Li-Yau, Lizana, Nacif             Econometría II - Etapa 3                                           5 / 11
+Validación en Test: ¿Hay Sobreajuste?
+
+                               Modelo               KS             Gini                Caída Gini (pts)
+                                             Train Test      Train Test
+                               M1                                                                      0,25
+                               M2            0,3530  0,3506  0,4796            0,4770                  0,25
+                               Top 6 (ref.)  0,3530  0,3506  0,4795            0,4770                  0,24
+                               M3            0,3526  0,3505  0,4794            0,4770                  0,25
+                                             0,3525  0,3506  0,4795            0,4770
+
+  35,1 %                                              0,25 pts                             3,6 pp
+
+KS de M3 en test                                       caída del Gini                  calibración por quintil
+(referencia: 35 %)                                   (alerta: 10 puntos)                  (mayor diferencia)
+
+Cuevas, Li-Yau, Lizana, Nacif                        Econometría II - Etapa 3                                   6 / 11
+Curvas KS y ROC en Test
+
+Los cuatro modelos quedan encimados. M3: KS 35,1 % · AUC 0,739 · Gini = 2 AUC - 1 = 0,477.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometría II - Etapa 3                                     7 / 11
+Matriz de Confusión de M3
+
+Corte = tasa de Y = 1 en entrenamiento: 0,358 (en vez de 0,5).
+
+Train                          Y^ = 0  Y^ = 1  Indicador                   Train      Test
+
+Y =0                           47.762  27.937  Exactitud                 66,2 %   66,1 %
+Y =1                           11.838  30.301  Sensibilidad              71,9 %   71,9 %
+                                               Especificidad             63,1 %   62,9 %
+Test                           Y^ = 0  Y^ = 1  Precisión                 52,0 %   51,7 %
+                                               F1
+Y =0                           20.630  12.151                              0,604     0,602
+Y =1                            5.078  13.017
+
+                         En test, decir siempre Y^ = 0 acierta 64,4 %, pero no detecta a nadie.
+KS máximo cerca de 0,32: sensibilidad 78,2 % y precisión 50,0 %. Mantenemos 0,358, fijado de antemano.
+
+Cuevas, Li-Yau, Lizana, Nacif                  Econometría II - Etapa 3                                 8 / 11
+Efecto Parcial Promedio entre Tramos (M3)
+
+Prob. media ( %) CLEC_REG_ACTUAL MATE1_REG_ACTUAL PROMEDIO_NOTAS TP_DUMMY EDAD_MESES
+
+Primer tramo                    11,1   17,4                      23,7  36,8 (no)               35,9 (< 228)
+Último tramo                    49,2   49,8                      40,9  31,5 (sí)               33,8 ( 228)
+EPP (pp)                       +38,2  +32,3                     +17,2
+                                                                         -5,3                       -2,1
+
+EPP: cambio en la probabilidad media al pasar a todos del primer al último tramo. Gráfico: prob. media predicha ( %); línea
+                                                               roja: tasa de Y = 1 (35,8 %).
+
+                               Lectora y Matemática 1 son las que más mueven la probabilidad.
+
+Cuevas, Li-Yau, Lizana, Nacif         Econometría II - Etapa 3                                                               9 / 11
+Interpretación: Odds Ratios y Efectos Marginales
+
+Modelo auxiliar, solo para interpretar: las 5 de M3 sin tramificar (entrenamiento, n = 117.838).
+
+Variable (unidad)                     ^    OR            IC 95 % OR       Ef. marginal (pp)
+
+CLEC_REG_ACTUAL (100 puntos)     0,373   1,452           [1,428 ; 1,476]                   +7,2
+MATE1_REG_ACTUAL (100 puntos)    0,185   1,203           [1,188 ; 1,219]                   +3,6
+PROMEDIO_NOTAS (1 punto)         0,566   1,761           [1,703 ; 1,821]                 +10,9
+TP_DUMMY (sí vs. no)           -0,299    0,741           [0,717 ; 0,767]                   -5,7
+EDAD_MESES (1 año)             -0,066    0,936           [0,927 ; 0,946]                   -1,3
+
+                          Todas con p < 0,001. Son asociaciones, no causas.
+           En test: KS 35,8 % y Gini 0,485, contra 35,1 % y 0,477 de M3 en WOE.
+
+Puntajes y notas suben las chances; técnico-profesional y más edad las bajan.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometría II - Etapa 3                                           10 / 11
+Conclusión y Límites
+
+         Modelo elegido: M3         Límites
+    Lectora, Matemática 1, notas,         El KS pasa la referencia por muy poco.
+                                          Precisión de 51,7 %.
+      técnico-profesional y edad          Y = 0 incluye a quienes no postularon.
+                                          Asociaciones, no causas.
+KS 35,1 % · Gini 0,477 · AUC 0,739
+
+Cuevas, Li-Yau, Lizana, Nacif       Econometría II - Etapa 3                      11 / 11
+

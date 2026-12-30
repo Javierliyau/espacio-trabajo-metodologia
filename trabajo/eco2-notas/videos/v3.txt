@@ -1,0 +1,19 @@
+[00:00] Buenas noches, profesor. Soy Javier y con Benjamín vamos a presentar la etapa 3 de nuestro trabajo. Lo que hicimos fue estimar un modelo Logit que entrega la probabilidad de quedar en una de las tres primeras preferencias.
+[00:18] Primero separamos la base 70% para entrenar el modelo y 30% para aprobarlo. Con la semilla 2026 quedan 117.838 personas.
+[00:32] En entrenamiento hay 50.876 en test. Con casi la misma proporción de unos, usamos las 8 variables en WoE y con los tramos calculados solo en entrenamiento para que test no influya.
+[00:44] Por eso algunos cortes cambian un poco respecto de la etapa 2, la que entregamos la semana pasada. Como usamos WoE, todos los coeficientes deberían salir positivos.
+[00:53] Comparamos tres modelos. M1 tiene las 8 variables. M2 sale de un Steve Weiss por A y C que saca solamente la BKB y deja 7 y M3 las vamos con juicio experto.
+[01:06] Con 5, lectora, matemática 1, técnico, profesional y edad. El de las 6 con mayor information value es solo una referencia. En naranjo están los problemas, signos al revés o variables no significativas.
+[01:21] M3 es el único que no tiene ninguno. ¿Por qué dejamos fuera la dependencia la BKBA y matemáticas 2?
+[01:29] Solas funcionan bien, pero al agregarlos, los puntajes caen casi a cero o quedan negativas. O sea, lo que aportaban ya está básicamente en los puntajes.
+[01:39] La dependencia la defendimos en la etapa 2, pero con los puntajes dentro del modelo ya no suman.
+[01:45] El Steve Weiss mantiene matemáticas 2 porque decide por A y C y no por el valor P.
+[01:51] Una posible explicación de su signo es quiénes la rinden, postulan las carreras más selectivas, pero es simplemente una apótesis que nosotros tenemos.
+[01:59] El criterio fue mayor que A, C, Gini. Bueno, difieren en dos puntos, tienen algunos signos correctos y significativos,
+[02:09] y el K y C de Gini, los cuatro modelos empatan, y el pesudo R cuadrado de McFedden también es casi igual, cerca del 0,14.
+[02:18] Pero M3 tiene el menor B y C y es el único sin signos contrarios y todas sus variables significativas.
+[02:24] Por eso lo elegimos. Ahora Benjamín muestra cómo funciona el testo.
+[02:29] Vale, muchas gracias. Bueno, mira, en test el KSM3 de 35,1%, bueno, teniendo la referencia de 35, así que la pasa, pero por muy poca.
+[02:44] Y el Gini cae solo con 0,25 puntos respecto al entrenamiento, ¿ya?
+[02:51] Así que no hay sobreajuste y por quintiles lo predicho y lo observado difieren como máximo 3,6 puntos, ¿ya?
+[02:58] Y bueno, pasando a lo siguiente, bueno, las curvas, en las curvas los modelos quedan uno encima del otro y el KS es la mayor distancia entre las acumulaciones de los unos y los ceros, ¿ya?

@@ -1,0 +1,373 @@
+                         Universidad de Santiago de Chile
+                                     Econometría II
+
+ Etapa 1: Construcción de la base de datos
+
+                Trabajo Práctico -- Admisión Universidad 2026
+
+Integrantes: David Cuevas · Javier Li-Yau · Benjamín Lizana · Ana Nacif
+     Profesor: Brian Pfeng Ibacache Fecha: 8 de octubre de 2026
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+1 Introducción
+
+    Con cuatro archivos del DEMRE del proceso de admisión 2026 armamos una base de 108.251
+estudiantes que egresaron de enseñanza media en 2025 como alumnos regulares y que postularon
+por la vía regular. De ellos, 60.300 (55,7 %) se matricularon por vía regular en una de sus tres
+primeras preferencias. Los otros 47.951 (44,3 %) se matricularon en la cuarta preferencia o más
+abajo (8.403) o no se matricularon (39.548). Nuestro trabajo apunta a explicar de qué depende
+matricularse dentro de las tres primeras preferencias.
+
+    La base tiene una fila por estudiante y 30 variables. De cada uno trae su promedio de notas,
+sus puntajes NEM y ranking, sus puntajes de Competencia Lectora y Matemática 1, su sexo,
+su tramo de ingreso familiar, si fue preseleccionado PACE o BEA y la preferencia en que se
+matriculó. De su colegio de egreso trae la dependencia, la rama educacional, la región y la
+comuna, y tres variables que calculamos nosotros: inscritos en la PAES, matriculados y mediana
+del tramo de ingreso de sus inscritos. Con esta información se estimará el modelo logit de la
+Etapa 3.
+
+2 Fuentes de datos
+
+    Todos los datos vienen del portal de bases de datos del DEMRE, proceso de admisión 2026.
+Usamos cuatro archivos, que se unen por el identificador del estudiante, ID_aux.
+
+Archivo          Contenido                                         Filas
+B (df1)                                                         317.700
+C (df2)          Inscritos: colegio, domicilio, sexo,           317.700
+D (df3)          ingreso familiar                             1.686.689
+Matrícula (df4)                                                 128.345
+                 Notas, NEM, ranking y puntajes
+                 PAES
+
+                 Postulaciones (una fila por carrera
+                 postulada)
+
+                 Vía, tipo de matrícula, preferencia y
+                 puntaje
+
+3 Construcción de la base
+
+3.1 Variables del colegio
+
+    Antes de filtrar, calculamos las variables del colegio agrupando por establecimiento (RBD).
+Se calculan antes porque necesitan a todos los estudiantes del colegio, no solo a los que quedan
+en la base final.
+
+    Del archivo B: número de inscritos del colegio y mediana del tramo de ingreso per cápita
+    familiar de sus inscritos.
+
+    Del archivo de matrícula: número de matriculados por vía regular y tipo de matrícula 1 que
+    egresaron del colegio. Los colegios sin matriculados quedan con 0.
+
+    Antes de agrupar hicimos dos ajustes. Primero, el código 99 de
+INGRESO_PERCAPITA_GRUPO_FA («prefiero no responder») se convierte en dato faltante
+(NA) apenas se lee el archivo B, para que no entre en el cálculo del colegio. Segundo, los inscritos
+sin RBD no se agrupan: si se agruparan, R los trataría como un solo colegio que no existe.
+
+                                                              1
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+3.2 Selección de columnas y unión
+
+    De cada archivo dejamos solo las columnas que usamos (detalle en la sección 7). El archivo
+D trae una fila por carrera postulada; nos quedamos con las postulaciones de tipo regular y lo
+dejamos en una fila por estudiante (188.538 estudiantes). El archivo de matrícula ya trae una
+fila por estudiante.
+
+    Luego unimos los cuatro archivos por ID_aux con full_join, lo que da 317.700 filas, y a esa
+base le aplicamos los filtros.
+
+3.3 Filtros aplicados
+
+a) Promoción del año: estudiantes que egresaron de enseñanza media en 2025 (ANYO_EGRESO
+    igual a 2025).
+
+b) Alumno regular: egresados de la promoción del año como alumnos regulares de un colegio
+    chileno (SITUACION_EGRESO igual a 1). Quedan fuera quienes validaron estudios o vienen del
+    extranjero.
+
+c) Postulación: postularon al menos a una carrera por la vía regular (tienen TIPO_PREF igual
+    a REGULAR en el archivo D).
+
+d) Matrícula: se mantienen los que no se matricularon y, entre los matriculados, solo los de
+    vía regular (VIA igual a 1) con tipo de matrícula «postulación regular» (TIPO_MATRICULA
+    igual a 1). Quedan fuera los matriculados por otra vía o con otro tipo de matrícula.
+
+e) Inscripción en el proceso: inscribieron al menos una prueba del proceso 2026
+    (RINDIO_PROCESO_ACTUAL igual a 1).
+
+    No filtramos por preferencia: la preferencia en que se matriculó cada estudiante es la que
+define la variable de respuesta (sección 4).
+
+    Además, sacamos a quienes no tienen puntaje NEM o lo tienen igual a 0, porque sin notas
+de enseñanza media no se pueden comparar con el resto.
+
+3.4 Observaciones en cada paso
+
+Paso                                                          Observaciones
+                                                                         317.700
+Unión de los cuatro archivos                                             218.989
+Egresados en 2025                                                        218.066
+Alumnos regulares de la promoción del año                                114.865
+Postularon por la vía regular                                            108.598
+No matriculados, o matriculados por vía regular y
+tipo 1                                                                   108.596
+Inscribieron alguna prueba del proceso 2026                             108.251
+Con puntaje NEM distinto de 0 (base final)
+
+El filtro de puntaje NEM saca a 345 estudiantes.
+
+                                2
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+4 Variable de respuesta
+
+    La variable de respuesta separa a quienes se matricularon en una de sus tres primeras pre-
+ferencias de quienes quedaron más abajo o no se matricularon:
+
+                                 si se matriculó en su primera, segunda o tercera preferencia
+                            1    si quedó en su cuarta preferencia o más abajo, o no se matriculó
+PREF_TOP3_DUMMYi = 0
+
+Valor                                           Estudiantes Porcentaje
+
+1 (preferencia 1 a 3)                                         60.300  55,7 %
+0 (preferencia 4 o más abajo, o sin matrícula)                47.951  44,3 %
+
+Total                                           108.251               100 %
+
+    De los 60.300 con valor 1, 40.002 quedaron en la primera preferencia, 13.270 en la segunda y
+7.028 en la tercera. De los 47.951 con valor 0, 8.403 se matricularon en la cuarta preferencia o más
+abajo y 39.548 no se matricularon. Para estos últimos, PREFERENCIA, VIA, TIPO_MATRICULA y
+PTJE_POND quedan sin valor. Al incluir a los no matriculados, la variable queda más equilibrada:
+55,7 % frente a 44,3 %.
+
+5 Variables creadas
+
+5.1 Variables del establecimiento
+
+    Se pegan a cada estudiante por el RBD de su colegio de egreso. Así cada estudiante tiene
+información de su colegio en el mismo proceso 2026.
+
+    N_ALUMNOS: número de inscritos en el proceso 2026 que egresaron del colegio.
+
+    INGRESO_COLEGIO: mediana de INGRESO_PERCAPITA_GRUPO_FA de los inscritos del colegio, sin
+    contar a quienes respondieron 99. Usamos la mediana y no el promedio porque los tramos son
+    una escala ordinal de ancho desigual: el último tramo es abierto hacia arriba, y promediar
+    los números de los tramos supondría que la distancia entre ellos es siempre la misma. La
+    variable queda en la escala de 1 a 10; cuando un colegio tiene un número par de respuestas,
+    la mediana puede terminar en ,5.
+
+    N_MATRICULADOS: número de egresados del colegio que se matricularon por vía regular y tipo
+    de matrícula 1.
+
+    Los inscritos sin RBD quedan fuera de este cálculo (sección 3.1). En la base final no hay
+ninguno: casi todos los que no tienen colegio registrado validaron estudios o vienen del extran-
+jero, y salen con el filtro de alumno regular. El colegio más grande tiene 947 inscritos y 447
+matriculados.
+
+    No incluimos si el colegio es rural ni el número de alumnos por curso, porque las bases del
+DEMRE no traen esa información: para construirlas se necesitan los registros de establecimientos
+del MINEDUC.
+
+                                 3
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+5.2 Variables dummy
+    PREF_TOP3_DUMMY: variable de respuesta (sección 4).
+    TP_DUMMY: 1 si el colegio es técnico profesional (rama T1 a T5), 0 si no, y sin valor si no se
+    conoce la rama. Hay 18.877 estudiantes de colegios técnico profesionales y 89.374 del resto.
+    PACE y BEA: en el archivo B vienen con texto para los preseleccionados y vacías para el resto.
+    Las convertimos en dummies: 1 si fue preseleccionado y 0 si no. Hay 7.790 preseleccionados
+    PACE y 9.916 BEA.
+
+6 Datos sin información               Casos Qué hicimos
+
+         Variable                      29.199    Es «prefiero no responder», no
+         INGRESO_PERCAPITA_GRUPO_FA   100.461    un tramo: lo convertimos en NA.
+         igual a 99                    98.335
+         PACE vacía                              No fue preseleccionado: lo
+                                              0  codificamos como 0.
+         BEA vacía
+                                       39.548    No fue preseleccionado: lo
+         RBD y variables del colegio             codificamos como 0.
+
+         PREFERENCIA, VIA,                       Los estudiantes sin colegio salen
+         TIPO_MATRICULA, PTJE_POND               con el filtro de alumno regular y
+                                                 no entran al cálculo de las
+                                                 variables del colegio.
+
+                                                 No se matriculó: quedan sin valor
+                                                 y su variable de respuesta es 0.
+
+    Fuera de las variables de matrícula de los no matriculados, la única variable con datos
+faltantes es INGRESO_PERCAPITA_GRUPO_FA, con 29.199 casos (27,0 % de la base). Si se deja así,
+el logit descartaría a esos estudiantes; para la Etapa 3 evaluaremos tratar «prefiero no responder»
+como una categoría más del tramo de ingreso.
+
+7 Definición de las variables
+
+    Fuente: B, C, D y M (matrícula) son los archivos del DEMRE; «creada» indica que la
+construimos nosotros.
+
+Variable                              Fuente Definición
+Identificación y respuesta
+ID_aux                                B, C,      Identificador único del estudiante.
+                                      D, M
+PREF_TOP3_DUMMY                                  Variable de respuesta: 1 si se matriculó
+                                      Creada     en una de sus tres primeras
+                                                 preferencias, 0 si en la cuarta o más
+                                                 abajo, o si no se matriculó.
+
+                                              4
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+Variable                 Fuente Definición
+
+Estudiante
+
+FECHA_NACIMIENTO         B       Mes y año de nacimiento, en formato
+                                 MMAAAA.
+SEXO                     B       1 hombre, 2 mujer.
+                                 Comuna de domicilio del estudiante.
+CODIGO_COMUNA_D          B       Tramo de ingreso per cápita del grupo
+                                 familiar, de 1 a 10. El 99 («prefiero no
+INGRESO_PERCAPITA_GRUPO_FA B     responder») se convirtió en NA.
+                                 1 si fue preseleccionado PACE por el
+PACE                     B       MINEDUC, 0 si no.
+                                 1 si fue preseleccionado a la Beca de
+BEA                      B       Excelencia Académica, 0 si no.
+                                 Año de egreso de enseñanza media
+ANYO_EGRESO              B       (2025 en toda la base).
+                                 Situación de egreso (1, promoción del
+SITUACION_EGRESO         B       año, alumno regular, en toda la base).
+                                 1 si inscribió al menos una prueba del
+RINDIO_PROCESO_ACTUAL    B       proceso 2026 (1 en toda la base).
+
+Notas y puntajes                 Promedio de notas de enseñanza
+                                 media.
+PROMEDIO_NOTAS           C       Puntaje NEM (notas de enseñanza
+                                 media).
+PTJE_NEM                 C       Puntaje ranking de notas.
+                                 Puntaje PAES de Competencia
+PTJE_RANKING             C       Lectora, rendición regular 2026.
+                                 Puntaje PAES de Competencia
+CLEC_REG_ACTUAL          C       Matemática 1, rendición regular 2026.
+
+MATE1_REG_ACTUAL         C       Tipo de postulación (REGULAR en
+                                 toda la base).
+Postulación y matrícula          Preferencia en que se matriculó (1 a 20;
+                                 sin valor si no se matriculó). Con ella
+TIPO_PREF                D       se construye la variable de respuesta.
+                                 Vía de matrícula (1, regular, en todos
+PREFERENCIA              M       los matriculados; sin valor si no se
+                                 matriculó).
+VIA                      M
+
+                              5
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+Variable           Fuente Definición
+TIPO_MATRICULA
+                   M          Tipo de matrícula (1, postulación
+PTJE_POND
+Colegio de egreso             regular, en todos los matriculados; sin
+RBD
+RAMA_EDUCACIONAL              valor si no se matriculó).
+GRUPO_DEPENDENCIA
+                   M          Puntaje ponderado con que se
+CODIGO_REGION
+CODIGO_COMUNA                 matriculó (sin valor si no se matriculó).
+TP_DUMMY
+N_ALUMNOS          B          Identificador del establecimiento.
+INGRESO_COLEGIO    B
+                   B          H1 y H2 humanista científico (diurno y
+N_MATRICULADOS                nocturno); T1 a T5 técnico profesional.
+                   B
+                   B          1 particular pagado, 2 particular
+                   Creada     subvencionado, 3 municipal, 4 servicio
+                   Creada     local de educación.
+                   Creada
+                              Región del establecimiento.
+                   Creada
+                              Comuna del establecimiento.
+
+                              1 si el colegio es técnico profesional
+                              (T1 a T5), 0 si no.
+
+                              Inscritos del proceso que egresaron del
+                              colegio.
+
+                              Mediana de
+                              INGRESO_PERCAPITA_GRUPO_FA de los
+                              inscritos del colegio, sin el código 99.
+
+                              Egresados del colegio matriculados por
+                              vía regular y tipo de matrícula 1.
+
+    PREFERENCIA y PTJE_POND quedan en la base como información de la matrícula, pero no se
+usarán como variables explicativas: la variable de respuesta se construye con PREFERENCIA, y
+PTJE_POND es el puntaje ponderado de la carrera en que el estudiante ya quedó matriculado, así
+que depende del resultado.
+
+8 Base final
+
+    La base final (df_final) tiene 108.251 filas y 30 columnas, con una fila por estudiante:
+cada ID_aux aparece una sola vez. Los estudiantes vienen de 3.196 colegios distintos.
+
+                           6
+Econometría II
+Trabajo práctico -- Etapa 1 Universidad de Santiago de Chile
+
+Variable          Mínimo Mediana Promedio Máximo
+
+PROMEDIO_NOTAS     4,20       6,23                             6,19    7,00
+PTJE_NEM            163        779                              767   1.000
+PTJE_RANKING        163        793                              781   1.000
+CLEC_REG_ACTUAL                634                              640   1.000
+MATE1_REG_ACTUAL       0       645                              668   1.000
+PTJE_POND              0     710,7                            713,6   998,4
+N_ALUMNOS         354,6        129                              164
+INGRESO_COLEGIO        8        4,0                              4,8    947
+N_MATRICULADOS       1,0                                               10,0
+                       0        54                               70     447
+
+    PTJE_POND se resume solo para los 68.703 matriculados. Los mínimos de 0 en
+CLEC_REG_ACTUAL y MATE1_REG_ACTUAL corresponden a quienes no rindieron esa prueba (77
+y 161 estudiantes). En la base hay 59.799 mujeres (55,2 %) y 48.452 hombres (44,8 %).
+
+9 Conclusión
+
+    La construcción de la base de datos permitió integrar en un único data frame la informa-
+ción académica, socioeconómica, de postulación, matrícula y establecimiento educacional de los
+estudiantes participantes del proceso de admisión 2026.
+
+    Luego de aplicar los filtros establecidos en el trabajo, la muestra final quedó compuesta por
+108.251 estudiantes egresados de enseñanza media en 2025 como alumnos regulares que postula-
+ron por la vía regular: 68.703 se matricularon por vía regular y bajo postulación regular, y 39.548
+no se matricularon. Asimismo, se incorporaron variables construidas a nivel de establecimiento
+y variables dummy que permitirán facilitar el análisis econométrico posterior. Los problemas de
+la base se corrigieron antes de construirlas: el código 99 del ingreso se convirtió en NA, el ingreso
+del colegio se calcula con la mediana y los estudiantes sin colegio registrado no forman un colegio
+ficticio.
+
+    La variable de respuesta definida corresponde a PREF_TOP3_DUMMY, la cual identifica si el
+estudiante logró matricularse en una de sus tres primeras preferencias o, en cambio, quedó en
+la cuarta o más abajo o no se matriculó. En la base final, un 55,7 % de los estudiantes se
+matriculó dentro de sus tres primeras preferencias, mientras que un 44,3 % quedó más abajo o
+no se matriculó.
+
+    En términos generales, la base construida cumple con las condiciones establecidas para esta
+primera etapa y entrega una estructura adecuada para avanzar hacia el análisis descriptivo
+y la posterior estimación de un modelo Logit, con el objetivo de estudiar qué características
+individuales, académicas y del establecimiento influyen en la probabilidad de matricularse dentro
+de las tres primeras preferencias.
+
+                          7
+

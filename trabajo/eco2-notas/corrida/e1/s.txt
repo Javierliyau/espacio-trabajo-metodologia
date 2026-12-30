@@ -1,0 +1,253 @@
+Aviso:
+package 'writexl' was built under R version 4.5.3 
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Avisos:
+1: package 'tidyverse' was built under R version 4.5.3 
+2: package 'ggplot2' was built under R version 4.5.3 
+3: package 'tidyr' was built under R version 4.5.3 
+4: package 'readr' was built under R version 4.5.3 
+5: package 'purrr' was built under R version 4.5.3 
+6: package 'dplyr' was built under R version 4.5.3 
+7: package 'stringr' was built under R version 4.5.3 
+8: package 'forcats' was built under R version 4.5.3 
+9: package 'lubridate' was built under R version 4.5.3 
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 317700 Columns: 22
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr  (5): ID_aux, FECHA_NACIMIENTO, RAMA_EDUCACIONAL, BEA, PACE
+dbl (17): ANYO_PROCESO, RBD, COD_ENS, REGIMEN, GRUPO_DEPENDENCIA, ANYO_EGRES...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 317700 Columns: 38
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr  (6): ID_aux, RAMA_EDUCACIONAL, MODULO_REG_ACTUAL, MODULO_INV_ACTUAL, MO...
+dbl (32): RBD, COD_ENS, GRUPO_DEPENDENCIA, SITUACION_EGRESO, CODIGO_REGION, ...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 1686689 Columns: 6
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr (2): ID_aux, TIPO_PREF
+dbl (4): ORDEN_PREF, COD_CARRERA_PREF, ESTADO_PREF, PTJE_PREF
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 128345 Columns: 7
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr (1): ID_aux
+dbl (6): CODIGO_UNIV, CODIGO, VIA, PREFERENCIA, PTJE_POND, TIPO_MATRICULA
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+
+    1     2     3     4     5     6     7     8     9    10  <NA> 
+44143 33292 23462 21515 17187 15786 25050 20567 14384 14402 87912 
+# A tibble: 3,318 × 3
+     RBD N_ALUMNOS INGRESO_COLEGIO
+   <dbl>     <int>           <dbl>
+ 1     1       116               2
+ 2     4       415               4
+ 3     5       204               4
+ 4     7       260               2
+ 5     8        90               4
+ 6    15        34               3
+ 7    25        72               3
+ 8    28        16               1
+ 9    32        58               4
+10    45        95               3
+# ℹ 3,308 more rows
+# A tibble: 3,220 × 2
+     RBD N_MATRICULADOS
+   <dbl>          <int>
+ 1     1             22
+ 2     4            207
+ 3     5             89
+ 4     7             75
+ 5     8             44
+ 6    15             16
+ 7    25             15
+ 8    28              5
+ 9    32             20
+10    45             40
+# ℹ 3,210 more rows
+# A tibble: 3,318 × 4
+     RBD N_ALUMNOS INGRESO_COLEGIO N_MATRICULADOS
+   <dbl>     <int>           <dbl>          <dbl>
+ 1     1       116               2             22
+ 2     4       415               4            207
+ 3     5       204               4             89
+ 4     7       260               2             75
+ 5     8        90               4             44
+ 6    15        34               3             16
+ 7    25        72               3             15
+ 8    28        16               1              5
+ 9    32        58               4             20
+10    45        95               3             40
+# ℹ 3,308 more rows
+# A tibble: 317,700 × 15
+   ID_aux   ANYO_EGRESO SITUACION_EGRESO FECHA_NACIMIENTO   RBD RAMA_EDUCACIONAL
+   <chr>          <dbl>            <dbl> <chr>            <dbl> <chr>           
+ 1 id_5100…        2025                1 082007               1 T2              
+ 2 id_2166…        2025                1 022007               1 T2              
+ 3 id_5995…        2025                1 072006               1 T2              
+ 4 id_6153…        2014                5 031997               1 T2              
+ 5 id_3049…        2021                5 122003               1 T2              
+ 6 id_5744…        2025                1 042007               1 T2              
+ 7 id_5949…        2025                1 042006               1 T2              
+ 8 id_5399…        2025                1 012008               1 T2              
+ 9 id_5554…        2024                5 112006               1 T2              
+10 id_3169…        2025                1 032008               1 T2              
+# ℹ 317,690 more rows
+# ℹ 9 more variables: GRUPO_DEPENDENCIA <dbl>, CODIGO_REGION <dbl>,
+#   CODIGO_COMUNA <dbl>, CODIGO_COMUNA_D <dbl>, SEXO <dbl>, PACE <chr>,
+#   BEA <chr>, INGRESO_PERCAPITA_GRUPO_FA <dbl>, RINDIO_PROCESO_ACTUAL <dbl>
+# A tibble: 317,700 × 6
+   ID_aux  PROMEDIO_NOTAS PTJE_NEM PTJE_RANKING CLEC_REG_ACTUAL MATE1_REG_ACTUAL
+   <chr>            <dbl>    <dbl>        <dbl>           <dbl>            <dbl>
+ 1 id_310…           6.78      937         1000               0                0
+ 2 id_795…           5.55      590          597               0                0
+ 3 id_778…           0           0            0             583              495
+ 4 id_769…           6.17      765          811             576              508
+ 5 id_112…           5.8       661          661               0                0
+ 6 id_458…           6.75      929          960               0                0
+ 7 id_417…           5.63      608          608               0                0
+ 8 id_291…           6.2       774          862               0                0
+ 9 id_352…           5.8       661          661               0                0
+10 id_220…           5.45      558          558             808                0
+# ℹ 317,690 more rows
+# A tibble: 188,538 × 2
+   ID_aux           TIPO_PREF
+   <chr>            <chr>    
+ 1 id_769407672945  REGULAR  
+ 2 id_620766277076  REGULAR  
+ 3 id_8934989673400 REGULAR  
+ 4 id_8616986271673 REGULAR  
+ 5 id_894268975429  REGULAR  
+ 6 id_960669671061  REGULAR  
+ 7 id_8098980479898 REGULAR  
+ 8 id_8070980477092 REGULAR  
+ 9 id_176961775696  REGULAR  
+10 id_8796987279672 REGULAR  
+# ℹ 188,528 more rows
+# A tibble: 128,345 × 5
+   ID_aux          PREFERENCIA   VIA PTJE_POND TIPO_MATRICULA
+   <chr>                 <dbl> <dbl>     <dbl>          <dbl>
+ 1 id_961939672191           1     1      503.              1
+ 2 id_132331374239           1     1      678.              1
+ 3 id_205632072566           1     1      701.              1
+ 4 id_756107573618           1     1      592.              1
+ 5 id_769407672945           1     1      718.              1
+ 6 id_172101772212           2     2      625.              4
+ 7 id_311803175187           1     1      743.              1
+ 8 id_646206477620           4     1      528.              1
+ 9 id_894268975429           1     1      777.              1
+10 id_816168176618           1     1      568.              1
+# ℹ 128,335 more rows
+# A tibble: 108,251 × 25
+   ID_aux   ANYO_EGRESO SITUACION_EGRESO FECHA_NACIMIENTO   RBD RAMA_EDUCACIONAL
+   <chr>          <dbl>            <dbl> <chr>            <dbl> <chr>           
+ 1 id_5949…        2025                1 042006               1 T2              
+ 2 id_5399…        2025                1 012008               1 T2              
+ 3 id_5585…        2025                1 102006               1 T2              
+ 4 id_5207…        2025                1 052007               1 T2              
+ 5 id_5713…        2025                1 022007               1 T2              
+ 6 id_0234…        2025                1 112006               1 T2              
+ 7 id_5139…        2025                1 072007               1 T2              
+ 8 id_5756…        2025                1 012007               1 T2              
+ 9 id_5741…        2025                1 042007               1 T2              
+10 id_5733…        2025                1 052007               1 T2              
+# ℹ 108,241 more rows
+# ℹ 19 more variables: GRUPO_DEPENDENCIA <dbl>, CODIGO_REGION <dbl>,
+#   CODIGO_COMUNA <dbl>, CODIGO_COMUNA_D <dbl>, SEXO <dbl>, PACE <chr>,
+#   BEA <chr>, INGRESO_PERCAPITA_GRUPO_FA <dbl>, RINDIO_PROCESO_ACTUAL <dbl>,
+#   PROMEDIO_NOTAS <dbl>, PTJE_NEM <dbl>, PTJE_RANKING <dbl>,
+#   CLEC_REG_ACTUAL <dbl>, MATE1_REG_ACTUAL <dbl>, TIPO_PREF <chr>,
+#   PREFERENCIA <dbl>, VIA <dbl>, PTJE_POND <dbl>, TIPO_MATRICULA <dbl>
+# A tibble: 108,251 × 28
+   ID_aux   ANYO_EGRESO SITUACION_EGRESO FECHA_NACIMIENTO   RBD RAMA_EDUCACIONAL
+   <chr>          <dbl>            <dbl> <chr>            <dbl> <chr>           
+ 1 id_5949…        2025                1 042006               1 T2              
+ 2 id_5399…        2025                1 012008               1 T2              
+ 3 id_5585…        2025                1 102006               1 T2              
+ 4 id_5207…        2025                1 052007               1 T2              
+ 5 id_5713…        2025                1 022007               1 T2              
+ 6 id_0234…        2025                1 112006               1 T2              
+ 7 id_5139…        2025                1 072007               1 T2              
+ 8 id_5756…        2025                1 012007               1 T2              
+ 9 id_5741…        2025                1 042007               1 T2              
+10 id_5733…        2025                1 052007               1 T2              
+# ℹ 108,241 more rows
+# ℹ 22 more variables: GRUPO_DEPENDENCIA <dbl>, CODIGO_REGION <dbl>,
+#   CODIGO_COMUNA <dbl>, CODIGO_COMUNA_D <dbl>, SEXO <dbl>, PACE <chr>,
+#   BEA <chr>, INGRESO_PERCAPITA_GRUPO_FA <dbl>, RINDIO_PROCESO_ACTUAL <dbl>,
+#   PROMEDIO_NOTAS <dbl>, PTJE_NEM <dbl>, PTJE_RANKING <dbl>,
+#   CLEC_REG_ACTUAL <dbl>, MATE1_REG_ACTUAL <dbl>, TIPO_PREF <chr>,
+#   PREFERENCIA <dbl>, VIA <dbl>, PTJE_POND <dbl>, TIPO_MATRICULA <dbl>, …
+
+    0     1 
+47951 60300 
+
+    0     1 
+89374 18877 
+
+     0      1 
+100461   7790 
+
+    0     1 
+98335  9916 
+
+    1     2     3     4     5     6     7     8     9    10    11    12    13 
+40002 13270  7028  3339  1881  1097   670   434   301   197   155    94    81 
+   14    15    16    17    18    19    20 
+   49    33    30    12    15    11     4 
+
+==== REVISION ====
+PASOS (orden informe): 317700 218989 218066 218063 213229 114482 108251 
+dims: 108251 30  unicos: 108251 
+
+    0     1 
+47951 60300 
+
+   0    1 
+44.3 55.7 
+no matriculados: 39548  pref4+: 8403 
+PROMEDIO_NOTAS : 4.2 | 6.23 | 6.19 | 7 
+PTJE_NEM : 163 | 779 | 767.45 | 1000 
+PTJE_RANKING : 163 | 793 | 780.52 | 1000 
+CLEC_REG_ACTUAL : 0 | 634 | 639.84 | 1000 
+MATE1_REG_ACTUAL : 0 | 645 | 667.71 | 1000 
+PTJE_POND : 354.6 | 710.7 | 713.61 | 998.35 
+N_ALUMNOS : 8 | 129 | 163.95 | 947 
+INGRESO_COLEGIO : 1 | 4 | 4.82 | 10 
+N_MATRICULADOS : 0 | 54 | 69.83 | 447 
+INGRESO_PERCAPITA_GRUPO_FA                PREFERENCIA 
+                     29199                      39548 
+                       VIA                  PTJE_POND 
+                     39548                      39548 
+            TIPO_MATRICULA 
+                     39548 
+colegios: 3196 
+
+    1     2 
+48452 59799 
+
+    0     1 
+89374 18877 
+PACE1: 7790  BEA1: 9916 

@@ -1,0 +1,110 @@
+[00:00] Buenas noches profesor, soy Javier y con Benjamín vamos a presentar la etapa 3 de nuestro trabajo.
+[00:11] Lo que hicimos fue estimar un modelo Logit que entrega la probabilidad de quedar en una de las tres primeras preferencias.
+[00:18] Primero separamos la base 70% para entrenar el modelo y 30% para probarlo.
+[00:25] Con la semilla 2026 quedan 117.838 personas, en entrenamiento hay 50.876 en test.
+[00:34] Con casi la misma proporción de unos usamos las 8 variables en WoE y con los tramos calculados solo en entrenamiento para que test no influya.
+[00:43] Por eso algunos cortes cambian un poco respecto de la etapa 2, la que entregamos la semana pasada.
+[00:48] Como usamos WoE todos los coeficientes deberían salir positivos.
+[00:52] Comparamos tres modelos.
+[00:55] M1 tiene las 8 variables.
+[00:57] M2 sale de un Steve Wise por A y C que saca solamente la BKB.
+[01:02] Y deja 7 y M3 las vamos con juicio experto.
+[01:05] Con 5, lectora, matemática 1, técnico, profesional y edad.
+[01:11] El de las 6 con mayor information value es solo una referencia.
+[01:15] En naranjo están los problemas, signos al revés o variables no significativas.
+[01:20] M3 es el único que no tiene ninguno.
+[01:25] ¿Por qué dejamos fuera la dependencia la BKBA y matemáticas 2?
+[01:29] Solo funcionan bien, pero al agregarlos los puntajes caen casi a cero o quedan negativas.
+[01:35] O sea, lo que aportaban ya está básicamente en los puntajes.
+[01:39] La dependencia la defendimos en la etapa 2, pero con los puntajes dentro del modelo ya no suma.
+[01:45] El Steve Wise mantiene matemáticas 2 porque decide por A y C y no por el valor P.
+[01:51] Una posible explicación de su signo es quiénes la rinden.
+[01:54] Postulan las carreras más selectivas, pero es simplemente una hipótesis que nosotros tenemos.
+[01:59] El criterio fue mayor que hace Gini.
+[02:03] Bueno, difieren en dos puntos.
+[02:06] Tienen algunos signos correctos y significativos.
+[02:09] Y el K y C de Gini, los cuatro modelos empatan.
+[02:12] Y el pesudo R cuadrado de McFedden también es casi igual.
+[02:15] Cerca del 0,14.
+[02:17] Pero M3 tiene el menor B y C y es el único sin signos contrarios.
+[02:22] Y todas sus variables significativas.
+[02:24] Por eso lo elegimos.
+[02:26] Ahora Benjamín muestra cómo funciona el test.
+[02:30] Vale, muchas gracias.
+[02:32] Bueno, mira.
+[02:34] En test, el KSM3 de 35,1%.
+[02:38] Bueno, teniendo la referencia de 35.
+[02:41] Así que la pasa, pero por muy poco.
+[02:45] Y el Gini cae solo con 0,25 puntos respecto al entrenamiento.
+[02:50] ¿Ya?
+[02:51] Así que no hay sobreajuste.
+[02:52] Y por quintiles, lo predicho y lo observado difieren como máximo 3,6 puntos.
+[02:58] ¿Ya?
+[02:59] Y bueno.
+[03:00] Pasando a lo siguiente.
+[03:01] Bueno, las curvas.
+[03:03] En las curvas los modelos quedan uno encima del otro.
+[03:05] Y el KS es la mayor distancia entre las acumulaciones de los unos y los ceros.
+[03:11] ¿Ya?
+[03:12] Y en la curva ROC, el área es 0,739.
+[03:18] ¿Ya?
+[03:19] Bastante mejor que el Giralazar.
+[03:21] Eso equivale a un Gini de 0,47.
+[03:25] ¿Ya?
+[03:26] Bueno, pasando a lo siguiente con la matriz confusión.
+[03:29] El corte de la proporción de unos entrenamientos es 0,358 en vez de 0,5.
+[03:36] ¿Ya?
+[03:37] Acertamos el 66,1% de los casos y detectamos al 79,9% de quienes sí quedan.
+[03:46] Con una precisión del 51,7%.
+[03:49] ¿Ya?
+[03:50] Ahí.
+[03:51] Ahí.
+[03:52] Bueno.
+[03:53] Predecir siempre...
+[03:54] Ahí.
+[03:55] Ahí sí.
+[03:56] Predecir siempre un 0 acertaría un 64,4%, pero no entraría nadie.
+[04:03] Y bajar el corte al 0,32 detectaría más, pero con una precisión mucho más baja.
+[04:11] Y bueno.
+[04:12] Pasando a lo siguiente.
+[04:14] El efecto parcial.
+[04:15] Bueno.
+[04:16] ¿Cuánto pesa cada variable?
+[04:18] Bueno.
+[04:19] Ponemos a todos en un mismo tramo y promediamos la probabilidad.
+[04:22] En lectora pasar el primer o último tramo sube 38,2 puntos.
+[04:27] En matemáticas 1, 32,3.
+[04:30] Y en las notas en general tiene un 17,2.
+[04:33] ¿Ya?
+[04:34] El técnico profesional y la edad bajan esto.
+[04:37] Bajan bastante menos.
+[04:39] O sea, lo que más mueve la probabilidad son lecturas y matemáticas 1.
+[04:46] ¿Ya?
+[04:47] Y bueno.
+[04:48] Bueno.
+[04:49] La interpretación de los odds.
+[04:50] Bueno.
+[04:51] Las unidades normales son con un modelo auxiliar.
+[04:53] 100 puntos más de lectura sube la probabilidad en 7,2 puntos.
+[04:57] En matemáticas 1 lo sube en 3,6 puntos.
+[05:01] Y un punto más en el promedio de notas sube un 10,9%.
+[05:05] ¿Ya?
+[05:07] Venir de un técnico profesional baja esto en 5,7.
+[05:10] 5,7.
+[05:11] Y la edad también lo baja en 1,3.
+[05:16] Y bueno.
+[05:17] Los odds radio, los 100 puntos más de lectura multiplican los chances en 1,45.
+[05:23] En resumen, los puntajes y notas las suben.
+[05:26] Y los técnicos profesionales y la edad bajan.
+[05:30] ¿Ya?
+[05:31] Y bueno.
+[05:32] Por último, para cerrar.
+[05:34] Elegimos M3 con un KS de 35,1% y con un guini de 0,47,7.
+[05:42] Y bueno.
+[05:43] Con sus límites.
+[05:44] El KS pasa por poco.
+[05:46] La precisión es moderada.
+[05:47] Y entre ceros hay personas que ni postularon.
+[05:50] Además, son asociaciones, no causas.
+[05:53] Y bueno.
+[05:54] Muchas gracias.

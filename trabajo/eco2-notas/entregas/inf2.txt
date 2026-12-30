@@ -1,0 +1,424 @@
+                         Universidad de Santiago de Chile
+                                     Econometría II
+
+  Etapa 2: Análisis univariado y bivariado
+
+                Trabajo Práctico -- Admisión Universidad 2026
+
+Integrantes: David Cuevas · Javier Li-Yau · Benjamín Lizana · Ana Nacif
+    Profesor: Brian Pfeng Ibacache Fecha: 29 de octubre de 2026
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+1 Introducción
+
+    Con los filtros que entregó el profesor armamos la base desde el archivo de quienes rinden la
+PAES, y quedó en 168.714 estudiantes que egresaron de enseñanza media en 2025, rindieron
+la PAES por primera vez y tienen las pruebas obligatorias, al menos una electiva y notas. De
+ellos, 60.234 (35,7 %) se matricularon por vía regular en una de sus tres primeras preferencias.
+Los otros 108.480 (64,3 %) quedaron en la cuarta preferencia o más abajo, no se matricularon o
+no postularon.
+
+    Sobre esa base hicimos el análisis univariado y bivariado de 19 variables candidatas, todas
+tomadas de los archivos del DEMRE o construidas con ellos. Con el Information Value (IV), la
+tramificación en WOE, la revisión de monotonía y el factor de inflación de la varianza (VIF)
+llegamos a 8 variables definitivas, que son las que pasan al modelo logit de la Etapa 3.
+
+2 Fuentes de datos
+
+    Usamos los cuatro archivos del DEMRE del proceso de admisión 2026, que se unen por el
+identificador del estudiante, ID_aux. Las variables del colegio se construyen con el archivo B y
+se pegan por el colegio de egreso, RBD.
+
+Archivo          Contenido                                         Filas
+B (df1)                                                         317.700
+C (df2)          Inscritos: colegio, sexo, ingreso              317.700
+D (df3)          familiar, PACE y BEA                         1.686.689
+Matrícula (df4)                                                 128.345
+                 Rinden: notas, NEM, ranking y
+                 puntajes PAES
+
+                 Postulaciones (una fila por carrera
+                 postulada)
+
+                 Vía, tipo de matrícula y preferencia
+
+3 Corrección de la base
+
+3.1 Qué cambió respecto de la Etapa 1
+
+    En la Etapa 1 partimos de las postulaciones y nos quedamos con quienes tenían al menos
+una postulación regular (108.251 estudiantes). Eso dejaba fuera a quienes rindieron la PAES
+y no postularon, que también son parte de la población que queremos explicar. Siguiendo la
+recomendación de la clase 4 (una «base maestra» de estudiantes a la que se pega el resto) y la
+construcción que se mostró en la clase 5, ahora la base maestra es el archivo C (los que rinden)
+y los demás archivos se pegan con merge (all.x = TRUE), sin sacar a nadie:
+
+    Del archivo D solo se usa la lista de ID_aux distintos para marcar si el estudiante postuló
+    (FLAG_POSTULA). No se pegan columnas, así que no se duplican estudiantes.
+
+    Del archivo de matrícula se dejan solo las matrículas de vía regular (VIA = 1) y tipo de
+    matrícula 1. Quien no aparece ahí queda con la variable de respuesta en 0.
+
+                 1
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+3.2 Filtros aplicados
+    Sobre el archivo C, en este orden:
+
+a) Promoción 2025: SITUACION_EGRESO igual a 1.
+b) Rinde por primera vez: sin puntajes de la rendición regular anterior ni de las de invierno,
+
+    actual y anterior.
+c) Pruebas obligatorias: Competencia Lectora y Matemática 1 con 100 puntos o más (deja
+
+    fuera los puntajes 0).
+d) Una electiva: Ciencias o Historia con 100 puntos o más.
+e) Con notas: PROMEDIO_NOTAS distinto de 0.
+
+3.3 Observaciones en cada paso
+
+       Paso                                                    Observaciones
+
+       Archivo C completo                                                 317.700
+       Promoción 2025                                                     218.066
+       Rinde por primera vez                                              217.449
+       Competencia Lectora y Matemática 1 con 100 o más                   179.347
+       Al menos una electiva con 100 o más                                170.056
+       Con promedio de notas distinto de 0 (base                         168.714
+       final)
+
+3.4 Unión con los demás archivos
+
+    A los 168.714 estudiantes se les pegan, siempre con merge (all.x = TRUE), los datos del
+archivo B, la marca de postulación, la matrícula y las variables del colegio. Antes de cada unión
+revisamos que la tabla que se pega tuviera una sola fila por ID_aux o por RBD; por eso la base
+final sigue teniendo 168.714 filas, con cada ID_aux una sola vez.
+
+4 Variable de respuesta
+
+La variable de respuesta es PREF_TOP3_DUMMY, que llamamos Y :
+
+                si se matriculó por vía regular en su 1.ª, 2.ª o 3.ª preferencia
+             1  si quedó en la 4.ª o más abajo, no se matriculó o no postuló
+       Yi = 0
+
+Valor                                                        Estudiantes Porcentaje
+
+1 (preferencia 1 a 3)                                           60.234             35,7 %
+0 (preferencia 4 o más abajo, sin matrícula o sin postular)    108.480             64,3 %
+
+Total                                                          168.714             100 %
+
+                                2
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+    De los 60.234 con valor 1, 39.958 quedaron en la primera preferencia, 13.257 en la segunda
+y 7.019 en la tercera. De los 108.480 con valor 0, 8.391 se matricularon en la cuarta preferencia
+o más abajo y 100.089 no tienen matrícula regular. Entre estos últimos están los 55.361 que no
+postularon: ninguno tiene valor 1, como era de esperar. FLAG_POSTULA no se usa como variable
+explicativa, porque quien no postula no puede tener valor 1 y la variable separaría la muestra
+de forma trivial.
+
+5 Variables candidatas
+
+5.1 Variables del colegio
+
+    N_ALUMNOS: inscritos del colegio en el proceso.
+
+    INGRESO_COLEGIO: mediana del tramo de ingreso per cápita de los inscritos del colegio, igual
+    que en la Etapa 1.
+
+    Sacamos N_MATRICULADOS, porque se conoce después de la matrícula (ex post), el mismo
+    criterio por el que en la clase 4 se pidió no usar el puntaje ponderado.
+
+5.2 Variables dummy y edad
+
+    TP_DUMMY: 1 si el colegio es técnico profesional (rama T1 a T5). Hay 39.882 estudiantes de
+    colegios técnico profesionales.
+
+    PACE y BEA: 1 si fue preseleccionado, 0 si no (13.549 PACE y 13.436 BEA).
+
+    RINDE_CIEN, RINDE_HCSOC y RINDE_M2: 1 si rindió Ciencias, Historia o Matemática 2 con
+    100 puntos o más. 75.039 estudiantes rindieron Matemática 2.
+
+    EDAD_MESES: edad en meses a diciembre de 2025, calculada con FECHA_NACIMIENTO (formato
+    MMAAAA).
+
+    GRUPO_DEPENDENCIA, CODIGO_REGION y SEXO se dejan como texto, para que la tramificación
+    las trate como categorías y no como números.
+
+6 Análisis univariado
+
+6.1 Datos sin información
+
+    Seguimos la regla de la clase 5: si una variable tiene más de 5 % de datos faltantes, no se usa,
+para no dejar un tramo de faltantes tan grande. Solo el ingreso per cápita del grupo familiar la
+supera. En el resto, los pocos faltantes quedan en un tramo propio de woebin (missing) y no
+necesitan otro tratamiento.
+
+Variable                    Casos    % Qué hicimos
+
+INGRESO_PERCAPITA_GRUPO_FA  46.668   27,66  El 99 («prefiero no
+                                 61   0,04  responder») es NA. Sale por
+INGRESO_COLEGIO                   3   0,00  la regla del 5 %.
+
+GRUPO_DEPENDENCIA,                          Colegios sin ningún inscrito
+CODIGO_REGION, N_ALUMNOS                    que haya informado ingreso.
+                                            Se queda.
+
+                                            Estudiantes sin RBD. Se
+                                            quedan; woebin los deja en
+                                            un tramo de datos faltantes.
+
+                            3
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+6.2 Descriptivos y atípicos
+
+    Los atípicos se identifican con la regla de Tukey (1,5× el rango intercuartílico). Se informan
+pero no se borran: son casos reales y, al tramificar, quedan en el tramo extremo de su variable.
+
+Variable              Mínimo Mediana Promedio Máximo Atípicos
+
+PROMEDIO_NOTAS        4,18      6,13             6,09         7,00               61
+
+PTJE_NEM              157                751     738          1.000              116
+
+PTJE_RANKING          157                759     751          1.000              77
+
+CLEC_REG_ACTUAL       100                590     605          1.000              101
+
+MATE1_REG_ACTUAL      100                601     629          1.000              17
+
+EDAD_MESES            181                218     223          860                8.513
+
+N_ALUMNOS                    8           128     161          947                8.947
+
+INGRESO_COLEGIO       1,0                4,0     4,5          10,0 12.849
+
+6.3 Reglas de consistencia
+
+    Revisamos que no haya estudiantes repetidos y que las notas, el NEM y la edad estén en
+rangos posibles (objeto reglas del código). Ningún caso se elimina.
+
+Regla                                            Casos Decisión
+ID_aux duplicado
+Promedio de notas fuera de 4,0 a 7,0                  0  --
+Puntaje NEM fuera de 100 a 1.000                      0
+Edad menor de 16 años                                 0  --
+Edad de 20 años o más                                 5
+                                                 4.439   --
+Edad de 30 años o más (máximo: 71 años)
+                                                 1.898   Se mantienen.
+
+                                                         Se mantienen: egresados de
+                                                         educación de adultos.
+
+                                                         Se mantienen, en el tramo
+                                                         de mayor edad.
+
+7 Análisis bivariado
+
+7.1 WOE e Information Value
+
+Cada variable se cruza con la variable de respuesta. Con la función woebin de la librería
+
+scorecard se tramifica cada variable buscando el mayor IV, con tramos de al menos 5 % de la
+
+base, como en la ayudantía 3 y el laboratorio de la clase 5. Para cada tramo j:
+
+               ( % de los Y = 1 en el tramo j )          
+WOEj = ln % de los Y = 0 en el tramo j ,         IV = ( %Y =1,j - %Y =0,j ) WOEj .
+
+                                                             j
+
+Un WOE positivo indica un tramo con más matrícula en las tres primeras preferencias que el
+promedio. Descartamos las variables con IV menor que 0,02 y clasificamos el poder predictivo
+
+                                         4
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+con la escala del script del profesor (inútil, débil, medio, fuerte y sospechoso sobre 0,5). La tabla
+muestra las 18 variables que quedan después de sacar el ingreso per cápita (sección 6.1), con la
+edad y la dependencia ya retramificadas (sección 8).
+
+N.° Variable         IV Poder predictivo
+
+1 CLEC_REG_ACTUAL 0,734 Sospechoso (> 0,5)
+
+2 MATE1_REG_ACTUAL 0,627 Sospechoso (> 0,5)
+
+3 PROMEDIO_NOTAS 0,395 Fuerte
+
+4 PTJE_NEM        0,394 Fuerte
+
+5 PTJE_RANKING    0,376 Fuerte
+
+6 PORC_SUP_NOTAS 0,193 Medio
+
+7 TP_DUMMY        0,106 Medio
+
+8 INGRESO_COLEGIO 0,106 Medio
+
+9 DEPENDENCIA_3   0,104 Medio
+
+10 EDAD_MESES     0,049 Débil
+
+11 BEA            0,033 Débil
+
+12 RINDE_M2       0,024 Débil
+
+13 CODIGO_REGION  0,018  Inútil
+14 RINDE_HCSOC    0,007  Inútil
+15 N_ALUMNOS      0,006  Inútil
+16 RINDE_CIEN     0,002  Inútil
+17 PACE           0,001  Inútil
+18 SEXO           0,000  Inútil
+
+    Los dos IV sospechosos. Competencia Lectora y Matemática 1 tienen IV mayor que
+0,5, lo que suele indicar que la variable contiene información del resultado. No es el caso: los
+puntajes PAES se conocen antes de postular, y son justamente lo que usan las universidades
+para seleccionar. Su poder predictivo alto es esperable y las mantenemos.
+
+7.2 Monotonía
+
+    Revisamos variable por variable que la tasa de matrícula en las tres primeras preferencias
+suba siempre o baje siempre de un tramo al siguiente. Todas las variables que pasan el corte de
+IV son monótonas, salvo la edad. Algunos ejemplos:
+
+                  5
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+Variable          Tasa de Y = 1 por tramo
+MATE1_REG_ACTUAL
+                  5,5 %  21,5 %  38,9 %  53,2 %  71,4 % (de
+PROMEDIO_NOTAS    menos de 460 a 920 o más)
+                  13,0 %  21,9 %  28,7 %  37,3 %  50,6 % (de
+PORC_SUP_NOTAS    menos de 5,5 a 6,3 o más)
+                  48,2 %  40,1 %  31,0 %  21,0 % (de menos de 30 a
+INGRESO_COLEGIO   80 o más)
+TP_DUMMY          24,5 %  33,9 %  38,4 %  56,3 %
+BEA               39,7 % (no técnico) y 22,8 % (técnico profesional)
+EDAD_MESES        34,5 % (no) y 50,1 % (sí)
+                  35,5 %  38,1 %  20,6 % (sube y baja)
+
+Figura 1: Tramos de woebin: las barras son el porcentaje de la base en cada tramo y la línea, la
+tasa de matrícula en las tres primeras preferencias. El IV aparece en el título.
+
+8 Retramificación
+
+    Edad. Con los tres tramos de woebin la tasa sube y baja: 35,5 % bajo los 18 años, 38,1 %
+entre 18 y 19, y 20,6 % desde los 19. Como se hizo con la edad en German Credit (ayudantía
+3 y clase 5), fijamos el corte a mano con breaks_list: un solo corte en 228 meses (19 años).
+Quedan dos tramos monótonos: 37,2 % para los menores de 19 (91 % de la base) y 20,6 % para
+los de 19 o más. El IV pasa de 0,051 a 0,049, así que la variable conserva casi todo su poder y
+ahora tiene una lectura clara: quien egresa con más edad tiene menos probabilidad de quedar
+en sus tres primeras preferencias.
+
+                                                              6
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+                 Figura 2: Edad antes (izquierda) y después (derecha) de retramificar.
+
+    Dependencia. woebin juntó a los municipales con los datos faltantes y dejó aparte a los
+servicios locales (SLEP), aunque ambos tienen tasas casi iguales (28,4 % y 29,2 %). Por juicio
+experto agrupamos en tres categorías con sentido: público (municipal y SLEP, 28,6 %), sub-
+vencionado (36,0 %) y pagado (53,1 %). La nueva variable, DEPENDENCIA_3, tiene un IV de
+0,104 y es monótona.
+
+    Región. woebin agrupó regiones que no tienen relación geográfica entre sí. No la retramifi-
+camos porque su IV (0,018) ya la deja fuera.
+
+9 Multicolinealidad y variables definitivas
+
+    Con las 12 variables que pasan el IV y la regla de faltantes estimamos un logit con todas,
+usando sus WOE, y calculamos el VIF de cada una con vif() de scorecard, como en la clase
+5. Usamos el umbral del curso, VIF mayor que 2. Mientras alguna lo supere, sale, entre las que
+tienen VIF mayor que 2, la de mayor cociente VIF/IV: la más colineal y la que menos aporta.
+Es la regla de eliminación del script de German Credit del profesor. El VIF y el cociente se
+recalculan después de cada salida.
+
+Paso Sale           VIF IV VIF/IV Motivo
+  1 PTJE_NEM
+  2 PTJE_RANKING    17,76 0,394     45,1 Se calcula a partir del promedio
+  3 DEPENDENCIA_3   10,16 0,376             de notas (correlación de los
+                     2,38 0,104             WOE: 0,96).
+  4 PORC_SUP_NOTAS
+                     3,10 0,193     27,0 También se construye con las
+                                            notas (0,95 con el promedio).
+
+                                    22,9 Se pisa con el ingreso del
+                                            colegio (0,72). La regla la saca,
+                                            pero por juicio experto la
+                                            mantenemos y sale
+                                            INGRESO_COLEGIO (ver abajo).
+
+                                    16,0 Posición del estudiante en su
+                                            colegio, otra medida de las
+                                            notas (0,79).
+
+    En el paso 3 la dependencia y el ingreso del colegio quedan casi empatados (VIF 2,38 y
+2,33; IV 0,104 y 0,106): las dos dicen lo mismo y basta una. Por juicio experto nos quedamos
+con DEPENDENCIA_3 en lugar de INGRESO_COLEGIO, porque es un rasgo observado del colegio,
+mientras que el ingreso del colegio es un promedio de lo que declaran sus inscritos, en una
+
+                                 7
+Econometría II
+Trabajo práctico -- Etapa 2 Universidad de Santiago de Chile
+
+pregunta con muchos datos faltantes (sección 6.1). Con el cambio, las 8 variables definitivas
+tienen todos los VIF bajo 2 (el mayor es 1,73, de Matemática 1).
+
+    Variables definitivas y signo esperado.
+
+Variable            Signo   Por qué
+CLEC_REG_ACTUAL        +
+MATE1_REG_ACTUAL       +    Más puntaje abre más carreras de las
+PROMEDIO_NOTAS         +    primeras preferencias.
+TP_DUMMY               -
+                            Igual que Competencia Lectora.
+DEPENDENCIA_3     pagado +
+EDAD_MESES             -    Las notas entran a la ponderación por
+BEA                    +    NEM y ranking.
+RINDE_M2               +
+                            La formación técnica prepara menos para
+                            la PAES y muchos egresados siguen otras
+                            vías.
+
+                            Más recursos y preparación, y familias con
+                            más capacidad de pago de la matrícula.
+
+                            Egresar con 19 años o más suele indicar
+                            repitencia o educación de adultos.
+
+                            Es una beca al mejor 10 % de cada colegio:
+                            rendimiento y financiamiento.
+
+                            Rendir Matemática 2 permite postular a
+                            más carreras.
+
+10 Conclusión
+
+    Con los filtros entregados la base quedó en 168.714 estudiantes. Esta vez incluye a quienes
+rindieron la PAES y no postularon, y la variable de respuesta quedó en 35,7 % de matriculados
+en sus tres primeras preferencias, frente a 64,3 % del resto.
+
+    De las 19 variables candidatas, 1 sale por tener más de 5 % de datos faltantes y 6 por tener
+IV menor que 0,02. Retramificamos la edad, que no era monótona, y agrupamos la dependencia
+por juicio experto. El VIF sacó cuatro variables que repetían la información de las notas o del
+nivel socioeconómico del colegio.
+
+    Pasan a la Etapa 3 ocho variables: los puntajes de Competencia Lectora y Matemática
+1, el promedio de notas, si el colegio es técnico profesional, su dependencia, la edad, la Beca
+de Excelencia Académica y si rindió Matemática 2. Con ellas se estimarán los modelos logit
+candidatos sobre las variables en WOE, con muestras de entrenamiento y de prueba.
+
+                            8
+

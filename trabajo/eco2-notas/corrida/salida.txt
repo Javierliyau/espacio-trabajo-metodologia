@@ -1,0 +1,364 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Avisos:
+1: package 'tidyverse' was built under R version 4.5.3 
+2: package 'ggplot2' was built under R version 4.5.3 
+3: package 'tidyr' was built under R version 4.5.3 
+4: package 'readr' was built under R version 4.5.3 
+5: package 'purrr' was built under R version 4.5.3 
+6: package 'dplyr' was built under R version 4.5.3 
+7: package 'stringr' was built under R version 4.5.3 
+8: package 'forcats' was built under R version 4.5.3 
+9: package 'lubridate' was built under R version 4.5.3 
+
+Adjuntando el paquete: 'scorecard'
+
+The following object is masked from 'package:tidyr':
+
+    replace_na
+
+Aviso:
+package 'scorecard' was built under R version 4.5.3 
+Aviso:
+package 'marginaleffects' was built under R version 4.5.3 
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 317700 Columns: 22
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr  (5): ID_aux, FECHA_NACIMIENTO, RAMA_EDUCACIONAL, BEA, PACE
+dbl (17): ANYO_PROCESO, RBD, COD_ENS, REGIMEN, GRUPO_DEPENDENCIA, ANYO_EGRES...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 317700 Columns: 38
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr  (6): ID_aux, RAMA_EDUCACIONAL, MODULO_REG_ACTUAL, MODULO_INV_ACTUAL, MO...
+dbl (32): RBD, COD_ENS, GRUPO_DEPENDENCIA, SITUACION_EGRESO, CODIGO_REGION, ...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+Rows: 128345 Columns: 7
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ";"
+chr (1): ID_aux
+dbl (6): CODIGO_UNIV, CODIGO, VIA, PREFERENCIA, PTJE_POND, TIPO_MATRICULA
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+[1] 168714
+
+     0      1 
+108480  60234 
+ CLEC_REG_ACTUAL MATE1_REG_ACTUAL PROMEDIO_NOTAS    TP_DUMMY       EDAD_MESES 
+ Min.   : 100    Min.   : 100     Min.   :4.18   Min.   :0.000   Min.   :181  
+ 1st Qu.: 500    1st Qu.: 516     1st Qu.:5.73   1st Qu.:0.000   1st Qu.:215  
+ Median : 590    Median : 601     Median :6.13   Median :0.000   Median :218  
+ Mean   : 605    Mean   : 629     Mean   :6.09   Mean   :0.236   Mean   :223  
+ 3rd Qu.: 690    3rd Qu.: 710     3rd Qu.:6.48   3rd Qu.:0.000   3rd Qu.:222  
+ Max.   :1000    Max.   :1000     Max.   :7.00   Max.   :1.000   Max.   :860  
+      BEA            RINDE_M2     DEPENDENCIA_3      PREF_TOP3_DUMMY
+ Min.   :0.0000   Min.   :0.000   Length:168714      Min.   :0.000  
+ 1st Qu.:0.0000   1st Qu.:0.000   Class :character   1st Qu.:0.000  
+ Median :0.0000   Median :0.000   Mode  :character   Median :0.000  
+ Mean   :0.0796   Mean   :0.445                      Mean   :0.357  
+ 3rd Qu.:0.0000   3rd Qu.:1.000                      3rd Qu.:1.000  
+ Max.   :1.0000   Max.   :1.000                      Max.   :1.000  
+n_train  n_test 
+ 117838   50876 
+tasa_train  tasa_test 
+    0.3576     0.3557 
+ℹ Creating woe binning ...
+ℹ The option bin_close_right was set to FALSE.
+✔ Binning on 117838 rows and 9 columns in 00:00:15
+Aviso:
+In check_breaks_list(breaks_list, xs) :
+  There are 7 x variables that are not specified in breaks_list, and instead are using optimal binning.
+            variable               bin  count   pos posprob       woe total_iv
+              <char>            <char>  <int> <int>   <num>     <num>    <num>
+ 1:  CLEC_REG_ACTUAL        [-Inf,440)   8519   272 0.03193 -2.826011  0.74322
+ 2:  CLEC_REG_ACTUAL         [440,520)  24722  3850 0.15573 -1.104544  0.74322
+ 3:  CLEC_REG_ACTUAL         [520,640)  40546 14304 0.35278 -0.021031  0.74322
+ 4:  CLEC_REG_ACTUAL         [640,760)  29404 14410 0.49007  0.546064  0.74322
+ 5:  CLEC_REG_ACTUAL        [760, Inf)  14647  9303 0.63515  1.140154  0.74322
+ 6: MATE1_REG_ACTUAL        [-Inf,460)  10125   540 0.05333 -2.290594  0.63573
+ 7: MATE1_REG_ACTUAL         [460,560)  33393  7167 0.21463 -0.711473  0.63573
+ 8: MATE1_REG_ACTUAL         [560,720)  45214 17636 0.39006  0.138715  0.63573
+ 9: MATE1_REG_ACTUAL         [720,920)  22016 11740 0.53325  0.718982  0.63573
+10: MATE1_REG_ACTUAL        [920, Inf)   7090  5056 0.71312  1.496363  0.63573
+11:   PROMEDIO_NOTAS       [-Inf,5.35)   9030   965 0.10687 -1.537370  0.39404
+12:   PROMEDIO_NOTAS       [5.35,5.55)   8908  1521 0.17075 -0.994562  0.39404
+13:   PROMEDIO_NOTAS          [5.55,6)  30051  7701 0.25626 -0.479685  0.39404
+14:   PROMEDIO_NOTAS          [6,6.35)  30033 11493 0.38268  0.107599  0.39404
+15:   PROMEDIO_NOTAS       [6.35, Inf)  39816 20459 0.51384  0.641160  0.39404
+16:         TP_DUMMY          [-Inf,1)  89919 35795 0.39808  0.172322  0.10899
+17:         TP_DUMMY          [1, Inf)  27919  6344 0.22723 -0.638234  0.10899
+18:       EDAD_MESES        [-Inf,228) 107274 39962 0.37252  0.064382  0.04892
+19:       EDAD_MESES        [228, Inf)  10564  2177 0.20608 -0.762944  0.04892
+20:              BEA          [-Inf,1) 108555 37450 0.34499 -0.055360  0.03347
+21:              BEA          [1, Inf)   9283  4689 0.50512  0.606260  0.03347
+22:         RINDE_M2          [-Inf,1)  65377 21318 0.32608 -0.140187  0.02341
+23:         RINDE_M2          [1, Inf)  52461 20821 0.39689  0.167331  0.02341
+24:    DEPENDENCIA_3 publico%,%missing  39945 11487 0.28757 -0.321422  0.10394
+25:    DEPENDENCIA_3     subvencionado  62518 22473 0.35946  0.008102  0.10394
+26:    DEPENDENCIA_3            pagado  15375  8179 0.53197  0.713836  0.10394
+            variable               bin  count   pos posprob       woe total_iv
+              <char>            <char>  <int> <int>   <num>     <num>    <num>
+ℹ Converting into woe values ...
+✔ Woe transformating on 117838 rows and 8 columns in 00:00:05
+ℹ Converting into woe values ...
+✔ Woe transformating on 50876 rows and 8 columns in 00:00:07
+
+Call:
+glm(formula = PREF_TOP3_DUMMY ~ CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + 
+    PROMEDIO_NOTAS_woe + TP_DUMMY_woe + DEPENDENCIA_3_woe + EDAD_MESES_woe + 
+    BEA_woe + RINDE_M2_woe, family = binomial(), data = train_woe)
+
+Coefficients:
+                      Estimate Std. Error z value             Pr(>|z|)    
+(Intercept)          -0.577573   0.006759  -85.46 < 0.0000000000000002 ***
+CLEC_REG_ACTUAL_woe   0.550536   0.010993   50.08 < 0.0000000000000002 ***
+MATE1_REG_ACTUAL_woe  0.457948   0.011927   38.40 < 0.0000000000000002 ***
+PROMEDIO_NOTAS_woe    0.416648   0.012661   32.91 < 0.0000000000000002 ***
+TP_DUMMY_woe          0.348743   0.022258   15.67 < 0.0000000000000002 ***
+DEPENDENCIA_3_woe    -0.036945   0.022602   -1.63                0.102    
+EDAD_MESES_woe        0.130601   0.033253    3.93             0.000086 ***
+BEA_woe               0.000229   0.037124    0.01                0.995    
+RINDE_M2_woe         -0.077316   0.045696   -1.69                0.091 .  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 153667  on 117837  degrees of freedom
+Residual deviance: 132175  on 117829  degrees of freedom
+AIC: 132193
+
+Number of Fisher Scoring iterations: 4
+
+
+Call:
+glm(formula = PREF_TOP3_DUMMY ~ CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + 
+    PROMEDIO_NOTAS_woe + TP_DUMMY_woe + DEPENDENCIA_3_woe + EDAD_MESES_woe + 
+    RINDE_M2_woe, family = binomial(), data = train_woe)
+
+Coefficients:
+                     Estimate Std. Error z value             Pr(>|z|)    
+(Intercept)          -0.57757    0.00676  -85.46 < 0.0000000000000002 ***
+CLEC_REG_ACTUAL_woe   0.55054    0.01098   50.15 < 0.0000000000000002 ***
+MATE1_REG_ACTUAL_woe  0.45795    0.01191   38.44 < 0.0000000000000002 ***
+PROMEDIO_NOTAS_woe    0.41667    0.01222   34.08 < 0.0000000000000002 ***
+TP_DUMMY_woe          0.34873    0.02218   15.72 < 0.0000000000000002 ***
+DEPENDENCIA_3_woe    -0.03697    0.02225   -1.66                0.097 .  
+EDAD_MESES_woe        0.13060    0.03325    3.93             0.000086 ***
+RINDE_M2_woe         -0.07731    0.04569   -1.69                0.091 .  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 153667  on 117837  degrees of freedom
+Residual deviance: 132175  on 117830  degrees of freedom
+AIC: 132191
+
+Number of Fisher Scoring iterations: 4
+
+
+Call:
+glm(formula = PREF_TOP3_DUMMY ~ CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + 
+    PROMEDIO_NOTAS_woe + TP_DUMMY_woe + DEPENDENCIA_3_woe + EDAD_MESES_woe, 
+    family = binomial(), data = train_woe)
+
+Coefficients:
+                     Estimate Std. Error z value             Pr(>|z|)    
+(Intercept)          -0.57739    0.00676  -85.45 < 0.0000000000000002 ***
+CLEC_REG_ACTUAL_woe   0.55196    0.01095   50.42 < 0.0000000000000002 ***
+MATE1_REG_ACTUAL_woe  0.45265    0.01149   39.41 < 0.0000000000000002 ***
+PROMEDIO_NOTAS_woe    0.41545    0.01220   34.05 < 0.0000000000000002 ***
+TP_DUMMY_woe          0.35294    0.02204   16.01 < 0.0000000000000002 ***
+DEPENDENCIA_3_woe    -0.03602    0.02224   -1.62                 0.11    
+EDAD_MESES_woe        0.13116    0.03325    3.94              0.00008 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 153667  on 117837  degrees of freedom
+Residual deviance: 132177  on 117831  degrees of freedom
+AIC: 132191
+
+Number of Fisher Scoring iterations: 4
+
+
+Call:
+glm(formula = PREF_TOP3_DUMMY ~ CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + 
+    PROMEDIO_NOTAS_woe + TP_DUMMY_woe + EDAD_MESES_woe, family = binomial(), 
+    data = train_woe)
+
+Coefficients:
+                     Estimate Std. Error z value             Pr(>|z|)    
+(Intercept)          -0.57716    0.00676  -85.44 < 0.0000000000000002 ***
+CLEC_REG_ACTUAL_woe   0.55023    0.01089   50.52 < 0.0000000000000002 ***
+MATE1_REG_ACTUAL_woe  0.44855    0.01120   40.06 < 0.0000000000000002 ***
+PROMEDIO_NOTAS_woe    0.41638    0.01219   34.16 < 0.0000000000000002 ***
+TP_DUMMY_woe          0.34497    0.02148   16.06 < 0.0000000000000002 ***
+EDAD_MESES_woe        0.13148    0.03325    3.95             0.000077 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 153667  on 117837  degrees of freedom
+Residual deviance: 132180  on 117832  degrees of freedom
+AIC: 132192
+
+Number of Fisher Scoring iterations: 4
+
+               variable   Estimate Std. Error  z value Pr(>|z|)  gvif
+                 <char>      <num>      <num>    <num>    <num> <num>
+1:          (Intercept) -0.5775727     0.0068 -85.4558   0.0000    NA
+2:  CLEC_REG_ACTUAL_woe  0.5505356     0.0110  50.0813   0.0000 1.583
+3: MATE1_REG_ACTUAL_woe  0.4579480     0.0119  38.3968   0.0000 1.722
+4:   PROMEDIO_NOTAS_woe  0.4166484     0.0127  32.9067   0.0000 1.318
+5:         TP_DUMMY_woe  0.3487427     0.0223  15.6685   0.0000 1.137
+6:    DEPENDENCIA_3_woe -0.0369446     0.0226  -1.6346   0.1021 1.251
+7:       EDAD_MESES_woe  0.1306013     0.0333   3.9275   0.0001 1.035
+8:              BEA_woe  0.0002294     0.0371   0.0062   0.9951 1.150
+9:         RINDE_M2_woe -0.0773164     0.0457  -1.6920   0.0906 1.106
+DEPENDENCIA_3_woe  : 1 
+DEPENDENCIA_3_woe + CLEC_REG_ACTUAL_woe : 0.253 
+DEPENDENCIA_3_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe : 0.003 
+DEPENDENCIA_3_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + PROMEDIO_NOTAS_woe + TP_DUMMY_woe + EDAD_MESES_woe : -0.036 
+BEA_woe  : 1 
+BEA_woe + CLEC_REG_ACTUAL_woe : 0.361 
+BEA_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe : 0.267 
+BEA_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + PROMEDIO_NOTAS_woe + TP_DUMMY_woe + EDAD_MESES_woe : 0.01 
+RINDE_M2_woe  : 1 
+RINDE_M2_woe + CLEC_REG_ACTUAL_woe : 0.539 
+RINDE_M2_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe : -0.067 
+RINDE_M2_woe + CLEC_REG_ACTUAL_woe + MATE1_REG_ACTUAL_woe + PROMEDIO_NOTAS_woe + TP_DUMMY_woe + EDAD_MESES_woe : -0.075 
+     modelo n_var    AIC    BIC McFadden
+M1       M1     8 132193 132280   0.1399
+M2       M2     7 132191 132268   0.1399
+Top6   Top6     6 132191 132259   0.1398
+M3       M3     5 132192 132250   0.1398
+  modelo KS_train KS_test AUC_train AUC_test Gini_train Gini_test caida_gini
+1     M1   0.3530  0.3506    0.7398   0.7385     0.4795     0.477   0.002549
+2     M2   0.3530  0.3506    0.7398   0.7385     0.4795     0.477   0.002526
+3   Top6   0.3526  0.3505    0.7397   0.7385     0.4794     0.477   0.002431
+4     M3   0.3525  0.3506    0.7397   0.7385     0.4795     0.477   0.002487
+[1] 0.3576
+    Predicho
+Real     0     1
+   0 47762 27937
+   1 11838 30301
+    Predicho
+Real     0     1
+   0 20630 12151
+   1  5078 13017
+                  M1     M2   Top6     M3
+Exactitud     0.6631 0.6631 0.6626 0.6625
+Sensibilidad  0.7164 0.7164 0.7189 0.7191
+Especificidad 0.6335 0.6335 0.6313 0.6309
+Precision     0.5211 0.5211 0.5205 0.5203
+F1            0.6033 0.6033 0.6038 0.6037
+                  M1     M2   Top6     M3
+Exactitud     0.6622 0.6622 0.6616 0.6614
+Sensibilidad  0.7168 0.7168 0.7191 0.7194
+Especificidad 0.6321 0.6321 0.6298 0.6293
+Precision     0.5182 0.5182 0.5175 0.5172
+F1            0.6015 0.6015 0.6019 0.6018
+corte_tasa  corte_032 
+    0.3576     0.3200 
+     Exactitud Sensibilidad Especificidad Precision     F1
+[1,]    0.6614       0.7194        0.6293    0.5172 0.6018
+[2,]    0.6444       0.7821        0.5684    0.5001 0.6101
+[1] 0.6443
+# A tibble: 5 × 4
+  quintil     n prob_media tasa_observada
+    <int> <int>      <dbl>          <dbl>
+1       1 10176     0.0906         0.0691
+2       2 10175     0.227          0.244 
+3       3 10175     0.355          0.381 
+4       4 10175     0.478          0.483 
+5       5 10175     0.638          0.602 
+           variable       tramo prob_media epp_pp
+1   CLEC_REG_ACTUAL  [-Inf,440)       11.1    0.0
+2   CLEC_REG_ACTUAL   [440,520)       23.6   12.5
+3   CLEC_REG_ACTUAL   [520,640)       35.0   23.9
+4   CLEC_REG_ACTUAL   [640,760)       41.8   30.7
+5   CLEC_REG_ACTUAL  [760, Inf)       49.2   38.2
+6  MATE1_REG_ACTUAL  [-Inf,460)       17.4    0.0
+7  MATE1_REG_ACTUAL   [460,560)       28.9   11.5
+8  MATE1_REG_ACTUAL   [560,720)       36.5   19.1
+9  MATE1_REG_ACTUAL   [720,920)       42.1   24.7
+10 MATE1_REG_ACTUAL  [920, Inf)       49.8   32.3
+11   PROMEDIO_NOTAS [-Inf,5.35)       23.7    0.0
+12   PROMEDIO_NOTAS [5.35,5.55)       27.6    3.9
+13   PROMEDIO_NOTAS    [5.55,6)       31.6    7.8
+14   PROMEDIO_NOTAS    [6,6.35)       36.4   12.6
+15   PROMEDIO_NOTAS [6.35, Inf)       40.9   17.2
+16         TP_DUMMY    [-Inf,1)       36.8    0.0
+17         TP_DUMMY    [1, Inf)       31.5   -5.3
+18       EDAD_MESES  [-Inf,228)       35.9    0.0
+19       EDAD_MESES  [228, Inf)       33.8   -2.1
+
+Call:
+glm(formula = PREF_TOP3_DUMMY ~ CLEC_100 + M1_100 + PROMEDIO_NOTAS + 
+    TP_DUMMY + EDAD_ANIOS, family = binomial(), data = train)
+
+Coefficients:
+               Estimate Std. Error z value            Pr(>|z|)    
+(Intercept)    -6.26356    0.13432   -46.6 <0.0000000000000002 ***
+CLEC_100        0.37290    0.00833    44.8 <0.0000000000000002 ***
+M1_100          0.18501    0.00669    27.7 <0.0000000000000002 ***
+PROMEDIO_NOTAS  0.56589    0.01717    33.0 <0.0000000000000002 ***
+TP_DUMMY       -0.29938    0.01732   -17.3 <0.0000000000000002 ***
+EDAD_ANIOS     -0.06602    0.00513   -12.9 <0.0000000000000002 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 153667  on 117837  degrees of freedom
+Residual deviance: 133720  on 117832  degrees of freedom
+AIC: 133732
+
+Number of Fisher Scoring iterations: 5
+
+                  OR 2.5 % 97.5 %
+(Intercept)    0.002 0.001  0.002
+CLEC_100       1.452 1.428  1.476
+M1_100         1.203 1.188  1.219
+PROMEDIO_NOTAS 1.761 1.703  1.821
+TP_DUMMY       0.741 0.717  0.767
+EDAD_ANIOS     0.936 0.927  0.946
+
+           Term Contrast Estimate Std. Error     z Pr(>|z|)     S   2.5 %
+ CLEC_100          dY/dX   0.0718   0.001556  46.1   <0.001   Inf  0.0687
+ EDAD_ANIOS        dY/dX  -0.0127   0.000986 -12.9   <0.001 123.7 -0.0146
+ M1_100            dY/dX   0.0356   0.001270  28.0   <0.001 571.5  0.0331
+ PROMEDIO_NOTAS    dY/dX   0.1089   0.003252  33.5   <0.001 814.0  0.1025
+ TP_DUMMY          1 - 0  -0.0571   0.003260 -17.5   <0.001 226.0 -0.0635
+  97.5 %
+  0.0748
+ -0.0108
+  0.0381
+  0.1153
+ -0.0507
+
+Type: response
+
+    modelo     KS    AUC   Gini
+1       M3 0.3506 0.7385 0.4770
+2 Original 0.3583 0.7423 0.4846

@@ -1,0 +1,28 @@
+[00:06] Hola, soy Ana Nassif y junto a mi compañero David vamos a presentar la segunda etapa de nuestro trabajo de Econometría II. Queremos saber de qué depende quedar matriculado en una de las primeras tres preferencias en la admisión 2026 a la universidad. En esta parte, David y yo mostramos cómo elegimos las variables. Por favor, compañero.
+[00:34] Primero corregimos la base que ahora incluye a todos los que rindieron la PAES, aunque no hayan postulado. Por eso subimos a 168.714 estudiantes. La variable dependiente vale 1 si la persona se matriculó en sus primeras tres preferencias 1, 2 o 3 y 0 en cualquier otro caso.
+[01:06] Por ejemplo, si quedó más abajo, si no se matriculó o si no postuló. Los unos son 60.234, un 35,7%. Los ceros son 64,3%.
+[01:24] Por cierto, el porciento restante.
+[01:28] La siguiente ya un poco, por fin.
+[01:30] En este embudo de filtros nos quedamos con la promoción 2025 que rinde por primera vez la PAES con comprensión lectora, mate 1, una lectiva y el promedio de notas.
+[01:47] Así pasamos de los 317.700 registros a 168.714 personas. Y cada estudiante va a aparecer solo una vez.
+[01:59] Armamos 13 variables candidatas. Si a una variable le falta más del 5% de los datos, no se usa.
+[02:16] Por eso sale el ingreso per cápita que tiene un 27,66% de faltantes.
+[02:24] También sacamos el número de matriculados porque se conoce después del resultado.
+[02:34] No hay duplicados ni notas fuera de rango.
+[02:38] Las edades altas son casos reales.
+[02:41] Así que en este caso no la vamos a eliminar.
+[02:43] No eliminamos a nadie.
+[02:45] La siguiente ya, por fa.
+[02:46] Para medir cuánto predice cada variable, usamos el WOE y el Information Value.
+[02:54] Acá el WOE compara en cada tramo cuántos unos y cuántos ceros tenemos.
+[03:00] Y el Information Value lo resumen en un solo número.
+[03:05] Los que tienen un valor menor al 0,02 se descartan.
+[03:10] Son las 6 que están en gris abajo.
+[03:13] Lectora y Mate 1 tienen valores sospechosamente altos.
+[03:19] Pero se conocen antes de postular.
+[03:22] Así que en este caso las vamos a mantener.
+[03:24] Ahora mi compañero David va a continuar con la exposición.
+[03:33] Está bien, muy bien.
+[03:39] Ya, ahora sí. Muchas gracias, Ana.
+[03:42] Bueno, ahora vamos a revisar la monotonía.
+[03:44] O sea, la proporción de unos suba o baje ordenadamente entre los tramos.

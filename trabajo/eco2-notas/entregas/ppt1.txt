@@ -1,0 +1,161 @@
+  Econometr´ia II
+
+Etapa 1: Construccio´n de la Base de Datos
+
+                Admisi´on Universidad 2026
+
+Integrantes:                                             Instituci´on:
+David Cuevas · Javier Li-Yau  Universidad de Santiago de Chile
+Benjam´in Lizana · Ana Nacif
+                                         Profesor: Brian Pfeng I.
+Objetivo del Estudio
+
+Pregunta Central                                            60.300 Matriculados
+
+¿De qu´e depende que un estudiante se                            55,7 %  Prefs. 1 a 3
+matricule en una de sus tres primeras
+preferencias universitarias?                                   47.951 Restantes
+
+      Poblaci´on final: 108.251 estudiantes               44,3 %  Pref  4 o Sin Matr´icula
+      (no es una muestra: es toda la poblaci´on
+      que cumple los filtros).
+      Poblaci´on objetivo: Egresados 2025
+      (alumnos regulares) que postularon por
+      v´ia regular.
+      Prop´osito futuro: Base estructurada
+      para estimar un Modelo Logit en la
+      Etapa 3.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometr´ia II - Etapa 1                                    2 / 11
+Fuentes de Datos (Portal DEMRE 2026)
+
+Archivo                        Contenido Principal                         Filas Orig.  Clave Uni´on
+
+B (df1)                        Inscritos, colegio, sexo, tramo de ingreso      317.700     ID aux
+C (df2)                        Notas, NEM, Ranking y puntajes PAES             317.700     ID aux
+D (df3)                        Postulaciones efectivas por carrera          1.686.689      ID aux
+M (df4)                        Matr´icula final, v´ia y preferencia            128.345     ID aux
+
+Estrategia de Integracio´n
+
+      Se unific´o la informaci´on mediante un full join por la llave u´nica del estudiante
+      (ID aux).
+      El archivo D (mu´ltiples postulaciones por alumno) se filtr´o para mantener una fila u´nica
+      por estudiante.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometr´ia II - Etapa 1                                              3 / 11
+Embudo de Filtrado de Datos                                                           317.700
+                                                                                      218.066
+       1 Uni´on inicial: 317.700 registros.                                           114.865
+       2 Egresados 2025 y Regulares:                                                  108.598
+
+           quedan 218.066 (salen                                           108.251
+           validaciones y extranjeros).
+       3 Postulaci´on Regular: Al menos 1                                  Base Final
+           carrera por v´ia regular (114.865).
+       4 Filtro Matr´icula: V´ia regular +                                                                                       4 / 11
+           Tipo 1 (o sin matr´icula)
+           (108.598).
+       5 Inscribi´o PAES + Con NEM
+           > 0: Poblacio´n final.
+
+Cuevas, Li-Yau, Lizana, Nacif                   Econometr´ia II - Etapa 1
+Variable Dependiente (Y )
+
+Definicio´n: PREF TOP3 DUMMY                    Si se matricul´o en Preferencia 1, 2 o 3
+                                                Si se matricul´o en Pref.  4 o NO se matricul´o
+                                          {
+                                             1
+
+         PREF TOP3 DUMMY =
+                                             0
+
+  E´xito de Preferencia (Y = 1)                 Fuera de Top 3 / Sin Matr´icula (Y = 0)
+Total: 60.300 estudiantes (55,7 %)                   Total: 47.951 estudiantes (44,3 %)
+Pref. 1: 40.002                                      Pref. 4 o m´as: 8.403
+Pref. 2: 13.270                                      No Matriculados: 39.548
+Pref. 3: 7.028
+
+Cuevas, Li-Yau, Lizana, Nacif                   Econometr´ia II - Etapa 1                        5 / 11
+Variables Creadas e Insumos Econom´etricos
+
+Nivel Establecimiento (RBD)                    Variables Dummy y Ajustes
+
+      N ALUMNOS: Total inscritos PAES del            TP DUMMY: 1 si el colegio es T´ecnico
+      colegio.                                       Profesional (18.877 casos).
+      INGRESO COLEGIO: Mediana del tramo             PACE y BEA: Dummies de preselecci´on
+      de ingreso per c´apita del colegio (1 a        de programas estatales.
+      10).                                           Tratamiento C´odigo 99: Convertido a
+      N MATRICULADOS: Alumnos del colegio            NA (29.199 casos en ingreso familiar).
+      matriculados por v´ia regular.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometr´ia II - Etapa 1                                     6 / 11
+Efecto Esperado de cada Variable sobre la Y (a priori)
+
+Dimensi´on                     Variable                    Signo  Por qu´e
+
+Rendimiento                    PTJE NEM, PTJE RANKING        +    Pesan en el puntaje ponderado
+Rendimiento                    CLEC, MATE1                   +    M´as puntaje, m´as carreras alcanzables
+Rendimiento                    BEA (10 % mejor del curso)    +    Buen rendimiento y beca para pagar
+Rendimiento                    PACE                          +    Cupos garantizados en universidades PACE
+Socioecon´omica                INGRESO PERCAPITA             +    Puede pagar y preparar la PAES
+Socioecon´omica                INGRESO COLEGIO               +    Entorno con m´as recursos y redes
+Socioecon´omica                TP DUMMY                      -    Menos preparaci´on PAES; m´as salida a CFT
+Colegio                        N MATRICULADOS                +    Cultura de seguir estudios en el colegio
+Colegio                        N ALUMNOS                      ?   M´as recursos, pero menos atenci´on por alumno
+Individuo                      SEXO                           ?   Mujeres: m´as NEM; hombres: m´as MATE1
+
+El ingreso podr´ia pesar menos de lo esperado por la gratuidad: es parte de lo que el modelo tiene que medir.
+
+Cuevas, Li-Yau, Lizana, Nacif  Econometr´ia II - Etapa 1                                                          7 / 11
+Las Variables de la Matr´icula no Pueden ser X
+
+                               Variable             Problema
+
+                               PREFERENCIA          Con ella se construye la Y
+                               PTJE POND            Es el puntaje de la carrera en que ya quedo´
+                               VIA, TIPO MATRICULA  Vac´ias en los 39.548 no matriculados
+
+Conclusio´n
+
+Usarlas ser´ia explicar la Y con la misma Y : quedan en la base solo como informaci´on, no como
+explicativas.
+
+Cuevas, Li-Yau, Lizana, Nacif                       Econometr´ia II - Etapa 1                     8 / 11
+Estad´isticas Descriptivas (Base Final)
+
+                               Variable             M´inimo  Mediana           Promedio  M´aximo
+
+                               PROMEDIO NOTAS         4,20      6,23              6,19     7,00
+                               PTJE NEM               163       779                767    1.000
+                               PTJE RANKING           163       793                781    1.000
+                               CLEC REG ACTUAL                  634                640    1.000
+                               MATE1 REG ACTUAL         0       645                668    1.000
+                               INGRESO COLEGIO          0       4,0                4,8     10,0
+                               N ALUMNOS (Colegio)     1,0      129                164      947
+                                                        8
+
+                               Composici´on por Sexo: 55,2 % Mujeres (59.799) · 44,8 % Hombres (48.452)
+
+Cuevas, Li-Yau, Lizana, Nacif                       Econometr´ia II - Etapa 1                            9 / 11
+Conclusiones y Pro´ximos Pasos
+
+Base Consolidada: 108.251 estudiantes                      Hacia la Etapa 2
+integrados exitosamente desde 4 fuentes de
+datos del DEMRE.                                                 Cruzar cada X con la Y .
+
+Variable Equilibrada: La inclusi´on de no                        Agregar variables del MINEDUC
+matriculados permite una variable dependiente                    por RBD: cursos, alumnos por
+balanceada (55,7 % vs 44,3 %).                                   profesor, ruralidad.
+
+Variables del Colegio: Calculadas por RBD                        Evaluar tratar "Prefiero no
+con todos los inscritos del colegio, antes de                    responder" (NA) como un tramo
+filtrar la base.                                                 m´as del ingreso.
+
+Cuevas, Li-Yau, Lizana, Nacif   Econometr´ia II - Etapa 1                                       10 / 11
+¡Muchas Gracias!
+
+        ¿Preguntas o Comentarios?
+
+Econometr´ia II - Universidad de Santiago de Chile
+

@@ -1,0 +1,11 @@
+suppressPackageStartupMessages({library(AER);library(plm);library(wooldridge);library(lmtest);library(sandwich);library(pROC)})
+data("Fatalities");F<-Fatalities;F$fatalityrate<-F$fatal/F$pop*10000
+write.csv(F[,c("state","year","beertax","fatalityrate","unemp","income")],"transito.csv",row.names=FALSE)
+data("mroz");w<-mroz[,c("inlf","nwifeinc","educ","exper","age","kidslt6","kidsge6")];write.csv(w,"mroz.csv",row.names=FALSE)
+s<-lm(fatalityrate~beertax,F[F$year==1988,]);cat("simple",coef(s),"HC1",coeftest(s,vcovHC(s,"HC1"))[2,],"\n")
+a<-F[F$year==1988,];b<-F[F$year==1982,];cat("dif",coef(lm(I(a$fatalityrate-b$fatalityrate)~I(a$beertax-b$beertax))),"\n")
+p<-plm(fatalityrate~beertax,F,index=c("state","year"),model="within");cat("fe",coef(p),coeftest(p)[1,],"clu",coeftest(p,vcovHC(p,"arellano",type="HC1",cluster="group"))[1,],"\n")
+p2<-plm(fatalityrate~beertax,F,index=c("state","year"),model="within",effect="twoways");cat("fe2",coef(p2),"clu",coeftest(p2,vcovHC(p2,"arellano",type="HC1",cluster="group"))[1,],"\n")
+re<-plm(fatalityrate~beertax,F,index=c("state","year"),model="random");h<-phtest(p,re);cat("hausman",h$statistic,h$p.value,"re",coef(re),"\n")
+l<-glm(inlf~nwifeinc+educ+exper+I(exper^2)+age+kidslt6+kidsge6,binomial,w);cat("logit",round(coef(l),4),"\n");q<-fitted(l);cat("ame",mean(q*(1-q))*coef(l)["educ"],mean(q*(1-q))*coef(l)["kidslt6"],"\n")
+l0<-update(l,.~.-kidslt6-kidsge6);print(lrtest(l0,l)[2,4:5]);cat("mcf",1-as.numeric(logLik(l)/logLik(update(l,.~1))),"auc",as.numeric(auc(roc(w$inlf,q,quiet=TRUE))),"\n");print(table(w$inlf,q>.5))

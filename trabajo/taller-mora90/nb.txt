@@ -1,0 +1,147 @@
+[15] ## 3. Tests formales y diferenciación
+Se usan dos tests con hipótesis nulas **opuestas**:
+
+| Test | $H_0$ | p-valor < 0,05 indica |
+|---|---|---|
+| ADF | Tiene raíz unitaria (no estacionaria) | Estacionaria |
+| KPSS (Kwiatkowski, Phillips, Schmidt y Shin, 1992) | Es estacionaria | No estacionaria |
+
+### 3.1 Serie en logaritmos
+Como hay tendencia, ambos tests incluyen constante y tendencia (`"ct"`).
+[16] print("ADF   p-valor:", round(adfuller(train, regression="ct")[1], 3))
+print("KPSS  p-valor:", round(kpss(train, regression="ct")[1], 3))
+[17] - **ADF:** no se rechaza la raíz unitaria.
+- **KPSS:** se rechaza la estacionariedad en torno a una tendencia. (La tabla del test llega solo hasta 0,01, por lo que el p-valor real es menor o igual.)
+
+Ambos coinciden: **no es estacionaria**, y quitar una recta no basta. Hay que diferenciar.
+
+### 3.2 Primera diferencia
+$\Delta y_t = y_t - y_{t-1}$, que en logaritmos es aproximadamente la variación mensual.
+[20] ## 4. Modelos ARIMA
+### 4.1 Posibles órdenes con ACF y PACF
+[22] | Patrón teórico | ACF | PACF |
+|---|---|---|
+| AR(p) | Decae | Se corta en p |
+| MA(q) | Se corta en q | Decae |
+| ARMA(p,q) | Decae | Decae |
+
+- En los primeros rezagos, la ACF es significativa en 1 y 2, y la PACF en 1, 2, 3 y 4. No hay un corte limpio, así que probamos órdenes **bajos** de AR, MA y combinaciones.
+- Hay barras enormes en los rezagos **12, 24 y 36**. Por ahora las dejamos pasar a propósito, para ver
+[23] ordenes = [(1,1,0), (0,1,1), (2,1,0), (0,1,2), (1,1,1), (2,1,1), (1,1,2), (2,2,2)]
+real = np.exp(test)               # volvemos del logaritmo al índice
+
+resultados = []
+for orden in ordenes:
+    modelo = ARIMA(train, order=orden).fit()
+    pred = np.exp(modelo.forecast(12))
+    rmse = np.sqrt(((real - pred)**2).mean())
+    mape = (abs(real - pred) / real).mean() * 100
+    resultados.append([orden, modelo.aic, rmse, m
+[24] - Menor AIC: **ARIMA(1,1,2)**.
+- Menor error de prueba: ARIMA(2,1,1), pero la diferencia es de décimas.
+
+Los criterios no siempre coinciden. Como los errores son casi iguales, elegimos por AIC: **ARIMA(1,1,2)**.
+
+## 5. La predicción y su calidad
+[26] ### ¿Quedó información sin usar? ACF de los residuos
+[27] residuos = arima.resid[13:]       # se omiten los primeros, afectados por el arranque
+plot_acf(residuos, lags=36, zero=False)
+plt.title("ACF de los residuos del ARIMA(1,1,2)")
+plt.show()
+
+acorr_ljungbox(residuos, lags=[12, 24], model_df=3).round(4)
+[28] **Discusión: es un mal pronóstico, aunque sea el mejor ARIMA de la lista.**
+- La predicción es **casi una línea recta**. No anticipa ni el alza de diciembre ni la caída de febrero.
+- El MAPE es de 5,0%. Para un indicador que crece unos pocos puntos al año, es demasiado.
+- El intervalo es muy ancho: el modelo trata como ruido algo que era predecible.
+- Los residuos no son ruido blanco. Ljung-Box rechaza ($H_0$: sin au
+[30] Desapareció el patrón regular y los tests siguen indicando estacionariedad. Entonces $d = 1$, $D = 1$ y $s = 12$.
+
+### 6.2 Posibles órdenes
+Un SARIMA $(p,d,q)(P,D,Q)_{12}$ es un ARIMA con dos capas: una para los meses contiguos y otra para el mismo mes de años anteriores.
+- **Primeros rezagos** (1, 2, 3…) → $p$ y $q$
+- **Rezagos 12, 24, 36** → $P$ y $Q$
+[32] - **Parte estacional:** la ACF tiene una barra negativa grande en 12 y nada relevante en 24. Se corta, lo que sugiere un MA estacional: $Q = 1$, $P = 0$.
+- **Parte regular:** barra negativa en el rezago 1, y otra menor, positiva, en el 3. Probamos órdenes bajos de $p$ y $q$.
+
+### 6.3 Ajustar y comparar
+[33] candidatos = [
+    ((0,1,1), (0,1,1,12)),
+    ((1,1,0), (0,1,1,12)),
+    ((1,1,1), (0,1,1,12)),
+    ((2,1,0), (0,1,1,12)),
+    ((2,1,1), (0,1,1,12)),
+    ((0,1,1), (1,1,0,12)),
+    ((2,1,0), (1,1,0,12)),
+]
+
+resultados = []
+for orden, estacional in candidatos:
+    modelo = ARIMA(train, order=orden, seasonal_order=estacional).fit()
+    pred = np.exp(modelo.forecast(12))
+    rmse = np.sqrt(((real - pred)**2).mean())
+   
+[34] - Los modelos con **MA estacional** superan claramente a los que usan AR estacional, como sugería la ACF.
+- (2,1,1) tiene el menor AIC, pero (2,1,0) queda a solo 2,4 puntos, con un parámetro menos y menor error de prueba.
+
+Elegimos **SARIMA(2,1,0)(0,1,1)₁₂** por parsimonia.
+
+> **Cuidado:** el AIC de esta tabla **no se compara** con el de la sección 4, porque los modelos tienen distinta diferenciación y, por lo tanto,
+[36] ### 6.4 Diagnóstico y predicción
+Todos los coeficientes son significativos. Ahora los residuos:
+[37] residuos = sarima.resid[13:]
+plot_acf(residuos, lags=36, zero=False)
+plt.title("ACF de los residuos del SARIMA")
+plt.show()
+
+acorr_ljungbox(residuos, lags=[12, 24], model_df=3).round(3)
+[38] Mucho mejor: desaparecieron las barras en 12, 24 y 36. Ljung-Box no rechaza al 5%, aunque **por poco** en el rezago 12 (p = 0,055), y queda una barra algo fuera de la banda en el rezago 3. El modelo es aceptable, no perfecto. Una causa posible es que los meses tienen distinta cantidad de días hábiles de un año a otro, algo que un SARIMA no ve.
+[40] ### 6.5 Comparación final
+En la práctica no se apuesta por un solo modelo: se llevan dos o tres candidatos y se comparan con las mismas reglas y los mismos datos de prueba.
+
+| Modelo | Por qué compite |
+|---|---|
+| ARIMA(1,1,2) | El mejor sin estacionalidad (sección 4) |
+| SARIMA(2,1,0)(0,1,1)₁₂ | Buen AIC, menor error y coeficientes significativos |
+| SARIMA(0,1,1)(0,1,1)₁₂ | Más simple: un parámetro menos y error s
+[42] Reunimos los tres pronósticos en una tabla y calculamos el error de cada uno:
+[43] comparacion = pd.DataFrame({
+    "ARIMA(1,1,2)":         pred_arima,
+    "SARIMA(2,1,0)(0,1,1)": pred_sarima,
+    "SARIMA(0,1,1)(0,1,1)": pred_sarima2,
+})
+
+errores = comparacion.sub(real, axis=0)      # pronóstico - valor real
+
+pd.DataFrame({
+    "RMSE": np.sqrt((errores**2).mean()),
+    "MAPE": errores.abs().div(real, axis=0).mean() * 100,
+}).round(2)
+[45] - El **ARIMA queda fuera de competencia**: su error de 5,0% es más de cuatro veces el de los SARIMA.
+- Los dos SARIMA **empatan**, con un MAPE de 1,1%, y sus curvas casi se superponen. Lo decisivo fue modelar el patrón anual, no el orden exacto de la parte regular.
+- Con errores iguales, se decide con otros criterios: AIC, residuos y simplicidad.
+
+Seguimos con el **SARIMA(2,1,0)(0,1,1)₁₂**: tiene menor AIC y ya revis
+[47] base = imacec[-12:].values        # mismo mes del año anterior
+
+pd.DataFrame({
+    "IMACEC":           pred,
+    "Var. 12 meses (%)": (pred / base - 1) * 100,
+    "Mínimo 95% (%)":   (ic.iloc[:,0] / base - 1) * 100,
+    "Máximo 95% (%)":   (ic.iloc[:,1] / base - 1) * 100,
+}).round(1)
+[48] ### 7.1 ¿Qué tan confiable es?
+Repetimos la comparación con los datos recientes: estimamos los tres modelos hasta octubre de 2025 y evaluamos los 12 meses siguientes.
+[49] train2 = imacec[:-12]
+real2  = imacec[-12:]
+
+m1 = ARIMA(np.log(train2), order=(1,1,2)).fit()
+m2 = ARIMA(np.log(train2), order=(2,1,0), seasonal_order=(0,1,1,12)).fit()
+m3 = ARIMA(np.log(train2), order=(0,1,1), seasonal_order=(0,1,1,12)).fit()
+
+comparacion2 = pd.DataFrame({
+    "ARIMA(1,1,2)":         np.exp(m1.forecast(12)),
+    "SARIMA(2,1,0)(0,1,1)": np.exp(m2.forecast(12)),
+    "SARIMA(0,1,1)(0,1,1)": np.exp(m3.fo
+[51] **La competencia se repite con cada dato nuevo.** El orden se mantiene: los SARIMA vuelven a superar con claridad al ARIMA, y el (2,1,0)(0,1,1)₁₂ queda levemente adelante (2,3% contra 2,4%). Pero el error de ambos se duplica respecto de 2019:
+- Los dos SARIMA se equivocan **en la misma dirección**: quedan sobre el valor real en 11 de los 12 meses. Entre enero y octubre de 2026 el índice promedió 0,6% menos que un año

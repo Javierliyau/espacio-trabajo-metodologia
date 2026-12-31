@@ -1,0 +1,67 @@
+ ayuda del correlograma, aplique las diferencias que
+hagan falta y compruebe que la serie quedó estacionaria.
+P3. Correlogramas (6 pts)
+a) (2) Grafique la ACF y la PACF, con 24 rezagos, de la serie con una diferencia regular y una
+estacional. Calcule la banda del 95 %.
+b) (2) Diga qué barras se salen y proponga dos modelos SARIMA.
+c) (2) La barra del rezago 3 es negativa. ¿Qué tiene que ver con que el dato sea un trimestre móvil?
+P4. Estimación y elección (5 pts)
+a) (3) Estime SARIMA(0,1,3)(0,1,1) 12 y SARIMA(1,1,2)(0,1,1) 12. Arme una tabla con AICc, BIC
+y Ljung-Box, y elija uno.
+b) (2) Un compañero estimó SARIMA(0,1,3)(1,0,1) 12 y obtuvo un AICc bastante menor. Dice que
+por eso su modelo gana. ¿Tiene razón?
+P5. Diagnóstico (4 pts)
+Revise los residuos del modelo elegido. Escriba la hipótesis nula de Ljung-Box, reporte el valorpcon 24
+rezagos y diga qué grados de libertad usó y por qué.
+1
+P6. Pronóstico (3 pts)
+Pronostique 2019 con su intervalo del 95 %. Compare la raíz del error cuadrático medio con la del pro-
+nóstico ingenuo estacional (repetir 2018). ¿Valió la pena el modelo?
+Parte B. Un incinerador y el precio de las casas (14 puntos)25 min
+viviendas.csv: 321 casas vendidas en North Andover en 1978 y 1981 (Wooldridge, ejemplo 13.3). Después de
+1978 corrió el rumor de que se construiría un incinerador; en 1981 empezó la obra.
+y81: 1 si se vendió en 1981·nearinc: 1 si está cerca del incinerador·lrprice: log del precio real·age,agesq:
+antigüedad y su cuadrado·lintst: log de la distancia a la autopista·lland,larea: log del terreno y de la
+superficie·rooms,baths: piezas y baños.
+P7. La diferencia en diferencias a mano(3 pts)
+Construya la tabla de 2×2 con el promedio delrpricey calcule la diferencia en diferencias.
+P8. Regresión sin controles(4 pts)
+Estime la regresión que entrega ese número, con errores robustos. Interprete el coeficiente en porcentaje,
+plantee las hipótesis y concluya al 5 %.
+P9. Regresión con controles(4 pts)
+Agregue antigüedad (y su cuadrado), autopista, terreno, superficie, piezas y baños. ¿Qué cambió en el
+coeficiente y en su error estándar? Explique por qué, mirando la antigüedad promedio de cada grupo.
+P10. Supuesto (3 pts)
+¿Qué supuesto permite leer ese coeficiente como el efecto del incinerador? Dé una razón concreta por la
+que podría fallar aquí. ¿Se puede comprobar con estos datos?
+Parte C. ¿Quién tiene plan de ahorro para la jubilación? (18 puntos)35 min
+ahorro.csv: 9.275 personas (Wooldridge, ejercicio C7.9, base 401KSUBS). La variable dependiente ese401k: 1 si
+su empleador le ofrece un plan.
+inc: ingreso anual en miles de dólares·age: edad·male: 1 si es hombre.
+P11. Modelo de probabilidad lineal(4 pts)
+a) (2) Estimee401ken función deinc, su cuadrado,age, su cuadrado ymale, con errores robustos.
+¿Por qué deben ser robustos?
+b) (2) ¿Hay probabilidades estimadas fuera de[0,1]? ¿Importa el sexo, dados el ingreso y la edad?
+P12. Logit (5 pts)
+a) (3) Estime el mismo modelo con un logit. Calcule e interprete el efecto marginal promedio de mil
+dólares más de ingreso, tomando en cuenta el término al cuadrado.
+b) (2) ¿Desde qué ingreso baja la probabilidad? ¿Qué tan relevante es ese tramo en la muestra?
+P13. Ajuste y prueba conjunta(4 pts)
+Pruebe con la razón de verosimilitudes que la edad no importa (los dos términos a la vez). Reporte
+también el pseudoR2 de McFadden y diga qué significa.
+2
+P14. Clasificación (5 pts)
+a) (2) Con su RUT como semilla, separe 70 % para estimar y 30 % para evaluar. Con corte 0,5, muestre
+la matriz de confusión fuera de muestra y calcule exactitud, sensibilidad y especificidad.
+b) (2) Repita con corte 0,39, la proporción de personas con plan. ¿Qué se gana y qué se pierde?
+c) (1) Reporte el área bajo la curva ROC. ¿Depende del corte?
+Reserva (sin puntos: solo si sobra tiempo, o para otro día)20 min
+Los dos temas que esta prueba no toca y que también entran.
+R1. Panel con efectos fijos.capacitacion.csv: empresas de Michigan, 1987 a 1989 (Wooldridge,
+ejercicio C14.3). Estime con efectos fijos por empresa (fcode) las horas de capacitación por trabajador
+(hrsemp) en función ded88,d89,grant(recibió subsidio ese año),grant_1(lo recibió el año anterior)
+ylog(employ). Interpretegrantygrant_1. ¿Qué corrige el efecto fijo que los mínimos cuadrados no
+corrigen?
+R2. WOE e IV.Enahorro.csv, corteincen cuatro tramos por cuartiles. Calcule el WOE de cada
+tramo y el IV, tomandoe401k = 1como «bueno». ¿Qué tan predictivo es el ingreso?
+3

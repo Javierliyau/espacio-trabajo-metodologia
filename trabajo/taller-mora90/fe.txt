@@ -1,0 +1,12 @@
+**En R (`plm`):** −0,656 con efectos fijos de estado y −0,640 con estado y año. Son los mismos coeficientes que en Python.
+
+**Los errores agrupados no son idénticos, y eso es normal:**
+
+| Modelo | Python | R (`vcovHC`, HC1) |
+|---|---|---|
+| Efectos fijos de estado | 0,315 (p 0,043) | 0,289 (p 0,024) |
+| Estado y año | 0,386 (p 0,104) | 0,350 (p 0,069) |
+
+Python cuenta las variables binarias de estado al corregir por muestra chica; `plm` no. La conclusión es la misma: con estado y año, el efecto **no es significativo al 5 %** en ninguno de los dos.
+
+**Lectura:** dentro de un mismo estado, cuando el impuesto sube, las muertes bajan. Con los efectos de año, esa baja ya no se distingue de cero al 5 %.

@@ -1,6 +1,6 @@
 # Indice de costo de contexto
 
-Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~392192.0k tokens en total (estimado).
+Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:35. 2841 archivos, ~392197.9k tokens en total (estimado).
 ⚠ = supera 4.0k tk: el hook bloquea su lectura completa; lee la seccion con Read offset/limit.
 
 | ~tokens | lineas | archivo | secciones (nivel 1-2) |
@@ -848,6 +848,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 2.9k | 220 | `trabajo/econometria-ii-demre/scripts/Trabajo etapa 2 econometria.II v2.R` | rutas relativas: abrir econometria-ii-de L11; Etapa 2: se saca N_MATRICULADOS, porque  L32; se cruzan por RBD con datos de 2025, el  L37; antes de cada cruce la tabla tiene que t L38; matricula total del colegio (Resumen de  L40; experiencia docente: anios de servicio p L45; viene una fila por docente, se agrega po L46; IVE-SINAE de media 2025 (JUNAEB): solo e L55; +18 |
 | 2.9k | 201 | `trabajo/eco2-notas/entregas/ppt2.txt` |  |
 | 2.9k | 188 | `trabajo/control1-ficha-fusionada.bak.json` |  |
+| 2.9k | 68 | `trabajo/taller-mora90/ed1.py` | Trampas L45 |
 | 2.9k | 122 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Fichas/2026-1 PEP 1 - Campos.md` | PEP 1 · Microeconomía II · 2026-1 · Camp L9; P1 · 1,6 puntos · monopolio, maximizació L15; P2 · 1,7 puntos · discriminación de prec L49; P3 · 1,2 puntos · competencia perfecta,  L82; P4 · 1,5 puntos · índice de Lerner, elas L104 |
 | 2.9k | 100 | `trabajo/motor-2026-12-22/investigacion/D-pruebas-publicas.md` | D · Pruebas, pautas y ayudantías de acce L1; Lectura rápida L3; Tabla de fuentes L11; Qué se repite (solo sobre lo leído) L61; Para el motor L96 |
 | 2.9k | 122 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Microeconomía II/Fichas/2026-1 PEP 1 - Campos.md` | PEP 1 · Microeconomía II · 2026-1 · Camp L9; P1 · 1,6 puntos · monopolio, maximizació L15; P2 · 1,7 puntos · discriminación de prec L49; P3 · 1,2 puntos · competencia perfecta,  L82; P4 · 1,5 puntos · índice de Lerner, elas L104 |
@@ -856,6 +857,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 2.8k | 114 | `trabajo/motor-2026-12-22/banco-copia/Macroeconomía II/Simulacros/2026-10-04 Día 1 - pauta citada (simulacro A + V-F 1-4).md` | Día 1 (dom 4-10) · Pauta citada · Simula L1; Pregunta 1 (30 pts) · y = k^0,5, s = 0,3 L15; Pregunta 2 (10 pts) · Gráfico L60; Pregunta 3 (10 pts) · «Un aumento de n r L72; Pregunta 4 (10 pts) · «Un país pobre sie L80; V/F 1-4 en voz alta (20 min) L89 |
 | 2.8k | 114 | `trabajo/motor-2026-12-22/respaldo/banco-antes/Macroeconomía II/Simulacros/2026-10-04 Día 1 - pauta citada (simulacro A + V-F 1-4).md` | Día 1 (dom 4-10) · Pauta citada · Simula L1; Pregunta 1 (30 pts) · y = k^0,5, s = 0,3 L15; Pregunta 2 (10 pts) · Gráfico L60; Pregunta 3 (10 pts) · «Un aumento de n r L72; Pregunta 4 (10 pts) · «Un país pobre sie L80; V/F 1-4 en voz alta (20 min) L89 |
 | 2.8k | 114 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/Macroeconomía II/Simulacros/2026-10-04 Día 1 - pauta citada (simulacro A + V-F 1-4).md` | Día 1 (dom 4-10) · Pauta citada · Simula L1; Pregunta 1 (30 pts) · y = k^0,5, s = 0,3 L15; Pregunta 2 (10 pts) · Gráfico L60; Pregunta 3 (10 pts) · «Un aumento de n r L72; Pregunta 4 (10 pts) · «Un país pobre sie L80; V/F 1-4 en voz alta (20 min) L89 |
+| 2.8k | 85 | `trabajo/taller-mora90/ed2.py` | --- semana 4-01 L11; --- mapa L50 |
 | 2.8k | 227 | `trabajo/econometria-ii-etapa2/prueba-david.R` | cambiar a la carpeta donde estan los 4 c L7; ahora no se hace full_join: se parte de  L20; primera vez: sin puntaje de invierno act L24; ojo: >= 100, con > 100 da 168.678 L33; de df3 no se pega nada, solo se marca si L48; matricula regular por via 1, despues se  L59; los que no postularon o no se matricular L67; FECHA_NACIMIENTO viene como mmaaaa (0820 L92; +10 |
 | 2.8k | 70 | `trabajo/econometria-pep2/agenda.py` |  |
 | 2.8k | 107 | `trabajo/overleaf-etapa1/guion-presentacion.tex` |  |
@@ -985,6 +987,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 2.2k | 24 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_video_check.js` |  |
 | 2.2k | 24 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/scripts/content_mb_video_check.js` |  |
 | 2.2k | 147 | `trabajo/taller-mora90/nb.txt` | 5. La predicción y su calidad L45 |
+| 2.2k | 100 | `trabajo/taller-mora90/nb3.py` | 2. Diferencias entre dos años'''), L36; 3. Efectos fijos, con errores agrupados' L42; 4. Logit L58; 5. Clasificación y curva ROC'''), L71; 6. WOE e IV'''), L81; 7. Antes de entregar un cuaderno L92 |
 | 2.2k | 81 | `trabajo/motor-2026-12-22/banco-copia/motor-semanal.log` |  |
 | 2.2k | 81 | `trabajo/motor-2026-12-22/respaldo/banco-antes/motor-semanal.log` |  |
 | 2.2k | 81 | `trabajo/motor-2026-12-22/respaldo/banco-tras-ingreso/motor-semanal.log` |  |
@@ -1002,7 +1005,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 2.1k | 345 | `trabajo/respaldo-motor-macro-2026-12-25/Manuales/2026-2-pep-1-v4.json` |  |
 | 2.1k | 408 | `trabajo/motor-2026-12-22/banco-copia/Microeconomía II/Predicciones/20261222-085222-pep-2.json` |  |
 | 2.1k | 150 | `trabajo/econometria/2026-12-05-E7-P2d-paso-a-paso.tex` |  |
-| 2.1k | 98 | `trabajo/taller-mora90/nb3.py` | 2. Diferencias entre dos años'''), L36; 3. Efectos fijos, con errores agrupados' L42; 4. Logit L58; 5. Clasificación y curva ROC'''), L71; 6. WOE e IV'''), L81; 7. Antes de entregar un cuaderno L90 |
 | 2.1k | 120 | `trabajo/econometria-ii-etapa2/salida-verificacion.txt` | A tibble: 19 × 4 L58; A tibble: 19 × 3 L80 |
 | 2.1k | 451 | `trabajo/motor-2026-12-22/investigacion/txt1805/exam1.txt` |  |
 | 2.1k | 94 | `trabajo/horas-pep2.py` | ramo: (escala, meta, {tema: (peso, p_hoy L10 |
@@ -2431,6 +2433,7 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 203 | 1 | `trabajo/espaciado/joint4_600.json` |  |
 | 202 | 23 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/am/messages.json` |  |
 | 202 | 23 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/_locales/am/messages.json` |  |
+| 202 | 12 | `trabajo/taller-mora90/fe.txt` |  |
 | 201 | 9 | `trabajo/eco2-notas/scripts/tr.py` |  |
 | 200 | 28 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/dnr_rules/sdk_block_rules.json` |  |
 | 200 | 28 | `trabajo/2026-12-14-revista-9/ss/perfil/Default/Extensions/fheoggkfdfchfphceeifdbepaooicaho/8.2.0.1650_0/dnr_rules/sdk_block_rules.json` |  |
@@ -2805,7 +2808,6 @@ Generado por `~/.claude/ctx/ctx.py mapa` el 2026-12-31 14:03. 2839 archivos, ~39
 | 32 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OptGuidePredictionModels/GeolocationPermissions/2026.12.11.1602/manifest.json` |  |
 | 31 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/OnDeviceHeadSuggestModel/20251024.824731831.14/manifest.json` |  |
 | 31 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/OptimizationHints/795/manifest.json` |  |
-| 31 | 1 | `trabajo/taller-mora90/fe.txt` |  |
 | 30 | 1 | `trabajo/pep2/prueba/LEEME.txt` |  |
 | 28 | 6 | `trabajo/2026-12-14-revista-7/ss/perfil/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.113.1_0/offscreendocument.html` |  |
 | 28 | 5 | `trabajo/2026-12-14-revista-7/ss/perfil/PrivacySandboxAttestationsPreloaded/2025.6.16.0/manifest.json` |  |
